@@ -1,6 +1,6 @@
 # RTK Tarantino
 
-RTK Tarantino is a Garage and House artist with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Thuishaven, Amsterdam on Sun, 29 Nov 2026.
+RTK Tarantino is a Garage and House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Thuishaven, Amsterdam on Sun, 29 Nov 2026.
 
 RTK Tarantino is a garage and house artist based in United Kingdom, with 43 gigs on soundcheck across Amsterdam, Auckland, Barcelona and Birmingham and 17 more. Often billed alongside Captain Wallop, Jamback and Locky. Next up: Thuishaven, Amsterdam on Sun 29 Nov.
 
@@ -30,4 +30,4 @@ RTK Tarantino is a garage and house artist based in United Kingdom, with 43 gigs
 
 Captain Wallop, Jamback, Locky
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rtktarantino/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rtktarantino/)*

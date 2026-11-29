@@ -1,6 +1,6 @@
 # Sander Kleinenberg
 
-Sander Kleinenberg is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Thuishaven, Amsterdam on Sat, 12 Dec 2026.
+Sander Kleinenberg is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Thuishaven, Amsterdam on Sat, 12 Dec 2026.
 
 Sander Kleinenberg is a house and progressive house artist based in Netherlands, with 32 gigs on soundcheck across Amsterdam, Brighton, Detroit and Ibiza and 8 more. Often billed alongside Alexander Koning, Dimitri and Erick E. Next up: Thuishaven, Amsterdam on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Sander Kleinenberg is a house and progressive house artist based in Netherlands,
 
 Alexander Koning, Dimitri (1), Erick E
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sanderk/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sanderk/)*

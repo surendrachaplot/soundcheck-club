@@ -1,14 +1,13 @@
 # Alignment
 
-Alignment is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Nordstern, Basel on Sat, 28 Nov 2026.
+Alignment is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Kompass Klub, Ghent on Sat, 12 Dec 2026.
 
-Alignment is a techno and house artist based in Germany, with 265 gigs on soundcheck across Amsterdam, Andorra, Antwerp and Athens and 85 more. Often billed alongside Shlømo, Basswell and DYEN. Next up: Nordstern, Basel on Sat 28 Nov.
+Alignment is a techno and house artist based in Germany, with 265 gigs on soundcheck across Amsterdam, Andorra, Antwerp and Athens and 85 more. Often billed alongside Shlømo, Basswell and DYEN. Next up: Kompass Klub, Ghent on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Nordstern | Basel |
 | Sat, 12 Dec 2026 | Kompass Klub | Ghent |
 | Wed, 30 Dec 2026 | Brussels Expo | Brussels |
 | Thu, 31 Dec 2026 | Cocoricò | North |
@@ -21,6 +20,7 @@ Alignment is a techno and house artist based in Germany, with 265 gigs on soundc
 
 ## Recently played
 
+- Nordstern, Basel · Sat, 28 Nov 2026
 - Turbinenhalle, Oberhausen · Sat, 14 Nov 2026
 - 74 Hall, Istanbul · Fri, 13 Nov 2026
 - TBA, Poland · Sat, 31 Oct 2026
@@ -28,10 +28,9 @@ Alignment is a techno and house artist based in Germany, with 265 gigs on soundc
 - Parc des Expositions Paris Nord, Paris · Fri, 30 Oct 2026
 - Warehouse Elementenstraat, Amsterdam · Thu, 22 Oct 2026
 - Sonora Bordeaux, Bordeaux · Fri, 16 Oct 2026
-- Parc des Expositions de Bordeaux lac, Bordeaux · Fri, 16 Oct 2026
 
 ## Shares bills with
 
 Shlømo, Basswell, DYEN
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alignment/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alignment/)*

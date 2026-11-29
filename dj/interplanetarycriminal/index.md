@@ -1,23 +1,25 @@
 # Interplanetary Criminal
 
-Interplanetary Criminal is a Garage and House artist with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at The Prospect Building, Bristol on Sat, 28 Nov 2026.
+Interplanetary Criminal is a Garage and House artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Mia Mao, Paris on Fri, 4 Dec 2026.
 
-Interplanetary Criminal is a garage and house artist based in United Kingdom, with 280 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Austin and 82 more. Often billed alongside Main Phase, MALUGI and KI/KI. Next up: The Prospect Building, Bristol on Sat 28 Nov.
+Interplanetary Criminal is a garage and house artist based in United Kingdom, with 282 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Austin and 83 more. Often billed alongside Main Phase, MALUGI and KI/KI. Next up: Mia Mao, Paris on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | The Prospect Building | Bristol |
 | Fri, 4 Dec 2026 | Mia Mao | Paris |
 | Sat, 5 Dec 2026 | The Telegraph Building | Belfast |
 | Sat, 13 Feb 2027 | The Regency Ballroom | San-francisco-oakland |
 | Sat, 20 Feb 2027 | 560 S Mission Rd. | Los-angeles |
+| Fri, 26 Feb 2027 | History | Toronto |
+| Sat, 27 Feb 2027 | Royale | Boston |
 | Sat, 6 Mar 2027 | Alexandra Palace | London |
 | Fri, 30 Apr 2027 | TBA - Otherways Site, Mallorca | Mallorca |
 
 ## Recently played
 
+- The Prospect Building, Bristol · Sat, 28 Nov 2026
 - TESTBED, Leeds · Fri, 27 Nov 2026
 - NX Newcastle, Newcastle · Sat, 21 Nov 2026
 - Maassilo, Rotterdam · Sat, 14 Nov 2026
@@ -25,10 +27,9 @@ Interplanetary Criminal is a garage and house artist based in United Kingdom, wi
 - Tinker Field, Orlando · Fri, 6 Nov 2026
 - Travis County Exposition Center, Austin · Fri, 30 Oct 2026
 - Beach House San Diego, San Diego · Fri, 30 Oct 2026
-- Bajes Amsterdam, Amsterdam · Sun, 25 Oct 2026
 
 ## Shares bills with
 
 Main Phase, MALUGI, KI/KI
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/interplanetarycriminal/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/interplanetarycriminal/)*

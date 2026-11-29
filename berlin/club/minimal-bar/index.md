@@ -1,6 +1,6 @@
 # Minimal Bar
 
-Minimal Bar is a music venue in Berlin with 74 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "friends.zone mit Mario Lauriano & Freunde" on Sat, 28 Nov 2026.
+Minimal Bar is a music venue in Berlin with 74 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Lazy.Sunday with Gaamer" on Sun, 29 Nov 2026.
 
 Minimal Bar is a music venue in Berlin listed on soundcheck. 74 upcoming gigs, with line-ups including Beshy, CEEE, CL-ljud and Daniel Jaramillo and 2 more. See dates, start times and who's playing. Rigaer Strasse 31; Friedrichshain; 10247 Berlin; Germany.
 
@@ -8,7 +8,6 @@ Minimal Bar is a music venue in Berlin listed on soundcheck. 74 upcoming gigs, w
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | friends.zone mit Mario Lauriano & Freunde | Mario Lauriano |
 | Sun, 29 Nov 2026 | Lazy.Sunday with Gaamer |  |
 | Mon, 30 Nov 2026 | manic.monday mit Pablo Cornejo (Chile) | Pablo Cornejo |
 | Tue, 1 Dec 2026 | Go.Play.Garderöbe with Moksalesi & Levandream | Levandream, Moksalesi |
@@ -18,9 +17,10 @@ Minimal Bar is a music venue in Berlin listed on soundcheck. 74 upcoming gigs, w
 | Sat, 5 Dec 2026 |  D A Z A & Freunde | DAZA, Daniel Jaramillo |
 | Sun, 6 Dec 2026 | Lazy.Sunday with Hunscha |  |
 | Mon, 7 Dec 2026 | Manic.Monday with Aitalina |  |
+| Tue, 8 Dec 2026 | Go.Play with Lorac |  |
 
 ## Address
 
 Rigaer Strasse 31; Friedrichshain; 10247 Berlin; Germany, Berlin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/minimal-bar/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/minimal-bar/)*

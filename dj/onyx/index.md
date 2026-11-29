@@ -1,6 +1,6 @@
 # Ønyx
 
-Ønyx is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Los Angeles, Los Angeles on Thu, 31 Dec 2026.
+Ønyx is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Los Angeles, Los Angeles on Thu, 31 Dec 2026.
 
 Ønyx is a techno and breakbeat artist based in France, with 22 gigs on soundcheck across Los Angeles and San Diego. Often billed alongside Annika Wolfe, Alex Casillas and BB Shaine. Next up: TBA - Los Angeles, Los Angeles on Thu 31 Dec.
 
@@ -25,4 +25,4 @@
 
 Annika Wolfe, Alex Casillas, BB Shaine
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/onyx/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/onyx/)*

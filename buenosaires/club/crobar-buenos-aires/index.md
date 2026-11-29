@@ -1,14 +1,13 @@
 # Crobar - Buenos Aires
 
-Crobar - Buenos Aires is a music venue in Buenos Aires with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Santiago Garcia at Crobar Buenos Aires" on Sat, 28 Nov 2026.
+Crobar - Buenos Aires is a music venue in Buenos Aires with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Crobar Pres.: Andre VII" on Sat, 5 Dec 2026.
 
-Crobar - Buenos Aires is a music venue in Buenos Aires listed on soundcheck. 4 upcoming gigs, with line-ups including Andre VII, Cosenza, Pampa and Ronze and 1 more. See dates, start times and who's playing. Marcelo Freyre S/N, Paseo de la Infanta; Palermo; Buenos Aires; Argentina.
+Crobar - Buenos Aires is a music venue in Buenos Aires listed on soundcheck. 3 upcoming gigs, with line-ups including Andre VII, Cosenza, Pampa and Ronze and 1 more. See dates, start times and who's playing. Marcelo Freyre S/N, Paseo de la Infanta; Palermo; Buenos Aires; Argentina.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Santiago Garcia at Crobar Buenos Aires |  |
 | Sat, 5 Dec 2026 | Crobar Pres.: Andre VII | Andre VII |
 | Sat, 12 Dec 2026 | Crobar Pres: Cosenza, Fran Tettamanti, Lulù Matheou, Pato Mallet & Tres | Cosenza |
 | Sat, 19 Dec 2026 | Crobar Pres.: Victoria Engel | Pampa, Ronze, Victoria Engel |
@@ -17,4 +16,4 @@ Crobar - Buenos Aires is a music venue in Buenos Aires listed on soundcheck. 4 u
 
 Marcelo Freyre S/N, Paseo de la Infanta; Palermo; Buenos Aires; Argentina, Buenos Aires
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/buenosaires/club/crobar-buenos-aires/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/buenosaires/club/crobar-buenos-aires/)*

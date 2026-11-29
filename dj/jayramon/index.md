@@ -1,20 +1,20 @@
 # Jay Ramon
 
-Jay Ramon is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at OneSixOne, Melbourne on Sat, 28 Nov 2026.
+Jay Ramon is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at OneSixOne, Melbourne on Fri, 4 Dec 2026.
 
-Jay Ramon is a house and deep house artist based in Australia, with 179 gigs on soundcheck across Melbourne. Often billed alongside Cara Murphy, Adam Trace and Agent 86. Next up: OneSixOne, Melbourne on Sat 28 Nov.
+Jay Ramon is a house and deep house artist based in Australia, with 179 gigs on soundcheck across Melbourne. Often billed alongside Cara Murphy, Adam Trace and Agent 86. Next up: OneSixOne, Melbourne on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | OneSixOne | Melbourne |
 | Fri, 4 Dec 2026 | OneSixOne | Melbourne |
 | Fri, 11 Dec 2026 | OneSixOne | Melbourne |
 | Fri, 18 Dec 2026 | OneSixOne | Melbourne |
 
 ## Recently played
 
+- OneSixOne, Melbourne · Sat, 28 Nov 2026
 - OneSixOne, Melbourne · Fri, 27 Nov 2026
 - OneSixOne, Melbourne · Sat, 21 Nov 2026
 - OneSixOne, Melbourne · Fri, 20 Nov 2026
@@ -22,10 +22,9 @@ Jay Ramon is a house and deep house artist based in Australia, with 179 gigs on 
 - OneSixOne, Melbourne · Sat, 7 Nov 2026
 - OneSixOne, Melbourne · Fri, 6 Nov 2026
 - OneSixOne, Melbourne · Sat, 31 Oct 2026
-- OneSixOne, Melbourne · Fri, 30 Oct 2026
 
 ## Shares bills with
 
 Cara Murphy, Adam Trace, Agent 86
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jayramon/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jayramon/)*

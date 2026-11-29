@@ -1,6 +1,6 @@
 # Ben Sleia
 
-Ben Sleia is a Bass and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Fitzroy, Berlin on Sun, 29 Nov 2026.
+Ben Sleia is a Bass and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Fitzroy, Berlin on Sun, 29 Nov 2026.
 
 Ben Sleia is a bass and house artist based in France, with 32 gigs on soundcheck across Berlin, Bristol, Brussels and Leipzig and 2 more. Often billed alongside kawasaki2000, Denham Audio and Freigeist. Next up: Fitzroy, Berlin on Sun 29 Nov.
 
@@ -25,4 +25,4 @@ Ben Sleia is a bass and house artist based in France, with 32 gigs on soundcheck
 
 kawasaki2000, Denham Audio, Freigeist
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bensleia/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bensleia/)*

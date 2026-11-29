@@ -1,18 +1,21 @@
 # Iosiph Kruz
 
-Iosiph Kruz is a Industrial and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Nether Club, Bucharest on Sat, 28 Nov 2026.
+Iosiph Kruz is a Industrial and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Bucharest on Fri, 15 Jan 2027.
 
-Iosiph Kruz is an industrial and techno artist based in Romania, with 2 gigs on soundcheck across Bucharest. Often billed alongside Neotroxian, Project Morpheus and Dalek. Next up: Nether Club, Bucharest on Sat 28 Nov.
+Iosiph Kruz is an industrial and techno artist based in Romania, with 2 gigs on soundcheck across Bucharest. Often billed alongside Neotroxian, Project Morpheus and Dalek. Next up: TBA, Bucharest on Fri 15 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Nether Club | Bucharest |
 | Fri, 15 Jan 2027 | TBA | Bucharest |
+
+## Recently played
+
+- Nether Club, Bucharest · Sat, 28 Nov 2026
 
 ## Shares bills with
 
 Neotroxian, Project Morpheus, Dalek
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/iosiphkruz/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/iosiphkruz/)*

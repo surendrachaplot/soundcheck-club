@@ -1,14 +1,13 @@
 # Atno
 
-Atno is a music venue in Budapest with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "FREE SEQUENCE Club Night #3 - Special Guest: Adam Pits" on Sat, 28 Nov 2026.
+Atno is a music venue in Budapest with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Sav Agency pres. ALCHEMY III + LOVAČKA SRCA (HR) + NIMAŠ IZBIRE (SLO) + HUNGAROTEK (HU)" on Fri, 4 Dec 2026.
 
-Atno is a music venue in Budapest listed on soundcheck. 8 upcoming gigs, with line-ups including Adam Pits, Aikatherina, Ambos and Arash Ete and 2 more. See dates, start times and who's playing. 1044, Zsilip utca 17..
+Atno is a music venue in Budapest listed on soundcheck. 7 upcoming gigs, with line-ups including Aikatherina, Ambos, Arash Ete and asvany and 2 more. See dates, start times and who's playing. 1044, Zsilip utca 17..
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | FREE SEQUENCE Club Night #3 - Special Guest: Adam Pits | Adam Pits, Vava (1), ZSÁGER BALÁZS, bagocs, sabw.ay |
 | Fri, 4 Dec 2026 | Sav Agency pres. ALCHEMY III + LOVAČKA SRCA (HR) + NIMAŠ IZBIRE (SLO) + HUNGAROTEK (HU) | ItsLucid, Nice Trick, asvany |
 | Sat, 5 Dec 2026 | House Oázis x mhmm | Rolo (2) |
 | Fri, 11 Dec 2026 | Apropó with Csavargás: EGY ESTE AZ Atno KLUBBAN |  |
@@ -21,4 +20,4 @@ Atno is a music venue in Budapest listed on soundcheck. 8 upcoming gigs, with li
 
 1044, Zsilip utca 17., Budapest
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/atno/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/atno/)*

@@ -1,14 +1,13 @@
 # Trae Bashford
 
-Trae Bashford is a Trance and Electro artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Brooman NSW, Sydney on Fri, 27 Nov 2026.
+Trae Bashford is a Trance and Electro artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Budawangs, New-south-wales on Fri, 27 Nov 2026.
 
-Trae Bashford is a trance and electro artist based in Australia, with 7 gigs on soundcheck across Canberra, Melbourne, New South Wales and Sydney. Often billed alongside eofy, JJ OKOCHA and Karani. Next up: TBA - Brooman NSW, Sydney on Fri 27 Nov.
+Trae Bashford is a trance and electro artist based in Australia, with 7 gigs on soundcheck across Canberra, Melbourne, New South Wales and Sydney. Often billed alongside eofy, JJ OKOCHA and Karani. Next up: TBA - Budawangs, New South Wales on Fri 27 Nov.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | TBA - Brooman NSW | Sydney |
 | Fri, 27 Nov 2026 | TBA - Budawangs | New-south-wales |
 | Fri, 26 Mar 2027 | TBA - Djargurd Wurrong Country (Bookaar, Victoria, Australia) | Melbourne |
 
@@ -25,4 +24,4 @@ Trae Bashford is a trance and electro artist based in Australia, with 7 gigs on 
 
 eofy, JJ OKOCHA, Karani
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/traebashford/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/traebashford/)*

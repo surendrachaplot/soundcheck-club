@@ -1,6 +1,6 @@
 # Berlin Bunny
 
-Berlin Bunny is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Tempio del Futuro Perduto, Milan on Thu, 31 Dec 2026.
+Berlin Bunny is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tempio del Futuro Perduto, Milan on Thu, 31 Dec 2026.
 
 Berlin Bunny is a techno and house artist based in Poland, with 74 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 14 more. Often billed alongside Eyesdice, Paty Vapor and Franz Scala. Next up: Tempio del Futuro Perduto, Milan on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Berlin Bunny is a techno and house artist based in Poland, with 74 gigs on sound
 
 Eyesdice, Paty Vapor, Franz Scala
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/berlinbunny/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/berlinbunny/)*

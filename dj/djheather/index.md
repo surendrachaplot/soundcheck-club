@@ -1,14 +1,13 @@
 # DJ Heather
 
-DJ Heather is a House and Deep House artist with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at smartbar, Chicago on Sat, 28 Nov 2026.
+DJ Heather is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Masada, Chicago on Sat, 19 Dec 2026.
 
-DJ Heather is a house and deep house artist based in United States of America, with 149 gigs on soundcheck across Austin, Chicago, Cleveland and Dallas/Fort Worth and 13 more. Often billed alongside DJ Colette, Derrick Carter and Mark Farina. Next up: smartbar, Chicago on Sat 28 Nov.
+DJ Heather is a house and deep house artist based in United States of America, with 149 gigs on soundcheck across Austin, Chicago, Cleveland and Dallas/Fort Worth and 13 more. Often billed alongside DJ Colette, Derrick Carter and Mark Farina. Next up: Masada, Chicago on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | smartbar | Chicago |
 | Sat, 19 Dec 2026 | Masada | Chicago |
 | Sat, 19 Dec 2026 | Decibel | Chicago |
 | Sat, 19 Dec 2026 | Masada | Chicago |
@@ -16,6 +15,7 @@ DJ Heather is a house and deep house artist based in United States of America, w
 
 ## Recently played
 
+- smartbar, Chicago · Sat, 28 Nov 2026
 - Le Nocturne, Chicago · Wed, 25 Nov 2026
 - Le Nocturne, Chicago · Wed, 25 Nov 2026
 - TBA - 2341 E Olympic Blvd Los Angeles, CA  90021, Los Angeles · Sat, 14 Nov 2026
@@ -23,10 +23,9 @@ DJ Heather is a house and deep house artist based in United States of America, w
 - Wamu Theatre, Seattle · Fri, 30 Oct 2026
 - Blue Leopard Lounge, Chicago · Sat, 24 Oct 2026
 - smartbar, Chicago · Fri, 23 Oct 2026
-- Wiggle Room, Toronto · Sat, 17 Oct 2026
 
 ## Shares bills with
 
 DJ Colette, Derrick Carter, Mark Farina
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djheather/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djheather/)*

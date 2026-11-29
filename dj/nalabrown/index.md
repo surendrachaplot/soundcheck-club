@@ -1,6 +1,6 @@
 # Nala Brown
 
-Nala Brown is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Bimhuis, Amsterdam on Wed, 2 Dec 2026.
+Nala Brown is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Bimhuis, Amsterdam on Wed, 2 Dec 2026.
 
 Nala Brown is a techno and house artist based in Netherlands, with 116 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Bristol and 16 more. Often billed alongside Lola Edo, Cinnaman and Identified Patient. Next up: Bimhuis, Amsterdam on Wed 2 Dec.
 
@@ -25,4 +25,4 @@ Nala Brown is a techno and house artist based in Netherlands, with 116 gigs on s
 
 Lola Edo, Cinnaman, Identified Patient
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nalabrown/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nalabrown/)*

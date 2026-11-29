@@ -1,6 +1,6 @@
 # Kerri Chandler
 
-Kerri Chandler is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
+Kerri Chandler is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
 
 Kerri Chandler is a house and techno artist based in United States of America, with 165 gigs on soundcheck across Amsterdam, Austin, Barcelona and Basel and 39 more. Often billed alongside Seth Troxler, CHRIS STASSY and DJ Deep. Next up: Lardner Park, Melbourne on Fri 27 Nov.
 
@@ -9,7 +9,6 @@ Kerri Chandler is a house and techno artist based in United States of America, w
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 27 Nov 2026 | Lardner Park | Melbourne |
-| Sun, 29 Nov 2026 | Liberty Hall | Sydney |
 | Sat, 12 Dec 2026 | TBA - Secret Location | New York City |
 
 ## Recently played
@@ -27,4 +26,4 @@ Kerri Chandler is a house and techno artist based in United States of America, w
 
 Seth Troxler, CHRIS STASSY, DJ Deep
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kerrichandler/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kerrichandler/)*

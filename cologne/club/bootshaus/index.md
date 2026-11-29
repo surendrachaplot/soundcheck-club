@@ -1,6 +1,6 @@
 # Bootshaus
 
-Bootshaus is a music venue in Cologne with 24 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "SEXY Confessions II" on Sun, 29 Nov 2026.
+Bootshaus is a music venue in Cologne with 24 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "SEXY Confessions II" on Sun, 29 Nov 2026.
 
 Bootshaus is a music venue in Cologne listed on soundcheck. 24 upcoming gigs, with line-ups including Against All Ødds, AJNA, AKARI and AVANT and 2 more. See dates, start times and who's playing. Auenweg 173; 51063 Cologne; Germany.
 
@@ -23,4 +23,4 @@ Bootshaus is a music venue in Cologne listed on soundcheck. 24 upcoming gigs, wi
 
 Auenweg 173; 51063 Cologne; Germany, Cologne
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/bootshaus/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/bootshaus/)*

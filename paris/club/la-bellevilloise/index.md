@@ -1,6 +1,6 @@
 # La Bellevilloise
 
-La Bellevilloise is a music venue in Paris with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Tasha & Tracie + Deize Tigrona - NYOKOBOP FESTIVAL" on Wed, 9 Dec 2026.
+La Bellevilloise is a music venue in Paris with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Tasha & Tracie + Deize Tigrona - NYOKOBOP FESTIVAL" on Wed, 9 Dec 2026.
 
 La Bellevilloise is a music venue in Paris listed on soundcheck. 4 upcoming gigs, with line-ups including Dimitri From Paris, DJ André, Dj Kakashi and DJ Steaw and 2 more. See dates, start times and who's playing. 19-21 rue Boyer; 75020; Paris; France.
 
@@ -17,4 +17,4 @@ La Bellevilloise is a music venue in Paris listed on soundcheck. 4 upcoming gigs
 
 19-21 rue Boyer; 75020; Paris; France, Paris
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/paris/club/la-bellevilloise/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/paris/club/la-bellevilloise/)*

@@ -1,14 +1,13 @@
 # Patterns
 
-Patterns is a music venue in Brighton with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Lens: Moving Mad UK Tour - Brighton" on Sat, 28 Nov 2026.
+Patterns is a music venue in Brighton with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "GRASSROOTS  - NUKG, Electronic" on Fri, 4 Dec 2026.
 
-Patterns is a music venue in Brighton listed on soundcheck. 10 upcoming gigs, with line-ups including Asa Ray, Atoxyl, Badger (UK) and George FitzGerald and 2 more. See dates, start times and who's playing. 10 Marine Parade, BN2 1TL, Brighton, United Kingdom.
+Patterns is a music venue in Brighton listed on soundcheck. 9 upcoming gigs, with line-ups including Asa Ray, Atoxyl, Badger (UK) and George FitzGerald and 2 more. See dates, start times and who's playing. 10 Marine Parade, BN2 1TL, Brighton, United Kingdom.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Lens: Moving Mad UK Tour - Brighton | Lens (2) |
 | Fri, 4 Dec 2026 | GRASSROOTS  - NUKG, Electronic |  |
 | Sat, 5 Dec 2026 | George FitzGerald (All Day Long) | George FitzGerald |
 | Fri, 11 Dec 2026 | Satisfaction Vol. 1 with Jive Talk | Asa Ray, Jive Talk, Josie Tabb, Ned Spencer (2), Ortarix |
@@ -23,4 +22,4 @@ Patterns is a music venue in Brighton listed on soundcheck. 10 upcoming gigs, wi
 
 10 Marine Parade, BN2 1TL, Brighton, United Kingdom, Brighton
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/brighton/club/patterns/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/brighton/club/patterns/)*

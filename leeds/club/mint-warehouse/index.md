@@ -1,14 +1,13 @@
 # Mint Warehouse
 
-Mint Warehouse is a music venue in Leeds with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "BACK TO BASICS: 35th ANNIVERSARY" on Sat, 28 Nov 2026.
+Mint Warehouse is a music venue in Leeds with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Mint presents Fish56Octagon, Kara Okay" on Fri, 4 Dec 2026.
 
-Mint Warehouse is a music venue in Leeds listed on soundcheck. 3 upcoming gigs, with line-ups including 3PM RECORDS, Dave Beer, Fish56Octagon and Frenchy and 2 more. See dates, start times and who's playing. Aquatite House; Water Lane; Leeds; LS11 9UD; United Kingdom.
+Mint Warehouse is a music venue in Leeds listed on soundcheck. 2 upcoming gigs, with line-ups including 3PM RECORDS, Fish56Octagon, Jamie Fielding and Kara Okay and 2 more. See dates, start times and who's playing. Aquatite House; Water Lane; Leeds; LS11 9UD; United Kingdom.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | BACK TO BASICS: 35th ANNIVERSARY | Dave Beer, Frenchy, Inland Knights, James Holroyd, Lil' Louis, Luke Una, Ralph Lawson, Tristan da Cunha |
 | Fri, 4 Dec 2026 | Mint presents Fish56Octagon, Kara Okay | Fish56Octagon, Kara Okay |
 | Fri, 4 Dec 2026 | 3PM Third Birthday with Jamie Fielding, Lewis Carroll, Wodda | 3PM RECORDS, Jamie Fielding, Lewis Carroll, Wodda |
 
@@ -16,4 +15,4 @@ Mint Warehouse is a music venue in Leeds listed on soundcheck. 3 upcoming gigs, 
 
 Aquatite House; Water Lane; Leeds; LS11 9UD; United Kingdom, Leeds
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/leeds/club/mint-warehouse/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/leeds/club/mint-warehouse/)*

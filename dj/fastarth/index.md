@@ -1,6 +1,6 @@
 # FastArth
 
-FastArth is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Sexto Station, Lisbon on Fri, 4 Dec 2026.
+FastArth is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sexto Station, Lisbon on Fri, 4 Dec 2026.
 
 FastArth is a house and disco artist based in France, with 4 gigs on soundcheck across Lisbon. Often billed alongside SEN10ZA, Ronan gravier and Jamaimoi. Next up: Sexto Station, Lisbon on Fri 4 Dec.
 
@@ -20,4 +20,4 @@ FastArth is a house and disco artist based in France, with 4 gigs on soundcheck 
 
 SEN10ZA, Ronan gravier, Jamaimoi
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fastarth/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fastarth/)*

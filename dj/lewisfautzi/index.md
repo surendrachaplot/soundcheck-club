@@ -1,6 +1,6 @@
 # Lewis Fautzi
 
-Lewis Fautzi is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Moog Club, Barcelona on Wed, 2 Dec 2026.
+Lewis Fautzi is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Moog Club, Barcelona on Wed, 2 Dec 2026.
 
 Lewis Fautzi is a techno and acid artist based in Portugal, with 100 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belgrade and 34 more. Often billed alongside CONCEPTUAL, Archives Uniques and Adriana Lopez. Next up: Moog Club, Barcelona on Wed 2 Dec.
 
@@ -26,4 +26,4 @@ Lewis Fautzi is a techno and acid artist based in Portugal, with 100 gigs on sou
 
 CONCEPTUAL, Archives Uniques, Adriana Lopez
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lewisfautzi/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lewisfautzi/)*

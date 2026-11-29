@@ -1,6 +1,6 @@
 # Amnesia
 
-Amnesia is a music venue in Bangkok with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Hard Techno Rave feat. Sam Laxton INAKOMA" on Fri, 4 Dec 2026.
+Amnesia is a music venue in Bangkok with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Hard Techno Rave feat. Sam Laxton INAKOMA" on Fri, 4 Dec 2026.
 
 Amnesia is a music venue in Bangkok listed on soundcheck. 8 upcoming gigs, with line-ups including KATER AERA, LeStrange, LonSkii and Sam Laxton and 1 more. See dates, start times and who's playing. 21/77 Soi Phetchaburi 47, Intersection 10, Bang Kapi Subdistrict, Huai Khwang District, Bangkok 10310.
 
@@ -21,4 +21,4 @@ Amnesia is a music venue in Bangkok listed on soundcheck. 8 upcoming gigs, with 
 
 21/77 Soi Phetchaburi 47, Intersection 10, Bang Kapi Subdistrict, Huai Khwang District, Bangkok 10310, Bangkok
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/bangkok/club/amnesia/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/bangkok/club/amnesia/)*

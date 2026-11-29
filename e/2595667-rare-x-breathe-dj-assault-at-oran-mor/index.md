@@ -1,6 +1,6 @@
 # RARE x Breathe // DJ Assault at Oran Mor
 
-RARE x Breathe // DJ Assault at Oran Mor on Sat 26 Dec, Glasgow. 2 artists: Breathe and DJ Assault. Ghetto Tech. See the line-up on soundcheck.
+RARE x Breathe // DJ Assault at Oran Mor on Sat 26 Dec, Glasgow. 4 artists: Breathe, DJ Assault, Jamie Gunn and Robbie. Ghetto Tech. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,5 +12,7 @@ RARE x Breathe // DJ Assault at Oran Mor on Sat 26 Dec, Glasgow. 2 artists: Brea
 
 - Breathe
 - DJ Assault
+- Jamie Gunn
+- Robbie
 
 *Source: [soundcheck](https://soundcheck.club/e/2595667-rare-x-breathe-dj-assault-at-oran-mor/)*

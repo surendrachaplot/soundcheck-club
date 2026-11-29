@@ -1,15 +1,13 @@
 # Dr. Dou Social Club
 
-Dr. Dou Social Club is a music venue in Barcelona with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Thursday's Prescription - NOBODYISALICE" on Thu, 26 Nov 2026.
+Dr. Dou Social Club is a music venue in Barcelona with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Sunday's Prescription - Kelly Laice" on Sun, 29 Nov 2026.
 
-Dr. Dou Social Club is a music venue in Barcelona listed on soundcheck. 9 upcoming gigs, with line-ups including D.Bird, Garnica, Jazz K and Kelly Laice and 2 more. See dates, start times and who's playing. Carrer del Dr. Dou, 7, local 2, 08001 Barcelona, Spain.
+Dr. Dou Social Club is a music venue in Barcelona listed on soundcheck. 7 upcoming gigs, with line-ups including Garnica, Jazz K, Kelly Laice and Petertrax. See dates, start times and who's playing. Carrer del Dr. Dou, 7, local 2, 08001 Barcelona, Spain.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Thu, 26 Nov 2026 | Thursday's Prescription - NOBODYISALICE | NOBODYISALICE |
-| Sat, 28 Nov 2026 | Saturday's Prescription - D.Bird | D.Bird |
 | Sun, 29 Nov 2026 | Sunday's Prescription - Kelly Laice | Kelly Laice |
 | Tue, 1 Dec 2026 | Tuesday's Prescription - Jazz K | Jazz K |
 | Wed, 2 Dec 2026 | Wednesday's Prescription - Jùlio Marks |  |
@@ -22,4 +20,4 @@ Dr. Dou Social Club is a music venue in Barcelona listed on soundcheck. 9 upcomi
 
 Carrer del Dr. Dou, 7, local 2, 08001 Barcelona, Spain, Barcelona
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/dr-dou-social-club/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/dr-dou-social-club/)*

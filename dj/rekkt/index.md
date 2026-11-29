@@ -1,13 +1,14 @@
 # Rekkt
 
-Rekkt is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at CCO La Rayonne, Lyon on Thu, 31 Dec 2026.
+Rekkt is a Techno and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Harbour Event Centre, Vancouver on Sat, 19 Dec 2026.
 
-Rekkt is a techno and drum & bass artist based in Belgium, with 6 gigs on soundcheck across Berlin, Lausanne, Lyon and Paris and 2 more. Often billed alongside DNNS, FLKN and Flymeon. Next up: CCO La Rayonne, Lyon on Thu 31 Dec.
+Rekkt is a techno and drum & bass artist based in Belgium, with 7 gigs on soundcheck across Berlin, Lausanne, Lyon and Paris and 3 more. Often billed alongside ALOKIN, DNNS and FAV1A. Next up: Harbour Event Centre, Vancouver on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Harbour Event Centre | Vancouver |
 | Thu, 31 Dec 2026 | CCO La Rayonne | Lyon |
 
 ## Recently played
@@ -20,6 +21,6 @@ Rekkt is a techno and drum & bass artist based in Belgium, with 6 gigs on soundc
 
 ## Shares bills with
 
-DNNS, FLKN, Flymeon
+ALOKIN, DNNS, FAV1A
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rekkt/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rekkt/)*

@@ -1,14 +1,13 @@
 # PEPIITA
 
-PEPIITA is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Cabaret Sauvage, Paris on Fri, 27 Nov 2026.
+PEPIITA is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Bien Public, Bordeaux on Fri, 4 Dec 2026.
 
-PEPIITA is a house and techno artist based in France, with 69 gigs on soundcheck across Amsterdam, Berlin, Bordeaux and Istanbul and 4 more. Often billed alongside Nicol, RAG and Lea Occhi. Next up: Cabaret Sauvage, Paris on Fri 27 Nov.
+PEPIITA is a house and techno artist based in France, with 69 gigs on soundcheck across Amsterdam, Berlin, Bordeaux and Istanbul and 4 more. Often billed alongside Nicol, RAG and Lea Occhi. Next up: Bien Public, Bordeaux on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Cabaret Sauvage | Paris |
 | Fri, 4 Dec 2026 | Bien Public | Bordeaux |
 | Sun, 20 Dec 2026 | La Station - Gare des Mines | Paris |
 
@@ -27,4 +26,4 @@ PEPIITA is a house and techno artist based in France, with 69 gigs on soundcheck
 
 Nicol, RAG, Lea Occhi
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pepiita/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pepiita/)*

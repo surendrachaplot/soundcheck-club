@@ -1,14 +1,13 @@
 # Reenie
 
-Reenie is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Liberty Hall, Sydney on Sun, 29 Nov 2026.
+Reenie is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Fraser Park, Sydney on Sat, 19 Dec 2026.
 
-Reenie is a house and techno artist based in Australia, with 121 gigs on soundcheck across Brisbane, Edinburgh, London and Melbourne and 1 more. Often billed alongside Kato, Mazzacles and AHJU. Next up: Liberty Hall, Sydney on Sun 29 Nov.
+Reenie is a house and techno artist based in Australia, with 121 gigs on soundcheck across Brisbane, Edinburgh, London and Melbourne and 1 more. Often billed alongside Kato, Mazzacles and AHJU. Next up: Fraser Park, Sydney on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Liberty Hall | Sydney |
 | Sat, 19 Dec 2026 | Fraser Park | Sydney |
 | Thu, 24 Dec 2026 | Club 77 | Sydney |
 | Thu, 31 Dec 2026 | Club 77 | Sydney |
@@ -29,4 +28,4 @@ Reenie is a house and techno artist based in Australia, with 121 gigs on soundch
 
 Kato, Mazzacles, AHJU
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/reenie/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/reenie/)*

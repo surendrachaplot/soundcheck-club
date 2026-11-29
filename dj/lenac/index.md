@@ -1,6 +1,6 @@
 # Léna C
 
-Léna C is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Black Pit Farm Estate, South-east on Fri, 30 Jul 2027.
+Léna C is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Black Pit Farm Estate, South-east on Fri, 30 Jul 2027.
 
 Léna C is a disco and house artist based in United Kingdom, with 25 gigs on soundcheck across Liverpool, London, Manchester and Sheffield and 1 more. Often billed alongside JOSH FB, Joi La Frique and Nonna Fab. Next up: Black Pit Farm Estate, South East on Fri 30 Jul.
 
@@ -25,4 +25,4 @@ Léna C is a disco and house artist based in United Kingdom, with 25 gigs on sou
 
 JOSH FB, Joi La Frique, Nonna Fab
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lenac/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lenac/)*

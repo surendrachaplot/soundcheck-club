@@ -1,6 +1,6 @@
 # After0 at Egg London
 
-After0 at Egg London on Sat 19 Dec, London. 1 artist: Kayley Harriet. Techno and Tech House. See the line-up on soundcheck.
+After0 at Egg London on Sat 19 Dec, London. 3 artists: Daniella Font, Devontae and Kayley Harriet. Techno and Minimal. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,8 @@ After0 at Egg London on Sat 19 Dec, London. 1 artist: Kayley Harriet. Techno and
 
 ## Line-up
 
+- Daniella Font
+- Devontae
 - Kayley Harriet
 
 *Source: [soundcheck](https://soundcheck.club/e/2595139-after0-at-egg-london/)*

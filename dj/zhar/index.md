@@ -1,6 +1,6 @@
 # Zhar
 
-Zhar is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at KALT, Strasbourg on Sat, 19 Dec 2026.
+Zhar is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at KALT, Strasbourg on Sat, 19 Dec 2026.
 
 Zhar is a techno and house artist based in France, with 32 gigs on soundcheck across Basel, Berlin, Brussels and Paris and 1 more. Often billed alongside Chill (FR), Lude and MALAISE VAGAL. Next up: KALT, Strasbourg on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Zhar is a techno and house artist based in France, with 32 gigs on soundcheck ac
 
 Chill (FR), Lude (2), MALAISE VAGAL
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zhar/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zhar/)*

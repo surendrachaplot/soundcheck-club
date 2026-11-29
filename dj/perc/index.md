@@ -1,6 +1,6 @@
 # Perc
 
-Perc is a Techno and Industrial artist with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Club Freedom, Av. Recoleta 345, Santiago on Fri, 4 Dec 2026.
+Perc is a Techno and Industrial artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Club Freedom, Av. Recoleta 345, Santiago on Fri, 4 Dec 2026.
 
 Perc is a techno and industrial artist based in United Kingdom, with 193 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 73 more. Often billed alongside DAX J, Ansome and Somniac One. Next up: TBA - Club Freedom, Av. Recoleta 345, Santiago on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Perc is a techno and industrial artist based in United Kingdom, with 193 gigs on
 
 DAX J, Ansome, Somniac One
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/perc/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/perc/)*

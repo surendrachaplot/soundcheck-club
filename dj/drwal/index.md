@@ -1,8 +1,8 @@
 # dRWAL
 
-dRWAL is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 23 Nov 2026. Next at Gwardia Kaszubska, Gdansk on Fri, 2 Jul 2027.
+dRWAL is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Gwardia Kaszubska, Gdansk on Fri, 2 Jul 2027.
 
-dRWAL is an electronic artist, with 2 gigs on soundcheck across Gdansk and Warsaw. Often billed alongside Edwin Medyński, Kali and Mazi (PL). Next up: Gwardia Kaszubska, Gdansk on Fri 2 Jul.
+dRWAL is an electronic artist based in Poland, with 2 gigs on soundcheck across Gdansk and Warsaw. Often billed alongside Edwin Medyński, Kali and Mazi (PL). Next up: Gwardia Kaszubska, Gdansk on Fri 2 Jul.
 
 ## Upcoming shows
 
@@ -18,4 +18,4 @@ dRWAL is an electronic artist, with 2 gigs on soundcheck across Gdansk and Warsa
 
 Edwin Medyński, Kali, Mazi (PL)
 
-*Updated Mon, 23 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/drwal/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/drwal/)*

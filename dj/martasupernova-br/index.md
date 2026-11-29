@@ -1,6 +1,6 @@
 # Marta Supernova
 
-Marta Supernova is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Rua da Alfândega, 50, Rio de Janeiro on Fri, 11 Dec 2026.
+Marta Supernova is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Rua da Alfândega, 50, Rio de Janeiro on Fri, 11 Dec 2026.
 
 Marta Supernova is a house and techno artist based in Brazil, with 53 gigs on soundcheck across Mannheim, Rio de Janeiro and Sao Paulo. Often billed alongside Leo Janeiro, Eli Iwasa and The Checkup. Next up: Rua da Alfândega, 50, Rio de Janeiro on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Marta Supernova is a house and techno artist based in Brazil, with 53 gigs on so
 
 Leo Janeiro, Eli Iwasa, The Checkup
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/martasupernova-br/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/martasupernova-br/)*

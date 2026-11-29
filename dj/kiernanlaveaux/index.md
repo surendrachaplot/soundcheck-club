@@ -1,6 +1,6 @@
 # Kiernan Laveaux
 
-Kiernan Laveaux is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Doop, Shanghai on Sat, 5 Dec 2026.
+Kiernan Laveaux is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Doop, Shanghai on Sat, 5 Dec 2026.
 
 Kiernan Laveaux is a techno and house artist based in United States of America, with 177 gigs on soundcheck across Amsterdam, Atlanta, Baltimore and Barcelona and 32 more. Often billed alongside ADAB, Malzof and CCL. Next up: Doop, Shanghai on Sat 5 Dec.
 
@@ -12,6 +12,7 @@ Kiernan Laveaux is a techno and house artist based in United States of America, 
 
 ## Recently played
 
+- Collingwood Children's Farm, Melbourne · Sat, 28 Nov 2026
 - The Wildlands, Melbourne · Fri, 20 Nov 2026
 - Pizzeria Officina, Canberra · Fri, 20 Nov 2026
 - Miscellania, Melbourne · Sat, 14 Nov 2026
@@ -19,10 +20,9 @@ Kiernan Laveaux is a techno and house artist based in United States of America, 
 - Bossa Nova Civic Club, New York City · Sun, 1 Nov 2026
 - The Compound, Baltimore · Fri, 30 Oct 2026
 - public records, New York City · Sun, 25 Oct 2026
-- TBA - Brooklyn, New York City · Sat, 24 Oct 2026
 
 ## Shares bills with
 
 ADAB, Malzof, CCL
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kiernanlaveaux/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kiernanlaveaux/)*

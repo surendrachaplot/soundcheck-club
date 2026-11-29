@@ -1,14 +1,13 @@
 # Das Werk
 
-Das Werk is a music venue in Vienna with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "DEAD END Showcase with Paralich pres. by GDN" on Sat, 28 Nov 2026.
+Das Werk is a music venue in Vienna with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Ninecircles" on Fri, 4 Dec 2026.
 
-Das Werk is a music venue in Vienna listed on soundcheck. 6 upcoming gigs, with line-ups including Albin Brezlan, Amøn, Ben Parker 030 and Bluest and 2 more. See dates, start times and who's playing. Spittelauer Lände 12, Stadtbahnbogen 331, 1090 Vienna, Austria.
+Das Werk is a music venue in Vienna listed on soundcheck. 5 upcoming gigs, with line-ups including Albin Brezlan, Amøn, Ben Parker 030 and Bluest and 2 more. See dates, start times and who's playing. Spittelauer Lände 12, Stadtbahnbogen 331, 1090 Vienna, Austria.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | DEAD END Showcase with Paralich pres. by GDN | Dj Wifi (3), KRISTUS, LUZZT, Paralich, THIRD 2HIFT, Valenthin |
 | Fri, 4 Dec 2026 | Ninecircles | Bluest, KRISTUS, Provocateur, Silentsevir, Trugbild, WO.IZZY |
 | Sat, 5 Dec 2026 | TECHNO OBSCENE #36 - NINE O NINE x LSH - Das Werk Wien | Albin Brezlan, Dimitri Cooman, Huebl, Invda, Schwarzmarct |
 | Sat, 12 Dec 2026 | PSYTRANCE UNIVERSE at Werk [2 floors - 12 artists] |  |
@@ -19,4 +18,4 @@ Das Werk is a music venue in Vienna listed on soundcheck. 6 upcoming gigs, with 
 
 Spittelauer Lände 12, Stadtbahnbogen 331, 1090 Vienna, Austria, Vienna
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/das-werk/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/das-werk/)*

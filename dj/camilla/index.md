@@ -1,13 +1,14 @@
 # CAMILLA
 
-CAMILLA is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at feedbk, New York City on Fri, 4 Dec 2026.
+CAMILLA is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at MAD Radio NYC, New York City on Thu, 3 Dec 2026.
 
-CAMILLA is a house and techno artist based in Italy, with 154 gigs on soundcheck across Berlin, Bologna, Boston and Chicago and 7 more. Often billed alongside Joiah, Black Pomade and Shvili. Next up: feedbk, New York City on Fri 4 Dec.
+CAMILLA is a house and techno artist based in Italy, with 155 gigs on soundcheck across Berlin, Bologna, Boston and Chicago and 7 more. Often billed alongside Joiah, Black Pomade and Shvili. Next up: MAD Radio NYC, New York City on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | MAD Radio NYC | New York City |
 | Fri, 4 Dec 2026 | feedbk | New York City |
 | Fri, 11 Dec 2026 | Outer Heaven | New York City |
 | Sat, 19 Dec 2026 | Outer Heaven | New York City |
@@ -27,4 +28,4 @@ CAMILLA is a house and techno artist based in Italy, with 154 gigs on soundcheck
 
 Joiah, Black Pomade, Shvili
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/camilla/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/camilla/)*

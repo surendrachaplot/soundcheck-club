@@ -1,19 +1,19 @@
 # TC
 
-TC is a Drum & Bass and Jungle artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Westhafen, Leipzig on Sat, 28 Nov 2026.
+TC is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Prospect Building, Bristol on Fri, 4 Dec 2026.
 
-TC is a drum & bass and jungle artist based in United Kingdom, with 21 gigs on soundcheck across Amsterdam, Bristol, Budapest and Glasgow and 5 more. Often billed alongside Jakes, Carasel and Danny Byrd. Next up: Westhafen, Leipzig on Sat 28 Nov.
+TC is a drum & bass and jungle artist based in United Kingdom, with 21 gigs on soundcheck across Amsterdam, Bristol, Budapest and Glasgow and 5 more. Often billed alongside Jakes, Carasel and Danny Byrd. Next up: The Prospect Building, Bristol on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Westhafen | Leipzig |
 | Fri, 4 Dec 2026 | The Prospect Building | Bristol |
 | Thu, 31 Dec 2026 | Fire | London |
 
 ## Recently played
 
+- Westhafen, Leipzig · Sat, 28 Nov 2026
 - Basing House, London · Sat, 31 Oct 2026
 - Sawmills, Bristol · Sat, 12 Sept 2026
 - Plot 22, Sheffield · Sat, 25 Jul 2026
@@ -21,10 +21,9 @@ TC is a drum & bass and jungle artist based in United Kingdom, with 21 gigs on s
 - Onyx (E1), London · Fri, 6 Mar 2026
 - Akvárium Klub, Budapest · Sat, 14 Feb 2026
 - The Art School, Glasgow · Sat, 7 Feb 2026
-- The Concert Hall, Toronto · Fri, 31 Oct 2025
 
 ## Shares bills with
 
 Jakes, Carasel, Danny Byrd
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tc/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tc/)*

@@ -1,6 +1,6 @@
 # UNLICHT PRESENTS: D|K|OXY + LRNZFRDN & MORE @ The Bakery at The Bakery
 
-UNLICHT PRESENTS: D|K|OXY + LRNZFRDN & MORE @ The Bakery on Fri 26 Feb, Liverpool. 3 artists: D|K|OXY, Robo and Stevo. See the line-up on soundcheck.
+UNLICHT PRESENTS: D|K|OXY + LRNZFRDN & MORE @ The Bakery on Fri 26 Feb, Liverpool. 3 artists: D|K|OXY, Robo and Stevo. Techno and Hardcore. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

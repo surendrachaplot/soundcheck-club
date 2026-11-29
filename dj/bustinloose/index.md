@@ -1,6 +1,6 @@
 # Bustin' Loose
 
-Bustin' Loose is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Departamento, Mexico City on Wed, 25 Nov 2026.
+Bustin' Loose is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Departamento, Mexico City on Wed, 25 Nov 2026.
 
 Bustin' Loose is a house and disco artist based in United Kingdom, with 168 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Berlin and 19 more. Often billed alongside Tatiana, Roland & Brother Rich and Magnolia_. Next up: Departamento, Mexico City on Wed 25 Nov.
 
@@ -30,4 +30,4 @@ Bustin' Loose is a house and disco artist based in United Kingdom, with 168 gigs
 
 Tatiana, Roland & Brother Rich, Magnolia_
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bustinloose/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bustinloose/)*

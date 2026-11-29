@@ -1,14 +1,14 @@
 # Memu
 
-Memu is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - 24.1629285, 120.6787932, Taipei on Fri, 25 Dec 2026.
+Memu is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - 24.162□□□□, 120.678□□□□. ( 正確位置は当日公開 ), Taipei on Fri, 25 Dec 2026.
 
-Memu is a techno and club artist based in Taiwan, with 15 gigs on soundcheck across Milan, New York City and Taipei. Often billed alongside Hypolong, Melting 99 and Cr鉻. Next up: TBA - 24.1629285, 120.6787932, Taipei on Fri 25 Dec.
+Memu is a techno and club artist based in Taiwan, with 15 gigs on soundcheck across Milan, New York City and Taipei. Often billed alongside Hypolong, Melting 99 and Cr鉻. Next up: TBA - 24.162□□□□, 120.678□□□□. ( 正確位置は当日公開 ), Taipei on Fri 25 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 25 Dec 2026 | TBA - 24.1629285, 120.6787932 | Taipei |
+| Fri, 25 Dec 2026 | TBA - 24.162□□□□, 120.678□□□□. ( 正確位置は当日公開 ) | Taipei |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Memu is a techno and club artist based in Taiwan, with 15 gigs on soundcheck acr
 
 Hypolong, Melting 99, Cr鉻
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/memu/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/memu/)*

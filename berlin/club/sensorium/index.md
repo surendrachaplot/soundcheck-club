@@ -1,6 +1,6 @@
 # Sensorium
 
-Sensorium is a music venue in Berlin with 26 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "TECHNO MITTWOCH" on Wed, 2 Dec 2026.
+Sensorium is a music venue in Berlin with 26 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "TECHNO MITTWOCH" on Wed, 2 Dec 2026.
 
 Sensorium is a music venue in Berlin listed on soundcheck. 26 upcoming gigs, with line-ups including ALICA RØUGH, Alina Viktoria, André Skuda and Angel Cat and 2 more. See dates, start times and who's playing. warschauer platz 18, 10245 Berlin.
 
@@ -23,4 +23,4 @@ Sensorium is a music venue in Berlin listed on soundcheck. 26 upcoming gigs, wit
 
 warschauer platz 18, 10245 Berlin, Berlin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/sensorium/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/sensorium/)*

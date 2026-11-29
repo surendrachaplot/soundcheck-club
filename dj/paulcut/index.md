@@ -1,6 +1,6 @@
 # Paul Cut
 
-Paul Cut is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Rex Club, Paris on Thu, 31 Dec 2026.
+Paul Cut is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Rex Club, Paris on Thu, 31 Dec 2026.
 
 Paul Cut is a house and deep house artist based in France, with 44 gigs on soundcheck across Brussels, Lisbon, Madrid and Marseille and 2 more. Often billed alongside Flabaire, Sara Wual and DVDE. Next up: Rex Club, Paris on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Paul Cut is a house and deep house artist based in France, with 44 gigs on sound
 
 Flabaire, Sara Wual, DVDE
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/paulcut/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/paulcut/)*

@@ -1,6 +1,6 @@
-# BST Christmas at NUMBER 90 LONDON
+# BST CHRISTMAS at NUMBER 90 LONDON
 
-BST Christmas at NUMBER 90 LONDON on Fri 18 Dec, London. 2 artists: Europa and Lauren Duffus. Hip-Hop and Club. See the line-up on soundcheck.
+BST CHRISTMAS at NUMBER 90 LONDON on Fri 18 Dec, London. 2 artists: Europa and Lauren Duffus. Hip-Hop and Club. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Envel
 
-Envel is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 12 Dec 2026.
+Envel is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 12 Dec 2026.
 
 Envel is a house and electronica artist based in Spain, with 4 gigs on soundcheck across Barcelona. Often billed alongside Jou Nielsen, Agatha Pher and Althoff. Next up: Seaseaclub Barcelona, Barcelona on Sat 12 Dec.
 
@@ -20,4 +20,4 @@ Envel is a house and electronica artist based in Spain, with 4 gigs on soundchec
 
 Jou Nielsen, Agatha Pher, Althoff
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/envel/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/envel/)*

@@ -1,6 +1,6 @@
 # Rulefinn
 
-Rulefinn is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Diskoteket, Norway on Sat, 20 Feb 2027.
+Rulefinn is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Diskoteket, Norway on Sat, 20 Feb 2027.
 
 Rulefinn is a house and disco artist based in Norway, with 22 gigs on soundcheck across Bergen, Berlin, Norway and Osaka and 4 more. Often billed alongside Skatebård, Atk.141 and House on Sale. Next up: Diskoteket, Norway on Sat 20 Feb.
 
@@ -25,4 +25,4 @@ Rulefinn is a house and disco artist based in Norway, with 22 gigs on soundcheck
 
 Skatebård, Atk.141, House on Sale
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rulefinn/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rulefinn/)*

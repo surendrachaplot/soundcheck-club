@@ -1,14 +1,13 @@
 # Culture Box
 
-Culture Box is a music venue in Copenhagen with 17 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Denis Horvat / Radeckt / Mousan Corr / ULDΛLL / joa picaro" on Sat, 28 Nov 2026.
+Culture Box is a music venue in Copenhagen with 16 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "MARC WERNER / El Mundo / Aja Gulris / Amiraku / inesse" on Fri, 4 Dec 2026.
 
-Culture Box is a music venue in Copenhagen listed on soundcheck. 17 upcoming gigs, with line-ups including Aerocell, Aja Gulris, Ama Lien and Amiraku and 2 more. See dates, start times and who's playing. Kronprinsessegade 54; Copenhagen K. 1306; Denmark.
+Culture Box is a music venue in Copenhagen listed on soundcheck. 16 upcoming gigs, with line-ups including Aerocell, Aja Gulris, Ama Lien and Amiraku and 2 more. See dates, start times and who's playing. Kronprinsessegade 54; Copenhagen K. 1306; Denmark.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Denis Horvat / Radeckt / Mousan Corr / ULDΛLL / joa picaro | Denis Horvat, Mousan Corr, Radeckt, ULDΛLL, joa picaro |
 | Fri, 4 Dec 2026 | MARC WERNER / El Mundo / Aja Gulris / Amiraku / inesse | Aja Gulris, Amiraku, El Mundo, MARC WERNER |
 | Sat, 5 Dec 2026 | Fabian Krooss / Pab Disco / MISS ALBA / Ama Lien / SONYDIAM | Ama Lien, Fabian Krooss, SONYDIAM |
 | Fri, 11 Dec 2026 | Iboga: Ticon / Emok / Zora / Umloud / Sofa Beats: Tim Andresen / Alexander Descroix | Emok, Tim Andresen |
@@ -18,9 +17,10 @@ Culture Box is a music venue in Copenhagen listed on soundcheck. 17 upcoming gig
 | Sat, 19 Dec 2026 | What Happens Christmas Extravaganza: Tim Andresen / Lean Robotti / Rexie Lex / Larsh / Eusherr | Rexie Lex, Tim Andresen |
 | Sat, 19 Dec 2026 | What Happens Christmas Extravaganza – DINNER [SOLD OUT] |  |
 | Sat, 26 Dec 2026 | Open Call For Artists: a la Monte / Clara Andreis / Diego (CL) / ITB / Guille Gatti |  |
+| Thu, 31 Dec 2026 | Culture Box NEW YEAR'S EVE | Aja Gulris, Ana Karla, Arto, GÆO, Madura, Max Finney, NILU, Rexie Lex, Ryan Dank (2), Tim Andresen |
 
 ## Address
 
 Kronprinsessegade 54; Copenhagen K. 1306; Denmark, Copenhagen
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/culture-box/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/culture-box/)*

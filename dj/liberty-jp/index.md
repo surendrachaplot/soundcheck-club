@@ -1,15 +1,16 @@
 # liberty (JP)
 
-liberty (JP) is a House and Balearic artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at or, Tokyo on Sun, 29 Nov 2026.
+liberty (JP) is a House and Balearic artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Azumaya, Tokyo on Thu, 3 Dec 2026.
 
-liberty (JP) is a house and balearic artist based in Japan, with 43 gigs on soundcheck across Tokyo. Often billed alongside Yamariki, Anri and Ayantula. Next up: or, Tokyo on Sun 29 Nov.
+liberty (JP) is a house and balearic artist based in Japan, with 45 gigs on soundcheck across Tokyo. Often billed alongside Yamariki, Anri and Ayantula. Next up: Azumaya, Tokyo on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | or | Tokyo |
 | Thu, 3 Dec 2026 | Azumaya | Tokyo |
+| Tue, 22 Dec 2026 | BRAND SHIBUYA | Tokyo |
+| Mon, 25 Jan 2027 | Cafein | Tokyo |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ liberty (JP) is a house and balearic artist based in Japan, with 43 gigs on soun
 
 Yamariki, Anri (2), Ayantula
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/liberty-jp/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/liberty-jp/)*

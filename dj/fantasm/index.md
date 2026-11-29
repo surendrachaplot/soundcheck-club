@@ -1,14 +1,13 @@
 # Fantasm
 
-Fantasm is a Techno and Hardcore artist with 11 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Messegelände Hannover, Hannover on Sat, 28 Nov 2026.
+Fantasm is a Techno and Hardcore artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hansemesse, Rostock, Mecklenburg-vorpommern on Fri, 4 Dec 2026.
 
-Fantasm is a techno and hardcore artist based in United States of America, with 105 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 54 more. Often billed alongside KLOFAMA, NOVAH and Holy Priest. Next up: Messegelände Hannover, Hannover on Sat 28 Nov.
+Fantasm is a techno and hardcore artist based in United States of America, with 105 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 54 more. Often billed alongside KLOFAMA, NOVAH and Holy Priest. Next up: Hansemesse, Rostock, Mecklenburg Vorpommern on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Messegelände Hannover | Hannover |
 | Fri, 4 Dec 2026 | Hansemesse, Rostock | Mecklenburg-vorpommern |
 | Sat, 5 Dec 2026 | Magma, Tenerife | Canary-islands |
 | Mon, 7 Dec 2026 | Son Fusteret | Mallorca |
@@ -22,6 +21,7 @@ Fantasm is a techno and hardcore artist based in United States of America, with 
 
 ## Recently played
 
+- Messegelände Hannover, Hannover · Sat, 28 Nov 2026
 - Media Center, Ljubljana · Fri, 27 Nov 2026
 - Sphere Hall, Bangkok · Fri, 20 Nov 2026
 - TBA - DM ARENA KARLSRUHE, Karlsruhe · Sat, 14 Nov 2026
@@ -29,10 +29,9 @@ Fantasm is a techno and hardcore artist based in United States of America, with 
 - Autodromo Enzo e Dino Ferrari, Bologna · Sat, 31 Oct 2026
 - Leopardstown Racecourse, Dublin · Fri, 30 Oct 2026
 - Spook Club, Valencia · Sat, 17 Oct 2026
-- Inter Expo Centre, Sofia · Fri, 16 Oct 2026
 
 ## Shares bills with
 
 KLOFAMA, NOVAH, Holy Priest
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fantasm/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fantasm/)*

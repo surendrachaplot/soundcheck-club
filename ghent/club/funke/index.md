@@ -1,6 +1,6 @@
 # Funke
 
-Funke is a music venue in Ghent with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "FUNKE_Collectief Geheugen" on Thu, 3 Dec 2026.
+Funke is a music venue in Ghent with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "FUNKE_Collectief Geheugen" on Thu, 3 Dec 2026.
 
 Funke is a music venue in Ghent listed on soundcheck. 6 upcoming gigs, with line-ups including Aemone, Angel D'lite, Carré and Casper and 2 more. See dates, start times and who's playing. Bij Sint-Jacobs 13, 9000 Gent.
 
@@ -19,4 +19,4 @@ Funke is a music venue in Ghent listed on soundcheck. 6 upcoming gigs, with line
 
 Bij Sint-Jacobs 13, 9000 Gent, Ghent
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/ghent/club/funke/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/ghent/club/funke/)*

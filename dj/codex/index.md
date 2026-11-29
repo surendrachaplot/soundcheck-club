@@ -1,18 +1,18 @@
 # Codex
 
-Codex is a House and Bass artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Rama Soundgarden, Medellin on Sat, 28 Nov 2026.
+Codex is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Modula, Belgrade on Sat, 5 Dec 2026.
 
-Codex is a house and bass artist, with 5 gigs on soundcheck across Belgrade, Hamburg, Medellin and Paris. Often billed alongside Abyss, Anna Reusch and Anomalie. Next up: Rama Soundgarden, Medellin on Sat 28 Nov.
+Codex is a house and bass artist, with 5 gigs on soundcheck across Belgrade, Hamburg, Medellin and Paris. Often billed alongside Abyss, Anna Reusch and Anomalie. Next up: Modula, Belgrade on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Rama Soundgarden | Medellin |
 | Sat, 5 Dec 2026 | Modula | Belgrade |
 
 ## Recently played
 
+- Rama Soundgarden, Medellin · Sat, 28 Nov 2026
 - Glazart, Paris · Fri, 4 Apr 2025
 - Glazart, Paris · Fri, 5 Jul 2024
 - Edelfettwerk, Hamburg · Sat, 21 Oct 2023
@@ -21,4 +21,4 @@ Codex is a house and bass artist, with 5 gigs on soundcheck across Belgrade, Ham
 
 Abyss, Anna Reusch, Anomalie
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/codex/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/codex/)*

@@ -1,14 +1,13 @@
 # berlinClub
 
-berlinClub is a music venue in Madrid with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Blend · Johnny Reckless + Nacho Larache + Marcos Boricua" on Sat, 28 Nov 2026.
+berlinClub is a music venue in Madrid with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "La Ropa · Miguel Agnes & Sasa Yagüe" on Fri, 4 Dec 2026.
 
-berlinClub is a music venue in Madrid listed on soundcheck. 5 upcoming gigs, with line-ups including Alex Sosa, Alvaro Medina, Daya Dadlani and Demattei and 2 more. See dates, start times and who's playing. Costanilla de los Ángeles, 20, 28013 Madrid.
+berlinClub is a music venue in Madrid listed on soundcheck. 4 upcoming gigs, with line-ups including Alex Sosa, Alvaro Medina, Daya Dadlani and Demattei and 2 more. See dates, start times and who's playing. Costanilla de los Ángeles, 20, 28013 Madrid.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Blend · Johnny Reckless + Nacho Larache + Marcos Boricua | Marcos Boricua |
 | Fri, 4 Dec 2026 | La Ropa · Miguel Agnes & Sasa Yagüe |  |
 | Sat, 5 Dec 2026 | Jazzy Club · Dorian Paic + Álvaro Medina BDAY + DHERMIDA + Manu Rochina | Alvaro Medina, DHERMIDA, Dorian Paic |
 | Sun, 6 Dec 2026 | Lescat Night · Demattei + GINO GENTILI + Nahuel Farina B2B Nico Spina | Demattei, GINO GENTILI, Nahuel Farina, Nico Spina |
@@ -18,4 +17,4 @@ berlinClub is a music venue in Madrid listed on soundcheck. 5 upcoming gigs, wit
 
 Costanilla de los Ángeles, 20, 28013 Madrid, Madrid
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/berlinclub/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/berlinclub/)*

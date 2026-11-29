@@ -1,6 +1,6 @@
 # FOSSATAN
 
-FOSSATAN is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 23 Nov 2026. Next at TBA, Copenhagen on Sat, 12 Dec 2026.
+FOSSATAN is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Copenhagen on Sat, 12 Dec 2026.
 
 FOSSATAN is a trance and techno artist based in Denmark, with 1 gig on soundcheck across Copenhagen. Often billed alongside Lucky Lube, Melati and Neri J. Next up: TBA, Copenhagen on Sat 12 Dec.
 
@@ -14,4 +14,4 @@ FOSSATAN is a trance and techno artist based in Denmark, with 1 gig on soundchec
 
 Lucky Lube, Melati, Neri J
 
-*Updated Mon, 23 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fossatan/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fossatan/)*

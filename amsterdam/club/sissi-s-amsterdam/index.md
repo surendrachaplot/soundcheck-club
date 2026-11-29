@@ -1,14 +1,13 @@
 # SISSI'S Amsterdam
 
-SISSI'S Amsterdam is a music venue in Amsterdam with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Sissi's 5YA" on Sat, 28 Nov 2026.
+SISSI'S Amsterdam is a music venue in Amsterdam with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Toy Tonics" on Fri, 4 Dec 2026.
 
-SISSI'S Amsterdam is a music venue in Amsterdam listed on soundcheck. 8 upcoming gigs, with line-ups including Bass Toast, Boris Coelman, CaMi and Garnett and 2 more. See dates, start times and who's playing. Anthony Fokkerweg 3, 1059 CM Amsterdam.
+SISSI'S Amsterdam is a music venue in Amsterdam listed on soundcheck. 7 upcoming gigs, with line-ups including Bass Toast, Boris Coelman, CaMi and Garnett and 2 more. See dates, start times and who's playing. Anthony Fokkerweg 3, 1059 CM Amsterdam.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Sissi's 5YA |  |
 | Fri, 4 Dec 2026 | Toy Tonics | Stump Valley |
 | Sat, 5 Dec 2026 | Connection art invites Ghetto funk & Steppin into tomorrow | Lucas Benjamin, Mo Wrights, Polli Panda, Rob Manga |
 | Fri, 11 Dec 2026 | Sissi's Friday by Naked Records |  |
@@ -21,4 +20,4 @@ SISSI'S Amsterdam is a music venue in Amsterdam listed on soundcheck. 8 upcoming
 
 Anthony Fokkerweg 3, 1059 CM Amsterdam, Amsterdam
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/sissi-s-amsterdam/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/sissi-s-amsterdam/)*

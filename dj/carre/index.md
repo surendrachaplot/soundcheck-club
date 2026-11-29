@@ -1,14 +1,13 @@
 # Carré
 
-Carré is a Bass and Techno artist with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at La Cheetah Club, Glasgow on Sat, 28 Nov 2026.
+Carré is a Bass and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Funke, Ghent on Sat, 5 Dec 2026.
 
-Carré is a bass and techno artist based in United States of America, with 87 gigs on soundcheck across Amsterdam, Berlin, Bratislava and Brighton and 26 more. Often billed alongside Samwise (US), Darwin and Seyer (UK). Next up: La Cheetah Club, Glasgow on Sat 28 Nov.
+Carré is a bass and techno artist based in United States of America, with 87 gigs on soundcheck across Amsterdam, Berlin, Bratislava and Brighton and 26 more. Often billed alongside Samwise (US), Darwin and Seyer (UK). Next up: Funke, Ghent on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | La Cheetah Club | Glasgow |
 | Sat, 5 Dec 2026 | Funke | Ghent |
 | Thu, 31 Dec 2026 | radial | London |
 | Thu, 17 Jun 2027 | Medane Beach | Croatia |
@@ -16,6 +15,7 @@ Carré is a bass and techno artist based in United States of America, with 87 gi
 
 ## Recently played
 
+- La Cheetah Club, Glasgow · Sat, 28 Nov 2026
 - P0rtal, Rhode-island · Sat, 14 Nov 2026
 - Nowadays, New York City · Fri, 13 Nov 2026
 - TBA - Address revealed to ticket holders day of show, Denver · Sat, 7 Nov 2026
@@ -23,10 +23,9 @@ Carré is a bass and techno artist based in United States of America, with 87 gi
 - Stage and Radio, Manchester · Sat, 24 Oct 2026
 - DRUMSHEDS, London · Sat, 17 Oct 2026
 - Podlasie Club, Chicago · Sat, 10 Oct 2026
-- SideQuest on 44th, Pittsburgh · Fri, 9 Oct 2026
 
 ## Shares bills with
 
 Samwise (US), Darwin, Seyer (UK)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carre/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carre/)*

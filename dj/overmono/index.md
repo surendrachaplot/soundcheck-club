@@ -1,15 +1,13 @@
 # Overmono
 
-Overmono is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Stinsen, Stockholm on Fri, 27 Nov 2026.
+Overmono is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
 
-Overmono is a techno and house artist based in United Kingdom, with 112 gigs on soundcheck across Aberdeen, Amsterdam, Athens and Austin and 48 more. Often billed alongside KI/KI, Nia Archives and Ewan McVicar. Next up: Stinsen, Stockholm on Fri 27 Nov.
+Overmono is a techno and house artist based in United Kingdom, with 112 gigs on soundcheck across Aberdeen, Amsterdam, Athens and Austin and 48 more. Often billed alongside KI/KI, Nia Archives and Ewan McVicar. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Stinsen | Stockholm |
-| Sat, 28 Nov 2026 | Stinsen | Stockholm |
 | Mon, 28 Dec 2026 | Glenworth Valley | Sydney |
 | Mon, 28 Dec 2026 | Barunah Plains | Victoria |
 | Thu, 31 Dec 2026 | Brisbane Showgrounds | Brisbane |
@@ -19,6 +17,7 @@ Overmono is a techno and house artist based in United Kingdom, with 112 gigs on 
 
 ## Recently played
 
+- Stinsen, Stockholm · Sat, 28 Nov 2026
 - Stinsen, Stockholm · Fri, 27 Nov 2026
 - Nitsa Club, Barcelona · Fri, 27 Nov 2026
 - Poolen, Copenhagen · Thu, 26 Nov 2026
@@ -26,10 +25,9 @@ Overmono is a techno and house artist based in United Kingdom, with 112 gigs on 
 - Depot Mayfield, Manchester · Fri, 30 Oct 2026
 - History, Toronto · Sat, 10 Oct 2026
 - Terminal 5, New York City · Fri, 9 Oct 2026
-- Radius, Chicago · Thu, 8 Oct 2026
 
 ## Shares bills with
 
 KI/KI, Nia Archives, Ewan McVicar
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/overmono/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/overmono/)*

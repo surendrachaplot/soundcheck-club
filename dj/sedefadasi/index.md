@@ -1,8 +1,8 @@
 # Sedef Adasï
 
-Sedef Adasï is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Sedef Adasï is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
-Sedef Adasï is a techno and house artist based in Turkey, with 322 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Athens and 75 more. Often billed alongside BASHKKA, Gabrielle Kwarteng and Job Jobse. Next up: Factory Town, Miami on Wed 2 Dec.
+Sedef Adasï is a techno and house artist based in Turkey, with 323 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Athens and 75 more. Often billed alongside BASHKKA, Gabrielle Kwarteng and Job Jobse. Next up: Factory Town, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Sedef Adasï is a techno and house artist based in Turkey, with 322 gigs on soun
 | Wed, 2 Dec 2026 | Factory Town | Miami |
 | Sat, 5 Dec 2026 | Nowadays | New York City |
 | Sat, 5 Dec 2026 | Factory Town | Miami |
+| Fri, 11 Dec 2026 | Nitsa Club | Barcelona |
 | Fri, 18 Dec 2026 | Frankhan Selectist | Istanbul |
 | Sat, 26 Dec 2026 | Canoa Quebrada Beach | Brazil |
 | Sun, 31 Jan 2027 | Wigwam | Dublin |
@@ -33,4 +34,4 @@ Sedef Adasï is a techno and house artist based in Turkey, with 322 gigs on soun
 
 BASHKKA, Gabrielle Kwarteng, Job Jobse
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sedefadasi/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sedefadasi/)*

@@ -1,6 +1,6 @@
 # Bokaric
 
-Bokaric is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at ://about blank, Berlin on Sat, 12 Dec 2026.
+Bokaric is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at ://about blank, Berlin on Sat, 12 Dec 2026.
 
 Bokaric is a techno and tech house artist based in Serbia, with 23 gigs on soundcheck across Berlin. Often billed alongside Masarini, DEN!SE and Jasmin Giovanazzi. Next up: ://about blank, Berlin on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Bokaric is a techno and tech house artist based in Serbia, with 23 gigs on sound
 
 Masarini, DEN!SE, Jasmin Giovanazzi
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bokaric/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bokaric/)*

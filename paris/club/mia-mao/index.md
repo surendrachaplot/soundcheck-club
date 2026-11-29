@@ -1,14 +1,13 @@
 # Mia Mao
 
-Mia Mao is a music venue in Paris with 16 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "fabric Paris · Extended 12 Hours" on Sat, 28 Nov 2026.
+Mia Mao is a music venue in Paris with 15 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Grand Theft Auto VI: A Night With Justice" on Thu, 3 Dec 2026.
 
-Mia Mao is a music venue in Paris listed on soundcheck. 16 upcoming gigs, with line-ups including 999999999, ADB (FR), AEREA and Alex Nantaya and 2 more. See dates, start times and who's playing. 12a rue Ella Fitzgerald, 75019, Paris, FRANCE.
+Mia Mao is a music venue in Paris listed on soundcheck. 15 upcoming gigs, with line-ups including 999999999, ADB (FR), AEREA and Alex Nantaya and 2 more. See dates, start times and who's playing. 12a rue Ella Fitzgerald, 75019, Paris, FRANCE.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | fabric Paris · Extended 12 Hours | Automatic Writing, Gabrielle Kwarteng, Gene On Earth, Loryn, Praslea, Praslesh, Raresh, Sonja Moonear, XDB |
 | Thu, 3 Dec 2026 | Grand Theft Auto VI: A Night With Justice | Justice |
 | Fri, 4 Dec 2026 | Atw Showcase: Interplanetary Criminal & More | Camille Doe, Interplanetary Criminal, Lefblom, Main Phase |
 | Sat, 5 Dec 2026 | Get In Step X Critical: Mefjus, Simula, Enei B2b Kasra… | Enei, Kasra, Mefjus, SMG (UK), Simula, Waeys |
@@ -18,9 +17,10 @@ Mia Mao is a music venue in Paris listed on soundcheck. 16 upcoming gigs, with l
 | Thu, 17 Dec 2026 | Orka: Alex Nantaya, VESPERA, UMBREE, | Alex Nantaya |
 | Fri, 18 Dec 2026 | Tresor · Paris | Kerrie, Octave One, Surgeon, The Advent |
 | Sat, 19 Dec 2026 | Off The Grid: Dave Clarke, Nastia, Inigo Kennedy & Kim Peers | Dave Clarke, Inigo Kennedy, Kim Peers, Nastia |
+| Sun, 20 Dec 2026 | BCCO: future.666, ÜBERKIKZ, Fenim0re, AEREA (live) | AEREA, Obscure Shape, future.666, ÜBERKIKZ |
 
 ## Address
 
 12a rue Ella Fitzgerald, 75019, Paris, FRANCE, Paris
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/paris/club/mia-mao/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/paris/club/mia-mao/)*

@@ -1,6 +1,6 @@
 # Diamond Girl
 
-Diamond Girl is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Bob and Barbara’s Lounge, Philadelphia on Mon, 30 Nov 2026.
+Diamond Girl is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Bob and Barbara’s Lounge, Philadelphia on Mon, 30 Nov 2026.
 
 Diamond Girl is a house and deep house artist, with 4 gigs on soundcheck across Philadelphia. Often billed alongside 6LOV3, ADAB and Cubby. Next up: Bob and Barbara’s Lounge, Philadelphia on Mon 30 Nov.
 
@@ -20,4 +20,4 @@ Diamond Girl is a house and deep house artist, with 4 gigs on soundcheck across 
 
 6LOV3, ADAB, Cubby
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/diamondgirl/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/diamondgirl/)*

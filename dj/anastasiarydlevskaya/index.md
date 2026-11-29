@@ -1,19 +1,19 @@
 # Anastasia Rydlevskaya
 
-Anastasia Rydlevskaya is a Pop and Electro artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Panda Kulturplattform, Berlin on Sat, 28 Nov 2026.
+Anastasia Rydlevskaya is a Pop and Electro artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Alchemia, Krakow on Fri, 4 Dec 2026.
 
-Anastasia Rydlevskaya is a pop and electro artist based in Poland, with 8 gigs on soundcheck across Berlin, Krakow, Poznan and Vilnius and 2 more. Often billed alongside KorneJ, Papa Bo Selektah and Pocket Rave. Next up: Panda Kulturplattform, Berlin on Sat 28 Nov.
+Anastasia Rydlevskaya is a pop and electro artist based in Poland, with 8 gigs on soundcheck across Berlin, Krakow, Poznan and Vilnius and 2 more. Often billed alongside KorneJ, Papa Bo Selektah and Pocket Rave. Next up: Alchemia, Krakow on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Panda Kulturplattform | Berlin |
 | Fri, 4 Dec 2026 | Alchemia | Krakow |
 | Sun, 20 Dec 2026 | Klub Mechanik | Warsaw |
 
 ## Recently played
 
+- Panda Kulturplattform, Berlin · Sat, 28 Nov 2026
 - TBA - Krupa Art Foundation, Wroclaw · Thu, 12 Feb 2026
 - MY pod Sceną, Poznan · Fri, 19 Dec 2025
 - Alchemia, Krakow · Thu, 18 Dec 2025
@@ -24,4 +24,4 @@ Anastasia Rydlevskaya is a pop and electro artist based in Poland, with 8 gigs o
 
 KorneJ, Papa Bo Selektah, Pocket Rave
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anastasiarydlevskaya/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anastasiarydlevskaya/)*

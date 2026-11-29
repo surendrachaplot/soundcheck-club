@@ -1,14 +1,13 @@
 # ://about blank
 
-://about blank is a music venue in Berlin with 24 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "://situationship: Expeditions x golden times" on Sat, 28 Nov 2026.
+://about blank is a music venue in Berlin with 23 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "://glühweingarten x msnt festival / rsnzrflxn" on Sun, 29 Nov 2026.
 
-://about blank is a music venue in Berlin listed on soundcheck. 24 upcoming gigs, with line-ups including 9LALEY, Aamir, alemiko and Alex.Do and 2 more. See dates, start times and who's playing. Markgrafendamm 24c, 10245 Berlin, Germany.
+://about blank is a music venue in Berlin listed on soundcheck. 23 upcoming gigs, with line-ups including 9LALEY, alemiko, Alex.Do and Alexa Fluor and 2 more. See dates, start times and who's playing. Markgrafendamm 24c, 10245 Berlin, Germany.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | ://situationship: Expeditions x golden times | Aamir, Annina, Barbara Preisinger, Danté, Juan Evangelista, PyjamaMama, Stiefel One |
 | Sun, 29 Nov 2026 | ://glühweingarten x msnt festival / rsnzrflxn | DINKS, EMAILLE, Katzenohr, Kyçyc, Nivrambo |
 | Fri, 4 Dec 2026 | ★ LOWKEY STARS ☆ | *Tia*, Alexander Pohl, Amin Fallaha, Anna Kasyan, C Razey, CEEE, Charlotte Lion, DJ yum yum, David George, DjRundfunk, Florelle, J4NNICH, Justus Hildebrand, KANIKA, KIKKA (2), Mariposa x Lyra, Noxumi, PURPLX, Shandy (RU), Stolzenberg, TONKS, Tenacious T, V4NNI, ZANDRA, fiber.optyik, mer.ve, preSchuRR |
 | Sat, 5 Dec 2026 | REINKARNATION w./ DICE, Kamäleon, Pavello Promillo & Giorgio Inkasso, Limoncello, Benito | Alexa Fluor, BENITO (DE), Blame the Booker, DICE, Elias Nuit (2), Kamäleon, Limoncello, NÁSSIA, Pavelo Promillo |
@@ -18,9 +17,10 @@
 | Sat, 12 Dec 2026 | Amsterdam Techno Records and DEPOT BERLIN [Amsterdam & Berlin] | Angel Negrin, Bokaric, DEN!SE, Jasmin Giovanazzi, Martxas, SIUL (1), STASIC, Solvados, s:mash |
 | Sat, 12 Dec 2026 | STAUB |  |
 | Sun, 13 Dec 2026 | ://glühweingarten x letzte wiese | Vornelinks |
+| Fri, 18 Dec 2026 | Motus x ABGEDREHT - WINTER RAVE with ETERA, Ben Derris & MORE (FREE ENTRY BEFORE 00:00) | B.R.K.Ø., BECCA, Ben Derris, DJ PLUS PLUS, FRÆNCIS, JENKA, Laura Mönks, Nadia Bel Air, Nina Kuhlmann, Rheindaaa, Roland Leesker, e.leptic |
 
 ## Address
 
 Markgrafendamm 24c, 10245 Berlin, Germany, Berlin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/about-blank/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/about-blank/)*

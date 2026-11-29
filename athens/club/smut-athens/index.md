@@ -1,14 +1,13 @@
 # SMUT Athens
 
-SMUT Athens is a music venue in Athens with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "SMUT LOCALS NIGHT" on Sat, 28 Nov 2026.
+SMUT Athens is a music venue in Athens with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Purple Night x SMUT" on Sat, 5 Dec 2026.
 
-SMUT Athens is a music venue in Athens listed on soundcheck. 10 upcoming gigs, with line-ups including Alarico, Antigone, Ayshel and Chami and 2 more. See dates, start times and who's playing. Vatsaxi 4, Athina 104 38, Greece.
+SMUT Athens is a music venue in Athens listed on soundcheck. 9 upcoming gigs, with line-ups including Alarico, Antigone, Chami and Connor Wall and 2 more. See dates, start times and who's playing. Vatsaxi 4, Athina 104 38, Greece.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | SMUT LOCALS NIGHT | Ayshel, EREVOS (2), FlökosH, IVRA |
 | Sat, 5 Dec 2026 | Purple Night x SMUT | Cormac, The Dreamer, WrappeD In PlastiC |
 | Sat, 12 Dec 2026 | SMUT x Antigone x KUSS x Pètal | Antigone, KUSS, Pètal |
 | Sat, 19 Dec 2026 | Alarico x SMUT x ALL NIGHT LONG | Alarico |
@@ -23,4 +22,4 @@ SMUT Athens is a music venue in Athens listed on soundcheck. 10 upcoming gigs, w
 
 Vatsaxi 4, Athina 104 38, Greece, Athens
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/athens/club/smut-athens/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/athens/club/smut-athens/)*

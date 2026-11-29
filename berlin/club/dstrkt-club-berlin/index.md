@@ -1,15 +1,13 @@
 # DSTRKT Club Berlin
 
-DSTRKT Club Berlin is a music venue in Berlin with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "T.I.M.E.F.A.L.L. - Umek - DjHell - A.Galuzzi - Teenage Mutants - A.Henneberg  uvm" on Sat, 28 Nov 2026.
+DSTRKT Club Berlin is a music venue in Berlin with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "HIVE pres. IGDA B2B Niotech ALL NIGHT LONG" on Sat, 5 Dec 2026.
 
-DSTRKT Club Berlin is a music venue in Berlin listed on soundcheck. 9 upcoming gigs, with line-ups including 2HOT2PLAY, Alex Friday, Andreas Henneberg and AREA ØNE and 2 more. See dates, start times and who's playing. Storkower Straße 123, 10407 Berlin, Deutschland.
+DSTRKT Club Berlin is a music venue in Berlin listed on soundcheck. 7 upcoming gigs, with line-ups including 2HOT2PLAY, Alex Friday, AREA ØNE and BENITO (DE) and 2 more. See dates, start times and who's playing. Storkower Straße 123, 10407 Berlin, Deutschland.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | T.I.M.E.F.A.L.L. - Umek - DjHell - A.Galuzzi - Teenage Mutants - A.Henneberg  uvm | Andreas Henneberg, BLYSS, Bombata, Cat Vermillion, DJ Hell, JOANNA COELHO, Jil Tanner, Rose, Teenage Mutants, Umek |
-| Sat, 28 Nov 2026 | ALOBOI — LIVE SET 2.0 IN BERLIN X T.I.M.E.F.A.L.L |  |
 | Sat, 5 Dec 2026 | HIVE pres. IGDA B2B Niotech ALL NIGHT LONG | IGDA, Niotech |
 | Wed, 30 Dec 2026 | ONYX NYE: 'NEW ERA' | 2HOT2PLAY, AREA ØNE, BENITO (DE), BENNETT, BIJI ON DECKS, Bruno Brero, HANÀ, KARISH, Kimberly, L.zwo, MISS FRENXH, OLED, Part Time Killer, Treibende Kraft, two girls one mom |
 | Fri, 29 Jan 2027 | ONYX pres. Ueberrest: 'RECHARGE' | Alex Friday, Bruno Brero, Danilo Filipe, Ueberrest |
@@ -22,4 +20,4 @@ DSTRKT Club Berlin is a music venue in Berlin listed on soundcheck. 9 upcoming g
 
 Storkower Straße 123, 10407 Berlin, Deutschland, Berlin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/dstrkt-club-berlin/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/dstrkt-club-berlin/)*

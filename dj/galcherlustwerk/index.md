@@ -1,14 +1,13 @@
 # Galcher Lustwerk
 
-Galcher Lustwerk is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Signal, New York City on Sat, 28 Nov 2026.
+Galcher Lustwerk is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Stereo, Montreal on Sat, 5 Dec 2026.
 
-Galcher Lustwerk is a house and techno artist based in United States of America, with 65 gigs on soundcheck across Amsterdam, Atlanta, Austin and Barcelona and 19 more. Often billed alongside Devoye, Priori and Bill Patrick. Next up: Signal, New York City on Sat 28 Nov.
+Galcher Lustwerk is a house and techno artist based in United States of America, with 65 gigs on soundcheck across Amsterdam, Atlanta, Austin and Barcelona and 19 more. Often billed alongside Devoye, Priori and Bill Patrick. Next up: Stereo, Montreal on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Signal | New York City |
 | Sat, 5 Dec 2026 | Stereo | Montreal |
 | Sat, 5 Dec 2026 | Stereo | Montreal |
 | Sat, 26 Dec 2026 | Nowadays | New York City |
@@ -16,6 +15,7 @@ Galcher Lustwerk is a house and techno artist based in United States of America,
 
 ## Recently played
 
+- Signal, New York City · Sat, 28 Nov 2026
 - The Wildlands, Melbourne · Fri, 20 Nov 2026
 - Miscellania, Melbourne · Fri, 20 Nov 2026
 - TBA - East Williamsburg, New York City · Sat, 31 Oct 2026
@@ -23,10 +23,9 @@ Galcher Lustwerk is a house and techno artist based in United States of America,
 - Good Room, New York City · Fri, 9 Oct 2026
 - Mundos, Rhode-island · Fri, 2 Oct 2026
 - Aisle 5, Atlanta · Thu, 17 Sept 2026
-- fabric, London · Sat, 12 Sept 2026
 
 ## Shares bills with
 
 Devoye, Priori, Bill Patrick
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/galcherlustwerk/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/galcherlustwerk/)*

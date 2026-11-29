@@ -1,14 +1,13 @@
 # future.666
 
-future.666 is a Techno and Trance artist with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at MUENZE, Berlin on Sat, 28 Nov 2026.
+future.666 is a Techno and Trance artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Smolna, Warsaw on Fri, 4 Dec 2026.
 
-future.666 is a techno and trance artist based in Germany, with 276 gigs on soundcheck across Amsterdam, Athens, Atlanta and Barcelona and 75 more. Often billed alongside DJ Hyperdrive, ÜBERKIKZ and Adrian Mills. Next up: MUENZE, Berlin on Sat 28 Nov.
+future.666 is a techno and trance artist based in Germany, with 276 gigs on soundcheck across Amsterdam, Athens, Atlanta and Barcelona and 75 more. Often billed alongside DJ Hyperdrive, ÜBERKIKZ and Adrian Mills. Next up: Smolna, Warsaw on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | MUENZE | Berlin |
 | Fri, 4 Dec 2026 | Smolna | Warsaw |
 | Mon, 7 Dec 2026 | HI.Club | Naples |
 | Sat, 12 Dec 2026 | INPUT High Fidelity Dance Club | Barcelona |
@@ -21,6 +20,7 @@ future.666 is a techno and trance artist based in Germany, with 276 gigs on soun
 
 ## Recently played
 
+- MUENZE, Berlin · Sat, 28 Nov 2026
 - Cieloterra, Rome · Fri, 27 Nov 2026
 - RSO.BERLIN, Berlin · Sat, 31 Oct 2026
 - Fabrik, Madrid · Sat, 31 Oct 2026
@@ -28,10 +28,9 @@ future.666 is a techno and trance artist based in Germany, with 276 gigs on soun
 - Spook Club, Valencia · Sat, 24 Oct 2026
 - Ndsm Wharf, Amsterdam · Fri, 23 Oct 2026
 - Sonora Bordeaux, Bordeaux · Fri, 16 Oct 2026
-- Parc des Expositions de Bordeaux lac, Bordeaux · Fri, 16 Oct 2026
 
 ## Shares bills with
 
 DJ Hyperdrive, ÜBERKIKZ, Adrian Mills
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/future666/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/future666/)*

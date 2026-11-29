@@ -1,6 +1,6 @@
 # Amélie
 
-Amélie is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Dogenzaka Church, Tokyo on Wed, 2 Dec 2026.
+Amélie is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Dogenzaka Church, Tokyo on Wed, 2 Dec 2026.
 
 Amélie is a techno and house artist based in United Kingdom, with 4 gigs on soundcheck across Bristol and Tokyo. Often billed alongside ACID NAGATA, MOTOKA and Minor Science. Next up: Dogenzaka Church, Tokyo on Wed 2 Dec.
 
@@ -20,4 +20,4 @@ Amélie is a techno and house artist based in United Kingdom, with 4 gigs on sou
 
 ACID NAGATA, MOTOKA, Minor Science
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amelie/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amelie/)*

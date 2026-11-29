@@ -1,6 +1,6 @@
 # Wren's Lullaby
 
-Wren's Lullaby is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Newtown Radio, New York City on Fri, 4 Dec 2026.
+Wren's Lullaby is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Newtown Radio, New York City on Fri, 4 Dec 2026.
 
 Wren's Lullaby is a techno and hardcore artist based in United States of America, with 27 gigs on soundcheck across Berlin and New York City. Often billed alongside Megan Rosengarten, TS Julien and SENGA. Next up: Newtown Radio, New York City on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Wren's Lullaby is a techno and hardcore artist based in United States of America
 
 Megan Rosengarten, TS Julien, SENGA
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wrenslullaby/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wrenslullaby/)*

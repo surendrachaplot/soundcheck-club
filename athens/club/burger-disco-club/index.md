@@ -1,6 +1,6 @@
 # Burger Disco Club
 
-Burger Disco Club is a music venue in Athens with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "SUNDAY'S CHURCH" on Sun, 29 Nov 2026.
+Burger Disco Club is a music venue in Athens with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "SUNDAY'S CHURCH" on Sun, 29 Nov 2026.
 
 Burger Disco Club is a music venue in Athens listed on soundcheck. 8 upcoming gigs, with line-ups including ClubKid, George Apergis, Jonny Rock and Lil' Louis and 2 more. See dates, start times and who's playing. 11 Nikis St,  Athens, 105 57 GREECE.
 
@@ -21,4 +21,4 @@ Burger Disco Club is a music venue in Athens listed on soundcheck. 8 upcoming gi
 
 11 Nikis St,  Athens, 105 57 GREECE, Athens
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/athens/club/burger-disco-club/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/athens/club/burger-disco-club/)*

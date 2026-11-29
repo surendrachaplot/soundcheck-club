@@ -1,19 +1,19 @@
 # Aircraft
 
-Aircraft is a New Wave and Post-Punk artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Fort Bar, Tallinn on Sat, 28 Nov 2026.
+Aircraft is a New Wave and Post-Punk artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Elfer Club, Frankfurt on Sat, 5 Dec 2026.
 
-Aircraft is a new wave and post-punk artist based in Ukraine, with 31 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Frankfurt and 10 more. Often billed alongside Liza Aikin, Philipp Strobel and Raphael Kosmos. Next up: Fort Bar, Tallinn on Sat 28 Nov.
+Aircraft is a new wave and post-punk artist based in Ukraine, with 31 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Frankfurt and 10 more. Often billed alongside Liza Aikin, Philipp Strobel and Raphael Kosmos. Next up: Elfer Club, Frankfurt on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Fort Bar | Tallinn |
 | Sat, 5 Dec 2026 | Elfer Club | Frankfurt |
 | Wed, 9 Dec 2026 | Café Carina | Vienna |
 
 ## Recently played
 
+- Fort Bar, Tallinn · Sat, 28 Nov 2026
 - TBA - Depo, Riga · Fri, 27 Nov 2026
 - Draugu Vardai, Vilnius · Thu, 26 Nov 2026
 - Hydrozagadka, Warsaw · Wed, 25 Nov 2026
@@ -21,10 +21,9 @@ Aircraft is a new wave and post-punk artist based in Ukraine, with 31 gigs on so
 - Ungelt, Prague · Sat, 7 Nov 2026
 - Lieberscholli, Munich · Fri, 6 Nov 2026
 - Kantine am Berghain, Berlin · Mon, 28 Sept 2026
-- NSDSM Treehouse, Amsterdam · Sat, 16 May 2026
 
 ## Shares bills with
 
 Liza Aikin, Philipp Strobel, Raphael Kosmos
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aircraft/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aircraft/)*

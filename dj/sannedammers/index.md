@@ -1,6 +1,6 @@
 # Sanne Dammers
 
-Sanne Dammers is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Toekomstmuziek, Amsterdam on Sat, 23 Jan 2027.
+Sanne Dammers is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Toekomstmuziek, Amsterdam on Sat, 23 Jan 2027.
 
 Sanne Dammers is a tech house and house artist based in Netherlands, with 52 gigs on soundcheck across Amsterdam, London, Rotterdam and Utrecht. Often billed alongside Lidia Lo, Hris East and Jamback. Next up: Toekomstmuziek, Amsterdam on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ Sanne Dammers is a tech house and house artist based in Netherlands, with 52 gig
 
 Lidia Lo, Hris East, Jamback
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sannedammers/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sannedammers/)*

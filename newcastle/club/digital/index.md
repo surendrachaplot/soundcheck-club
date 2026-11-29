@@ -1,14 +1,13 @@
 # Digital
 
-Digital is a music venue in Newcastle with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Andy Whitby's BOUNCE GENERATION 360" on Sat, 28 Nov 2026.
+Digital is a music venue in Newcastle with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Digital X Kepler Presents: Contact" on Fri, 4 Dec 2026.
 
-Digital is a music venue in Newcastle listed on soundcheck. 7 upcoming gigs, with line-ups including Kepler, Andy Whitby, DJ Cosworth and L.P. Rhythm and 2 more. See dates, start times and who's playing. Times Square, Newcastle upon Tyne, NE1 4EP, United Kingdom.
+Digital is a music venue in Newcastle listed on soundcheck. 6 upcoming gigs, with line-ups including Kepler, DJ Cosworth, L.P. Rhythm and Oldboy and 2 more. See dates, start times and who's playing. Times Square, Newcastle upon Tyne, NE1 4EP, United Kingdom.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Andy Whitby's BOUNCE GENERATION 360 | Andy Whitby |
 | Fri, 4 Dec 2026 | Digital X Kepler Presents: Contact | DJ Cosworth, Kepler, Oldboy, Reeshy, Soul Mass Transit System, Wakka |
 | Fri, 11 Dec 2026 | CIRCO - All Night Long |  |
 | Fri, 18 Dec 2026 | Digital presents: Luke Dean b2b MJ Cole b2b Lucas Alexander |  |
@@ -20,4 +19,4 @@ Digital is a music venue in Newcastle listed on soundcheck. 7 upcoming gigs, wit
 
 Times Square, Newcastle upon Tyne, NE1 4EP, United Kingdom, Newcastle
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/newcastle/club/digital/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/newcastle/club/digital/)*

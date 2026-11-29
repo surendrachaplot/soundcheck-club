@@ -1,6 +1,6 @@
 # Youss
 
-Youss is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at La Scène Saigon, Ho Chi Minh City on Sun, 6 Dec 2026.
+Youss is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at La Scène Saigon, Ho Chi Minh City on Sun, 6 Dec 2026.
 
 Youss is a house and techno artist based in Vietnam, with 50 gigs on soundcheck across Hanoi and Ho Chi Minh City. Often billed alongside Hibiya Line, Dan Lo and BongBongQuayQuay. Next up: La Scène Saigon, Ho Chi Minh City on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Youss is a house and techno artist based in Vietnam, with 50 gigs on soundcheck 
 
 Hibiya Line, Dan Lo, BongBongQuayQuay
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/youss/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/youss/)*

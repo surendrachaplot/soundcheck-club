@@ -1,6 +1,6 @@
 # Alex Milo
 
-Alex Milo is a House and Downtempo artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Stage and Radio, Manchester on Fri, 18 Dec 2026.
+Alex Milo is a House and Downtempo artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Stage and Radio, Manchester on Fri, 18 Dec 2026.
 
 Alex Milo is a house and downtempo artist based in United Kingdom, with 24 gigs on soundcheck across Manchester. Often billed alongside April (UK), Yorlig and LOCKS. Next up: Stage and Radio, Manchester on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Alex Milo is a house and downtempo artist based in United Kingdom, with 24 gigs 
 
 April (UK), Yorlig, LOCKS
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alexmilo/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alexmilo/)*

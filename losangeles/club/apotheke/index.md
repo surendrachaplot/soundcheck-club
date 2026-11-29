@@ -1,14 +1,13 @@
 # Apotheke
 
-Apotheke is a music venue in Los Angeles with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Legacy" on Sat, 28 Nov 2026.
+Apotheke is a music venue in Los Angeles with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Sunday Sessions LA (Vinyl Only) Open Air" on Sun, 29 Nov 2026.
 
-Apotheke is a music venue in Los Angeles listed on soundcheck. 3 upcoming gigs, with line-ups including Aaron Paar, CHRYSALIS, Dirtie Blonde and Infinity Edge and 2 more. See dates, start times and who's playing. 1746 N Spring St, Los Angeles, CA 90012.
+Apotheke is a music venue in Los Angeles listed on soundcheck. 2 upcoming gigs, with line-ups including Aaron Paar, Dirtie Blonde, Infinity Edge and KOMLEV and 2 more. See dates, start times and who's playing. 1746 N Spring St, Los Angeles, CA 90012.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Legacy | CHRYSALIS, STONI O DRAGÃO |
 | Sun, 29 Nov 2026 | Sunday Sessions LA (Vinyl Only) Open Air | Aaron Paar, KOMLEV, Marcel Turenne |
 | Sat, 5 Dec 2026 | Disco Decadance with Infinity Edge, NAYGOD and Soso | Dirtie Blonde, Infinity Edge, NAYGOD |
 
@@ -16,4 +15,4 @@ Apotheke is a music venue in Los Angeles listed on soundcheck. 3 upcoming gigs, 
 
 1746 N Spring St, Los Angeles, CA 90012, Los Angeles
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/losangeles/club/apotheke/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/losangeles/club/apotheke/)*

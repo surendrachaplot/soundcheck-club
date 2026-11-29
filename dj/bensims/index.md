@@ -1,6 +1,6 @@
 # Ben Sims
 
-Ben Sims is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at FOLD, London on Sat, 28 Nov 2026.
+Ben Sims is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at FOLD, London on Sat, 28 Nov 2026.
 
 Ben Sims is a techno and house artist based in United Kingdom, with 213 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 64 more. Often billed alongside Oscar Mulero, Blasha & Allatt and Nuke. Next up: FOLD, London on Sat 28 Nov.
 
@@ -18,6 +18,7 @@ Ben Sims is a techno and house artist based in United Kingdom, with 213 gigs on 
 
 ## Recently played
 
+- FOLD, London · Sat, 28 Nov 2026
 - Cali Colombia, Cali · Sat, 21 Nov 2026
 - TBA - AUDITORIUM Cl 44 #68-59, Laureles - Estadio, Medellín, Medellin · Fri, 20 Nov 2026
 - TBA - Auditorium , Medellin · Fri, 20 Nov 2026
@@ -25,10 +26,9 @@ Ben Sims is a techno and house artist based in United Kingdom, with 213 gigs on 
 - Hungexpo Budapest, Budapest · Fri, 13 Nov 2026
 - Hype Discoteca, Naples · Sat, 17 Oct 2026
 - Circus Tokyo, Tokyo · Fri, 9 Oct 2026
-- Circus Osaka, Osaka · Sat, 3 Oct 2026
 
 ## Shares bills with
 
 Oscar Mulero, Blasha & Allatt, Nuke
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bensims/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bensims/)*

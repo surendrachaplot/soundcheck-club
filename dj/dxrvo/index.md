@@ -1,6 +1,6 @@
 # dxrvo
 
-dxrvo is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - SECRET LOCATION, Hannover on Fri, 25 Dec 2026.
+dxrvo is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - SECRET LOCATION, Hannover on Fri, 25 Dec 2026.
 
 dxrvo is a techno and house artist based in Germany, with 64 gigs on soundcheck across Berlin, Cologne, Dortmund / Essen and Düsseldorf and 5 more. Often billed alongside Brandyy, Esoterik and Lora. Next up: TBA - SECRET LOCATION, Hannover on Fri 25 Dec.
 
@@ -26,4 +26,4 @@ dxrvo is a techno and house artist based in Germany, with 64 gigs on soundcheck 
 
 Brandyy, Esoterik, Lora (2)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dxrvo/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dxrvo/)*

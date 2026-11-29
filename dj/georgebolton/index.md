@@ -1,6 +1,6 @@
 # George Bolton
 
-George Bolton is a House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at club asia, Tokyo on Fri, 4 Dec 2026.
+George Bolton is a House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at club asia, Tokyo on Fri, 4 Dec 2026.
 
 George Bolton is a house and hip-hop artist based in Japan, with 59 gigs on soundcheck across Osaka, Paris and Tokyo. Often billed alongside WASP, ecec and Shunpei (Beebar). Next up: club asia, Tokyo on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ George Bolton is a house and hip-hop artist based in Japan, with 59 gigs on soun
 
 WASP, ecec, Shunpei (Beebar)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/georgebolton/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/georgebolton/)*

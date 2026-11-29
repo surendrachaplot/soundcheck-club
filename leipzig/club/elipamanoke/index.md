@@ -1,14 +1,13 @@
 # elipamanoke
 
-elipamanoke is a music venue in Leipzig with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "newfaces – weekend edition [14 artists; 10€ entry]" on Sat, 28 Nov 2026.
+elipamanoke is a music venue in Leipzig with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "between x VBA" on Wed, 2 Dec 2026.
 
-elipamanoke is a music venue in Leipzig listed on soundcheck. 10 upcoming gigs, with line-ups including ANKA, Clitty, Comic Sans and Cufme and 2 more. See dates, start times and who's playing. Markranstädter Straße 4, 04229 Leipzig.
+elipamanoke is a music venue in Leipzig listed on soundcheck. 9 upcoming gigs, with line-ups including ANKA, Clitty, Comic Sans and Cufme and 2 more. See dates, start times and who's playing. Markranstädter Straße 4, 04229 Leipzig.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | newfaces – weekend edition [14 artists; 10€ entry] | DJ Nasi Goreng, Malina (2), devi-dasi, mizy, orbok, w*sserratte |
 | Wed, 2 Dec 2026 | between x VBA | Iced Matchko Latte, R-SOHR, VIVEX |
 | Fri, 4 Dec 2026 | STUDIO 69 w/ Josi Miller, Qnoe, Cufme, DJ Business, Eluzid, Shamzy, PIG, Shape | Cufme, DJ Business (2), Eluzid, Josi Miller (2), PIG (1), Qnoe |
 | Sat, 5 Dec 2026 | SUPERPAMANOKE | DJ Cringey, DZBL, ILOVDADDYZ, LUZI (2), Lars Goldammer, nohlim |
@@ -23,4 +22,4 @@ elipamanoke is a music venue in Leipzig listed on soundcheck. 10 upcoming gigs, 
 
 Markranstädter Straße 4, 04229 Leipzig, Leipzig
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/leipzig/club/elipamanoke/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/leipzig/club/elipamanoke/)*

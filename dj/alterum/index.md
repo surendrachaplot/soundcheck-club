@@ -1,6 +1,6 @@
 # alterum
 
-alterum is a Hardcore and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Hootananny Brixton, London on Fri, 4 Dec 2026.
+alterum is a Hardcore and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hootananny Brixton, London on Fri, 4 Dec 2026.
 
 alterum is a hardcore and techno artist based in United Kingdom, with 67 gigs on soundcheck across Berlin, Birmingham, Brighton and Bristol and 7 more. Often billed alongside 3DMA, pissxie and Takenbymarshall. Next up: Hootananny Brixton, London on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ alterum is a hardcore and techno artist based in United Kingdom, with 67 gigs on
 
 3DMA, pissxie, Takenbymarshall
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alterum/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alterum/)*

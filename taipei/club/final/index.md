@@ -1,14 +1,13 @@
 # Final
 
-Final is a music venue in Taipei with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "ADM/IT Taipei 2026: 新台嗨舞廳：你所不知道的桃園獅子王時代" on Sat, 28 Nov 2026.
+Final is a music venue in Taipei with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "PURE G: DJ Python ⊹ Kia" on Fri, 4 Dec 2026.
 
-Final is a music venue in Taipei listed on soundcheck. 9 upcoming gigs, with line-ups including AKU, Andriy K., Async Figure and Batu and 2 more. See dates, start times and who's playing. 10666, Taiwan, Taipei City, Da’an District, Section 1, Fuxing South Road, 249號號地下一樓.
+Final is a music venue in Taipei listed on soundcheck. 8 upcoming gigs, with line-ups including AKU, Andriy K., Async Figure and Batu and 2 more. See dates, start times and who's playing. 10666, Taiwan, Taipei City, Da’an District, Section 1, Fuxing South Road, 249號號地下一樓.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | ADM/IT Taipei 2026: 新台嗨舞廳：你所不知道的桃園獅子王時代 | Rich & Busy, Soi48 |
 | Fri, 4 Dec 2026 | PURE G: DJ Python ⊹ Kia | DJ Python, KATRINA, Kia (AU), Loey |
 | Sat, 5 Dec 2026 | ZONA First Anniversary: Ivy Lab | B E N N, Bo Yin, Ivy Lab |
 | Fri, 11 Dec 2026 | PURE G: Batu ⊹ Async Figure | Async Figure, Batu |
@@ -22,4 +21,4 @@ Final is a music venue in Taipei listed on soundcheck. 9 upcoming gigs, with lin
 
 10666, Taiwan, Taipei City, Da’an District, Section 1, Fuxing South Road, 249號號地下一樓, Taipei
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/taipei/club/final/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/taipei/club/final/)*

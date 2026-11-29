@@ -1,15 +1,13 @@
 # renae
 
-renae is a music venue in Manchester with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Just 4 U with DR MYSTERY & KD22LR all night at T.O.P.P" on Sat, 28 Nov 2026.
+renae is a music venue in Manchester with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "renae: Mumble" on Sun, 29 Nov 2026.
 
-renae is a music venue in Manchester listed on soundcheck. 10 upcoming gigs, with line-ups including Anop, atalaya, Ayy Den and Baba Sketch and 2 more. See dates, start times and who's playing. 45-47 Thomas St, Manchester M4 1NA.
+renae is a music venue in Manchester listed on soundcheck. 8 upcoming gigs, with line-ups including Anop, atalaya, Ayy Den and Baba Sketch and 2 more. See dates, start times and who's playing. 45-47 Thomas St, Manchester M4 1NA.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Just 4 U with DR MYSTERY & KD22LR all night at T.O.P.P | DR MYSTERY, KD22LR |
-| Sat, 28 Nov 2026 | renae: Danuka b2b Baloo |  |
 | Sun, 29 Nov 2026 | renae: Mumble |  |
 | Wed, 2 Dec 2026 | renae x Saturama presents Room To: Immerse | Werkha |
 | Thu, 3 Dec 2026 | DREAMLAND Club Penguin PARTY | Anop, Baba Sketch, Club Penguin, Hollyamorous, chlo333e |
@@ -23,4 +21,4 @@ renae is a music venue in Manchester listed on soundcheck. 10 upcoming gigs, wit
 
 45-47 Thomas St, Manchester M4 1NA, Manchester
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/renae/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/renae/)*

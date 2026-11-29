@@ -1,6 +1,6 @@
 # Amapola Rose
 
-Amapola Rose is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at un club bonito, Mexico City on Thu, 3 Dec 2026.
+Amapola Rose is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at un club bonito, Mexico City on Thu, 3 Dec 2026.
 
 Amapola Rose is a techno and electronica artist based in Mexico, with 42 gigs on soundcheck across Mexico City and New York City. Often billed alongside Choi, Alexandria (MX) and Santa Bina. Next up: un club bonito, Mexico City on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Amapola Rose is a techno and electronica artist based in Mexico, with 42 gigs on
 
 Choi, Alexandria (MX), Santa Bina
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amapolarose/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amapolarose/)*

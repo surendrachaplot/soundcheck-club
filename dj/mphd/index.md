@@ -1,6 +1,6 @@
 # MPHD
 
-MPHD is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 11 Dec 2026.
+MPHD is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 11 Dec 2026.
 
 MPHD is a house and disco artist based in United States of America, with 22 gigs on soundcheck across San Francisco/Oakland. Often billed alongside DJ M3, Beverly Chills and BEYA. Next up: The Great Northern, San Francisco/Oakland on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ MPHD is a house and disco artist based in United States of America, with 22 gigs
 
 DJ M3, Beverly Chills, BEYA
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mphd/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mphd/)*

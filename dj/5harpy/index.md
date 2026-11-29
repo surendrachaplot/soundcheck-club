@@ -1,6 +1,6 @@
 # 5harpy
 
-5harpy is a House and Dub artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Enter Shibuya, Tokyo on Wed, 2 Dec 2026.
+5harpy is a House and Dub artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Enter Shibuya, Tokyo on Wed, 2 Dec 2026.
 
 5harpy is a house and dub artist based in Japan, with 48 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside bungo, jima and OG Militant B. Next up: Enter Shibuya, Tokyo on Wed 2 Dec.
 
@@ -25,4 +25,4 @@
 
 bungo, jima, OG Militant B
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/5harpy/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/5harpy/)*

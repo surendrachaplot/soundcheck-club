@@ -1,15 +1,13 @@
 # Stereo
 
-Stereo is a music venue in Glasgow with 14 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Bodies In Motion 013: Harri Pepper" on Sat, 28 Nov 2026.
+Stereo is a music venue in Glasgow with 12 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Calais Appeal Fundraiser Glasgow" on Thu, 3 Dec 2026.
 
-Stereo is a music venue in Glasgow listed on soundcheck. 14 upcoming gigs, with line-ups including Acido Cielo, Coki, COURTEZ and Dzeko and 2 more. See dates, start times and who's playing. 20-28 Renfield Lane; Glasgow, G2 6PH; Scotland; United Kingdom.
+Stereo is a music venue in Glasgow listed on soundcheck. 12 upcoming gigs, with line-ups including Acido Cielo, Coki, COURTEZ and Dzeko and 2 more. See dates, start times and who's playing. 20-28 Renfield Lane; Glasgow, G2 6PH; Scotland; United Kingdom.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Bodies In Motion 013: Harri Pepper | Harri Pepper, Joey Name, Rufus (2) |
-| Sat, 28 Nov 2026 | Desire and Johnny Jewel | Johnny Jewel |
 | Thu, 3 Dec 2026 | Calais Appeal Fundraiser Glasgow | LADY INCARNATE |
 | Thu, 3 Dec 2026 | TRANSFIXXED v.2 |  |
 | Sat, 5 Dec 2026 | Form:at 004: Dzeko (vinyl set), Julz Lever, hubey | Dzeko, Julz Lever, hubey |
@@ -18,9 +16,11 @@ Stereo is a music venue in Glasgow listed on soundcheck. 14 upcoming gigs, with 
 | Sat, 12 Dec 2026 | CARNAGE | COURTEZ, FIORENZA |
 | Sun, 13 Dec 2026 | Club Soft x Stereo - Sober Day Party | Jemima from the Bible, MINÄ, saparilla |
 | Thu, 17 Dec 2026 | FiveforFive x tr4nbie: dance 4 the dolls | HUNTRESS, Sevaria |
+| Sat, 19 Dec 2026 | Libra Esterlina x Stereo: JASSS & Josey Rebelle | Acido Cielo, JASSS, Josey Rebelle, Stevie Cox |
+| Sat, 19 Dec 2026 | Libra Esterlina x Stereo: Open Decks |  |
 
 ## Address
 
 20-28 Renfield Lane; Glasgow, G2 6PH; Scotland; United Kingdom, Glasgow
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/stereo/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/stereo/)*

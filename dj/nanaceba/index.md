@@ -1,6 +1,6 @@
 # nanaceba
 
-nanaceba is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - DTLA, Los Angeles on Fri, 15 Jan 2027.
+nanaceba is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - DTLA, Los Angeles on Fri, 15 Jan 2027.
 
 nanaceba is a house and deep house artist based in Ukraine, with 9 gigs on soundcheck across Los Angeles. Often billed alongside Stepushin, KOMLEV and Aaron Paar. Next up: TBA - DTLA, Los Angeles on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ nanaceba is a house and deep house artist based in Ukraine, with 9 gigs on sound
 
 Stepushin, KOMLEV, Aaron Paar
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nanaceba/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nanaceba/)*

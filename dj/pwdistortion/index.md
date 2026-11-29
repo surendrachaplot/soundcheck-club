@@ -1,18 +1,18 @@
 # PW DISTORTION
 
-PW DISTORTION is a Techno and Dub Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Powered by: Void Acoustics, Madrid on Sat, 28 Nov 2026.
+PW DISTORTION is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Lasociaciøn, Madrid on Mon, 7 Dec 2026.
 
-PW DISTORTION is a techno and dub techno artist based in Spain, with 7 gigs on soundcheck across Berlin and Madrid. Often billed alongside Fgdj, H0H and Redondoo. Next up: TBA - Powered by: Void Acoustics, Madrid on Sat 28 Nov.
+PW DISTORTION is a techno and dub techno artist based in Spain, with 7 gigs on soundcheck across Berlin and Madrid. Often billed alongside Fgdj, H0H and Redondoo. Next up: Lasociaciøn, Madrid on Mon 7 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | TBA - Powered by: Void Acoustics | Madrid |
 | Mon, 7 Dec 2026 | Lasociaciøn | Madrid |
 
 ## Recently played
 
+- TBA - Powered by: Void Acoustics, Madrid · Sat, 28 Nov 2026
 - ÆDEN, Berlin · Thu, 3 Sept 2026
 - TBA - ENTITY poderes by Void Acostics, Madrid · Fri, 22 May 2026
 - TBA - ENTITY poderes by Void Acostics, Madrid · Fri, 27 Mar 2026
@@ -23,4 +23,4 @@ PW DISTORTION is a techno and dub techno artist based in Spain, with 7 gigs on s
 
 Fgdj, H0H, Redondoo
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pwdistortion/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pwdistortion/)*

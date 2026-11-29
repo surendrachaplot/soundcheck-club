@@ -1,6 +1,6 @@
 # Sabre
 
-Sabre is a Bass and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at FOLD, London on Sat, 27 Feb 2027.
+Sabre is a Bass and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at FOLD, London on Sat, 27 Feb 2027.
 
 Sabre is a bass and drum & bass artist based in United Kingdom, with 9 gigs on soundcheck across London, Los Angeles, Manchester and Warsaw. Often billed alongside Eksman, Skepsis and Sub Zero. Next up: FOLD, London on Sat 27 Feb.
 
@@ -25,4 +25,4 @@ Sabre is a bass and drum & bass artist based in United Kingdom, with 9 gigs on s
 
 Eksman, Skepsis, Sub Zero
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sabre/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sabre/)*

@@ -1,14 +1,13 @@
 # Coco
 
-Coco is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Hoppetosse, Berlin on Fri, 27 Nov 2026.
+Coco is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Uebel & Gefährlich, Hamburg on Fri, 4 Dec 2026.
 
-Coco is a techno and house artist based in Germany, with 56 gigs on soundcheck across Amsterdam, Auckland, Bali and Bangkok and 7 more. Often billed alongside Empro, Bee Lincoln and Adolpho & Franky. Next up: Hoppetosse, Berlin on Fri 27 Nov.
+Coco is a techno and house artist based in Germany, with 56 gigs on soundcheck across Amsterdam, Auckland, Bali and Bangkok and 7 more. Often billed alongside Empro, Bee Lincoln and Adolpho & Franky. Next up: Uebel & Gefährlich, Hamburg on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Hoppetosse | Berlin |
 | Fri, 4 Dec 2026 | Uebel & Gefährlich | Hamburg |
 | Fri, 1 Jan 2027 | Hoppetosse | Berlin |
 
@@ -27,4 +26,4 @@ Coco is a techno and house artist based in Germany, with 56 gigs on soundcheck a
 
 Empro, Bee Lincoln, Adolpho & Franky
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/coco/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/coco/)*

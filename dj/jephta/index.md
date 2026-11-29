@@ -1,14 +1,13 @@
 # Jephta
 
-Jephta is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at RADION, Amsterdam on Fri, 27 Nov 2026.
+Jephta is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Shunter, Rotterdam on Fri, 27 Nov 2026.
 
-Jephta is a techno and house artist based in Netherlands, with 25 gigs on soundcheck across Amsterdam, Ghent and Rotterdam. Often billed alongside Cobahn, Loek Frey and Dasha Rush. Next up: RADION, Amsterdam on Fri 27 Nov.
+Jephta is a techno and house artist based in Netherlands, with 25 gigs on soundcheck across Amsterdam, Ghent and Rotterdam. Often billed alongside Cobahn, Loek Frey and Dasha Rush. Next up: Shunter, Rotterdam on Fri 27 Nov.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | RADION | Amsterdam |
 | Fri, 27 Nov 2026 | Shunter | Rotterdam |
 
 ## Recently played
@@ -26,4 +25,4 @@ Jephta is a techno and house artist based in Netherlands, with 25 gigs on soundc
 
 Cobahn, Loek Frey, Dasha Rush
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jephta/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jephta/)*

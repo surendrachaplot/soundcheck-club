@@ -1,18 +1,17 @@
 # Pracht
 
-Pracht is a music venue in Frankfurt with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "PrachtNACHT with A.N.A.L., Andrale & Jens Balser · 𝗧𝗜𝗖𝗞𝗘𝗧𝗦 𝗢𝗡 𝗦𝗔𝗟𝗘" on Sat, 28 Nov 2026.
+Pracht is a music venue in Frankfurt with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "WE ARE ONE x hard feierabend. @Pracht" on Wed, 2 Dec 2026.
 
-Pracht is a music venue in Frankfurt listed on soundcheck. 2 upcoming gigs, with line-ups including Andrale, ANN-LUX, Jens Balser and Kacy and 1 more. See dates, start times and who's playing. Niddastr. 54, 60327 Frankfurt am Main, Germany.
+Pracht is a music venue in Frankfurt listed on soundcheck. 1 upcoming gig, with line-ups including ANN-LUX, Kacy and nomitekk. See dates, start times and who's playing. Niddastr. 54, 60327 Frankfurt am Main, Germany.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | PrachtNACHT with A.N.A.L., Andrale & Jens Balser · 𝗧𝗜𝗖𝗞𝗘𝗧𝗦 𝗢𝗡 𝗦𝗔𝗟𝗘 | Andrale, Jens Balser |
 | Wed, 2 Dec 2026 | WE ARE ONE x hard feierabend. @Pracht | ANN-LUX, Kacy, nomitekk |
 
 ## Address
 
 Niddastr. 54, 60327 Frankfurt am Main, Germany, Frankfurt
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/frankfurt/club/pracht/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/frankfurt/club/pracht/)*

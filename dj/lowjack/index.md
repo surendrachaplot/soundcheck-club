@@ -1,6 +1,6 @@
 # Low Jack
 
-Low Jack is a Club and Experimental artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Botanique, Brussels on Sat, 28 Nov 2026.
+Low Jack is a Club and Experimental artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Botanique, Brussels on Sat, 28 Nov 2026.
 
 Low Jack is a club and experimental artist based in France, with 58 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Berlin and 16 more. Often billed alongside Bamao Yendé, DJ Plead and Brodinski. Next up: Botanique, Brussels on Sat 28 Nov.
 
@@ -12,6 +12,7 @@ Low Jack is a club and experimental artist based in France, with 58 gigs on soun
 
 ## Recently played
 
+- Botanique, Brussels · Sat, 28 Nov 2026
 - Le Poisson Volant, Paris · Fri, 13 Nov 2026
 - Le Poisson Volant, Paris · Sat, 17 Oct 2026
 - Jasna 1, Warsaw · Sat, 3 Oct 2026
@@ -19,10 +20,9 @@ Low Jack is a club and experimental artist based in France, with 58 gigs on soun
 - Jardin des Traverses, Paris · Sat, 26 Sept 2026
 - Hamburger Bahnhof - Museum für Gegenwart, Berlin · Thu, 9 Jul 2026
 - TBA - Le Cornichon, Paris · Sun, 21 Jun 2026
-- TBA - 44, boulevard du Temple, Paris, Paris · Sun, 21 Jun 2026
 
 ## Shares bills with
 
 Bamao Yendé, DJ Plead, Brodinski
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lowjack/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lowjack/)*

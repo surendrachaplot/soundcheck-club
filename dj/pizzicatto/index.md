@@ -1,6 +1,6 @@
 # Pizzicatto
 
-Pizzicatto is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Golden Gate, Berlin on Thu, 3 Dec 2026.
+Pizzicatto is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Golden Gate, Berlin on Thu, 3 Dec 2026.
 
 Pizzicatto is a house and tech house artist based in Spain, with 70 gigs on soundcheck across Barcelona, Berlin, Ibiza and London and 3 more. Often billed alongside Varis, Pau Pérez and Sueezo. Next up: Golden Gate, Berlin on Thu 3 Dec.
 
@@ -27,4 +27,4 @@ Pizzicatto is a house and tech house artist based in Spain, with 70 gigs on soun
 
 Varis, Pau Pérez, Sueezo
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pizzicatto/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pizzicatto/)*

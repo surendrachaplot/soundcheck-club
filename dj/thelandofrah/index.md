@@ -1,14 +1,13 @@
 # The Land of Rah
 
-The Land of Rah is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Brooman NSW, Sydney on Fri, 27 Nov 2026.
+The Land of Rah is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Budawangs, New-south-wales on Fri, 27 Nov 2026.
 
-The Land of Rah is a techno and trance artist based in Australia, with 9 gigs on soundcheck across New South Wales and Sydney. Often billed alongside E-File, JJ OKOCHA and Karani. Next up: TBA - Brooman NSW, Sydney on Fri 27 Nov.
+The Land of Rah is a techno and trance artist based in Australia, with 9 gigs on soundcheck across New South Wales and Sydney. Often billed alongside E-File, JJ OKOCHA and Karani. Next up: TBA - Budawangs, New South Wales on Fri 27 Nov.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | TBA - Brooman NSW | Sydney |
 | Fri, 27 Nov 2026 | TBA - Budawangs | New-south-wales |
 | Sat, 19 Dec 2026 | TBA | Sydney |
 
@@ -27,4 +26,4 @@ The Land of Rah is a techno and trance artist based in Australia, with 9 gigs on
 
 E-File, JJ OKOCHA, Karani
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thelandofrah/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thelandofrah/)*

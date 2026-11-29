@@ -1,6 +1,6 @@
 # dustn
 
-dustn is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 23 Nov 2026. Next at District 7, Los Angeles on Fri, 11 Dec 2026.
+dustn is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at District 7, Los Angeles on Fri, 11 Dec 2026.
 
 dustn is a techno and tech house artist based in United States of America, with 1 gig on soundcheck across Los Angeles. Often billed alongside C:3, Karsten Sollors and Shane Thomas. Next up: District 7, Los Angeles on Fri 11 Dec.
 
@@ -14,4 +14,4 @@ dustn is a techno and tech house artist based in United States of America, with 
 
 C:3, Karsten Sollors, Shane Thomas
 
-*Updated Mon, 23 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dustn/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dustn/)*

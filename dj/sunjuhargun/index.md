@@ -1,19 +1,19 @@
 # Sunju Hargun
 
-Sunju Hargun is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA, Sydney on Sat, 28 Nov 2026.
+Sunju Hargun is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at 宀 Club, Hong-kong on Fri, 5 Feb 2027.
 
-Sunju Hargun is a techno and house artist based in Thailand, with 119 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 34 more. Often billed alongside Kia (AU), DJ MARIA. and Woody92. Next up: TBA, Sydney on Sat 28 Nov.
+Sunju Hargun is a techno and house artist based in Thailand, with 119 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 34 more. Often billed alongside Kia (AU), DJ MARIA. and Woody92. Next up: 宀 Club, Hong Kong on Fri 5 Feb.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | TBA | Sydney |
 | Fri, 5 Feb 2027 | 宀 Club | Hong-kong |
 | Fri, 12 Feb 2027 | Ya Teng Homestay | Thailand |
 
 ## Recently played
 
+- TBA, Sydney · Sat, 28 Nov 2026
 - The Wildlands, Melbourne · Fri, 20 Nov 2026
 - Collingwood Basement, Melbourne · Fri, 20 Nov 2026
 - Exit Reality, Singapore · Fri, 13 Nov 2026
@@ -21,10 +21,9 @@ Sunju Hargun is a techno and house artist based in Thailand, with 119 gigs on so
 - RADION, Amsterdam · Sat, 24 Oct 2026
 - De Thomaskerk, Amsterdam · Fri, 23 Oct 2026
 - Somewhere in the Mountains., Bali · Fri, 25 Sept 2026
-- Final, Taipei · Sat, 12 Sept 2026
 
 ## Shares bills with
 
 Kia (AU), DJ MARIA., Woody92
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sunjuhargun/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sunjuhargun/)*

@@ -1,6 +1,6 @@
 # Monsieurmadam
 
-Monsieurmadam is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Proto Studio, Montreal on Sun, 29 Nov 2026.
+Monsieurmadam is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Proto Studio, Montreal on Sun, 29 Nov 2026.
 
 Monsieurmadam is a techno and club artist based in Canada, with 50 gigs on soundcheck across Montreal and Toronto. Often billed alongside Ekitwanda, CrisseMarqueur and nastygloss. Next up: Proto Studio, Montreal on Sun 29 Nov.
 
@@ -25,4 +25,4 @@ Monsieurmadam is a techno and club artist based in Canada, with 50 gigs on sound
 
 Ekitwanda, CrisseMarqueur, nastygloss
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/monsieurmadam/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/monsieurmadam/)*

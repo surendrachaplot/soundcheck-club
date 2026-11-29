@@ -1,6 +1,6 @@
 # VIØLITAS
 
-VIØLITAS is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Void Club, Berlin on Sat, 12 Dec 2026.
+VIØLITAS is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Void Club, Berlin on Sat, 12 Dec 2026.
 
 VIØLITAS is a techno and trance artist based in Germany, with 4 gigs on soundcheck across Berlin. Often billed alongside Brizze, Sonse and cee_ohh. Next up: Void Club, Berlin on Sat 12 Dec.
 
@@ -20,4 +20,4 @@ VIØLITAS is a techno and trance artist based in Germany, with 4 gigs on soundch
 
 Brizze, Sonse, cee_ohh
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/violitas/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/violitas/)*

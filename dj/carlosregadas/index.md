@@ -1,6 +1,6 @@
 # Carlos Regadas
 
-Carlos Regadas is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Maria Pistolas, Porto on Sat, 5 Dec 2026.
+Carlos Regadas is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Maria Pistolas, Porto on Sat, 5 Dec 2026.
 
 Carlos Regadas is a house and techno artist based in Portugal, with 41 gigs on soundcheck across Barcelona, Lisbon and Porto. Often billed alongside Pedro Tabuada, DJ Nox and 9T2. Next up: Maria Pistolas, Porto on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Carlos Regadas is a house and techno artist based in Portugal, with 41 gigs on s
 
 Pedro Tabuada, DJ Nox, 9T2
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carlosregadas/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carlosregadas/)*

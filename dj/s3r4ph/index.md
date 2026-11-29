@@ -1,6 +1,6 @@
 # S3R4PH
 
-S3R4PH is a Electro and House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Live Haus, Tokyo on Fri, 4 Dec 2026.
+S3R4PH is a Electro and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Live Haus, Tokyo on Fri, 4 Dec 2026.
 
 S3R4PH is an electro and house artist based in Japan, with 4 gigs on soundcheck across Tokyo. Often billed alongside Kazuki Sasaki(SYNERGISTIC), Acrocanthosaurus and Andrew (TREKKIE TRAX). Next up: Live Haus, Tokyo on Fri 4 Dec.
 
@@ -20,4 +20,4 @@ S3R4PH is an electro and house artist based in Japan, with 4 gigs on soundcheck 
 
 Kazuki Sasaki(SYNERGISTIC), Acrocanthosaurus, Andrew (TREKKIE TRAX)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/s3r4ph/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/s3r4ph/)*

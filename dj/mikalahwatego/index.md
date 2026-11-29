@@ -1,6 +1,6 @@
 # Mikalah Watego
 
-Mikalah Watego is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
+Mikalah Watego is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
 
 Mikalah Watego is a house and techno artist based in Australia, with 46 gigs on soundcheck across Brisbane, Byron Bay, Melbourne and Sydney. Often billed alongside Moopie, DAWS and Hasvat Informant. Next up: Lardner Park, Melbourne on Fri 27 Nov.
 
@@ -33,4 +33,4 @@ Mikalah Watego is a house and techno artist based in Australia, with 46 gigs on 
 
 Moopie, DAWS, Hasvat Informant
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mikalahwatego/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mikalahwatego/)*

@@ -1,6 +1,6 @@
 # changeofheart
 
-changeofheart is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 23 Nov 2026. Next at Vauxhall Arches, London on Fri, 11 Dec 2026.
+changeofheart is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Vauxhall Arches, London on Fri, 11 Dec 2026.
 
 changeofheart is an electronic artist based in United Kingdom, with 1 gig on soundcheck across London. Often billed alongside Compulsive Leia, EVIL THWEK and Gammer. Next up: Vauxhall Arches, London on Fri 11 Dec.
 
@@ -14,4 +14,4 @@ changeofheart is an electronic artist based in United Kingdom, with 1 gig on sou
 
 Compulsive Leia, EVIL THWEK, Gammer
 
-*Updated Mon, 23 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/changeofheart/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/changeofheart/)*

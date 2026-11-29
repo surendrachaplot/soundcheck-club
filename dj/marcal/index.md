@@ -1,8 +1,8 @@
 # Marcal
 
-Marcal is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Post Bar, Helsinki on Fri, 4 Dec 2026.
+Marcal is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Post Bar, Helsinki on Fri, 4 Dec 2026.
 
-Marcal is a techno and house artist based in Brazil, with 122 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 56 more. Often billed alongside Ignez, Amotik and Efdemin. Next up: Post Bar, Helsinki on Fri 4 Dec.
+Marcal is a techno and house artist based in Brazil, with 123 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 57 more. Often billed alongside Ignez, Amotik and Efdemin. Next up: Post Bar, Helsinki on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Marcal is a techno and house artist based in Brazil, with 122 gigs on soundcheck
 | Fri, 4 Dec 2026 | Post Bar | Helsinki |
 | Sat, 12 Dec 2026 | Gare Porto | Porto |
 | Fri, 18 Dec 2026 | Jasna 1 | Warsaw |
+| Sat, 19 Dec 2026 | Crackhouse | Gdansk |
 | Sun, 20 Dec 2026 | Chinastraat | Ghent |
 | Sat, 26 Dec 2026 | Berghain / Panorama Bar / Säule | Berlin |
 | Thu, 31 Dec 2026 | TBA - Lisboa | Lisbon |
@@ -33,4 +34,4 @@ Marcal is a techno and house artist based in Brazil, with 122 gigs on soundcheck
 
 Ignez, Amotik, Efdemin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marcal/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marcal/)*

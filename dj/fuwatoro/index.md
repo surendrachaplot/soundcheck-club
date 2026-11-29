@@ -1,6 +1,6 @@
 # Fuwatoro
 
-Fuwatoro is a Club and Pop artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at ZEROTOKYO, Tokyo on Wed, 30 Dec 2026.
+Fuwatoro is a Club and Pop artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at ZEROTOKYO, Tokyo on Wed, 30 Dec 2026.
 
 Fuwatoro is a club and pop artist based in Japan, with 5 gigs on soundcheck across Tokyo. Often billed alongside HEAVEN'S GATE CREW, AIOT and ATMK. Next up: ZEROTOKYO, Tokyo on Wed 30 Dec.
 
@@ -21,4 +21,4 @@ Fuwatoro is a club and pop artist based in Japan, with 5 gigs on soundcheck acro
 
 HEAVEN'S GATE CREW, AIOT, ATMK
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fuwatoro/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fuwatoro/)*

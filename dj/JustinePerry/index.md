@@ -1,14 +1,13 @@
 # Justine Perry
 
-Justine Perry is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at objekt klein a, Dresden on Sat, 28 Nov 2026.
+Justine Perry is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Powered by: Void Acoustics, Madrid on Fri, 11 Dec 2026.
 
-Justine Perry is a techno and house artist based in France, with 191 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 56 more. Often billed alongside Paula Koski, Blasha & Allatt and Setaoc Mass. Next up: objekt klein a, Dresden on Sat 28 Nov.
+Justine Perry is a techno and house artist based in France, with 191 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 56 more. Often billed alongside Paula Koski, Blasha & Allatt and Setaoc Mass. Next up: TBA - Powered by: Void Acoustics, Madrid on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | objekt klein a | Dresden |
 | Fri, 11 Dec 2026 | TBA - Powered by: Void Acoustics | Madrid |
 | Sat, 19 Dec 2026 | RSO.BERLIN | Berlin |
 | Sat, 19 Dec 2026 | Tresor.West | Dortmund / Essen |
@@ -19,6 +18,7 @@ Justine Perry is a techno and house artist based in France, with 191 gigs on sou
 
 ## Recently played
 
+- objekt klein a, Dresden · Sat, 28 Nov 2026
 - Tanzhaus West, Frankfurt · Fri, 20 Nov 2026
 - NWHR, Montreal · Sat, 14 Nov 2026
 - BASEMENT, New York City · Fri, 13 Nov 2026
@@ -26,10 +26,9 @@ Justine Perry is a techno and house artist based in France, with 191 gigs on sou
 - TRAUM, Antwerp · Fri, 30 Oct 2026
 - RADION, Amsterdam · Fri, 23 Oct 2026
 - TILLATEC, Amsterdam · Thu, 22 Oct 2026
-- Berghain | Panorama Bar | Säule, Berlin · Sat, 17 Oct 2026
 
 ## Shares bills with
 
 Paula Koski, Blasha & Allatt, Setaoc Mass
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/JustinePerry/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/JustinePerry/)*

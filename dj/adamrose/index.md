@@ -1,6 +1,6 @@
 # Adam Rose
 
-Adam Rose is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - DTLA, Los Angeles on Fri, 15 Jan 2027.
+Adam Rose is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - DTLA, Los Angeles on Fri, 15 Jan 2027.
 
 Adam Rose is a house and tech house artist based in United States of America, with 54 gigs on soundcheck across Dublin, Los Angeles, New York City and San Diego and 2 more. Often billed alongside Krane, HALO and MR GREEEG. Next up: TBA - DTLA, Los Angeles on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ Adam Rose is a house and tech house artist based in United States of America, wi
 
 Krane, HALO, MR GREEEG
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adamrose/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adamrose/)*

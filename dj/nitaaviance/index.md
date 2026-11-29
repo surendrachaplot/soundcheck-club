@@ -1,6 +1,6 @@
 # Nita Aviance
 
-Nita Aviance is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at 314 Scholes, New York City on Sun, 3 Jan 2027.
+Nita Aviance is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at 314 Scholes, New York City on Sun, 3 Jan 2027.
 
 Nita Aviance is a house and techno artist based in United States of America, with 101 gigs on soundcheck across Chicago, Detroit, Leipzig and London and 5 more. Often billed alongside Will Automagic, The Carry Nation and Alissa Brianna. Next up: 314 Scholes, New York City on Sun 3 Jan.
 
@@ -26,4 +26,4 @@ Nita Aviance is a house and techno artist based in United States of America, wit
 
 Will Automagic, The Carry Nation, Alissa Brianna
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nitaaviance/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nitaaviance/)*

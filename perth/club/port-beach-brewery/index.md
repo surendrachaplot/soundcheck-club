@@ -1,6 +1,6 @@
 # Port Beach Brewery
 
-Port Beach Brewery is a music venue in Perth with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Defected Perth 2026" on Sat, 5 Dec 2026.
+Port Beach Brewery is a music venue in Perth with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Defected Perth 2026" on Sat, 5 Dec 2026.
 
 Port Beach Brewery is a music venue in Perth listed on soundcheck. 7 upcoming gigs, with line-ups including Aline Rocha, Chicane, David Penn and Dr Packer and 2 more. See dates, start times and who's playing. Port Beach Brewery, 44 Tydeman Road, Fremantle, WA 6169, Australia.
 
@@ -20,4 +20,4 @@ Port Beach Brewery is a music venue in Perth listed on soundcheck. 7 upcoming gi
 
 Port Beach Brewery, 44 Tydeman Road, Fremantle, WA 6169, Australia, Perth
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/perth/club/port-beach-brewery/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/perth/club/port-beach-brewery/)*

@@ -1,8 +1,8 @@
 # KitKatClub
 
-KitKatClub is a music venue in Berlin with 21 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Nachspiel" on Sun, 29 Nov 2026.
+KitKatClub is a music venue in Berlin with 25 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Nachspiel" on Sun, 29 Nov 2026.
 
-KitKatClub is a music venue in Berlin listed on soundcheck. 21 upcoming gigs, with line-ups including ADAM MUNNINGS, Ahanjack, ANNARA and Anna Tur and 2 more. See dates, start times and who's playing. Köpenicker Strasse 76; Mitte; 10179 Berlin; Germany.
+KitKatClub is a music venue in Berlin listed on soundcheck. 25 upcoming gigs, with line-ups including ADAM MUNNINGS, Ahanjack, ANNARA and Anna Tur and 2 more. See dates, start times and who's playing. Köpenicker Strasse 76; Mitte; 10179 Berlin; Germany.
 
 ## What's on
 
@@ -23,4 +23,4 @@ KitKatClub is a music venue in Berlin listed on soundcheck. 21 upcoming gigs, wi
 
 Köpenicker Strasse 76; Mitte; 10179 Berlin; Germany, Berlin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/kitkatclub/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/kitkatclub/)*

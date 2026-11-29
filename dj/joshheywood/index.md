@@ -1,6 +1,6 @@
 # Josh Heywood
 
-Josh Heywood is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
+Josh Heywood is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
 
 Josh Heywood is a techno and house artist based in Australia, with 66 gigs on soundcheck across Auckland, Berlin, Brisbane and Canberra and 6 more. Often billed alongside Etwas, HYBE and Matteo Freyrie. Next up: Lardner Park, Melbourne on Fri 27 Nov.
 
@@ -29,4 +29,4 @@ Josh Heywood is a techno and house artist based in Australia, with 66 gigs on so
 
 Etwas, HYBE, Matteo Freyrie
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joshheywood/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joshheywood/)*

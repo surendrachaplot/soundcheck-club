@@ -1,6 +1,6 @@
 # Mystic Tea Party
 
-Mystic Tea Party is a Electronica and Pop artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Hotel Hollywood, Sydney on Fri, 4 Dec 2026.
+Mystic Tea Party is a Electronica and Pop artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hotel Hollywood, Sydney on Fri, 4 Dec 2026.
 
 Mystic Tea Party is an electronica and pop artist, with 4 gigs on soundcheck across Canberra, London, Melbourne and Sydney. Next up: Hotel Hollywood, Sydney on Fri 4 Dec.
 
@@ -13,6 +13,7 @@ Mystic Tea Party is an electronica and pop artist, with 4 gigs on soundcheck acr
 
 ## Recently played
 
+- Yah Yah's, Melbourne · Sat, 28 Nov 2026
 - Paper Dress Vintage, London · Wed, 6 Aug 2025
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mysticteaparty/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mysticteaparty/)*

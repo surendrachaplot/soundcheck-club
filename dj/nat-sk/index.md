@@ -1,6 +1,6 @@
 # NAT (SK)
 
-NAT (SK) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Hangaren, Copenhagen on Sat, 5 Dec 2026.
+NAT (SK) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hangaren, Copenhagen on Sat, 5 Dec 2026.
 
 NAT (SK) is a house and techno artist based in Slovakia, with 59 gigs on soundcheck across Berlin, Copenhagen, New York City and Prague and 2 more. Often billed alongside YOON, Pelzman and B From E. Next up: Hangaren, Copenhagen on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ NAT (SK) is a house and techno artist based in Slovakia, with 59 gigs on soundch
 
 YOON, Pelzman, B From E
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nat-sk/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nat-sk/)*

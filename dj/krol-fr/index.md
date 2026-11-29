@@ -1,14 +1,13 @@
 # Krol
 
-Krol is a House and Minimal artist with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA, Bogotá on Sat, 28 Nov 2026.
+Krol is a House and Minimal artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
-Krol is a house and minimal artist based in France, with 74 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 14 more. Often billed alongside Aline Umber, Aline Brooklyn and Aman Umber. Next up: TBA, Bogotá on Sat 28 Nov.
+Krol is a house and minimal artist based in France, with 74 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 14 more. Often billed alongside Aline Umber, Aline Brooklyn and Aman Umber. Next up: Factory Town, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | TBA | Bogotá |
 | Wed, 2 Dec 2026 | Factory Town | Miami |
 | Fri, 4 Dec 2026 | Green Room NYC | New-york-city |
 | Sat, 5 Dec 2026 | Factory Town | Miami |
@@ -17,6 +16,7 @@ Krol is a house and minimal artist based in France, with 74 gigs on soundcheck a
 
 ## Recently played
 
+- TBA, Bogotá · Sat, 28 Nov 2026
 - HI IM SCI, Medellin · Thu, 26 Nov 2026
 - Club Space Miami, Miami · Sun, 22 Nov 2026
 - Platforma Wolff, Bucharest · Fri, 20 Nov 2026
@@ -24,10 +24,9 @@ Krol is a house and minimal artist based in France, with 74 gigs on soundcheck a
 - One Resort, Tunisia · Thu, 5 Nov 2026
 - Brooklyn Storehouse, New York City · Sat, 31 Oct 2026
 - Jolene Downtown Miami, Miami · Thu, 29 Oct 2026
-- Peter de Grote, Amsterdam · Fri, 23 Oct 2026
 
 ## Shares bills with
 
 Aline Umber, Aline Brooklyn, Aman Umber
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/krol-fr/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/krol-fr/)*

@@ -1,6 +1,6 @@
 # Randomdoug
 
-Randomdoug is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Wiggle Room, Toronto on Thu, 31 Dec 2026.
+Randomdoug is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Wiggle Room, Toronto on Thu, 31 Dec 2026.
 
 Randomdoug is a tech house and house artist based in Canada, with 53 gigs on soundcheck across Toronto. Often billed alongside Tyler Hill, Manzone & Strong and TAKiN. Next up: Wiggle Room, Toronto on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Randomdoug is a tech house and house artist based in Canada, with 53 gigs on sou
 
 Tyler Hill, Manzone & Strong, TAKiN
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/randomdoug/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/randomdoug/)*

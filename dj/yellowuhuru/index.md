@@ -1,6 +1,6 @@
 # YELLOWUHURU
 
-YELLOWUHURU is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Enter Shibuya, Tokyo on Thu, 10 Dec 2026.
+YELLOWUHURU is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Enter Shibuya, Tokyo on Thu, 10 Dec 2026.
 
 YELLOWUHURU is a house and techno artist based in Japan, with 214 gigs on soundcheck across Bangkok, Berlin, Hanoi and Hong Kong and 9 more. Often billed alongside suimin, YAMARCHY and bungo. Next up: Enter Shibuya, Tokyo on Thu 10 Dec.
 
@@ -26,4 +26,4 @@ YELLOWUHURU is a house and techno artist based in Japan, with 214 gigs on soundc
 
 suimin, YAMARCHY, bungo
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yellowuhuru/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yellowuhuru/)*

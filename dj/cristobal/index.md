@@ -1,6 +1,6 @@
 # Cristobal
 
-Cristobal is a Electro and Tech House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Nido Marseille, Marseille on Sat, 28 Nov 2026.
+Cristobal is a Electro and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Nido Marseille, Marseille on Sat, 28 Nov 2026.
 
 Cristobal is an electro and tech house artist based in France, with 23 gigs on soundcheck across Berlin, Bordeaux, London and Lyon and 4 more. Often billed alongside Cess, Duane and Alyhas. Next up: Nido Marseille, Marseille on Sat 28 Nov.
 
@@ -12,6 +12,7 @@ Cristobal is an electro and tech house artist based in France, with 23 gigs on s
 
 ## Recently played
 
+- Nido Marseille, Marseille · Sat, 28 Nov 2026
 - Nido Marseille, Marseille · Tue, 10 Nov 2026
 - MS Club, Marseille · Sat, 17 Oct 2026
 - MS Club, Marseille · Sat, 15 Aug 2026
@@ -19,10 +20,9 @@ Cristobal is an electro and tech house artist based in France, with 23 gigs on s
 - Radio Pirate, Paris · Sat, 27 Jun 2026
 - Gaffe, London · Thu, 1 Jan 2026
 - Les Vivres de l'Art, Bordeaux · Sat, 6 Dec 2025
-- TBA - Citadelle de Marseille, Marseille · Sat, 23 Aug 2025
 
 ## Shares bills with
 
 Cess (2), Duane, Alyhas
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cristobal/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cristobal/)*

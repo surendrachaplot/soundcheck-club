@@ -1,14 +1,13 @@
 # Tsuyoshi Suzuki
 
-Tsuyoshi Suzuki is a Psytrance and Techno artist with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Club Daphnia, Osaka on Sat, 28 Nov 2026.
+Tsuyoshi Suzuki is a Psytrance and Techno artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Koenji Cave, Tokyo on Sat, 5 Dec 2026.
 
-Tsuyoshi Suzuki is a psytrance and techno artist based in Japan, with 60 gigs on soundcheck across Athens, Beijing, Kanto and Melbourne and 2 more. Often billed alongside Drunken Kong, ERIMIYA and BERLINER KINDL. Next up: Club Daphnia, Osaka on Sat 28 Nov.
+Tsuyoshi Suzuki is a psytrance and techno artist based in Japan, with 60 gigs on soundcheck across Athens, Beijing, Kanto and Melbourne and 2 more. Often billed alongside Drunken Kong, ERIMIYA and BERLINER KINDL. Next up: Koenji Cave, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Club Daphnia | Osaka |
 | Sat, 5 Dec 2026 | Koenji Cave | Tokyo |
 | Tue, 29 Dec 2026 | WOMB | Tokyo |
 | Thu, 31 Dec 2026 | R Lounge | Tokyo |
@@ -18,6 +17,7 @@ Tsuyoshi Suzuki is a psytrance and techno artist based in Japan, with 60 gigs on
 
 ## Recently played
 
+- Club Daphnia, Osaka · Sat, 28 Nov 2026
 - Kobu Camp Village, Kanto · Sat, 21 Nov 2026
 - Joule, Osaka · Sat, 14 Nov 2026
 - Triangle, Osaka · Sat, 14 Nov 2026
@@ -25,10 +25,9 @@ Tsuyoshi Suzuki is a psytrance and techno artist based in Japan, with 60 gigs on
 - Koenji Cave, Tokyo · Sat, 31 Oct 2026
 - Bolivar Beach Bar, Athens · Sat, 10 Oct 2026
 - R Lounge, Tokyo · Fri, 26 Jun 2026
-- ZEROTOKYO, Tokyo · Sat, 13 Jun 2026
 
 ## Shares bills with
 
 Drunken Kong, ERIMIYA, BERLINER KINDL
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tsuyoshi/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tsuyoshi/)*

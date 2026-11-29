@@ -1,6 +1,6 @@
 # Torn (RU)
 
-Torn (RU) is a Acid and Experimental artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Kantine am Berghain, Berlin on Thu, 4 Mar 2027.
+Torn (RU) is a Acid and Experimental artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Kantine am Berghain, Berlin on Thu, 4 Mar 2027.
 
 Torn (RU) is an acid and experimental artist based in Russia, with 4 gigs on soundcheck across Berlin. Often billed alongside Alex Pastore, DAHRAXT and Vū. Next up: Kantine am Berghain, Berlin on Thu 4 Mar.
 
@@ -20,4 +20,4 @@ Torn (RU) is an acid and experimental artist based in Russia, with 4 gigs on sou
 
 Alex Pastore, DAHRAXT, Vū
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/torn-ru/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/torn-ru/)*

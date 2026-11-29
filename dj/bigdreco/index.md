@@ -1,6 +1,6 @@
 # BIG DRECO
 
-BIG DRECO is a Drum & Bass and Jazz artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Rolling Stock, London on Sat, 5 Dec 2026.
+BIG DRECO is a Drum & Bass and Jazz artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Rolling Stock, London on Sat, 5 Dec 2026.
 
 BIG DRECO is a drum & bass and jazz artist based in United Kingdom, with 10 gigs on soundcheck across London and Manchester. Often billed alongside Chedda Bred, limi and AUKA. Next up: Rolling Stock, London on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ BIG DRECO is a drum & bass and jazz artist based in United Kingdom, with 10 gigs
 
 Chedda Bred, limi, AUKA
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bigdreco/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bigdreco/)*

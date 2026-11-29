@@ -1,14 +1,13 @@
 # Soul Mass Transit System
 
-Soul Mass Transit System is a Garage and House artist with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Cardiff Students' Union - The Great Hall, Cardiff on Sat, 28 Nov 2026.
+Soul Mass Transit System is a Garage and House artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Digital, Newcastle on Fri, 4 Dec 2026.
 
-Soul Mass Transit System is a garage and house artist based in United Kingdom, with 167 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Auckland and 42 more. Often billed alongside Silva Bumpa, Dr Dubplate and Faster Horses. Next up: Cardiff Students' Union - The Great Hall, Cardiff on Sat 28 Nov.
+Soul Mass Transit System is a garage and house artist based in United Kingdom, with 167 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Auckland and 42 more. Often billed alongside Silva Bumpa, Dr Dubplate and Faster Horses. Next up: Digital, Newcastle on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Cardiff Students' Union - The Great Hall | Cardiff |
 | Fri, 4 Dec 2026 | Digital | Newcastle |
 | Mon, 28 Dec 2026 | Glenworth Valley | Sydney |
 | Mon, 28 Dec 2026 | Barunah Plains | Victoria |
@@ -20,6 +19,7 @@ Soul Mass Transit System is a garage and house artist based in United Kingdom, w
 
 ## Recently played
 
+- Cardiff Students' Union - The Great Hall, Cardiff · Sat, 28 Nov 2026
 - block., Dublin · Sat, 21 Nov 2026
 - Kapsule, Liverpool · Sat, 14 Nov 2026
 - La Cheetah Club, Glasgow · Fri, 13 Nov 2026
@@ -27,10 +27,9 @@ Soul Mass Transit System is a garage and house artist based in United Kingdom, w
 - Sneaky Pete's, Edinburgh · Tue, 3 Nov 2026
 - Quarters, Brighton · Sat, 31 Oct 2026
 - Hope House, Leeds · Fri, 30 Oct 2026
-- Basement Amsterdam, Amsterdam · Sat, 24 Oct 2026
 
 ## Shares bills with
 
 Silva Bumpa, Dr Dubplate, Faster Horses
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/soulmasstransitsystem/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/soulmasstransitsystem/)*

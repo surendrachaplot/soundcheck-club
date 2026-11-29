@@ -1,14 +1,13 @@
 # Grub Records
 
-Grub Records is a music venue in Sheffield with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "N-C presents" on Sat, 28 Nov 2026.
+Grub Records is a music venue in Sheffield with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Sleazy Peelers (03) - Grub Records Debut" on Sat, 5 Dec 2026.
 
-Grub Records is a music venue in Sheffield listed on soundcheck. 6 upcoming gigs, with line-ups including Jodie-Tyler, Paniolo and Robyn Jade. See dates, start times and who's playing. Grub Records, 586 Queens Road, Lowfield, Sheffield, S2 4DU.
+Grub Records is a music venue in Sheffield listed on soundcheck. 5 upcoming gigs, with line-ups including Jodie-Tyler, Paniolo and Robyn Jade. See dates, start times and who's playing. Grub Records, 586 Queens Road, Lowfield, Sheffield, S2 4DU.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | N-C presents |  |
 | Sat, 5 Dec 2026 | Sleazy Peelers (03) - Grub Records Debut | Paniolo |
 | Thu, 10 Dec 2026 | Sound Systems Change - The Opus Christmas Party |  |
 | Sat, 12 Dec 2026 | Good Housekeeping | Jodie-Tyler, Robyn Jade |
@@ -19,4 +18,4 @@ Grub Records is a music venue in Sheffield listed on soundcheck. 6 upcoming gigs
 
 Grub Records, 586 Queens Road, Lowfield, Sheffield, S2 4DU, Sheffield
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/sheffield/club/grub-records/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/sheffield/club/grub-records/)*

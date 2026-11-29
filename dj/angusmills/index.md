@@ -1,14 +1,13 @@
 # Angus Mills
 
-Angus Mills is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA, Sydney on Sun, 29 Nov 2026.
+Angus Mills is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Sydney on Sun, 6 Dec 2026.
 
-Angus Mills is a techno and house artist based in Australia, with 17 gigs on soundcheck across Byron Bay, Canberra and Sydney. Often billed alongside Cousin, Mazzacles and Claire O'Brien. Next up: TBA, Sydney on Sun 29 Nov.
+Angus Mills is a techno and house artist based in Australia, with 17 gigs on soundcheck across Byron Bay, Canberra and Sydney. Often billed alongside Cousin, Mazzacles and Claire O'Brien. Next up: TBA, Sydney on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | TBA | Sydney |
 | Sun, 6 Dec 2026 | TBA | Sydney |
 
 ## Recently played
@@ -26,4 +25,4 @@ Angus Mills is a techno and house artist based in Australia, with 17 gigs on sou
 
 Cousin, Mazzacles, Claire O'Brien
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/angusmills/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/angusmills/)*

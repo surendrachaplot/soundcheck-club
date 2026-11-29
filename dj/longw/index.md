@@ -1,6 +1,6 @@
 # long w
 
-long w is a Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at SCHRON, Poznan on Fri, 4 Dec 2026.
+long w is a Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at SCHRON, Poznan on Fri, 4 Dec 2026.
 
 long w is a bass and dubstep artist based in Poland, with 28 gigs on soundcheck across Poland, Poznan and Warsaw. Often billed alongside SHHME, Some Guest and Muzaman. Next up: SCHRON, Poznan on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ long w is a bass and dubstep artist based in Poland, with 28 gigs on soundcheck 
 
 SHHME, Some Guest, Muzaman
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/longw/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/longw/)*

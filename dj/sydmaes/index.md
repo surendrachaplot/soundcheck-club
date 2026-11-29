@@ -1,6 +1,6 @@
 # Syd Maes
 
-Syd Maes is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Secret Terrace, Poble Nou, Barcelona on Sat, 12 Dec 2026.
+Syd Maes is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Secret Terrace, Poble Nou, Barcelona on Sat, 12 Dec 2026.
 
 Syd Maes is a house and electronica artist based in Italy, with 5 gigs on soundcheck across Barcelona. Often billed alongside Jeep. Next up: TBA - Secret Terrace, Poble Nou, Barcelona on Sat 12 Dec.
 
@@ -21,4 +21,4 @@ Syd Maes is a house and electronica artist based in Italy, with 5 gigs on soundc
 
 Jeep
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sydmaes/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sydmaes/)*

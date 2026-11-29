@@ -1,6 +1,6 @@
 # safire
 
-safire is a Drum & Bass and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at QQQ ST. Park, Melbourne on Fri, 4 Dec 2026.
+safire is a Drum & Bass and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at QQQ ST. Park, Melbourne on Fri, 4 Dec 2026.
 
 safire is a drum & bass and dubstep artist based in Australia, with 23 gigs on soundcheck across Auckland, Christchurch and Melbourne. Often billed alongside MELTA, Sistym and Azifm. Next up: QQQ ST. Park, Melbourne on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ safire is a drum & bass and dubstep artist based in Australia, with 23 gigs on s
 
 MELTA, Sistym, Azifm
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/safire/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/safire/)*

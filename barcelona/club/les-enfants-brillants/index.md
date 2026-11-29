@@ -1,14 +1,13 @@
 # Les Enfants Brillants
 
-Les Enfants Brillants is a music venue in Barcelona with 21 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Les Enfants pres. Z@p All Night Long" on Sat, 28 Nov 2026.
+Les Enfants Brillants is a music venue in Barcelona with 20 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Noizer pres. Temudo + Valentina Cordido" on Thu, 3 Dec 2026.
 
-Les Enfants Brillants is a music venue in Barcelona listed on soundcheck. 21 upcoming gigs, with line-ups including Aaryon, Alex Pott, Anah and Angel D'lite and 2 more. See dates, start times and who's playing. Carrer de Guàrdia, 3, 08001 Barcelona.
+Les Enfants Brillants is a music venue in Barcelona listed on soundcheck. 20 upcoming gigs, with line-ups including Aaryon, Alex Pott, Anah and Angel D'lite and 2 more. See dates, start times and who's playing. Carrer de Guàrdia, 3, 08001 Barcelona.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Les Enfants pres. Z@p All Night Long | Z@p |
 | Thu, 3 Dec 2026 | Noizer pres. Temudo + Valentina Cordido | Temudo, Valentina Cordido |
 | Fri, 4 Dec 2026 | Les Enfants pres. Brasi, Otis Live and Test13 | Brasi, Otis (BE) |
 | Sat, 5 Dec 2026 | Les Enfants pres. Praslea All Night Long | Praslea |
@@ -18,9 +17,10 @@ Les Enfants Brillants is a music venue in Barcelona listed on soundcheck. 21 upc
 | Fri, 11 Dec 2026 | Cymatix pres. DC Salas live | Anah, DC Salas, Lumiere |
 | Sat, 12 Dec 2026 | Les Enfants pres. Sonja Moonear | Hitch, Sonja Moonear |
 | Thu, 17 Dec 2026 | Noizer pres. Joton + Mark Flecher | Joton, Mark Flecher |
+| Fri, 18 Dec 2026 | Les Enfants pres. Arapu All Night Long | Arapu |
 
 ## Address
 
 Carrer de Guàrdia, 3, 08001 Barcelona, Barcelona
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/les-enfants-brillants/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/les-enfants-brillants/)*

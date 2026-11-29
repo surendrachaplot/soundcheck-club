@@ -1,6 +1,6 @@
 # Martyna Basta
 
-Martyna Basta is a Experimental and Ambient artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Botanique, Brussels on Sat, 28 Nov 2026.
+Martyna Basta is a Experimental and Ambient artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Botanique, Brussels on Sat, 28 Nov 2026.
 
 Martyna Basta is an experimental and ambient artist based in Poland, with 22 gigs on soundcheck across Barcelona, Berlin, Brussels and Frankfurt and 8 more. Often billed alongside Heinali, 2K88 and Deena Abdelwahed. Next up: Botanique, Brussels on Sat 28 Nov.
 
@@ -13,6 +13,7 @@ Martyna Basta is an experimental and ambient artist based in Poland, with 22 gig
 
 ## Recently played
 
+- Botanique, Brussels · Sat, 28 Nov 2026
 - Milton Court Concert Hall, London · Wed, 25 Nov 2026
 - ZIRKA, Munich · Fri, 25 Sept 2026
 - TBA - Fort Sokolnickiego, Czarnieckiego 51, Warsaw · Fri, 18 Sept 2026
@@ -20,10 +21,9 @@ Martyna Basta is an experimental and ambient artist based in Poland, with 22 gig
 - Silent Green, Berlin · Sat, 20 Jun 2026
 - różne lokalizacje / various venues, Warsaw · Mon, 8 Jun 2026
 - Landscape Park Rakov Škocjan, Ljubljana · Fri, 5 Jun 2026
-- Club Cheek, London · Tue, 2 Jun 2026
 
 ## Shares bills with
 
 Heinali, 2K88, Deena Abdelwahed
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/martynabasta/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/martynabasta/)*

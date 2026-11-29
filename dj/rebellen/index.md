@@ -1,6 +1,6 @@
 # Rebellen
 
-Rebellen is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA, Stockholm on Thu, 31 Dec 2026.
+Rebellen is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Stockholm on Thu, 31 Dec 2026.
 
 Rebellen is a techno and progressive house artist based in Sweden, with 16 gigs on soundcheck across Leipzig and Stockholm. Often billed alongside DJ Zeb, Prins Filip and Madeleine Minfalk. Next up: TBA, Stockholm on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Rebellen is a techno and progressive house artist based in Sweden, with 16 gigs 
 
 DJ Zeb, Prins Filip, Madeleine Minfalk
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rebellen/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rebellen/)*

@@ -1,6 +1,6 @@
 # D! Club
 
-D! Club is a music venue in Lausanne with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "KÖLSCH, Einmusik, Alicia Hahn" on Fri, 4 Dec 2026.
+D! Club is a music venue in Lausanne with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "KÖLSCH, Einmusik, Alicia Hahn" on Fri, 4 Dec 2026.
 
 D! Club is a music venue in Lausanne listed on soundcheck. 6 upcoming gigs, with line-ups including Alex Nantaya, Alicia Hahn, Angerfist and Einmusik and 2 more. See dates, start times and who's playing. Place Centrale 1; 1003, Lausanne; Switzerland.
 
@@ -19,4 +19,4 @@ D! Club is a music venue in Lausanne listed on soundcheck. 6 upcoming gigs, with
 
 Place Centrale 1; 1003, Lausanne; Switzerland, Lausanne
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/lausanne/club/d-club/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/lausanne/club/d-club/)*

@@ -1,6 +1,6 @@
 # monielu.h
 
-monielu.h is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Aoyama Hachi, Tokyo on Wed, 2 Dec 2026.
+monielu.h is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Aoyama Hachi, Tokyo on Wed, 2 Dec 2026.
 
 monielu.h is a house and techno artist based in Japan, with 112 gigs on soundcheck across Tokyo. Often billed alongside RAHA, SUETSUGU and RYOHEI. Next up: Aoyama Hachi, Tokyo on Wed 2 Dec.
 
@@ -25,4 +25,4 @@ monielu.h is a house and techno artist based in Japan, with 112 gigs on soundche
 
 RAHA, SUETSUGU, RYOHEI
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/monielu.h/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/monielu.h/)*

@@ -1,6 +1,6 @@
 # Max Dean
 
-Max Dean is a House and Tech House artist with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
+Max Dean is a House and Tech House artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
 
 Max Dean is a house and tech house artist based in United Kingdom, with 249 gigs on soundcheck across Amsterdam, Atlanta, Auckland and Austin and 46 more. Often billed alongside Luke Dean_, Josh Baker and East End Dubs. Next up: Lardner Park, Melbourne on Fri 27 Nov.
 
@@ -9,8 +9,6 @@ Max Dean is a house and tech house artist based in United Kingdom, with 249 gigs
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 27 Nov 2026 | Lardner Park | Melbourne |
-| Sat, 28 Nov 2026 | Ice Cream Factory | Perth |
-| Sat, 28 Nov 2026 | TBA | London |
 | Wed, 2 Dec 2026 | Factory Town | Miami |
 | Sat, 5 Dec 2026 | Factory Town | Miami |
 | Sun, 27 Dec 2026 | Depot Mayfield | Manchester |
@@ -21,17 +19,17 @@ Max Dean is a house and tech house artist based in United Kingdom, with 249 gigs
 
 ## Recently played
 
+- Ice Cream Factory, Perth · Sat, 28 Nov 2026
+- TBA, London · Sat, 28 Nov 2026
 - Lardner Park, Melbourne · Fri, 27 Nov 2026
 - Miami Marketta, Gold-coast · Sun, 22 Nov 2026
 - Fleet Steps - Mrs Macquaries Point, Sydney · Sat, 21 Nov 2026
 - The Ivy, Sydney · Sat, 21 Nov 2026
 - TBA - 546 Collins Street, Melbourne, Melbourne · Fri, 20 Nov 2026
 - Tinker Field, Orlando · Fri, 6 Nov 2026
-- Chelmsford City Racecourse, London · Sun, 1 Nov 2026
-- NDSM Scheepsbouwloods, Amsterdam · Sun, 25 Oct 2026
 
 ## Shares bills with
 
 Luke Dean_, Josh Baker, East End Dubs
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maxdean-uk/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maxdean-uk/)*

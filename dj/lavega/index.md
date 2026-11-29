@@ -1,20 +1,20 @@
 # La Vega
 
-La Vega is a House and Pop artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Green Room NYC, New York City on Sat, 28 Nov 2026.
+La Vega is a House and Pop artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Mood Ring, New York City on Thu, 3 Dec 2026.
 
-La Vega is a house and pop artist based in United States of America, with 81 gigs on soundcheck across Atlanta, Barcelona, Berlin and Detroit and 7 more. Often billed alongside Ree de la Vega, Taradactyl and Jash Jay. Next up: Green Room NYC, New York City on Sat 28 Nov.
+La Vega is a house and pop artist based in United States of America, with 81 gigs on soundcheck across Atlanta, Barcelona, Berlin and Detroit and 7 more. Often billed alongside Ree de la Vega, Taradactyl and Jash Jay. Next up: Mood Ring, New York City on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Green Room NYC | New York City |
 | Thu, 3 Dec 2026 | Mood Ring | New York City |
 | Sat, 5 Dec 2026 | feedbk | New York City |
 | Sat, 2 Jan 2027 | Outer Heaven | New York City |
 
 ## Recently played
 
+- Green Room NYC, New York City · Sat, 28 Nov 2026
 - Mad Radio Miami, Miami · Thu, 26 Nov 2026
 - Jupiter Disco, New York City · Wed, 18 Nov 2026
 - Bossa Nova Civic Club, New York City · Mon, 2 Nov 2026
@@ -22,10 +22,9 @@ La Vega is a house and pop artist based in United States of America, with 81 gig
 - Green Room NYC, New-york-city · Sat, 17 Oct 2026
 - Outer Heaven, New York City · Sun, 11 Oct 2026
 - MAD Radio NYC, New York City · Thu, 8 Oct 2026
-- Dead Letter No. 9, New York City · Sat, 19 Sept 2026
 
 ## Shares bills with
 
 Ree de la Vega, Taradactyl, Jash Jay
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lavega/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lavega/)*

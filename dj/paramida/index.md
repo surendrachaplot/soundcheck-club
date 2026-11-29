@@ -1,6 +1,6 @@
 # PARAMIDA
 
-PARAMIDA is a House and Techno artist with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Kult, Belgrade on Sat, 5 Dec 2026.
+PARAMIDA is a House and Techno artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Kult, Belgrade on Sat, 5 Dec 2026.
 
 PARAMIDA is a house and techno artist based in Germany, with 286 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austria and 65 more. Often billed alongside Alex Kassian, Ryan Elliott and tINI. Next up: Kult, Belgrade on Sat 5 Dec.
 
@@ -34,4 +34,4 @@ PARAMIDA is a house and techno artist based in Germany, with 286 gigs on soundch
 
 Alex Kassian, Ryan Elliott, tINI
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/paramida/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/paramida/)*

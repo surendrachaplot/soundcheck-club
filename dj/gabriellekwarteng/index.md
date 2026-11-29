@@ -1,14 +1,13 @@
 # Gabrielle Kwarteng
 
-Gabrielle Kwarteng is a House and Techno artist with 15 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Mia Mao, Paris on Sat, 28 Nov 2026.
+Gabrielle Kwarteng is a House and Techno artist with 14 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at BASEMENT, New York City on Fri, 4 Dec 2026.
 
-Gabrielle Kwarteng is a house and techno artist based in United States of America, with 286 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Auckland and 80 more. Often billed alongside BASHKKA, Peach and Sedef Adasï. Next up: Mia Mao, Paris on Sat 28 Nov.
+Gabrielle Kwarteng is a house and techno artist based in United States of America, with 286 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Auckland and 80 more. Often billed alongside BASHKKA, Peach and Sedef Adasï. Next up: BASEMENT, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Mia Mao | Paris |
 | Fri, 4 Dec 2026 | BASEMENT | New York City |
 | Sat, 5 Dec 2026 | TBA | Mexico City |
 | Sat, 12 Dec 2026 | Printhouse | Munich |
@@ -20,9 +19,11 @@ Gabrielle Kwarteng is a house and techno artist based in United States of Americ
 | Sat, 27 Feb 2027 | fabric | London |
 | Thu, 4 Mar 2027 | Dom im Berg | Austria |
 | Sat, 15 May 2027 | Plage De Torcy | Paris |
+| Sat, 29 May 2027 | The Pitt Market | Edinburgh |
 
 ## Recently played
 
+- Mia Mao, Paris · Sat, 28 Nov 2026
 - DURO, Milan · Fri, 27 Nov 2026
 - DURO, Milan · Fri, 27 Nov 2026
 - Abercrombie Hotel, Sydney · Sat, 21 Nov 2026
@@ -30,10 +31,9 @@ Gabrielle Kwarteng is a house and techno artist based in United States of Americ
 - Sub Club Melbourne, Melbourne · Fri, 20 Nov 2026
 - Berghain | Panorama Bar | Säule, Berlin · Sat, 14 Nov 2026
 - Nowadays, New York City · Sat, 7 Nov 2026
-- TILLATEC, Amsterdam · Mon, 26 Oct 2026
 
 ## Shares bills with
 
 BASHKKA, Peach, Sedef Adasï
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gabriellekwarteng/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gabriellekwarteng/)*

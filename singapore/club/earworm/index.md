@@ -1,14 +1,13 @@
 # Earworm
 
-Earworm is a music venue in Singapore with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Wormhole: Daryl Knows, Fzpz (live)" on Sat, 28 Nov 2026.
+Earworm is a music venue in Singapore with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Live at the Worm: Mantravine" on Wed, 2 Dec 2026.
 
-Earworm is a music venue in Singapore listed on soundcheck. 10 upcoming gigs, with line-ups including Bongomann, Daryl Knows, Dean Chew and Dexter Colt and 1 more. See dates, start times and who's playing. 16 North Canal Rd, Singapore 048828.
+Earworm is a music venue in Singapore listed on soundcheck. 9 upcoming gigs, with line-ups including Bongomann, Dean Chew, Dexter Colt and TASHASAN. See dates, start times and who's playing. 16 North Canal Rd, Singapore 048828.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Wormhole: Daryl Knows, Fzpz (live) | Daryl Knows |
 | Wed, 2 Dec 2026 | Live at the Worm: Mantravine |  |
 | Fri, 4 Dec 2026 | Wormhole: Dean Chew | Dean Chew |
 | Sat, 5 Dec 2026 | Wormhole: Archie, Dexter Colt | Dexter Colt |
@@ -23,4 +22,4 @@ Earworm is a music venue in Singapore listed on soundcheck. 10 upcoming gigs, wi
 
 16 North Canal Rd, Singapore 048828, Singapore
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/singapore/club/earworm/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/singapore/club/earworm/)*

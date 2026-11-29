@@ -1,6 +1,6 @@
 # Desterro
 
-Desterro is a music venue in Lisbon with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "COMANDANTE: 3° Aniversário (Pt. 3)" on Mon, 30 Nov 2026.
+Desterro is a music venue in Lisbon with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "COMANDANTE: 3° Aniversário (Pt. 3)" on Mon, 30 Nov 2026.
 
 Desterro is a music venue in Lisbon listed on soundcheck. 3 upcoming gigs, with line-ups including 420@ôa, ALISHIA PEAS, DEVANEE and DJ Privilégio and 2 more. See dates, start times and who's playing. Calçada do Desterro nº7 1150-241 Lisbon, Portugal.
 
@@ -16,4 +16,4 @@ Desterro is a music venue in Lisbon listed on soundcheck. 3 upcoming gigs, with 
 
 Calçada do Desterro nº7 1150-241 Lisbon, Portugal, Lisbon
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/desterro/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/desterro/)*

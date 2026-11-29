@@ -1,14 +1,13 @@
 # Partiboi69
 
-Partiboi69 is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Mondo, Madrid on Sat, 28 Nov 2026.
+Partiboi69 is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lofi, Amsterdam on Sun, 29 Nov 2026.
 
-Partiboi69 is a techno and house artist based in Australia, with 231 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Atlanta and 83 more. Often billed alongside Juicy Romance, KETTAMA and DJ Heartstring. Next up: Mondo, Madrid on Sat 28 Nov.
+Partiboi69 is a techno and house artist based in Australia, with 231 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Atlanta and 83 more. Often billed alongside Juicy Romance, KETTAMA and DJ Heartstring. Next up: Lofi, Amsterdam on Sun 29 Nov.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Mondo | Madrid |
 | Sun, 29 Nov 2026 | Lofi | Amsterdam |
 | Fri, 4 Dec 2026 | MFCC Arena | Malta |
 | Fri, 4 Dec 2026 | Nitsa Club | Barcelona |
@@ -19,6 +18,7 @@ Partiboi69 is a techno and house artist based in Australia, with 231 gigs on sou
 
 ## Recently played
 
+- Mondo, Madrid · Sat, 28 Nov 2026
 - The Cause, London · Fri, 27 Nov 2026
 - Smolna, Warsaw · Sat, 21 Nov 2026
 - Fuse, Brussels · Fri, 20 Nov 2026
@@ -26,10 +26,9 @@ Partiboi69 is a techno and house artist based in Australia, with 231 gigs on sou
 - The Limelight, Belfast · Fri, 13 Nov 2026
 - NX Newcastle, Newcastle · Sat, 7 Nov 2026
 - Depot Mayfield, Manchester · Fri, 6 Nov 2026
-- Forte Antenne, Rome · Sat, 31 Oct 2026
 
 ## Shares bills with
 
 Juicy Romance, KETTAMA, DJ Heartstring
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/partiboi69/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/partiboi69/)*

@@ -1,6 +1,6 @@
 # Masquerade at Cellblock Chicago
 
-Masquerade at Cellblock Chicago on Sat 19 Dec, Chicago. 2 artists: Mister Hoochiemama and Mister Wallace. Techno and Club. See the line-up on soundcheck.
+Masquerade at Cellblock Chicago on Sat 19 Dec, Chicago. 4 artists: CQQCHiFRUIT, La Spacer, Mister Hoochiemama and Mister Wallace. Techno and Club. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,8 @@ Masquerade at Cellblock Chicago on Sat 19 Dec, Chicago. 2 artists: Mister Hoochi
 
 ## Line-up
 
+- CQQCHiFRUIT
+- La Spacer
 - Mister Hoochiemama
 - Mister Wallace
 

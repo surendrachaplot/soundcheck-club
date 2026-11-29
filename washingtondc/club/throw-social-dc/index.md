@@ -1,14 +1,13 @@
 # Throw Social DC
 
-Throw Social DC is a music venue in Washington DC with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "nox" on Sat, 28 Nov 2026.
+Throw Social DC is a music venue in Washington DC with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "HVMZA" on Sat, 12 Dec 2026.
 
-Throw Social DC is a music venue in Washington DC listed on soundcheck. 3 upcoming gigs, with line-ups including DJ ZAC and nox. See dates, start times and who's playing. 1401 Okie St NE, Ste #102 Washington D.C. 20002.
+Throw Social DC is a music venue in Washington DC listed on soundcheck. 2 upcoming gigs, with line-ups including DJ ZAC. See dates, start times and who's playing. 1401 Okie St NE, Ste #102 Washington D.C. 20002.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | nox | nox |
 | Sat, 12 Dec 2026 | HVMZA |  |
 | Sat, 20 Feb 2027 | ZAC | DJ ZAC |
 
@@ -16,4 +15,4 @@ Throw Social DC is a music venue in Washington DC listed on soundcheck. 3 upcomi
 
 1401 Okie St NE, Ste #102 Washington D.C. 20002, Washington DC
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/washingtondc/club/throw-social-dc/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/washingtondc/club/throw-social-dc/)*

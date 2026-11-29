@@ -1,6 +1,6 @@
 # Jonny Rock
 
-Jonny Rock is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Los Angeles, Los Angeles on Sat, 28 Nov 2026.
+Jonny Rock is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Los Angeles, Los Angeles on Sat, 28 Nov 2026.
 
 Jonny Rock is a house and techno artist based in United Kingdom, with 132 gigs on soundcheck across Amsterdam, Athens, Atlanta and Barcelona and 34 more. Often billed alongside O.BEE, Tomas Station and Seth Troxler. Next up: TBA - Los Angeles, Los Angeles on Sat 28 Nov.
 
@@ -16,6 +16,7 @@ Jonny Rock is a house and techno artist based in United Kingdom, with 132 gigs o
 
 ## Recently played
 
+- TBA - Los Angeles, Los Angeles · Sat, 28 Nov 2026
 - NT's Loft, London · Sat, 14 Nov 2026
 - Galerie Kurzweil, Darmstadt · Fri, 13 Nov 2026
 - Jaeger, Oslo · Sat, 31 Oct 2026
@@ -23,10 +24,9 @@ Jonny Rock is a house and techno artist based in United Kingdom, with 132 gigs o
 - TBA, Amsterdam · Sat, 24 Oct 2026
 - Studio 508, Amsterdam · Sat, 24 Oct 2026
 - Het Dorp, Amsterdam · Thu, 22 Oct 2026
-- Yellow House, Amsterdam · Thu, 22 Oct 2026
 
 ## Shares bills with
 
 O.BEE, Tomas Station, Seth Troxler
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jonnyrock/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jonnyrock/)*

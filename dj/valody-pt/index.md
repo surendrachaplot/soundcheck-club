@@ -1,14 +1,13 @@
 # Valody
 
-Valody is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at RADION, Amsterdam on Fri, 27 Nov 2026.
+Valody is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Secret Location, Madrid on Sat, 5 Dec 2026.
 
-Valody is a techno and house artist based in Portugal, with 85 gigs on soundcheck across Amsterdam, Berlin, Lisbon and Madrid and 6 more. Often billed alongside Maria Cue, Nacho and Anika Kunst. Next up: RADION, Amsterdam on Fri 27 Nov.
+Valody is a techno and house artist based in Portugal, with 85 gigs on soundcheck across Amsterdam, Berlin, Lisbon and Madrid and 6 more. Often billed alongside Maria Cue, Nacho and Anika Kunst. Next up: TBA - Secret Location, Madrid on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | RADION | Amsterdam |
 | Sat, 5 Dec 2026 | TBA - Secret Location | Madrid |
 | Fri, 11 Dec 2026 | CLUB RAUM | Amsterdam |
 | Fri, 18 Dec 2026 | RADION | Amsterdam |
@@ -29,4 +28,4 @@ Valody is a techno and house artist based in Portugal, with 85 gigs on soundchec
 
 Maria Cue, Nacho, Anika Kunst
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/valody-pt/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/valody-pt/)*

@@ -1,6 +1,6 @@
 # AMT
 
-AMT is a music venue in Berlin with 13 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "TRIEB - KLAPPE ACHTECK" on Sun, 29 Nov 2026.
+AMT is a music venue in Berlin with 13 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "TRIEB - KLAPPE ACHTECK" on Sun, 29 Nov 2026.
 
 AMT is a music venue in Berlin listed on soundcheck. 13 upcoming gigs, with line-ups including ALAN JOE, ALIS., ANAMORPH_ and BAHAA AL DEEN and 2 more. See dates, start times and who's playing.
 
@@ -15,8 +15,8 @@ AMT is a music venue in Berlin listed on soundcheck. 13 upcoming gigs, with line
 | Tue, 8 Dec 2026 | Rx presents: Specific Objects / ANAMORPH/ SOCIAL VLAD  | ANAMORPH_, SOCIAL VLAD, Specific Objects |
 | Fri, 11 Dec 2026 | CLASH | ALAN JOE, Danny Roach, Lucas Abadi |
 | Sat, 12 Dec 2026 | SIN VERGÜENZA | Bamela Paywatch, FORTUNATA, HARRIS (DE), Iguana (2), MYSS KETA, Ojos de miel, SHOKI287 |
-| Tue, 15 Dec 2026 | Rx 008 |  |
+| Tue, 15 Dec 2026 | Rx presents PUTAS VAMPIRAS / CSILLA / RÄK | CSILLA, PUTAS VAMPIRAS, RÄK |
 | Sat, 19 Dec 2026 | LIMAX - Naked Electronic Dance |  |
 | Tue, 22 Dec 2026 | Rx 009 |  |
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/amt/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/amt/)*

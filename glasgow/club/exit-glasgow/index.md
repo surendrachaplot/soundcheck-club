@@ -1,14 +1,13 @@
 # EXIT Glasgow
 
-EXIT Glasgow is a music venue in Glasgow with 12 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "EXIT CLUB" on Sat, 28 Nov 2026.
+EXIT Glasgow is a music venue in Glasgow with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Supertouch 7-11 w/ K Wata [live], Vague Pure Affection [live], 3rdcrush[dj] + performances" on Thu, 3 Dec 2026.
 
-EXIT Glasgow is a music venue in Glasgow listed on soundcheck. 12 upcoming gigs, with line-ups including 3rdcrush, Adrian Skiba, Angel Negrin and Bake and 2 more. See dates, start times and who's playing. 96 Maxwell Street, Glasgow, G1 4EQ.
+EXIT Glasgow is a music venue in Glasgow listed on soundcheck. 11 upcoming gigs, with line-ups including 3rdcrush, Adrian Skiba, Angel Negrin and Bake and 2 more. See dates, start times and who's playing. 96 Maxwell Street, Glasgow, G1 4EQ.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | EXIT CLUB | 3rdcrush, Gloria Rose, HUNTRESS |
 | Thu, 3 Dec 2026 | Supertouch 7-11 w/ K Wata [live], Vague Pure Affection [live], 3rdcrush[dj] + performances | 3rdcrush, K Wata |
 | Fri, 4 Dec 2026 | $HOTTA RAVE | KD22LR, Nusheen, Tom Boogizm |
 | Sat, 5 Dec 2026 | In The ࿓ Spirit ࿓ of EXIT | Bake, Benny Ill, Chicha (2), Horsepower Productions, Libra Esterlina, xivro |
@@ -18,9 +17,10 @@ EXIT Glasgow is a music venue in Glasgow listed on soundcheck. 12 upcoming gigs,
 | Sat, 19 Dec 2026 | Never Forever presents: Skee Mask + C-Frame & Feena + Residents  | C Frame, Feena, Skee Mask |
 | Thu, 31 Dec 2026 | EXIT CLUB: Hogmanay |  |
 | Fri, 1 Jan 2027 | EXIT x HEALTHY New Years Day |  |
+| Sat, 16 Jan 2027 | Crucial Roots Soundsystem | Crucial Roots |
 
 ## Address
 
 96 Maxwell Street, Glasgow, G1 4EQ, Glasgow
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/exit-glasgow/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/exit-glasgow/)*

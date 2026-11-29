@@ -1,15 +1,13 @@
 # XDB
 
-XDB is a Techno and House artist with 11 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Mia Mao, Paris on Sat, 28 Nov 2026.
+XDB is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at FOLD, London on Fri, 4 Dec 2026.
 
-XDB is a techno and house artist based in Germany, with 151 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 42 more. Often billed alongside dj sweet6teen, Edward and Vera. Next up: Mia Mao, Paris on Sat 28 Nov.
+XDB is a techno and house artist based in Germany, with 151 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 42 more. Often billed alongside dj sweet6teen, Edward and Vera. Next up: FOLD, London on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Mia Mao | Paris |
-| Sat, 28 Nov 2026 | TBA - Special Secret Garden. | Barcelona |
 | Fri, 4 Dec 2026 | FOLD | London |
 | Sat, 5 Dec 2026 | Tresor / Globus | Berlin |
 | Fri, 11 Dec 2026 | CLUB RAUM | Amsterdam |
@@ -22,17 +20,17 @@ XDB is a techno and house artist based in Germany, with 151 gigs on soundcheck a
 
 ## Recently played
 
+- Mia Mao, Paris · Sat, 28 Nov 2026
+- TBA - Special Secret Garden., Barcelona · Sat, 28 Nov 2026
 - Post Bar, Helsinki · Sat, 21 Nov 2026
 - Shelter Amsterdam, Amsterdam · Fri, 6 Nov 2026
 - Collect LX Factory, Lisbon · Sat, 31 Oct 2026
 - VENT, Tokyo · Sat, 24 Oct 2026
 - Compufunk Records, Osaka · Fri, 23 Oct 2026
 - ZENNER, Berlin · Fri, 16 Oct 2026
-- Commune Athens, Greece · Sat, 3 Oct 2026
-- DURO, Milan · Fri, 2 Oct 2026
 
 ## Shares bills with
 
 dj sweet6teen, Edward, Vera
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/xdb/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/xdb/)*

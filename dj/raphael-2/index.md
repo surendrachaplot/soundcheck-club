@@ -1,14 +1,15 @@
 # RAPHAËL (2)
 
-RAPHAËL (2) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Koenji Cave, Tokyo on Fri, 11 Dec 2026.
+RAPHAËL (2) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Koenji Cave, Tokyo on Fri, 11 Dec 2026.
 
-RAPHAËL is a house and techno artist based in United States of America, with 17 gigs on soundcheck across Denver, Detroit and Tokyo. Often billed alongside Disc Jockey George, Fullbodydurag and Sheefy McFly. Next up: Koenji Cave, Tokyo on Fri 11 Dec.
+RAPHAËL is a house and techno artist based in United States of America, with 18 gigs on soundcheck across Denver, Detroit and Tokyo. Often billed alongside Disc Jockey George, Sinistarr and Fullbodydurag. Next up: Koenji Cave, Tokyo on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Koenji Cave | Tokyo |
+| Sat, 12 Dec 2026 | SOS | Detroit |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ RAPHAËL is a house and techno artist based in United States of America, with 17
 
 ## Shares bills with
 
-Disc Jockey George, Fullbodydurag, Sheefy McFly
+Disc Jockey George, Sinistarr, Fullbodydurag
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/raphael-2/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/raphael-2/)*

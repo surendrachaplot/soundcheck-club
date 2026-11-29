@@ -1,6 +1,6 @@
 # TBA - Lisboa
 
-TBA - Lisboa is a music venue in Lisbon with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "MOODIE Invites Dana Kuehr & Mimi" on Fri, 4 Dec 2026.
+TBA - Lisboa is a music venue in Lisbon with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "MOODIE Invites Dana Kuehr & Mimi" on Fri, 4 Dec 2026.
 
 TBA - Lisboa is a music venue in Lisbon listed on soundcheck. 3 upcoming gigs, with line-ups including Andion, Billi, Dana Kuehr and Dj Danifox and 2 more. See dates, start times and who's playing. To Be Announced.
 
@@ -16,4 +16,4 @@ TBA - Lisboa is a music venue in Lisbon listed on soundcheck. 3 upcoming gigs, w
 
 To Be Announced, Lisbon
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/tba-lisboa/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/tba-lisboa/)*

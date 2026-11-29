@@ -1,6 +1,6 @@
 # Azzurro
 
-Azzurro is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at BASIS, Utrecht on Thu, 31 Dec 2026.
+Azzurro is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at BASIS, Utrecht on Thu, 31 Dec 2026.
 
 Azzurro is a trance and techno artist based in Netherlands, with 20 gigs on soundcheck across Amsterdam, Bergen, Berlin and Milan and 1 more. Often billed alongside Joris Turenhout, Dark Circles (NL) and GavWhitehouse. Next up: BASIS, Utrecht on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Azzurro is a trance and techno artist based in Netherlands, with 20 gigs on soun
 
 Joris Turenhout, Dark Circles (NL), GavWhitehouse
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/azzurro/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/azzurro/)*

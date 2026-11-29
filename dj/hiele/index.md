@@ -1,6 +1,6 @@
 # Hiele
 
-Hiele is a Experimental and Electro artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Botanique, Brussels on Sat, 28 Nov 2026.
+Hiele is a Experimental and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Botanique, Brussels on Sat, 28 Nov 2026.
 
 Hiele is an experimental and electro artist based in Belgium, with 8 gigs on soundcheck across Amsterdam, Antwerp, Brussels and London and 1 more. Often billed alongside Nosedrip, Voice Actor and Ben Bertrand. Next up: Botanique, Brussels on Sat 28 Nov.
 
@@ -12,6 +12,7 @@ Hiele is an experimental and electro artist based in Belgium, with 8 gigs on sou
 
 ## Recently played
 
+- Botanique, Brussels · Sat, 28 Nov 2026
 - San Francisco, Amsterdam · Sun, 25 Oct 2026
 - La Perle, Brussels · Fri, 11 Sept 2026
 - Le Sample, Paris · Thu, 28 May 2026
@@ -24,4 +25,4 @@ Hiele is an experimental and electro artist based in Belgium, with 8 gigs on sou
 
 Nosedrip, Voice Actor, Ben Bertrand
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hiele/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hiele/)*

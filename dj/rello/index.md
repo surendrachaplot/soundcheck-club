@@ -1,6 +1,6 @@
 # Rello
 
-Rello is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Edge Miami, Miami on Sun, 6 Dec 2026.
+Rello is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Edge Miami, Miami on Sun, 6 Dec 2026.
 
 Rello is a tech house and house artist based in United States of America, with 13 gigs on soundcheck across Austin, Ibiza, Los Angeles and Miami and 3 more. Often billed alongside Ms. Mada, Natalia Roth and Sosa. Next up: Edge Miami, Miami on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Rello is a tech house and house artist based in United States of America, with 1
 
 Ms. Mada, Natalia Roth, Sosa
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rello/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rello/)*

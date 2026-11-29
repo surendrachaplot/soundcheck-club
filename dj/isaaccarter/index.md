@@ -1,14 +1,13 @@
 # Isaac Carter
 
-Isaac Carter is a House and Deep House artist with 11 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Millenium Club, Bologna on Sat, 28 Nov 2026.
+Isaac Carter is a House and Deep House artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Floyd, Miami on Wed, 2 Dec 2026.
 
-Isaac Carter is a house and deep house artist based in United Kingdom, with 109 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 31 more. Often billed alongside Laidlaw, Ella Knight and Enzo Siragusa. Next up: Millenium Club, Bologna on Sat 28 Nov.
+Isaac Carter is a house and deep house artist based in United Kingdom, with 109 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 31 more. Often billed alongside Laidlaw, Ella Knight and Enzo Siragusa. Next up: Floyd, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Millenium Club | Bologna |
 | Wed, 2 Dec 2026 | Floyd | Miami |
 | Thu, 3 Dec 2026 | The Pickle | Miami |
 | Sat, 5 Dec 2026 | Refuge | New York City |
@@ -22,6 +21,7 @@ Isaac Carter is a house and deep house artist based in United Kingdom, with 109 
 
 ## Recently played
 
+- Millenium Club, Bologna · Sat, 28 Nov 2026
 - Lux Fragil, Lisbon · Fri, 27 Nov 2026
 - Vittoria Wharf Studio, London · Sat, 21 Nov 2026
 - Chelmsford City Racecourse, London · Sun, 1 Nov 2026
@@ -29,10 +29,9 @@ Isaac Carter is a house and deep house artist based in United Kingdom, with 109 
 - NDSM Scheepsbouwloods, Amsterdam · Sun, 25 Oct 2026
 - Madam, Amsterdam · Thu, 22 Oct 2026
 - A'DAM Toren, Amsterdam · Wed, 21 Oct 2026
-- The Love Inn, Bristol · Sat, 17 Oct 2026
 
 ## Shares bills with
 
 Laidlaw, Ella Knight, Enzo Siragusa
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/isaaccarter/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/isaaccarter/)*

@@ -1,14 +1,13 @@
 # Bukanyr Boat
 
-Bukanyr Boat is a music venue in Prague with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Fembot, Big Lil, PRDELANZA" on Sat, 28 Nov 2026.
+Bukanyr Boat is a music venue in Prague with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Generate w. Arasion, Hugorieri, Kloos (ES), OWLS, " on Fri, 4 Dec 2026.
 
-Bukanyr Boat is a music venue in Prague listed on soundcheck. 8 upcoming gigs, with line-ups including Arasion, ASCENDER, Big Lil and Biodan and 2 more. See dates, start times and who's playing. Nábřeží Ludvíka Svobody 1, 110 00 Prague, Czech Republic.
+Bukanyr Boat is a music venue in Prague listed on soundcheck. 7 upcoming gigs, with line-ups including Arasion, ASCENDER, Biodan and Blackloud and 2 more. See dates, start times and who's playing. Nábřeží Ludvíka Svobody 1, 110 00 Prague, Czech Republic.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Fembot, Big Lil, PRDELANZA | Big Lil, Fembot, PRDELANZA |
 | Fri, 4 Dec 2026 | Generate w. Arasion, Hugorieri, Kloos (ES), OWLS,  | Arasion, Hugorieri, Kloos, OWLS |
 | Sat, 5 Dec 2026 | Sexy Beats w. Lumiere, Madelaine, EliO | DJ Lumiere |
 | Fri, 11 Dec 2026 | Vivacity w. Cubik, Da Moon, Stessie Tfgn & Lucas Hulan | Cubik, Da Moon, Lucas Hulan, Stessie Tfgn |
@@ -21,4 +20,4 @@ Bukanyr Boat is a music venue in Prague listed on soundcheck. 8 upcoming gigs, w
 
 Nábřeží Ludvíka Svobody 1, 110 00 Prague, Czech Republic, Prague
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/prague/club/bukanyr-boat/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/prague/club/bukanyr-boat/)*

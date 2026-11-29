@@ -1,14 +1,13 @@
 # Kult
 
-Kult is a music venue in Belgrade with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "SACRED SATURDAY pres. VAHICABI" on Sat, 28 Nov 2026.
+Kult is a music venue in Belgrade with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Luton & Šćepa Allnighter" on Fri, 4 Dec 2026.
 
-Kult is a music venue in Belgrade listed on soundcheck. 10 upcoming gigs, with line-ups including Carl Craig, Cosmic G, Cristina Lazic and Dakman and 2 more. See dates, start times and who's playing. Čumićevo sokače 3, 11000 Belgrade, Serbia.
+Kult is a music venue in Belgrade listed on soundcheck. 9 upcoming gigs, with line-ups including Carl Craig, Cosmic G, Cristina Lazic and Dakman and 2 more. See dates, start times and who's playing. Čumićevo sokače 3, 11000 Belgrade, Serbia.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | SACRED SATURDAY pres. VAHICABI | Uroš Glintic |
 | Fri, 4 Dec 2026 | Luton & Šćepa Allnighter | Luton, Scepa |
 | Sat, 5 Dec 2026 | KULT pres. PARAMIDA | Cosmic G, Janko, PARAMIDA |
 | Fri, 11 Dec 2026 | KULT pres. Carl Craig | Carl Craig, Marko Milosavljevic, Nikola Vemic |
@@ -23,4 +22,4 @@ Kult is a music venue in Belgrade listed on soundcheck. 10 upcoming gigs, with l
 
 Čumićevo sokače 3, 11000 Belgrade, Serbia, Belgrade
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/kult/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/kult/)*

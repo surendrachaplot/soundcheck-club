@@ -1,6 +1,6 @@
 # Cobb Douglas
 
-Cobb Douglas is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at ://about blank, Berlin on Fri, 11 Dec 2026.
+Cobb Douglas is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at ://about blank, Berlin on Fri, 11 Dec 2026.
 
 Cobb Douglas is a techno and trance artist based in Spain, with 124 gigs on soundcheck across Barcelona, Belgrade, Berlin and Bogotá and 10 more. Often billed alongside Ozzwald, Stinny Stone and Amøn. Next up: ://about blank, Berlin on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Cobb Douglas is a techno and trance artist based in Spain, with 124 gigs on soun
 
 Ozzwald, Stinny Stone, Amøn
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cobbdouglas/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cobbdouglas/)*

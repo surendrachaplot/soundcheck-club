@@ -1,22 +1,22 @@
 # Tribal
 
-Tribal is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Fri, 27 Nov 2026. Next at Rolling Stock, London on Fri, 27 Nov 2026.
+Tribal is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Take Five Cafe, Bristol on Thu, 31 Dec 2026.
 
-Tribal is a techno and house artist based in United Kingdom, with 3 gigs on soundcheck across Bristol and London. Often billed alongside Cat Caesura, Larnie and Luchik. Next up: Rolling Stock, London on Fri 27 Nov.
+Tribal is a techno and house artist based in United Kingdom, with 3 gigs on soundcheck across Bristol and London. Often billed alongside Cat Caesura, Larnie and Luchik. Next up: Take Five Cafe, Bristol on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Rolling Stock | London |
 | Thu, 31 Dec 2026 | Take Five Cafe | Bristol |
 
 ## Recently played
 
+- Rolling Stock, London · Fri, 27 Nov 2026
 - Take Five Cafe, Bristol · Fri, 23 Oct 2026
 
 ## Shares bills with
 
 Cat Caesura, Larnie, Luchik
 
-*Updated Fri, 27 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tribal/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tribal/)*

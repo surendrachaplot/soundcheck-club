@@ -1,14 +1,13 @@
 # The Great Northern
 
-The Great Northern is a music venue in San Francisco/Oakland with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Polyglamorous x SQUISH: Sides featuring HAAi" on Sat, 28 Nov 2026.
+The Great Northern is a music venue in San Francisco/Oakland with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Opulent Temple & Mioli's 4th Annual Holiday Party with Marten Hørger" on Sat, 5 Dec 2026.
 
-The Great Northern is a music venue in San Francisco/Oakland listed on soundcheck. 9 upcoming gigs, with line-ups including 3kelves, ALEX GOODCAT, ALMAS and Anderson Bourne and 2 more. See dates, start times and who's playing. 119 Utah St, San Francisco, CA 94103.
+The Great Northern is a music venue in San Francisco/Oakland listed on soundcheck. 8 upcoming gigs, with line-ups including 3kelves, ALEX GOODCAT, ALMAS and Anderson Bourne and 2 more. See dates, start times and who's playing. 119 Utah St, San Francisco, CA 94103.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Polyglamorous x SQUISH: Sides featuring HAAi | BEYA, Beverly Chills, HAAi, Just Another Bitch, Mark O'Brien, Papa Xanny, likeholywine, nonsuit |
 | Sat, 5 Dec 2026 | Opulent Temple & Mioli's 4th Annual Holiday Party with Marten Hørger | ALMAS, Anderson Bourne, Emanate, Marten Hørger, Syd Gris |
 | Sat, 5 Dec 2026 | Opulent Temple & Mioli Music's 4th Annual Holiday Party | ALMAS, Anderson Bourne, Emanate, Marten Hørger, Syd Gris |
 | Fri, 11 Dec 2026 | RHONDA: DRAMA (CLUB) - Sleight of Hands - vRok - MPHD - Beverly Chills | Beverly Chills, MPHD, Sleight of Hands, vRok |
@@ -22,4 +21,4 @@ The Great Northern is a music venue in San Francisco/Oakland listed on soundchec
 
 119 Utah St, San Francisco, CA 94103, San Francisco/Oakland
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/the-great-northern/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/the-great-northern/)*

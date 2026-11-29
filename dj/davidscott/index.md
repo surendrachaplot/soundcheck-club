@@ -1,14 +1,15 @@
 # David Scott
 
-David Scott is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Artworks East, London on Sat, 5 Dec 2026.
+David Scott is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Artworks East, London on Sat, 5 Dec 2026.
 
-David Scott is a house and techno artist based in United Kingdom, with 9 gigs on soundcheck across Glasgow and London. Often billed alongside Bonzai Bonner, LEZZER QUEST and Ben Watson. Next up: Artworks East, London on Sat 5 Dec.
+David Scott is a house and techno artist based in United Kingdom, with 10 gigs on soundcheck across Glasgow and London. Often billed alongside Bonzai Bonner, LEZZER QUEST and Ben Watson. Next up: Artworks East, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Artworks East | London |
+| Fri, 26 Feb 2027 | La Cheetah Club | Glasgow |
 | Fri, 26 Mar 2027 | La Cheetah Club | Glasgow |
 
 ## Recently played
@@ -25,4 +26,4 @@ David Scott is a house and techno artist based in United Kingdom, with 9 gigs on
 
 Bonzai Bonner, LEZZER QUEST, Ben Watson
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davidscott/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davidscott/)*

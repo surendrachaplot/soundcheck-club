@@ -1,6 +1,6 @@
 # Ginger Snap
 
-Ginger Snap is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Temple Bar, Detroit on Sat, 5 Dec 2026.
+Ginger Snap is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Temple Bar, Detroit on Sat, 5 Dec 2026.
 
 Ginger Snap is a house and techno artist based in United States of America, with 46 gigs on soundcheck across Detroit. Often billed alongside Hardin, Adriel Fantastique! and Mr. Twista. Next up: Temple Bar, Detroit on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Ginger Snap is a house and techno artist based in United States of America, with
 
 Hardin, Adriel Fantastique!, Mr. Twista
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gingersnap/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gingersnap/)*

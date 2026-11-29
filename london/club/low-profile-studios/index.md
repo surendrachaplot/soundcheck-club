@@ -1,15 +1,13 @@
 # Low Profile Studios
 
-Low Profile Studios is a music venue in London with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Subsume" on Sat, 28 Nov 2026.
+Low Profile Studios is a music venue in London with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "eclipse by ellipsis.ldn" on Fri, 11 Dec 2026.
 
-Low Profile Studios is a music venue in London listed on soundcheck. 5 upcoming gigs, with line-ups including AKnight, ANNX, Chester Hayes and DJ-CK and 2 more. See dates, start times and who's playing. 94 Vale Rd, Harringay Warehouse District, London N4 1PT.
+Low Profile Studios is a music venue in London listed on soundcheck. 3 upcoming gigs, with line-ups including DJ-CK, Jake Reed, Kamar and Pallister and 1 more. See dates, start times and who's playing. 94 Vale Rd, Harringay Warehouse District, London N4 1PT.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Subsume | AKnight, ANNX, Heavy Skin, Horston |
-| Sat, 28 Nov 2026 | Sue Veneers | Chester Hayes, Jay Duncan, Sue Veneers, r:elise |
 | Fri, 11 Dec 2026 | eclipse by ellipsis.ldn | Pallister |
 | Fri, 11 Dec 2026 | KUSHTY XXXMAS RAVE at Low Profile Loft | DJ-CK, Jake Reed, Ross Anderson |
 | Sat, 19 Dec 2026 | Onda | Kamar |
@@ -18,4 +16,4 @@ Low Profile Studios is a music venue in London listed on soundcheck. 5 upcoming 
 
 94 Vale Rd, Harringay Warehouse District, London N4 1PT, London
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/low-profile-studios/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/low-profile-studios/)*

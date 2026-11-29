@@ -1,14 +1,13 @@
 # Østre
 
-Østre is a music venue in Bergen with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Ekko pres. Dis Fig «What To Make Of These Mortal Hands»" on Sat, 28 Nov 2026.
+Østre is a music venue in Bergen with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Keep it Dark" on Fri, 4 Dec 2026.
 
-Østre is a music venue in Bergen listed on soundcheck. 3 upcoming gigs, with line-ups including Dis Fig, Hildisvini, Reckless Kettle and upsammy. See dates, start times and who's playing. Østre Skostredet 3; 5017 Bergen; Norway.
+Østre is a music venue in Bergen listed on soundcheck. 2 upcoming gigs, with line-ups including Hildisvini, Reckless Kettle and upsammy. See dates, start times and who's playing. Østre Skostredet 3; 5017 Bergen; Norway.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Ekko pres. Dis Fig «What To Make Of These Mortal Hands» | Dis Fig |
 | Fri, 4 Dec 2026 | Keep it Dark | Hildisvini, Reckless Kettle |
 | Fri, 18 Dec 2026 | Ekko pres. upsammy | upsammy |
 
@@ -16,4 +15,4 @@
 
 Østre Skostredet 3; 5017 Bergen; Norway, Bergen
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/bergen/club/stre/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/bergen/club/stre/)*

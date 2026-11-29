@@ -1,14 +1,13 @@
 # Jewel
 
-Jewel is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at export, Rotterdam on Fri, 27 Nov 2026.
+Jewel is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at CLUB RAUM, Amsterdam on Fri, 4 Dec 2026.
 
-Jewel is a techno and house artist based in Germany, with 29 gigs on soundcheck across Amsterdam, Athens, Berlin and Hamburg and 3 more. Often billed alongside Hanaby, Killa and Carmen 16. Next up: export, Rotterdam on Fri 27 Nov.
+Jewel is a techno and house artist based in Germany, with 29 gigs on soundcheck across Amsterdam, Athens, Berlin and Hamburg and 3 more. Often billed alongside Hanaby, Killa and Carmen 16. Next up: CLUB RAUM, Amsterdam on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | export | Rotterdam |
 | Fri, 4 Dec 2026 | CLUB RAUM | Amsterdam |
 | Sat, 12 Dec 2026 | export | Rotterdam |
 
@@ -27,4 +26,4 @@ Jewel is a techno and house artist based in Germany, with 29 gigs on soundcheck 
 
 Hanaby, Killa, Carmen 16
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jewel/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jewel/)*

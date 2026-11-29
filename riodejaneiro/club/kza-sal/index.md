@@ -1,14 +1,13 @@
 # Kza Sal
 
-Kza Sal is a music venue in Rio de Janeiro with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "FUEGO DANCEHALL" on Sat, 28 Nov 2026.
+Kza Sal is a music venue in Rio de Janeiro with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "ORPHANS CLUB convida umru" on Fri, 4 Dec 2026.
 
-Kza Sal is a music venue in Rio de Janeiro listed on soundcheck. 2 upcoming gigs, with line-ups including HIGH TUCO, LETGABS and umru. See dates, start times and who's playing.
+Kza Sal is a music venue in Rio de Janeiro listed on soundcheck. 1 upcoming gig, with line-ups including umru. See dates, start times and who's playing.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | FUEGO DANCEHALL | HIGH TUCO, LETGABS |
 | Fri, 4 Dec 2026 | ORPHANS CLUB convida umru | umru |
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/riodejaneiro/club/kza-sal/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/riodejaneiro/club/kza-sal/)*

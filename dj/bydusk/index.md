@@ -1,6 +1,6 @@
 # By Dusk
 
-By Dusk is a Deep House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at 93 Feet East, London on Fri, 11 Dec 2026.
+By Dusk is a Deep House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at 93 Feet East, London on Fri, 11 Dec 2026.
 
 By Dusk is a deep house and progressive house artist based in United Kingdom, with 22 gigs on soundcheck across London. Often billed alongside Underground Tribe, Dj Clark Gabble and Fernweh. Next up: 93 Feet East, London on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ By Dusk is a deep house and progressive house artist based in United Kingdom, wi
 
 Underground Tribe, Dj Clark Gabble, Fernweh (2)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bydusk/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bydusk/)*

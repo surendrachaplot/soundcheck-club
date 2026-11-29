@@ -1,6 +1,6 @@
 # Texo
 
-Texo is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at M-BIA, Berlin on Thu, 31 Dec 2026.
+Texo is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at M-BIA, Berlin on Thu, 31 Dec 2026.
 
 Texo is a psytrance and techno artist based in Germany, with 32 gigs on soundcheck across Berlin and Cologne. Often billed alongside RHYTMOX, Momentune and Daora. Next up: M-BIA, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Texo is a psytrance and techno artist based in Germany, with 32 gigs on soundche
 
 RHYTMOX, Momentune, Daora
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/texo/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/texo/)*

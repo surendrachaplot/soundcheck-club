@@ -1,6 +1,6 @@
 # Wix Collina
 
-Wix Collina is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Transformator, Wroclaw on Fri, 4 Dec 2026.
+Wix Collina is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Transformator, Wroclaw on Fri, 4 Dec 2026.
 
 Wix Collina is a techno and acid artist based in Poland, with 51 gigs on soundcheck across Krakow, Poznan, Warsaw and Wroclaw. Often billed alongside Ravetoszyn, Pan JJ and Filip Sonik. Next up: Transformator, Wroclaw on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Wix Collina is a techno and acid artist based in Poland, with 51 gigs on soundch
 
 Ravetoszyn, Pan JJ, Filip Sonik
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wixcollina/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wixcollina/)*

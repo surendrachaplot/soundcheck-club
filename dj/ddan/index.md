@@ -1,6 +1,6 @@
 # D.Dan
 
-D.Dan is a Techno and House artist with 11 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+D.Dan is a Techno and House artist with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 D.Dan is a techno and house artist based in United States of America, with 240 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 76 more. Often billed alongside DJ TOOL, Hyperaktivist and Yazzus. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -35,4 +35,4 @@ D.Dan is a techno and house artist based in United States of America, with 240 g
 
 DJ TOOL, Hyperaktivist, Yazzus
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ddan/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ddan/)*

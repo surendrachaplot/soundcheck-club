@@ -1,8 +1,8 @@
 # Robbo
 
-Robbo is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Eiger Studios, Leeds on Fri, 18 Dec 2026.
+Robbo is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Eiger Studios, Leeds on Fri, 18 Dec 2026.
 
-Robbo is a house and minimal artist based in United Kingdom, with 41 gigs on soundcheck across Leeds, Liverpool, London and Manchester and 1 more. Often billed alongside Jenson., Jenson and Josh Keit. Next up: Eiger Studios, Leeds on Fri 18 Dec.
+Robbo is a house and minimal artist based in United Kingdom, with 42 gigs on soundcheck across Leeds, Liverpool, London and Manchester and 1 more. Often billed alongside Jenson., Jenson and Josh Keit. Next up: Eiger Studios, Leeds on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Robbo is a house and minimal artist based in United Kingdom, with 41 gigs on sou
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Eiger Studios | Leeds |
 | Sat, 19 Dec 2026 | Club Cheek | London |
+| Sat, 27 Feb 2027 | Albert Hall | Manchester |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Robbo is a house and minimal artist based in United Kingdom, with 41 gigs on sou
 
 Jenson., Jenson, Josh Keit
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/robbo/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/robbo/)*

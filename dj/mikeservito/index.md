@@ -1,6 +1,6 @@
 # Mike Servito
 
-Mike Servito is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 28 Nov 2026.
+Mike Servito is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 28 Nov 2026.
 
 Mike Servito is a house and techno artist based in United States of America, with 321 gigs on soundcheck across Amsterdam, Atlanta, Austin and Berlin and 38 more. Often billed alongside Shaun J. Wright, Erika and Carlos Souffront. Next up: Berghain | Panorama Bar | Säule, Berlin on Sat 28 Nov.
 
@@ -19,6 +19,7 @@ Mike Servito is a house and techno artist based in United States of America, wit
 
 ## Recently played
 
+- Berghain | Panorama Bar | Säule, Berlin · Sat, 28 Nov 2026
 - TBA - Brussels, Brussels · Sat, 21 Nov 2026
 - The Berkeley Suite, Glasgow · Sat, 21 Nov 2026
 - Studio Citygate, Brussels · Sat, 21 Nov 2026
@@ -26,10 +27,9 @@ Mike Servito is a house and techno artist based in United States of America, wit
 - TBA - Collapse, Pittsburgh · Fri, 13 Nov 2026
 - BASEMENT, New York City · Sat, 7 Nov 2026
 - Cité du Design Saint Etienne, Central · Fri, 6 Nov 2026
-- Signal, New York City · Sun, 1 Nov 2026
 
 ## Shares bills with
 
 Shaun J. Wright, Erika, Carlos Souffront
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mikeservito/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mikeservito/)*

@@ -1,6 +1,6 @@
 # Ciało
 
-Ciało is a music venue in Wroclaw with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "SPLOT x Ciało with DjRUM" on Fri, 4 Dec 2026.
+Ciało is a music venue in Wroclaw with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "SPLOT x Ciało with DjRUM" on Fri, 4 Dec 2026.
 
 Ciało is a music venue in Wroclaw listed on soundcheck. 7 upcoming gigs, with line-ups including Franczesko, Alarico, Blazej Malinowski and Bliss Kiss and 2 more. See dates, start times and who's playing. Joannitów 13, 50-086 Wrocław.
 
@@ -20,4 +20,4 @@ Ciało is a music venue in Wroclaw listed on soundcheck. 7 upcoming gigs, with l
 
 Joannitów 13, 50-086 Wrocław, Wroclaw
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/wroclaw/club/cia-o/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/wroclaw/club/cia-o/)*

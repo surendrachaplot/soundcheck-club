@@ -1,18 +1,18 @@
 # DAIYAH
 
-DAIYAH is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Good Room, New York City on Sat, 28 Nov 2026.
+DAIYAH is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at RADION, Amsterdam on Thu, 31 Dec 2026.
 
-DAIYAH is a techno and house artist based in United States of America, with 102 gigs on soundcheck across Amsterdam, Austin, Berlin and Boston and 8 more. Often billed alongside DJ Bone, Devoye and Juliana Huxtable. Next up: Good Room, New York City on Sat 28 Nov.
+DAIYAH is a techno and house artist based in United States of America, with 102 gigs on soundcheck across Amsterdam, Austin, Berlin and Boston and 8 more. Often billed alongside DJ Bone, Devoye and Juliana Huxtable. Next up: RADION, Amsterdam on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Good Room | New York City |
 | Thu, 31 Dec 2026 | RADION | Amsterdam |
 
 ## Recently played
 
+- Good Room, New York City · Sat, 28 Nov 2026
 - Tresor / Globus, Berlin · Fri, 13 Nov 2026
 - Animal, New York City · Thu, 5 Nov 2026
 - Bossa Nova Civic Club, New York City · Fri, 30 Oct 2026
@@ -20,10 +20,9 @@ DAIYAH is a techno and house artist based in United States of America, with 102 
 - RADION, Amsterdam · Fri, 23 Oct 2026
 - TBA - Call Infoline for Secret Location, Boston · Sat, 3 Oct 2026
 - Phantom Bar Berlin, Berlin · Thu, 17 Sept 2026
-- TBA, Chicago · Sat, 5 Sept 2026
 
 ## Shares bills with
 
 DJ Bone, Devoye, Juliana Huxtable
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/daiyah/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/daiyah/)*

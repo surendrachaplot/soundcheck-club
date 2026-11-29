@@ -1,8 +1,8 @@
 # glaesha
 
-glaesha is a Jungle and House artist with 1 upcoming gig listed on soundcheck as of Mon, 23 Nov 2026. Next at Zum Böhmischen Dorf, Berlin on Fri, 4 Dec 2026.
+glaesha is a Jungle and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Zum Böhmischen Dorf, Berlin on Fri, 4 Dec 2026.
 
-glaesha is a jungle and house artist, with 2 gigs on soundcheck across Berlin and New York City. Often billed alongside OK Jones, Pandora and The Crane. Next up: Zum Böhmischen Dorf, Berlin on Fri 4 Dec.
+glaesha is a jungle and house artist based in Germany, with 2 gigs on soundcheck across Berlin and New York City. Often billed alongside OK Jones, Pandora and The Crane. Next up: Zum Böhmischen Dorf, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -18,4 +18,4 @@ glaesha is a jungle and house artist, with 2 gigs on soundcheck across Berlin an
 
 OK Jones, Pandora (1), The Crane
 
-*Updated Mon, 23 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/glaesha/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/glaesha/)*

@@ -1,14 +1,13 @@
 # Centre Point
 
-Centre Point is a music venue in Dublin with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Dave Clarke, DeFeKT - Live & Kaycee" on Sat, 28 Nov 2026.
+Centre Point is a music venue in Dublin with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Dennis Quin b2b Job de Jong – All Night Long" on Fri, 4 Dec 2026.
 
-Centre Point is a music venue in Dublin listed on soundcheck. 8 upcoming gigs, with line-ups including Annie Mac, Ayolxi, Bushbaby and Dave Clarke and 2 more. See dates, start times and who's playing. Temple Lane Street, Temple Bar, Dublin.
+Centre Point is a music venue in Dublin listed on soundcheck. 7 upcoming gigs, with line-ups including Annie Mac, Ayolxi, Bushbaby and DAX J and 2 more. See dates, start times and who's playing. Temple Lane Street, Temple Bar, Dublin.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Dave Clarke, DeFeKT - Live & Kaycee | Dave Clarke, DeFeKT, Kaycee |
 | Fri, 4 Dec 2026 | Dennis Quin b2b Job de Jong – All Night Long | Dennis Quin, Job de Jong |
 | Sat, 12 Dec 2026 | DAX J & Mode_1 & Keeva G | DAX J, Keeva G, Mode_1 |
 | Fri, 18 Dec 2026 | Bushbaby | Bushbaby |
@@ -21,4 +20,4 @@ Centre Point is a music venue in Dublin listed on soundcheck. 8 upcoming gigs, w
 
 Temple Lane Street, Temple Bar, Dublin, Dublin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/centre-point/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/centre-point/)*

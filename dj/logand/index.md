@@ -1,14 +1,13 @@
 # Logan D
 
-Logan D is a Drum & Bass and Jungle artist with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Lab11, Birmingham on Sat, 28 Nov 2026.
+Logan D is a Drum & Bass and Jungle artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Prospect Building, Bristol on Fri, 4 Dec 2026.
 
-Logan D is a drum & bass and jungle artist based in United Kingdom, with 55 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Bangkok and 11 more. Often billed alongside Eksman, Harry Shotta and Majistrate. Next up: Lab11, Birmingham on Sat 28 Nov.
+Logan D is a drum & bass and jungle artist based in United Kingdom, with 55 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Bangkok and 11 more. Often billed alongside Eksman, Harry Shotta and Majistrate. Next up: The Prospect Building, Bristol on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Lab11 | Birmingham |
 | Fri, 4 Dec 2026 | The Prospect Building | Bristol |
 | Fri, 4 Dec 2026 | THÊ Depø Venue | West-wales |
 | Sat, 5 Dec 2026 | Electric Brixton | London |
@@ -18,6 +17,7 @@ Logan D is a drum & bass and jungle artist based in United Kingdom, with 55 gigs
 
 ## Recently played
 
+- Lab11, Birmingham · Sat, 28 Nov 2026
 - Warehouse Elementenstraat, Amsterdam · Sat, 21 Nov 2026
 - TBA - The Other Side (Friday) - Warehouse Elementenstraat (Saturday), Amsterdam · Fri, 20 Nov 2026
 - The Cambridge Junction, South-east · Sat, 31 Oct 2026
@@ -25,10 +25,9 @@ Logan D is a drum & bass and jungle artist based in United Kingdom, with 55 gigs
 - The Clock Factory, Bristol · Sat, 3 Oct 2026
 - Eutopia Whs, London · Sat, 5 Sept 2026
 - Planet Wax, London · Thu, 3 Sept 2026
-- Antwerp Expo, Antwerp · Sat, 22 Aug 2026
 
 ## Shares bills with
 
 Eksman, Harry Shotta, Majistrate
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/logand/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/logand/)*

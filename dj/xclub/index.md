@@ -1,15 +1,13 @@
 # X CLUB.
 
-X CLUB. is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at SWG3, Glasgow on Sat, 28 Nov 2026.
+X CLUB. is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Unit, Tokyo on Sat, 12 Dec 2026.
 
-X CLUB. is a techno and house artist based in Australia, with 249 gigs on soundcheck across Aberdeen, Adelaide, Amsterdam and Atlanta and 80 more. Often billed alongside VTSS, DJ Heartstring and KETTAMA. Next up: SWG3, Glasgow on Sat 28 Nov.
+X CLUB. is a techno and house artist based in Australia, with 249 gigs on soundcheck across Aberdeen, Adelaide, Amsterdam and Atlanta and 80 more. Often billed alongside VTSS, DJ Heartstring and KETTAMA. Next up: Unit, Tokyo on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | SWG3 | Glasgow |
-| Sat, 28 Nov 2026 | SWG3 | Glasgow |
 | Sat, 12 Dec 2026 | Unit | Tokyo |
 | Sun, 13 Dec 2026 | Circus Osaka | Osaka |
 | Sun, 27 Dec 2026 | Matakana Country Park | Auckland |
@@ -19,17 +17,17 @@ X CLUB. is a techno and house artist based in Australia, with 249 gigs on soundc
 
 ## Recently played
 
+- SWG3, Glasgow · Sat, 28 Nov 2026
+- SWG3, Glasgow · Sat, 28 Nov 2026
 - De Papierfabriek, Nijmegen · Fri, 27 Nov 2026
 - Thuishaven, Amsterdam · Sun, 22 Nov 2026
 - Roxy, Prague · Fri, 20 Nov 2026
 - Depot Mayfield, Manchester · Fri, 6 Nov 2026
 - Factory Town, Miami · Fri, 30 Oct 2026
 - TBA - Secret Location, New York City · Thu, 29 Oct 2026
-- 1015 Folsom, San Francisco/Oakland · Thu, 22 Oct 2026
-- Document, Bristol · Sat, 17 Oct 2026
 
 ## Shares bills with
 
 VTSS, DJ Heartstring, KETTAMA
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/xclub/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/xclub/)*

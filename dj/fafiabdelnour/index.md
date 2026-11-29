@@ -1,13 +1,14 @@
 # Fafi Abdel Nour
 
-Fafi Abdel Nour is a House and Techno artist with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at FLUCC, Vienna on Fri, 11 Dec 2026.
+Fafi Abdel Nour is a House and Techno artist with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Nitsa Club, Barcelona on Sat, 5 Dec 2026.
 
-Fafi Abdel Nour is a house and techno artist based in Netherlands, with 234 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 60 more. Often billed alongside Jennifer Loveless, Shanti Celeste and ISAbella. Next up: FLUCC, Vienna on Fri 11 Dec.
+Fafi Abdel Nour is a house and techno artist based in Netherlands, with 235 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 60 more. Often billed alongside Jennifer Loveless, Shanti Celeste and ISAbella. Next up: Nitsa Club, Barcelona on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Nitsa Club | Barcelona |
 | Fri, 11 Dec 2026 | FLUCC | Vienna |
 | Fri, 18 Dec 2026 | Ancienne Belgique (AB) | Brussels |
 | Sat, 19 Dec 2026 | RSO.BERLIN | Berlin |
@@ -34,4 +35,4 @@ Fafi Abdel Nour is a house and techno artist based in Netherlands, with 234 gigs
 
 Jennifer Loveless, Shanti Celeste, ISAbella
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fafiabdelnour/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fafiabdelnour/)*

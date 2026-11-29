@@ -1,6 +1,6 @@
 # Juzz
 
-Juzz is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Supermarket, Zurich on Sat, 28 Nov 2026.
+Juzz is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Supermarket, Zurich on Sat, 28 Nov 2026.
 
 Juzz is a deep house and house artist based in Switzerland, with 23 gigs on soundcheck across Lausanne and Zurich. Often billed alongside Aline (CH), Benosah and Flavio (CH). Next up: Supermarket, Zurich on Sat 28 Nov.
 
@@ -12,6 +12,7 @@ Juzz is a deep house and house artist based in Switzerland, with 23 gigs on soun
 
 ## Recently played
 
+- Supermarket, Zurich · Sat, 28 Nov 2026
 - Amboss Rampe, Zurich · Sat, 21 Nov 2026
 - Supermarket, Zurich · Sat, 12 Sept 2026
 - Zürich - Various Venues, Zurich · Mon, 3 Aug 2026
@@ -19,10 +20,9 @@ Juzz is a deep house and house artist based in Switzerland, with 23 gigs on soun
 - Supermarket, Zurich · Sat, 25 Jul 2026
 - Supermarket, Zurich · Fri, 12 Jun 2026
 - Amboss Rampe, Zurich · Sat, 4 Apr 2026
-- Amboss Rampe, Zurich · Sat, 17 Jan 2026
 
 ## Shares bills with
 
 Aline (CH), Benosah, Flavio (CH)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/juzz/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/juzz/)*

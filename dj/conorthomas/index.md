@@ -1,6 +1,6 @@
 # Conor Thomas
 
-Conor Thomas is a EBM and Industrial artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at The White Hotel, Manchester on Fri, 4 Dec 2026.
+Conor Thomas is a EBM and Industrial artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The White Hotel, Manchester on Fri, 4 Dec 2026.
 
 Conor Thomas is an ebm and industrial artist based in United Kingdom, with 61 gigs on soundcheck across Antwerp, Berlin, Bristol and Glasgow and 4 more. Often billed alongside Faux Naif, Anna Gray and Annabel Fraser. Next up: The White Hotel, Manchester on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Conor Thomas is an ebm and industrial artist based in United Kingdom, with 61 gi
 
 Faux Naif, Anna Gray, Annabel Fraser
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/conorthomas/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/conorthomas/)*

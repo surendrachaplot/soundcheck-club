@@ -1,8 +1,8 @@
 # Richii
 
-Richii is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Südpol, Hamburg on Sat, 5 Dec 2026.
+Richii is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Südpol, Hamburg on Sat, 5 Dec 2026.
 
-Richii is a house and techno artist based in Japan, with 68 gigs on soundcheck across Amsterdam, Berlin, Brussels and Geneva and 11 more. Often billed alongside Luigi Di Venere, Sound Metaphors Djs and FFAN. Next up: Südpol, Hamburg on Sat 5 Dec.
+Richii is a house and techno artist based in Japan, with 69 gigs on soundcheck across Amsterdam, Berlin, Brussels and Geneva and 11 more. Often billed alongside Luigi Di Venere, Sound Metaphors Djs and FFAN. Next up: Südpol, Hamburg on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Richii is a house and techno artist based in Japan, with 68 gigs on soundcheck a
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Südpol | Hamburg |
 | Sun, 13 Dec 2026 | Hoppetosse | Berlin |
+| Thu, 31 Dec 2026 | Sameheads | Berlin |
 | Fri, 1 Jan 2027 | KREUZWERK | Berlin |
 
 ## Recently played
@@ -27,4 +28,4 @@ Richii is a house and techno artist based in Japan, with 68 gigs on soundcheck a
 
 Luigi Di Venere, Sound Metaphors Djs, FFAN
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/richii/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/richii/)*

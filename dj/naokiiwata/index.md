@@ -1,6 +1,6 @@
 # Naoki Iwata
 
-Naoki Iwata is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Aoyama Hachi, Tokyo on Thu, 17 Dec 2026.
+Naoki Iwata is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Aoyama Hachi, Tokyo on Thu, 17 Dec 2026.
 
 Naoki Iwata is a house and deep house artist based in Japan, with 80 gigs on soundcheck across Tokyo. Often billed alongside Tatsuo Kitagawa, Yoshiki Aoyama and BANANA-CHAN. Next up: Aoyama Hachi, Tokyo on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ Naoki Iwata is a house and deep house artist based in Japan, with 80 gigs on sou
 
 Tatsuo Kitagawa, Yoshiki Aoyama, BANANA-CHAN
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/naokiiwata/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/naokiiwata/)*

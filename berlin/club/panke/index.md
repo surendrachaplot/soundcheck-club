@@ -1,14 +1,13 @@
 # Panke
 
-Panke is a music venue in Berlin with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Migrant Birds present: EL BÚHO - 'Hogar' New Album Release Party" on Sat, 28 Nov 2026.
+Panke is a music venue in Berlin with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Re:Bon -Japanese Music Festival-" on Sun, 29 Nov 2026.
 
-Panke is a music venue in Berlin listed on soundcheck. 7 upcoming gigs, with line-ups including Alias Shay, Amuleto Manuela, Bacon Chang and Bop and 2 more. See dates, start times and who's playing. Gerichtstraße 23, 13347 Berlin.
+Panke is a music venue in Berlin listed on soundcheck. 6 upcoming gigs, with line-ups including Alias Shay, Bacon Chang, Bop and CÁRPATOS and 2 more. See dates, start times and who's playing. Gerichtstraße 23, 13347 Berlin.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Migrant Birds present: EL BÚHO - 'Hogar' New Album Release Party | Amuleto Manuela, El Buho |
 | Sun, 29 Nov 2026 | Re:Bon -Japanese Music Festival- | Bacon Chang |
 | Wed, 2 Dec 2026 | >>Who got da Props?!?<< (Open mic with DJ BOOM BAP) & Sedgwick Boys |  |
 | Thu, 3 Dec 2026 | 5 years of Disko International with Kava | Kava (GE) |
@@ -20,4 +19,4 @@ Panke is a music venue in Berlin listed on soundcheck. 7 upcoming gigs, with lin
 
 Gerichtstraße 23, 13347 Berlin, Berlin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/panke/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/panke/)*

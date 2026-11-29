@@ -1,14 +1,13 @@
 # Tomas Station
 
-Tomas Station is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA, Bogotá on Sat, 28 Nov 2026.
+Tomas Station is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
 
-Tomas Station is a house and techno artist based in Colombia, with 232 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Berlin and 40 more. Often billed alongside O.BEE, Ricardo Villalobos and Sonja Moonear. Next up: TBA, Bogotá on Sat 28 Nov.
+Tomas Station is a house and techno artist based in Colombia, with 232 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Berlin and 40 more. Often billed alongside O.BEE, Ricardo Villalobos and Sonja Moonear. Next up: The Pickle, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | TBA | Bogotá |
 | Thu, 3 Dec 2026 | The Pickle | Miami |
 | Sat, 5 Dec 2026 | H0L0 | New York City |
 | Sat, 12 Dec 2026 | fabric | London |
@@ -19,6 +18,7 @@ Tomas Station is a house and techno artist based in Colombia, with 232 gigs on s
 
 ## Recently played
 
+- TBA, Bogotá · Sat, 28 Nov 2026
 - Gramaphone Records, Chicago · Thu, 5 Nov 2026
 - Gramaphone Records, Chicago · Wed, 4 Nov 2026
 - H0L0, New York City · Sat, 31 Oct 2026
@@ -26,10 +26,9 @@ Tomas Station is a house and techno artist based in Colombia, with 232 gigs on s
 - NDSM Scheepsbouwloods, Amsterdam · Sun, 25 Oct 2026
 - TBA, Amsterdam · Sat, 24 Oct 2026
 - fabric, London · Sat, 17 Oct 2026
-- Haus der Visionäre, Berlin · Sat, 26 Sept 2026
 
 ## Shares bills with
 
 O.BEE, Ricardo Villalobos, Sonja Moonear
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tomasstation/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tomasstation/)*

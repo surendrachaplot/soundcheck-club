@@ -1,14 +1,13 @@
 # Satoshi Tomiie
 
-Satoshi Tomiie is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Modeci, Seoul on Sat, 28 Nov 2026.
+Satoshi Tomiie is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at WOMB, Tokyo on Thu, 3 Dec 2026.
 
-Satoshi Tomiie is a house and techno artist based in Japan, with 154 gigs on soundcheck across Amsterdam, Austin, Barcelona and Belgrade and 49 more. Often billed alongside Doudou MD, Tomoki Tamura and Kuniyuki. Next up: Modeci, Seoul on Sat 28 Nov.
+Satoshi Tomiie is a house and techno artist based in Japan, with 154 gigs on soundcheck across Amsterdam, Austin, Barcelona and Belgrade and 49 more. Often billed alongside Doudou MD, Tomoki Tamura and Kuniyuki. Next up: WOMB, Tokyo on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Modeci | Seoul |
 | Thu, 3 Dec 2026 | WOMB | Tokyo |
 | Sat, 5 Dec 2026 | BAR Inc | Osaka |
 | Fri, 11 Dec 2026 | TBA - East Williamsburg | New York City |
@@ -20,6 +19,7 @@ Satoshi Tomiie is a house and techno artist based in Japan, with 154 gigs on sou
 
 ## Recently played
 
+- Modeci, Seoul · Sat, 28 Nov 2026
 - Bastet, Philadelphia · Sat, 14 Nov 2026
 - Salon Daomé, Montreal · Fri, 13 Nov 2026
 - Refuge, New York City · Sat, 7 Nov 2026
@@ -27,10 +27,9 @@ Satoshi Tomiie is a house and techno artist based in Japan, with 154 gigs on sou
 - TBA - Outdoor Location: 1926 E 7th Pl, Los Angeles, CA 90021, Los Angeles · Sun, 1 Nov 2026
 - TBA - Arts District LA, Los Angeles · Sat, 31 Oct 2026
 - Noorderlicht Café, Amsterdam · Sun, 25 Oct 2026
-- Klaproos, Amsterdam · Fri, 23 Oct 2026
 
 ## Shares bills with
 
 Doudou MD, Tomoki Tamura, Kuniyuki
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/satoshitomiie/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/satoshitomiie/)*

@@ -1,6 +1,6 @@
 # Nora Moon
 
-Nora Moon is a Techno and Disco artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at ÆDEN, Berlin on Sat, 19 Dec 2026.
+Nora Moon is a Techno and Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at ÆDEN, Berlin on Sat, 19 Dec 2026.
 
 Nora Moon is a techno and disco artist based in Germany, with 16 gigs on soundcheck across Berlin and Dublin. Often billed alongside Moving Still, saHHar and DJ Karmawi. Next up: ÆDEN, Berlin on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Nora Moon is a techno and disco artist based in Germany, with 16 gigs on soundch
 
 Moving Still, saHHar, DJ Karmawi
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/noramoon/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/noramoon/)*

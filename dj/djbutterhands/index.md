@@ -1,18 +1,18 @@
 # Butterhands
 
-Butterhands is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Kino Roland, Zurich on Sat, 28 Nov 2026.
+Butterhands is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Prince Charles, Berlin on Thu, 31 Dec 2026.
 
-Butterhands is a house and tech house artist based in Spain, with 16 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Greece and 3 more. Often billed alongside Thabo, Blame Anthony and Thalo Santana. Next up: Kino Roland, Zurich on Sat 28 Nov.
+Butterhands is a house and tech house artist based in Spain, with 16 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Greece and 3 more. Often billed alongside Thabo, Blame Anthony and Thalo Santana. Next up: Prince Charles, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Kino Roland | Zurich |
 | Thu, 31 Dec 2026 | Prince Charles | Berlin |
 
 ## Recently played
 
+- Kino Roland, Zurich · Sat, 28 Nov 2026
 - OXI, Berlin · Fri, 13 Nov 2026
 - TILLATEC, Amsterdam · Sat, 24 Oct 2026
 - Salon Iksv, Istanbul · Sat, 17 Oct 2026
@@ -20,10 +20,9 @@ Butterhands is a house and tech house artist based in Spain, with 16 gigs on sou
 - Chalkidiki, Kalamitsi, Thalatta Camp, Greece · Wed, 30 Sept 2026
 - RSO.BERLIN, Berlin · Sat, 12 Sept 2026
 - TBA, Berlin · Sat, 15 Aug 2026
-- Café am Neuen See, Berlin · Sat, 1 Aug 2026
 
 ## Shares bills with
 
 Thabo, Blame Anthony, Thalo Santana
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djbutterhands/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djbutterhands/)*

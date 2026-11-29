@@ -1,6 +1,6 @@
 # Colyn
 
-Colyn is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA, Uruguay on Mon, 21 Dec 2026.
+Colyn is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Uruguay on Mon, 21 Dec 2026.
 
 Colyn is a techno and house artist based in Netherlands, with 191 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 50 more. Often billed alongside Adriatique, Innellea and Tale Of Us. Next up: TBA, Uruguay on Mon 21 Dec.
 
@@ -27,4 +27,4 @@ Colyn is a techno and house artist based in Netherlands, with 191 gigs on soundc
 
 Adriatique, Innellea, Tale Of Us
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/colyn/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/colyn/)*

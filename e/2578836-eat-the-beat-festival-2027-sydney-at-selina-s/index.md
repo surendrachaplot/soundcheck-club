@@ -1,6 +1,6 @@
 # Eat The Beat FESTIVAL 2027 - SYDNEY at Selina's
 
-Eat The Beat FESTIVAL 2027 - SYDNEY at Selina's on Fri 26 Feb, Sydney. 5 artists: Alex Farell, L.zwo, NEGITIV and OMAKS and 1 more. See the line-up on soundcheck.
+Eat The Beat FESTIVAL 2027 - SYDNEY at Selina's on Fri 26 Feb, Sydney. 5 artists: Alex Farell, L.zwo, NEGITIV and OMAKS and 1 more. Trance and Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

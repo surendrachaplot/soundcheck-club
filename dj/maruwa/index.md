@@ -1,6 +1,6 @@
 # Maruwa
 
-Maruwa is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Tokonoma Club, Frankfurt on Fri, 27 Nov 2026.
+Maruwa is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tokonoma Club, Frankfurt on Fri, 27 Nov 2026.
 
 Maruwa is a house and techno artist based in Germany, with 160 gigs on soundcheck across Amsterdam, Barcelona, Basel and Belgrade and 44 more. Often billed alongside Younger Than Me, DJ Heartstring and Surf 2 Glory. Next up: Tokonoma Club, Frankfurt on Fri 27 Nov.
 
@@ -28,4 +28,4 @@ Maruwa is a house and techno artist based in Germany, with 160 gigs on soundchec
 
 Younger Than Me, DJ Heartstring, Surf 2 Glory
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maruwa/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maruwa/)*

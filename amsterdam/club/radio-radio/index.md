@@ -1,14 +1,13 @@
 # Radio Radio
 
-Radio Radio is a music venue in Amsterdam with 13 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "CLUB CHOROPHOBIA: Weval (DJ Set) - All Night" on Sat, 28 Nov 2026.
+Radio Radio is a music venue in Amsterdam with 12 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "PARDON 10 Years" on Fri, 4 Dec 2026.
 
-Radio Radio is a music venue in Amsterdam listed on soundcheck. 13 upcoming gigs, with line-ups including Alex Coly, Benny2, Berkan V8 and Bevan and 2 more. See dates, start times and who's playing. Pazzanistraat 3.
+Radio Radio is a music venue in Amsterdam listed on soundcheck. 12 upcoming gigs, with line-ups including Alex Coly, Benny2, Berkan V8 and Bevan and 2 more. See dates, start times and who's playing. Pazzanistraat 3.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | CLUB CHOROPHOBIA: Weval (DJ Set) - All Night | Weval |
 | Fri, 4 Dec 2026 | PARDON 10 Years | Bevan, EYCEE, MALLAURY |
 | Sat, 5 Dec 2026 | Moxes & Emvae All Night | Emvae, Moxes |
 | Thu, 10 Dec 2026 | (HOT)SAKE CLUB with Kléo, Daiki & Diggy Doug | Daiki Fukami, Diggy Doug, Kléo |
@@ -18,9 +17,10 @@ Radio Radio is a music venue in Amsterdam listed on soundcheck. 13 upcoming gigs
 | Fri, 18 Dec 2026 | Tom Trago All Night | Tom Trago |
 | Sat, 19 Dec 2026 | D Stone invites DJ Tennis | D Stone, DJ Tennis |
 | Sun, 20 Dec 2026 | DOTS | Julian Wijn |
+| Tue, 22 Dec 2026 | LIMACE | Moody Mehran |
 
 ## Address
 
 Pazzanistraat 3, Amsterdam
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/radio-radio/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/radio-radio/)*

@@ -1,15 +1,13 @@
 # KARAH
 
-KARAH is a Techno and Industrial artist with 11 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA, Budapest on Sat, 28 Nov 2026.
+KARAH is a Techno and Industrial artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Central on Fri, 4 Dec 2026.
 
-KARAH is a techno and industrial artist based in Netherlands, with 171 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgium and 46 more. Often billed alongside KLOFAMA, 6EJOU and Raxeller. Next up: TBA, Budapest on Sat 28 Nov.
+KARAH is a techno and industrial artist based in Netherlands, with 171 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgium and 46 more. Often billed alongside KLOFAMA, 6EJOU and Raxeller. Next up: TBA, Central on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | TBA | Budapest |
-| Sat, 28 Nov 2026 | Akvárium Klub | Budapest |
 | Fri, 4 Dec 2026 | TBA | Central |
 | Sat, 12 Dec 2026 | Maassilo | Rotterdam |
 | Wed, 30 Dec 2026 | Brussels Expo | Brussels |
@@ -22,17 +20,17 @@ KARAH is a techno and industrial artist based in Netherlands, with 171 gigs on s
 
 ## Recently played
 
+- TBA, Budapest · Sat, 28 Nov 2026
+- Akvárium Klub, Budapest · Sat, 28 Nov 2026
 - Breepark, Netherlands · Sat, 21 Nov 2026
 - La Cubierta de Leganés, Madrid · Sat, 31 Oct 2026
 - TBA, Glasgow · Fri, 30 Oct 2026
 - La Cubierta de Leganés, Madrid · Fri, 30 Oct 2026
 - The Art School, Glasgow · Fri, 30 Oct 2026
 - Afas Live, Amsterdam · Sat, 24 Oct 2026
-- Afas Live, Amsterdam · Sat, 24 Oct 2026
-- TBA, Barcelona · Sat, 10 Oct 2026
 
 ## Shares bills with
 
 KLOFAMA, 6EJOU, Raxeller
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/karah/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/karah/)*

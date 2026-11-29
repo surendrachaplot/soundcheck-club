@@ -1,18 +1,21 @@
 # Beezer Barone
 
-Beezer Barone is a Tech House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Story DC, Washington DC on Sat, 28 Nov 2026.
+Beezer Barone is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sinners and Saints, Washington DC on Sat, 19 Dec 2026.
 
-Beezer Barone is a tech house and techno artist based in United States of America, with 2 gigs on soundcheck across Washington DC. Often billed alongside Skippper and Surge.DJ. Next up: Story DC, Washington DC on Sat 28 Nov.
+Beezer Barone is a tech house and techno artist based in United States of America, with 2 gigs on soundcheck across Washington DC. Often billed alongside Skippper and Surge.DJ. Next up: Sinners and Saints, Washington DC on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Story DC | Washington DC |
 | Sat, 19 Dec 2026 | Sinners and Saints | Washington DC |
+
+## Recently played
+
+- Story DC, Washington DC · Sat, 28 Nov 2026
 
 ## Shares bills with
 
 Skippper, Surge.DJ
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/beezerbarone/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/beezerbarone/)*

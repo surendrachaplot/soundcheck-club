@@ -1,14 +1,13 @@
 # Kastel
 
-Kastel is a music venue in Istanbul with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "MODUNDAYIZ PRESENTS:  Dixon | 20 YEARS OF Beatgate - Kastel" on Sat, 28 Nov 2026.
+Kastel is a music venue in Istanbul with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "ANIL VARDARELI & BILGEHAN UNVER - RAVIN PRESENTS X Kastel" on Wed, 2 Dec 2026.
 
-Kastel is a music venue in Istanbul listed on soundcheck. 9 upcoming gigs, with line-ups including AEREA, BATU (TR), Collé and Dixon and 2 more. See dates, start times and who's playing. Huseyinaga, Kamer Hatun Cd. No:10, 34435 Beyoglu/Istanbul, Turkey.
+Kastel is a music venue in Istanbul listed on soundcheck. 8 upcoming gigs, with line-ups including AEREA, BATU (TR), Collé and Eren Yildiz and 2 more. See dates, start times and who's playing. Huseyinaga, Kamer Hatun Cd. No:10, 34435 Beyoglu/Istanbul, Turkey.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | MODUNDAYIZ PRESENTS:  Dixon / 20 YEARS OF Beatgate - Kastel | Dixon, Manendria, Volkan Gunduz |
 | Wed, 2 Dec 2026 | ANIL VARDARELI & BILGEHAN UNVER - RAVIN PRESENTS X Kastel |  |
 | Fri, 4 Dec 2026 | MANTHEM / Kastel | Manendria, UTKU, Ymir |
 | Sat, 5 Dec 2026 | Collé B2B KWEN - Kastel | Collé, FAITH, KWEN |
@@ -22,4 +21,4 @@ Kastel is a music venue in Istanbul listed on soundcheck. 9 upcoming gigs, with 
 
 Huseyinaga, Kamer Hatun Cd. No:10, 34435 Beyoglu/Istanbul, Turkey, Istanbul
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/istanbul/club/kastel/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/istanbul/club/kastel/)*

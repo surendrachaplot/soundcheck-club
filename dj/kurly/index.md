@@ -1,6 +1,6 @@
 # Kurly
 
-Kurly is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at The Lass O'Gowrie Hotel, Sydney on Sat, 20 Feb 2027.
+Kurly is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Lass O'Gowrie Hotel, Sydney on Sat, 20 Feb 2027.
 
 Kurly is a techno and psytrance artist based in Australia, with 23 gigs on soundcheck across Sydney. Often billed alongside Bryan Ro, JACK ROOTS and Michael Scheppert. Next up: The Lass O'Gowrie Hotel, Sydney on Sat 20 Feb.
 
@@ -25,4 +25,4 @@ Kurly is a techno and psytrance artist based in Australia, with 23 gigs on sound
 
 Bryan Ro, JACK ROOTS, Michael Scheppert
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kurly/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kurly/)*

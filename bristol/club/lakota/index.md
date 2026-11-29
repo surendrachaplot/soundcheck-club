@@ -1,14 +1,13 @@
 # Lakota
 
-Lakota is a music venue in Bristol with 14 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "TRiBE of FRoG Frogz in Space Finale 2026" on Sat, 28 Nov 2026.
+Lakota is a music venue in Bristol with 13 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Jungle Cakes X Psyked X Frontline XL" on Fri, 4 Dec 2026.
 
-Lakota is a music venue in Bristol listed on soundcheck. 14 upcoming gigs, with line-ups including 2HOT2PLAY, Fatman D, IC3 and Nicky Blackmarket and 2 more. See dates, start times and who's playing. 6 Upper York Street; Bristol, BS2 8QN, United Kingdom.
+Lakota is a music venue in Bristol listed on soundcheck. 13 upcoming gigs, with line-ups including 2HOT2PLAY, Fatman D, IC3 and Nicky Blackmarket and 2 more. See dates, start times and who's playing. 6 Upper York Street; Bristol, BS2 8QN, United Kingdom.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | TRiBE of FRoG Frogz in Space Finale 2026 |  |
 | Fri, 4 Dec 2026 | Jungle Cakes X Psyked X Frontline XL |  |
 | Sat, 5 Dec 2026 | Reggaeton Party |  |
 | Sun, 6 Dec 2026 | Climax Clique |  |
@@ -18,9 +17,10 @@ Lakota is a music venue in Bristol listed on soundcheck. 14 upcoming gigs, with 
 | Fri, 15 Jan 2027 | ACCESS: D&B & UKG Free Rave |  |
 | Sat, 16 Jan 2027 | ACCESS: House & Techno Rave |  |
 | Fri, 22 Jan 2027 | Lost Track of Time: The Enchanted Forest (Friday) |  |
+| Sat, 23 Jan 2027 | Lost Track of Time: The Enchanted Forest (Saturday) |  |
 
 ## Address
 
 6 Upper York Street; Bristol, BS2 8QN, United Kingdom, Bristol
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/lakota/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/lakota/)*

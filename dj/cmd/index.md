@@ -1,6 +1,6 @@
 # CMD
 
-CMD is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Sans Soleil, Montreal on Sun, 6 Dec 2026.
+CMD is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sans Soleil, Montreal on Sun, 6 Dec 2026.
 
 CMD is a bass and techno artist based in Canada, with 35 gigs on soundcheck across Montreal and Quebec City. Often billed alongside somebody3lse, Emil Paquin and Bianca Badita. Next up: Sans Soleil, Montreal on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ CMD is a bass and techno artist based in Canada, with 35 gigs on soundcheck acro
 
 somebody3lse, Emil Paquin, Bianca Badita
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cmd/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cmd/)*

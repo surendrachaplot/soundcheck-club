@@ -1,14 +1,13 @@
 # Postkantine
 
-Postkantine is a music venue in Basel with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "amenthia night" on Sat, 28 Nov 2026.
+Postkantine is a music venue in Basel with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Adam's Bite: Sonja Moonear · Konstantin · Mountain People · Martinesque" on Sat, 19 Dec 2026.
 
-Postkantine is a music venue in Basel listed on soundcheck. 3 upcoming gigs, with line-ups including Agonis, Cepheì, Choufleur Mimosa and Conrad Pack and 2 more. See dates, start times and who's playing. Postpassage 5, 4051 Basel.
+Postkantine is a music venue in Basel listed on soundcheck. 2 upcoming gigs, with line-ups including Agonis, Cepheì, Choufleur Mimosa and Elsa (CH) and 2 more. See dates, start times and who's playing. Postpassage 5, 4051 Basel.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | amenthia night | Agonis, Conrad Pack, Salma Rosa, Timnah |
 | Sat, 19 Dec 2026 | Adam's Bite: Sonja Moonear · Konstantin · Mountain People · Martinesque | Konstantin, Martinesque, Mountain People, Sonja Moonear |
 | Thu, 31 Dec 2026 | Friends with Benefits – New Year's Eve | Agonis, Cepheì, Choufleur Mimosa, Elsa (CH), Gomorra, Herrrouine, Jelena, Mark Lando, Martinesque, Osiris (4), Tesdorpf, Timnah, q-rt |
 
@@ -16,4 +15,4 @@ Postkantine is a music venue in Basel listed on soundcheck. 3 upcoming gigs, wit
 
 Postpassage 5, 4051 Basel, Basel
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/basel/club/postkantine/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/basel/club/postkantine/)*

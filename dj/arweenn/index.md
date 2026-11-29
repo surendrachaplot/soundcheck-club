@@ -1,6 +1,6 @@
 # Arweenn
 
-Arweenn is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Labyrinth, Oslo on Sat, 26 Dec 2026.
+Arweenn is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Labyrinth, Oslo on Sat, 26 Dec 2026.
 
 Arweenn is a techno and industrial artist based in Italy, with 26 gigs on soundcheck across Berlin, Copenhagen, Lisbon and Madrid and 10 more. Often billed alongside AMY (BG), MMANU and KASSIS. Next up: Labyrinth, Oslo on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Arweenn is a techno and industrial artist based in Italy, with 26 gigs on soundc
 
 AMY (BG), MMANU, KASSIS
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/arweenn/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/arweenn/)*

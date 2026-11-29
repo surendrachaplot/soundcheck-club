@@ -1,14 +1,13 @@
 # Make A Dance
 
-Make A Dance is a House and Disco artist with 12 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Azimut Club, Turin on Sat, 28 Nov 2026.
+Make A Dance is a House and Disco artist with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
-Make A Dance is a house and disco artist based in United Kingdom, with 144 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Bali and 40 more. Often billed alongside Paula Tape, Chloé Caillet and Lulah Francs. Next up: Azimut Club, Turin on Sat 28 Nov.
+Make A Dance is a house and disco artist based in United Kingdom, with 144 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Bali and 40 more. Often billed alongside Paula Tape, Chloé Caillet and Lulah Francs. Next up: Factory Town, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Azimut Club | Turin |
 | Wed, 2 Dec 2026 | Factory Town | Miami |
 | Wed, 2 Dec 2026 | Floyd | Miami |
 | Thu, 3 Dec 2026 | The Pickle | Miami |
@@ -23,6 +22,7 @@ Make A Dance is a house and disco artist based in United Kingdom, with 144 gigs 
 
 ## Recently played
 
+- Azimut Club, Turin · Sat, 28 Nov 2026
 - NUMBER 90 LONDON, London · Sat, 21 Nov 2026
 - TBA - Open Air: Downtown Los Angeles, Los Angeles · Sat, 14 Nov 2026
 - Outer Heaven, New York City · Fri, 13 Nov 2026
@@ -30,10 +30,9 @@ Make A Dance is a house and disco artist based in United Kingdom, with 144 gigs 
 - Sub Club, Glasgow · Fri, 23 Oct 2026
 - Sub Club, Glasgow · Fri, 23 Oct 2026
 - Morgan's Bar, Manchester · Sat, 17 Oct 2026
-- Strange Brew, Bristol · Fri, 16 Oct 2026
 
 ## Shares bills with
 
 Paula Tape, Chloé Caillet, Lulah Francs
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/makeadance/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/makeadance/)*

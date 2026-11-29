@@ -1,31 +1,29 @@
 # ZAGUN
 
-ZAGUN is a Techno and Psytrance artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Blvck Water, Osaka on Sat, 28 Nov 2026.
+ZAGUN is a Techno and Psytrance artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Blvck Water, Osaka on Sat, 12 Dec 2026.
 
-ZAGUN is a techno and psytrance artist based in Japan, with 156 gigs on soundcheck across Kyushu, Osaka and Tokyo. Often billed alongside FENGX2, 死者蘇生CH and _goodbyeforever_. Next up: Blvck Water, Osaka on Sat 28 Nov.
+ZAGUN is a techno and psytrance artist based in Japan, with 156 gigs on soundcheck across Kyushu, Osaka and Tokyo. Often billed alongside FENGX2, 死者蘇生CH and _goodbyeforever_. Next up: Blvck Water, Osaka on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Blvck Water | Osaka |
-| Sat, 28 Nov 2026 | Blvck Water | Osaka |
 | Sat, 12 Dec 2026 | Blvck Water | Osaka |
 | Sat, 26 Dec 2026 | Blvck Water | Osaka |
 
 ## Recently played
 
+- Blvck Water, Osaka · Sat, 28 Nov 2026
+- Blvck Water, Osaka · Sat, 28 Nov 2026
 - Publicspace四次元, Kyushu · Fri, 27 Nov 2026
 - Blvck Water, Osaka · Wed, 25 Nov 2026
 - Blvck Water, Osaka · Tue, 24 Nov 2026
 - Blvck Water, Osaka · Sat, 21 Nov 2026
 - Blvck Water, Osaka · Tue, 17 Nov 2026
 - Blvck Water, Osaka · Sun, 15 Nov 2026
-- Joule, Osaka · Sat, 14 Nov 2026
-- Triangle, Osaka · Sat, 14 Nov 2026
 
 ## Shares bills with
 
 FENGX2, 死者蘇生CH, _goodbyeforever_
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zagun/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zagun/)*

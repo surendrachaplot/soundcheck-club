@@ -1,17 +1,18 @@
 # Headphones Girl
 
-Headphones Girl is a Acid and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Honey's, New York City on Sat, 28 Nov 2026.
+Headphones Girl is a Acid and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Massive, Seattle on Sat, 12 Dec 2026.
 
-Headphones Girl is an acid and breakbeat artist based in United States of America, with 6 gigs on soundcheck across Boston, Cleveland and New York City. Often billed alongside CYCLO BONETTE, D.D. Curry and DJ Fang. Next up: Honey's, New York City on Sat 28 Nov.
+Headphones Girl is an acid and breakbeat artist based in United States of America, with 7 gigs on soundcheck across Boston, Cleveland, New York City and Seattle. Often billed alongside CYCLO BONETTE, D.D. Curry and DJ Fang. Next up: Massive, Seattle on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Honey's | New York City |
+| Sat, 12 Dec 2026 | Massive | Seattle |
 
 ## Recently played
 
+- Honey's, New York City · Sat, 28 Nov 2026
 - Jupiter Disco, New York City · Wed, 11 Nov 2026
 - Bossa Nova Civic Club, New York City · Sun, 25 Oct 2026
 - TBA - Email partyline, Boston · Fri, 2 Oct 2026
@@ -22,4 +23,4 @@ Headphones Girl is an acid and breakbeat artist based in United States of Americ
 
 CYCLO BONETTE, D.D. Curry, DJ Fang
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/headphonesgirl/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/headphonesgirl/)*

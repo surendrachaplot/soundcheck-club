@@ -1,6 +1,6 @@
 # DJ Privilégio
 
-DJ Privilégio is a Jazz and Gabber artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Galeria Zé Dos Bois, Lisbon on Mon, 7 Dec 2026.
+DJ Privilégio is a Jazz and Gabber artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Galeria Zé Dos Bois, Lisbon on Mon, 7 Dec 2026.
 
 DJ Privilégio is a jazz and gabber artist based in Portugal, with 25 gigs on soundcheck across Lisbon and Porto. Often billed alongside 420@ôa, Gabberolas and Mar710. Next up: Galeria Zé Dos Bois, Lisbon on Mon 7 Dec.
 
@@ -26,4 +26,4 @@ DJ Privilégio is a jazz and gabber artist based in Portugal, with 25 gigs on so
 
 420@ôa, Gabberolas, Mar710
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djprivilegio/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djprivilegio/)*

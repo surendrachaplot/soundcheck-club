@@ -1,6 +1,6 @@
 # Heidi
 
-Heidi is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Ministry Of Sound, London on Fri, 4 Dec 2026.
+Heidi is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Ministry Of Sound, London on Fri, 4 Dec 2026.
 
 Heidi is a house and techno artist based in United Kingdom, with 52 gigs on soundcheck across Barcelona, Belfast, Berlin and Buenos Aires and 13 more. Often billed alongside Beman, Joshua James and Erol Alkan. Next up: Ministry Of Sound, London on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Heidi is a house and techno artist based in United Kingdom, with 52 gigs on soun
 
 Beman, Joshua James, Erol Alkan
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/heidi/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/heidi/)*

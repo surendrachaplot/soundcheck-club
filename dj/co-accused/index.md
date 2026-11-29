@@ -1,6 +1,6 @@
 # Co-Accused
 
-Co-Accused is a Techno and Acid artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at The Berkeley Suite, Glasgow on Fri, 4 Dec 2026.
+Co-Accused is a Techno and Acid artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Berkeley Suite, Glasgow on Fri, 4 Dec 2026.
 
 Co-Accused is a techno and acid artist based in United Kingdom, with 37 gigs on soundcheck across Amsterdam, Barcelona, Dublin and Dundee and 4 more. Often billed alongside Gary Beck, Fear-E and Dave Clarke. Next up: The Berkeley Suite, Glasgow on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Co-Accused is a techno and acid artist based in United Kingdom, with 37 gigs on 
 
 Gary Beck, Fear-E, Dave Clarke
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/co-accused/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/co-accused/)*

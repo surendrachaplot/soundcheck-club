@@ -1,6 +1,6 @@
 # Patrick Russell
 
-Patrick Russell is a Techno and Acid artist with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Club JB's, Chubu on Fri, 4 Dec 2026.
+Patrick Russell is a Techno and Acid artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Club JB's, Chubu on Fri, 4 Dec 2026.
 
 Patrick Russell is a techno and acid artist based in United States of America, with 96 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 22 more. Often billed alongside Erika, Mike Servito and BMG. Next up: Club JB's, Chubu on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Patrick Russell is a techno and acid artist based in United States of America, w
 
 Erika, Mike Servito, BMG
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/patrickrussell/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/patrickrussell/)*

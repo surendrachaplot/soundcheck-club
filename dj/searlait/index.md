@@ -1,6 +1,6 @@
 # Séarlait
 
-Séarlait is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Miscellania, Melbourne on Sun, 13 Dec 2026.
+Séarlait is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Miscellania, Melbourne on Sun, 13 Dec 2026.
 
 Séarlait is a house and techno artist based in United Kingdom, with 117 gigs on soundcheck across Berlin, Byron Bay, Croatia and London and 3 more. Often billed alongside Roka, Char(k) and Hannah D. Next up: Miscellania, Melbourne on Sun 13 Dec.
 
@@ -16,6 +16,7 @@ Séarlait is a house and techno artist based in United Kingdom, with 117 gigs on
 
 ## Recently played
 
+- Collingwood Children's Farm, Melbourne · Sat, 28 Nov 2026
 - The Wildlands, Melbourne · Fri, 20 Nov 2026
 - TBA - Rooftop Bar, Level 7, Curtain House, Melbourne · Wed, 18 Nov 2026
 - Miscellania, Melbourne · Fri, 23 Oct 2026
@@ -23,10 +24,9 @@ Séarlait is a house and techno artist based in United Kingdom, with 117 gigs on
 - OneSixOne, Melbourne · Sun, 4 Oct 2026
 - Sub Club Melbourne, Melbourne · Sat, 3 Oct 2026
 - TBA, Melbourne · Fri, 18 Sept 2026
-- TBA - North London, London · Sat, 22 Aug 2026
 
 ## Shares bills with
 
 Roka, Char(k), Hannah D
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/searlait/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/searlait/)*

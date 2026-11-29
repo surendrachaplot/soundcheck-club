@@ -1,6 +1,6 @@
 # Daichi
 
-Daichi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at MIDNIGHT EAST, Tokyo on Sat, 30 Jan 2027.
+Daichi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at MIDNIGHT EAST, Tokyo on Sat, 30 Jan 2027.
 
 Daichi is a house and techno artist based in Japan, with 121 gigs on soundcheck across Kyoto, Melbourne, Osaka and Tokyo. Often billed alongside YAMARCHY, YO.AN and Kenji Takimi. Next up: MIDNIGHT EAST, Tokyo on Sat 30 Jan.
 
@@ -25,4 +25,4 @@ Daichi is a house and techno artist based in Japan, with 121 gigs on soundcheck 
 
 YAMARCHY, YO.AN, Kenji Takimi
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/daichi/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/daichi/)*

@@ -1,8 +1,8 @@
 # Bella Renee
 
-Bella Renee is a Tech House and House artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Meow Wolf, New-mexico on Fri, 11 Dec 2026.
+Bella Renee is a Bass and Tech House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Meow Wolf, New-mexico on Fri, 11 Dec 2026.
 
-Bella Renee is a tech house and house artist based in United States of America, with 9 gigs on soundcheck across Chicago, Los Angeles, Miami and Nashville and 3 more. Often billed alongside AMPRS&ND, Adam Beyer and Alley Kay. Next up: Meow Wolf, New Mexico on Fri 11 Dec.
+Bella Renee is a bass and tech house artist based in United States of America, with 9 gigs on soundcheck across Chicago, Los Angeles, Miami and Nashville and 3 more. Often billed alongside AMPRS&ND, Adam Beyer and Alley Kay. Next up: Meow Wolf, New Mexico on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Bella Renee is a tech house and house artist based in United States of America, 
 
 AMPRS&ND, Adam Beyer, Alley Kay
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bellarenee/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bellarenee/)*

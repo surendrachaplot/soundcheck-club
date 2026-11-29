@@ -1,18 +1,18 @@
 # Chris Munky
 
-Chris Munky is a Drum & Bass and Hip-Hop artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Portugal Madeira Club, Sydney on Sat, 28 Nov 2026.
+Chris Munky is a Drum & Bass and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Sydney on Sat, 12 Dec 2026.
 
-Chris Munky is a drum & bass and hip-hop artist based in Australia, with 6 gigs on soundcheck across Adelaide and Sydney. Often billed alongside Adarah, Alex Dowsing and Ari Kiko. Next up: Portugal Madeira Club, Sydney on Sat 28 Nov.
+Chris Munky is a drum & bass and hip-hop artist based in Australia, with 6 gigs on soundcheck across Adelaide and Sydney. Often billed alongside Adarah, Alex Dowsing and Ari Kiko. Next up: TBA, Sydney on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Portugal Madeira Club | Sydney |
 | Sat, 12 Dec 2026 | TBA | Sydney |
 
 ## Recently played
 
+- Portugal Madeira Club, Sydney · Sat, 28 Nov 2026
 - Oxford Art Factory, Sydney · Fri, 6 Nov 2026
 - The Metro Theatre, Sydney · Sat, 25 Jul 2026
 - Factory Theatre, Sydney · Sat, 18 Jul 2026
@@ -22,4 +22,4 @@ Chris Munky is a drum & bass and hip-hop artist based in Australia, with 6 gigs 
 
 Adarah, Alex Dowsing, Ari Kiko
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chrismunky/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chrismunky/)*

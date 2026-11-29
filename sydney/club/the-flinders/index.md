@@ -1,14 +1,13 @@
 # The Flinders
 
-The Flinders is a music venue in Sydney with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "BLACK NOIR presents: Karashnikov" on Sat, 28 Nov 2026.
+The Flinders is a music venue in Sydney with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "BLACK NOIR presents: INDUSTRIALISM" on Fri, 4 Dec 2026.
 
-The Flinders is a music venue in Sydney listed on soundcheck. 7 upcoming gigs, with line-ups including <777>, 2LUX, Aggro and Almo and 2 more. See dates, start times and who's playing. 63-65 Flinders St; Darlinghurst, NSW 2010; Australia.
+The Flinders is a music venue in Sydney listed on soundcheck. 6 upcoming gigs, with line-ups including <777>, 2LUX, Aggro and Almo and 2 more. See dates, start times and who's playing. 63-65 Flinders St; Darlinghurst, NSW 2010; Australia.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | BLACK NOIR presents: Karashnikov | Karashnikov, SØMR |
 | Fri, 4 Dec 2026 | BLACK NOIR presents: INDUSTRIALISM | Karashnikov, MSG |
 | Sat, 5 Dec 2026 | BLACK NOIR presents: Aggro | 2LUX, <777>, Aggro, Casey, Kvrt, pretzelz |
 | Fri, 11 Dec 2026 | BLACK NOIR presents: MØJI | I-SO, MAVALU, MØJI, RAISER, RIZAREKT, Takydon |
@@ -20,4 +19,4 @@ The Flinders is a music venue in Sydney listed on soundcheck. 7 upcoming gigs, w
 
 63-65 Flinders St; Darlinghurst, NSW 2010; Australia, Sydney
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/the-flinders/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/the-flinders/)*

@@ -1,6 +1,6 @@
 # 18h NON-STOP -  ONE YEAR OF SOUND.it at Bonnefooi
 
-18h NON-STOP -  ONE YEAR OF SOUND.it at Bonnefooi on Fri 18 Dec, Brussels. 6 artists: Camillo, DAISY, Donald (AU) and GIORGIO (IT) and 2 more. House and Club. See the line-up on soundcheck.
+18h NON-STOP -  ONE YEAR OF SOUND.it at Bonnefooi on Fri 18 Dec, Brussels. 3 artists: Kappen, Poppy (BE) and Sami Dilla. House and Minimal. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,11 +10,8 @@
 
 ## Line-up
 
-- Camillo (2)
-- DAISY
-- Donald (AU)
-- GIORGIO (IT)
-- Orson
+- Kappen
+- Poppy (BE)
 - Sami Dilla
 
 *Source: [soundcheck](https://soundcheck.club/e/2593071-18h-non-stop-one-year-of-sound-it-at-bonnefooi/)*

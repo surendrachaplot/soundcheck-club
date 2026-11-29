@@ -1,6 +1,6 @@
 # KYRUH
 
-KYRUH is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Bushwick, New York City on Sat, 12 Dec 2026.
+KYRUH is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Bushwick, New York City on Sat, 12 Dec 2026.
 
 KYRUH is a techno and house artist based in United States of America, with 166 gigs on soundcheck across Amsterdam, Austin, Barcelona and Berlin and 17 more. Often billed alongside WTCHCRFT, Katie Rex and Annie Lew. Next up: TBA - Bushwick, New York City on Sat 12 Dec.
 
@@ -28,4 +28,4 @@ KYRUH is a techno and house artist based in United States of America, with 166 g
 
 WTCHCRFT, Katie Rex, Annie Lew
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kyruh/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kyruh/)*

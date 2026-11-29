@@ -1,14 +1,13 @@
 # Jimi Jules
 
-Jimi Jules is a House and Techno artist with 11 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Moon Warsaw, Warsaw on Sat, 28 Nov 2026.
+Jimi Jules is a House and Techno artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
-Jimi Jules is a house and techno artist based in Switzerland, with 226 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 58 more. Often billed alongside Dixon, Âme and Trikk. Next up: Moon Warsaw, Warsaw on Sat 28 Nov.
+Jimi Jules is a house and techno artist based in Switzerland, with 226 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 58 more. Often billed alongside Dixon, Âme and Trikk. Next up: Factory Town, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Moon Warsaw | Warsaw |
 | Wed, 2 Dec 2026 | Factory Town | Miami |
 | Thu, 3 Dec 2026 | Factory Town | Miami |
 | Fri, 4 Dec 2026 | TBA - MILA | Miami |
@@ -22,6 +21,7 @@ Jimi Jules is a house and techno artist based in Switzerland, with 226 gigs on s
 
 ## Recently played
 
+- Moon Warsaw, Warsaw · Sat, 28 Nov 2026
 - Verbier, Switzerland · Fri, 20 Nov 2026
 - Club Space Miami, Miami · Sun, 1 Nov 2026
 - Brooklyn Storehouse, New-york-city · Sun, 1 Nov 2026
@@ -29,10 +29,9 @@ Jimi Jules is a house and techno artist based in Switzerland, with 226 gigs on s
 - RAWFACTORY, Amsterdam · Sat, 24 Oct 2026
 - Berghain | Panorama Bar | Säule, Berlin · Fri, 23 Oct 2026
 - The Garage, Madrid · Sun, 11 Oct 2026
-- The Bassement, Madrid · Sun, 11 Oct 2026
 
 ## Shares bills with
 
 Dixon, Âme, Trikk
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jimijules/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jimijules/)*

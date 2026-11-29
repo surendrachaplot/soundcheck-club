@@ -1,8 +1,8 @@
 # davyboi
 
-davyboi is a Techno and Trance artist with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Academy LA, Los Angeles on Fri, 4 Dec 2026.
+davyboi is a Techno and Trance artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Academy LA, Los Angeles on Fri, 4 Dec 2026.
 
-davyboi is a techno and trance artist based in Germany, with 205 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 49 more. Often billed alongside Mika Heggemann, Cleopard2000 and Trancemaster Krause. Next up: Academy LA, Los Angeles on Fri 4 Dec.
+davyboi is a techno and trance artist based in Germany, with 206 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 49 more. Often billed alongside Mika Heggemann, Cleopard2000 and Trancemaster Krause. Next up: Academy LA, Los Angeles on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -15,6 +15,7 @@ davyboi is a techno and trance artist based in Germany, with 205 gigs on soundch
 | Wed, 30 Dec 2026 | Brussels Expo | Brussels |
 | Thu, 31 Dec 2026 | Hemkade 48 | Amsterdam |
 | Fri, 1 Jan 2027 | Bootshaus | Cologne |
+| Sat, 16 Jan 2027 | Hans Bunte Areal | Freiburg |
 | Fri, 19 Feb 2027 | Industry City | New-york-city |
 | Sat, 1 May 2027 | Komplex Berlin | Berlin |
 
@@ -33,4 +34,4 @@ davyboi is a techno and trance artist based in Germany, with 205 gigs on soundch
 
 Mika Heggemann, Cleopard2000, Trancemaster Krause
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davyboi/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davyboi/)*

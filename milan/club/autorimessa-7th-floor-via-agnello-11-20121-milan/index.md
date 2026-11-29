@@ -1,6 +1,6 @@
 # Autorimessa (7th Floor), Via Agnello 11, 20121 Milan
 
-Autorimessa (7th Floor), Via Agnello 11, 20121 Milan is a music venue in Milan with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "OTHER EXPERIENCES presents 'CAR MUSICK 4'" on Wed, 2 Dec 2026.
+Autorimessa (7th Floor), Via Agnello 11, 20121 Milan is a music venue in Milan with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "OTHER EXPERIENCES presents 'CAR MUSICK 4'" on Wed, 2 Dec 2026.
 
 Autorimessa (7th Floor), Via Agnello 11, 20121 Milan is a music venue in Milan listed on soundcheck. 2 upcoming gigs, with line-ups including Ciro Vitiello and Sean Being. See dates, start times and who's playing.
 
@@ -11,4 +11,4 @@ Autorimessa (7th Floor), Via Agnello 11, 20121 Milan is a music venue in Milan l
 | Wed, 2 Dec 2026 | OTHER EXPERIENCES presents 'CAR MUSICK 4' | Ciro Vitiello, Sean Being |
 | Wed, 2 Dec 2026 | OTHER EXPERIENCES presents ‘CAR MUSICK 4’ | Ciro Vitiello, Sean Being |
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/milan/club/autorimessa-7th-floor-via-agnello-11-20121-milan/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/milan/club/autorimessa-7th-floor-via-agnello-11-20121-milan/)*

@@ -1,6 +1,6 @@
 # Feloneezy
 
-Feloneezy is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Zaokret, Sprat, Lift, Belgrade on Thu, 31 Dec 2026.
+Feloneezy is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Zaokret, Sprat, Lift, Belgrade on Thu, 31 Dec 2026.
 
 Feloneezy is a bass and techno artist based in Serbia, with 41 gigs on soundcheck across Belgrade, Ljubljana, New York City and Shenzhen and 1 more. Often billed alongside Phillie P, Bianca Intensa and tadi. Next up: TBA - Zaokret, Sprat, Lift, Belgrade on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Feloneezy is a bass and techno artist based in Serbia, with 41 gigs on soundchec
 
 Phillie P, Bianca Intensa, tadi
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/feloneezy/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/feloneezy/)*

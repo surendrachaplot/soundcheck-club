@@ -1,6 +1,6 @@
 # Joplyn
 
-Joplyn is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Kunst Block Balve, Munich on Fri, 11 Dec 2026.
+Joplyn is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Kunst Block Balve, Munich on Fri, 11 Dec 2026.
 
 Joplyn is a house and techno artist based in Germany, with 70 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Chicago and 24 more. Often billed alongside Agents Of Time, Colyn and Deer Jade. Next up: Kunst Block Balve, Munich on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Joplyn is a house and techno artist based in Germany, with 70 gigs on soundcheck
 
 Agents Of Time, Colyn, Deer Jade
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joplyn/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joplyn/)*

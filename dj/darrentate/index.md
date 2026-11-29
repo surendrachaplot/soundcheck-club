@@ -1,8 +1,8 @@
 # Darren Tate
 
-Darren Tate is a Progressive House and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 23 Nov 2026. Next at 93 Feet East, London on Sat, 5 Dec 2026.
+Darren Tate is a Progressive House and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at 93 Feet East, London on Sat, 5 Dec 2026.
 
-Darren Tate is a progressive house and trance artist based in United Kingdom, with 3 gigs on soundcheck across London. Often billed alongside Simon Gregory, nümind and Above & Beyond. Next up: 93 Feet East, London on Sat 5 Dec.
+Darren Tate is a progressive house and trance artist based in United Kingdom, with 3 gigs on soundcheck across London. Often billed alongside C-systems, Simon Gregory and nümind. Next up: 93 Feet East, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,6 @@ Darren Tate is a progressive house and trance artist based in United Kingdom, wi
 
 ## Shares bills with
 
-Simon Gregory, nümind, Above & Beyond
+C-systems, Simon Gregory, nümind
 
-*Updated Mon, 23 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/darrentate/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/darrentate/)*

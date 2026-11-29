@@ -1,13 +1,14 @@
 # Black Daria
 
-Black Daria is a Hip-Hop and Club artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Revo Rooftop, Mexico City on Sat, 2 Jan 2027.
+Black Daria is a Hip-Hop and Club artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at un club bonito, Mexico City on Sat, 12 Dec 2026.
 
-Black Daria is a hip-hop and club artist based in Mexico, with 104 gigs on soundcheck across Austin, Chicago, London and Mexico City and 6 more. Often billed alongside Dj Dizam, Katarra and SAMIA. Next up: Revo Rooftop, Mexico City on Sat 2 Jan.
+Black Daria is a hip-hop and club artist based in Mexico, with 105 gigs on soundcheck across Austin, Chicago, London and Mexico City and 6 more. Often billed alongside Dj Dizam, Katarra and SAMIA. Next up: un club bonito, Mexico City on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | un club bonito | Mexico City |
 | Sat, 2 Jan 2027 | Revo Rooftop | Mexico City |
 
 ## Recently played
@@ -25,4 +26,4 @@ Black Daria is a hip-hop and club artist based in Mexico, with 104 gigs on sound
 
 Dj Dizam, Katarra, SAMIA
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djblackdaria/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djblackdaria/)*

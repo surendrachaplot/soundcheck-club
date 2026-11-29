@@ -1,6 +1,6 @@
 # SUCIA!
 
-SUCIA! is a Club and Electro artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Las Rosas, Miami on Wed, 2 Dec 2026.
+SUCIA! is a Club and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Las Rosas, Miami on Wed, 2 Dec 2026.
 
 SUCIA! is a club and electro artist based in United States of America, with 28 gigs on soundcheck across Chicago, Los Angeles, Miami and New York City and 1 more. Often billed alongside Mars Kasei, Sel.6 and AG. Next up: Las Rosas, Miami on Wed 2 Dec.
 
@@ -25,4 +25,4 @@ SUCIA! is a club and electro artist based in United States of America, with 28 g
 
 Mars Kasei, Sel.6, AG (1)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sucia-nyc/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sucia-nyc/)*

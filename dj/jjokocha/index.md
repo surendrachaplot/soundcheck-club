@@ -1,14 +1,13 @@
 # JJ OKOCHA
 
-JJ OKOCHA is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Brooman NSW, Sydney on Fri, 27 Nov 2026.
+JJ OKOCHA is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Budawangs, New-south-wales on Fri, 27 Nov 2026.
 
-JJ OKOCHA is a trance and techno artist based in Australia, with 4 gigs on soundcheck across New South Wales and Sydney. Often billed alongside Karani, LOIF and MTTY. Next up: TBA - Brooman NSW, Sydney on Fri 27 Nov.
+JJ OKOCHA is a trance and techno artist based in Australia, with 4 gigs on soundcheck across New South Wales and Sydney. Often billed alongside Karani, LOIF and MTTY. Next up: TBA - Budawangs, New South Wales on Fri 27 Nov.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | TBA - Brooman NSW | Sydney |
 | Fri, 27 Nov 2026 | TBA - Budawangs | New-south-wales |
 
 ## Recently played
@@ -22,4 +21,4 @@ JJ OKOCHA is a trance and techno artist based in Australia, with 4 gigs on sound
 
 Karani, LOIF, MTTY
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jjokocha/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jjokocha/)*

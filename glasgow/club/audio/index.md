@@ -1,6 +1,6 @@
 # Audio
 
-Audio is a music venue in Glasgow with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Hardpoints Hogmanay" on Thu, 31 Dec 2026.
+Audio is a music venue in Glasgow with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Hardpoints Hogmanay" on Thu, 31 Dec 2026.
 
 Audio is a music venue in Glasgow listed on soundcheck. 2 upcoming gigs, with line-ups including Apollo X, Bimini, JMF and VANE. See dates, start times and who's playing. 14 Midland Street, G1 4PP.
 
@@ -15,4 +15,4 @@ Audio is a music venue in Glasgow listed on soundcheck. 2 upcoming gigs, with li
 
 14 Midland Street, G1 4PP, Glasgow
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/audio/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/audio/)*

@@ -1,6 +1,6 @@
 # Vittoria Wharf Studio
 
-Vittoria Wharf Studio is a music venue in London with 11 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Sundays with Gallegos" on Sun, 29 Nov 2026.
+Vittoria Wharf Studio is a music venue in London with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Sundays with Gallegos" on Sun, 29 Nov 2026.
 
 Vittoria Wharf Studio is a music venue in London listed on soundcheck. 11 upcoming gigs, with line-ups including AKWA, Basement Maxx, Bekefi and CRL and 2 more. See dates, start times and who's playing. Vittoria Wharf Yard, Hackney Wick, E3 2NT.
 
@@ -23,4 +23,4 @@ Vittoria Wharf Studio is a music venue in London listed on soundcheck. 11 upcomi
 
 Vittoria Wharf Yard, Hackney Wick, E3 2NT, London
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/vittoria-wharf-studio/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/vittoria-wharf-studio/)*

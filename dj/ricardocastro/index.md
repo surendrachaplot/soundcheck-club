@@ -1,6 +1,6 @@
 # Ricardo Castro
 
-Ricardo Castro is a EBM and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at The Old Church, London on Sat, 19 Dec 2026.
+Ricardo Castro is a EBM and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Old Church, London on Sat, 19 Dec 2026.
 
 Ricardo Castro is an ebm and techno artist based in United Kingdom, with 111 gigs on soundcheck across Berlin and London. Often billed alongside Steve Weeks, Arrosa and Elander Ziggy. Next up: The Old Church, London on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Ricardo Castro is an ebm and techno artist based in United Kingdom, with 111 gig
 
 Steve Weeks, Arrosa, Elander Ziggy
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ricardocastro/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ricardocastro/)*

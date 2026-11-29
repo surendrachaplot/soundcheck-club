@@ -1,14 +1,13 @@
 # The Glove That Fits
 
-The Glove That Fits is a music venue in London with 12 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "CLUB BOOTS VOL III" on Sat, 28 Nov 2026.
+The Glove That Fits is a music venue in London with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "fabric Records - Tapefeed Launch Party" on Thu, 3 Dec 2026.
 
-The Glove That Fits is a music venue in London listed on soundcheck. 12 upcoming gigs, with line-ups including Alaïs, Aniaef, ANTØNIØ. and chimney sweep and 2 more. See dates, start times and who's playing. 179 Morning Lane, Hackney, E96LH, United Kingdom.
+The Glove That Fits is a music venue in London listed on soundcheck. 11 upcoming gigs, with line-ups including Alaïs, Aniaef, ANTØNIØ. and chimney sweep and 2 more. See dates, start times and who's playing. 179 Morning Lane, Hackney, E96LH, United Kingdom.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | CLUB BOOTS VOL III | Harry Gay, Jess Hands, Katie Baxter, Meg Ward, miniMel |
 | Thu, 3 Dec 2026 | fabric Records - Tapefeed Launch Party | Tapefeed |
 | Fri, 4 Dec 2026 | RИFT | Desert Bor, Nikolaider, Sokolyann, XANDY |
 | Sat, 5 Dec 2026 | PINHOLE 4.0 | GLASSBASS, Hanno Hinkelbein, Kutkh Jackdaw, LATO, Laura MRLS, TOOTHTAXI |
@@ -18,9 +17,10 @@ The Glove That Fits is a music venue in London listed on soundcheck. 12 upcoming
 | Sat, 19 Dec 2026 | SOUND6 PRESENTS: NEWSHAM |  |
 | Sat, 19 Dec 2026 | Merchant x DJ Tracksuit (All Night Long) | DJ Tracksuit, Merchant |
 | Sun, 20 Dec 2026 | Fragment x Rubedo | ANTØNIØ., Aniaef, Noah Tauber, Shayleen Rose, Twang, YOYO (UK), dj people's princess |
+| Fri, 15 Jan 2027 | HeadsHigh X Maraviglia |  |
 
 ## Address
 
 179 Morning Lane, Hackney, E96LH, United Kingdom, London
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-glove-that-fits/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-glove-that-fits/)*

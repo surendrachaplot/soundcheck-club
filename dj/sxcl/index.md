@@ -1,6 +1,6 @@
 # SXCL
 
-SXCL is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at La Station - Gare des Mines, Paris on Sat, 19 Dec 2026.
+SXCL is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at La Station - Gare des Mines, Paris on Sat, 19 Dec 2026.
 
 SXCL is a house and techno artist based in France, with 62 gigs on soundcheck across Berlin, Hamburg, Leipzig and Madrid and 2 more. Often billed alongside Dirty Daddy Don, Posture and Souci. Next up: La Station - Gare des Mines, Paris on Sat 19 Dec.
 
@@ -28,4 +28,4 @@ SXCL is a house and techno artist based in France, with 62 gigs on soundcheck ac
 
 Dirty Daddy Don, Posture, Souci
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sxcl/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sxcl/)*

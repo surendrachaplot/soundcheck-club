@@ -1,6 +1,6 @@
 # Forest Bump
 
-Forest Bump is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at XuXa, Austin on Sat, 12 Dec 2026.
+Forest Bump is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at XuXa, Austin on Sat, 12 Dec 2026.
 
 Forest Bump is a house and techno artist, with 4 gigs on soundcheck across Austin, Los Angeles and San Francisco/Oakland. Often billed alongside Prismes, Annika Wolfe and Brett Johnson. Next up: XuXa, Austin on Sat 12 Dec.
 
@@ -20,4 +20,4 @@ Forest Bump is a house and techno artist, with 4 gigs on soundcheck across Austi
 
 Prismes, Annika Wolfe, Brett Johnson
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/forestbump/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/forestbump/)*

@@ -1,6 +1,6 @@
 # dogtooth
 
-dogtooth is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at XeX, San Francisco/Oakland on Sat, 12 Dec 2026.
+dogtooth is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at XeX, San Francisco/Oakland on Sat, 12 Dec 2026.
 
 dogtooth is a techno and house artist based in United States of America, with 26 gigs on soundcheck across Austin, Los Angeles, San Francisco/Oakland and Turin. Often billed alongside FAUNA, Brick (US) and Carmine. Next up: XeX, San Francisco/Oakland on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ dogtooth is a techno and house artist based in United States of America, with 26
 
 FAUNA (2), Brick (US), Carmine
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dogtooth/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dogtooth/)*

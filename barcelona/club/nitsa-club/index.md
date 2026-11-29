@@ -1,17 +1,17 @@
 # Nitsa Club
 
-Nitsa Club is a music venue in Barcelona with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "2ManyDJs DJ Set · Spacer / SOUNDIT Club: DMX Krew live · P.E.A.R.L. · Dj Fra" on Sat, 28 Nov 2026.
+Nitsa Club is a music venue in Barcelona with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Partiboi69 b2b Juicy Romance / Ombra: Tamburi Neri Hybrid Set · Melina Serser · Oriana" on Fri, 4 Dec 2026.
 
-Nitsa Club is a music venue in Barcelona listed on soundcheck. 10 upcoming gigs, with line-ups including 2ManyDJs, Andrea Castells, Ben Sterling and DIDIXX and 2 more. See dates, start times and who's playing. Carrer Nou de la Rambla, 113; 08004 Barcelona; Spain.
+Nitsa Club is a music venue in Barcelona listed on soundcheck. 10 upcoming gigs, with line-ups including Alex Kassian, Andrea Castells, Ben Sterling and Cem (DE) and 2 more. See dates, start times and who's playing. Carrer Nou de la Rambla, 113; 08004 Barcelona; Spain.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | 2ManyDJs DJ Set · Spacer / SOUNDIT Club: DMX Krew live · P.E.A.R.L. · Dj Fra | 2ManyDJs, DMX Krew, Dj Fra, P.E.A.R.L., Spacer |
-| Fri, 4 Dec 2026 | Partiboi69 b2b Juicy Romance | Juicy Romance, Partiboi69 |
+| Fri, 4 Dec 2026 | Partiboi69 b2b Juicy Romance / Ombra: Tamburi Neri Hybrid Set · Melina Serser · Oriana | Daniel 2000, Juicy Romance, Melina Serser, Oriana, Partiboi69, Tamburi Neri |
 | Sat, 5 Dec 2026 | Nitsa PM: Folamour 4-Hour Set · Gee Lane | Folamour, Gee Lane |
-| Fri, 11 Dec 2026 | FLOATING: RIRIA · Dr Dubplate · Dokku b2b RUXI | Dr Dubplate, RIRIA, RUXI |
+| Sat, 5 Dec 2026 | Herrensauna: CEM · deBasement · MCMLXXXV · Puxo / Alex Kassian · Fafi Abdel Nour · Pau Roca | Alex Kassian, Cem (DE), Fafi Abdel Nour, MCMLXXXV, Pau Roca, Puxo, deBasement |
+| Fri, 11 Dec 2026 | Somoslas; Jen Cardini · Sedef Adasï / FLOATING: RIRIA · Dr Dubplate · Dokku b2b RUXI | Dr Dubplate, Jen Cardini, Klara Missyle, RIRIA, RUXI, Sedef Adasï |
 | Sat, 12 Dec 2026 | Ben Sterling | Ben Sterling |
 | Fri, 18 Dec 2026 | Mind Against | Mind Against |
 | Sat, 19 Dec 2026 | Hotties: ØTTA | ØTTA |
@@ -23,4 +23,4 @@ Nitsa Club is a music venue in Barcelona listed on soundcheck. 10 upcoming gigs,
 
 Carrer Nou de la Rambla, 113; 08004 Barcelona; Spain, Barcelona
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/nitsa-club/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/nitsa-club/)*

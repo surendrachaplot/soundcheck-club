@@ -1,18 +1,18 @@
 # Cufme
 
-Cufme is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at MS Stubnitz, Hamburg on Sat, 28 Nov 2026.
+Cufme is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at elipamanoke, Leipzig on Fri, 4 Dec 2026.
 
-Cufme is a house and techno artist based in Germany, with 22 gigs on soundcheck across Berlin, Cologne, Hamburg and Leipzig and 3 more. Often billed alongside Bernossi, DJ Business and Sophti. Next up: MS Stubnitz, Hamburg on Sat 28 Nov.
+Cufme is a house and techno artist based in Germany, with 22 gigs on soundcheck across Berlin, Cologne, Hamburg and Leipzig and 3 more. Often billed alongside Bernossi, DJ Business and Sophti. Next up: elipamanoke, Leipzig on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | MS Stubnitz | Hamburg |
 | Fri, 4 Dec 2026 | elipamanoke | Leipzig |
 
 ## Recently played
 
+- MS Stubnitz, Hamburg · Sat, 28 Nov 2026
 - glimmer, Hamburg · Sat, 14 Nov 2026
 - Garagen, Cologne · Sat, 10 Oct 2026
 - Humboldthain Club, Berlin · Fri, 9 Oct 2026
@@ -20,10 +20,9 @@ Cufme is a house and techno artist based in Germany, with 22 gigs on soundcheck 
 - Phoxxi Green Area, Hamburg · Sat, 22 Aug 2026
 - Else, Berlin · Sat, 18 Jul 2026
 - Glashaus, Nürnberg · Fri, 12 Jun 2026
-- Phantom Bar Berlin, Berlin · Sat, 28 Mar 2026
 
 ## Shares bills with
 
 Bernossi, DJ Business (2), Sophti
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cufme/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cufme/)*

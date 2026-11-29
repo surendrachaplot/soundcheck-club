@@ -1,19 +1,19 @@
 # Anna Wall
 
-Anna Wall is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at The Model, Nottingham on Sat, 28 Nov 2026.
+Anna Wall is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hertz, Seoul on Sat, 5 Dec 2026.
 
-Anna Wall is a house and techno artist based in United Kingdom, with 128 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgrade and 28 more. Often billed alongside Craig Richards, Harry McCanna and Bobby.. Next up: The Model, Nottingham on Sat 28 Nov.
+Anna Wall is a house and techno artist based in United Kingdom, with 128 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgrade and 28 more. Often billed alongside Craig Richards, Harry McCanna and Bobby.. Next up: Hertz, Seoul on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | The Model | Nottingham |
 | Sat, 5 Dec 2026 | Hertz | Seoul |
 | Wed, 3 Mar 2027 | El Rio Hostel | Colombia |
 
 ## Recently played
 
+- The Model, Nottingham · Sat, 28 Nov 2026
 - Starlane Pizza Bar, London · Sun, 22 Nov 2026
 - TBA - 75013, Paris · Sat, 14 Nov 2026
 - Radio Radio, Amsterdam · Fri, 13 Nov 2026
@@ -21,10 +21,9 @@ Anna Wall is a house and techno artist based in United Kingdom, with 128 gigs on
 - The Timber Loft, London · Sun, 1 Nov 2026
 - NAMA - Nuovo Anfiteatro Martesana, Milan · Sat, 24 Oct 2026
 - Platforma Wolff, Bucharest · Fri, 23 Oct 2026
-- fabric, London · Sat, 17 Oct 2026
 
 ## Shares bills with
 
 Craig Richards, Harry McCanna, Bobby.
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/annawall/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/annawall/)*

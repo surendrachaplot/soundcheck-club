@@ -1,6 +1,6 @@
 # Peder Mannerfelt
 
-Peder Mannerfelt is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Tresor / Globus, Berlin on Fri, 4 Dec 2026.
+Peder Mannerfelt is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tresor / Globus, Berlin on Fri, 4 Dec 2026.
 
 Peder Mannerfelt is a techno and house artist based in Sweden, with 64 gigs on soundcheck across Amsterdam, Barcelona, Bergen and Berlin and 24 more. Often billed alongside Flore, Pär Grindvik and mad miran. Next up: Tresor / Globus, Berlin on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Peder Mannerfelt is a techno and house artist based in Sweden, with 64 gigs on s
 
 Flore, Pär Grindvik, mad miran
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pedermannerfelt/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pedermannerfelt/)*

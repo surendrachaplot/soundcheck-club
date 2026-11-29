@@ -1,6 +1,6 @@
 # Nosedrip
 
-Nosedrip is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Botanique, Brussels on Sat, 28 Nov 2026.
+Nosedrip is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Botanique, Brussels on Sat, 28 Nov 2026.
 
 Nosedrip is a techno and house artist based in Belgium, with 141 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Beijing and 41 more. Often billed alongside OKO DJ, Amelia Holt and Vlada. Next up: Botanique, Brussels on Sat 28 Nov.
 
@@ -14,6 +14,7 @@ Nosedrip is a techno and house artist based in Belgium, with 141 gigs on soundch
 
 ## Recently played
 
+- Botanique, Brussels · Sat, 28 Nov 2026
 - TBA - Brussels, Brussels · Sat, 21 Nov 2026
 - UMI, Brussels · Sat, 21 Nov 2026
 - The White Hotel, Manchester · Sat, 7 Nov 2026
@@ -21,10 +22,9 @@ Nosedrip is a techno and house artist based in Belgium, with 141 gigs on soundch
 - San Francisco, Amsterdam · Sun, 25 Oct 2026
 - Pllek, Amsterdam · Fri, 23 Oct 2026
 - Spazio Maiocchi, Milan · Thu, 22 Oct 2026
-- The Love Inn, Bristol · Sat, 10 Oct 2026
 
 ## Shares bills with
 
 OKO DJ, Amelia Holt, Vlada
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nosedrip/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nosedrip/)*

@@ -1,6 +1,6 @@
 # Alffo Records
 
-Alffo Records is a music venue in Osaka with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. The next is "CURRENTS" on Sun, 13 Dec 2026.
+Alffo Records is a music venue in Osaka with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "CURRENTS" on Sun, 13 Dec 2026.
 
 Alffo Records is a music venue in Osaka listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. 1-2-6 3rd floor Shinmachi,Nishi-ku,Osaka,550-0013,Japan.
 
@@ -14,4 +14,4 @@ Alffo Records is a music venue in Osaka listed on soundcheck. 1 upcoming gig. Se
 
 1-2-6 3rd floor Shinmachi,Nishi-ku,Osaka,550-0013,Japan, Osaka
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/osaka/club/alffo-records/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/osaka/club/alffo-records/)*

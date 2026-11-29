@@ -1,14 +1,13 @@
 # PRST
 
-PRST is a music venue in Vienna with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "RED GROOVE (Social Club) with Nick Curly" on Sat, 28 Nov 2026.
+PRST is a music venue in Vienna with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "BLUR with Doudou MD" on Fri, 4 Dec 2026.
 
-PRST is a music venue in Vienna listed on soundcheck. 7 upcoming gigs, with line-ups including ANDATA, Anna Ullrich, Apua and Audrey Danza and 2 more. See dates, start times and who's playing. Praterstraße 18, 1020 Wien, Austria.
+PRST is a music venue in Vienna listed on soundcheck. 6 upcoming gigs, with line-ups including ANDATA, Anna Ullrich, Apua and Audrey Danza and 2 more. See dates, start times and who's playing. Praterstraße 18, 1020 Wien, Austria.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | RED GROOVE (Social Club) with Nick Curly | KILL.DB, Nick Curly, RED GROOVE SYSTEM |
 | Fri, 4 Dec 2026 | BLUR with Doudou MD | Chris Freud, David Radi, Doudou MD, Matthias Kaiser |
 | Sat, 5 Dec 2026 | Anna Ullrich pres. Achterbahn with ANDATA | ANDATA, Anna Ullrich, DJ Wolle, Dimitrios (2) |
 | Mon, 7 Dec 2026 | Cybertribe 11 YEARS with DBBD [BERLIN], Vienna | AVO2X, DBBD, DJ Backstage, ENJA, Spud Bencer, Who is ela¿ |
@@ -20,4 +19,4 @@ PRST is a music venue in Vienna listed on soundcheck. 7 upcoming gigs, with line
 
 Praterstraße 18, 1020 Wien, Austria, Vienna
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/prst/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/prst/)*

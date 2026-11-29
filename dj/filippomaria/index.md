@@ -1,6 +1,6 @@
 # Filippo Maria
 
-Filippo Maria is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Secret Location, Central on Sat, 5 Dec 2026.
+Filippo Maria is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Secret Location, Central on Sat, 5 Dec 2026.
 
 Filippo Maria is a house and electronica artist based in Italy, with 3 gigs on soundcheck across Berlin, Central and Rome. Often billed alongside DJ Rou, Evaa_ and Franzoh. Next up: TBA - Secret Location, Central on Sat 5 Dec.
 
@@ -19,4 +19,4 @@ Filippo Maria is a house and electronica artist based in Italy, with 3 gigs on s
 
 DJ Rou, Evaa_, Franzoh
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/filippomaria/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/filippomaria/)*

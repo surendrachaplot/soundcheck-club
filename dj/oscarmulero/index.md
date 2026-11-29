@@ -1,8 +1,8 @@
 # Oscar Mulero
 
-Oscar Mulero is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at essaim, Paris on Fri, 4 Dec 2026.
+Oscar Mulero is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at essaim, Paris on Fri, 4 Dec 2026.
 
-Oscar Mulero is a techno and house artist based in Spain, with 183 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 52 more. Often billed alongside Adriana Lopez, Ben Sims and DVS1. Next up: essaim, Paris on Fri 4 Dec.
+Oscar Mulero is a techno and house artist based in Spain, with 184 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 52 more. Often billed alongside Adriana Lopez, Ben Sims and DVS1. Next up: essaim, Paris on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -15,6 +15,7 @@ Oscar Mulero is a techno and house artist based in Spain, with 183 gigs on sound
 | Tue, 5 Jan 2027 | INPUT High Fidelity Dance Club | Barcelona |
 | Sat, 23 Jan 2027 | Motel Campo | Geneva |
 | Fri, 5 Feb 2027 | RADION | Amsterdam |
+| Sat, 27 Feb 2027 | Flux | Istanbul |
 | Thu, 17 Jun 2027 | TBA - Barcelona (Sónar by Day) & Fira Gran Via (Sónar by Night) | Barcelona |
 
 ## Recently played
@@ -32,4 +33,4 @@ Oscar Mulero is a techno and house artist based in Spain, with 183 gigs on sound
 
 Adriana Lopez, Ben Sims, DVS1
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/oscarmulero/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/oscarmulero/)*

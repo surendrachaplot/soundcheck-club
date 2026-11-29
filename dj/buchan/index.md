@@ -1,6 +1,6 @@
 # Buchan
 
-Buchan is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at STK 47 WAREHOUSE, Krakow on Sat, 12 Dec 2026.
+Buchan is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at STK 47 WAREHOUSE, Krakow on Sat, 12 Dec 2026.
 
 Buchan is a techno and house artist, with 48 gigs on soundcheck across Krakow, New York City, Warsaw and Wroclaw. Often billed alongside Edvvin, MATRIX3K and dd (PL). Next up: STK 47 WAREHOUSE, Krakow on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Buchan is a techno and house artist, with 48 gigs on soundcheck across Krakow, N
 
 Edvvin, MATRIX3K, dd (PL)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/buchan/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/buchan/)*

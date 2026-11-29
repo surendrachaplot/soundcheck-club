@@ -1,6 +1,6 @@
 # LARISHKA (UK)
 
-LARISHKA (UK) is a Garage and Disco artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Secret Location, London on Thu, 3 Dec 2026.
+LARISHKA (UK) is a Garage and Disco artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Secret Location, London on Thu, 3 Dec 2026.
 
 LARISHKA (UK) is a garage and disco artist based in United Kingdom, with 82 gigs on soundcheck across Amsterdam, Bristol, Istanbul and Leeds and 3 more. Often billed alongside Rich Reason, Chunky and T-Man (UK). Next up: TBA - Secret Location, London on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ LARISHKA (UK) is a garage and disco artist based in United Kingdom, with 82 gigs
 
 Rich Reason, Chunky, T-Man (UK)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/larishka-uk/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/larishka-uk/)*

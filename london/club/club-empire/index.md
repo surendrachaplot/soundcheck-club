@@ -1,15 +1,13 @@
 # Club Empire
 
-Club Empire is a music venue in London with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "4 Hours With: Daisybelle" on Sat, 28 Nov 2026.
+Club Empire is a music venue in London with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "HOUSE/DISCO + FREE TICKETS: Four Hours Under The Discoball" on Fri, 4 Dec 2026.
 
-Club Empire is a music venue in London listed on soundcheck. 7 upcoming gigs, with line-ups including Daisybelle, Emerald, Lily London and Nina Yamada and 2 more. See dates, start times and who's playing. Club Empire, 289 Mare Street, Hackney, London, E8 1EJ, United Kingdom.
+Club Empire is a music venue in London listed on soundcheck. 5 upcoming gigs, with line-ups including Emerald, Lily London, Nina Yamada and Wolf Music. See dates, start times and who's playing. Club Empire, 289 Mare Street, Hackney, London, E8 1EJ, United Kingdom.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | 4 Hours With: Daisybelle | Daisybelle |
-| Sat, 28 Nov 2026 | Just Announced: Jamie Tack & Friends | Russ Yallop |
 | Fri, 4 Dec 2026 | HOUSE/DISCO + FREE TICKETS: Four Hours Under The Discoball |  |
 | Sat, 5 Dec 2026 | Last Free Tickets: 4 Hours With: Nina Yamada | Nina Yamada |
 | Fri, 11 Dec 2026 | Limited Free Tickets - 4 Hours With: Lily London | Lily London |
@@ -20,4 +18,4 @@ Club Empire is a music venue in London listed on soundcheck. 7 upcoming gigs, wi
 
 Club Empire, 289 Mare Street, Hackney, London, E8 1EJ, United Kingdom, London
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/club-empire/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/club-empire/)*

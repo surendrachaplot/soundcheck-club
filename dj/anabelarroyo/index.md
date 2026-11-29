@@ -1,6 +1,6 @@
 # Anabel Arroyo
 
-Anabel Arroyo is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at FOLD, London on Sat, 28 Nov 2026.
+Anabel Arroyo is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at FOLD, London on Sat, 28 Nov 2026.
 
 Anabel Arroyo is a techno and house artist based in Spain, with 123 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 28 more. Often billed alongside James Newmarch, Voicedrone and Blasha & Allatt. Next up: FOLD, London on Sat 28 Nov.
 
@@ -16,6 +16,7 @@ Anabel Arroyo is a techno and house artist based in Spain, with 123 gigs on soun
 
 ## Recently played
 
+- FOLD, London · Sat, 28 Nov 2026
 - Village Underground Barcelona, Barcelona · Sat, 31 Oct 2026
 - Studio Club Malaga, Malaga · Sat, 31 Oct 2026
 - Glazart, Paris · Sun, 11 Oct 2026
@@ -23,10 +24,9 @@ Anabel Arroyo is a techno and house artist based in Spain, with 123 gigs on soun
 - FOLD, London · Sat, 3 Oct 2026
 - Spilve Airport, Riga · Fri, 2 Oct 2026
 - RSO.BERLIN, Berlin · Sat, 26 Sept 2026
-- BASEMENT, New York City · Fri, 18 Sept 2026
 
 ## Shares bills with
 
 James Newmarch, Voicedrone, Blasha & Allatt
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anabelarroyo/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anabelarroyo/)*

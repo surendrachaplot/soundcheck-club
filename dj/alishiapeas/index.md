@@ -1,6 +1,6 @@
 # ALISHIA PEAS
 
-ALISHIA PEAS is a House and New Wave artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Desterro, Lisbon on Mon, 30 Nov 2026.
+ALISHIA PEAS is a House and New Wave artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Desterro, Lisbon on Mon, 30 Nov 2026.
 
 ALISHIA PEAS is a house and new wave artist based in France, with 17 gigs on soundcheck across Lisbon. Often billed alongside Photonz, Sibson and Ricardo Grüssl. Next up: Desterro, Lisbon on Mon 30 Nov.
 
@@ -25,4 +25,4 @@ ALISHIA PEAS is a house and new wave artist based in France, with 17 gigs on sou
 
 Photonz, Sibson, Ricardo Grüssl
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alishiapeas/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alishiapeas/)*

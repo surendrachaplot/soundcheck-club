@@ -1,6 +1,6 @@
 # Aleksy Hulewicz
 
-Aleksy Hulewicz is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 23 Nov 2026. Next at Culture Cafe, Bangkok on Thu, 7 Jan 2027.
+Aleksy Hulewicz is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Culture Cafe, Bangkok on Thu, 7 Jan 2027.
 
 Aleksy Hulewicz is a techno and house artist, with 2 gigs on soundcheck across Bangkok and Tbilisi. Next up: Culture Cafe, Bangkok on Thu 7 Jan.
 
@@ -14,4 +14,4 @@ Aleksy Hulewicz is a techno and house artist, with 2 gigs on soundcheck across B
 
 - Aprili, Tbilisi · Sat, 5 Aug 2023
 
-*Updated Mon, 23 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aleksyhulewicz/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aleksyhulewicz/)*

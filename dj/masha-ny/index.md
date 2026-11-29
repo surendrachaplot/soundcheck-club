@@ -1,14 +1,13 @@
 # Ma Sha
 
-Ma Sha is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at export, Rotterdam on Fri, 27 Nov 2026.
+Ma Sha is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Thu, 3 Dec 2026.
 
-Ma Sha is a techno and bass artist based in United States of America, with 114 gigs on soundcheck across Adelaide, Bangkok, Barcelona and Berlin and 40 more. Often billed alongside Sobolik, Sheepshead and Ayesha. Next up: export, Rotterdam on Fri 27 Nov.
+Ma Sha is a techno and bass artist based in United States of America, with 114 gigs on soundcheck across Adelaide, Bangkok, Barcelona and Berlin and 40 more. Often billed alongside Sobolik, Sheepshead and Ayesha. Next up: Berghain | Panorama Bar | Säule, Berlin on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | export | Rotterdam |
 | Thu, 3 Dec 2026 | Berghain / Panorama Bar / Säule | Berlin |
 
 ## Recently played
@@ -26,4 +25,4 @@ Ma Sha is a techno and bass artist based in United States of America, with 114 g
 
 Sobolik, Sheepshead, Ayesha
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/masha-ny/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/masha-ny/)*

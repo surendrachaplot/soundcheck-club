@@ -1,8 +1,8 @@
 # Jen Cardini
 
-Jen Cardini is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at public records, New York City on Sun, 29 Nov 2026.
+Jen Cardini is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at public records, New York City on Sun, 29 Nov 2026.
 
-Jen Cardini is a techno and house artist based in France, with 296 gigs on soundcheck across Amsterdam, Antwerp, Athens and Auckland and 78 more. Often billed alongside Pablo Bozzi, BASHKKA and KI/KI. Next up: public records, New York City on Sun 29 Nov.
+Jen Cardini is a techno and house artist based in France, with 297 gigs on soundcheck across Amsterdam, Antwerp, Athens and Auckland and 78 more. Often billed alongside Pablo Bozzi, BASHKKA and KI/KI. Next up: public records, New York City on Sun 29 Nov.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Jen Cardini is a techno and house artist based in France, with 296 gigs on sound
 | Sun, 29 Nov 2026 | public records | New York City |
 | Fri, 4 Dec 2026 | Bassiani | Tbilisi |
 | Sat, 5 Dec 2026 | Arènes De Metz | East |
+| Fri, 11 Dec 2026 | Nitsa Club | Barcelona |
 | Sat, 12 Dec 2026 | Plano B | Porto |
 | Sat, 19 Dec 2026 | 013 Poppodium | Netherlands |
 | Thu, 31 Dec 2026 | fabric | London |
@@ -32,4 +33,4 @@ Jen Cardini is a techno and house artist based in France, with 296 gigs on sound
 
 Pablo Bozzi, BASHKKA, KI/KI
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jencardini/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jencardini/)*

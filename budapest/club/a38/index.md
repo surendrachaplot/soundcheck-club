@@ -1,15 +1,13 @@
 # A38
 
-A38 is a music venue in Budapest with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "TEST pres. Mala (DMZ, Deep Medi . UK)" on Sat, 28 Nov 2026.
+A38 is a music venue in Budapest with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Budapest Jungle pres. DJ ZINC" on Sat, 12 Dec 2026.
 
-A38 is a music venue in Budapest listed on soundcheck. 4 upcoming gigs, with line-ups including isu, Luigi Tozzi and Mala. See dates, start times and who's playing. Petőfi Bridge; 1114 Budapest; Budai alsó rakpart.
+A38 is a music venue in Budapest listed on soundcheck. 2 upcoming gigs, with line-ups including isu and Luigi Tozzi. See dates, start times and who's playing. Petőfi Bridge; 1114 Budapest; Budai alsó rakpart.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | TEST pres. Mala (DMZ, Deep Medi . UK) |  |
-| Sat, 28 Nov 2026 | Test presents: Mala | Mala |
 | Sat, 12 Dec 2026 | Budapest Jungle pres. DJ ZINC |  |
 | Sat, 19 Dec 2026 | Technokunst pres. Acidmoon with Luigi Tozzi | Luigi Tozzi, isu |
 
@@ -17,4 +15,4 @@ A38 is a music venue in Budapest listed on soundcheck. 4 upcoming gigs, with lin
 
 Petőfi Bridge; 1114 Budapest; Budai alsó rakpart, Budapest
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/a38/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/a38/)*

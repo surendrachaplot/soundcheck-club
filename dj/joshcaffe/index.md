@@ -1,6 +1,6 @@
 # Josh Caffé
 
-Josh Caffé is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at ASIAT Park, Brussels on Sat, 28 Nov 2026.
+Josh Caffé is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at ASIAT Park, Brussels on Sat, 28 Nov 2026.
 
 Josh Caffé is a house and techno artist based in United Kingdom, with 169 gigs on soundcheck across Amsterdam, Antwerp, Bali and Bangkok and 47 more. Often billed alongside Hannah Holland, NIKS and BASHKKA. Next up: ASIAT Park, Brussels on Sat 28 Nov.
 
@@ -9,7 +9,7 @@ Josh Caffé is a house and techno artist based in United Kingdom, with 169 gigs 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 28 Nov 2026 | ASIAT Park | Brussels |
-| Mon, 7 Dec 2026 | TBA - Secret Location (Madrid) | Madrid |
+| Mon, 7 Dec 2026 | Nazca Club | Madrid |
 | Sat, 19 Dec 2026 | The Berkeley Suite | Glasgow |
 | Mon, 28 Dec 2026 | Tresor / Globus | Berlin |
 | Thu, 31 Dec 2026 | fabric | London |
@@ -19,6 +19,7 @@ Josh Caffé is a house and techno artist based in United Kingdom, with 169 gigs 
 
 ## Recently played
 
+- ASIAT Park, Brussels · Sat, 28 Nov 2026
 - CLUB RAUM, Amsterdam · Fri, 27 Nov 2026
 - Open Ground, Wuppertal · Sat, 14 Nov 2026
 - Yamamori Tengu, Dublin · Fri, 6 Nov 2026
@@ -26,10 +27,9 @@ Josh Caffé is a house and techno artist based in United Kingdom, with 169 gigs 
 - FOLD, London · Sat, 10 Oct 2026
 - TBA - DTLA, Los Angeles · Fri, 9 Oct 2026
 - Green Room NYC, New York City · Sat, 3 Oct 2026
-- Green Room NYC, New York City · Fri, 2 Oct 2026
 
 ## Shares bills with
 
 Hannah Holland, NIKS, BASHKKA
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joshcaffe/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joshcaffe/)*

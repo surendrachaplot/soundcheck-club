@@ -1,6 +1,6 @@
 # Adam Riese
 
-Adam Riese is a music venue in Frankfurt with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "BCCO X FASTER with Future666" on Fri, 11 Dec 2026.
+Adam Riese is a music venue in Frankfurt with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "BCCO X FASTER with Future666" on Fri, 11 Dec 2026.
 
 Adam Riese is a music venue in Frankfurt listed on soundcheck. 7 upcoming gigs, with line-ups including ADAN, Calamity, Frau Laura and GEORGE RADSPORT and 2 more. See dates, start times and who's playing. Mainzer Landstraße 229, 60326 Frankfurt am Main, Deutschland.
 
@@ -20,4 +20,4 @@ Adam Riese is a music venue in Frankfurt listed on soundcheck. 7 upcoming gigs, 
 
 Mainzer Landstraße 229, 60326 Frankfurt am Main, Deutschland, Frankfurt
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/frankfurt/club/adam-riese/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/frankfurt/club/adam-riese/)*

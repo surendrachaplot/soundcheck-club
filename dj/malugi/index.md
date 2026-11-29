@@ -1,14 +1,13 @@
 # MALUGI
 
-MALUGI is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Messegelände Hannover, Hannover on Sat, 28 Nov 2026.
+MALUGI is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Secret Location, London on Thu, 3 Dec 2026.
 
-MALUGI is a techno and house artist based in Germany, with 260 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 68 more. Often billed alongside Marlon Hoffstadt, Surf 2 Glory and DJ Heartstring. Next up: Messegelände Hannover, Hannover on Sat 28 Nov.
+MALUGI is a techno and house artist based in Germany, with 260 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 68 more. Often billed alongside Marlon Hoffstadt, Surf 2 Glory and DJ Heartstring. Next up: TBA - Secret Location, London on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Messegelände Hannover | Hannover |
 | Thu, 3 Dec 2026 | TBA - Secret Location | London |
 | Wed, 9 Dec 2026 | TBA - Lyon - Confluence | Lyon |
 | Sun, 13 Dec 2026 | Lofi | Amsterdam |
@@ -21,6 +20,7 @@ MALUGI is a techno and house artist based in Germany, with 260 gigs on soundchec
 
 ## Recently played
 
+- Messegelände Hannover, Hannover · Sat, 28 Nov 2026
 - Werkspoorkathedraal, Netherlands · Sat, 21 Nov 2026
 - Coda, Toronto · Sat, 7 Nov 2026
 - Tinker Field, Orlando · Fri, 6 Nov 2026
@@ -28,10 +28,9 @@ MALUGI is a techno and house artist based in Germany, with 260 gigs on soundchec
 - Factory Town, Miami · Fri, 30 Oct 2026
 - NOS Event Center, Los Angeles · Fri, 30 Oct 2026
 - Blackstone Street Warehouse, Liverpool · Sat, 24 Oct 2026
-- The Loft Amsterdam, Amsterdam · Thu, 22 Oct 2026
 
 ## Shares bills with
 
 Marlon Hoffstadt, Surf 2 Glory, DJ Heartstring
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/malugi/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/malugi/)*

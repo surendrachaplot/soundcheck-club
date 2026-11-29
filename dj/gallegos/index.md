@@ -1,6 +1,6 @@
 # Gallegos
 
-Gallegos is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Vittoria Wharf Studio, London on Sun, 29 Nov 2026.
+Gallegos is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Vittoria Wharf Studio, London on Sun, 29 Nov 2026.
 
 Gallegos is a house and techno artist based in United Kingdom, with 53 gigs on soundcheck across Belfast, Bergen, Berlin and Bogotá and 10 more. Often billed alongside nd_baumecker, Fadi Mohem and JakoJako. Next up: Vittoria Wharf Studio, London on Sun 29 Nov.
 
@@ -26,4 +26,4 @@ Gallegos is a house and techno artist based in United Kingdom, with 53 gigs on s
 
 nd_baumecker, Fadi Mohem, JakoJako
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gallegos/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gallegos/)*

@@ -1,15 +1,13 @@
 # The Warehouse
 
-The Warehouse is a music venue in Leeds with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "ATRIP, DJ BORING, DJ Seinfeld + Charlotte Ord" on Sat, 28 Nov 2026.
+The Warehouse is a music venue in Leeds with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Andy C" on Fri, 4 Dec 2026.
 
-The Warehouse is a music venue in Leeds listed on soundcheck. 8 upcoming gigs, with line-ups including Alan Fitzpatrick, Andy C, ATRIP and blk. and 2 more. See dates, start times and who's playing. 19-21 Somers Street; Leeds; LS1 2RG; United Kingdom.
+The Warehouse is a music venue in Leeds listed on soundcheck. 6 upcoming gigs, with line-ups including Alan Fitzpatrick, Andy C, blk. and BTAY and 2 more. See dates, start times and who's playing. 19-21 Somers Street; Leeds; LS1 2RG; United Kingdom.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | ATRIP, DJ BORING, DJ Seinfeld + Charlotte Ord | ATRIP, Charlotte Ord, DJ BORING, DJ Seinfeld |
-| Sat, 28 Nov 2026 | Menno Solo UK Reunion - Digital Society Leeds | Menno De Jong |
 | Fri, 4 Dec 2026 | Andy C | Andy C, Harriet Jaxxon, Hoax (UK) |
 | Sat, 5 Dec 2026 | Second Speed presents blk | blk. |
 | Sat, 12 Dec 2026 | Hot Creations Leeds | Alan Fitzpatrick, Lee Foss, Miguel Campbell, Pirate Copy |
@@ -21,4 +19,4 @@ The Warehouse is a music venue in Leeds listed on soundcheck. 8 upcoming gigs, w
 
 19-21 Somers Street; Leeds; LS1 2RG; United Kingdom, Leeds
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/leeds/club/the-warehouse/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/leeds/club/the-warehouse/)*

@@ -1,14 +1,13 @@
 # Z Maruyama
 
-Z Maruyama is a music venue in Tokyo with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "CONNECTION" on Sat, 28 Nov 2026.
+Z Maruyama is a music venue in Tokyo with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "BBBBB30" on Wed, 2 Dec 2026.
 
-Z Maruyama is a music venue in Tokyo listed on soundcheck. 8 upcoming gigs, with line-ups including AHREUM, Casas, Chihoshi and CKRN303 and 2 more. See dates, start times and who's playing. 1F 2-4 Maruyamacho Shibuya-ku Tokyo 150-0044.
+Z Maruyama is a music venue in Tokyo listed on soundcheck. 7 upcoming gigs, with line-ups including AHREUM, Casas, Chihoshi and CKRN303 and 2 more. See dates, start times and who's playing. 1F 2-4 Maruyamacho Shibuya-ku Tokyo 150-0044.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | CONNECTION | JINI, Leo Gabriel |
 | Wed, 2 Dec 2026 | BBBBB30 | CLESENT, Hi Sai, SUETSUGU |
 | Thu, 3 Dec 2026 | PENPAL (HOUSE) | Chihoshi, Shimpei Watanabe |
 | Fri, 4 Dec 2026 | CROSS POINT PRODUCED BY WEAVES (HOUSE) | AHREUM, Dazzle Drums, U:ICHI, Yuta Yamada |
@@ -21,4 +20,4 @@ Z Maruyama is a music venue in Tokyo listed on soundcheck. 8 upcoming gigs, with
 
 1F 2-4 Maruyamacho Shibuya-ku Tokyo 150-0044, Tokyo
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/z-maruyama/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/z-maruyama/)*

@@ -1,8 +1,8 @@
 # Royale
 
-Royale is a music venue in Boston with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Barely Alive, Dion Timmer" on Fri, 18 Dec 2026.
+Royale is a music venue in Boston with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Barely Alive, Dion Timmer" on Fri, 18 Dec 2026.
 
-Royale is a music venue in Boston listed on soundcheck. 7 upcoming gigs, with line-ups including Hoang, Liquid Stranger and Omar+. See dates, start times and who's playing. 279 Tremont Street; Boston, MA 02116; United States.
+Royale is a music venue in Boston listed on soundcheck. 8 upcoming gigs, with line-ups including Hoang, Interplanetary Criminal, Liquid Stranger and Omar+. See dates, start times and who's playing. 279 Tremont Street; Boston, MA 02116; United States.
 
 ## What's on
 
@@ -15,9 +15,10 @@ Royale is a music venue in Boston listed on soundcheck. 7 upcoming gigs, with li
 | Sat, 23 Jan 2027 | Ayybo |  |
 | Sat, 6 Feb 2027 | Omar Plus | Omar+ |
 | Fri, 12 Feb 2027 | Liquid Stranger: Electric Helix Tour | Liquid Stranger |
+| Sat, 27 Feb 2027 | Interplanetary Criminal | Interplanetary Criminal |
 
 ## Address
 
 279 Tremont Street; Boston, MA 02116; United States, Boston
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/boston/club/royale/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/boston/club/royale/)*

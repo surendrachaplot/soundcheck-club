@@ -1,14 +1,13 @@
 # Tama
 
-Tama is a music venue in Poznan with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "RAVEDRON: VORTEK'S" on Sat, 28 Nov 2026.
+Tama is a music venue in Poznan with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Tama: Ely Oaks || SOLD OUT" on Fri, 4 Dec 2026.
 
-Tama is a music venue in Poznan listed on soundcheck. 5 upcoming gigs, with line-ups including Angerfist, BOBAIO, Caniche and DAX J and 2 more. See dates, start times and who's playing. Niezłomnych 2, 61-001 Poznań.
+Tama is a music venue in Poznan listed on soundcheck. 4 upcoming gigs, with line-ups including Angerfist, BOBAIO, Caniche and DAX J and 2 more. See dates, start times and who's playing. Niezłomnych 2, 61-001 Poznań.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | RAVEDRON: VORTEK'S | Stara |
 | Fri, 4 Dec 2026 | Tama: Ely Oaks // SOLD OUT | Ely Oaks, Kubok, Mambi Dexter |
 | Fri, 18 Dec 2026 | Obsession: Kobosil - TASSERY - Caniche | Caniche, Kobosil, TASSERY |
 | Thu, 31 Dec 2026 | Tama & SLOW NYE: DAX J - Krl Mx | DAX J, Krl Mx |
@@ -18,4 +17,4 @@ Tama is a music venue in Poznan listed on soundcheck. 5 upcoming gigs, with line
 
 Niezłomnych 2, 61-001 Poznań, Poznan
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/poznan/club/tama/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/poznan/club/tama/)*

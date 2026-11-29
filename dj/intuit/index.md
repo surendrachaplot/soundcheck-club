@@ -1,6 +1,6 @@
 # INTUIT
 
-INTUIT is a Afro House and House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at The Steel Yard, London on Fri, 1 Jan 2027.
+INTUIT is a Afro House and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Steel Yard, London on Fri, 1 Jan 2027.
 
 INTUIT is an afro house and house artist, with 30 gigs on soundcheck across Dublin and London. Often billed alongside Golden Lady, Mixolis and Angela Rose. Next up: The Steel Yard, London on Fri 1 Jan.
 
@@ -26,4 +26,4 @@ INTUIT is an afro house and house artist, with 30 gigs on soundcheck across Dubl
 
 Golden Lady, Mixolis, Angela Rose
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/intuit/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/intuit/)*

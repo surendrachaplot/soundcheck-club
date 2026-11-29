@@ -1,6 +1,6 @@
 # NOVAH
 
-NOVAH is a Techno and Trance artist with 13 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
+NOVAH is a Techno and Trance artist with 13 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
 
 NOVAH is a techno and trance artist based in Belgium, with 206 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 65 more. Often billed alongside Cloudy, Nico Moreno and Adrian Mills. Next up: MFCC Arena, Malta on Fri 4 Dec.
 
@@ -36,4 +36,4 @@ NOVAH is a techno and trance artist based in Belgium, with 206 gigs on soundchec
 
 Cloudy, Nico Moreno, Adrian Mills
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/novah/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/novah/)*

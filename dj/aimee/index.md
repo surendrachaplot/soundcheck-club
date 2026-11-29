@@ -1,18 +1,18 @@
 # Aimee
 
-Aimee is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at El Carajo, Colombia on Sat, 28 Nov 2026.
+Aimee is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, North on Sat, 23 Jan 2027.
 
-Aimee is a house and techno artist based in Germany, with 9 gigs on soundcheck across Bogotá, Colombia and North. Often billed alongside Alejandra Rosales, AMÉMÉ and Abstract Division. Next up: El Carajo, Colombia on Sat 28 Nov.
+Aimee is a house and techno artist based in Germany, with 9 gigs on soundcheck across Bogotá, Colombia and North. Often billed alongside Alejandra Rosales, AMÉMÉ and Abstract Division. Next up: TBA, North on Sat 23 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | El Carajo | Colombia |
 | Sat, 23 Jan 2027 | TBA | North |
 
 ## Recently played
 
+- El Carajo, Colombia · Sat, 28 Nov 2026
 - Odem, Bogotá · Sun, 19 Jul 2026
 - High House Bogotá, Bogotá · Wed, 1 Apr 2026
 - Corferias, Bogotá · Fri, 24 May 2024
@@ -25,4 +25,4 @@ Aimee is a house and techno artist based in Germany, with 9 gigs on soundcheck a
 
 Alejandra Rosales, AMÉMÉ, Abstract Division
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aimee/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aimee/)*

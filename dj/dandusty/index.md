@@ -1,6 +1,6 @@
 # Dan Dusty
 
-Dan Dusty is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Shelter Amsterdam, Amsterdam on Sat, 2 Jan 2027.
+Dan Dusty is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Shelter Amsterdam, Amsterdam on Sat, 2 Jan 2027.
 
 Dan Dusty is a house and minimal artist based in Netherlands, with 30 gigs on soundcheck across Amsterdam. Often billed alongside Luis Ripa, Benjamin Berg and De Sluwe Vos. Next up: Shelter Amsterdam, Amsterdam on Sat 2 Jan.
 
@@ -25,4 +25,4 @@ Dan Dusty is a house and minimal artist based in Netherlands, with 30 gigs on so
 
 Luis Ripa, Benjamin Berg, De Sluwe Vos
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dandusty/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dandusty/)*

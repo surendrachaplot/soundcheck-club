@@ -1,6 +1,6 @@
 # Juannce
 
-Juannce is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at City Hall, Barcelona on Thu, 17 Dec 2026.
+Juannce is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at City Hall, Barcelona on Thu, 17 Dec 2026.
 
 Juannce is a tech house and house artist based in Spain, with 49 gigs on soundcheck across Barcelona. Often billed alongside DAGZZ, Fede Roses and Juan Ruesch. Next up: City Hall, Barcelona on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ Juannce is a tech house and house artist based in Spain, with 49 gigs on soundch
 
 DAGZZ, Fede Roses, Juan Ruesch
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/juannce/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/juannce/)*

@@ -1,8 +1,8 @@
 # bilaliwood
 
-bilaliwood is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA, Los Angeles on Sat, 12 Dec 2026.
+bilaliwood is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Los Angeles on Sat, 12 Dec 2026.
 
-bilaliwood is a house and disco artist based in United States of America, with 14 gigs on soundcheck across Detroit, Los Angeles and New York City. Often billed alongside SEEPS, John Smith and Juniör. Next up: TBA, Los Angeles on Sat 12 Dec.
+bilaliwood is a house and disco artist based in United States of America, with 14 gigs on soundcheck across Detroit, Los Angeles and New York City. Often billed alongside SEEPS, Dj Kerry and John Smith. Next up: TBA, Los Angeles on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ bilaliwood is a house and disco artist based in United States of America, with 1
 
 ## Shares bills with
 
-SEEPS, John Smith, Juniör
+SEEPS, Dj Kerry, John Smith
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bilaliwood/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bilaliwood/)*

@@ -1,6 +1,6 @@
 # Luka Jukic
 
-Luka Jukic is a Techno and Electronica artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Rote Sonne, Munich on Sat, 28 Nov 2026.
+Luka Jukic is a Techno and Electronica artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Rote Sonne, Munich on Sat, 28 Nov 2026.
 
 Luka Jukic is a techno and electronica artist based in Serbia, with 34 gigs on soundcheck across Belgrade, Berlin, Croatia and Ljubljana and 2 more. Often billed alongside Lollipop Janosz, .Paragon and Impedance. Next up: Rote Sonne, Munich on Sat 28 Nov.
 
@@ -14,6 +14,7 @@ Luka Jukic is a techno and electronica artist based in Serbia, with 34 gigs on s
 
 ## Recently played
 
+- Rote Sonne, Munich · Sat, 28 Nov 2026
 - Para Klub Beograd, Belgrade · Sun, 22 Nov 2026
 - Club Tunnel, Serbia · Sat, 7 Nov 2026
 - Drugstore Beograd, Belgrade · Fri, 6 Nov 2026
@@ -21,10 +22,9 @@ Luka Jukic is a techno and electronica artist based in Serbia, with 34 gigs on s
 - Kran Beograd, Belgrade · Fri, 9 Oct 2026
 - Para Klub Beograd, Belgrade · Sun, 27 Sept 2026
 - ://about blank, Berlin · Fri, 17 Jul 2026
-- Para Klub Beograd, Belgrade · Sun, 28 Jun 2026
 
 ## Shares bills with
 
 Lollipop Janosz, .Paragon, Impedance
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lukajukic-rs/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lukajukic-rs/)*

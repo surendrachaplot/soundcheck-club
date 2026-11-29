@@ -1,15 +1,13 @@
 # Goldener Reiter
 
-Goldener Reiter is a music venue in Munich with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Antenne Geyer x Strapaze with Maggie Jane, Spinneck, DJ PLUS PLUS, skathi, Arninho" on Sat, 28 Nov 2026.
+Goldener Reiter is a music venue in Munich with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "STUDIO 69 w/ Francesca, die_ley, DJ BUSINESS" on Fri, 11 Dec 2026.
 
-Goldener Reiter is a music venue in Munich listed on soundcheck. 4 upcoming gigs, with line-ups including Arninho, die_ley, DJ Business and DJ PLUS PLUS and 2 more. See dates, start times and who's playing. Theklastraße 1 Munich, Germany 80469.
+Goldener Reiter is a music venue in Munich listed on soundcheck. 2 upcoming gigs, with line-ups including die_ley and DJ Business. See dates, start times and who's playing. Theklastraße 1 Munich, Germany 80469.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Antenne Geyer x Strapaze with Maggie Jane, Spinneck, DJ PLUS PLUS, skathi, Arninho | Arninho, DJ PLUS PLUS, Maggie Jane, Spinneck, skathi |
-| Sat, 28 Nov 2026 | ANTENNE GEYER x STRAPAZE |  |
 | Fri, 11 Dec 2026 | STUDIO 69 w/ Francesca, die_ley, DJ BUSINESS | DJ Business (2), die_ley |
 | Fri, 22 Jan 2027 | House of Lolo Dancing Session |  |
 
@@ -17,4 +15,4 @@ Goldener Reiter is a music venue in Munich listed on soundcheck. 4 upcoming gigs
 
 Theklastraße 1 Munich, Germany 80469, Munich
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/munich/club/goldener-reiter/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/munich/club/goldener-reiter/)*

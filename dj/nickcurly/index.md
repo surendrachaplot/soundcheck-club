@@ -1,14 +1,13 @@
 # Nick Curly
 
-Nick Curly is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at PRST, Vienna on Sat, 28 Nov 2026.
+Nick Curly is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Port Beach Brewery, Perth on Sat, 5 Dec 2026.
 
-Nick Curly is a house and tech house artist based in Germany, with 128 gigs on soundcheck across Amsterdam, Athens, Auckland and Bali and 46 more. Often billed alongside Easttown, Reboot and Sam Divine. Next up: PRST, Vienna on Sat 28 Nov.
+Nick Curly is a house and tech house artist based in Germany, with 128 gigs on soundcheck across Amsterdam, Athens, Auckland and Bali and 46 more. Often billed alongside Easttown, Reboot and Sam Divine. Next up: Port Beach Brewery, Perth on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | PRST | Vienna |
 | Sat, 5 Dec 2026 | Port Beach Brewery | Perth |
 | Sun, 6 Dec 2026 | Felons Barrel Hall | Brisbane |
 | Fri, 11 Dec 2026 | Northcote Theatre | Melbourne |
@@ -16,6 +15,7 @@ Nick Curly is a house and tech house artist based in Germany, with 128 gigs on s
 
 ## Recently played
 
+- PRST, Vienna · Sat, 28 Nov 2026
 - Rodeo Klub, Budapest · Fri, 27 Nov 2026
 - Weekend, Berlin · Sat, 21 Nov 2026
 - Studio 338, London · Sat, 31 Oct 2026
@@ -23,10 +23,9 @@ Nick Curly is a house and tech house artist based in Germany, with 128 gigs on s
 - TBA - Various Venues, Malta · Thu, 1 Oct 2026
 - UNO MALTA, Malta · Thu, 1 Oct 2026
 - Hï Ibiza, Ibiza · Tue, 29 Sept 2026
-- Studio Club Malaga, Malaga · Sat, 26 Sept 2026
 
 ## Shares bills with
 
 Easttown, Reboot, Sam Divine
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nickcurly/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nickcurly/)*

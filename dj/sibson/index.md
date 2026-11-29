@@ -1,6 +1,6 @@
 # Sibson
 
-Sibson is a Acid and New Wave artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Desterro, Lisbon on Mon, 30 Nov 2026.
+Sibson is a Acid and New Wave artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Desterro, Lisbon on Mon, 30 Nov 2026.
 
 Sibson is an acid and new wave artist based in United Kingdom, with 49 gigs on soundcheck across Berlin, Istanbul, Lisbon and London and 1 more. Often billed alongside Mariana Raposo, George Silver and Mikey Sibson. Next up: Desterro, Lisbon on Mon 30 Nov.
 
@@ -25,4 +25,4 @@ Sibson is an acid and new wave artist based in United Kingdom, with 49 gigs on s
 
 Mariana Raposo, George Silver, Mikey Sibson
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sibson/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sibson/)*

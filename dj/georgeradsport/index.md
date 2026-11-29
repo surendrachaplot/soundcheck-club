@@ -1,6 +1,6 @@
 # GEORGE RADSPORT
 
-GEORGE RADSPORT is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Studio Club Malaga, Malaga on Fri, 4 Dec 2026.
+GEORGE RADSPORT is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Studio Club Malaga, Malaga on Fri, 4 Dec 2026.
 
 GEORGE RADSPORT is a techno and trance artist based in Germany, with 8 gigs on soundcheck across Berlin, Frankfurt, Leipzig and London and 4 more. Often billed alongside Part Time Killer, Shanixx and 2FEL. Next up: Studio Club Malaga, Malaga on Fri 4 Dec.
 
@@ -24,4 +24,4 @@ GEORGE RADSPORT is a techno and trance artist based in Germany, with 8 gigs on s
 
 Part Time Killer, Shanixx, 2FEL
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/georgeradsport/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/georgeradsport/)*

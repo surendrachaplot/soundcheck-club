@@ -1,6 +1,6 @@
 # Jamaimoi
 
-Jamaimoi is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Sexto Station, Lisbon on Fri, 4 Dec 2026.
+Jamaimoi is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sexto Station, Lisbon on Fri, 4 Dec 2026.
 
 Jamaimoi is a house and deep house artist based in France, with 21 gigs on soundcheck across Lisbon and Madrid. Often billed alongside Black Pomade, Larry Quest and AlanJames. Next up: Sexto Station, Lisbon on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Jamaimoi is a house and deep house artist based in France, with 21 gigs on sound
 
 Black Pomade, Larry Quest, AlanJames
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jamaimoi/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jamaimoi/)*

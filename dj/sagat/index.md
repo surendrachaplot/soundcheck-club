@@ -1,6 +1,6 @@
 # Sagat
 
-Sagat is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Botanique, Brussels on Sat, 28 Nov 2026.
+Sagat is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Botanique, Brussels on Sat, 28 Nov 2026.
 
 Sagat is an experimental and ambient artist based in Belgium, with 17 gigs on soundcheck across Berlin, Bristol, Brussels and London. Often billed alongside Nosedrip, Basile3 and Ben Bertrand. Next up: Botanique, Brussels on Sat 28 Nov.
 
@@ -12,6 +12,7 @@ Sagat is an experimental and ambient artist based in Belgium, with 17 gigs on so
 
 ## Recently played
 
+- Botanique, Brussels · Sat, 28 Nov 2026
 - Crevette Records, Brussels · Wed, 4 Nov 2026
 - iMAL, Brussels · Sat, 3 Oct 2026
 - Bozar, Brussels · Thu, 19 Mar 2026
@@ -19,10 +20,9 @@ Sagat is an experimental and ambient artist based in Belgium, with 17 gigs on so
 - ASIAT Park, Brussels · Thu, 1 May 2025
 - Cafe V.I.P, Brussels · Fri, 8 Nov 2024
 - Cafe V.I.P, Brussels · Sat, 24 Aug 2024
-- Strange Brew, Bristol · Sat, 8 Jun 2024
 
 ## Shares bills with
 
 Nosedrip, Basile3, Ben Bertrand
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sagat/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sagat/)*

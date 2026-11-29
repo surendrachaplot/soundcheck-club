@@ -1,14 +1,13 @@
 # Dexphase
 
-Dexphase is a Techno and Industrial artist with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at BEC (Bilbao Exhibition Center), North on Sat, 28 Nov 2026.
+Dexphase is a Techno and Industrial artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Magma, Tenerife, Canary-islands on Sat, 5 Dec 2026.
 
-Dexphase is a techno and industrial artist based in Spain, with 130 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 41 more. Often billed alongside Skryption, Bárbara Lago and SNTS. Next up: BEC (Bilbao Exhibition Center), North on Sat 28 Nov.
+Dexphase is a techno and industrial artist based in Spain, with 130 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 41 more. Often billed alongside Skryption, Bárbara Lago and SNTS. Next up: Magma, Tenerife, Canary Islands on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | BEC (Bilbao Exhibition Center) | North |
 | Sat, 5 Dec 2026 | Magma, Tenerife | Canary-islands |
 | Mon, 7 Dec 2026 | Son Fusteret | Mallorca |
 | Fri, 11 Dec 2026 | Airport Würzburg | Nürnberg |
@@ -17,6 +16,7 @@ Dexphase is a techno and industrial artist based in Spain, with 130 gigs on soun
 
 ## Recently played
 
+- BEC (Bilbao Exhibition Center), North · Sat, 28 Nov 2026
 - La Riviera, Madrid · Sat, 21 Nov 2026
 - E1, London · Fri, 20 Nov 2026
 - La Cubierta de Leganés, Madrid · Fri, 30 Oct 2026
@@ -24,10 +24,9 @@ Dexphase is a techno and industrial artist based in Spain, with 130 gigs on soun
 - Nordstern, Basel · Fri, 16 Oct 2026
 - TBA - Espacio Zity, Zaragoza, North · Sun, 11 Oct 2026
 - Circuit de Barcelona - Catalunya, Barcelona · Fri, 11 Sept 2026
-- DSTRKT Club Berlin, Berlin · Sat, 29 Aug 2026
 
 ## Shares bills with
 
 Skryption, Bárbara Lago, SNTS
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dexphase/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dexphase/)*

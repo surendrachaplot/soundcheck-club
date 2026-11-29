@@ -1,14 +1,13 @@
 # symmetry
 
-symmetry is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Il Mercato Centrale, Melbourne on Sun, 29 Nov 2026.
+symmetry is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Great Fulford, West-wales on Thu, 22 Jul 2027.
 
-symmetry is a techno and electronica artist based in United Kingdom, with 3 gigs on soundcheck across Manchester, Melbourne and West Wales. Often billed alongside Dr Banana, Sinéad and Amaliah. Next up: TBA - Il Mercato Centrale, Melbourne on Sun 29 Nov.
+symmetry is a techno and electronica artist based in United Kingdom, with 3 gigs on soundcheck across Manchester, Melbourne and West Wales. Often billed alongside Dr Banana, Sinéad and Amaliah. Next up: Great Fulford, West Wales on Thu 22 Jul.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | TBA - Il Mercato Centrale | Melbourne |
 | Thu, 22 Jul 2027 | Great Fulford | West-wales |
 
 ## Recently played
@@ -19,4 +18,4 @@ symmetry is a techno and electronica artist based in United Kingdom, with 3 gigs
 
 Dr Banana, Sinéad, Amaliah
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/symmetry/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/symmetry/)*

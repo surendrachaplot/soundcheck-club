@@ -1,8 +1,8 @@
 # DRC (1)
 
-DRC (1) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 23 Nov 2026. Next at Elysia, Basel on Sat, 19 Dec 2026.
+DRC (1) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Elysia, Basel on Sat, 19 Dec 2026.
 
-DRC is a techno and house artist, with 3 gigs on soundcheck across Basel and Zurich. Often billed alongside Dekerim, Fadi Mohem and Fiedel. Next up: Elysia, Basel on Sat 19 Dec.
+DRC is a techno and house artist based in Switzerland, with 3 gigs on soundcheck across Basel and Zurich. Often billed alongside Dekerim, Fadi Mohem and Fiedel. Next up: Elysia, Basel on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -19,4 +19,4 @@ DRC is a techno and house artist, with 3 gigs on soundcheck across Basel and Zur
 
 Dekerim, Fadi Mohem, Fiedel
 
-*Updated Mon, 23 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/drc-1/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/drc-1/)*

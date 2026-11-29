@@ -1,6 +1,6 @@
 # Arielle Free
 
-Arielle Free is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at ZeyZey, Miami on Wed, 2 Dec 2026.
+Arielle Free is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at ZeyZey, Miami on Wed, 2 Dec 2026.
 
 Arielle Free is a house and tech house artist based in United Kingdom, with 137 gigs on soundcheck across Amsterdam, Auckland, Austria and Bali and 29 more. Often billed alongside David Guetta, Meduza and Sam Divine. Next up: ZeyZey, Miami on Wed 2 Dec.
 
@@ -28,4 +28,4 @@ Arielle Free is a house and tech house artist based in United Kingdom, with 137 
 
 David Guetta, Meduza, Sam Divine
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ariellefree/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ariellefree/)*

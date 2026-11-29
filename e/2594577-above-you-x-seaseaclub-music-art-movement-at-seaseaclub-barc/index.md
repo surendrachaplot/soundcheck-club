@@ -14,7 +14,7 @@ ABOVE YOU x SEASEACLUB — Music, Art & Movement at Seaseaclub Barcelona on Sat 
 - Envel
 - ERRANT
 - Jou Nielsen
-- Lask
+- LASK (2)
 - Nancy
 - Sergio LLamas
 - Teresa Grau

@@ -1,14 +1,13 @@
 # Meat Raffle
 
-Meat Raffle is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Brooman NSW, Sydney on Fri, 27 Nov 2026.
+Meat Raffle is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Budawangs, New-south-wales on Fri, 27 Nov 2026.
 
-Meat Raffle is a techno and house artist based in Australia, with 15 gigs on soundcheck across Melbourne, New South Wales, New York City and Sydney. Often billed alongside ATARANGI, Dan Azzo and D. Tyrone. Next up: TBA - Brooman NSW, Sydney on Fri 27 Nov.
+Meat Raffle is a techno and house artist based in Australia, with 15 gigs on soundcheck across Melbourne, New South Wales, New York City and Sydney. Often billed alongside ATARANGI, Dan Azzo and D. Tyrone. Next up: TBA - Budawangs, New South Wales on Fri 27 Nov.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | TBA - Brooman NSW | Sydney |
 | Fri, 27 Nov 2026 | TBA - Budawangs | New-south-wales |
 
 ## Recently played
@@ -26,4 +25,4 @@ Meat Raffle is a techno and house artist based in Australia, with 15 gigs on sou
 
 ATARANGI, Dan Azzo, D. Tyrone
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/meatraffle/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/meatraffle/)*

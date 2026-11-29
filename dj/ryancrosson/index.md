@@ -1,13 +1,14 @@
 # Ryan Crosson
 
-Ryan Crosson is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Hellissandur, Iceland, Iceland on Thu, 12 Aug 2027.
+Ryan Crosson is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at MAD Radio NYC, New York City on Sat, 5 Dec 2026.
 
-Ryan Crosson is a house and techno artist based in United States of America, with 28 gigs on soundcheck across Berlin, Boston, Denver and Detroit and 5 more. Often billed alongside Shaun Reeves, Lee Curtiss and O.BEE. Next up: Hellissandur, Iceland, Iceland on Thu 12 Aug.
+Ryan Crosson is a house and techno artist based in United States of America, with 29 gigs on soundcheck across Berlin, Boston, Denver and Detroit and 5 more. Often billed alongside Shaun Reeves, Lee Curtiss and O.BEE. Next up: MAD Radio NYC, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | MAD Radio NYC | New York City |
 | Thu, 12 Aug 2027 | Hellissandur, Iceland | Iceland |
 
 ## Recently played
@@ -25,4 +26,4 @@ Ryan Crosson is a house and techno artist based in United States of America, wit
 
 Shaun Reeves, Lee Curtiss, O.BEE
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ryancrosson/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ryancrosson/)*

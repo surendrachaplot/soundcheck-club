@@ -1,15 +1,13 @@
 # Adi (CO)
 
-Adi (CO) is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at UMI, Brussels on Fri, 27 Nov 2026.
+Adi (CO) is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Peru on Sat, 5 Dec 2026.
 
-Adi (CO) is a house and techno artist based in Colombia, with 128 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 32 more. Often billed alongside Unai Trotti, Fais Le Beau and Walrus. Next up: UMI, Brussels on Fri 27 Nov.
+Adi (CO) is a house and techno artist based in Colombia, with 128 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 32 more. Often billed alongside Unai Trotti, Fais Le Beau and Walrus. Next up: TBA, Peru on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | UMI | Brussels |
-| Sat, 28 Nov 2026 | Ministerium Club | Lisbon |
 | Sat, 5 Dec 2026 | TBA | Peru |
 | Fri, 18 Dec 2026 | Hoppetosse | Berlin |
 | Sat, 19 Dec 2026 | Buda BXL | Brussels |
@@ -20,6 +18,7 @@ Adi (CO) is a house and techno artist based in Colombia, with 128 gigs on soundc
 
 ## Recently played
 
+- Ministerium Club, Lisbon · Sat, 28 Nov 2026
 - UMI, Brussels · Fri, 27 Nov 2026
 - Studio Citygate, Brussels · Sat, 21 Nov 2026
 - Palais, London · Fri, 13 Nov 2026
@@ -27,10 +26,9 @@ Adi (CO) is a house and techno artist based in Colombia, with 128 gigs on soundc
 - Berghain | Panorama Bar | Säule, Berlin · Fri, 9 Oct 2026
 - Les Enfants Brillants, Barcelona · Fri, 2 Oct 2026
 - Cobalt Studios, Newcastle · Fri, 25 Sept 2026
-- UMI, Brussels · Sat, 19 Sept 2026
 
 ## Shares bills with
 
 Unai Trotti, Fais Le Beau, Walrus
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adi-co/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adi-co/)*

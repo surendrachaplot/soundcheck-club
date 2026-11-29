@@ -1,19 +1,19 @@
 # Sivanesh
 
-Sivanesh is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Sarab, Singapore on Sat, 28 Nov 2026.
+Sivanesh is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at RASA, Singapore on Sat, 19 Dec 2026.
 
-Sivanesh is a house and techno artist based in Singapore, with 81 gigs on soundcheck across Bali, Bangladesh, Hanoi and Ho Chi Minh City and 4 more. Often billed alongside Miss Lil, James Selva and Bongomann. Next up: Sarab, Singapore on Sat 28 Nov.
+Sivanesh is a house and techno artist based in Singapore, with 81 gigs on soundcheck across Bali, Bangladesh, Hanoi and Ho Chi Minh City and 4 more. Often billed alongside Miss Lil, James Selva and Bongomann. Next up: RASA, Singapore on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Sarab | Singapore |
 | Sat, 19 Dec 2026 | RASA | Singapore |
 | Fri, 29 Jan 2027 | Mermaid Beach Resort | Bangladesh |
 
 ## Recently played
 
+- Sarab, Singapore · Sat, 28 Nov 2026
 - Exit Reality, Singapore · Wed, 11 Nov 2026
 - Earworm, Singapore · Sat, 7 Nov 2026
 - RASA, Singapore · Fri, 16 Oct 2026
@@ -21,10 +21,9 @@ Sivanesh is a house and techno artist based in Singapore, with 81 gigs on soundc
 - TBA - SARAB - Haji Lane, Singapore · Sat, 5 Sept 2026
 - The Pantry, Singapore · Sat, 8 Aug 2026
 - RASA, Singapore · Sat, 18 Jul 2026
-- RASA, Singapore · Fri, 26 Jun 2026
 
 ## Shares bills with
 
 Miss Lil, James Selva, Bongomann
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sivanesh/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sivanesh/)*

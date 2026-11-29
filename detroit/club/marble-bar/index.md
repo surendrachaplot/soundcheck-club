@@ -1,14 +1,13 @@
 # Marble Bar
 
-Marble Bar is a music venue in Detroit with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "FIESTA RAVE" on Sat, 28 Nov 2026.
+Marble Bar is a music venue in Detroit with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "FOG 19" on Fri, 4 Dec 2026.
 
-Marble Bar is a music venue in Detroit listed on soundcheck. 7 upcoming gigs, with line-ups including a jaske, Ashton Swinton, Casimir von Oettingen and craftmatik and 2 more. See dates, start times and who's playing. 1501 Holden St, Detroit, MI 48208, USA.
+Marble Bar is a music venue in Detroit listed on soundcheck. 6 upcoming gigs, with line-ups including a jaske, Ashton Swinton, Casimir von Oettingen and craftmatik and 2 more. See dates, start times and who's playing. 1501 Holden St, Detroit, MI 48208, USA.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | FIESTA RAVE |  |
 | Fri, 4 Dec 2026 | FOG 19 | DJ Hyperactive, Father Dukes, MAEDON |
 | Thu, 10 Dec 2026 | The Occasional Thursday Party with S.P.Y and Friends | MagickTraxx, S.P.Y, The Chancellor |
 | Sat, 12 Dec 2026 | 12 HOUR PARTY | Ashton Swinton, CTRLZORA, Casimir von Oettingen, DJ Tjizza, Derrick Carter, Medha Achar, Mystic Bill, PETER GUY, RIRKIN, Roni Amitai |
@@ -20,4 +19,4 @@ Marble Bar is a music venue in Detroit listed on soundcheck. 7 upcoming gigs, wi
 
 1501 Holden St, Detroit, MI 48208, USA, Detroit
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/marble-bar/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/marble-bar/)*

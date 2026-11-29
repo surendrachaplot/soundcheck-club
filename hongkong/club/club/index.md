@@ -1,14 +1,13 @@
 # 宀 Club
 
-宀 Club is a music venue in Hong Kong with 20 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "enzyme invites Yubu + Yu Mi (Yummy Trax, Amsterdam)" on Sat, 28 Nov 2026.
+宀 Club is a music venue in Hong Kong with 19 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Jane Fitz (宀, London) & Luisa (andco, Lisbon)" on Fri, 4 Dec 2026.
 
-宀 Club is a music venue in Hong Kong listed on soundcheck. 20 upcoming gigs, with line-ups including ADRIANNA.C, AiLien, Anyss and Charlieowo and 2 more. See dates, start times and who's playing. 4F, 279 Des Voeux Road Central, Sheung Wan, Hong Kong.
+宀 Club is a music venue in Hong Kong listed on soundcheck. 19 upcoming gigs, with line-ups including ADRIANNA.C, AiLien, Anyss and Charlieowo and 2 more. See dates, start times and who's playing. 4F, 279 Des Voeux Road Central, Sheung Wan, Hong Kong.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | enzyme invites Yubu + Yu Mi (Yummy Trax, Amsterdam) | Maxi, Yubu, Yumi, enzyme, suz eq |
 | Fri, 4 Dec 2026 | Jane Fitz (宀, London) & Luisa (andco, Lisbon) | Jane Fitz, Luisa |
 | Sat, 5 Dec 2026 | House of Ho with Satoshi Otsuki (Womb, Tokyo) + Mr. Ho (Klasse Wrecks, Hong Kong) | Mr. Ho, Satoshi Otsuki |
 | Fri, 11 Dec 2026 | Entropy 熵 with SSTROM (SHXCXCHCXSH, Stockholm) [LIVE] + Marco Yu (TRI) + Nanogram (Entropy 熵) | MarcoYu, Nanogram, SSTROM |
@@ -18,9 +17,10 @@
 | Fri, 25 Dec 2026 | VG+ with Shkedul (NORD LTD, Cesena) + Anyss (VG+, Hong Kong) | Anyss, Shkedul |
 | Sat, 26 Dec 2026 | The Sound Of 宀 with Sindh (Sindh, Beaune) b2b Sunsiaré (宀, Hong Kong) | Sindh, Sunsiaré |
 | Thu, 31 Dec 2026 | NYE with Onirik (Off The Grid, Berlin) + Mr. Ho + Sunsiaré + Vence | Mr. Ho, Onirik, Sunsiaré, Vence |
+| Fri, 1 Jan 2027 | HOST New Year's Ed. with WC7 (Sutra, Belgrade) | WC7 (SE) |
 
 ## Address
 
 4F, 279 Des Voeux Road Central, Sheung Wan, Hong Kong, Hong Kong
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/hongkong/club/club/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/hongkong/club/club/)*

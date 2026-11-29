@@ -1,6 +1,6 @@
 # Ben Klock
 
-Ben Klock is a Techno and House artist with 13 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at fabric, London on Sat, 5 Dec 2026.
+Ben Klock is a Techno and House artist with 13 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at fabric, London on Sat, 5 Dec 2026.
 
 Ben Klock is a techno and house artist based in Germany, with 309 gigs on soundcheck across Amsterdam, Athens, Bangkok and Barcelona and 75 more. Often billed alongside Fadi Mohem, Marcel Dettmann and Rødhåd. Next up: fabric, London on Sat 5 Dec.
 
@@ -36,4 +36,4 @@ Ben Klock is a techno and house artist based in Germany, with 309 gigs on soundc
 
 Fadi Mohem, Marcel Dettmann, Rødhåd
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/benklock/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/benklock/)*

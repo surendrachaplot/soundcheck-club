@@ -1,14 +1,13 @@
 # Elsewhere
 
-Elsewhere is a music venue in New York City with 22 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "DICKAPPOINTMENT INVITES: TROMAC with Kenni Javon and Libby Brothers" on Sat, 28 Nov 2026.
+Elsewhere is a music venue in New York City with 21 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "DARIUS (DJ Set), Orson" on Thu, 3 Dec 2026.
 
-Elsewhere is a music venue in New York City listed on soundcheck. 22 upcoming gigs, with line-ups including anamē, Angel Money, ARINI and Arjun Shah and 2 more. See dates, start times and who's playing. 599 Johnson Ave, Brooklyn, NY 11237 USA.
+Elsewhere is a music venue in New York City listed on soundcheck. 21 upcoming gigs, with line-ups including anamē, Angel Money, ARINI and Arjun Shah and 2 more. See dates, start times and who's playing. 599 Johnson Ave, Brooklyn, NY 11237 USA.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | DICKAPPOINTMENT INVITES: TROMAC with Kenni Javon and Libby Brothers |  |
 | Thu, 3 Dec 2026 | DARIUS (DJ Set), Orson | DARIUS, Orson.NYC |
 | Fri, 4 Dec 2026 | Laylit | $EJ, BRiAN (2), Dornika, MNSA, Mansaf Mama, Nadim Maghzal |
 | Sat, 5 Dec 2026 | Malibu, Kelly Moran | Kelly Moran, Malibu |
@@ -18,9 +17,10 @@ Elsewhere is a music venue in New York City listed on soundcheck. 22 upcoming gi
 | Sat, 19 Dec 2026 | Perreo Intenso: Noche Buena |  |
 | Sun, 20 Dec 2026 | Bad Habit by HARDER |  |
 | Sat, 26 Dec 2026 | Disco Tehran - End of Year Party | Arjun Shah, Inés, MIRZA, Matias Aguayo, Myyuh |
+| Wed, 30 Dec 2026 | Dylan Brady, Nick León | Nick León |
 
 ## Address
 
 599 Johnson Ave, Brooklyn, NY 11237 USA, New York City
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/elsewhere/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/elsewhere/)*

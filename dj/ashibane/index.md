@@ -1,6 +1,6 @@
 # Ashibane
 
-Ashibane is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Groove Gardens, Malta on Sun, 29 Nov 2026.
+Ashibane is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Groove Gardens, Malta on Sun, 29 Nov 2026.
 
 Ashibane is a techno and progressive house artist based in Malta, with 9 gigs on soundcheck across Malta. Often billed alongside Kyle Cortis, AP and Cedren & Manu-l. Next up: Groove Gardens, Malta on Sun 29 Nov.
 
@@ -25,4 +25,4 @@ Ashibane is a techno and progressive house artist based in Malta, with 9 gigs on
 
 Kyle Cortis, AP (5), Cedren & Manu-l
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ashibane/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ashibane/)*

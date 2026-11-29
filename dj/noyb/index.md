@@ -1,6 +1,6 @@
 # NOYB
 
-NOYB is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Kings Arms E2, London on Sat, 12 Dec 2026.
+NOYB is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Kings Arms E2, London on Sat, 12 Dec 2026.
 
 NOYB is a house and disco artist based in Italy, with 38 gigs on soundcheck across Amsterdam and London. Often billed alongside MAÏS, Benebe and anxiousaaron. Next up: Kings Arms E2, London on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ NOYB is a house and disco artist based in Italy, with 38 gigs on soundcheck acro
 
 MAÏS, Benebe, anxiousaaron
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/noyb/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/noyb/)*

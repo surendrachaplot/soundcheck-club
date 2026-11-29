@@ -1,6 +1,6 @@
 # Geary Avenue Warehouse Project
 
-Geary Avenue Warehouse Project is a music venue in Toronto with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "FULL VOLUME 5" on Fri, 4 Dec 2026.
+Geary Avenue Warehouse Project is a music venue in Toronto with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "FULL VOLUME 5" on Fri, 4 Dec 2026.
 
 Geary Avenue Warehouse Project is a music venue in Toronto listed on soundcheck. 4 upcoming gigs, with line-ups including KILL 9 1, Maul and R4TS. See dates, start times and who's playing. 209 Geary Ave, Toronto, ON, M6H2C1.
 
@@ -17,4 +17,4 @@ Geary Avenue Warehouse Project is a music venue in Toronto listed on soundcheck.
 
 209 Geary Ave, Toronto, ON, M6H2C1, Toronto
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/geary-avenue-warehouse-project/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/geary-avenue-warehouse-project/)*

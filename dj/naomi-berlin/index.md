@@ -1,6 +1,6 @@
 # Naomi (Berlin)
 
-Naomi (Berlin) is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 28 Nov 2026.
+Naomi (Berlin) is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 28 Nov 2026.
 
 Naomi (Berlin) is a house and techno artist, with 105 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dortmund / Essen and 15 more. Often billed alongside Dj Heartbreak, Natalie Robinson and LOVEFOXY. Next up: Berghain | Panorama Bar | Säule, Berlin on Sat 28 Nov.
 
@@ -14,6 +14,7 @@ Naomi (Berlin) is a house and techno artist, with 105 gigs on soundcheck across 
 
 ## Recently played
 
+- Berghain | Panorama Bar | Säule, Berlin · Sat, 28 Nov 2026
 - Doka, Amsterdam · Sat, 14 Nov 2026
 - FVTVR, Paris · Tue, 10 Nov 2026
 - Mojo, Hamburg · Sat, 31 Oct 2026
@@ -21,10 +22,9 @@ Naomi (Berlin) is a house and techno artist, with 105 gigs on soundcheck across 
 - RADION, Amsterdam · Sat, 24 Oct 2026
 - The Loft Amsterdam, Amsterdam · Fri, 23 Oct 2026
 - OHM, Berlin · Sat, 17 Oct 2026
-- Shelter Amsterdam, Amsterdam · Sat, 5 Sept 2026
 
 ## Shares bills with
 
 Dj Heartbreak, Natalie Robinson, LOVEFOXY
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/naomi-berlin/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/naomi-berlin/)*

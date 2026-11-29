@@ -1,6 +1,6 @@
 # Nas Leber
 
-Nas Leber is a Reggaeton and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Bar  Milagro, New York City on Fri, 4 Dec 2026.
+Nas Leber is a Reggaeton and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Bar  Milagro, New York City on Fri, 4 Dec 2026.
 
 Nas Leber is a reggaeton and house artist based in United States of America, with 6 gigs on soundcheck across New York City. Often billed alongside BOJAQ, Brutkalt and DJ Ultra Violet. Next up: Bar  Milagro, New York City on Fri 4 Dec.
 
@@ -22,4 +22,4 @@ Nas Leber is a reggaeton and house artist based in United States of America, wit
 
 BOJAQ, Brutkalt, DJ Ultra Violet
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nasleber/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nasleber/)*

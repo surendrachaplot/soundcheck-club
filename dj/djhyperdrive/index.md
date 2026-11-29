@@ -1,6 +1,6 @@
 # DJ Hyperdrive
 
-DJ Hyperdrive is a Techno and Trance artist with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Tokonoma Club, Frankfurt on Fri, 27 Nov 2026.
+DJ Hyperdrive is a Techno and Trance artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tokonoma Club, Frankfurt on Fri, 27 Nov 2026.
 
 DJ Hyperdrive is a techno and trance artist based in Germany, with 245 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 64 more. Often billed alongside future.666, ÜBERKIKZ and DJ Cringey. Next up: Tokonoma Club, Frankfurt on Fri 27 Nov.
 
@@ -9,7 +9,6 @@ DJ Hyperdrive is a techno and trance artist based in Germany, with 245 gigs on s
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 27 Nov 2026 | Tokonoma Club | Frankfurt |
-| Sat, 28 Nov 2026 | E-Werk Kulturzentrum | Nürnberg |
 | Fri, 4 Dec 2026 | Castle Club | Cyprus |
 | Fri, 4 Dec 2026 | Fuse | Brussels |
 | Sat, 12 Dec 2026 | Valsemøllen | Bergen |
@@ -20,6 +19,7 @@ DJ Hyperdrive is a techno and trance artist based in Germany, with 245 gigs on s
 
 ## Recently played
 
+- E-Werk Kulturzentrum, Nürnberg · Sat, 28 Nov 2026
 - Tokonoma Club, Frankfurt · Fri, 27 Nov 2026
 - Lehmann Club, Stuttgart · Sat, 21 Nov 2026
 - Zinkbad Eventhalle, Zurich · Sat, 14 Nov 2026
@@ -27,10 +27,9 @@ DJ Hyperdrive is a techno and trance artist based in Germany, with 245 gigs on s
 - DSTRKT Club Berlin, Berlin · Fri, 13 Nov 2026
 - Schrotty, Cologne · Wed, 11 Nov 2026
 - Bootshaus, Cologne · Fri, 6 Nov 2026
-- RSO.BERLIN, Berlin · Sat, 31 Oct 2026
 
 ## Shares bills with
 
 future.666, ÜBERKIKZ, DJ Cringey
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djhyperdrive/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djhyperdrive/)*

@@ -1,6 +1,6 @@
 # Marco Carola
 
-Marco Carola is a Tech House and Techno artist with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Club Space Miami, Miami on Fri, 4 Dec 2026.
+Marco Carola is a Tech House and Techno artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Club Space Miami, Miami on Fri, 4 Dec 2026.
 
 Marco Carola is a tech house and techno artist based in Italy, with 328 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 47 more. Often billed alongside Franky Rizardo, Ale De Tuglie and Dennis Cruz. Next up: Club Space Miami, Miami on Fri 4 Dec.
 
@@ -33,4 +33,4 @@ Marco Carola is a tech house and techno artist based in Italy, with 328 gigs on 
 
 Franky Rizardo, Ale De Tuglie, Dennis Cruz
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marcocarola/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marcocarola/)*

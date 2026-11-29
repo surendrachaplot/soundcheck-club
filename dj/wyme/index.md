@@ -1,6 +1,6 @@
 # wyme
 
-wyme is a Kuduro and Latin Bass artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at A4 - Space for Contemporary Culture, Bratislava on Tue, 24 Nov 2026.
+wyme is a Kuduro and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at A4 - Space for Contemporary Culture, Bratislava on Tue, 24 Nov 2026.
 
 wyme is a kuduro and latin bass artist based in Czech Republic, with 8 gigs on soundcheck across Bratislava. Often billed alongside Imaabs, Lolina and Prison Religion. Next up: A4 - Space for Contemporary Culture, Bratislava on Tue 24 Nov.
 
@@ -9,10 +9,10 @@ wyme is a kuduro and latin bass artist based in Czech Republic, with 8 gigs on s
 | Date | Venue | City |
 | --- | --- | --- |
 | Tue, 24 Nov 2026 | A4 - Space for Contemporary Culture | Bratislava |
-| Sat, 28 Nov 2026 | Subdeck | Bratislava |
 
 ## Recently played
 
+- Subdeck, Bratislava · Sat, 28 Nov 2026
 - A4 - Space for Contemporary Culture, Bratislava · Tue, 24 Nov 2026
 - Šafko Klub, Bratislava · Sat, 3 Oct 2026
 - Šafko Klub, Bratislava · Sat, 23 May 2026
@@ -25,4 +25,4 @@ wyme is a kuduro and latin bass artist based in Czech Republic, with 8 gigs on s
 
 Imaabs, Lolina, Prison Religion
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wyme/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wyme/)*

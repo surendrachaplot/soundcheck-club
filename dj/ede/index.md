@@ -1,6 +1,6 @@
 # Ede
 
-Ede is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at 99 Scott Ave, New York City on Fri, 18 Dec 2026.
+Ede is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at 99 Scott Ave, New York City on Fri, 18 Dec 2026.
 
 Ede is a house and techno artist based in Germany, with 110 gigs on soundcheck across Amsterdam, Athens, Austria and Barcelona and 29 more. Often billed alongside Skatman, julës jay and JAMIIE. Next up: 99 Scott Ave, New York City on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Ede is a house and techno artist based in Germany, with 110 gigs on soundcheck a
 
 Skatman, julës jay, JAMIIE
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ede/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ede/)*

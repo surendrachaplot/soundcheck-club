@@ -1,19 +1,19 @@
 # John Digweed
 
-John Digweed is a Progressive House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at block., Dublin on Sat, 28 Nov 2026.
+John Digweed is a Progressive House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Roundhouse, London on Sat, 5 Dec 2026.
 
-John Digweed is a progressive house and techno artist based in United Kingdom, with 145 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Athens and 48 more. Often billed alongside Sasha, Nick Warren and Sasha & John Digweed. Next up: block., Dublin on Sat 28 Nov.
+John Digweed is a progressive house and techno artist based in United Kingdom, with 145 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Athens and 48 more. Often billed alongside Sasha, Nick Warren and Sasha & John Digweed. Next up: The Roundhouse, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | block. | Dublin |
 | Sat, 5 Dec 2026 | The Roundhouse | London |
 | Fri, 1 Jan 2027 | Stereo | Montreal |
 
 ## Recently played
 
+- block., Dublin · Sat, 28 Nov 2026
 - Óbuda Bay, Budapest · Sat, 21 Nov 2026
 - Depot, Cardiff · Sat, 14 Nov 2026
 - WestWeelde, Amsterdam · Sat, 7 Nov 2026
@@ -21,10 +21,9 @@ John Digweed is a progressive house and techno artist based in United Kingdom, w
 - Frontón Bucareli, Mexico City · Fri, 2 Oct 2026
 - BERHTA, Washington DC · Sat, 26 Sept 2026
 - TBA - Autodromo de Buenos Aires, Buenos Aires · Sat, 19 Sept 2026
-- La Feria, Santiago · Thu, 17 Sept 2026
 
 ## Shares bills with
 
 Sasha, Nick Warren, Sasha & John Digweed
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/digweed/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/digweed/)*

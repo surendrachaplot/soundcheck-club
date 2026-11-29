@@ -1,14 +1,13 @@
 # Baalsaal
 
-Baalsaal is a music venue in Hamburg with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "STCTRS w/ Larook (Geheimclub/Magdeburg),URSUS,RØØB " on Sat, 28 Nov 2026.
+Baalsaal is a music venue in Hamburg with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Porzellan Bar mit Sofia Kourtesis, Die Acid Kids (Live), Julean, Andra " on Fri, 4 Dec 2026.
 
-Baalsaal is a music venue in Hamburg listed on soundcheck. 8 upcoming gigs, with line-ups including Andra (DE), DIE ACID KIDS, Julean and Larook and 2 more. See dates, start times and who's playing. Reeperbahn 25; 20359 Hamburg; Germany.
+Baalsaal is a music venue in Hamburg listed on soundcheck. 7 upcoming gigs, with line-ups including Andra (DE), DIE ACID KIDS, Julean and ROOB and 2 more. See dates, start times and who's playing. Reeperbahn 25; 20359 Hamburg; Germany.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | STCTRS w/ Larook (Geheimclub/Magdeburg),URSUS,RØØB  | Larook, ROOB |
 | Fri, 4 Dec 2026 | Porzellan Bar mit Sofia Kourtesis, Die Acid Kids (Live), Julean, Andra  | Andra (DE), DIE ACID KIDS, Julean, Sofia Kourtesis |
 | Sat, 5 Dec 2026 | GROOVE with: Steven Shade (Berlin) & Strathy (Subspace / Hamburg) | Steven Shade, Strathy |
 | Fri, 18 Dec 2026 | NONCHALANT | Specific Objects, Steven Shade |
@@ -21,4 +20,4 @@ Baalsaal is a music venue in Hamburg listed on soundcheck. 8 upcoming gigs, with
 
 Reeperbahn 25; 20359 Hamburg; Germany, Hamburg
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/baalsaal/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/baalsaal/)*

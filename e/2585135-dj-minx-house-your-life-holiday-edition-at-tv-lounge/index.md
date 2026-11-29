@@ -1,6 +1,6 @@
 # DJ Minx House Your Life Holiday Edition at TV Lounge
 
-DJ Minx House Your Life Holiday Edition at TV Lounge on Sat 19 Dec, Detroit. 2 artists: DJ Minx and Kevin Saunderson. Techno. See the line-up on soundcheck.
+DJ Minx House Your Life Holiday Edition at TV Lounge on Sat 19 Dec, Detroit. 2 artists: DJ Minx and Kevin Saunderson. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

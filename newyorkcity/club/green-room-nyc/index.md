@@ -1,14 +1,13 @@
 # Green Room NYC
 
-Green Room NYC is a music venue in New York City with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "RAW CUTS Records: Thanksgiving" on Sat, 28 Nov 2026.
+Green Room NYC is a music venue in New York City with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Golden Record NYC x pregame present Krol B2B Aline Brooklyn" on Fri, 4 Dec 2026.
 
-Green Room NYC is a music venue in New York City listed on soundcheck. 5 upcoming gigs, with line-ups including Aline Brooklyn, AG, ALDAVE and Armii1n and 2 more. See dates, start times and who's playing. 195 Morgan Ave, Brooklyn, NY 11237.
+Green Room NYC is a music venue in New York City listed on soundcheck. 4 upcoming gigs, with line-ups including Aline Brooklyn, AG, Armii1n and D3NIM and 2 more. See dates, start times and who's playing. 195 Morgan Ave, Brooklyn, NY 11237.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | RAW CUTS Records: Thanksgiving | ALDAVE, Armii1n, Auphoria, EREZ.JPG, La Vega, RICCI (US), Rana Iravani |
 | Fri, 4 Dec 2026 | Golden Record NYC x pregame present Krol B2B Aline Brooklyn | Aline Brooklyn, Armii1n, Krol, Monk (2), Tim Lucent |
 | Sat, 5 Dec 2026 | No Vista x DJ Godfather | AG (1), D3NIM, DJ Godfather, DJ SWISHA, EDEN BEKELE, EQUISS |
 | Fri, 11 Dec 2026 | POSER: B2BDAY | Dangerous Rose, Griffin Maxwell Brooks, Junior Sanchez |
@@ -18,4 +17,4 @@ Green Room NYC is a music venue in New York City listed on soundcheck. 5 upcomin
 
 195 Morgan Ave, Brooklyn, NY 11237, New York City
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/green-room-nyc/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/green-room-nyc/)*

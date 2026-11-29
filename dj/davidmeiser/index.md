@@ -1,6 +1,6 @@
 # David Meiser
 
-David Meiser is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at The Bassement, Madrid on Thu, 10 Dec 2026.
+David Meiser is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Bassement, Madrid on Thu, 10 Dec 2026.
 
 David Meiser is a techno and acid artist based in Spain, with 26 gigs on soundcheck across Barcelona, Bogotá, Buenos Aires and Chicago and 6 more. Often billed alongside CESAR ALMENA, Chlär and Dj Pepo. Next up: The Bassement, Madrid on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ David Meiser is a techno and acid artist based in Spain, with 26 gigs on soundch
 
 CESAR ALMENA, Chlär, Dj Pepo
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davidmeiser/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davidmeiser/)*

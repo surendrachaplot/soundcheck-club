@@ -1,6 +1,6 @@
 # ETNA
 
-ETNA is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Las Dalias Ibiza, Ibiza on Sun, 29 Nov 2026.
+ETNA is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Las Dalias Ibiza, Ibiza on Sun, 29 Nov 2026.
 
 ETNA is an electronica and house artist based in Italy, with 49 gigs on soundcheck across Athens, Bologna, Ibiza and Milan and 2 more. Often billed alongside Vice Luna, ALDAVE and Words of Niō. Next up: Las Dalias Ibiza, Ibiza on Sun 29 Nov.
 
@@ -25,4 +25,4 @@ ETNA is an electronica and house artist based in Italy, with 49 gigs on soundche
 
 Vice Luna, ALDAVE, Words of Niō
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/etna/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/etna/)*

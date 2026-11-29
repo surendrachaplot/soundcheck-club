@@ -1,6 +1,6 @@
 # Anahita Shamsaei
 
-Anahita Shamsaei is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Algha's Plantroom, London on Sun, 29 Nov 2026.
+Anahita Shamsaei is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Algha's Plantroom, London on Sun, 29 Nov 2026.
 
 Anahita Shamsaei is a techno and electro artist based in Iran, with 60 gigs on soundcheck across Berlin, Copenhagen, Istanbul and Karlsruhe and 3 more. Often billed alongside ANAHITA, Tafkanik and Milli. Next up: Algha's Plantroom, London on Sun 29 Nov.
 
@@ -26,4 +26,4 @@ Anahita Shamsaei is a techno and electro artist based in Iran, with 60 gigs on s
 
 ANAHITA, Tafkanik, Milli
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anahitashamsaei/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anahitashamsaei/)*

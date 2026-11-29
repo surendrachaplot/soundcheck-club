@@ -1,18 +1,18 @@
 # Wildish
 
-Wildish is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at The Marlborough Red Room, Glasgow on Sat, 28 Nov 2026.
+Wildish is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Mint XL, Leeds on Fri, 18 Dec 2026.
 
-Wildish is a house and tech house artist based in United Kingdom, with 9 gigs on soundcheck across Amsterdam, Cardiff, Glasgow and Leeds and 3 more. Often billed alongside Ellia Jaya, Gaskin and BTAY. Next up: The Marlborough Red Room, Glasgow on Sat 28 Nov.
+Wildish is a house and tech house artist based in United Kingdom, with 9 gigs on soundcheck across Amsterdam, Cardiff, Glasgow and Leeds and 3 more. Often billed alongside Ellia Jaya, Gaskin and BTAY. Next up: Mint XL, Leeds on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | The Marlborough Red Room | Glasgow |
 | Fri, 18 Dec 2026 | Mint XL | Leeds |
 
 ## Recently played
 
+- The Marlborough Red Room, Glasgow · Sat, 28 Nov 2026
 - NX Newcastle, Newcastle · Fri, 13 Nov 2026
 - XOYO, London · Sat, 19 Sept 2026
 - The Warehouse, Leeds · Fri, 18 Sept 2026
@@ -25,4 +25,4 @@ Wildish is a house and tech house artist based in United Kingdom, with 9 gigs on
 
 Ellia Jaya, Gaskin, BTAY
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wildish/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wildish/)*

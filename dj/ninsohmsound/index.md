@@ -1,6 +1,6 @@
 # Nins OHM Sound
 
-Nins OHM Sound is a Dub and Bass artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - RockNeat, Lyon on Thu, 10 Dec 2026.
+Nins OHM Sound is a Dub and Bass artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - RockNeat, Lyon on Thu, 10 Dec 2026.
 
 Nins OHM Sound is a dub and bass artist, with 5 gigs on soundcheck across Lyon. Often billed alongside High Budub Sound, Dubfact and Leruja. Next up: TBA - RockNeat, Lyon on Thu 10 Dec.
 
@@ -21,4 +21,4 @@ Nins OHM Sound is a dub and bass artist, with 5 gigs on soundcheck across Lyon. 
 
 High Budub Sound, Dubfact, Leruja
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ninsohmsound/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ninsohmsound/)*

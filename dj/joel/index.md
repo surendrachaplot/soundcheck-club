@@ -1,6 +1,6 @@
 # Joel
 
-Joel is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Golden Gate, Berlin on Fri, 4 Dec 2026.
+Joel is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Golden Gate, Berlin on Fri, 4 Dec 2026.
 
 Joel is a techno and electro artist based in United Kingdom, with 14 gigs on soundcheck across Berlin, Birmingham, Bristol and Glasgow and 5 more. Often billed alongside Coco, Empro and Fest & Flotter. Next up: Golden Gate, Berlin on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Joel is a techno and electro artist based in United Kingdom, with 14 gigs on sou
 
 Coco, Empro, Fest & Flotter
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joel/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joel/)*

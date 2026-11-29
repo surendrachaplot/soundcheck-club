@@ -1,6 +1,6 @@
 # ELIF
 
-ELIF is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Kater, Berlin on Sat, 28 Nov 2026.
+ELIF is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Kater, Berlin on Sat, 28 Nov 2026.
 
 ELIF is a house and techno artist based in Turkey, with 154 gigs on soundcheck across Amsterdam, Bali, Baltimore and Barcelona and 39 more. Often billed alongside Mira, Chris Schwarzwälder and Britta Arnold. Next up: Kater, Berlin on Sat 28 Nov.
 
@@ -12,6 +12,7 @@ ELIF is a house and techno artist based in Turkey, with 154 gigs on soundcheck a
 
 ## Recently played
 
+- Kater, Berlin · Sat, 28 Nov 2026
 - Pracht, Frankfurt · Sat, 7 Nov 2026
 - TBA - Buried Dreams Studio, Dallas/Fort Worth · Fri, 30 Oct 2026
 - Ndsm Wharf, Amsterdam · Fri, 23 Oct 2026
@@ -19,10 +20,9 @@ ELIF is a house and techno artist based in Turkey, with 154 gigs on soundcheck a
 - Bahnwärter Thiel, Munich · Fri, 16 Oct 2026
 - Hive Club, Zurich · Sat, 26 Sept 2026
 - Odonien, Cologne · Sat, 19 Sept 2026
-- Fridas Pier, Stuttgart · Sat, 5 Sept 2026
 
 ## Shares bills with
 
 Mira, Chris Schwarzwälder, Britta Arnold
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/elif/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/elif/)*

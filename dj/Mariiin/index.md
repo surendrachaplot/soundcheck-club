@@ -1,6 +1,6 @@
 # Mariiin
 
-Mariiin is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Basic Club, Naples on Sat, 19 Dec 2026.
+Mariiin is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Basic Club, Naples on Sat, 19 Dec 2026.
 
 Mariiin is a techno and electro artist based in United Kingdom, with 99 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brighton and 18 more. Often billed alongside Bobby., Jos and Anna Wall. Next up: Basic Club, Naples on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Mariiin is a techno and electro artist based in United Kingdom, with 99 gigs on 
 
 Bobby., Jos, Anna Wall
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/Mariiin/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/Mariiin/)*

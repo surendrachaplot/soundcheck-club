@@ -1,14 +1,13 @@
 # Venus Flytrap (2)
 
-Venus Flytrap (2) is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Angel Music Bar, Melbourne on Sun, 29 Nov 2026.
+Venus Flytrap (2) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Rooftop Bar, Melbourne on Sun, 13 Dec 2026.
 
-Venus Flytrap is a techno and house artist based in China, with 40 gigs on soundcheck across Berlin, Melbourne, Shanghai and Shenzhen. Often billed alongside Paper-Cuts, Pjenné and Hybrid Man. Next up: Angel Music Bar, Melbourne on Sun 29 Nov.
+Venus Flytrap is a techno and house artist based in China, with 40 gigs on soundcheck across Berlin, Melbourne, Shanghai and Shenzhen. Often billed alongside Paper-Cuts, Pjenné and Hybrid Man. Next up: Rooftop Bar, Melbourne on Sun 13 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Angel Music Bar | Melbourne |
 | Sun, 13 Dec 2026 | Rooftop Bar | Melbourne |
 | Sat, 19 Dec 2026 | Heide Museum of Modern Art Sculpture Park | Melbourne |
 
@@ -27,4 +26,4 @@ Venus Flytrap is a techno and house artist based in China, with 40 gigs on sound
 
 Paper-Cuts, Pjenné, Hybrid Man
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/venusflytrap-2/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/venusflytrap-2/)*

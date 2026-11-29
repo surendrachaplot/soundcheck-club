@@ -1,19 +1,19 @@
 # Marc Schneider
 
-Marc Schneider is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Atelier Rooftop, Berlin on Sat, 28 Nov 2026.
+Marc Schneider is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
 
-Marc Schneider is a house and techno artist based in Germany, with 34 gigs on soundcheck across Amsterdam, Berlin, Hamburg and Portland. Often billed alongside Karina Schneider, Meat and Barbara Preisinger. Next up: Atelier Rooftop, Berlin on Sat 28 Nov.
+Marc Schneider is a house and techno artist based in Germany, with 34 gigs on soundcheck across Amsterdam, Berlin, Hamburg and Portland. Often billed alongside Karina Schneider, Meat and Barbara Preisinger. Next up: Tresor / Globus, Berlin on Mon 28 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Atelier Rooftop | Berlin |
 | Mon, 28 Dec 2026 | Tresor / Globus | Berlin |
 | Thu, 31 Dec 2026 | Tresor / Globus | Berlin |
 
 ## Recently played
 
+- Atelier Rooftop, Berlin · Sat, 28 Nov 2026
 - Kater, Berlin · Fri, 21 Aug 2026
 - Club der Visionaere, Berlin · Thu, 13 Aug 2026
 - Garage Noord, Amsterdam · Sun, 9 Aug 2026
@@ -21,10 +21,9 @@ Marc Schneider is a house and techno artist based in Germany, with 34 gigs on so
 - OXI, Berlin · Sat, 20 Jun 2026
 - Club der Visionaere, Berlin · Thu, 11 Jun 2026
 - Golden Gate, Berlin · Fri, 24 Apr 2026
-- Golden Pudel Club, Hamburg · Sat, 4 Apr 2026
 
 ## Shares bills with
 
 Karina Schneider, Meat, Barbara Preisinger
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marcschneider/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marcschneider/)*

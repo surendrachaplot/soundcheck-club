@@ -1,6 +1,6 @@
 # Brieela
 
-Brieela is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Golden Gate, Berlin on Thu, 3 Dec 2026.
+Brieela is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Golden Gate, Berlin on Thu, 3 Dec 2026.
 
 Brieela is a house and tech house artist based in Venezuela, with 112 gigs on soundcheck across Barcelona, Berlin, Brussels and Frankfurt and 3 more. Often billed alongside LM, ONA (SP) and HANIE. Next up: Golden Gate, Berlin on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Brieela is a house and tech house artist based in Venezuela, with 112 gigs on so
 
 LM, ONA (SP), HANIE
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/brieela/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/brieela/)*

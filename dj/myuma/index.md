@@ -1,6 +1,6 @@
 # MYUMA
 
-MYUMA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at ZEROTOKYO, Tokyo on Thu, 3 Dec 2026.
+MYUMA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at ZEROTOKYO, Tokyo on Thu, 3 Dec 2026.
 
 MYUMA is a techno and house artist based in Japan, with 15 gigs on soundcheck across Tokyo. Often billed alongside ACHIRI, YUUGOH and AKIRA TAKABAYASHI. Next up: ZEROTOKYO, Tokyo on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ MYUMA is a techno and house artist based in Japan, with 15 gigs on soundcheck ac
 
 ACHIRI, YUUGOH, AKIRA TAKABAYASHI
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/myuma/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/myuma/)*

@@ -1,18 +1,18 @@
 # Rivda
 
-Rivda is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Boat - Le Sonic, Lyon on Sat, 28 Nov 2026.
+Rivda is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Boat - Le Sonic, Lyon on Fri, 4 Dec 2026.
 
-Rivda is a techno and bass artist based in France, with 16 gigs on soundcheck across Lyon. Often billed alongside HBB (MA), Klefman and Druz. Next up: Boat - Le Sonic, Lyon on Sat 28 Nov.
+Rivda is a techno and bass artist based in France, with 16 gigs on soundcheck across Lyon. Often billed alongside HBB (MA), Klefman and Druz. Next up: Boat - Le Sonic, Lyon on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Boat - Le Sonic | Lyon |
 | Fri, 4 Dec 2026 | Boat - Le Sonic | Lyon |
 
 ## Recently played
 
+- Boat - Le Sonic, Lyon · Sat, 28 Nov 2026
 - Péniche Loupika, Lyon · Sun, 2 Aug 2026
 - Boat - Le Sonic, Lyon · Mon, 13 Jul 2026
 - Macbar, Lyon · Fri, 10 Jul 2026
@@ -20,10 +20,9 @@ Rivda is a techno and bass artist based in France, with 16 gigs on soundcheck ac
 - TBA - 69001, Lyon · Sun, 21 Jun 2026
 - La Pente, Lyon · Fri, 1 May 2026
 - Boat - Le Sonic, Lyon · Sat, 18 Apr 2026
-- Le 110, Lyon · Fri, 3 Apr 2026
 
 ## Shares bills with
 
 HBB (MA), Klefman, Druz
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rivda/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rivda/)*

@@ -1,6 +1,6 @@
 # Karnak On Acid
 
-Karnak On Acid is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Quartiere Intelligente, Naples on Mon, 7 Dec 2026.
+Karnak On Acid is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Quartiere Intelligente, Naples on Mon, 7 Dec 2026.
 
 Karnak On Acid is a house and techno artist based in Italy, with 21 gigs on soundcheck across Bali, Bangkok, Berlin and Hanoi and 8 more. Often billed alongside Rakim Under, Tony Serban and Jonny Rock. Next up: Quartiere Intelligente, Naples on Mon 7 Dec.
 
@@ -26,4 +26,4 @@ Karnak On Acid is a house and techno artist based in Italy, with 21 gigs on soun
 
 Rakim Under, Tony Serban, Jonny Rock
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/karnakonacid/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/karnakonacid/)*

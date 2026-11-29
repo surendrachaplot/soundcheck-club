@@ -1,8 +1,8 @@
 # Skipson
 
-Skipson is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Mon, 23 Nov 2026. Next at TBA - Secret Location, Berlin on Sun, 13 Dec 2026.
+Skipson is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Secret Location, Berlin on Sun, 13 Dec 2026.
 
-Skipson is a house and minimal artist based in Germany, with 2 gigs on soundcheck across Berlin. Often billed alongside Abstraxion, Adri Alibi and Arno aka Einzelkind. Next up: TBA - Secret Location, Berlin on Sun 13 Dec.
+Skipson is a house and tech house artist based in Germany, with 2 gigs on soundcheck across Berlin. Often billed alongside Abstraxion, Adri Alibi and Arno aka Einzelkind. Next up: TBA - Secret Location, Berlin on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -18,4 +18,4 @@ Skipson is a house and minimal artist based in Germany, with 2 gigs on soundchec
 
 Abstraxion, Adri Alibi, Arno aka Einzelkind
 
-*Updated Mon, 23 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/knarfskipson/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/knarfskipson/)*

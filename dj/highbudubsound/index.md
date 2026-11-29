@@ -1,6 +1,6 @@
 # High Budub Sound
 
-High Budub Sound is a Dub and Bass artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at La Pente, Lyon on Wed, 16 Dec 2026.
+High Budub Sound is a Dub and Bass artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at La Pente, Lyon on Wed, 16 Dec 2026.
 
 High Budub Sound is a dub and bass artist based in France, with 9 gigs on soundcheck across Geneva and Lyon. Often billed alongside Nins OHM Sound, Bambow one and Channel One Sound. Next up: La Pente, Lyon on Wed 16 Dec.
 
@@ -25,4 +25,4 @@ High Budub Sound is a dub and bass artist based in France, with 9 gigs on soundc
 
 Nins OHM Sound, Bambow one, Channel One Sound
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/highbudubsound/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/highbudubsound/)*

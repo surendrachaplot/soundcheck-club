@@ -1,14 +1,13 @@
 # Reptant
 
-Reptant is a Electro and Techno artist with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA, Sydney on Sat, 28 Nov 2026.
+Reptant is a Electro and Techno artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Nowadays, New York City on Thu, 31 Dec 2026.
 
-Reptant is an electro and techno artist based in Australia, with 159 gigs on soundcheck across Amsterdam, Athens, Barcelona and Bergen and 49 more. Often billed alongside Kia (AU), Miscmeg and Moopie. Next up: TBA, Sydney on Sat 28 Nov.
+Reptant is an electro and techno artist based in Australia, with 159 gigs on soundcheck across Amsterdam, Athens, Barcelona and Bergen and 49 more. Often billed alongside Kia (AU), Miscmeg and Moopie. Next up: Nowadays, New York City on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | TBA | Sydney |
 | Thu, 31 Dec 2026 | Nowadays | New York City |
 | Thu, 31 Dec 2026 | Marble Bar | Detroit |
 | Sat, 30 Jan 2027 | Collingwood Children's Farm | Melbourne |
@@ -19,6 +18,7 @@ Reptant is an electro and techno artist based in Australia, with 159 gigs on sou
 
 ## Recently played
 
+- TBA, Sydney · Sat, 28 Nov 2026
 - Miscellania, Melbourne · Sun, 8 Nov 2026
 - TBA - Mount Adrah, Wiradjuri Country NSW, New-south-wales · Fri, 6 Nov 2026
 - TBA, Lyon · Sat, 31 Oct 2026
@@ -26,10 +26,9 @@ Reptant is an electro and techno artist based in Australia, with 159 gigs on sou
 - Café Café Bar Amsterdam, Amsterdam · Sat, 24 Oct 2026
 - Klaproos, Amsterdam · Thu, 22 Oct 2026
 - TBA - ATHarea, Athens · Sun, 18 Oct 2026
-- Kauz, Zurich · Sat, 10 Oct 2026
 
 ## Shares bills with
 
 Kia (AU), Miscmeg, Moopie
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/reptant/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/reptant/)*

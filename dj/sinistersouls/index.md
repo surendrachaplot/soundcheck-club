@@ -1,18 +1,18 @@
 # Sinister Souls
 
-Sinister Souls is a Drum & Bass and Hard Drum artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at PIP Den Haag, The Hague on Sat, 28 Nov 2026.
+Sinister Souls is a Drum & Bass and Hard Drum artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Bootshaus, Cologne on Sat, 9 Jan 2027.
 
-Sinister Souls is a drum & bass and hard drum artist based in Netherlands, with 25 gigs on soundcheck across Berlin, Budapest, Cologne and Leipzig and 12 more. Often billed alongside Badlokk, Pythius and Shmidoo. Next up: PIP Den Haag, The Hague on Sat 28 Nov.
+Sinister Souls is a drum & bass and hard drum artist based in Netherlands, with 25 gigs on soundcheck across Berlin, Budapest, Cologne and Leipzig and 12 more. Often billed alongside Badlokk, Pythius and Shmidoo. Next up: Bootshaus, Cologne on Sat 9 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | PIP Den Haag | The Hague |
 | Sat, 9 Jan 2027 | Bootshaus | Cologne |
 
 ## Recently played
 
+- PIP Den Haag, The Hague · Sat, 28 Nov 2026
 - Cross Club, Prague · Fri, 20 Nov 2026
 - Waalhalla, Nijmegen · Sat, 14 Nov 2026
 - LAV - Lisboa ao Vivo, Lisbon · Sat, 31 Oct 2026
@@ -20,10 +20,9 @@ Sinister Souls is a drum & bass and hard drum artist based in Netherlands, with 
 - Maassilo, Rotterdam · Sat, 29 Nov 2025
 - Void Hall, Berlin · Fri, 31 Oct 2025
 - Oslo Hackney, London · Sat, 30 Aug 2025
-- De Helling, Utrecht · Fri, 23 May 2025
 
 ## Shares bills with
 
 Badlokk, Pythius, Shmidoo
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sinistersouls/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sinistersouls/)*

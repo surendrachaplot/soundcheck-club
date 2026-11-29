@@ -1,6 +1,6 @@
 # CULT
 
-CULT is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Yamamori Tengu, Dublin on Thu, 31 Dec 2026.
+CULT is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Yamamori Tengu, Dublin on Thu, 31 Dec 2026.
 
 CULT is a techno and house artist based in Ireland, with 46 gigs on soundcheck across Amsterdam, Belfast, Berlin and Dortmund / Essen and 12 more. Often billed alongside Dylan Fogarty, Dahveed and Erik Burka. Next up: Yamamori Tengu, Dublin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ CULT is a techno and house artist based in Ireland, with 46 gigs on soundcheck a
 
 Dylan Fogarty, Dahveed, Erik Burka
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cult/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cult/)*

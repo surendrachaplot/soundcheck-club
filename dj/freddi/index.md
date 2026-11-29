@@ -1,6 +1,6 @@
 # Freddi
 
-Freddi is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Het Sieraad, Amsterdam on Sat, 12 Dec 2026.
+Freddi is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Het Sieraad, Amsterdam on Sat, 12 Dec 2026.
 
 Freddi is a house and techno artist based in Netherlands, with 52 gigs on soundcheck across Amsterdam, Antwerp, Edinburgh and Eindhoven and 4 more. Often billed alongside OLIVIA LENSEN, Gerardo Niva and Kara Okay. Next up: Het Sieraad, Amsterdam on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Freddi is a house and techno artist based in Netherlands, with 52 gigs on soundc
 
 OLIVIA LENSEN, Gerardo Niva, Kara Okay
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/freddi/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/freddi/)*

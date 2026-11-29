@@ -1,6 +1,6 @@
 # Electric Brixton
 
-Electric Brixton is a music venue in London with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Miss Bashful (Live): The Glamour Snobby Tour" on Sat, 5 Dec 2026.
+Electric Brixton is a music venue in London with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Miss Bashful (Live): The Glamour Snobby Tour" on Sat, 5 Dec 2026.
 
 Electric Brixton is a music venue in London listed on soundcheck. 6 upcoming gigs, with line-ups including Aries, Billy Daniel Bunter, DJ SS and Eksman and 2 more. See dates, start times and who's playing. Town Hall Parade; Brixton; London SW2 1RJ; United Kingdom.
 
@@ -19,4 +19,4 @@ Electric Brixton is a music venue in London listed on soundcheck. 6 upcoming gig
 
 Town Hall Parade; Brixton; London SW2 1RJ; United Kingdom, London
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/electric-brixton/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/electric-brixton/)*

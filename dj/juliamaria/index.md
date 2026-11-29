@@ -1,14 +1,13 @@
 # Julia Maria
 
-Julia Maria is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at ANTIA, Netherlands on Fri, 27 Nov 2026.
+Julia Maria is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at RADION, Amsterdam on Sat, 16 Jan 2027.
 
-Julia Maria is a techno and house artist based in Netherlands, with 34 gigs on soundcheck across Amsterdam, Berlin, Netherlands and Rotterdam and 3 more. Often billed alongside Delano Legito, BIANKA and JSPRV35. Next up: ANTIA, Netherlands on Fri 27 Nov.
+Julia Maria is a techno and house artist based in Netherlands, with 34 gigs on soundcheck across Amsterdam, Berlin, Netherlands and Rotterdam and 3 more. Often billed alongside Delano Legito, BIANKA and JSPRV35. Next up: RADION, Amsterdam on Sat 16 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | ANTIA | Netherlands |
 | Sat, 16 Jan 2027 | RADION | Amsterdam |
 
 ## Recently played
@@ -26,4 +25,4 @@ Julia Maria is a techno and house artist based in Netherlands, with 34 gigs on s
 
 Delano Legito, BIANKA, JSPRV35
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/juliamaria/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/juliamaria/)*

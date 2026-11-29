@@ -1,14 +1,13 @@
 # Pimpernel
 
-Pimpernel is a music venue in Munich with 16 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Pimpernel All Night Long" on Sat, 28 Nov 2026.
+Pimpernel is a music venue in Munich with 15 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Pimpernel All Night Long" on Sun, 29 Nov 2026.
 
-Pimpernel is a music venue in Munich listed on soundcheck. 16 upcoming gigs, with line-ups including Adron_, JAN RIEG, Jepe and Luvin'Lou and 2 more. See dates, start times and who's playing. Müllerstr. 56; 80469 Munich; Germany.
+Pimpernel is a music venue in Munich listed on soundcheck. 15 upcoming gigs, with line-ups including Adron_, JAN RIEG, Luvin'Lou and Michael Nowak and 2 more. See dates, start times and who's playing. Müllerstr. 56; 80469 Munich; Germany.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Pimpernel All Night Long | Jepe |
 | Sun, 29 Nov 2026 | Pimpernel All Night Long |  |
 | Mon, 30 Nov 2026 | Pimpernel All Night Long | Thomas Stieler |
 | Tue, 1 Dec 2026 | Pimpernel All Night Long | Roberto Sotgia |
@@ -18,9 +17,10 @@ Pimpernel is a music venue in Munich listed on soundcheck. 16 upcoming gigs, wit
 | Sat, 5 Dec 2026 | Pimpernel All Night Long | Adron_, Sonson |
 | Sun, 6 Dec 2026 | Pimpernel All Night Long | Thomas Herb |
 | Mon, 7 Dec 2026 | Pimpernel All Night Long | Thomas Stieler |
+| Tue, 8 Dec 2026 | Pimpernel All Night Long | ROBOTIQ |
 
 ## Address
 
 Müllerstr. 56; 80469 Munich; Germany, Munich
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/munich/club/pimpernel/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/munich/club/pimpernel/)*

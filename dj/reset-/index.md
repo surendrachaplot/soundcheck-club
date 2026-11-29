@@ -1,6 +1,6 @@
 # Reset*
 
-Reset* is a Bass and Tech House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at BORIS CLUB, Barcelona on Fri, 18 Jun 2027.
+Reset* is a Bass and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at BORIS CLUB, Barcelona on Fri, 18 Jun 2027.
 
 Reset* is a bass and tech house artist, with 4 gigs on soundcheck across Amsterdam, Barcelona and Miami. Often billed alongside Lehar, Denis Horvat and Echonomist. Next up: BORIS CLUB, Barcelona on Fri 18 Jun.
 
@@ -20,4 +20,4 @@ Reset* is a bass and tech house artist, with 4 gigs on soundcheck across Amsterd
 
 Lehar, Denis Horvat, Echonomist
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/reset-/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/reset-/)*

@@ -1,14 +1,13 @@
 # Tempo
 
-Tempo is a music venue in Glasgow with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "PRTY: CIRCO" on Sat, 28 Nov 2026.
+Tempo is a music venue in Glasgow with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "I Am A Raver Over 30s" on Sat, 5 Dec 2026.
 
-Tempo is a music venue in Glasgow listed on soundcheck. 8 upcoming gigs, with line-ups including Alex Farell, Da Terror, DJ Zitkus and Junkie Kid and 2 more. See dates, start times and who's playing. 70 Dumbarton Rd, Clydebank G81 1UG.
+Tempo is a music venue in Glasgow listed on soundcheck. 7 upcoming gigs, with line-ups including Alex Farell, Da Terror, DJ Zitkus and Junkie Kid and 2 more. See dates, start times and who's playing. 70 Dumbarton Rd, Clydebank G81 1UG.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | PRTY: CIRCO |  |
 | Sat, 5 Dec 2026 | I Am A Raver Over 30s |  |
 | Fri, 11 Dec 2026 | Escocia Makina Presents : DA TERROR & QUINCE | Da Terror, Quince |
 | Sat, 12 Dec 2026 | PRTY: Alex Farell | Alex Farell |
@@ -21,4 +20,4 @@ Tempo is a music venue in Glasgow listed on soundcheck. 8 upcoming gigs, with li
 
 70 Dumbarton Rd, Clydebank G81 1UG, Glasgow
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/tempo/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/tempo/)*

@@ -1,14 +1,13 @@
 # Vendex
 
-Vendex is a Techno and Industrial artist with 12 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Clwd, Sofia on Sat, 28 Nov 2026.
+Vendex is a Techno and Industrial artist with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
 
-Vendex is a techno and industrial artist based in Spain, with 234 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 82 more. Often billed alongside CARV, Alignment and Azyr. Next up: Clwd, Sofia on Sat 28 Nov.
+Vendex is a techno and industrial artist based in Spain, with 234 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 82 more. Often billed alongside CARV, Alignment and Azyr. Next up: Zenith - Die Kulturhalle, Munich on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Clwd | Sofia |
 | Sat, 5 Dec 2026 | Zenith - Die Kulturhalle | Munich |
 | Sat, 12 Dec 2026 | Kompass Klub | Ghent |
 | Fri, 18 Dec 2026 | OST | Berlin |
@@ -23,6 +22,7 @@ Vendex is a techno and industrial artist based in Spain, with 234 gigs on soundc
 
 ## Recently played
 
+- Clwd, Sofia · Sat, 28 Nov 2026
 - Westhafen, Leipzig · Tue, 17 Nov 2026
 - Spook Club, Valencia · Sat, 14 Nov 2026
 - E1, London · Fri, 13 Nov 2026
@@ -30,10 +30,9 @@ Vendex is a techno and industrial artist based in Spain, with 234 gigs on soundc
 - Pandora Sevilla, South · Sun, 1 Nov 2026
 - La Cubierta de Leganés, Madrid · Fri, 30 Oct 2026
 - Edinburgh Corn Exchange, Edinburgh · Fri, 30 Oct 2026
-- Edinburgh Corn Exchange, Edinburgh · Fri, 30 Oct 2026
 
 ## Shares bills with
 
 CARV, Alignment, Azyr
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vendex/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vendex/)*

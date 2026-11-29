@@ -1,6 +1,6 @@
 # Chris Kerr
 
-Chris Kerr is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Club 69, Glasgow on Fri, 29 Jan 2027.
+Chris Kerr is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Club 69, Glasgow on Fri, 29 Jan 2027.
 
 Chris Kerr is a techno and trance artist based in United Kingdom, with 9 gigs on soundcheck across Glasgow. Often billed alongside GUBBY, Karson Ross and SLX. Next up: Club 69, Glasgow on Fri 29 Jan.
 
@@ -25,4 +25,4 @@ Chris Kerr is a techno and trance artist based in United Kingdom, with 9 gigs on
 
 GUBBY, Karson Ross, SLX (1)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chriskerr/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chriskerr/)*

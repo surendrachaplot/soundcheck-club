@@ -1,6 +1,6 @@
 # ATT
 
-ATT is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - ARCH, Tokyo on Sat, 5 Dec 2026.
+ATT is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - ARCH, Tokyo on Sat, 5 Dec 2026.
 
 ATT is a techno and house artist based in Japan, with 55 gigs on soundcheck across Barcelona, Ibiza and Tokyo. Often billed alongside Takami, Remo-con and DJ Emma. Next up: TBA - ARCH, Tokyo on Sat 5 Dec.
 
@@ -15,6 +15,7 @@ ATT is a techno and house artist based in Japan, with 55 gigs on soundcheck acro
 
 ## Recently played
 
+- R Lounge, Tokyo · Sat, 28 Nov 2026
 - BRAND SHIBUYA, Tokyo · Sun, 22 Nov 2026
 - Aisotope Lounge, Tokyo · Fri, 16 Oct 2026
 - [UNVRS], Ibiza · Sat, 3 Oct 2026
@@ -22,10 +23,9 @@ ATT is a techno and house artist based in Japan, with 55 gigs on soundcheck acro
 - [UNVRS], Ibiza · Sat, 12 Sept 2026
 - R Lounge, Tokyo · Sat, 15 Aug 2026
 - Aoyama Hachi, Tokyo · Sat, 8 Aug 2026
-- Yodo Groove (Yodobashi Ikebukuro), Tokyo · Sun, 5 Jul 2026
 
 ## Shares bills with
 
 Takami, Remo-con, DJ Emma
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/att/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/att/)*

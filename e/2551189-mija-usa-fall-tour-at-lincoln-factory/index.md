@@ -1,6 +1,6 @@
 # Mija - USA Fall Tour at Lincoln Factory
 
-Mija - USA Fall Tour at Lincoln Factory on Sat 5 Dec, Detroit. 3 artists: BeatLoaf, Mija and Psy-Chick. Techno. See the line-up on soundcheck.
+Mija - USA Fall Tour at Lincoln Factory on Sat 5 Dec, Detroit. 3 artists: BeatLoaf, Mija and Psy-Chick. Techno and Hardcore. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

@@ -1,18 +1,18 @@
 # Marco V
 
-Marco V is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at The Sound House, Dublin on Sat, 28 Nov 2026.
+Marco V is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Thuishaven, Amsterdam on Sat, 6 Mar 2027.
 
-Marco V is a trance and techno artist based in Netherlands, with 26 gigs on soundcheck across Amsterdam, Budapest, Dublin and Edinburgh and 8 more. Often billed alongside Erick E, Alexander Koning and Lucien Foort. Next up: The Sound House, Dublin on Sat 28 Nov.
+Marco V is a trance and techno artist based in Netherlands, with 26 gigs on soundcheck across Amsterdam, Budapest, Dublin and Edinburgh and 8 more. Often billed alongside Erick E, Alexander Koning and Lucien Foort. Next up: Thuishaven, Amsterdam on Sat 6 Mar.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | The Sound House | Dublin |
 | Sat, 6 Mar 2027 | Thuishaven | Amsterdam |
 
 ## Recently played
 
+- The Sound House, Dublin · Sat, 28 Nov 2026
 - The Queen Mary, Los Angeles · Fri, 20 Nov 2026
 - Thuishaven, Amsterdam · Sat, 7 Nov 2026
 - O2 Academy, Glasgow · Sat, 31 Oct 2026
@@ -20,10 +20,9 @@ Marco V is a trance and techno artist based in Netherlands, with 26 gigs on soun
 - Zinkbad Eventhalle, Zurich · Sat, 8 Aug 2026
 - Thuishaven, Amsterdam · Sat, 4 Jul 2026
 - Thuishaven, Amsterdam · Sat, 30 May 2026
-- Hidden, Manchester · Sat, 9 May 2026
 
 ## Shares bills with
 
 Erick E, Alexander Koning, Lucien Foort
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marcov/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marcov/)*

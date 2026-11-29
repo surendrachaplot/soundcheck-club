@@ -1,14 +1,13 @@
 # Medha
 
-Medha is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Odonien, Cologne on Sat, 28 Nov 2026.
+Medha is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Sektor Evolution, Dresden on Fri, 4 Dec 2026.
 
-Medha is a techno and house artist based in Germany, with 40 gigs on soundcheck across Berlin, Cologne, Dresden and Hamburg and 1 more. Often billed alongside n.akin, JANEIN and Stigmatique. Next up: Odonien, Cologne on Sat 28 Nov.
+Medha is a techno and house artist based in Germany, with 40 gigs on soundcheck across Berlin, Cologne, Dresden and Hamburg and 1 more. Often billed alongside n.akin, JANEIN and Stigmatique. Next up: Sektor Evolution, Dresden on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Odonien | Cologne |
 | Fri, 4 Dec 2026 | Sektor Evolution | Dresden |
 | Sat, 12 Dec 2026 | Distillery | Leipzig |
 | Thu, 31 Dec 2026 | ://about blank | Berlin |
@@ -16,6 +15,7 @@ Medha is a techno and house artist based in Germany, with 40 gigs on soundcheck 
 
 ## Recently played
 
+- Odonien, Cologne · Sat, 28 Nov 2026
 - TBA - Krl-Lbkncht-22 - Gvl - SEELEN. HQ, Leipzig · Sat, 24 Oct 2026
 - elipamanoke, Leipzig · Fri, 23 Oct 2026
 - Distillery, Leipzig · Sat, 12 Sept 2026
@@ -23,10 +23,9 @@ Medha is a techno and house artist based in Germany, with 40 gigs on soundcheck 
 - Distillery, Leipzig · Sat, 25 Jul 2026
 - Distillery, Leipzig · Sat, 20 Jun 2026
 - Kater, Berlin · Fri, 5 Jun 2026
-- Distillery, Leipzig · Sat, 30 May 2026
 
 ## Shares bills with
 
 n.akin, JANEIN, Stigmatique
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/medha/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/medha/)*

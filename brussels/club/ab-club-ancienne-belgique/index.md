@@ -1,6 +1,6 @@
 # AB Club (Ancienne Belgique)
 
-AB Club (Ancienne Belgique) is a music venue in Brussels with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Radwan Ghazi Moumneh & Frederic Oberland present 'Eternal Life No End'" on Tue, 1 Dec 2026.
+AB Club (Ancienne Belgique) is a music venue in Brussels with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Radwan Ghazi Moumneh & Frederic Oberland present 'Eternal Life No End'" on Tue, 1 Dec 2026.
 
 AB Club (Ancienne Belgique) is a music venue in Brussels listed on soundcheck. 3 upcoming gigs, with line-ups including Angel Rocket, DJ Bisou, LazerGazer and Nek and 1 more. See dates, start times and who's playing. Anspachlaan 110, 1000 Brussel.
 
@@ -16,4 +16,4 @@ AB Club (Ancienne Belgique) is a music venue in Brussels listed on soundcheck. 3
 
 Anspachlaan 110, 1000 Brussel, Brussels
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/brussels/club/ab-club-ancienne-belgique/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/brussels/club/ab-club-ancienne-belgique/)*

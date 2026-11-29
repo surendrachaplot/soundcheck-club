@@ -1,14 +1,13 @@
 # Club Lucia
 
-Club Lucia is a music venue in Vienna with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "CitrusCue presents COIDO & Wingz" on Sat, 28 Nov 2026.
+Club Lucia is a music venue in Vienna with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Harmont Live with A_Phan & FRNRKE" on Mon, 30 Nov 2026.
 
-Club Lucia is a music venue in Vienna listed on soundcheck. 8 upcoming gigs, with line-ups including A_Phan, AMOVV, Chiara Allnutt and COIDO and 2 more. See dates, start times and who's playing. Stadtbahnbögen 24/25 (U6 Thaliastraße) 1080 Vienna.
+Club Lucia is a music venue in Vienna listed on soundcheck. 7 upcoming gigs, with line-ups including A_Phan, AMOVV, Chiara Allnutt and CPR0 and 2 more. See dates, start times and who's playing. Stadtbahnbögen 24/25 (U6 Thaliastraße) 1080 Vienna.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | CitrusCue presents COIDO & Wingz | COIDO, yarx |
 | Mon, 30 Nov 2026 | Harmont Live with A_Phan & FRNRKE | A_Phan |
 | Fri, 4 Dec 2026 | DISCORDIA |  |
 | Sat, 5 Dec 2026 | KRAMPUS RAVE BY KRAWALL | Elyante, TONKS, maro |
@@ -21,4 +20,4 @@ Club Lucia is a music venue in Vienna listed on soundcheck. 8 upcoming gigs, wit
 
 Stadtbahnbögen 24/25 (U6 Thaliastraße) 1080 Vienna, Vienna
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/club-lucia/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/club-lucia/)*

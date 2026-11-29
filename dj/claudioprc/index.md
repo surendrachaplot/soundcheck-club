@@ -1,14 +1,13 @@
 # Claudio PRC
 
-Claudio PRC is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Bluefever, Bilbao on Sat, 28 Nov 2026.
+Claudio PRC is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at FVTVR, Paris on Fri, 11 Dec 2026.
 
-Claudio PRC is a techno and house artist based in Italy, with 189 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 59 more. Often billed alongside Isabel Soto, Luigi Tozzi and Adriana Lopez. Next up: Bluefever, Bilbao on Sat 28 Nov.
+Claudio PRC is a techno and house artist based in Italy, with 189 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 59 more. Often billed alongside Isabel Soto, Luigi Tozzi and Adriana Lopez. Next up: FVTVR, Paris on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Bluefever | Bilbao |
 | Fri, 11 Dec 2026 | FVTVR | Paris |
 | Sat, 12 Dec 2026 | OHM | Berlin |
 | Fri, 18 Dec 2026 | Soul SKG | Thessaloniki |
@@ -19,6 +18,7 @@ Claudio PRC is a techno and house artist based in Italy, with 189 gigs on soundc
 
 ## Recently played
 
+- Bluefever, Bilbao · Sat, 28 Nov 2026
 - Industrial Copera, South · Sat, 21 Nov 2026
 - Gewölbe, Cologne · Fri, 20 Nov 2026
 - Rhythm, Toronto · Sun, 15 Nov 2026
@@ -26,10 +26,9 @@ Claudio PRC is a techno and house artist based in Italy, with 189 gigs on soundc
 - public records, New York City · Fri, 13 Nov 2026
 - public records, New York City · Mon, 9 Nov 2026
 - TILLATEC, Amsterdam · Fri, 6 Nov 2026
-- vurt., Seoul · Sat, 31 Oct 2026
 
 ## Shares bills with
 
 Isabel Soto, Luigi Tozzi, Adriana Lopez
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/claudioprc/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/claudioprc/)*

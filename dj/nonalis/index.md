@@ -1,14 +1,13 @@
 # Nonalis
 
-Nonalis is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Music Club Pulse 22, Prague on Fri, 27 Nov 2026.
+Nonalis is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Cross Club, Prague on Fri, 4 Dec 2026.
 
-Nonalis is a techno and house artist based in Czech Republic, with 19 gigs on soundcheck across Prague. Often billed alongside Rodrigo Ardilha, PSKLR and Soulkate. Next up: Music Club Pulse 22, Prague on Fri 27 Nov.
+Nonalis is a techno and house artist based in Czech Republic, with 19 gigs on soundcheck across Prague. Often billed alongside Rodrigo Ardilha, PSKLR and Soulkate. Next up: Cross Club, Prague on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Music Club Pulse 22 | Prague |
 | Fri, 4 Dec 2026 | Cross Club | Prague |
 | Fri, 4 Dec 2026 | Cross Club | Prague |
 
@@ -27,4 +26,4 @@ Nonalis is a techno and house artist based in Czech Republic, with 19 gigs on so
 
 Rodrigo Ardilha, PSKLR, Soulkate
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nonalis/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nonalis/)*

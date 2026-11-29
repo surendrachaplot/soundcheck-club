@@ -1,6 +1,6 @@
 # STU (FR)
 
-STU (FR) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at KALT, Strasbourg on Sat, 5 Dec 2026.
+STU (FR) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at KALT, Strasbourg on Sat, 5 Dec 2026.
 
 STU (FR) is a house and techno artist based in France, with 56 gigs on soundcheck across Athens, Paris, Strasbourg and Vancouver. Often billed alongside Dima Roas, Roan and Chill (FR). Next up: KALT, Strasbourg on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ STU (FR) is a house and techno artist based in France, with 56 gigs on soundchec
 
 Dima Roas, Roan, Chill (FR)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/stu-fr/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/stu-fr/)*

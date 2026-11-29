@@ -1,15 +1,13 @@
 # Nulab Chengdu
 
-Nulab Chengdu is a music venue in Chengdu with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "厅 | MALSTROM Tour 2026 @Tin" on Sat, 28 Nov 2026.
+Nulab Chengdu is a music venue in Chengdu with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "SIMULATE NATURE Pres. SIJIN - 類比自然" on Thu, 3 Dec 2026.
 
-Nulab Chengdu is a music venue in Chengdu listed on soundcheck. 4 upcoming gigs, with line-ups including Inner, JUGG, Nighttrain2000 and PUNX and 2 more. See dates, start times and who's playing. No.666. Yong'an Rd. Jinjiang Dist. Chengdu China.
+Nulab Chengdu is a music venue in Chengdu listed on soundcheck. 2 upcoming gigs, with line-ups including Inner, seko (HK) and SIJIN. See dates, start times and who's playing. No.666. Yong'an Rd. Jinjiang Dist. Chengdu China.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | 厅 / MALSTROM Tour 2026 @Tin |  |
-| Sat, 28 Nov 2026 | Routine Off Day - 固定假期 Day2 X 东秩序：大声武器 | JUGG, Nighttrain2000, PUNX, Taiga |
 | Thu, 3 Dec 2026 | SIMULATE NATURE Pres. SIJIN - 類比自然 | Inner, SIJIN, seko (HK) |
 | Sat, 5 Dec 2026 | 最东亚天使时代 东亚亚GA之星 8ANTASY feat. 002-03 |  |
 
@@ -17,4 +15,4 @@ Nulab Chengdu is a music venue in Chengdu listed on soundcheck. 4 upcoming gigs,
 
 No.666. Yong'an Rd. Jinjiang Dist. Chengdu China, Chengdu
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/chengdu/club/nulab-chengdu/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/chengdu/club/nulab-chengdu/)*

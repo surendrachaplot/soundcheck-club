@@ -1,14 +1,15 @@
 # COLOR K!D
 
-COLOR K!D is a Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 23 Nov 2026. Next at Fabrique, Milan on Fri, 4 Dec 2026.
+COLOR K!D is a Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Fabrique, Milan on Fri, 4 Dec 2026.
 
-COLOR K!D is a techno artist based in Germany, with 3 gigs on soundcheck across Austin and Milan. Often billed alongside Holy Priest. Next up: Fabrique, Milan on Fri 4 Dec.
+COLOR K!D is a techno artist based in Germany, with 4 gigs on soundcheck across Austin, Copenhagen and Milan. Often billed alongside Holy Priest. Next up: Fabrique, Milan on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Fabrique | Milan |
+| Fri, 7 May 2027 | Tap1 | Copenhagen |
 
 ## Recently played
 
@@ -19,4 +20,4 @@ COLOR K!D is a techno artist based in Germany, with 3 gigs on soundcheck across 
 
 Holy Priest
 
-*Updated Mon, 23 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/colorkid-de/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/colorkid-de/)*

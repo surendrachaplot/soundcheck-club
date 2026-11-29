@@ -1,20 +1,20 @@
 # Mendel
 
-Mendel is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at The Castle, Kansai on Sat, 28 Nov 2026.
+Mendel is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at WOMB, Tokyo on Fri, 4 Dec 2026.
 
-Mendel is a house and disco artist based in Netherlands, with 107 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 30 more. Often billed alongside Ruby Savage, Giu Nunez and Millos Kaiser. Next up: The Castle, Kansai on Sat 28 Nov.
+Mendel is a house and disco artist based in Netherlands, with 107 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 30 more. Often billed alongside Ruby Savage, Giu Nunez and Millos Kaiser. Next up: WOMB, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | The Castle | Kansai |
 | Fri, 4 Dec 2026 | WOMB | Tokyo |
 | Sun, 20 Dec 2026 | Doka | Amsterdam |
 | Sat, 26 Dec 2026 | TBA - Fortim CE | Brazil |
 
 ## Recently played
 
+- The Castle, Kansai · Sat, 28 Nov 2026
 - BAR Inc, Osaka · Fri, 27 Nov 2026
 - Club Metro, Kyoto · Mon, 23 Nov 2026
 - Nyapi, Seoul · Fri, 20 Nov 2026
@@ -22,10 +22,9 @@ Mendel is a house and disco artist based in Netherlands, with 107 gigs on soundc
 - Doka, Amsterdam · Sun, 25 Oct 2026
 - Edifício Martinelli, Sao Paulo · Mon, 12 Oct 2026
 - TBA, Rio-de-janeiro · Sat, 3 Oct 2026
-- TBA - Botafogo, Rio-de-janeiro · Sat, 3 Oct 2026
 
 ## Shares bills with
 
 Ruby Savage, Giu Nunez, Millos Kaiser
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mr.mendel/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mr.mendel/)*

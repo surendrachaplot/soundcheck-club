@@ -1,14 +1,13 @@
 # SIGNAL (JP)
 
-SIGNAL (JP) is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Aoyama Hachi, Tokyo on Sun, 29 Nov 2026.
+SIGNAL (JP) is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Débris, Tokyo on Sat, 5 Dec 2026.
 
-SIGNAL (JP) is a techno and house artist based in Japan, with 284 gigs on soundcheck across Osaka and Tokyo. Often billed alongside MOTOKA, SINZIN and cosmolady. Next up: Aoyama Hachi, Tokyo on Sun 29 Nov.
+SIGNAL (JP) is a techno and house artist based in Japan, with 284 gigs on soundcheck across Osaka and Tokyo. Often billed alongside MOTOKA, SINZIN and cosmolady. Next up: Débris, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Aoyama Hachi | Tokyo |
 | Sat, 5 Dec 2026 | Débris | Tokyo |
 | Sun, 6 Dec 2026 | Aoyama Hachi | Tokyo |
 | Mon, 7 Dec 2026 | Royal Lounge | Tokyo |
@@ -32,4 +31,4 @@ SIGNAL (JP) is a techno and house artist based in Japan, with 284 gigs on soundc
 
 MOTOKA, SINZIN, cosmolady
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/signal-jp/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/signal-jp/)*

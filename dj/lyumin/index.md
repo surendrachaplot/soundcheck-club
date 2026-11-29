@@ -1,6 +1,6 @@
 # Lyumin
 
-Lyumin is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at teller, Seoul on Fri, 4 Dec 2026.
+Lyumin is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at teller, Seoul on Fri, 4 Dec 2026.
 
 Lyumin is a house and tech house artist based in South Korea, with 260 gigs on soundcheck across Barcelona, Seoul and South Korea. Often billed alongside Mihak, givogi and .2ndfloor. Next up: teller, Seoul on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Lyumin is a house and tech house artist based in South Korea, with 260 gigs on s
 
 Mihak, givogi, .2ndfloor
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lyumin/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lyumin/)*

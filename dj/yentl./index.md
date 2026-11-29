@@ -1,14 +1,13 @@
 # Yentl.
 
-Yentl. is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at export, Rotterdam on Fri, 27 Nov 2026.
+Yentl. is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Jalousy, Brussels on Thu, 31 Dec 2026.
 
-Yentl. is a house and electro artist based in Belgium, with 70 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Bogotá and 7 more. Often billed alongside Ampe, Ben Kamal and DJ Rino. Next up: export, Rotterdam on Fri 27 Nov.
+Yentl. is a house and electro artist based in Belgium, with 70 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Bogotá and 7 more. Often billed alongside Ampe, Ben Kamal and DJ Rino. Next up: Jalousy, Brussels on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | export | Rotterdam |
 | Thu, 31 Dec 2026 | Jalousy | Brussels |
 
 ## Recently played
@@ -26,4 +25,4 @@ Yentl. is a house and electro artist based in Belgium, with 70 gigs on soundchec
 
 Ampe, Ben Kamal, DJ Rino
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yentl./)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yentl./)*

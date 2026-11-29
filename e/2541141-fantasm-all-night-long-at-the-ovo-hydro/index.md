@@ -1,6 +1,6 @@
 # FANTASM [All Night Long] at The OVO Hydro
 
-FANTASM [All Night Long] at The OVO Hydro on Fri 26 Feb, Glasgow. 1 artist: Fantasm. See the line-up on soundcheck.
+FANTASM [All Night Long] at The OVO Hydro on Fri 26 Feb, Glasgow. 1 artist: Fantasm. Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

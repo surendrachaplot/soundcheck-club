@@ -1,14 +1,13 @@
 # OK Williams
 
-OK Williams is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Phonox, London on Sat, 28 Nov 2026.
+OK Williams is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Nowadays, New York City on Sat, 5 Dec 2026.
 
-OK Williams is a techno and house artist based in United Kingdom, with 198 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Baltimore and 54 more. Often billed alongside BASHKKA, Richard Akingbehin and Shanti Celeste. Next up: Phonox, London on Sat 28 Nov.
+OK Williams is a techno and house artist based in United Kingdom, with 198 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Baltimore and 54 more. Often billed alongside BASHKKA, Richard Akingbehin and Shanti Celeste. Next up: Nowadays, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Phonox | London |
 | Sat, 5 Dec 2026 | Nowadays | New York City |
 | Sat, 6 Feb 2027 | KREUZWERK | Berlin |
 | Sat, 15 May 2027 | Het Twiske | Amsterdam |
@@ -20,6 +19,7 @@ OK Williams is a techno and house artist based in United Kingdom, with 198 gigs 
 
 ## Recently played
 
+- Phonox, London · Sat, 28 Nov 2026
 - TBA - Lobeckstrasse 30-35, 10969 Berlin, Berlin · Thu, 26 Nov 2026
 - Fairfield Club, Glasgow · Sat, 21 Nov 2026
 - RSO.BERLIN, Berlin · Sat, 14 Nov 2026
@@ -27,10 +27,9 @@ OK Williams is a techno and house artist based in United Kingdom, with 198 gigs 
 - Rex Club, Paris · Fri, 16 Oct 2026
 - FOLD, London · Sat, 10 Oct 2026
 - Nowadays, New York City · Sat, 26 Sept 2026
-- The Cause, London · Sat, 12 Sept 2026
 
 ## Shares bills with
 
 BASHKKA, Richard Akingbehin, Shanti Celeste
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/okwilliams/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/okwilliams/)*

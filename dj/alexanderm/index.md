@@ -1,13 +1,14 @@
 # ALEXANDER M
 
-ALEXANDER M is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at DJ Bar Bridge, Tokyo on Sat, 26 Dec 2026.
+ALEXANDER M is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at ZEROTOKYO, Tokyo on Sat, 12 Dec 2026.
 
-ALEXANDER M is a house and tech house artist based in Japan, with 141 gigs on soundcheck across Barcelona, Ibiza, London and Manchester and 8 more. Often billed alongside Louis Shannon, EIGHT and GReY. Next up: DJ Bar Bridge, Tokyo on Sat 26 Dec.
+ALEXANDER M is a house and tech house artist based in Japan, with 142 gigs on soundcheck across Barcelona, Ibiza, London and Manchester and 8 more. Often billed alongside Louis Shannon, EIGHT and GReY. Next up: ZEROTOKYO, Tokyo on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | ZEROTOKYO | Tokyo |
 | Sat, 26 Dec 2026 | DJ Bar Bridge | Tokyo |
 
 ## Recently played
@@ -25,4 +26,4 @@ ALEXANDER M is a house and tech house artist based in Japan, with 141 gigs on so
 
 Louis Shannon, EIGHT, GReY (1)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alexanderm/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alexanderm/)*

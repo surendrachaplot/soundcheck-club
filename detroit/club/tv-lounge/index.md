@@ -1,14 +1,13 @@
 # TV Lounge
 
-TV Lounge is a music venue in Detroit with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "THANKSGIVING" on Sat, 28 Nov 2026.
+TV Lounge is a music venue in Detroit with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "GOSPEL HOUSE 313 presented by THILL Radio" on Sun, 29 Nov 2026.
 
-TV Lounge is a music venue in Detroit listed on soundcheck. 7 upcoming gigs, with line-ups including 888lambchop, Disc Jockey George, DJ Minx and DJ Slimey and 2 more. See dates, start times and who's playing. 2548 Grand River Avenue; Detroit, MI; United States.
+TV Lounge is a music venue in Detroit listed on soundcheck. 6 upcoming gigs, with line-ups including Disc Jockey George, DJ Minx, DJ Spen and Jacques Greene and 2 more. See dates, start times and who's playing. 2548 Grand River Avenue; Detroit, MI; United States.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | THANKSGIVING | 888lambchop, DJ Slimey, Fullbodydurag, JMT (2), KRW (1), Marcus NF Harris, Ryan Sadorus, Zoe Talley, jamea., saylem celeste |
 | Sun, 29 Nov 2026 | GOSPEL HOUSE 313 presented by THILL Radio | Terrence Parker |
 | Sat, 5 Dec 2026 | Toribio • sillygirlcarmen • BROOKLYN, DETROIT AND EVERYWHERE THE GROOVE TAKES YOU | Meftah, Toribio, sillygirlcarmen |
 | Sat, 12 Dec 2026 | Jacques Greene - jg North American Tour | Jacques Greene, Matthew Dear |
@@ -20,4 +19,4 @@ TV Lounge is a music venue in Detroit listed on soundcheck. 7 upcoming gigs, wit
 
 2548 Grand River Avenue; Detroit, MI; United States, Detroit
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/tv-lounge/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/tv-lounge/)*

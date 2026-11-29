@@ -1,14 +1,13 @@
 # Obscure Shape
 
-Obscure Shape is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at BEC (Bilbao Exhibition Center), North on Sat, 28 Nov 2026.
+Obscure Shape is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Gotec, Karlsruhe on Fri, 4 Dec 2026.
 
-Obscure Shape is a techno and house artist based in Germany, with 122 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 43 more. Often billed alongside SHDW, Laure Croft and RUIZ OSC1. Next up: BEC (Bilbao Exhibition Center), North on Sat 28 Nov.
+Obscure Shape is a techno and house artist based in Germany, with 122 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 43 more. Often billed alongside SHDW, Laure Croft and RUIZ OSC1. Next up: Gotec, Karlsruhe on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | BEC (Bilbao Exhibition Center) | North |
 | Fri, 4 Dec 2026 | Gotec | Karlsruhe |
 | Sat, 5 Dec 2026 | Black Belval | Luxembourg |
 | Sat, 12 Dec 2026 | Club Guesthouse | Bucharest |
@@ -18,6 +17,7 @@ Obscure Shape is a techno and house artist based in Germany, with 122 gigs on so
 
 ## Recently played
 
+- BEC (Bilbao Exhibition Center), North · Sat, 28 Nov 2026
 - OXI, Berlin · Fri, 20 Nov 2026
 - Hans Bunte Areal, Freiburg · Sat, 14 Nov 2026
 - TBA - LOCO PARK TBILISI, David Guramishvili Avenue 84, Tbilisi · Sat, 14 Nov 2026
@@ -25,10 +25,9 @@ Obscure Shape is a techno and house artist based in Germany, with 122 gigs on so
 - Gotec, Karlsruhe · Sat, 31 Oct 2026
 - Airport Würzburg, Nürnberg · Fri, 30 Oct 2026
 - Fabrik, Madrid · Sun, 11 Oct 2026
-- Gotec, Karlsruhe · Sat, 3 Oct 2026
 
 ## Shares bills with
 
 SHDW, Laure Croft, RUIZ OSC1
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/obscureshape/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/obscureshape/)*

@@ -1,6 +1,6 @@
 # MATRIX3K
 
-MATRIX3K is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Jasna 1, Warsaw on Sat, 19 Dec 2026.
+MATRIX3K is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Jasna 1, Warsaw on Sat, 19 Dec 2026.
 
 MATRIX3K is a techno and house artist based in Poland, with 116 gigs on soundcheck across Barcelona, Bergen, Berlin and Brussels and 13 more. Often billed alongside Buchan, Edvvin and Contakt (PL). Next up: Jasna 1, Warsaw on Sat 19 Dec.
 
@@ -27,4 +27,4 @@ MATRIX3K is a techno and house artist based in Poland, with 116 gigs on soundche
 
 Buchan, Edvvin, Contakt (PL)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/matrix3k/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/matrix3k/)*

@@ -1,14 +1,13 @@
 # Soup
 
-Soup is a music venue in Manchester with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Soup presents: Javan B2B Pooyan Saadati" on Sat, 28 Nov 2026.
+Soup is a music venue in Manchester with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Happy Sticks(mas) £3 TICKET , SOULFUL HOUSE + DISCO FUNDRAISER" on Thu, 3 Dec 2026.
 
-Soup is a music venue in Manchester listed on soundcheck. 10 upcoming gigs, with line-ups including Bobby Scallop, Cowper, Fenton Haslam and Frank Haag and 2 more. See dates, start times and who's playing. 31-33 Spear Street, Manchester, M1 1DF, United Kingdom.
+Soup is a music venue in Manchester listed on soundcheck. 9 upcoming gigs, with line-ups including Bobby Scallop, Cowper, Fenton Haslam and Frank Haag and 2 more. See dates, start times and who's playing. 31-33 Spear Street, Manchester, M1 1DF, United Kingdom.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Soup presents: Javan B2B Pooyan Saadati | Javan, Pooyan Saadati |
 | Thu, 3 Dec 2026 | Happy Sticks(mas) £3 TICKET , SOULFUL HOUSE + DISCO FUNDRAISER | Joseph Tunde, KRS George, Shadeda, Theo Ward |
 | Fri, 4 Dec 2026 | BANJAX: Redshift & Neev | Neev., Redshift (2), fynn (2) |
 | Sat, 5 Dec 2026 | Soup presents: Lupini & Cowper [all night long] | Cowper, Lupini |
@@ -23,4 +22,4 @@ Soup is a music venue in Manchester listed on soundcheck. 10 upcoming gigs, with
 
 31-33 Spear Street, Manchester, M1 1DF, United Kingdom, Manchester
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/soup/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/soup/)*

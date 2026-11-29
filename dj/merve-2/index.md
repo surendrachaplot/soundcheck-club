@@ -1,19 +1,19 @@
 # mer.ve
 
-mer.ve is a Trance and Techno artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Uebel & Gefährlich, Hamburg on Sat, 28 Nov 2026.
+mer.ve is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at ://about blank, Berlin on Fri, 4 Dec 2026.
 
-mer.ve is a trance and techno artist based in Germany, with 10 gigs on soundcheck across Berlin and Hamburg. Often billed alongside TWOFACEDKIMMY, *Tia* and ANDATA. Next up: Uebel & Gefährlich, Hamburg on Sat 28 Nov.
+mer.ve is a trance and techno artist based in Germany, with 10 gigs on soundcheck across Berlin and Hamburg. Often billed alongside TWOFACEDKIMMY, *Tia* and ANDATA. Next up: ://about blank, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Uebel & Gefährlich | Hamburg |
 | Fri, 4 Dec 2026 | ://about blank | Berlin |
 | Sat, 12 Dec 2026 | Tranzit | Hamburg |
 
 ## Recently played
 
+- Uebel & Gefährlich, Hamburg · Sat, 28 Nov 2026
 - Fundbureau, Hamburg · Fri, 20 Nov 2026
 - Fabrique im Gängeviertel, Hamburg · Sat, 3 Oct 2026
 - Turtur, Hamburg · Fri, 11 Sept 2026
@@ -26,4 +26,4 @@ mer.ve is a trance and techno artist based in Germany, with 10 gigs on soundchec
 
 TWOFACEDKIMMY, *Tia*, ANDATA
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/merve-2/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/merve-2/)*

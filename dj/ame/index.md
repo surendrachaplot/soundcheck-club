@@ -1,15 +1,13 @@
 # Âme
 
-Âme is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Robert Johnson, Hesse on Sat, 28 Nov 2026.
+Âme is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at E1, London on Sat, 12 Dec 2026.
 
-Âme is a techno and house artist based in Germany, with 407 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 81 more. Often billed alongside Trikk, Jimi Jules and Dixon. Next up: Robert Johnson, Hesse on Sat 28 Nov.
+Âme is a techno and house artist based in Germany, with 407 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 81 more. Often billed alongside Trikk, Jimi Jules and Dixon. Next up: E1, London on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Robert Johnson | Hesse |
-| Sat, 28 Nov 2026 | Luz De Gas | Barcelona |
 | Sat, 12 Dec 2026 | E1 | London |
 | Fri, 18 Dec 2026 | Dybbuk | Athens |
 | Sat, 19 Dec 2026 | Het Sieraad | Amsterdam |
@@ -17,17 +15,17 @@
 
 ## Recently played
 
+- Robert Johnson, Hesse · Sat, 28 Nov 2026
+- Luz De Gas, Barcelona · Sat, 28 Nov 2026
 - Duggal Greenhouse, New York City · Fri, 20 Nov 2026
 - Dumbo, Bologna · Fri, 20 Nov 2026
 - TBA - Parque de la Ciudad, CABA, Buenos Aires · Sat, 14 Nov 2026
 - Club Hípico de Santiago, Santiago · Sat, 14 Nov 2026
 - D-EDGE, Sao Paulo · Fri, 13 Nov 2026
 - Tama, Poznan · Sat, 7 Nov 2026
-- Kauz, Zurich · Sat, 7 Nov 2026
-- Peti Kupe, Zagreb · Sat, 7 Nov 2026
 
 ## Shares bills with
 
 Trikk, Jimi Jules, Dixon
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ame/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ame/)*

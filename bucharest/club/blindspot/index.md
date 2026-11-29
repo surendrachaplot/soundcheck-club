@@ -1,14 +1,13 @@
 # Blindspot*
 
-Blindspot* is a music venue in Bucharest with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "TEKNOW" on Sat, 28 Nov 2026.
+Blindspot* is a music venue in Bucharest with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "ALPHA SPECTRUM: BONUS LEVEL" on Sat, 5 Dec 2026.
 
-Blindspot* is a music venue in Bucharest listed on soundcheck. 8 upcoming gigs, with line-ups including AgainstMe, Dalek, DEBBIE (IT) and ESCU and 2 more. See dates, start times and who's playing. Bulevardul Energeticienilor 13-15.
+Blindspot* is a music venue in Bucharest listed on soundcheck. 7 upcoming gigs, with line-ups including AgainstMe, Dalek, DEBBIE (IT) and GRVYWRLD and 2 more. See dates, start times and who's playing. Bulevardul Energeticienilor 13-15.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | TEKNOW | ESCU |
 | Sat, 5 Dec 2026 | ALPHA SPECTRUM: BONUS LEVEL | Dalek, JÜLLS, Meiremax, Neotroxian, Project Morpheus |
 | Fri, 11 Dec 2026 | Function |  |
 | Sat, 19 Dec 2026 | SSS & TDIB pres. ART.1.43 | DEBBIE (IT), GRVYWRLD |
@@ -21,4 +20,4 @@ Blindspot* is a music venue in Bucharest listed on soundcheck. 8 upcoming gigs, 
 
 Bulevardul Energeticienilor 13-15, Bucharest
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/bucharest/club/blindspot/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/bucharest/club/blindspot/)*

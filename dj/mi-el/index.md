@@ -1,6 +1,6 @@
 # mi-el
 
-mi-el is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Fitzroy, Berlin on Sun, 6 Dec 2026.
+mi-el is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Fitzroy, Berlin on Sun, 6 Dec 2026.
 
 mi-el is a bass and techno artist based in United Kingdom, with 117 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 23 more. Often billed alongside re:ni, Amaliah and Batu. Next up: Fitzroy, Berlin on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ mi-el is a bass and techno artist based in United Kingdom, with 117 gigs on soun
 
 re:ni, Amaliah, Batu
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mi-el/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mi-el/)*

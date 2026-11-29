@@ -1,14 +1,13 @@
 # Identified Patient
 
-Identified Patient is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at export, Rotterdam on Fri, 27 Nov 2026.
+Identified Patient is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Rex Club, Paris on Fri, 4 Dec 2026.
 
-Identified Patient is a techno and electro artist based in Netherlands, with 176 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bangkok and 53 more. Often billed alongside Patient (MT), mad miran and DjRUM. Next up: export, Rotterdam on Fri 27 Nov.
+Identified Patient is a techno and electro artist based in Netherlands, with 176 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bangkok and 53 more. Often billed alongside Patient (MT), mad miran and DjRUM. Next up: Rex Club, Paris on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | export | Rotterdam |
 | Fri, 4 Dec 2026 | Rex Club | Paris |
 | Thu, 19 Aug 2027 | The Garden Tisno | Croatia |
 
@@ -27,4 +26,4 @@ Identified Patient is a techno and electro artist based in Netherlands, with 176
 
 Patient (MT), mad miran, DjRUM
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/identifiedpatient/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/identifiedpatient/)*

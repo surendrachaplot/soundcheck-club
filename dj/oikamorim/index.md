@@ -1,17 +1,18 @@
 # Oikam Orim
 
-Oikam Orim is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Fri, 27 Nov 2026. Next at Ääniwalli, Helsinki on Fri, 27 Nov 2026.
+Oikam Orim is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Ääniwalli, Helsinki on Fri, 11 Dec 2026.
 
-Oikam Orim is a techno and ebm artist based in Finland, with 7 gigs on soundcheck across Helsinki. Often billed alongside SARELL, ANNDRA and Afem Syko. Next up: Ääniwalli, Helsinki on Fri 27 Nov.
+Oikam Orim is a techno and ebm artist based in Finland, with 8 gigs on soundcheck across Helsinki. Often billed alongside ANNDRA, SARELL and Afem Syko. Next up: Ääniwalli, Helsinki on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Ääniwalli | Helsinki |
+| Fri, 11 Dec 2026 | Ääniwalli | Helsinki |
 
 ## Recently played
 
+- Ääniwalli, Helsinki · Fri, 27 Nov 2026
 - Kaiku, Helsinki · Fri, 24 Jul 2026
 - Kaiku, Helsinki · Fri, 20 Oct 2023
 - Kaiku, Helsinki · Sat, 10 Jun 2023
@@ -21,6 +22,6 @@ Oikam Orim is a techno and ebm artist based in Finland, with 7 gigs on soundchec
 
 ## Shares bills with
 
-SARELL, ANNDRA, Afem Syko
+ANNDRA, SARELL, Afem Syko
 
-*Updated Fri, 27 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/oikamorim/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/oikamorim/)*

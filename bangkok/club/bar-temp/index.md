@@ -1,18 +1,17 @@
 # Bar Temp.
 
-Bar Temp. is a music venue in Bangkok with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Talk about house presents: Adis Is OK" on Sat, 28 Nov 2026.
+Bar Temp. is a music venue in Bangkok with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "Organik Takeover x More Rice" on Sat, 26 Dec 2026.
 
-Bar Temp. is a music venue in Bangkok listed on soundcheck. 2 upcoming gigs, with line-ups including Adis Is OK, DOTT, Kova O' Sarin and L-CC and 1 more. See dates, start times and who's playing. 695 Soi 2 Maitri Chit Rd, Pom Prap,Pom Prap Sattru Phai, Bangkok Thailand 10100.
+Bar Temp. is a music venue in Bangkok listed on soundcheck. 1 upcoming gig, with line-ups including DOTT, L-CC and Sarayu. See dates, start times and who's playing. 695 Soi 2 Maitri Chit Rd, Pom Prap,Pom Prap Sattru Phai, Bangkok Thailand 10100.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Talk about house presents: Adis Is OK | Adis Is OK, Kova O' Sarin |
 | Sat, 26 Dec 2026 | Organik Takeover x More Rice | DOTT, L-CC, Sarayu |
 
 ## Address
 
 695 Soi 2 Maitri Chit Rd, Pom Prap,Pom Prap Sattru Phai, Bangkok Thailand 10100, Bangkok
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/bangkok/club/bar-temp/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/bangkok/club/bar-temp/)*

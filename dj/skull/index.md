@@ -1,6 +1,6 @@
 # Skull
 
-Skull is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Drama Radio Bar, Mexico City on Tue, 24 Nov 2026.
+Skull is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Drama Radio Bar, Mexico City on Tue, 24 Nov 2026.
 
 Skull is a house and minimal artist based in Colombia, with 65 gigs on soundcheck across Bogotá, Medellin and Mexico City. Often billed alongside DJ MELEJ, JD Groovin' and Bosq. Next up: Drama Radio Bar, Mexico City on Tue 24 Nov.
 
@@ -25,4 +25,4 @@ Skull is a house and minimal artist based in Colombia, with 65 gigs on soundchec
 
 DJ MELEJ, JD Groovin', Bosq
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/skull/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/skull/)*

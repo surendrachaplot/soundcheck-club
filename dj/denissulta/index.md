@@ -1,14 +1,13 @@
 # Denis Sulta
 
-Denis Sulta is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Unit 51, Aberdeen on Sat, 28 Nov 2026.
+Denis Sulta is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Phonox, London on Fri, 4 Dec 2026.
 
-Denis Sulta is a house and techno artist based in United Kingdom, with 159 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Bali and 56 more. Often billed alongside Ben Hemsley, CHRIS STASSY and Sarah Story. Next up: Unit 51, Aberdeen on Sat 28 Nov.
+Denis Sulta is a house and techno artist based in United Kingdom, with 159 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Bali and 56 more. Often billed alongside Ben Hemsley, CHRIS STASSY and Sarah Story. Next up: Phonox, London on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Unit 51 | Aberdeen |
 | Fri, 4 Dec 2026 | Phonox | London |
 | Fri, 4 Dec 2026 | Phonox | London |
 | Fri, 11 Dec 2026 | Phonox | London |
@@ -18,6 +17,7 @@ Denis Sulta is a house and techno artist based in United Kingdom, with 159 gigs 
 
 ## Recently played
 
+- Unit 51, Aberdeen · Sat, 28 Nov 2026
 - Cabaret Voltaire, Edinburgh · Fri, 27 Nov 2026
 - Sub Club, Glasgow · Thu, 26 Nov 2026
 - Club 415, Brazil · Sat, 21 Nov 2026
@@ -25,10 +25,9 @@ Denis Sulta is a house and techno artist based in United Kingdom, with 159 gigs 
 - Amnesia Ibiza, Ibiza · Fri, 2 Oct 2026
 - Amnesia Ibiza, Ibiza · Mon, 21 Sept 2026
 - Hola Club Sitges (Cala Vallcarca), Barcelona · Sat, 12 Sept 2026
-- Amnesia Ibiza, Ibiza · Mon, 31 Aug 2026
 
 ## Shares bills with
 
 Ben Hemsley, CHRIS STASSY, Sarah Story
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/denissulta/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/denissulta/)*

@@ -1,8 +1,8 @@
 # Hamdi
 
-Hamdi is a Dubstep and Garage artist with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Phantom, Paris, Paris on Fri, 4 Dec 2026.
+Hamdi is a Dubstep and Garage artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Phantom, Paris, Paris on Fri, 4 Dec 2026.
 
-Hamdi is a dubstep and garage artist based in Germany, with 69 gigs on soundcheck across Atlanta, Auckland, Austin and Barcelona and 29 more. Often billed alongside MPH, Oppidan and Flava D. Next up: Phantom, Paris, Paris on Fri 4 Dec.
+Hamdi is a dubstep and garage artist based in Germany, with 70 gigs on soundcheck across Atlanta, Auckland, Austin and Barcelona and 29 more. Often billed alongside MPH, Oppidan and Flava D. Next up: Phantom, Paris, Paris on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -14,6 +14,7 @@ Hamdi is a dubstep and garage artist based in Germany, with 69 gigs on soundchec
 | Mon, 28 Dec 2026 | Barunah Plains | Victoria |
 | Thu, 31 Dec 2026 | Brisbane Showgrounds | Brisbane |
 | Sat, 2 Jan 2027 | Arena Joondalup | Perth |
+| Sat, 27 Feb 2027 | The Concourse Project | Austin |
 | Fri, 30 Apr 2027 | TBA - Otherways Site, Mallorca | Mallorca |
 | Thu, 22 Jul 2027 | The Garden Tisno | London |
 
@@ -32,4 +33,4 @@ Hamdi is a dubstep and garage artist based in Germany, with 69 gigs on soundchec
 
 MPH (1), Oppidan, Flava D
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hamdi/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hamdi/)*

@@ -1,14 +1,13 @@
 # Fuchs2
 
-Fuchs2 is a music venue in Prague with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Nina Farrina INVITES Henning Baer ☆ Adamatron ☆ 3ever" on Sat, 28 Nov 2026.
+Fuchs2 is a music venue in Prague with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "House Of Eden" on Fri, 4 Dec 2026.
 
-Fuchs2 is a music venue in Prague listed on soundcheck. 9 upcoming gigs, with line-ups including 2NDRA, 3ever, Adamatron and Auryn and 2 more. See dates, start times and who's playing. Štvanice, 17000 Prague.
+Fuchs2 is a music venue in Prague listed on soundcheck. 8 upcoming gigs, with line-ups including 2NDRA, 3ever, Auryn and AVHD and 2 more. See dates, start times and who's playing. Štvanice, 17000 Prague.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Nina Farrina INVITES Henning Baer ☆ Adamatron ☆ 3ever | 3ever, Adamatron, Henning Baer, Nina Farrina |
 | Fri, 4 Dec 2026 | House Of Eden | 2NDRA, DJames (2), Electro rite, Kewu, NEUWERTH, Niotech, PAY2PLAY, RiVid, SJ yellow, XENEA LUMRA, tmk (CZ) |
 | Sat, 5 Dec 2026 | Zlomená Scéna presents: Overview Music | Calyx, DjBadshape, Kyrist, Skantia |
 | Fri, 11 Dec 2026 | GUTT3RCLUB x GLITTER.HIT: Ship Sket ☆ Kewu ☆ domizako | Kewu, Ship Sket, domizako |
@@ -22,4 +21,4 @@ Fuchs2 is a music venue in Prague listed on soundcheck. 9 upcoming gigs, with li
 
 Štvanice, 17000 Prague, Prague
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/prague/club/fuchs2/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/prague/club/fuchs2/)*

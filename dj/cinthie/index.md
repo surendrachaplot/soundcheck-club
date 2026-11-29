@@ -1,14 +1,13 @@
 # Cinthie
 
-Cinthie is a House and Techno artist with 15 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at public records, New York City on Sat, 28 Nov 2026.
+Cinthie is a House and Techno artist with 14 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at fabric, London on Fri, 11 Dec 2026.
 
-Cinthie is a house and techno artist based in Germany, with 327 gigs on soundcheck across Amsterdam, Athens, Austin and Bangkok and 68 more. Often billed alongside Meat, Gabrielle Kwarteng and Ogazón. Next up: public records, New York City on Sat 28 Nov.
+Cinthie is a house and techno artist based in Germany, with 327 gigs on soundcheck across Amsterdam, Athens, Austin and Bangkok and 68 more. Often billed alongside Meat, Gabrielle Kwarteng and Ogazón. Next up: fabric, London on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | public records | New York City |
 | Fri, 11 Dec 2026 | fabric | London |
 | Sat, 12 Dec 2026 | Folklor | Lausanne |
 | Fri, 18 Dec 2026 | Yamamori Tengu | Dublin |
@@ -20,9 +19,11 @@ Cinthie is a house and techno artist based in Germany, with 327 gigs on soundche
 | Sat, 23 Jan 2027 | essaim | Paris |
 | Sat, 6 Feb 2027 | Azimut Club | Turin |
 | Sat, 3 Apr 2027 | Maimarkthalle | Mannheim |
+| Sat, 1 May 2027 | Various Venues | London |
 
 ## Recently played
 
+- public records, New York City · Sat, 28 Nov 2026
 - 1015 Folsom, San Francisco/Oakland · Fri, 27 Nov 2026
 - 1015 Folsom, San Francisco/Oakland · Fri, 27 Nov 2026
 - TBA - New Location, DTLA, Los Angeles · Sat, 21 Nov 2026
@@ -30,10 +31,9 @@ Cinthie is a house and techno artist based in Germany, with 327 gigs on soundche
 - Berghain | Panorama Bar | Säule, Berlin · Sat, 14 Nov 2026
 - Sala Villanos, Madrid · Fri, 13 Nov 2026
 - Le Trabendo, Paris · Sat, 7 Nov 2026
-- Nitsa Club, Barcelona · Fri, 30 Oct 2026
 
 ## Shares bills with
 
 Meat, Gabrielle Kwarteng, Ogazón
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cinthie/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cinthie/)*

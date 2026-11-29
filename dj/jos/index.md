@@ -1,6 +1,6 @@
 # Jos
 
-Jos is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Nué Seoul, Seoul on Sat, 12 Dec 2026.
+Jos is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Nué Seoul, Seoul on Sat, 12 Dec 2026.
 
 Jos is a house and techno artist based in United Kingdom, with 147 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 27 more. Often billed alongside Alien Communications, Loa Szala and De La Reef. Next up: Nué Seoul, Seoul on Sat 12 Dec.
 
@@ -28,4 +28,4 @@ Jos is a house and techno artist based in United Kingdom, with 147 gigs on sound
 
 Alien Communications, Loa Szala, De La Reef
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jos/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jos/)*

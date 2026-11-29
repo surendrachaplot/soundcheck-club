@@ -1,6 +1,6 @@
 # DJ Stingray 313
 
-DJ Stingray 313 is a Techno and Electro artist with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Tokonoma Club, Frankfurt on Fri, 27 Nov 2026.
+DJ Stingray 313 is a Techno and Electro artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tokonoma Club, Frankfurt on Fri, 27 Nov 2026.
 
 DJ Stingray 313 is a techno and electro artist based in United States of America, with 273 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 88 more. Often billed alongside DJ MELL G, Helena Hauff and Akua. Next up: Tokonoma Club, Frankfurt on Fri 27 Nov.
 
@@ -9,7 +9,6 @@ DJ Stingray 313 is a techno and electro artist based in United States of America
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 27 Nov 2026 | Tokonoma Club | Frankfurt |
-| Sat, 28 Nov 2026 | Luma | Milan |
 | Fri, 4 Dec 2026 | Hidden | Manchester |
 | Sat, 5 Dec 2026 | The Bullingdon | South-east |
 | Sat, 12 Dec 2026 | TRAUM | Antwerp |
@@ -18,6 +17,7 @@ DJ Stingray 313 is a techno and electro artist based in United States of America
 
 ## Recently played
 
+- Luma, Milan · Sat, 28 Nov 2026
 - Tresor / Globus, Berlin · Fri, 27 Nov 2026
 - Tokonoma Club, Frankfurt · Fri, 27 Nov 2026
 - Expo Santa Fe, Mexico City · Fri, 20 Nov 2026
@@ -25,10 +25,9 @@ DJ Stingray 313 is a techno and electro artist based in United States of America
 - TBA, Vancouver · Sat, 14 Nov 2026
 - Common/UNDRGRND, Calgary · Fri, 13 Nov 2026
 - Nowadays, New York City · Fri, 30 Oct 2026
-- Société des arts technologiques, Montreal · Fri, 30 Oct 2026
 
 ## Shares bills with
 
 DJ MELL G, Helena Hauff, Akua
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djstingray/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djstingray/)*

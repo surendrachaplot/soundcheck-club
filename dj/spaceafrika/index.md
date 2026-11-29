@@ -1,18 +1,18 @@
 # Space Afrika
 
-Space Afrika is a Experimental and Ambient artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at EartH, London on Sat, 28 Nov 2026.
+Space Afrika is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at MS Stubnitz, Hamburg on Wed, 2 Dec 2026.
 
-Space Afrika is an experimental and ambient artist based in United Kingdom, with 67 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Basel and 24 more. Often billed alongside Helena Hauff, Loraine James and Rainy Miller. Next up: EartH, London on Sat 28 Nov.
+Space Afrika is an experimental and ambient artist based in United Kingdom, with 67 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Basel and 24 more. Often billed alongside Helena Hauff, Loraine James and Rainy Miller. Next up: MS Stubnitz, Hamburg on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | EartH | London |
 | Wed, 2 Dec 2026 | MS Stubnitz | Hamburg |
 
 ## Recently played
 
+- EartH, London · Sat, 28 Nov 2026
 - Fira Barcelona, Barcelona · Fri, 6 Nov 2026
 - Botanique, Brussels · Sun, 1 Nov 2026
 - Depot Mayfield, Manchester · Fri, 30 Oct 2026
@@ -20,10 +20,9 @@ Space Afrika is an experimental and ambient artist based in United Kingdom, with
 - Magazine London, London · Sat, 24 Oct 2026
 - Volksbühne, Berlin · Thu, 22 Oct 2026
 - TBA, Krakow · Sun, 11 Oct 2026
-- Various venues - Warsaw & Krakow, Poland · Fri, 2 Oct 2026
 
 ## Shares bills with
 
 Helena Hauff, Loraine James, Rainy Miller
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/spaceafrika/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/spaceafrika/)*

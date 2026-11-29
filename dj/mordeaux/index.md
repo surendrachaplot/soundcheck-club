@@ -1,6 +1,6 @@
 # Mordeaux
 
-Mordeaux is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Smolna, Warsaw on Sat, 5 Dec 2026.
+Mordeaux is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Smolna, Warsaw on Sat, 5 Dec 2026.
 
 Mordeaux is a techno and house artist based in Poland, with 41 gigs on soundcheck across Krakow and Warsaw. Often billed alongside kaj garage, Sickdat and Fogler. Next up: Smolna, Warsaw on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Mordeaux is a techno and house artist based in Poland, with 41 gigs on soundchec
 
 kaj garage, Sickdat, Fogler
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mordeaux/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mordeaux/)*

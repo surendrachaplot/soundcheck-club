@@ -1,18 +1,21 @@
 # nicky_
 
-nicky_ is a Bass and Club artist with 2 upcoming gigs listed on soundcheck as of Fri, 27 Nov 2026. Next at Barbossa, Montreal on Fri, 27 Nov 2026.
+nicky_ is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Système, Montreal on Fri, 18 Dec 2026.
 
-nicky_ is a bass and club artist based in Canada, with 2 gigs on soundcheck across Montreal. Often billed alongside Miette, Venus in Foil and myfanwy. Next up: Barbossa, Montreal on Fri 27 Nov.
+nicky_ is a bass and club artist based in Canada, with 2 gigs on soundcheck across Montreal. Often billed alongside Miette, Venus in Foil and myfanwy. Next up: Système, Montreal on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Barbossa | Montreal |
 | Fri, 18 Dec 2026 | Système | Montreal |
+
+## Recently played
+
+- Barbossa, Montreal · Fri, 27 Nov 2026
 
 ## Shares bills with
 
 Miette, Venus in Foil, myfanwy
 
-*Updated Fri, 27 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nicky_/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nicky_/)*

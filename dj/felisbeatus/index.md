@@ -1,6 +1,6 @@
 # Felis Beātus
 
-Felis Beātus is a Minimal and House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Mad Radio Miami, Miami on Sat, 5 Dec 2026.
+Felis Beātus is a Minimal and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Mad Radio Miami, Miami on Sat, 5 Dec 2026.
 
 Felis Beātus is a minimal and house artist based in Brazil, with 27 gigs on soundcheck across Miami, Orlando, Tampa Bay and Washington DC. Often billed alongside Diana NC, Hugh Malo and Mayan Cxllective. Next up: Mad Radio Miami, Miami on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Felis Beātus is a minimal and house artist based in Brazil, with 27 gigs on sou
 
 Diana NC, Hugh Malo, Mayan Cxllective
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/felisbeatus/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/felisbeatus/)*

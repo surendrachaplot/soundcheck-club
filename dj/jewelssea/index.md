@@ -1,6 +1,6 @@
 # JEWELSSEA
 
-JEWELSSEA is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Good Room, New York City on Sat, 5 Dec 2026.
+JEWELSSEA is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Good Room, New York City on Sat, 5 Dec 2026.
 
 JEWELSSEA is a club and techno artist based in United States of America, with 128 gigs on soundcheck across Baltimore, Los Angeles, Mexico City and Miami and 5 more. Often billed alongside low iron, SHUGAZI and Phreakwency. Next up: Good Room, New York City on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ JEWELSSEA is a club and techno artist based in United States of America, with 12
 
 low iron, SHUGAZI, Phreakwency
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jewelssea/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jewelssea/)*

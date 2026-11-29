@@ -1,14 +1,13 @@
 # Panteros666
 
-Panteros666 is a Trance and Techno artist with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Case à Chocs, Switzerland on Sat, 28 Nov 2026.
+Panteros666 is a Trance and Techno artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Warehouse, Nantes on Fri, 4 Dec 2026.
 
-Panteros666 is a trance and techno artist based in France, with 112 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 39 more. Often billed alongside Part Time Killer, Die Klar and TDJ. Next up: Case à Chocs, Switzerland on Sat 28 Nov.
+Panteros666 is a trance and techno artist based in France, with 112 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 39 more. Often billed alongside Part Time Killer, Die Klar and TDJ. Next up: Warehouse, Nantes on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Case à Chocs | Switzerland |
 | Fri, 4 Dec 2026 | Warehouse | Nantes |
 | Sat, 12 Dec 2026 | WDM | Hannover |
 | Sat, 9 Jan 2027 | BASIS | Utrecht |
@@ -18,6 +17,7 @@ Panteros666 is a trance and techno artist based in France, with 112 gigs on soun
 
 ## Recently played
 
+- Case à Chocs, Switzerland · Sat, 28 Nov 2026
 - RSO.BERLIN, Berlin · Fri, 27 Nov 2026
 - The Queen Mary, Los Angeles · Fri, 20 Nov 2026
 - Chicago Social Club, Amsterdam · Fri, 23 Oct 2026
@@ -25,10 +25,9 @@ Panteros666 is a trance and techno artist based in France, with 112 gigs on soun
 - Desmet Studios, Amsterdam · Wed, 21 Oct 2026
 - The Hifi Club, Leeds · Sat, 17 Oct 2026
 - Sonora Bordeaux, Bordeaux · Fri, 16 Oct 2026
-- Parc des Expositions de Bordeaux lac, Bordeaux · Fri, 16 Oct 2026
 
 ## Shares bills with
 
 Part Time Killer, Die Klar, TDJ
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/panteros666/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/panteros666/)*

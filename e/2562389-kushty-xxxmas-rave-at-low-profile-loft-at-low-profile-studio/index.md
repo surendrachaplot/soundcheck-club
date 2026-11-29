@@ -1,6 +1,6 @@
 # KUSHTY XXXMAS RAVE at Low Profile Loft at Low Profile Studios
 
-KUSHTY XXXMAS RAVE at Low Profile Loft at Low Profile Studios on Fri 11 Dec, London. 3 artists: DJ-CK, Jake Reed and Ross Anderson. Trance and House. See the line-up on soundcheck.
+KUSHTY XXXMAS RAVE at Low Profile Loft at Low Profile Studios on Fri 11 Dec, London. 3 artists: DJ-CK, Jake Reed and Ross Anderson. House and Club. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

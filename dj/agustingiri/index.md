@@ -1,6 +1,6 @@
 # Agustin Giri
 
-Agustin Giri is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Studio Club Malaga, Malaga on Sat, 12 Dec 2026.
+Agustin Giri is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Studio Club Malaga, Malaga on Sat, 12 Dec 2026.
 
 Agustin Giri is a techno and electronica artist based in Argentina, with 28 gigs on soundcheck across Amsterdam, Azerbaijan, Barcelona and Berlin and 4 more. Often billed alongside Gespona, Last Men On Earth and Djolee. Next up: Studio Club Malaga, Malaga on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Agustin Giri is a techno and electronica artist based in Argentina, with 28 gigs
 
 Gespona, Last Men On Earth, Djolee
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/agustingiri/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/agustingiri/)*

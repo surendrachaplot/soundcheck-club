@@ -1,14 +1,13 @@
 # Nice N Sleazy
 
-Nice N Sleazy is a music venue in Glasgow with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Shed Events Two Floor Takeover" on Sat, 28 Nov 2026.
+Nice N Sleazy is a music venue in Glasgow with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "DARK PROTOCOL W iluna / Sirius Alza (4AM LICENSE)" on Fri, 4 Dec 2026.
 
-Nice N Sleazy is a music venue in Glasgow listed on soundcheck. 7 upcoming gigs, with line-ups including Et Al, Gabor Matty, iluna and ITEM9 and 2 more. See dates, start times and who's playing. 421 Sauchiehall Street; Glasgow, G2 3LG; Scotland, United Kingdom.
+Nice N Sleazy is a music venue in Glasgow listed on soundcheck. 6 upcoming gigs, with line-ups including Gabor Matty, iluna, ITEM9 and Jordan smith and 2 more. See dates, start times and who's playing. 421 Sauchiehall Street; Glasgow, G2 3LG; Scotland, United Kingdom.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Shed Events Two Floor Takeover | Et Al (1), Lily |
 | Fri, 4 Dec 2026 | DARK PROTOCOL W iluna / Sirius Alza (4AM LICENSE) | Jordan smith, Sirius Alza, iluna |
 | Sat, 5 Dec 2026 | Queer Theory: Judas Kiss | Gabor Matty |
 | Fri, 11 Dec 2026 | MONO CULTURE & RAVE.GLA present |  |
@@ -20,4 +19,4 @@ Nice N Sleazy is a music venue in Glasgow listed on soundcheck. 7 upcoming gigs,
 
 421 Sauchiehall Street; Glasgow, G2 3LG; Scotland, United Kingdom, Glasgow
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/nice-n-sleazy/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/nice-n-sleazy/)*

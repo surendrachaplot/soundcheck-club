@@ -1,18 +1,18 @@
 # Julio Garcés
 
-Julio Garcés is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA, Bogotá on Sat, 28 Nov 2026.
+Julio Garcés is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at El Rio Hostel, Colombia on Wed, 3 Mar 2027.
 
-Julio Garcés is a house and minimal artist based in Colombia, with 29 gigs on soundcheck across Berlin, Bogotá, Colombia and Medellin. Often billed alongside Memek, Charlie Florez and Julian Gomez. Next up: TBA, Bogotá on Sat 28 Nov.
+Julio Garcés is a house and minimal artist based in Colombia, with 29 gigs on soundcheck across Berlin, Bogotá, Colombia and Medellin. Often billed alongside Memek, Charlie Florez and Julian Gomez. Next up: El Rio Hostel, Colombia on Wed 3 Mar.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | TBA | Bogotá |
 | Wed, 3 Mar 2027 | El Rio Hostel | Colombia |
 
 ## Recently played
 
+- TBA, Bogotá · Sat, 28 Nov 2026
 - 50 | 50, Medellin · Fri, 30 Oct 2026
 - Unidad Deportiva Atanasio Girardot, Medellin · Sat, 10 Oct 2026
 - Bar de Ninguno, Medellin · Fri, 9 Oct 2026
@@ -20,10 +20,9 @@ Julio Garcés is a house and minimal artist based in Colombia, with 29 gigs on s
 - Patrimonio, Bogotá · Sat, 29 Aug 2026
 - Video Club, Bogotá · Sat, 22 Aug 2026
 - Video Club, Bogotá · Sat, 4 Jul 2026
-- Video Club, Bogotá · Sat, 28 Mar 2026
 
 ## Shares bills with
 
 Memek, Charlie Florez, Julian Gomez
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/juliogarces/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/juliogarces/)*

@@ -1,14 +1,13 @@
 # Josey Rebelle
 
-Josey Rebelle is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Open Ground, Wuppertal on Sat, 28 Nov 2026.
+Josey Rebelle is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Stereo, Glasgow on Sat, 19 Dec 2026.
 
-Josey Rebelle is a techno and house artist based in United Kingdom, with 137 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 29 more. Often billed alongside Josh Caffé, CCL and NIKS. Next up: Open Ground, Wuppertal on Sat 28 Nov.
+Josey Rebelle is a techno and house artist based in United Kingdom, with 137 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 29 more. Often billed alongside Josh Caffé, CCL and NIKS. Next up: Stereo, Glasgow on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Open Ground | Wuppertal |
 | Sat, 19 Dec 2026 | Stereo | Glasgow |
 | Thu, 31 Dec 2026 | RSO.BERLIN | Berlin |
 | Thu, 31 Dec 2026 | Open Ground | Wuppertal |
@@ -16,6 +15,7 @@ Josey Rebelle is a techno and house artist based in United Kingdom, with 137 gig
 
 ## Recently played
 
+- Open Ground, Wuppertal · Sat, 28 Nov 2026
 - FOLD, London · Fri, 27 Nov 2026
 - SMUT Athens, Athens · Sat, 21 Nov 2026
 - Palais Mascotte, Zurich · Fri, 13 Nov 2026
@@ -23,10 +23,9 @@ Josey Rebelle is a techno and house artist based in United Kingdom, with 137 gig
 - Bassiani, Tbilisi · Fri, 23 Oct 2026
 - Open Ground, Wuppertal · Sat, 17 Oct 2026
 - M.O.T, London · Sat, 10 Oct 2026
-- The White Hotel, Manchester · Fri, 9 Oct 2026
 
 ## Shares bills with
 
 Josh Caffé, CCL, NIKS
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joseyrebelle/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joseyrebelle/)*

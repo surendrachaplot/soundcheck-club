@@ -1,6 +1,6 @@
 # FUMI
 
-FUMI is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Drugstore Beograd, Belgrade on Fri, 4 Dec 2026.
+FUMI is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Drugstore Beograd, Belgrade on Fri, 4 Dec 2026.
 
 FUMI is a techno and industrial artist based in France, with 106 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 33 more. Often billed alongside EVE, Monk000 and Adrian Mills. Next up: Drugstore Beograd, Belgrade on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ FUMI is a techno and industrial artist based in France, with 106 gigs on soundch
 
 EVE (1), Monk000, Adrian Mills
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fumi/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fumi/)*

@@ -1,14 +1,13 @@
 # Derrick Carter
 
-Derrick Carter is a House and Disco artist with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Paragon, New York City on Sat, 28 Nov 2026.
+Derrick Carter is a House and Disco artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at smartbar, Chicago on Sun, 29 Nov 2026.
 
-Derrick Carter is a house and disco artist based in United States of America, with 342 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Austin and 32 more. Often billed alongside Michael Serafini, Shaun J. Wright and Garrett David. Next up: Paragon, New York City on Sat 28 Nov.
+Derrick Carter is a house and disco artist based in United States of America, with 342 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Austin and 32 more. Often billed alongside Michael Serafini, Shaun J. Wright and Garrett David. Next up: smartbar, Chicago on Sun 29 Nov.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Paragon | New York City |
 | Sun, 29 Nov 2026 | smartbar | Chicago |
 | Fri, 4 Dec 2026 | The Loco Klub | Bristol |
 | Sat, 5 Dec 2026 | KOKO | London |
@@ -20,6 +19,7 @@ Derrick Carter is a house and disco artist based in United States of America, wi
 
 ## Recently played
 
+- Paragon, New York City · Sat, 28 Nov 2026
 - smartbar, Chicago · Wed, 25 Nov 2026
 - smartbar, Chicago · Sun, 22 Nov 2026
 - smartbar, Chicago · Sun, 15 Nov 2026
@@ -27,10 +27,9 @@ Derrick Carter is a house and disco artist based in United States of America, wi
 - smartbar, Chicago · Sun, 8 Nov 2026
 - Audio SF, San Francisco/Oakland · Sat, 7 Nov 2026
 - smartbar, Chicago · Sun, 1 Nov 2026
-- TBA - Downtown Los Angeles, Los Angeles · Fri, 30 Oct 2026
 
 ## Shares bills with
 
 Michael Serafini, Shaun J. Wright, Garrett David
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/derrickcarter/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/derrickcarter/)*

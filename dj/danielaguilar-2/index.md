@@ -1,6 +1,6 @@
 # Daniel Aguilar (2)
 
-Daniel Aguilar (2) is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Sidecar, Barcelona on Sun, 29 Nov 2026.
+Daniel Aguilar (2) is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sidecar, Barcelona on Sun, 29 Nov 2026.
 
 Daniel Aguilar is a tech house and house artist, with 18 gigs on soundcheck across Barcelona, Hong Kong and Medellin. Often billed alongside MoonkiZa, EVES DJ and Miguel Bastida. Next up: Sidecar, Barcelona on Sun 29 Nov.
 
@@ -25,4 +25,4 @@ Daniel Aguilar is a tech house and house artist, with 18 gigs on soundcheck acro
 
 MoonkiZa, EVES DJ, Miguel Bastida
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/danielaguilar-2/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/danielaguilar-2/)*

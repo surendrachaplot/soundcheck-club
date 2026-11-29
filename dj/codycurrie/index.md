@@ -1,6 +1,6 @@
 # Cody Currie
 
-Cody Currie is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Mad Radio Miami, Miami on Fri, 4 Dec 2026.
+Cody Currie is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Mad Radio Miami, Miami on Fri, 4 Dec 2026.
 
 Cody Currie is a house and disco artist based in United Kingdom, with 140 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Berlin and 48 more. Often billed alongside Kapote, Gee Lane and Sam Ruffillo. Next up: Mad Radio Miami, Miami on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Cody Currie is a house and disco artist based in United Kingdom, with 140 gigs o
 
 Kapote, Gee Lane, Sam Ruffillo
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/codycurrie/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/codycurrie/)*

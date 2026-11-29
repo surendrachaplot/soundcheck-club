@@ -1,6 +1,6 @@
 # Sina Bathaie
 
-Sina Bathaie is a Downtempo and Deep House artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Backstage, Munich on Sun, 29 Nov 2026.
+Sina Bathaie is a Downtempo and Deep House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Backstage, Munich on Sun, 29 Nov 2026.
 
 Sina Bathaie is a downtempo and deep house artist based in Canada, with 117 gigs on soundcheck across Amsterdam, Athens, Atlanta and Auckland and 54 more. Often billed alongside DJ Joeski, Facundo Mohrr and Kora (CA). Next up: Backstage, Munich on Sun 29 Nov.
 
@@ -28,4 +28,4 @@ Sina Bathaie is a downtempo and deep house artist based in Canada, with 117 gigs
 
 DJ Joeski, Facundo Mohrr, Kora (CA)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sinabathaie/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sinabathaie/)*

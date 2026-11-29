@@ -1,6 +1,6 @@
 # MYOHMY
 
-MYOHMY is a Techno and Jungle artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Wharf Chambers, Leeds on Sat, 5 Dec 2026.
+MYOHMY is a Techno and Jungle artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Wharf Chambers, Leeds on Sat, 5 Dec 2026.
 
 MYOHMY is a techno and jungle artist based in United Kingdom, with 41 gigs on soundcheck across Leeds, Liverpool, London and Manchester. Often billed alongside Dan Chan, Mia Mai and Pacemaker. Next up: Wharf Chambers, Leeds on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ MYOHMY is a techno and jungle artist based in United Kingdom, with 41 gigs on so
 
 Dan Chan, Mia Mai, Pacemaker
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/myohmy/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/myohmy/)*

@@ -1,15 +1,13 @@
 # DJ Bar Bridge Shinjuku
 
-DJ Bar Bridge Shinjuku is a music venue in Tokyo with 40 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "SHOWHEY & HIME Birthday bash" on Sat, 28 Nov 2026.
+DJ Bar Bridge Shinjuku is a music venue in Tokyo with 38 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "yone & ueue" on Mon, 30 Nov 2026.
 
-DJ Bar Bridge Shinjuku is a music venue in Tokyo listed on soundcheck. 40 upcoming gigs, with line-ups including Abiu, Dazzle Drums, Dictionally and Dimitri From Paris and 2 more. See dates, start times and who's playing. B1F KADO BILD., 2-19-9 SHINJUKU, SHINJUKU-KU, Tokyo Japan.
+DJ Bar Bridge Shinjuku is a music venue in Tokyo listed on soundcheck. 38 upcoming gigs, with line-ups including Abiu, Dazzle Drums, Dictionally and Dimitri From Paris and 2 more. See dates, start times and who's playing. B1F KADO BILD., 2-19-9 SHINJUKU, SHINJUKU-KU, Tokyo Japan.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | SHOWHEY & HIME Birthday bash | dj yumi-cco |
-| Sun, 29 Nov 2026 | SUNNY | Hyun (KR) |
 | Mon, 30 Nov 2026 | yone & ueue | ueue (2) |
 | Tue, 1 Dec 2026 | Toshiyuki Goto & Souta Raw | Toshiyuki Goto |
 | Wed, 2 Dec 2026 | ZUKIE, 永z遼 & JOKI | JOKI, 永z遼 / Ryo Nagase |
@@ -18,9 +16,11 @@ DJ Bar Bridge Shinjuku is a music venue in Tokyo listed on soundcheck. 40 upcomi
 | Sat, 5 Dec 2026 | world connection - Dimitri From Paris - | Dimitri From Paris, Muro, Saucy Lady |
 | Tue, 8 Dec 2026 | Toshiyuki Goto & TSU→ | Toshiyuki Goto |
 | Wed, 9 Dec 2026 | Mr.Disco Kid & Abiu | Abiu, Mr. Disco Kid |
+| Thu, 10 Dec 2026 | Dubyama Jazzo, Kojin & Sach Lee |  |
+| Fri, 11 Dec 2026 | HIROSHI KAWANABE & YO.AN | YO.AN |
 
 ## Address
 
 B1F KADO BILD., 2-19-9 SHINJUKU, SHINJUKU-KU, Tokyo Japan, Tokyo
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/dj-bar-bridge-shinjuku/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/dj-bar-bridge-shinjuku/)*

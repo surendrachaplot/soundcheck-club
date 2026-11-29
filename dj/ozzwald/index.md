@@ -1,6 +1,6 @@
 # Ozzwald
 
-Ozzwald is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at ://about blank, Berlin on Fri, 11 Dec 2026.
+Ozzwald is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at ://about blank, Berlin on Fri, 11 Dec 2026.
 
 Ozzwald is a trance and techno artist based in Spain, with 77 gigs on soundcheck across Barcelona, Berlin, Bogotá and Cologne and 5 more. Often billed alongside Cobb Douglas, Sandwicho and Amøn. Next up: ://about blank, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Ozzwald is a trance and techno artist based in Spain, with 77 gigs on soundcheck
 
 Cobb Douglas, Sandwicho, Amøn
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ozzwald/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ozzwald/)*

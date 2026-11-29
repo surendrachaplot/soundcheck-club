@@ -1,6 +1,6 @@
 # Quidders
 
-Quidders is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at The Wardrobe, Leeds on Fri, 4 Dec 2026.
+Quidders is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Wardrobe, Leeds on Fri, 4 Dec 2026.
 
 Quidders is a house and tech house artist based in United Kingdom, with 15 gigs on soundcheck across Leeds, London and Manchester. Often billed alongside Jimmy, Brennan and Isabelle Koci. Next up: The Wardrobe, Leeds on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Quidders is a house and tech house artist based in United Kingdom, with 15 gigs 
 
 Jimmy, Brennan (2), Isabelle Koci
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/quidders/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/quidders/)*

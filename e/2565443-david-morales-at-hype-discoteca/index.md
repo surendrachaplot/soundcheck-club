@@ -1,6 +1,6 @@
 # David Morales at Hype Discoteca
 
-David Morales at Hype Discoteca on Sat 27 Feb, Naples. 1 artist: David Morales. See the line-up on soundcheck.
+David Morales at Hype Discoteca on Sat 27 Feb, Naples. 1 artist: David Morales. House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

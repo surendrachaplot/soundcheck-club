@@ -1,6 +1,6 @@
 # Fabio Santos
 
-Fabio Santos is a House and Garage artist with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Toffler, Rotterdam on Sat, 5 Dec 2026.
+Fabio Santos is a House and Garage artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Toffler, Rotterdam on Sat, 5 Dec 2026.
 
 Fabio Santos is a house and garage artist based in Netherlands, with 38 gigs on soundcheck across Amsterdam, Berlin, Bristol and Leeds and 5 more. Often billed alongside Michel de Hey, Luis Ripa and AAT (NL). Next up: Toffler, Rotterdam on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ Fabio Santos is a house and garage artist based in Netherlands, with 38 gigs on 
 
 Michel de Hey, Luis Ripa, AAT (NL)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fabiosantos/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fabiosantos/)*

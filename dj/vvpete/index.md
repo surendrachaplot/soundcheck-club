@@ -1,14 +1,13 @@
 # Vv Pete
 
-Vv Pete is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Brooman NSW, Sydney on Fri, 27 Nov 2026.
+Vv Pete is a House and Club artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Budawangs, New-south-wales on Fri, 27 Nov 2026.
 
-Vv Pete is a house and club artist based in Australia, with 32 gigs on soundcheck across Amsterdam, Berlin, Brussels and Egypt and 7 more. Often billed alongside UTILITY, Brodinski and DJ PGZ. Next up: TBA - Brooman NSW, Sydney on Fri 27 Nov.
+Vv Pete is a house and club artist based in Australia, with 32 gigs on soundcheck across Amsterdam, Berlin, Brussels and Egypt and 7 more. Often billed alongside UTILITY, Brodinski and DJ PGZ. Next up: TBA - Budawangs, New South Wales on Fri 27 Nov.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | TBA - Brooman NSW | Sydney |
 | Fri, 27 Nov 2026 | TBA - Budawangs | New-south-wales |
 
 ## Recently played
@@ -26,4 +25,4 @@ Vv Pete is a house and club artist based in Australia, with 32 gigs on soundchec
 
 UTILITY, Brodinski, DJ PGZ
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vvpete/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vvpete/)*

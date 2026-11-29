@@ -1,13 +1,14 @@
 # Matthew Brian
 
-Matthew Brian is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at The Air Conditioned Lounge, San-diego on Sat, 5 Jun 2027.
+Matthew Brian is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Air Conditioned Lounge, San Diego on Fri, 11 Dec 2026.
 
-Matthew Brian is a house and deep house artist based in United States of America, with 79 gigs on soundcheck across Chicago, Los Angeles, San Diego and San Francisco/Oakland. Often billed alongside Eric Leonardis, Bruno Browning and Jesse Austin. Next up: The Air Conditioned Lounge, San Diego on Sat 5 Jun.
+Matthew Brian is a house and deep house artist based in United States of America, with 80 gigs on soundcheck across Chicago, Los Angeles, San Diego and San Francisco/Oakland. Often billed alongside Eric Leonardis, Bruno Browning and Jesse Austin. Next up: The Air Conditioned Lounge, San Diego on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | The Air Conditioned Lounge | San Diego |
 | Sat, 5 Jun 2027 | The Air Conditioned Lounge | San-diego |
 
 ## Recently played
@@ -25,4 +26,4 @@ Matthew Brian is a house and deep house artist based in United States of America
 
 Eric Leonardis, Bruno Browning, Jesse Austin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/matthewbrian/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/matthewbrian/)*

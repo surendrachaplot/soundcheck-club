@@ -1,14 +1,13 @@
 # Armand Van Helden
 
-Armand Van Helden is a House and Disco artist with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Ministry Of Sound, London on Sat, 28 Nov 2026.
+Armand Van Helden is a House and Disco artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Radius, Chicago on Fri, 11 Dec 2026.
 
-Armand Van Helden is a house and disco artist based in United States of America, with 126 gigs on soundcheck across Amsterdam, Athens, Auckland and Barcelona and 43 more. Often billed alongside MiNNA, Fatzo and Oden. Next up: Ministry Of Sound, London on Sat 28 Nov.
+Armand Van Helden is a house and disco artist based in United States of America, with 126 gigs on soundcheck across Amsterdam, Athens, Auckland and Barcelona and 43 more. Often billed alongside MiNNA, Fatzo and Oden. Next up: Radius, Chicago on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Ministry Of Sound | London |
 | Fri, 11 Dec 2026 | Radius | Chicago |
 | Sun, 27 Dec 2026 | Matakana Country Park | Auckland |
 | Mon, 28 Dec 2026 | TBA - Hagley Park | Christchurch |
@@ -19,6 +18,7 @@ Armand Van Helden is a house and disco artist based in United States of America,
 
 ## Recently played
 
+- Ministry Of Sound, London · Sat, 28 Nov 2026
 - Grand Central Hall, Liverpool · Fri, 27 Nov 2026
 - Verbier, Switzerland · Fri, 20 Nov 2026
 - Chelmsford City Racecourse, London · Sun, 1 Nov 2026
@@ -26,10 +26,9 @@ Armand Van Helden is a house and disco artist based in United States of America,
 - Hemkade 48, Amsterdam · Sat, 24 Oct 2026
 - Unidad Deportiva Atanasio Girardot, Medellin · Sat, 10 Oct 2026
 - TBA - Lurin live, Peru · Sat, 10 Oct 2026
-- Los Angeles State Historic Park, Los Angeles · Sun, 27 Sept 2026
 
 ## Shares bills with
 
 MiNNA, Fatzo, Oden
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/armandvanhelden/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/armandvanhelden/)*

@@ -1,14 +1,13 @@
 # Jasna 1
 
-Jasna 1 is a music venue in Warsaw with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "J1 - Paranoid London [hybrid], Kovvalsky, Viikatory, Mic Ostap" on Sat, 28 Nov 2026.
+Jasna 1 is a music venue in Warsaw with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "J1 | Shadows: Andy Martin, Costanza, Feral LIVE, MKO" on Fri, 4 Dec 2026.
 
-Jasna 1 is a music venue in Warsaw listed on soundcheck. 9 upcoming gigs, with line-ups including Andy Martin, Archypness, Contakt and Costanza and 2 more. See dates, start times and who's playing. Jasna 1, 00-013 Warszawa.
+Jasna 1 is a music venue in Warsaw listed on soundcheck. 8 upcoming gigs, with line-ups including Andy Martin, Archypness, Contakt and Costanza and 2 more. See dates, start times and who's playing. Jasna 1, 00-013 Warszawa.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | J1 - Paranoid London [hybrid], Kovvalsky, Viikatory, Mic Ostap | Kovvalsky, Mic Ostap, Paranoid London, Viikatory |
 | Fri, 4 Dec 2026 | J1 / Shadows: Andy Martin, Costanza, Feral LIVE, MKO | Andy Martin, Costanza, Feral, MKO (PL) |
 | Sat, 5 Dec 2026 | J1 - Solar Flare: Evian Christ | Evian Christ, Kilarska, dogheadsurigeri, yerbby |
 | Sat, 12 Dec 2026 | J1 - weeeirdos x PAXXX: LOLSNAKE, Phase Fatale, PAWEL | LOLSNAKE, PAWEL (PL), Phase Fatale |
@@ -22,4 +21,4 @@ Jasna 1 is a music venue in Warsaw listed on soundcheck. 9 upcoming gigs, with l
 
 Jasna 1, 00-013 Warszawa, Warsaw
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/warsaw/club/jasna-1/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/warsaw/club/jasna-1/)*

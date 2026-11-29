@@ -1,8 +1,8 @@
 # David Penn
 
-David Penn is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Port Beach Brewery, Perth on Sat, 5 Dec 2026.
+David Penn is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Port Beach Brewery, Perth on Sat, 5 Dec 2026.
 
-David Penn is a house and tech house artist based in Spain, with 79 gigs on soundcheck across Amsterdam, Barcelona, Brisbane and Bristol and 13 more. Often billed alongside Sam Divine, Ferreck Dawn and Low Steppa. Next up: Port Beach Brewery, Perth on Sat 5 Dec.
+David Penn is a house and tech house artist based in Spain, with 80 gigs on soundcheck across Amsterdam, Barcelona, Brisbane and Bristol and 14 more. Often billed alongside Sam Divine, Mousse T. and Ferreck Dawn. Next up: Port Beach Brewery, Perth on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ David Penn is a house and tech house artist based in Spain, with 79 gigs on soun
 | Sun, 6 Dec 2026 | Felons Barrel Hall | Brisbane |
 | Fri, 11 Dec 2026 | Northcote Theatre | Melbourne |
 | Sat, 12 Dec 2026 | The Ivy | Sydney |
+| Sat, 27 Feb 2027 | Albert Hall | Manchester |
 
 ## Recently played
 
@@ -26,6 +27,6 @@ David Penn is a house and tech house artist based in Spain, with 79 gigs on soun
 
 ## Shares bills with
 
-Sam Divine, Ferreck Dawn, Low Steppa
+Sam Divine, Mousse T., Ferreck Dawn
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davidpenn/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davidpenn/)*

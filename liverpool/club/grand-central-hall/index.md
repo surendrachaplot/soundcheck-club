@@ -1,6 +1,6 @@
 # Grand Central Hall
 
-Grand Central Hall is a music venue in Liverpool with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. The next is "Colours House Party Presents Danny Tenaglia" on Fri, 11 Dec 2026.
+Grand Central Hall is a music venue in Liverpool with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "Colours House Party Presents Danny Tenaglia" on Fri, 11 Dec 2026.
 
 Grand Central Hall is a music venue in Liverpool listed on soundcheck. 1 upcoming gig, with line-ups including Danny Tenaglia. See dates, start times and who's playing. 35 Renshaw Street, Liverpool L1 2SF.
 
@@ -14,4 +14,4 @@ Grand Central Hall is a music venue in Liverpool listed on soundcheck. 1 upcomin
 
 35 Renshaw Street, Liverpool L1 2SF, Liverpool
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/liverpool/club/grand-central-hall/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/liverpool/club/grand-central-hall/)*

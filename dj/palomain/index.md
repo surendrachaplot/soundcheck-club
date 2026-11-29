@@ -1,6 +1,6 @@
 # PALO MAIN
 
-PALO MAIN is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Sidecar, Barcelona on Sun, 29 Nov 2026.
+PALO MAIN is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sidecar, Barcelona on Sun, 29 Nov 2026.
 
 PALO MAIN is a house and tech house artist based in Spain, with 21 gigs on soundcheck across Barcelona and Ibiza. Often billed alongside DAGZZ, Marco G and Denoir. Next up: Sidecar, Barcelona on Sun 29 Nov.
 
@@ -25,4 +25,4 @@ PALO MAIN is a house and tech house artist based in Spain, with 21 gigs on sound
 
 DAGZZ, Marco G (3), Denoir
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/palomain/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/palomain/)*

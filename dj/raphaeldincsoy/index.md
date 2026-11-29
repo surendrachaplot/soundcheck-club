@@ -1,6 +1,6 @@
 # Raphael Dincsoy
 
-Raphael Dincsoy is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Das Zimmer, Mannheim on Sat, 26 Dec 2026.
+Raphael Dincsoy is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Das Zimmer, Mannheim on Sat, 26 Dec 2026.
 
 Raphael Dincsoy is a techno and house artist based in Germany, with 143 gigs on soundcheck across Amsterdam, Basel, Berlin and Düsseldorf and 9 more. Often billed alongside Tamara Wirth, David Löhlein and Sibel. Next up: Das Zimmer, Mannheim on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Raphael Dincsoy is a techno and house artist based in Germany, with 143 gigs on 
 
 Tamara Wirth, David Löhlein, Sibel
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/raphaeldincsoy/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/raphaeldincsoy/)*

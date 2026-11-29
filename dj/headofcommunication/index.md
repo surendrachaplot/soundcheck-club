@@ -1,14 +1,17 @@
 # Head of Communication
 
-Head of Communication is a Afrobeat and Funk / Soul artist with 2 upcoming gigs listed on soundcheck as of Mon, 23 Nov 2026. Next at Luppolo Station, Rome on Mon, 23 Nov 2026.
+Head of Communication is a Afrobeat and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Dischixfiaschi, Rome on Sat, 5 Dec 2026.
 
-Head of Communication is an afrobeat and funk / soul artist based in Italy, with 2 gigs on soundcheck across Rome. Next up: Luppolo Station, Rome on Mon 23 Nov.
+Head of Communication is an afrobeat and funk / soul artist based in Italy, with 2 gigs on soundcheck across Rome. Next up: Dischixfiaschi, Rome on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Mon, 23 Nov 2026 | Luppolo Station | Rome |
 | Sat, 5 Dec 2026 | Dischixfiaschi | Rome |
 
-*Updated Mon, 23 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/headofcommunication/)*
+## Recently played
+
+- Luppolo Station, Rome · Mon, 23 Nov 2026
+
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/headofcommunication/)*

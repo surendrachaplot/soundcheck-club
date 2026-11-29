@@ -1,6 +1,6 @@
 # SLANY
 
-SLANY is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Odonien, Cologne on Fri, 11 Dec 2026.
+SLANY is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Odonien, Cologne on Fri, 11 Dec 2026.
 
 SLANY is a techno and house artist based in Germany, with 47 gigs on soundcheck across Beijing, Berlin, Cologne and Dresden and 4 more. Often billed alongside noxsonos, KIMYA and NACHTIGALL. Next up: Odonien, Cologne on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ SLANY is a techno and house artist based in Germany, with 47 gigs on soundcheck 
 
 noxsonos, KIMYA, NACHTIGALL
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/slany/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/slany/)*

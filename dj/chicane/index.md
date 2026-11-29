@@ -1,14 +1,13 @@
 # Chicane
 
-Chicane is a Trance and House artist with 12 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Joshua Brooks, Manchester on Sat, 28 Nov 2026.
+Chicane is a Trance and House artist with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hotel Brunswick, Byron-bay on Fri, 22 Jan 2027.
 
-Chicane is a trance and house artist based in United Kingdom, with 35 gigs on soundcheck across Belfast, Brighton, Brisbane and Bristol and 16 more. Often billed alongside Leena Punks, Seb Fontaine and Amy Wiles. Next up: Joshua Brooks, Manchester on Sat 28 Nov.
+Chicane is a trance and house artist based in United Kingdom, with 35 gigs on soundcheck across Belfast, Brighton, Brisbane and Bristol and 16 more. Often billed alongside Leena Punks, Seb Fontaine and Amy Wiles. Next up: Hotel Brunswick, Byron Bay on Fri 22 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Joshua Brooks | Manchester |
 | Fri, 22 Jan 2027 | Hotel Brunswick | Byron-bay |
 | Sat, 23 Jan 2027 | The Shed, Ozworld | Gold-coast |
 | Sat, 23 Jan 2027 | The Shed | Brisbane |
@@ -23,6 +22,7 @@ Chicane is a trance and house artist based in United Kingdom, with 35 gigs on so
 
 ## Recently played
 
+- Joshua Brooks, Manchester · Sat, 28 Nov 2026
 - O2 Academy, Glasgow · Sat, 14 Nov 2026
 - Electric Studios, Sheffield · Sat, 7 Nov 2026
 - Quarters, Brighton · Sat, 3 Oct 2026
@@ -30,10 +30,9 @@ Chicane is a trance and house artist based in United Kingdom, with 35 gigs on so
 - Liverpool Pier Head, Liverpool · Sat, 20 Jun 2026
 - The Limelight, Belfast · Sat, 13 Jun 2026
 - Amnesia Ibiza, Ibiza · Wed, 3 Jun 2026
-- NX Newcastle, Newcastle · Sat, 25 Apr 2026
 
 ## Shares bills with
 
 Leena Punks, Seb Fontaine, Amy Wiles
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chicane/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chicane/)*

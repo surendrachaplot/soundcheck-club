@@ -1,6 +1,6 @@
 # Atzendent
 
-Atzendent is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Garagen, Cologne on Thu, 31 Dec 2026.
+Atzendent is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Garagen, Cologne on Thu, 31 Dec 2026.
 
 Atzendent is a trance and techno artist based in Germany, with 23 gigs on soundcheck across Berlin, Cologne, Düsseldorf and Hamburg and 2 more. Often billed alongside BabaBass3000, SUITSIDE and HugoBass303. Next up: Garagen, Cologne on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Atzendent is a trance and techno artist based in Germany, with 23 gigs on soundc
 
 BabaBass3000, SUITSIDE, HugoBass303
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/atzendent/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/atzendent/)*

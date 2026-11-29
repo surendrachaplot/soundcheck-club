@@ -1,6 +1,6 @@
 # UFO95
 
-UFO95 is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
+UFO95 is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
 
 UFO95 is a techno and house artist based in France, with 199 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 71 more. Often billed alongside Hadone, Adriana Lopez and Anetha. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
 
@@ -30,4 +30,4 @@ UFO95 is a techno and house artist based in France, with 199 gigs on soundcheck 
 
 Hadone, Adriana Lopez, Anetha
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ufo95/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ufo95/)*

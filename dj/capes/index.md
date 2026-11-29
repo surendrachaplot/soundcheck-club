@@ -1,6 +1,6 @@
 # Capes
 
-Capes is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA, Los Angeles on Sat, 19 Dec 2026.
+Capes is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Los Angeles on Sat, 19 Dec 2026.
 
 Capes is a house and techno artist based in United States of America, with 76 gigs on soundcheck across Chicago, Los Angeles, Mexico City and Monterrey and 2 more. Often billed alongside Adult Hits, Hazy and fun2bjane. Next up: TBA, Los Angeles on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Capes is a house and techno artist based in United States of America, with 76 gi
 
 Adult Hits, Hazy, fun2bjane
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/capes/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/capes/)*

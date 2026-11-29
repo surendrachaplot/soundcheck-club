@@ -1,14 +1,14 @@
 # Louie Vega
 
-Louie Vega is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Fabriketa, Sao Paulo on Sat, 28 Nov 2026.
+Louie Vega is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Audio Club, Geneva on Fri, 4 Dec 2026.
 
-Louie Vega is a house and disco artist based in United States of America, with 222 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 40 more. Often billed alongside Anane, Melvo Baptiste and Christian Mantini. Next up: Fabriketa, Sao Paulo on Sat 28 Nov.
+Louie Vega is a house and disco artist based in United States of America, with 223 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 40 more. Often billed alongside Anane, Melvo Baptiste and Christian Mantini. Next up: Audio Club, Geneva on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Fabriketa | Sao Paulo |
+| Fri, 4 Dec 2026 | Audio Club | Geneva |
 | Sat, 5 Dec 2026 | The Warehouse Project | Manchester |
 | Sun, 6 Dec 2026 | The BBE Store | London |
 | Sat, 12 Dec 2026 | Open Ground | Wuppertal |
@@ -17,6 +17,7 @@ Louie Vega is a house and disco artist based in United States of America, with 2
 
 ## Recently played
 
+- Fabriketa, Sao Paulo · Sat, 28 Nov 2026
 - Superior Ingredients, New York City · Wed, 25 Nov 2026
 - smartbar, Chicago · Sat, 21 Nov 2026
 - Brooklyn Pacha, New-york-city · Sat, 7 Nov 2026
@@ -24,10 +25,9 @@ Louie Vega is a house and disco artist based in United States of America, with 2
 - Supperclub Cruise, Amsterdam · Thu, 22 Oct 2026
 - H0L0, New York City · Sun, 18 Oct 2026
 - Warehouse on Watts, Philadelphia · Sat, 17 Oct 2026
-- TBA - Various Venues, Malta · Thu, 1 Oct 2026
 
 ## Shares bills with
 
 Anane, Melvo Baptiste, Christian Mantini
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/louievega/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/louievega/)*

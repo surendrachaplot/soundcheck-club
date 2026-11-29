@@ -1,6 +1,6 @@
 # Match Hoffman
 
-Match Hoffman is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Elysia, Basel on Sat, 12 Dec 2026.
+Match Hoffman is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Elysia, Basel on Sat, 12 Dec 2026.
 
 Match Hoffman is a techno and tech house artist based in Germany, with 47 gigs on soundcheck across Basel, Berlin, East and Milan. Often billed alongside DJ Jordan, Rick.O and Grace Thompson. Next up: Elysia, Basel on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Match Hoffman is a techno and tech house artist based in Germany, with 47 gigs o
 
 DJ Jordan, Rick.O, Grace Thompson
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/matchhoffman/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/matchhoffman/)*

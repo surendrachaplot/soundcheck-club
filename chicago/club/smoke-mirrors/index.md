@@ -1,6 +1,6 @@
 # Smoke & Mirrors
 
-Smoke & Mirrors is a music venue in Chicago with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "OMAKS" on Fri, 4 Dec 2026.
+Smoke & Mirrors is a music venue in Chicago with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "OMAKS" on Fri, 4 Dec 2026.
 
 Smoke & Mirrors is a music venue in Chicago listed on soundcheck. 7 upcoming gigs, with line-ups including ANNĒ, Denham Audio, dj flood and Dunes of Dawn and 2 more. See dates, start times and who's playing. 2045 N Milwaukee Ave, Chicago, IL 60647.
 
@@ -20,4 +20,4 @@ Smoke & Mirrors is a music venue in Chicago listed on soundcheck. 7 upcoming gig
 
 2045 N Milwaukee Ave, Chicago, IL 60647, Chicago
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/chicago/club/smoke-mirrors/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/chicago/club/smoke-mirrors/)*

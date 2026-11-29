@@ -1,6 +1,6 @@
 # Gate Milano
 
-Gate Milano is a music venue in Milan with 17 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "BISCOTTO: Héctor Oaks" on Fri, 4 Dec 2026.
+Gate Milano is a music venue in Milan with 17 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "BISCOTTO: Héctor Oaks" on Fri, 4 Dec 2026.
 
 Gate Milano is a music venue in Milan listed on soundcheck. 17 upcoming gigs, with line-ups including AEREA, Amygdala, Anetha and Angerfist and 2 more. See dates, start times and who's playing. Via Valtellina, 21, 20159 Milano MI.
 
@@ -23,4 +23,4 @@ Gate Milano is a music venue in Milan listed on soundcheck. 17 upcoming gigs, wi
 
 Via Valtellina, 21, 20159 Milano MI, Milan
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/milan/club/gate-milano/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/milan/club/gate-milano/)*

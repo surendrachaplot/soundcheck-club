@@ -1,6 +1,6 @@
 # BOM83L
 
-BOM83L is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at STK 47 WAREHOUSE, Krakow on Sat, 12 Dec 2026.
+BOM83L is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at STK 47 WAREHOUSE, Krakow on Sat, 12 Dec 2026.
 
 BOM83L is a techno and industrial artist based in Poland, with 34 gigs on soundcheck across Krakow. Often billed alongside Buchan, Edvvin and I Dance Alone. Next up: STK 47 WAREHOUSE, Krakow on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ BOM83L is a techno and industrial artist based in Poland, with 34 gigs on soundc
 
 Buchan, Edvvin, I Dance Alone
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bom83l/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bom83l/)*

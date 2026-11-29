@@ -1,6 +1,6 @@
 # DEBBIE (IT)
 
-DEBBIE (IT) is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Tirana Olympic Park, Tirana on Sun, 29 Nov 2026.
+DEBBIE (IT) is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tirana Olympic Park, Tirana on Sun, 29 Nov 2026.
 
 DEBBIE (IT) is a techno and hardcore artist based in Italy, with 53 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 15 more. Often billed alongside MARCO GINELLI, Rorganic and Vinka Wydro. Next up: Tirana Olympic Park, Tirana on Sun 29 Nov.
 
@@ -27,4 +27,4 @@ DEBBIE (IT) is a techno and hardcore artist based in Italy, with 53 gigs on soun
 
 MARCO GINELLI, Rorganic, Vinka Wydro
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/debbieit/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/debbieit/)*

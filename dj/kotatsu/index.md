@@ -1,14 +1,14 @@
 # Kotatsu
 
-Kotatsu is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 22 Nov 2026. Next at Daikanyama ORD., Tokyo on Tue, 29 Dec 2026.
+Kotatsu is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at or, Tokyo on Sat, 5 Dec 2026.
 
-Kotatsu is a techno and house artist based in France, with 53 gigs on soundcheck across Osaka and Tokyo. Often billed alongside SIGNAL (JP), WAKA XINXI and Alex Ormond. Next up: Daikanyama ORD., Tokyo on Tue 29 Dec.
+Kotatsu is a techno and house artist based in France, with 53 gigs on soundcheck across Osaka and Tokyo. Often billed alongside SIGNAL (JP), WAKA XINXI and Alex Ormond. Next up: or, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Tue, 29 Dec 2026 | Daikanyama ORD. | Tokyo |
+| Sat, 5 Dec 2026 | or | Tokyo |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Kotatsu is a techno and house artist based in France, with 53 gigs on soundcheck
 
 SIGNAL (JP), WAKA XINXI, Alex Ormond
 
-*Updated Sun, 22 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kotatsu/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kotatsu/)*

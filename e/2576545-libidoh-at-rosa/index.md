@@ -1,6 +1,6 @@
 # LIBIDOH █ at ROSA
 
-LIBIDOH █ at ROSA on Sat 19 Dec, Berlin. 8 artists: An Chen, Erebos, Hocki and Lisek and 4 more. Trance and Techno. See the line-up on soundcheck.
+LIBIDOH █ at ROSA on Sat 19 Dec, Berlin. 10 artists: An Chen, Erebos, GLASSBASS and Hocki and 6 more. Trance and Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,8 +12,10 @@ LIBIDOH █ at ROSA on Sat 19 Dec, Berlin. 8 artists: An Chen, Erebos, Hocki and
 
 - An Chen
 - Erebos
+- GLASSBASS
 - Hocki
 - Lisek
+- Lucius Light
 - maedchenballern
 - MARRE
 - Neoma

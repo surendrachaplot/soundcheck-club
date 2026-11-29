@@ -1,16 +1,15 @@
 # Kino Roland
 
-Kino Roland is a music venue in Zurich with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Resonica X Ozelot at Roland" on Sat, 28 Nov 2026.
+Kino Roland is a music venue in Zurich with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "DJ Assault + Detroit In Effect at Roland" on Sat, 5 Dec 2026.
 
-Kino Roland is a music venue in Zurich listed on soundcheck. 4 upcoming gigs, with line-ups including 2M (CH), Abdel Hady, Alex Dallas and Detroit In Effect and 2 more. See dates, start times and who's playing.
+Kino Roland is a music venue in Zurich listed on soundcheck. 3 upcoming gigs, with line-ups including Alex Dallas, Detroit In Effect, DJ Assault and Jimi Jules and 1 more. See dates, start times and who's playing.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Resonica X Ozelot at Roland | 2M (CH), Abdel Hady, Butterhands, Manuel Fischer, Prioleau, Thabo |
 | Sat, 5 Dec 2026 | DJ Assault + Detroit In Effect at Roland | DJ Assault, Detroit In Effect |
 | Fri, 11 Dec 2026 | Jimi Jules at Roland | Jimi Jules |
 | Fri, 18 Dec 2026 | John Talabot at Roland | Alex Dallas, John Talabot |
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/zurich/club/kino-roland/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/zurich/club/kino-roland/)*

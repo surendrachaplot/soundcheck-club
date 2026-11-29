@@ -1,6 +1,6 @@
 # CHLO (UK)
 
-CHLO (UK) is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at The Vaults, Cardiff on Sat, 19 Dec 2026.
+CHLO (UK) is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Vaults, Cardiff on Sat, 19 Dec 2026.
 
 CHLO (UK) is a tech house and house artist based in United Kingdom, with 10 gigs on soundcheck across Cardiff and London. Often billed alongside Brian Smith, B2B The Movement and JAYDAA. Next up: The Vaults, Cardiff on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ CHLO (UK) is a tech house and house artist based in United Kingdom, with 10 gigs
 
 Brian Smith, B2B The Movement, JAYDAA
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chlo-uk/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chlo-uk/)*

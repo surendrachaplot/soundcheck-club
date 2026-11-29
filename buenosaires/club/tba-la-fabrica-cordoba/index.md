@@ -1,14 +1,13 @@
 # TBA - La Fabrica, Cordoba
 
-TBA - La Fabrica, Cordoba is a music venue in Buenos Aires with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Massano & MORE ARTISTS - by LA FABRICA, CORDOBA" on Sat, 28 Nov 2026.
+TBA - La Fabrica, Cordoba is a music venue in Buenos Aires with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "Chris Stassy - La Fábrica, Córdoba - ALLMusicParties" on Fri, 8 Jan 2027.
 
-TBA - La Fabrica, Cordoba is a music venue in Buenos Aires listed on soundcheck. 2 upcoming gigs, with line-ups including CHRIS STASSY and Massano. See dates, start times and who's playing.
+TBA - La Fabrica, Cordoba is a music venue in Buenos Aires listed on soundcheck. 1 upcoming gig, with line-ups including CHRIS STASSY. See dates, start times and who's playing.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Massano & MORE ARTISTS - by LA FABRICA, CORDOBA | Massano |
 | Fri, 8 Jan 2027 | Chris Stassy - La Fábrica, Córdoba - ALLMusicParties | CHRIS STASSY |
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/buenosaires/club/tba-la-fabrica-cordoba/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/buenosaires/club/tba-la-fabrica-cordoba/)*

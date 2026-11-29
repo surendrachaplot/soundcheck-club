@@ -1,14 +1,13 @@
 # WDM
 
-WDM is a music venue in Hannover with 12 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "WDM Klubnacht" on Sat, 28 Nov 2026.
+WDM is a music venue in Hannover with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "WDM x Raum für Ton Klubnacht w/ Josh Heywood, Alex Hall, Leskus, Tarkan" on Fri, 4 Dec 2026.
 
-WDM is a music venue in Hannover listed on soundcheck. 12 upcoming gigs, with line-ups including 2HOT2PLAY, 5euroGoldi, AEREA and Amy Dabbs and 2 more. See dates, start times and who's playing. Weidendamm 8, 30167 Hannover.
+WDM is a music venue in Hannover listed on soundcheck. 11 upcoming gigs, with line-ups including 2HOT2PLAY, 5euroGoldi, AEREA and Amy Dabbs and 2 more. See dates, start times and who's playing. Weidendamm 8, 30167 Hannover.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | WDM Klubnacht | Kim Valmount, MAHA, Tarkan |
 | Fri, 4 Dec 2026 | WDM x Raum für Ton Klubnacht w/ Josh Heywood, Alex Hall, Leskus, Tarkan | Josh Heywood, Leskus, Tarkan |
 | Sat, 5 Dec 2026 | Klubnacht House | CLAVD, Sascha Bouché |
 | Fri, 11 Dec 2026 | EXIT with FJAAK  | FJAAK, J-DEK, filapa |
@@ -18,9 +17,10 @@ WDM is a music venue in Hannover listed on soundcheck. 12 upcoming gigs, with li
 | Thu, 31 Dec 2026 | WDM NYE | Berrin Tan, Brtinzz, CLAVD, DASH (SLO), LUV ATTACK, Paul Meier |
 | Fri, 8 Jan 2027 | Klubnachht with Amy Dabbs, CLAVD & randahlicious | Amy Dabbs, CLAVD |
 | Sat, 30 Jan 2027 | EXIT with AEREA LIVE x SHDW | AEREA, Gina Demarchi, J-DEK, SHDW |
+| Sat, 6 Feb 2027 | WDM x Raum für Ton Klubnacht: Introversion, Ponygirl, Leskus, Tarkan, DJ Sonnenbrand | DJ Sonnenbrand, Introversion, Leskus, Ponygirl, Tarkan, co:co |
 
 ## Address
 
 Weidendamm 8, 30167 Hannover, Hannover
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/hannover/club/wdm/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/hannover/club/wdm/)*

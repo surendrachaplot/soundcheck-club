@@ -1,14 +1,13 @@
 # Sooki Lounge
 
-Sooki Lounge is a music venue in Melbourne with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "HILLS DOOF" on Sat, 28 Nov 2026.
+Sooki Lounge is a music venue in Melbourne with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "SUBSONIC |BASS THERAPY" on Fri, 4 Dec 2026.
 
-Sooki Lounge is a music venue in Melbourne listed on soundcheck. 3 upcoming gigs. See dates, start times and who's playing. 1648 Burwood Hwy, Belgrave, Victoria, Australia 3160.
+Sooki Lounge is a music venue in Melbourne listed on soundcheck. 2 upcoming gigs. See dates, start times and who's playing. 1648 Burwood Hwy, Belgrave, Victoria, Australia 3160.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | HILLS DOOF |  |
 | Fri, 4 Dec 2026 | SUBSONIC /BASS THERAPY |  |
 | Fri, 11 Dec 2026 | iN THE NEXT CHAPTER |  |
 
@@ -16,4 +15,4 @@ Sooki Lounge is a music venue in Melbourne listed on soundcheck. 3 upcoming gigs
 
 1648 Burwood Hwy, Belgrave, Victoria, Australia 3160, Melbourne
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/sooki-lounge/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/sooki-lounge/)*

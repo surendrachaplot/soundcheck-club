@@ -1,6 +1,6 @@
 # Lisa de Lune
 
-Lisa de Lune is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Distillery, Leipzig on Sat, 19 Dec 2026.
+Lisa de Lune is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Distillery, Leipzig on Sat, 19 Dec 2026.
 
 Lisa de Lune is a techno and tech house artist based in Germany, with 18 gigs on soundcheck across Berlin, Hamburg and Leipzig. Often billed alongside Ben Green, Schense and Taktgeber. Next up: Distillery, Leipzig on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Lisa de Lune is a techno and tech house artist based in Germany, with 18 gigs on
 
 Ben Green, Schense, Taktgeber
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lisadelune/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lisadelune/)*

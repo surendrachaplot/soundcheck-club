@@ -1,6 +1,6 @@
 # Melissa Juice
 
-Melissa Juice is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at ASIAT Park, Brussels on Sat, 28 Nov 2026.
+Melissa Juice is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at ASIAT Park, Brussels on Sat, 28 Nov 2026.
 
 Melissa Juice is a house and techno artist based in Belgium, with 64 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Geneva and 1 more. Often billed alongside Fais Le Beau, DC Salas and Spirite. Next up: ASIAT Park, Brussels on Sat 28 Nov.
 
@@ -12,6 +12,7 @@ Melissa Juice is a house and techno artist based in Belgium, with 64 gigs on sou
 
 ## Recently played
 
+- ASIAT Park, Brussels · Sat, 28 Nov 2026
 - Illegaal, Brussels · Sat, 3 Oct 2026
 - Jalousy, Brussels · Sat, 19 Sept 2026
 - The Rooftop Garden at The Standard, Brussels, Brussels · Sat, 11 Jul 2026
@@ -19,10 +20,9 @@ Melissa Juice is a house and techno artist based in Belgium, with 64 gigs on sou
 - TBA - Paradise City Festival, Brussels · Fri, 26 Jun 2026
 - Place du Congrès, Brussels · Sat, 13 Jun 2026
 - TBA, Brussels · Sat, 13 Jun 2026
-- TBA, Brussels · Fri, 1 May 2026
 
 ## Shares bills with
 
 Fais Le Beau, DC Salas, Spirite
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/melissajuice/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/melissajuice/)*

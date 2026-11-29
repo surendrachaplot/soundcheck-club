@@ -1,19 +1,19 @@
 # Sparkling Water Dreams
 
-Sparkling Water Dreams is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Atelier Rooftop, Berlin on Sat, 28 Nov 2026.
+Sparkling Water Dreams is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
 
-Sparkling Water Dreams is a house and techno artist based in Germany, with 55 gigs on soundcheck across Berlin and Manchester. Often billed alongside DJ NORTHERN, Npoint_O and Josh Reid. Next up: Atelier Rooftop, Berlin on Sat 28 Nov.
+Sparkling Water Dreams is a house and techno artist based in Germany, with 55 gigs on soundcheck across Berlin and Manchester. Often billed alongside DJ NORTHERN, Npoint_O and Josh Reid. Next up: Tresor / Globus, Berlin on Mon 28 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Atelier Rooftop | Berlin |
 | Mon, 28 Dec 2026 | Tresor / Globus | Berlin |
 | Sat, 2 Jan 2027 | Tresor / Globus | Berlin |
 
 ## Recently played
 
+- Atelier Rooftop, Berlin · Sat, 28 Nov 2026
 - Tresor / Globus, Berlin · Wed, 11 Nov 2026
 - Bulbul Berlin, Berlin · Sat, 5 Sept 2026
 - Tresor / Globus, Berlin · Wed, 29 Jul 2026
@@ -21,10 +21,9 @@ Sparkling Water Dreams is a house and techno artist based in Germany, with 55 gi
 - Kater, Berlin · Fri, 19 Jun 2026
 - Sonnenraum, Berlin · Thu, 14 May 2026
 - Renate, Berlin · Sat, 21 Mar 2026
-- Tresor / Globus, Berlin · Wed, 4 Mar 2026
 
 ## Shares bills with
 
 DJ NORTHERN, Npoint_O, Josh Reid
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sparklingwaterdreams/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sparklingwaterdreams/)*

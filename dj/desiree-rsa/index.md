@@ -1,6 +1,6 @@
 # DESIREE (RSA)
 
-DESIREE (RSA) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Du Port El Gouna, Egypt on Tue, 29 Dec 2026.
+DESIREE (RSA) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Du Port El Gouna, Egypt on Tue, 29 Dec 2026.
 
 DESIREE (RSA) is a house and techno artist based in South Africa, with 130 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 47 more. Often billed alongside Âme, Sossa and Seth Troxler. Next up: Du Port El Gouna, Egypt on Tue 29 Dec.
 
@@ -26,4 +26,4 @@ DESIREE (RSA) is a house and techno artist based in South Africa, with 130 gigs 
 
 Âme, Sossa, Seth Troxler
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/desiree-rsa/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/desiree-rsa/)*

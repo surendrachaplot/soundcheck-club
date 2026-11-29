@@ -1,14 +1,13 @@
 # Adriana Ruas
 
-Adriana Ruas is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Signal, New York City on Fri, 27 Nov 2026.
+Adriana Ruas is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Ministerium Club, Lisbon on Fri, 11 Dec 2026.
 
-Adriana Ruas is a house and techno artist based in Portugal, with 71 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 7 more. Often billed alongside Alfonsvs, Nuno Carneiro and Jorge Caiado. Next up: Signal, New York City on Fri 27 Nov.
+Adriana Ruas is a house and techno artist based in Portugal, with 71 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 7 more. Often billed alongside Alfonsvs, Nuno Carneiro and Jorge Caiado. Next up: Ministerium Club, Lisbon on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Signal | New York City |
 | Fri, 11 Dec 2026 | Ministerium Club | Lisbon |
 
 ## Recently played
@@ -26,4 +25,4 @@ Adriana Ruas is a house and techno artist based in Portugal, with 71 gigs on sou
 
 Alfonsvs, Nuno Carneiro, Jorge Caiado
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adrianaruas/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adrianaruas/)*

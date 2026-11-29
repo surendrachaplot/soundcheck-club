@@ -1,14 +1,13 @@
 # Zumana Bali
 
-Zumana Bali is a music venue in Bali with 11 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "LUCH" on Sat, 28 Nov 2026.
+Zumana Bali is a music venue in Bali with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Juany Bravo" on Wed, 2 Dec 2026.
 
-Zumana Bali is a music venue in Bali listed on soundcheck. 11 upcoming gigs, with line-ups including Claptone, DJ Tennis, Dubfire and Francis Mercier and 2 more. See dates, start times and who's playing.
+Zumana Bali is a music venue in Bali listed on soundcheck. 10 upcoming gigs, with line-ups including Claptone, DJ Tennis, Dubfire and Francis Mercier and 2 more. See dates, start times and who's playing.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | LUCH | LUCH (MEX) |
 | Wed, 2 Dec 2026 | Juany Bravo | Juany Bravo |
 | Fri, 4 Dec 2026 | Claptone | Claptone |
 | Wed, 9 Dec 2026 | Luuk van Dijk | Luuk van Dijk |
@@ -18,5 +17,6 @@ Zumana Bali is a music venue in Bali listed on soundcheck. 11 upcoming gigs, wit
 | Sat, 19 Dec 2026 | RODRIGUEZ JR | Rodriguez Jr. |
 | Thu, 31 Dec 2026 | NYE - Francis Mercier PRESENTS SOLÈY | Francis Mercier |
 | Wed, 6 Jan 2027 | Jan Blomqvist | Jan Blomqvist |
+| Wed, 13 Jan 2027 | Rossi | Rossi |
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/bali/club/zumana-bali/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/bali/club/zumana-bali/)*

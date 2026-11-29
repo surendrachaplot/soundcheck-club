@@ -1,14 +1,13 @@
 # Solace
 
-Solace is a music venue in Melbourne with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "𝓜𝓸𝓸𝓹𝓲𝓮 𝓫2𝓫 𝓚𝔂𝓾𝓬𝓱𝓪𝓷 𝓐𝓵𝓵 𝓝𝓲𝓰𝓱𝓽 + 𝓒𝓸𝓾𝓻𝓽𝓷𝓮𝔂 𝓑𝓪𝓲𝓵𝓮𝔂" on Sat, 28 Nov 2026.
+Solace is a music venue in Melbourne with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Free. Live. Music // Jazz Upstairs" on Wed, 2 Dec 2026.
 
-Solace is a music venue in Melbourne listed on soundcheck. 9 upcoming gigs, with line-ups including ADMINISTRATOR, Ari (AU), Char(k) and Charms and 2 more. See dates, start times and who's playing. 21-25 Croft Alley, Melbourne, 3000.
+Solace is a music venue in Melbourne listed on soundcheck. 8 upcoming gigs, with line-ups including ADMINISTRATOR, Ari (AU), Char(k) and Charms and 2 more. See dates, start times and who's playing. 21-25 Croft Alley, Melbourne, 3000.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | 𝓜𝓸𝓸𝓹𝓲𝓮 𝓫2𝓫 𝓚𝔂𝓾𝓬𝓱𝓪𝓷 𝓐𝓵𝓵 𝓝𝓲𝓰𝓱𝓽 + 𝓒𝓸𝓾𝓻𝓽𝓷𝓮𝔂 𝓑𝓪𝓲𝓵𝓮𝔂 | Courtney Bailey, Kyuchan, Moopie |
 | Wed, 2 Dec 2026 | Free. Live. Music // Jazz Upstairs |  |
 | Thu, 3 Dec 2026 | Play w milène (De) Ari b2b ADMINISTRATOR and Rosax | ADMINISTRATOR, Ari (AU), Hyperprism, Platform Ronnie, Rosax, milène |
 | Fri, 4 Dec 2026 | Tangle: Guy Contact, Char & Primitive Needs | Char(k), DJ Name, Guy Contact, Mintox, Primitive Needs |
@@ -22,4 +21,4 @@ Solace is a music venue in Melbourne listed on soundcheck. 9 upcoming gigs, with
 
 21-25 Croft Alley, Melbourne, 3000, Melbourne
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/solace/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/solace/)*

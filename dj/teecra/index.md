@@ -1,6 +1,6 @@
 # Teecra
 
-Teecra is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at FOLD, London on Sat, 28 Nov 2026.
+Teecra is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at FOLD, London on Sat, 28 Nov 2026.
 
 Teecra is a techno and house artist based in United Kingdom, with 59 gigs on soundcheck across Berlin, Brussels, Copenhagen and London and 1 more. Often billed alongside Riva, TEDESCO and Jaye Ward. Next up: FOLD, London on Sat 28 Nov.
 
@@ -15,6 +15,7 @@ Teecra is a techno and house artist based in United Kingdom, with 59 gigs on sou
 
 ## Recently played
 
+- FOLD, London · Sat, 28 Nov 2026
 - Vittoria Wharf Studio, London · Sun, 15 Nov 2026
 - radial, London · Fri, 13 Nov 2026
 - radial, London · Sun, 11 Oct 2026
@@ -22,10 +23,9 @@ Teecra is a techno and house artist based in United Kingdom, with 59 gigs on sou
 - Vittoria Wharf Studio, London · Sat, 15 Aug 2026
 - Valley, Berlin · Sat, 4 Jul 2026
 - FOLD, London · Sun, 31 May 2026
-- Electrowerkz, London · Sat, 16 May 2026
 
 ## Shares bills with
 
 Riva, TEDESCO, Jaye Ward
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/teecra/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/teecra/)*

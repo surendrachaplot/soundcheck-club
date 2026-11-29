@@ -1,14 +1,13 @@
 # Talismann
 
-Talismann is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at RADION, Amsterdam on Fri, 27 Nov 2026.
+Talismann is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at CLUB RAUM, Amsterdam on Fri, 1 Jan 2027.
 
-Talismann is a techno and house artist based in Netherlands, with 98 gigs on soundcheck across Amsterdam, Athens, Berlin and Bogotá and 34 more. Often billed alongside stranger (NL), Fafi Abdel Nour and JakoJako. Next up: RADION, Amsterdam on Fri 27 Nov.
+Talismann is a techno and house artist based in Netherlands, with 98 gigs on soundcheck across Amsterdam, Athens, Berlin and Bogotá and 34 more. Often billed alongside stranger (NL), Fafi Abdel Nour and JakoJako. Next up: CLUB RAUM, Amsterdam on Fri 1 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | RADION | Amsterdam |
 | Fri, 1 Jan 2027 | CLUB RAUM | Amsterdam |
 
 ## Recently played
@@ -26,4 +25,4 @@ Talismann is a techno and house artist based in Netherlands, with 98 gigs on sou
 
 stranger (NL), Fafi Abdel Nour, JakoJako
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/talismann/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/talismann/)*

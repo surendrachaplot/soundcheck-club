@@ -1,14 +1,13 @@
 # Halcyon
 
-Halcyon is a music venue in San Francisco/Oakland with 16 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Mandragora" on Sat, 28 Nov 2026.
+Halcyon is a music venue in San Francisco/Oakland with 15 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Solardo" on Fri, 4 Dec 2026.
 
-Halcyon is a music venue in San Francisco/Oakland listed on soundcheck. 16 upcoming gigs, with line-ups including Paolo Ferrara, Cameron Jack, Ciaran McAuley and Dubfire and 2 more. See dates, start times and who's playing. 314 11th St, San Francisco, California, 94103.
+Halcyon is a music venue in San Francisco/Oakland listed on soundcheck. 15 upcoming gigs, with line-ups including Paolo Ferrara, Cameron Jack, Ciaran McAuley and Dubfire and 2 more. See dates, start times and who's playing. 314 11th St, San Francisco, California, 94103.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Mandragora | Mandragora |
 | Fri, 4 Dec 2026 | Solardo | Solardo |
 | Sat, 5 Dec 2026 | Cameron Jack | Cameron Jack |
 | Fri, 11 Dec 2026 | Malone MOREZ | Malone |
@@ -18,9 +17,10 @@ Halcyon is a music venue in San Francisco/Oakland listed on soundcheck. 16 upcom
 | Thu, 31 Dec 2026 | Sarah De Warren NYE |  |
 | Fri, 1 Jan 2027 | Paolo Ferrara NYD | Paolo Ferrara |
 | Sat, 2 Jan 2027 | Oliver Smith | Oliver Smith |
+| Sat, 9 Jan 2027 | Einmusik | Einmusik |
 
 ## Address
 
 314 11th St, San Francisco, California, 94103, San Francisco/Oakland
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/halcyon/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/halcyon/)*

@@ -1,6 +1,6 @@
 # JUAAN
 
-JUAAN is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Mute, Club de Mar, Buenos Aires on Sun, 3 Jan 2027.
+JUAAN is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Mute, Club de Mar, Buenos Aires on Sun, 3 Jan 2027.
 
 JUAAN is a house and electro artist based in Argentina, with 71 gigs on soundcheck across Amsterdam, Barcelona, Brussels and Bucharest and 23 more. Often billed alongside Alex Dima, Alexia Glensy and Dyed Soundorom. Next up: Mute, Club de Mar, Buenos Aires on Sun 3 Jan.
 
@@ -25,4 +25,4 @@ JUAAN is a house and electro artist based in Argentina, with 71 gigs on soundche
 
 Alex Dima, Alexia Glensy, Dyed Soundorom
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/juaan/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/juaan/)*

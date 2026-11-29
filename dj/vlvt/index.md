@@ -1,0 +1,17 @@
+# VLVT
+
+VLVT is a IDM and Psytrance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Sydney on Wed, 30 Dec 2026.
+
+VLVT is an idm and psytrance artist based in Russia, with 1 gig on soundcheck across Sydney. Often billed alongside $CRAIC, Chiaro and DJ GOANNA. Next up: TBA, Sydney on Wed 30 Dec.
+
+## Upcoming shows
+
+| Date | Venue | City |
+| --- | --- | --- |
+| Wed, 30 Dec 2026 | TBA | Sydney |
+
+## Shares bills with
+
+$CRAIC, Chiaro, DJ GOANNA
+
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vlvt/)*

@@ -1,14 +1,13 @@
 # yu-more
 
-yu-more is a Deep House and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Yodo Groove (Yodobashi Ikebukuro), Tokyo on Sun, 29 Nov 2026.
+yu-more is a Deep House and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Noon + Cafe, Osaka on Fri, 4 Dec 2026.
 
-yu-more is a deep house and house artist based in Japan, with 187 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside KONDO Mitsuo, Junki Akutagawa and aqtagawa. Next up: Yodo Groove (Yodobashi Ikebukuro), Tokyo on Sun 29 Nov.
+yu-more is a deep house and house artist based in Japan, with 187 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside KONDO Mitsuo, Junki Akutagawa and aqtagawa. Next up: Noon + Cafe, Osaka on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Yodo Groove (Yodobashi Ikebukuro) | Tokyo |
 | Fri, 4 Dec 2026 | Noon + Cafe | Osaka |
 | Sat, 12 Dec 2026 | Joule | Osaka |
 
@@ -27,4 +26,4 @@ yu-more is a deep house and house artist based in Japan, with 187 gigs on soundc
 
 KONDO Mitsuo, Junki Akutagawa, aqtagawa
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yu-more/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yu-more/)*

@@ -1,6 +1,6 @@
 # SMK (1)
 
-SMK (1) is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at La Cheetah Club, Glasgow on Wed, 30 Dec 2026.
+SMK (1) is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at La Cheetah Club, Glasgow on Wed, 30 Dec 2026.
 
 SMK is a house and deep house artist based in United Kingdom, with 8 gigs on soundcheck across Cologne and Glasgow. Often billed alongside Surplus, Ali Watts and Amizl. Next up: La Cheetah Club, Glasgow on Wed 30 Dec.
 
@@ -24,4 +24,4 @@ SMK is a house and deep house artist based in United Kingdom, with 8 gigs on sou
 
 Surplus, Ali Watts, Amizl
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/smk-1/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/smk-1/)*

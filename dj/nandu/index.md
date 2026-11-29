@@ -1,18 +1,18 @@
 # Nandu
 
-Nandu is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Coco Boule, Berlin on Sat, 28 Nov 2026.
+Nandu is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Do Not Sit On The Furniture, Miami on Thu, 3 Dec 2026.
 
-Nandu is a house and techno artist based in Denmark, with 114 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 39 more. Often billed alongside Ivory, Yet More and Bedouin. Next up: Coco Boule, Berlin on Sat 28 Nov.
+Nandu is a house and techno artist based in Denmark, with 114 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 39 more. Often billed alongside Ivory, Yet More and Bedouin. Next up: Do Not Sit On The Furniture, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Coco Boule | Berlin |
 | Thu, 3 Dec 2026 | Do Not Sit On The Furniture | Miami |
 
 ## Recently played
 
+- Coco Boule, Berlin · Sat, 28 Nov 2026
 - Society, Brussels · Fri, 13 Nov 2026
 - Generator, Amsterdam · Fri, 23 Oct 2026
 - Club Baggerbeest, Amsterdam · Fri, 23 Oct 2026
@@ -20,10 +20,9 @@ Nandu is a house and techno artist based in Denmark, with 114 gigs on soundcheck
 - Hangaren, Copenhagen · Fri, 4 Sept 2026
 - Void Mykonos, Mykonos · Sun, 23 Aug 2026
 - Cova Santa, Ibiza · Fri, 21 Aug 2026
-- Kastel, Istanbul · Sat, 8 Aug 2026
 
 ## Shares bills with
 
 Ivory, Yet More, Bedouin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nandu/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nandu/)*

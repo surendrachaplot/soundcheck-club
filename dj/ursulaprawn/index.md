@@ -1,6 +1,6 @@
 # Ursula Prawn
 
-Ursula Prawn is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Fünk, Mexico City on Sat, 12 Dec 2026.
+Ursula Prawn is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Fünk, Mexico City on Sat, 12 Dec 2026.
 
 Ursula Prawn is a techno and house artist based in Mexico, with 107 gigs on soundcheck across Berlin, Guadalajara, Lisbon and London and 5 more. Often billed alongside Portugal, sadgal and Celice Monnette. Next up: Fünk, Mexico City on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Ursula Prawn is a techno and house artist based in Mexico, with 107 gigs on soun
 
 Portugal, sadgal, Celice Monnette
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ursulaprawn/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ursulaprawn/)*

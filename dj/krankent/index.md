@@ -1,14 +1,13 @@
 # Krankent
 
-Krankent is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Aoyama Hachi, Tokyo on Sun, 29 Nov 2026.
+Krankent is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at BRAND SHIBUYA, Tokyo on Thu, 17 Dec 2026.
 
-Krankent is a techno and house artist based in Japan, with 114 gigs on soundcheck across Okinawa and Tokyo. Often billed alongside KASHIWAGI, SIGNAL (JP) and t.t.. Next up: Aoyama Hachi, Tokyo on Sun 29 Nov.
+Krankent is a techno and house artist based in Japan, with 114 gigs on soundcheck across Okinawa and Tokyo. Often billed alongside KASHIWAGI, SIGNAL (JP) and t.t.. Next up: BRAND SHIBUYA, Tokyo on Thu 17 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Aoyama Hachi | Tokyo |
 | Thu, 17 Dec 2026 | BRAND SHIBUYA | Tokyo |
 | Sat, 26 Dec 2026 | vek Tokyo | Tokyo |
 
@@ -27,4 +26,4 @@ Krankent is a techno and house artist based in Japan, with 114 gigs on soundchec
 
 KASHIWAGI, SIGNAL (JP), t.t.
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/krankent/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/krankent/)*

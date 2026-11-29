@@ -1,14 +1,13 @@
 # export
 
-export is a music venue in Rotterdam with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Export: one year" on Fri, 27 Nov 2026.
+export is a music venue in Rotterdam with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "ARK X Anchor" on Fri, 4 Dec 2026.
 
-export is a music venue in Rotterdam listed on soundcheck. 9 upcoming gigs, with line-ups including Ambu Bambu, Ansjowvis, Da Gremlin and De Sluwe Vos and 2 more. See dates, start times and who's playing. Keilestraat 7E, 3029 BP, Rotterdam.
+export is a music venue in Rotterdam listed on soundcheck. 8 upcoming gigs, with line-ups including Ansjowvis, Da Gremlin, De Sluwe Vos and Gizmo and 2 more. See dates, start times and who's playing. Keilestraat 7E, 3029 BP, Rotterdam.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Export: one year | Ambu Bambu, Dr Banana, Helmond Lang, Identified Patient, Iggy P, Jewel, Kessler, Krismika, LonnyJoco, Ma Sha, Mata Disk, NIKS, Oberman, Pims, Sunnysoposted, Yentl., dirtydms, mad miran, monk.ts, silver pearl |
 | Fri, 4 Dec 2026 | ARK X Anchor | Ansjowvis, Jensen Interceptor, ketia |
 | Sat, 5 Dec 2026 | LEGACY ROTTERDAM | Gizmo, Predator |
 | Fri, 11 Dec 2026 | De Sluwe Vos  | De Sluwe Vos |
@@ -22,4 +21,4 @@ export is a music venue in Rotterdam listed on soundcheck. 9 upcoming gigs, with
 
 Keilestraat 7E, 3029 BP, Rotterdam, Rotterdam
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/rotterdam/club/export/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/rotterdam/club/export/)*

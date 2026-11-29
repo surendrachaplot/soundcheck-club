@@ -1,15 +1,13 @@
 # Tommy Holohan
 
-Tommy Holohan is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at SWG3, Glasgow on Sat, 28 Nov 2026.
+Tommy Holohan is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
 
-Tommy Holohan is a techno and house artist based in Ireland, with 124 gigs on soundcheck across Aberdeen, Amsterdam, Barcelona and Belfast and 44 more. Often billed alongside KETTAMA, Clouds and X CLUB.. Next up: SWG3, Glasgow on Sat 28 Nov.
+Tommy Holohan is a techno and house artist based in Ireland, with 124 gigs on soundcheck across Aberdeen, Amsterdam, Barcelona and Belfast and 44 more. Often billed alongside KETTAMA, Clouds and X CLUB.. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | SWG3 | Glasgow |
-| Sat, 28 Nov 2026 | SWG3 | Glasgow |
 | Mon, 28 Dec 2026 | Glenworth Valley | Sydney |
 | Mon, 28 Dec 2026 | Barunah Plains | Victoria |
 | Mon, 28 Dec 2026 | Langley Park | Perth |
@@ -17,17 +15,17 @@ Tommy Holohan is a techno and house artist based in Ireland, with 124 gigs on so
 
 ## Recently played
 
+- SWG3, Glasgow · Sat, 28 Nov 2026
+- SWG3, Glasgow · Sat, 28 Nov 2026
 - Depot Mayfield, Manchester · Fri, 6 Nov 2026
 - Thuishaven, Amsterdam · Fri, 23 Oct 2026
 - Document, Bristol · Sat, 17 Oct 2026
 - Palmerstown House Estate, Dublin · Sun, 2 Aug 2026
 - Amnesia Ibiza, Ibiza · Mon, 29 Jun 2026
 - 99 Scott Ave, New York City · Sat, 30 May 2026
-- BASIS, Utrecht · Fri, 22 May 2026
-- Rhythm, Toronto · Sat, 16 May 2026
 
 ## Shares bills with
 
 KETTAMA, Clouds, X CLUB.
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tommyholohan/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tommyholohan/)*

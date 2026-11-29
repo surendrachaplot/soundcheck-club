@@ -1,6 +1,6 @@
 # Luigi
 
-Luigi is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Shelter Amsterdam, Amsterdam on Sat, 16 Jan 2027.
+Luigi is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Shelter Amsterdam, Amsterdam on Sat, 16 Jan 2027.
 
 Luigi is a house and deep house artist based in Australia, with 4 gigs on soundcheck across Amsterdam and Melbourne. Often billed alongside Club De Migo, DJ Ransom and Dimensionless Unity. Next up: Shelter Amsterdam, Amsterdam on Sat 16 Jan.
 
@@ -20,4 +20,4 @@ Luigi is a house and deep house artist based in Australia, with 4 gigs on soundc
 
 Club De Migo, DJ Ransom, Dimensionless Unity
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/luigi/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/luigi/)*

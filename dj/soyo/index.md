@@ -1,6 +1,6 @@
 # Soyo
 
-Soyo is a House and Club artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Nyapi, Seoul on Fri, 4 Dec 2026.
+Soyo is a House and Club artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Nyapi, Seoul on Fri, 4 Dec 2026.
 
 Soyo is a house and club artist based in South Korea, with 136 gigs on soundcheck across Bangkok, Beijing, Chengdu and Hanoi and 5 more. Often billed alongside Jucid, Jesse You and Jimin. Next up: Nyapi, Seoul on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Soyo is a house and club artist based in South Korea, with 136 gigs on soundchec
 
 Jucid, Jesse You, Jimin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/soyo/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/soyo/)*

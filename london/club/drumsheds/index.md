@@ -1,16 +1,13 @@
 # DRUMSHEDS
 
-DRUMSHEDS is a music venue in London with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "FUSE 18th Birthday w/ Enzo Siragusa b2b Rossi., Luciano, Marsolo, Reeshy" on Sat, 28 Nov 2026.
+DRUMSHEDS is a music venue in London with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "SOLD OUT Piano People w/ South Gidi, DJ LAG b2b General C'Mamane" on Sun, 29 Nov 2026.
 
-DRUMSHEDS is a music venue in London listed on soundcheck. 10 upcoming gigs, with line-ups including Kepler, ADMNTi, Adrian Mills and Alex Farell and 2 more. See dates, start times and who's playing. 6 Glover Drive, Edmonton, London, N18 3HF.
+DRUMSHEDS is a music venue in London listed on soundcheck. 7 upcoming gigs, with line-ups including Adrian Mills, Alex Farell, Anetha and Anz and 2 more. See dates, start times and who's playing. 6 Glover Drive, Edmonton, London, N18 3HF.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | FUSE 18th Birthday w/ Enzo Siragusa b2b Rossi., Luciano, Marsolo, Reeshy | ADMNTi, Apollonia, Boss Priester, Brawther, Dan Ghenacia, Dungeon Meat, Dyed Soundorom, E.LINA, Enzo Siragusa, Jhobei, Julian Anthony, Kepler, L.P. Rhythm, Laidlaw, Luciano, Marlie, Marsolo, Natalia Roth, PACH, Reeshy, Rossi, Samuel Deep, Shonky, Sweely, Traumer, Tristan da Cunha, Voigtmann |
-| Sat, 28 Nov 2026 | FUSE London |  |
-| Sat, 28 Nov 2026 | FUSE 18th Birthday at Drumshed |  |
 | Sun, 29 Nov 2026 | SOLD OUT Piano People w/ South Gidi, DJ LAG b2b General C'Mamane | DJ LAG, Dj Maphorisa, Nésa Thea, cruz ctrl |
 | Sat, 5 Dec 2026 | Resistance London with Paul Kalkbrenner, Miss Monique, Kölsch, Sven Väth and many more | ANNA, Dana Ruh, Deer Jade, FAE (3), Gerd Janson, Miss Monique, Paul Kalkbrenner, Qrion, Roman Flügel, Sven Vath |
 | Sat, 5 Dec 2026 | RESISTANCE with Paul Kalkbrenner, Miss Monique, Kölsch and many more  | ANNA, Dana Ruh, Deer Jade, Gerd Janson, Miss Monique, Paul Kalkbrenner, Qrion, Roman Flügel |
@@ -23,4 +20,4 @@ DRUMSHEDS is a music venue in London listed on soundcheck. 10 upcoming gigs, wit
 
 6 Glover Drive, Edmonton, London, N18 3HF, London
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/drumsheds/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/drumsheds/)*

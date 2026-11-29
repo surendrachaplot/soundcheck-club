@@ -1,6 +1,6 @@
 # carin kelly
 
-carin kelly is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at La Station - Gare des Mines, Paris on Fri, 11 Dec 2026.
+carin kelly is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at La Station - Gare des Mines, Paris on Fri, 11 Dec 2026.
 
 carin kelly is a bass and techno artist based in France, with 37 gigs on soundcheck across Berlin, Brussels, London and Lyon and 3 more. Often billed alongside Pura Pura, Amy Kisnorbo and Cezaire. Next up: La Station - Gare des Mines, Paris on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ carin kelly is a bass and techno artist based in France, with 37 gigs on soundch
 
 Pura Pura, Amy Kisnorbo, Cezaire
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carinkelly/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carinkelly/)*

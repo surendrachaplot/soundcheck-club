@@ -1,6 +1,6 @@
 # Jess Mawi
 
-Jess Mawi is a electronic artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Kopfklang Club, Switzerland on Sat, 12 Dec 2026.
+Jess Mawi is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Kopfklang Club, Switzerland on Sat, 12 Dec 2026.
 
 Jess Mawi is an electronic artist based in Switzerland, with 4 gigs on soundcheck across Switzerland and Zurich. Often billed alongside Dekerim, BRAINDAAMAGE and Charlie Sparks. Next up: Kopfklang Club, Switzerland on Sat 12 Dec.
 
@@ -20,4 +20,4 @@ Jess Mawi is an electronic artist based in Switzerland, with 4 gigs on soundchec
 
 Dekerim, BRAINDAAMAGE, Charlie Sparks
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jessmawi/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jessmawi/)*

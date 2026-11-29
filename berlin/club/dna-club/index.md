@@ -1,6 +1,6 @@
 # DNA. CLUB
 
-DNA. CLUB is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "kta.mke - Prog House - Anne Sophie Selig - kaiko - Scott Johnson - Tallah" on Fri, 4 Dec 2026.
+DNA. CLUB is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "kta.mke - Prog House - Anne Sophie Selig - kaiko - Scott Johnson - Tallah" on Fri, 4 Dec 2026.
 
 DNA. CLUB is a music venue in Berlin listed on soundcheck. 2 upcoming gigs, with line-ups including Anne-Sophie Selig, kaiko and Tallah. See dates, start times and who's playing. Adalbertstraße 98, 10999 Berlin.
 
@@ -15,4 +15,4 @@ DNA. CLUB is a music venue in Berlin listed on soundcheck. 2 upcoming gigs, with
 
 Adalbertstraße 98, 10999 Berlin, Berlin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/dna-club/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/dna-club/)*

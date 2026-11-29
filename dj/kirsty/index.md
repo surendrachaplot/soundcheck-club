@@ -1,14 +1,13 @@
 # KIRSTY
 
-KIRSTY is a Techno and Hardcore artist with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Depot Mayfield, Manchester on Sat, 28 Nov 2026.
+KIRSTY is a Techno and Hardcore artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at block., Dublin on Fri, 4 Dec 2026.
 
-KIRSTY is a techno and hardcore artist based in Ireland, with 81 gigs on soundcheck across Amsterdam, Auckland, Belfast and Belgrade and 25 more. Often billed alongside Lolalita, KimberlaID and Mad Dog. Next up: Depot Mayfield, Manchester on Sat 28 Nov.
+KIRSTY is a techno and hardcore artist based in Ireland, with 81 gigs on soundcheck across Amsterdam, Auckland, Belfast and Belgrade and 25 more. Often billed alongside Lolalita, KimberlaID and Mad Dog. Next up: block., Dublin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Depot Mayfield | Manchester |
 | Fri, 4 Dec 2026 | block. | Dublin |
 | Fri, 18 Dec 2026 | Poolen | Copenhagen |
 | Sat, 19 Dec 2026 | DRUMSHEDS | London |
@@ -21,6 +20,7 @@ KIRSTY is a techno and hardcore artist based in Ireland, with 81 gigs on soundch
 
 ## Recently played
 
+- Depot Mayfield, Manchester · Sat, 28 Nov 2026
 - Gotec, Karlsruhe · Fri, 27 Nov 2026
 - World Headquarters, Newcastle · Sat, 14 Nov 2026
 - Edinburgh Corn Exchange, Edinburgh · Fri, 30 Oct 2026
@@ -28,10 +28,9 @@ KIRSTY is a techno and hardcore artist based in Ireland, with 81 gigs on soundch
 - Room 2 Glasgow, Glasgow · Sat, 24 Oct 2026
 - Mediahaven - Minervahaven, Amsterdam · Wed, 21 Oct 2026
 - Airport Würzburg, Nürnberg · Fri, 16 Oct 2026
-- Airport Würzburg, Nürnberg · Fri, 16 Oct 2026
 
 ## Shares bills with
 
 Lolalita, KimberlaID, Mad Dog
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kirsty/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kirsty/)*

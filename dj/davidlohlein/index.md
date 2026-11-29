@@ -1,15 +1,13 @@
 # David Löhlein
 
-David Löhlein is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at MUENZE, Berlin on Sat, 28 Nov 2026.
+David Löhlein is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Westhafen, Leipzig on Sat, 5 Dec 2026.
 
-David Löhlein is a techno and trance artist based in Germany, with 186 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Barcelona and 60 more. Often billed alongside Raphael Dincsoy, Rove Ranger and Clara Cuvé. Next up: MUENZE, Berlin on Sat 28 Nov.
+David Löhlein is a techno and trance artist based in Germany, with 186 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Barcelona and 60 more. Often billed alongside Raphael Dincsoy, Rove Ranger and Clara Cuvé. Next up: Westhafen, Leipzig on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | MUENZE | Berlin |
-| Sat, 28 Nov 2026 | Uebel & Gefährlich | Hamburg |
 | Sat, 5 Dec 2026 | Westhafen | Leipzig |
 | Sat, 19 Dec 2026 | KALT | Strasbourg |
 | Sat, 26 Dec 2026 | Das Zimmer | Mannheim |
@@ -17,17 +15,17 @@ David Löhlein is a techno and trance artist based in Germany, with 186 gigs on 
 
 ## Recently played
 
+- MUENZE, Berlin · Sat, 28 Nov 2026
+- Uebel & Gefährlich, Hamburg · Sat, 28 Nov 2026
 - Expo Santa Fe, Mexico City · Fri, 20 Nov 2026
 - TBA - Parking Garage Kresna Uprising, Skopje · Sat, 14 Nov 2026
 - Drugstore Beograd, Belgrade · Fri, 13 Nov 2026
 - T7 Paris, Paris · Sat, 7 Nov 2026
 - Smolna, Warsaw · Sat, 31 Oct 2026
 - TBA - EX CLASIFICADORA CORREOS DE CHILE, Santiago · Sat, 17 Oct 2026
-- La Nube, Buenos Aires · Fri, 16 Oct 2026
-- Hafen 49, Mannheim · Sat, 3 Oct 2026
 
 ## Shares bills with
 
 Raphael Dincsoy, Rove Ranger, Clara Cuvé
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davidlohlein/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davidlohlein/)*

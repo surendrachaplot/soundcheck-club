@@ -1,6 +1,6 @@
 # DOWNSTAIRS DISCO at Wax Music Lounge
 
-DOWNSTAIRS DISCO at Wax Music Lounge on Fri 11 Dec, Melbourne. 1 artist: Steely Ann. House and Disco. See the line-up on soundcheck.
+DOWNSTAIRS DISCO at Wax Music Lounge on Fri 11 Dec, Melbourne. 2 artists: Steely Ann and Tanzer. House and Disco. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,5 +11,6 @@ DOWNSTAIRS DISCO at Wax Music Lounge on Fri 11 Dec, Melbourne. 1 artist: Steely 
 ## Line-up
 
 - Steely Ann
+- Tanzer
 
 *Source: [soundcheck](https://soundcheck.club/e/2530224-downstairs-disco-at-wax-music-lounge/)*

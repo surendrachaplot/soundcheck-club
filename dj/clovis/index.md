@@ -1,20 +1,20 @@
 # Clovis
 
-Clovis is a House and Minimal artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Flash, Washington DC on Sat, 28 Nov 2026.
+Clovis is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Signal, New York City on Sat, 5 Dec 2026.
 
-Clovis is a house and minimal artist based in Germany, with 103 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Boston and 18 more. Often billed alongside Topper, Cesar Merveille and Inner. Next up: Flash, Washington DC on Sat 28 Nov.
+Clovis is a house and minimal artist based in Germany, with 103 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Boston and 18 more. Often billed alongside Topper, Cesar Merveille and Inner. Next up: Signal, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Flash | Washington DC |
 | Sat, 5 Dec 2026 | Signal | New York City |
 | Sat, 12 Dec 2026 | Arcana | San Francisco/Oakland |
 | Sat, 19 Dec 2026 | TBA | Los Angeles |
 
 ## Recently played
 
+- Flash, Washington DC · Sat, 28 Nov 2026
 - Green Room NYC, New York City · Fri, 27 Nov 2026
 - Oven Club, Valencia · Sat, 14 Nov 2026
 - Golden Gate, Berlin · Fri, 16 Oct 2026
@@ -22,10 +22,9 @@ Clovis is a house and minimal artist based in Germany, with 103 gigs on soundche
 - Chalkidiki, Kalamitsi, Thalatta Camp, Greece · Wed, 30 Sept 2026
 - Club der Visionaere, Berlin · Fri, 11 Sept 2026
 - Renate, Berlin · Sat, 1 Aug 2026
-- Club der Visionaere, Berlin · Sun, 26 Jul 2026
 
 ## Shares bills with
 
 Topper, Cesar Merveille, Inner
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/clovis/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/clovis/)*

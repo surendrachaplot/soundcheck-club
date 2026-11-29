@@ -1,6 +1,6 @@
 # PLO Man
 
-PLO Man is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at FOLD, London on Fri, 4 Dec 2026.
+PLO Man is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at FOLD, London on Fri, 4 Dec 2026.
 
 PLO Man is a techno and house artist based in Germany, with 181 gigs on soundcheck across Amsterdam, Athens, Austin and Baltimore and 49 more. Often billed alongside DJ Spence, Hashman Deejay and Vlada. Next up: FOLD, London on Fri 4 Dec.
 
@@ -32,4 +32,4 @@ PLO Man is a techno and house artist based in Germany, with 181 gigs on soundche
 
 DJ Spence, Hashman Deejay, Vlada
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ploman/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ploman/)*

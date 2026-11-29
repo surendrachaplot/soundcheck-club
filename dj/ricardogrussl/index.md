@@ -1,6 +1,6 @@
 # Ricardo Grüssl
 
-Ricardo Grüssl is a New Wave and Electronica artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Desterro, Lisbon on Mon, 30 Nov 2026.
+Ricardo Grüssl is a New Wave and Electronica artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Desterro, Lisbon on Mon, 30 Nov 2026.
 
 Ricardo Grüssl is a new wave and electronica artist based in Portugal, with 12 gigs on soundcheck across Lisbon. Often billed alongside Sibson, Van Der (PT) and ALISHIA PEAS. Next up: Desterro, Lisbon on Mon 30 Nov.
 
@@ -25,4 +25,4 @@ Ricardo Grüssl is a new wave and electronica artist based in Portugal, with 12 
 
 Sibson, Van Der (PT), ALISHIA PEAS
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ricardogrussl/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ricardogrussl/)*

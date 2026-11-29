@@ -1,8 +1,8 @@
 # Ed Shepherd
 
-Ed Shepherd is a Drum & Bass and Techno artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Void Club, Berlin on Fri, 11 Dec 2026.
+Ed Shepherd is a Drum & Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Void Club, Berlin on Fri, 11 Dec 2026.
 
-Ed Shepherd is a drum & bass and techno artist based in Germany, with 35 gigs on soundcheck across Berlin. Often billed alongside Upzet, Anton Quasi and Flow TNTS. Next up: Void Club, Berlin on Fri 11 Dec.
+Ed Shepherd is a drum & bass and techno artist based in Germany, with 34 gigs on soundcheck across Berlin. Often billed alongside Upzet, Anton Quasi and Flow TNTS. Next up: Void Club, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -10,7 +10,6 @@ Ed Shepherd is a drum & bass and techno artist based in Germany, with 35 gigs on
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Void Club | Berlin |
 | Thu, 31 Dec 2026 | Void Club | Berlin |
-| Sat, 16 Jan 2027 | Void Hall | Berlin |
 
 ## Recently played
 
@@ -27,4 +26,4 @@ Ed Shepherd is a drum & bass and techno artist based in Germany, with 35 gigs on
 
 Upzet, Anton Quasi, Flow TNTS
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/edshepherd/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/edshepherd/)*

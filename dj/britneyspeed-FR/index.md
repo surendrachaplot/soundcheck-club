@@ -1,6 +1,6 @@
 # Britney Speed (FR)
 
-Britney Speed (FR) is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Cabaret  Aléatoire, Marseille on Fri, 11 Dec 2026.
+Britney Speed (FR) is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Cabaret  Aléatoire, Marseille on Fri, 11 Dec 2026.
 
 Britney Speed (FR) is a techno and trance artist, with 29 gigs on soundcheck across Copenhagen, Lille, London and Marseille and 4 more. Often billed alongside BETÏSES, Etienne Nogues and DJ GUESTLIST. Next up: Cabaret  Aléatoire, Marseille on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Britney Speed (FR) is a techno and trance artist, with 29 gigs on soundcheck acr
 
 BETÏSES, Etienne Nogues, DJ GUESTLIST
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/britneyspeed-FR/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/britneyspeed-FR/)*

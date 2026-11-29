@@ -1,6 +1,6 @@
 # ATTA
 
-ATTA is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Golden Gate, Berlin on Fri, 18 Dec 2026.
+ATTA is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Golden Gate, Berlin on Fri, 18 Dec 2026.
 
 ATTA is a house and techno artist based in Japan, with 13 gigs on soundcheck across Berlin, Hamburg, Leeds and Milan and 1 more. Often billed alongside Jeremy Reinhard, Jokka and Leon Licht. Next up: Golden Gate, Berlin on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ ATTA is a house and techno artist based in Japan, with 13 gigs on soundcheck acr
 
 Jeremy Reinhard, Jokka, Leon Licht
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/atta/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/atta/)*

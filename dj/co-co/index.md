@@ -1,6 +1,6 @@
 # co:co
 
-co:co is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at glimmer, Hamburg on Fri, 1 Jan 2027.
+co:co is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at glimmer, Hamburg on Fri, 1 Jan 2027.
 
 co:co is a techno and trance artist based in Germany, with 76 gigs on soundcheck across Berlin, Cologne, Frankfurt and Hamburg and 4 more. Often billed alongside AKIIM, SPORTMANN and BNZN. Next up: glimmer, Hamburg on Fri 1 Jan.
 
@@ -26,4 +26,4 @@ co:co is a techno and trance artist based in Germany, with 76 gigs on soundcheck
 
 AKIIM, SPORTMANN, BNZN
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/co-co/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/co-co/)*

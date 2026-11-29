@@ -1,6 +1,6 @@
 # Bruno Schmidt
 
-Bruno Schmidt is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Starlane Pizza Bar, London on Sat, 19 Dec 2026.
+Bruno Schmidt is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Starlane Pizza Bar, London on Sat, 19 Dec 2026.
 
 Bruno Schmidt is a house and techno artist based in United Kingdom, with 161 gigs on soundcheck across Adelaide, Amsterdam, Austin and Bali and 45 more. Often billed alongside Andrew James Gustav, Morgan and Emsho. Next up: Starlane Pizza Bar, London on Sat 19 Dec.
 
@@ -9,7 +9,7 @@ Bruno Schmidt is a house and techno artist based in United Kingdom, with 161 gig
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Starlane Pizza Bar | London |
-| Sat, 26 Dec 2026 | TBA - | Philadelphia |
+| Sat, 26 Dec 2026 | TBA | Philadelphia |
 
 ## Recently played
 
@@ -26,4 +26,4 @@ Bruno Schmidt is a house and techno artist based in United Kingdom, with 161 gig
 
 Andrew James Gustav, Morgan, Emsho
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/brunoschmidt/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/brunoschmidt/)*

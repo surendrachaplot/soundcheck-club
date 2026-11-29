@@ -1,6 +1,6 @@
 # Charles Green
 
-Charles Green is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at FOLD, London on Sat, 28 Nov 2026.
+Charles Green is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at FOLD, London on Sat, 28 Nov 2026.
 
 Charles Green is a techno and house artist based in United Kingdom, with 44 gigs on soundcheck across Amsterdam, Basel, Berlin and Brighton and 8 more. Often billed alongside NIKS, Billy Nasty and DJ MELL G. Next up: FOLD, London on Sat 28 Nov.
 
@@ -12,6 +12,7 @@ Charles Green is a techno and house artist based in United Kingdom, with 44 gigs
 
 ## Recently played
 
+- FOLD, London · Sat, 28 Nov 2026
 - Het Rijk van de Keizer, Amsterdam · Fri, 23 Oct 2026
 - The White Hotel, Manchester · Sat, 13 Jun 2026
 - The Lion and Lamb, London · Fri, 29 May 2026
@@ -19,10 +20,9 @@ Charles Green is a techno and house artist based in United Kingdom, with 44 gigs
 - Quarters, Brighton · Sat, 28 Mar 2026
 - All My Friends, London · Thu, 5 Mar 2026
 - Patterns, Brighton · Wed, 31 Dec 2025
-- Het Rijk van de Keizer, Amsterdam · Sat, 25 Oct 2025
 
 ## Shares bills with
 
 NIKS, Billy Nasty, DJ MELL G
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/charlesgreen/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/charlesgreen/)*

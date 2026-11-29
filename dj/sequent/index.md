@@ -1,6 +1,6 @@
 # Sequent
 
-Sequent is a Drum & Bass and Dubstep artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at FLUCC, Vienna on Fri, 4 Dec 2026.
+Sequent is a Drum & Bass and Dubstep artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at FLUCC, Vienna on Fri, 4 Dec 2026.
 
 Sequent is a drum & bass and dubstep artist based in Austria, with 26 gigs on soundcheck across London, Prague and Vienna. Often billed alongside Kasra, EN:VY and Nadin. Next up: FLUCC, Vienna on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Sequent is a drum & bass and dubstep artist based in Austria, with 26 gigs on so
 
 Kasra, EN:VY, Nadin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sequent/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sequent/)*

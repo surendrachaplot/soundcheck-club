@@ -1,6 +1,6 @@
 # Alex Wann
 
-Alex Wann is a Afro House and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Waagnatie Expo & Events, Antwerp on Sat, 28 Nov 2026.
+Alex Wann is a Afro House and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Waagnatie Expo & Events, Antwerp on Sat, 28 Nov 2026.
 
 Alex Wann is an afro house and house artist based in France, with 160 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 48 more. Often billed alongside Notre Dame, Andrea Oliva and Shimza. Next up: Waagnatie Expo & Events, Antwerp on Sat 28 Nov.
 
@@ -14,6 +14,7 @@ Alex Wann is an afro house and house artist based in France, with 160 gigs on so
 
 ## Recently played
 
+- Waagnatie Expo & Events, Antwerp · Sat, 28 Nov 2026
 - KOKO, London · Fri, 27 Nov 2026
 - Volt Club Milano, Milan · Sat, 21 Nov 2026
 - T7 Paris, Paris · Fri, 20 Nov 2026
@@ -21,10 +22,9 @@ Alex Wann is an afro house and house artist based in France, with 160 gigs on so
 - Bohemia Beach Club, Dubai · Sat, 14 Nov 2026
 - Vera Cocina & بار, Washington DC · Sat, 7 Nov 2026
 - Future Nightlife, Toronto · Fri, 6 Nov 2026
-- NDSM Scheepsbouwloods, Amsterdam · Sat, 24 Oct 2026
 
 ## Shares bills with
 
 Notre Dame, Andrea Oliva, Shimza
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alexwann/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alexwann/)*

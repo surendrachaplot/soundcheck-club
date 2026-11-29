@@ -1,14 +1,13 @@
 # Cadavra
 
-Cadavra is a music venue in Madrid with 25 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "CRIMINAL CRISIS with Mor Elian" on Sat, 28 Nov 2026.
+Cadavra is a music venue in Madrid with 24 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Answer Code Request (live) at ANFANG" on Thu, 3 Dec 2026.
 
-Cadavra is a music venue in Madrid listed on soundcheck. 25 upcoming gigs, with line-ups including Andrea Zarco, Andrew James Gustav, Angela Grief and Answer Code Request and 2 more. See dates, start times and who's playing. C. del Caballero de Gracia, 10, Centro, 28013 Madrid, Spain.
+Cadavra is a music venue in Madrid listed on soundcheck. 24 upcoming gigs, with line-ups including Andrea Zarco, Andrew James Gustav, Angela Grief and Answer Code Request and 2 more. See dates, start times and who's playing. C. del Caballero de Gracia, 10, Centro, 28013 Madrid, Spain.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | CRIMINAL CRISIS with Mor Elian | BOTHER, Mor Elian, Valle, frankydrama |
 | Thu, 3 Dec 2026 | Answer Code Request (live) at ANFANG | Answer Code Request |
 | Fri, 4 Dec 2026 | BOOTH: OPEN DECKS | Joseph Platz, MENTA, REGI D |
 | Sat, 5 Dec 2026 | CDVR with Huerta | Huerta, Luska |
@@ -18,9 +17,10 @@ Cadavra is a music venue in Madrid listed on soundcheck. 25 upcoming gigs, with 
 | Thu, 17 Dec 2026 | DJ Stingray 313 at ANFANG | DJ Stingray 313 |
 | Fri, 18 Dec 2026 | bloom with Bambi | Bambi (FR), Blue Terrain, Daldomi, Gala (ES), zizi k |
 | Sat, 19 Dec 2026 | M40 RECORDS with Stefano Andriezzi & Victor Reyes | Pillen, Stefano Andriezzi, Victor Reyes |
+| Fri, 25 Dec 2026 | BOOTH: OPEN DECKS | Andrea Zarco, EKEL, Rony Finkel |
 
 ## Address
 
 C. del Caballero de Gracia, 10, Centro, 28013 Madrid, Spain, Madrid
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/cadavra/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/cadavra/)*

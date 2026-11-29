@@ -1,6 +1,6 @@
 # OHM
 
-OHM is a music venue in Berlin with 13 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "TETAS LOCAS" on Sun, 29 Nov 2026.
+OHM is a music venue in Berlin with 13 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "TETAS LOCAS" on Sun, 29 Nov 2026.
 
 OHM is a music venue in Berlin listed on soundcheck. 13 upcoming gigs, with line-ups including Alex Tomb, Andrew James Gustav, Anja Schneider and Ayū and 2 more. See dates, start times and who's playing. Köpenicker Str. 70, 10179 Berlin, Germany.
 
@@ -23,4 +23,4 @@ OHM is a music venue in Berlin listed on soundcheck. 13 upcoming gigs, with line
 
 Köpenicker Str. 70, 10179 Berlin, Germany, Berlin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/ohm/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/ohm/)*

@@ -1,6 +1,6 @@
 # Andrés Sancho
 
-Andrés Sancho is a Electronica and Electro artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Doggy Klœb, Malaga on Sat, 26 Dec 2026.
+Andrés Sancho is a Electronica and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Doggy Klœb, Malaga on Sat, 26 Dec 2026.
 
 Andrés Sancho is an electronica and electro artist based in Spain, with 22 gigs on soundcheck across Barcelona and Malaga. Often billed alongside Unreal Vibes, Jorgge Decar and rubbio. Next up: Doggy Klœb, Malaga on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Andrés Sancho is an electronica and electro artist based in Spain, with 22 gigs
 
 Unreal Vibes, Jorgge Decar, rubbio
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/andressancho/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/andressancho/)*

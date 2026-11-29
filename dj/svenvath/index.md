@@ -1,14 +1,13 @@
 # Sven Vath
 
-Sven Vath is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Ampere, Antwerp on Sat, 28 Nov 2026.
+Sven Vath is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Document, Bristol on Fri, 4 Dec 2026.
 
-Sven Vath is a techno and house artist based in Germany, with 258 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 65 more. Often billed alongside Maurizio Schmitz, Richie Hawtin and Nina Kraviz. Next up: Ampere, Antwerp on Sat 28 Nov.
+Sven Vath is a techno and house artist based in Germany, with 258 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 65 more. Often billed alongside Maurizio Schmitz, Richie Hawtin and Nina Kraviz. Next up: Document, Bristol on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Ampere | Antwerp |
 | Fri, 4 Dec 2026 | Document | Bristol |
 | Sat, 5 Dec 2026 | DRUMSHEDS | London |
 | Fri, 11 Dec 2026 | Pacha | Munich |
@@ -18,6 +17,7 @@ Sven Vath is a techno and house artist based in Germany, with 258 gigs on soundc
 
 ## Recently played
 
+- Ampere, Antwerp · Sat, 28 Nov 2026
 - Expo Santa Fe, Mexico City · Fri, 20 Nov 2026
 - Duggal Greenhouse, New York City · Fri, 20 Nov 2026
 - TBA, Buenos Aires · Fri, 20 Nov 2026
@@ -25,10 +25,9 @@ Sven Vath is a techno and house artist based in Germany, with 258 gigs on soundc
 - GASHOUDER, Amsterdam · Tue, 17 Nov 2026
 - TBA - Parque de la Ciudad, CABA, Buenos Aires · Sat, 14 Nov 2026
 - Deseo BS AS, Buenos Aires · Fri, 13 Nov 2026
-- D! Club, Lausanne · Fri, 6 Nov 2026
 
 ## Shares bills with
 
 Maurizio Schmitz, Richie Hawtin, Nina Kraviz
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/svenvath/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/svenvath/)*

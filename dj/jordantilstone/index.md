@@ -1,18 +1,18 @@
 # Jordan Tilstone
 
-Jordan Tilstone is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Old Christ Church, Liverpool on Sat, 28 Nov 2026.
+Jordan Tilstone is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Charlies Loft, Glasgow on Sun, 27 Dec 2026.
 
-Jordan Tilstone is a trance and techno artist based in United Kingdom, with 8 gigs on soundcheck across Belfast, Birmingham, Glasgow and Leeds and 3 more. Often billed alongside Amber Broos, Arielle and Armin van Buuren. Next up: Old Christ Church, Liverpool on Sat 28 Nov.
+Jordan Tilstone is a trance and techno artist based in United Kingdom, with 8 gigs on soundcheck across Belfast, Birmingham, Glasgow and Leeds and 3 more. Often billed alongside Amber Broos, Arielle and Armin van Buuren. Next up: Charlies Loft, Glasgow on Sun 27 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Old Christ Church | Liverpool |
 | Sun, 27 Dec 2026 | Charlies Loft | Glasgow |
 
 ## Recently played
 
+- Old Christ Church, Liverpool · Sat, 28 Nov 2026
 - DRUMSHEDS, London · Sat, 14 Nov 2026
 - The Temple, Belfast · Sat, 19 Sept 2026
 - Bee Noir, Manchester · Sat, 25 Jul 2026
@@ -24,4 +24,4 @@ Jordan Tilstone is a trance and techno artist based in United Kingdom, with 8 gi
 
 Amber Broos, Arielle, Armin van Buuren
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jordantilstone/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jordantilstone/)*

@@ -1,6 +1,6 @@
 # Manfredas
 
-Manfredas is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Eastway Baths, London on Sun, 13 Dec 2026.
+Manfredas is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Eastway Baths, London on Sun, 13 Dec 2026.
 
 Manfredas is a techno and house artist based in Lithuania, with 138 gigs on soundcheck across Amsterdam, Bali, Barcelona and Belgrade and 39 more. Often billed alongside Ivan Smagghe, Dresden and Aiste Regina. Next up: Eastway Baths, London on Sun 13 Dec.
 
@@ -33,4 +33,4 @@ Manfredas is a techno and house artist based in Lithuania, with 138 gigs on soun
 
 Ivan Smagghe, Dresden, Aiste Regina
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/manfredas/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/manfredas/)*

@@ -1,6 +1,6 @@
 # Toni Pfad
 
-Toni Pfad is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Jalousy, Brussels on Sat, 5 Dec 2026.
+Toni Pfad is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Jalousy, Brussels on Sat, 5 Dec 2026.
 
 Toni Pfad is a house and techno artist, with 31 gigs on soundcheck across Berlin, Brussels, Dresden and Hamburg and 1 more. Often billed alongside Crille & Tamalt, Hannie Phi and Heimlich Maneuver. Next up: Jalousy, Brussels on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Toni Pfad is a house and techno artist, with 31 gigs on soundcheck across Berlin
 
 Crille & Tamalt, Hannie Phi, Heimlich Maneuver
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tonipfad/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tonipfad/)*

@@ -1,6 +1,6 @@
 # Davy Wreck
 
-Davy Wreck is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at The Woodshop, New York City on Thu, 10 Dec 2026.
+Davy Wreck is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Woodshop, New York City on Thu, 10 Dec 2026.
 
 Davy Wreck is a techno and house artist based in United States of America, with 9 gigs on soundcheck across Miami, New York City and Pittsburgh. Often billed alongside Rechulski, Ron Mist and Badger (UK). Next up: The Woodshop, New York City on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Davy Wreck is a techno and house artist based in United States of America, with 
 
 Rechulski, Ron Mist, Badger (UK)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davywreck-us/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davywreck-us/)*

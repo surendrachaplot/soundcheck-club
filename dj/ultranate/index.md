@@ -1,6 +1,6 @@
 # Ultra Naté
 
-Ultra Naté is a House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TRANSMISSION DC, Washington DC on Sat, 19 Dec 2026.
+Ultra Naté is a House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TRANSMISSION DC, Washington DC on Sat, 19 Dec 2026.
 
 Ultra Naté is a house and afro house artist based in United States of America, with 57 gigs on soundcheck across Amsterdam, Baltimore, Barcelona and Berlin and 15 more. Often billed alongside DJ Spen, The Elders and DJ Minx. Next up: TRANSMISSION DC, Washington DC on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Ultra Naté is a house and afro house artist based in United States of America, 
 
 DJ Spen, The Elders, DJ Minx
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ultranate/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ultranate/)*

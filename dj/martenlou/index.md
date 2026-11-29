@@ -1,6 +1,6 @@
 # Marten Lou
 
-Marten Lou is a Afro House and House artist with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Waagnatie Expo & Events, Antwerp on Sat, 28 Nov 2026.
+Marten Lou is a Afro House and House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Waagnatie Expo & Events, Antwerp on Sat, 28 Nov 2026.
 
 Marten Lou is an afro house and house artist based in Germany, with 117 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 41 more. Often billed alongside ARODES, Miss Monique and Andrea Oliva. Next up: Waagnatie Expo & Events, Antwerp on Sat 28 Nov.
 
@@ -17,6 +17,7 @@ Marten Lou is an afro house and house artist based in Germany, with 117 gigs on 
 
 ## Recently played
 
+- Waagnatie Expo & Events, Antwerp · Sat, 28 Nov 2026
 - fi, Cologne · Fri, 27 Nov 2026
 - Volt Club Milano, Milan · Fri, 20 Nov 2026
 - Moon Warsaw, Warsaw · Sat, 14 Nov 2026
@@ -24,10 +25,9 @@ Marten Lou is an afro house and house artist based in Germany, with 117 gigs on 
 - Palais Brongniart, Paris · Sat, 31 Oct 2026
 - KOKO, London · Fri, 30 Oct 2026
 - Gessnerallee, Zurich · Sat, 10 Oct 2026
-- Pacha Ibiza, Ibiza · Mon, 28 Sept 2026
 
 ## Shares bills with
 
 ARODES, Miss Monique, Andrea Oliva
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/martenlou/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/martenlou/)*

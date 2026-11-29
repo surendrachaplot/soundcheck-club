@@ -1,14 +1,13 @@
 # smartbar
 
-smartbar is a music venue in Chicago with 15 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Mushroom Jazz feat. Mark Farina - DJ Heather - Michael Serafini" on Sat, 28 Nov 2026.
+smartbar is a music venue in Chicago with 14 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Queen! feat. Derrick Carter - Michael Serafini - Shaun J Wright" on Sun, 29 Nov 2026.
 
-smartbar is a music venue in Chicago listed on soundcheck. 15 upcoming gigs, with line-ups including ali rq, Ariel Zetina, Brenda and Cashu and 2 more. See dates, start times and who's playing. 3730 N. Clark St; Chicago, IL 60613; United States.
+smartbar is a music venue in Chicago listed on soundcheck. 14 upcoming gigs, with line-ups including ali rq, Ariel Zetina, Brenda and Cashu and 2 more. See dates, start times and who's playing. 3730 N. Clark St; Chicago, IL 60613; United States.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Mushroom Jazz feat. Mark Farina - DJ Heather - Michael Serafini | DJ Heather, Mark Farina, Michael Serafini |
 | Sun, 29 Nov 2026 | Queen! feat. Derrick Carter - Michael Serafini - Shaun J Wright | Derrick Carter, Michael Serafini, Shaun J. Wright |
 | Fri, 4 Dec 2026 | Ø [Phase] - Brenda - Drés | Brenda, Drés, Ø [Phase] |
 | Sun, 6 Dec 2026 | Queen! feat. D'Julz - Janky - Michael Serafini | D'Julz, Janky, Michael Serafini |
@@ -18,9 +17,10 @@ smartbar is a music venue in Chicago listed on soundcheck. 15 upcoming gigs, wit
 | Sun, 13 Dec 2026 | Queen! feat. DJ Miss Parker - Michael Serafini - Shaun J Wright | DJ Miss Parker, Michael Serafini, Shaun J. Wright |
 | Wed, 16 Dec 2026 | deadAir 5 feat. Jane Remover - By Storm - Kuru - Heavensouls - ali rq (DJ Set) | Jane Remover, Kuru, ali rq |
 | Thu, 17 Dec 2026 | FULL BODY SOUND | Ariel Zetina, Glamour Cadaver |
+| Fri, 18 Dec 2026 | Theo Parrish (All Night Long) | Theo Parrish |
 
 ## Address
 
 3730 N. Clark St; Chicago, IL 60613; United States, Chicago
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/chicago/club/smartbar/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/chicago/club/smartbar/)*

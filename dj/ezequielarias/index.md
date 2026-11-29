@@ -1,19 +1,19 @@
 # Ezequiel Arias
 
-Ezequiel Arias is a Progressive House and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Plaza Mateo, Montevideo on Sat, 28 Nov 2026.
+Ezequiel Arias is a Progressive House and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The River Hotel, Perth on Sun, 24 Jan 2027.
 
-Ezequiel Arias is a progressive house and house artist based in Argentina, with 72 gigs on soundcheck across Amsterdam, Baltimore, Barcelona and Budapest and 26 more. Often billed alongside Jody Wisternoff, Romain Garcia and Dosem. Next up: TBA - Plaza Mateo, Montevideo on Sat 28 Nov.
+Ezequiel Arias is a progressive house and house artist based in Argentina, with 72 gigs on soundcheck across Amsterdam, Baltimore, Barcelona and Budapest and 26 more. Often billed alongside Jody Wisternoff, Romain Garcia and Dosem. Next up: The River Hotel, Perth on Sun 24 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | TBA - Plaza Mateo | Montevideo |
 | Sun, 24 Jan 2027 | The River Hotel | Perth |
 | Sun, 7 Feb 2027 | Standard Time | Toronto |
 
 ## Recently played
 
+- TBA - Plaza Mateo, Montevideo · Sat, 28 Nov 2026
 - NOWHERE, Manchester · Sat, 21 Nov 2026
 - The Loft, Manchester · Sat, 21 Nov 2026
 - NUMBER 90 LONDON, London · Fri, 20 Nov 2026
@@ -21,10 +21,9 @@ Ezequiel Arias is a progressive house and house artist based in Argentina, with 
 - TBA - Chacra El Descanso, La Plata, Buenos Aires · Sun, 8 Nov 2026
 - Oceandiva Original, Netherlands · Sat, 24 Oct 2026
 - Paradiso, Amsterdam · Thu, 22 Oct 2026
-- Bikini Club, Barcelona · Sat, 10 Oct 2026
 
 ## Shares bills with
 
 Jody Wisternoff, Romain Garcia, Dosem
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ezequielarias/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ezequielarias/)*

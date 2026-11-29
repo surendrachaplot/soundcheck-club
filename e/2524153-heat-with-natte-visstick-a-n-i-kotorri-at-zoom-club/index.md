@@ -1,6 +1,6 @@
 # Heat with Natte Visstick, A.N.I & Kotorri at Zoom Club
 
-Heat with Natte Visstick, A.N.I & Kotorri at Zoom Club on Fri 26 Feb, Frankfurt. 1 artist: Natte Visstick. See the line-up on soundcheck.
+Heat with Natte Visstick, A.N.I & Kotorri at Zoom Club on Fri 26 Feb, Frankfurt. 1 artist: Natte Visstick. Trance and Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

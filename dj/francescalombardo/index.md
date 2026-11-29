@@ -1,6 +1,6 @@
 # Francesca Lombardo
 
-Francesca Lombardo is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Do Not Sit On The Furniture, Miami on Fri, 29 Jan 2027.
+Francesca Lombardo is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Do Not Sit On The Furniture, Miami on Fri, 29 Jan 2027.
 
 Francesca Lombardo is a house and deep house artist based in United Kingdom, with 75 gigs on soundcheck across Atlanta, Barcelona, Berlin and Boston and 25 more. Often billed alongside Anthony Middleton, Cassy and Esther Silex. Next up: Do Not Sit On The Furniture, Miami on Fri 29 Jan.
 
@@ -25,4 +25,4 @@ Francesca Lombardo is a house and deep house artist based in United Kingdom, wit
 
 Anthony Middleton, Cassy, Esther Silex
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/francescalombardo/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/francescalombardo/)*

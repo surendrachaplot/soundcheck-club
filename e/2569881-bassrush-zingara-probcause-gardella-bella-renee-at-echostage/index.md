@@ -1,6 +1,6 @@
 # Bassrush: Zingara, ProbCause, Gardella, Bella Renee at Echostage
 
-Bassrush: Zingara, ProbCause, Gardella, Bella Renee at Echostage on Sat 27 Feb, Washington Dc. 1 artist: Bella Renee. See the line-up on soundcheck.
+Bassrush: Zingara, ProbCause, Gardella, Bella Renee at Echostage on Sat 27 Feb, Washington Dc. 1 artist: Bella Renee. Bass. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

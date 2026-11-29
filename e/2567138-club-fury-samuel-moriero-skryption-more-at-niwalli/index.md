@@ -1,6 +1,6 @@
 # Club Fury: Samuel Moriero & Skryption + more at Ääniwalli
 
-Club Fury: Samuel Moriero & Skryption + more at Ääniwalli on Fri 11 Dec, Helsinki. 2 artists: Samuel Moriero and Skryption. Techno. See the line-up on soundcheck.
+Club Fury: Samuel Moriero & Skryption + more at Ääniwalli on Fri 11 Dec, Helsinki. 6 artists: ANNDRA, cuntykuma, Oikam Orim and Samuel Moriero and 2 more. Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,7 +10,11 @@ Club Fury: Samuel Moriero & Skryption + more at Ääniwalli on Fri 11 Dec, Helsi
 
 ## Line-up
 
+- ANNDRA
+- cuntykuma
+- Oikam Orim
 - Samuel Moriero (2)
 - Skryption
+- Tatu
 
 *Source: [soundcheck](https://soundcheck.club/e/2567138-club-fury-samuel-moriero-skryption-more-at-niwalli/)*

@@ -1,6 +1,6 @@
 # Napo Lugo
 
-Napo Lugo is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Salon Daomé, Montreal on Fri, 11 Dec 2026.
+Napo Lugo is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Salon Daomé, Montreal on Fri, 11 Dec 2026.
 
 Napo Lugo is a house and tech house artist based in Canada, with 26 gigs on soundcheck across Ibiza and Montreal. Often billed alongside ROUDY, DUZA and Nathan Burns. Next up: Salon Daomé, Montreal on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Napo Lugo is a house and tech house artist based in Canada, with 26 gigs on soun
 
 ROUDY, DUZA, Nathan Burns
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/napolugo/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/napolugo/)*

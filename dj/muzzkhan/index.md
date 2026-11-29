@@ -1,6 +1,6 @@
 # Muzz Khan
 
-Muzz Khan is a Drum & Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at MÄX, Zurich on Sat, 19 Dec 2026.
+Muzz Khan is a Drum & Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at MÄX, Zurich on Sat, 19 Dec 2026.
 
 Muzz Khan is a drum & bass and bass artist based in United Kingdom, with 11 gigs on soundcheck across Ghent, London, Madrid and Paris and 3 more. Often billed alongside Norman Jay, Maduk and Mr Shiver. Next up: MÄX, Zurich on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Muzz Khan is a drum & bass and bass artist based in United Kingdom, with 11 gigs
 
 Norman Jay, Maduk, Mr Shiver
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/muzzkhan/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/muzzkhan/)*

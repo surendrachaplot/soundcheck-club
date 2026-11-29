@@ -1,6 +1,6 @@
 # ETTA!
 
-ETTA! is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Drama Radio Bar, Mexico City on Tue, 24 Nov 2026.
+ETTA! is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Drama Radio Bar, Mexico City on Tue, 24 Nov 2026.
 
 ETTA! is a house and tech house artist based in Argentina, with 14 gigs on soundcheck across Buenos Aires and Mexico City. Often billed alongside Pato Mallet, Bermani and Alejandro Paz. Next up: Drama Radio Bar, Mexico City on Tue 24 Nov.
 
@@ -9,7 +9,6 @@ ETTA! is a house and tech house artist based in Argentina, with 14 gigs on sound
 | Date | Venue | City |
 | --- | --- | --- |
 | Tue, 24 Nov 2026 | Drama Radio Bar | Mexico City |
-| Wed, 25 Nov 2026 | ROCA HIFI | Mexico City |
 | Sat, 19 Dec 2026 | La Nube | Buenos Aires |
 
 ## Recently played
@@ -27,4 +26,4 @@ ETTA! is a house and tech house artist based in Argentina, with 14 gigs on sound
 
 Pato Mallet, Bermani, Alejandro Paz
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/etta-ar/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/etta-ar/)*

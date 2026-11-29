@@ -1,6 +1,6 @@
 # S3BA
 
-S3BA is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Colour Factory, London on Fri, 26 Feb 2027.
+S3BA is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Colour Factory, London on Fri, 26 Feb 2027.
 
 S3BA is a techno and hardcore artist based in United Kingdom, with 33 gigs on soundcheck across Copenhagen, Istanbul and London. Often billed alongside Lewis G. Burton, Anahita Shamsaei and Miss Cabbage. Next up: Colour Factory, London on Fri 26 Feb.
 
@@ -25,4 +25,4 @@ S3BA is a techno and hardcore artist based in United Kingdom, with 33 gigs on so
 
 Lewis G. Burton, Anahita Shamsaei, Miss Cabbage
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/s3ba/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/s3ba/)*

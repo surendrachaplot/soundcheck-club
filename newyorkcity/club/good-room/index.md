@@ -1,14 +1,13 @@
 # Good Room
 
-Good Room is a music venue in New York City with 16 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "shekdash, DAIYAH, Redirect ft okocz, HNDRNC b2b Erik Braun, skoglund" on Sat, 28 Nov 2026.
+Good Room is a music venue in New York City with 15 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "PAURRO, Love Letters, Ric Piccolo, SMURFOUDIRTY, Bella De Leon " on Fri, 4 Dec 2026.
 
-Good Room is a music venue in New York City listed on soundcheck. 16 upcoming gigs, with line-ups including Adam R, Alinka, Curses and DAIYAH and 2 more. See dates, start times and who's playing. 98 Meserole Ave, Brooklyn, NY 11222 USA.
+Good Room is a music venue in New York City listed on soundcheck. 15 upcoming gigs, with line-ups including Adam R, Alinka, Curses and Dangerous Rose and 2 more. See dates, start times and who's playing. 98 Meserole Ave, Brooklyn, NY 11222 USA.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | shekdash, DAIYAH, Redirect ft okocz, HNDRNC b2b Erik Braun, skoglund | DAIYAH, Erik Braun, HNDRNC, okocz, shekdash, skoglund |
 | Fri, 4 Dec 2026 | PAURRO, Love Letters, Ric Piccolo, SMURFOUDIRTY, Bella De Leon  | Love Letters, PAURRO, Ric Piccolo, SMURFOUDIRTY |
 | Sat, 5 Dec 2026 | FIXED with HAAi, JDH & Dave P, JEWELSSEA and QRTR (all night) | HAAi, JDH & Dave P, JEWELSSEA, QRTR |
 | Sun, 6 Dec 2026 | 718 Sessions Holiday Party 2026 | Danny Krivit, Rissa Garcia, TEE EM DEE |
@@ -18,9 +17,10 @@ Good Room is a music venue in New York City listed on soundcheck. 16 upcoming gi
 | Sun, 13 Dec 2026 | FIXED x Synthicide present: Curses (live), JDH b2b Andi | Andi, Curses, JDH |
 | Fri, 18 Dec 2026 | Stuntsz |  |
 | Sat, 19 Dec 2026 | All I Want For Xmas is ACID: Dr. Rubinstein, Scotia, Elle Dee, Kellam Matthews | Dr. Rubinstein, Elle Dee, Kellam Matthews, Scotia |
+| Sun, 20 Dec 2026 | DISCO x JOURNEY Party (w) DJ Spinna | DJ Spinna |
 
 ## Address
 
 98 Meserole Ave, Brooklyn, NY 11222 USA, New York City
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/good-room/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/good-room/)*

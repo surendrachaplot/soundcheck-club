@@ -1,6 +1,6 @@
 # Chinichi
 
-Chinichi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at OXI, Berlin on Fri, 11 Dec 2026.
+Chinichi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at OXI, Berlin on Fri, 11 Dec 2026.
 
 Chinichi is a house and techno artist based in Germany, with 6 gigs on soundcheck across Berlin and Munich. Often billed alongside Leona Jacewska, B2BEATCHES and Bauen. Next up: OXI, Berlin on Fri 11 Dec.
 
@@ -22,4 +22,4 @@ Chinichi is a house and techno artist based in Germany, with 6 gigs on soundchec
 
 Leona Jacewska, B2BEATCHES, Bauen
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chinichi/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chinichi/)*

@@ -1,6 +1,6 @@
 # Dr. Nishimura
 
-Dr. Nishimura is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at WWW X, Tokyo on Sat, 5 Dec 2026.
+Dr. Nishimura is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at WWW X, Tokyo on Sat, 5 Dec 2026.
 
 Dr. Nishimura is a techno and house artist based in Japan, with 44 gigs on soundcheck across Hong Kong, Kyoto, Milan and Osaka and 2 more. Often billed alongside Compuma, Akie and Chanaz. Next up: WWW X, Tokyo on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Dr. Nishimura is a techno and house artist based in Japan, with 44 gigs on sound
 
 Compuma, Akie, Chanaz
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dr.nishimura/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dr.nishimura/)*

@@ -1,6 +1,6 @@
 # A-440
 
-A-440 is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Le Zeralda, Paris on Sun, 29 Nov 2026.
+A-440 is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Le Zeralda, Paris on Sun, 29 Nov 2026.
 
 A-440 is a house and techno artist based in France, with 42 gigs on soundcheck across Berlin, London, Nantes and Paris and 1 more. Often billed alongside Ixpé, Ba-Vic and Julie Desire. Next up: Le Zeralda, Paris on Sun 29 Nov.
 
@@ -25,4 +25,4 @@ A-440 is a house and techno artist based in France, with 42 gigs on soundcheck a
 
 Ixpé, Ba-Vic, Julie Desire
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/a-440/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/a-440/)*

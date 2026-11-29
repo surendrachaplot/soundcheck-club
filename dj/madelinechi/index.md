@@ -1,6 +1,6 @@
 # Madeline (Chi)
 
-Madeline (Chi) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at smartbar, Chicago on Sat, 19 Dec 2026.
+Madeline (Chi) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at smartbar, Chicago on Sat, 19 Dec 2026.
 
 Madeline (Chi) is a house and techno artist based in United States of America, with 91 gigs on soundcheck across Berlin, Boston, Chicago and Detroit and 3 more. Often billed alongside Harry Cross, Michael Serafini and Ariel Zetina. Next up: smartbar, Chicago on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Madeline (Chi) is a house and techno artist based in United States of America, w
 
 Harry Cross, Michael Serafini, Ariel Zetina
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/madelinechi/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/madelinechi/)*

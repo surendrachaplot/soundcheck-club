@@ -1,19 +1,19 @@
 # AIDEL
 
-AIDEL is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Northern Lights Lounge, Detroit on Sat, 28 Nov 2026.
+AIDEL is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Spkrbox, Detroit on Wed, 2 Dec 2026.
 
-AIDEL is a techno and house artist based in United States of America, with 45 gigs on soundcheck across Detroit. Often billed alongside Amino, Wax Assassin and Earlll. Next up: Northern Lights Lounge, Detroit on Sat 28 Nov.
+AIDEL is a techno and house artist based in United States of America, with 45 gigs on soundcheck across Detroit. Often billed alongside Amino, Wax Assassin and Earlll. Next up: Spkrbox, Detroit on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Northern Lights Lounge | Detroit |
 | Wed, 2 Dec 2026 | Spkrbox | Detroit |
 | Sat, 26 Dec 2026 | Moondog Cafe | Detroit |
 
 ## Recently played
 
+- Northern Lights Lounge, Detroit · Sat, 28 Nov 2026
 - SOS, Detroit · Fri, 27 Nov 2026
 - The Eagle of Detroit, Detroit · Wed, 25 Nov 2026
 - Marble Bar, Detroit · Fri, 20 Nov 2026
@@ -21,10 +21,9 @@ AIDEL is a techno and house artist based in United States of America, with 45 gi
 - The Strays, Detroit · Sat, 24 Oct 2026
 - Marble Bar, Detroit · Sat, 10 Oct 2026
 - Marble Bar, Detroit · Sat, 10 Oct 2026
-- Spkrbox, Detroit · Sat, 3 Oct 2026
 
 ## Shares bills with
 
 Amino, Wax Assassin, Earlll
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aidel/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aidel/)*

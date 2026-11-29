@@ -1,6 +1,6 @@
 # audite
 
-audite is a Drum & Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Distillery, Leipzig on Tue, 29 Dec 2026.
+audite is a Drum & Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Distillery, Leipzig on Tue, 29 Dec 2026.
 
 audite is a drum & bass and bass artist based in Germany, with 18 gigs on soundcheck across Berlin, Leipzig and Prague. Often billed alongside Upzet, Aynaet and Dubbalot. Next up: Distillery, Leipzig on Tue 29 Dec.
 
@@ -25,4 +25,4 @@ audite is a drum & bass and bass artist based in Germany, with 18 gigs on soundc
 
 Upzet, Aynaet, Dubbalot
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/audite/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/audite/)*

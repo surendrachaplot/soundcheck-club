@@ -1,14 +1,15 @@
 # ZESTY (UK)
 
-ZESTY (UK) is a Garage and Bass artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Wharf Chambers, Leeds on Sat, 5 Dec 2026.
+ZESTY (UK) is a Garage and Bass artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Wharf Chambers, Leeds on Sat, 5 Dec 2026.
 
-ZESTY (UK) is a garage and bass artist based in United Kingdom, with 22 gigs on soundcheck across Leeds, Manchester and Sheffield. Often billed alongside Anop, ASHTYLR and DJ LUMBRIDGE. Next up: Wharf Chambers, Leeds on Sat 5 Dec.
+ZESTY (UK) is a garage and bass artist based in United Kingdom, with 23 gigs on soundcheck across Leeds, Manchester and Sheffield. Often billed alongside Anop, ASHTYLR and DJ LUMBRIDGE. Next up: Wharf Chambers, Leeds on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Wharf Chambers | Leeds |
+| Fri, 26 Feb 2027 | Wharf Chambers | Leeds |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ ZESTY (UK) is a garage and bass artist based in United Kingdom, with 22 gigs on 
 
 Anop, ASHTYLR, DJ LUMBRIDGE
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zestyuk/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zestyuk/)*

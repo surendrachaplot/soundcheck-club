@@ -1,18 +1,18 @@
 # Full Multi
 
-Full Multi is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA, Berlin on Sat, 28 Nov 2026.
+Full Multi is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Tresor / Globus, Berlin on Wed, 16 Dec 2026.
 
-Full Multi is a house and tech house artist based in Germany, with 8 gigs on soundcheck across Berlin. Often billed alongside DJ WETPANTS, System 42 and Alex Grebe. Next up: TBA, Berlin on Sat 28 Nov.
+Full Multi is a house and tech house artist based in Germany, with 8 gigs on soundcheck across Berlin. Often billed alongside DJ WETPANTS, System 42 and Alex Grebe. Next up: Tresor / Globus, Berlin on Wed 16 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | TBA | Berlin |
 | Wed, 16 Dec 2026 | Tresor / Globus | Berlin |
 
 ## Recently played
 
+- TBA, Berlin · Sat, 28 Nov 2026
 - ://about blank, Berlin · Fri, 6 Nov 2026
 - Bredouille, Berlin · Sat, 17 Oct 2026
 - TBA, Berlin · Fri, 21 Aug 2026
@@ -24,4 +24,4 @@ Full Multi is a house and tech house artist based in Germany, with 8 gigs on sou
 
 DJ WETPANTS, System 42, Alex Grebe
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fullmulti/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fullmulti/)*

@@ -1,6 +1,6 @@
 # Black Sun Empire
 
-Black Sun Empire is a Drum & Bass and Bass artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Club Exil, Vienna on Fri, 4 Dec 2026.
+Black Sun Empire is a Drum & Bass and Bass artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Club Exil, Vienna on Fri, 4 Dec 2026.
 
 Black Sun Empire is a drum & bass and bass artist based in Netherlands, with 66 gigs on soundcheck across Amsterdam, Antwerp, Athens and Auckland and 26 more. Often billed alongside Camo & Krooked, Ed Rush and Mefjus. Next up: Club Exil, Vienna on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Black Sun Empire is a drum & bass and bass artist based in Netherlands, with 66 
 
 Camo & Krooked, Ed Rush, Mefjus
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/blacksunempire/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/blacksunempire/)*

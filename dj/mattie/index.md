@@ -1,14 +1,13 @@
 # Mattie
 
-Mattie is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Golden Gate, Berlin on Fri, 27 Nov 2026.
+Mattie is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TivoliVredenburg, Utrecht on Thu, 31 Dec 2026.
 
-Mattie is a house and techno artist based in Netherlands, with 32 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 3 more. Often billed alongside Yubu, Caim and 42nd Avenue. Next up: Golden Gate, Berlin on Fri 27 Nov.
+Mattie is a house and techno artist based in Netherlands, with 32 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 3 more. Often billed alongside Yubu, Caim and 42nd Avenue. Next up: TivoliVredenburg, Utrecht on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Golden Gate | Berlin |
 | Thu, 31 Dec 2026 | TivoliVredenburg | Utrecht |
 
 ## Recently played
@@ -26,4 +25,4 @@ Mattie is a house and techno artist based in Netherlands, with 32 gigs on soundc
 
 Yubu, Caim, 42nd Avenue
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mattie/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mattie/)*

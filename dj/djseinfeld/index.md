@@ -1,15 +1,13 @@
 # DJ Seinfeld
 
-DJ Seinfeld is a House and Techno artist with 11 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Stinsen, Stockholm on Fri, 27 Nov 2026.
+DJ Seinfeld is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Meredith Supernatural Ampitheatre, Melbourne on Fri, 11 Dec 2026.
 
-DJ Seinfeld is a house and techno artist based in Sweden, with 208 gigs on soundcheck across Aberdeen, Adelaide, Amsterdam and Atlanta and 59 more. Often billed alongside DJ BORING, Dom Dolla and Sossa. Next up: Stinsen, Stockholm on Fri 27 Nov.
+DJ Seinfeld is a house and techno artist based in Sweden, with 208 gigs on soundcheck across Aberdeen, Adelaide, Amsterdam and Atlanta and 59 more. Often billed alongside DJ BORING, Dom Dolla and Sossa. Next up: Meredith Supernatural Ampitheatre, Melbourne on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Stinsen | Stockholm |
-| Sat, 28 Nov 2026 | The Warehouse | Leeds |
 | Fri, 11 Dec 2026 | Meredith Supernatural Ampitheatre | Melbourne |
 | Fri, 11 Dec 2026 | One22 | Canberra |
 | Sat, 19 Dec 2026 | TBA | Sydney |
@@ -22,6 +20,7 @@ DJ Seinfeld is a house and techno artist based in Sweden, with 208 gigs on sound
 
 ## Recently played
 
+- The Warehouse, Leeds · Sat, 28 Nov 2026
 - Stinsen, Stockholm · Fri, 27 Nov 2026
 - Club Magno, Madrid · Thu, 26 Nov 2026
 - Factory Town, Miami · Fri, 30 Oct 2026
@@ -29,10 +28,9 @@ DJ Seinfeld is a house and techno artist based in Sweden, with 208 gigs on sound
 - smartbar, Chicago · Sat, 24 Oct 2026
 - Refuge, New York City · Fri, 23 Oct 2026
 - Cow Palace, San Francisco/Oakland · Fri, 16 Oct 2026
-- Depot Mayfield, Manchester · Sat, 10 Oct 2026
 
 ## Shares bills with
 
 DJ BORING, Dom Dolla, Sossa
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djseinfeld/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djseinfeld/)*

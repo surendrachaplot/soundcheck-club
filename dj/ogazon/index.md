@@ -1,14 +1,13 @@
 # Ogazón
 
-Ogazón is a Techno and House artist with 15 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at fabric, London on Sat, 28 Nov 2026.
+Ogazón is a Techno and House artist with 14 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Open Ground, Wuppertal on Sat, 5 Dec 2026.
 
-Ogazón is a techno and house artist based in Luxembourg, with 319 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 81 more. Often billed alongside Ryan Elliott, Marcel Dettmann and BASHKKA. Next up: fabric, London on Sat 28 Nov.
+Ogazón is a techno and house artist based in Luxembourg, with 319 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 81 more. Often billed alongside Ryan Elliott, Marcel Dettmann and BASHKKA. Next up: Open Ground, Wuppertal on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | fabric | London |
 | Sat, 5 Dec 2026 | Open Ground | Wuppertal |
 | Sat, 5 Dec 2026 | Berghain / Panorama Bar / Säule | Berlin |
 | Fri, 11 Dec 2026 | C12 | Brussels |
@@ -20,9 +19,11 @@ Ogazón is a techno and house artist based in Luxembourg, with 319 gigs on sound
 | Sat, 6 Mar 2027 | fabric | London |
 | Sat, 20 Mar 2027 | den Atelier | Luxembourg |
 | Sat, 15 May 2027 | Plage De Torcy | Paris |
+| Fri, 28 May 2027 | Peckham Rye Park | London |
 
 ## Recently played
 
+- fabric, London · Sat, 28 Nov 2026
 - Flash, Washington DC · Sat, 21 Nov 2026
 - Expo Santa Fe, Mexico City · Fri, 20 Nov 2026
 - Lx Factory, Lisbon · Sat, 14 Nov 2026
@@ -30,10 +31,9 @@ Ogazón is a techno and house artist based in Luxembourg, with 319 gigs on sound
 - Q35 WAREHOUSE, Turin · Sat, 7 Nov 2026
 - Zoom Club, Frankfurt · Fri, 6 Nov 2026
 - Bajes Amsterdam, Amsterdam · Sun, 25 Oct 2026
-- RADION, Amsterdam · Sun, 25 Oct 2026
 
 ## Shares bills with
 
 Ryan Elliott, Marcel Dettmann, BASHKKA
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ogazon/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ogazon/)*

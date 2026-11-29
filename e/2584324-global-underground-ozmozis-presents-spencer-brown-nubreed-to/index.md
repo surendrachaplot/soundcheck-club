@@ -1,6 +1,6 @@
 # Global Underground & Ozmozis presents Spencer Brown Nubreed Tour at Demo Room
 
-Global Underground & Ozmozis presents Spencer Brown Nubreed Tour at Demo Room on Fri 26 Feb, Toronto. 2 artists: DAVI and Spencer Brown. See the line-up on soundcheck.
+Global Underground & Ozmozis presents Spencer Brown Nubreed Tour at Demo Room on Fri 26 Feb, Toronto. 2 artists: DAVI and Spencer Brown. Progressive House and Deep House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Union Club, Vauxhall
 
-Union Club, Vauxhall is a music venue in London with 11 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Orbit Sunday night / Monday morning after party" on Sun, 29 Nov 2026.
+Union Club, Vauxhall is a music venue in London with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Orbit Sunday night / Monday morning after party" on Sun, 29 Nov 2026.
 
 Union Club, Vauxhall is a music venue in London listed on soundcheck. 11 upcoming gigs, with line-ups including Bread & Butter, Enrico Chirchiello, Francesco Poggi and Giusy S and 2 more. See dates, start times and who's playing. 66 Albert Embankment, Lambeth, London SE1 7TW.
 
@@ -23,4 +23,4 @@ Union Club, Vauxhall is a music venue in London listed on soundcheck. 11 upcomin
 
 66 Albert Embankment, Lambeth, London SE1 7TW, London
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/union-club-vauxhall/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/union-club-vauxhall/)*

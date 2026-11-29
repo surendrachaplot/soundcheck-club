@@ -1,14 +1,13 @@
 # Yellow House
 
-Yellow House is a music venue in Amsterdam with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Club Honey" on Sat, 28 Nov 2026.
+Yellow House is a music venue in Amsterdam with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Sandunga" on Fri, 4 Dec 2026.
 
-Yellow House is a music venue in Amsterdam listed on soundcheck. 8 upcoming gigs, with line-ups including Alec Dienaar, AUTOFLOWER, Be Lion and Cleo Grooves and 2 more. See dates, start times and who's playing. 1013AM Amsterdam, Danzigerbocht 45-R.
+Yellow House is a music venue in Amsterdam listed on soundcheck. 7 upcoming gigs, with line-ups including Alec Dienaar, Be Lion, ESTRELLA and Ive Lovers and 2 more. See dates, start times and who's playing. 1013AM Amsterdam, Danzigerbocht 45-R.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Club Honey | AUTOFLOWER, Cleo Grooves |
 | Fri, 4 Dec 2026 | Sandunga | Miles X, Niklas Becher, UriBlanch |
 | Sat, 5 Dec 2026 | No Smile Just Groove x Only Mistakes | Be Lion, Kikko, Phil-o, Ìngryd Gobbo |
 | Sat, 12 Dec 2026 | Corpus | Ive Lovers, select motion |
@@ -21,4 +20,4 @@ Yellow House is a music venue in Amsterdam listed on soundcheck. 8 upcoming gigs
 
 1013AM Amsterdam, Danzigerbocht 45-R, Amsterdam
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/yellow-house/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/yellow-house/)*

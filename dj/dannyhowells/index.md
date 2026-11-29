@@ -1,6 +1,6 @@
 # Danny Howells
 
-Danny Howells is a Progressive House and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Salon Amador, Medellin on Fri, 4 Dec 2026.
+Danny Howells is a Progressive House and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Salon Amador, Medellin on Fri, 4 Dec 2026.
 
 Danny Howells is a progressive house and house artist based in United Kingdom, with 68 gigs on soundcheck across Amsterdam, Auckland, Barcelona and Brighton and 23 more. Often billed alongside Dave Seaman, Graziano Raffa and Hernan Cattaneo. Next up: Salon Amador, Medellin on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Danny Howells is a progressive house and house artist based in United Kingdom, w
 
 Dave Seaman, Graziano Raffa, Hernan Cattaneo
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dannyhowells/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dannyhowells/)*

@@ -1,6 +1,6 @@
 # Swan Drama
 
-Swan Drama is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - DTLA, Los Angeles on Fri, 15 Jan 2027.
+Swan Drama is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - DTLA, Los Angeles on Fri, 15 Jan 2027.
 
 Swan Drama is a techno and house artist based in Russia, with 21 gigs on soundcheck across Chicago, Los Angeles and New York City. Often billed alongside Vesolo, Glamour Cadaver and Madeline (Chi). Next up: TBA - DTLA, Los Angeles on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ Swan Drama is a techno and house artist based in Russia, with 21 gigs on soundch
 
 Vesolo, Glamour Cadaver, Madeline (Chi)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/swandrama/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/swandrama/)*

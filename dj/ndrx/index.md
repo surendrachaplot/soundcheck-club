@@ -1,6 +1,6 @@
 # Ndrx
 
-Ndrx is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at RSO.BERLIN, Berlin on Sat, 28 Nov 2026.
+Ndrx is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at RSO.BERLIN, Berlin on Sat, 28 Nov 2026.
 
 Ndrx is a techno and house artist based in Georgia, with 122 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 29 more. Often billed alongside Newa, Kancheli and Sophie Phare. Next up: RSO.BERLIN, Berlin on Sat 28 Nov.
 
@@ -14,6 +14,7 @@ Ndrx is a techno and house artist based in Georgia, with 122 gigs on soundcheck 
 
 ## Recently played
 
+- RSO.BERLIN, Berlin · Sat, 28 Nov 2026
 - Bassiani, Tbilisi · Fri, 20 Nov 2026
 - Kibe, Batumi · Sat, 14 Nov 2026
 - Bassiani, Tbilisi · Fri, 6 Nov 2026
@@ -21,10 +22,9 @@ Ndrx is a techno and house artist based in Georgia, with 122 gigs on soundcheck 
 - essaim, Paris · Fri, 30 Oct 2026
 - Circolo Amelia, Milan · Sat, 17 Oct 2026
 - Bassiani, Tbilisi · Fri, 9 Oct 2026
-- Bassiani, Tbilisi · Fri, 25 Sept 2026
 
 ## Shares bills with
 
 Newa, Kancheli, Sophie Phare
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ndrx/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ndrx/)*

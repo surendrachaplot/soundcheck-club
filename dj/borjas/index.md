@@ -1,6 +1,6 @@
 # Borja S
 
-Borja S is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Under Bron, Stockholm on Fri, 18 Dec 2026.
+Borja S is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Under Bron, Stockholm on Fri, 18 Dec 2026.
 
 Borja S is a techno and electronica artist based in Spain, with 22 gigs on soundcheck across Barcelona, Berlin, Ibiza and Lisbon and 7 more. Often billed alongside Avo (ES), Cesc (ES) and Nurias. Next up: Under Bron, Stockholm on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Borja S is a techno and electronica artist based in Spain, with 22 gigs on sound
 
 Avo (ES), Cesc (ES), Nurias
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/borjas/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/borjas/)*

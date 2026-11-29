@@ -1,14 +1,15 @@
 # Kotono Shirai
 
-Kotono Shirai is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at WOMB, Tokyo on Wed, 2 Dec 2026.
+Kotono Shirai is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at WOMB, Tokyo on Wed, 2 Dec 2026.
 
-Kotono Shirai is a house and tech house artist based in Japan, with 24 gigs on soundcheck across Seoul and Tokyo. Often billed alongside ALEXANDER M, GooPer and IRODORI. Next up: WOMB, Tokyo on Wed 2 Dec.
+Kotono Shirai is a house and tech house artist based in Japan, with 25 gigs on soundcheck across Seoul and Tokyo. Often billed alongside ALEXANDER M, EIGHT and GooPer. Next up: WOMB, Tokyo on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 2 Dec 2026 | WOMB | Tokyo |
+| Sat, 12 Dec 2026 | ZEROTOKYO | Tokyo |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Kotono Shirai is a house and tech house artist based in Japan, with 24 gigs on s
 
 ## Shares bills with
 
-ALEXANDER M, GooPer, IRODORI
+ALEXANDER M, EIGHT, GooPer
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kotonoshirai/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kotonoshirai/)*

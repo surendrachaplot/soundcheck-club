@@ -1,6 +1,6 @@
 # Richie Hawtin
 
-Richie Hawtin is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Spook Club, Valencia on Sat, 12 Dec 2026.
+Richie Hawtin is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Spook Club, Valencia on Sat, 12 Dec 2026.
 
 Richie Hawtin is a techno and house artist based in United Kingdom, with 209 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 62 more. Often billed alongside Adiel, Héctor Oaks and Nina Kraviz. Next up: Spook Club, Valencia on Sat 12 Dec.
 
@@ -33,4 +33,4 @@ Richie Hawtin is a techno and house artist based in United Kingdom, with 209 gig
 
 Adiel, Héctor Oaks, Nina Kraviz
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/richiehawtin/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/richiehawtin/)*

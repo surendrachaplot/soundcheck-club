@@ -1,6 +1,6 @@
 # Dana Ollestad
 
-Dana Ollestad is a Experimental and Noise artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Forestlimit, Tokyo on Mon, 4 Jan 2027.
+Dana Ollestad is a Experimental and Noise artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Forestlimit, Tokyo on Mon, 4 Jan 2027.
 
 Dana Ollestad is an experimental and noise artist, with 7 gigs on soundcheck across Tokyo. Often billed alongside Northern Lighthouse, ato夢 and Tetsuya Fukada. Next up: Forestlimit, Tokyo on Mon 4 Jan.
 
@@ -23,4 +23,4 @@ Dana Ollestad is an experimental and noise artist, with 7 gigs on soundcheck acr
 
 Northern Lighthouse, ato夢, Tetsuya Fukada
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/danaollestad/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/danaollestad/)*

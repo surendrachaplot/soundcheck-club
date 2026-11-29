@@ -1,6 +1,6 @@
 # Hazy Pockets
 
-Hazy Pockets is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Ikii, Berlin on Tue, 15 Dec 2026.
+Hazy Pockets is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Ikii, Berlin on Tue, 15 Dec 2026.
 
 Hazy Pockets is a house and disco artist, with 25 gigs on soundcheck across Berlin, Bucharest, Copenhagen and Lausanne and 4 more. Often billed alongside Jeremy Black, Tegel Boys and Hazy. Next up: Ikii, Berlin on Tue 15 Dec.
 
@@ -25,4 +25,4 @@ Hazy Pockets is a house and disco artist, with 25 gigs on soundcheck across Berl
 
 Jeremy Black, Tegel Boys, Hazy
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hazypockets/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hazypockets/)*

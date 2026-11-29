@@ -1,14 +1,13 @@
 # Nukumori
 
-Nukumori is a Bass and Garage artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at The Faight, San Francisco/Oakland on Fri, 27 Nov 2026.
+Nukumori is a Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at EQ San Diego, San Diego on Sun, 29 Nov 2026.
 
-Nukumori is a bass and garage artist based in United States of America, with 8 gigs on soundcheck across San Diego and San Francisco/Oakland. Often billed alongside techki, AFFIRM and Bojak. Next up: The Faight, San Francisco/Oakland on Fri 27 Nov.
+Nukumori is a bass and garage artist based in United States of America, with 8 gigs on soundcheck across San Diego and San Francisco/Oakland. Often billed alongside techki, AFFIRM and Bojak. Next up: EQ San Diego, San Diego on Sun 29 Nov.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | The Faight | San Francisco/Oakland |
 | Sun, 29 Nov 2026 | EQ San Diego | San Diego |
 
 ## Recently played
@@ -25,4 +24,4 @@ Nukumori is a bass and garage artist based in United States of America, with 8 g
 
 techki, AFFIRM, Bojak
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nukumori/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nukumori/)*

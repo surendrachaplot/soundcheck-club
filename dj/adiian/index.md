@@ -1,6 +1,6 @@
 # Adiian
 
-Adiian is a Progressive House artist with 1 upcoming gig listed on soundcheck as of Mon, 23 Nov 2026. Next at Rolling Stock, London on Sat, 6 Mar 2027.
+Adiian is a Progressive House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Rolling Stock, London on Sat, 6 Mar 2027.
 
 Adiian is a progressive house artist, with 2 gigs on soundcheck across London. Often billed alongside Aubrey Fry, Just Her and PROFF. Next up: Rolling Stock, London on Sat 6 Mar.
 
@@ -18,4 +18,4 @@ Adiian is a progressive house artist, with 2 gigs on soundcheck across London. O
 
 Aubrey Fry, Just Her, PROFF
 
-*Updated Mon, 23 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adiian/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adiian/)*

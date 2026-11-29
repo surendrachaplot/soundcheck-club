@@ -1,6 +1,6 @@
 # Upercent
 
-Upercent is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Kater, Berlin on Sat, 28 Nov 2026.
+Upercent is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Kater, Berlin on Sat, 28 Nov 2026.
 
 Upercent is a techno and house artist based in Spain, with 10 gigs on soundcheck across Barcelona, Berlin, Guadalajara and Malaga and 3 more. Often billed alongside Borella, Caleesi and Denis Horvat. Next up: Kater, Berlin on Sat 28 Nov.
 
@@ -12,6 +12,7 @@ Upercent is a techno and house artist based in Spain, with 10 gigs on soundcheck
 
 ## Recently played
 
+- Kater, Berlin · Sat, 28 Nov 2026
 - Polifonic.MX, Guadalajara · Fri, 4 Sept 2026
 - Frankielanuit!, Toulouse · Sat, 11 Jul 2026
 - Can Tarranc, Barcelona · Sat, 22 Nov 2025
@@ -19,10 +20,9 @@ Upercent is a techno and house artist based in Spain, with 10 gigs on soundcheck
 - Kater, Berlin · Thu, 2 Oct 2025
 - NWHR, Montreal · Fri, 12 Sept 2025
 - TBA - 1 Hotel Brooklyn Bridge , New York City · Fri, 25 Apr 2025
-- Kater, Berlin · Sat, 22 Feb 2025
 
 ## Shares bills with
 
 Borella, Caleesi, Denis Horvat
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/upercent/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/upercent/)*

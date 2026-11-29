@@ -1,6 +1,6 @@
 # Loris
 
-Loris is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Algha's Plantroom, London on Sun, 29 Nov 2026.
+Loris is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Algha's Plantroom, London on Sun, 29 Nov 2026.
 
 Loris is a techno and club artist based in Mexico, with 74 gigs on soundcheck across Amsterdam, Armenia, Berlin and Bogotá and 15 more. Often billed alongside 1OO1O, Kodemul and PAURRO. Next up: Algha's Plantroom, London on Sun 29 Nov.
 
@@ -26,4 +26,4 @@ Loris is a techno and club artist based in Mexico, with 74 gigs on soundcheck ac
 
 1OO1O, Kodemul, PAURRO
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/loris/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/loris/)*

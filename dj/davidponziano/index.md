@@ -1,14 +1,15 @@
 # David Ponziano
 
-David Ponziano is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Specka, Madrid on Sat, 19 Dec 2026.
+David Ponziano is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Specka, Madrid on Sat, 19 Dec 2026.
 
-David Ponziano is a techno and house artist based in Spain, with 101 gigs on soundcheck across Madrid. Often billed alongside Alvaro Cabana, Simon Garcia and TEEMON&POOMBA. Next up: Specka, Madrid on Sat 19 Dec.
+David Ponziano is a techno and electronica artist based in Spain, with 102 gigs on soundcheck across Madrid. Often billed alongside Alvaro Cabana, TEEMON&POOMBA and Simon Garcia. Next up: Specka, Madrid on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Specka | Madrid |
+| Thu, 31 Dec 2026 | Specka | Madrid |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ David Ponziano is a techno and house artist based in Spain, with 101 gigs on sou
 
 ## Shares bills with
 
-Alvaro Cabana, Simon Garcia, TEEMON&POOMBA
+Alvaro Cabana, TEEMON&POOMBA, Simon Garcia
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davidponziano/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davidponziano/)*

@@ -1,6 +1,6 @@
 # Ted Coyle
 
-Ted Coyle is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at The Doghouse bar & Record Store, Leeds on Sat, 5 Dec 2026.
+Ted Coyle is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Doghouse bar & Record Store, Leeds on Sat, 5 Dec 2026.
 
 Ted Coyle is a house and disco artist based in United Kingdom, with 33 gigs on soundcheck across Leeds. Often billed alongside Roya Brehl, Ellis Weeks and Sam Pratt. Next up: The Doghouse bar & Record Store, Leeds on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Ted Coyle is a house and disco artist based in United Kingdom, with 33 gigs on s
 
 Roya Brehl, Ellis Weeks, Sam Pratt
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tedcoyle/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tedcoyle/)*

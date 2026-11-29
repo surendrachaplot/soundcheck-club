@@ -1,17 +1,18 @@
 # Devoye
 
-Devoye is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Signal, New York City on Sat, 28 Nov 2026.
+Devoye is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Secret Location, Baltimore on Sat, 5 Dec 2026.
 
-Devoye is a techno and house artist based in United States of America, with 170 gigs on soundcheck across Berlin, Boston, Detroit and Los Angeles and 4 more. Often billed alongside Miss Parker, Rose Kourts and Shyboi. Next up: Signal, New York City on Sat 28 Nov.
+Devoye is a techno and house artist based in United States of America, with 171 gigs on soundcheck across Baltimore, Berlin, Boston and Detroit and 5 more. Often billed alongside Miss Parker, Rose Kourts and Shyboi. Next up: TBA - Secret Location, Baltimore on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Signal | New York City |
+| Sat, 5 Dec 2026 | TBA - Secret Location | Baltimore |
 
 ## Recently played
 
+- Signal, New York City · Sat, 28 Nov 2026
 - ErF Studios, New York City · Thu, 1 Oct 2026
 - Green Room NYC, New York City · Fri, 4 Sept 2026
 - Le Bain, New York City · Sat, 22 Aug 2026
@@ -19,10 +20,9 @@ Devoye is a techno and house artist based in United States of America, with 170 
 - Le Bain, New York City · Thu, 9 Jul 2026
 - Signal, New York City · Sat, 20 Jun 2026
 - Mansions, New York City · Fri, 19 Jun 2026
-- Bossa Nova Civic Club, New York City · Wed, 20 May 2026
 
 ## Shares bills with
 
 Miss Parker, Rose Kourts, Shyboi
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/devoye/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/devoye/)*

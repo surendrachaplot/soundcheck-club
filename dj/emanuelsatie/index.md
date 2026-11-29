@@ -1,18 +1,18 @@
 # Emanuel Satie
 
-Emanuel Satie is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Gallagher Square, San Diego on Sat, 28 Nov 2026.
+Emanuel Satie is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Brooklyn Pacha, New York City on Sat, 5 Dec 2026.
 
-Emanuel Satie is a house and techno artist based in Germany, with 112 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 42 more. Often billed alongside MAGA, Sean Doron and Sven Vath. Next up: Gallagher Square, San Diego on Sat 28 Nov.
+Emanuel Satie is a house and techno artist based in Germany, with 112 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 42 more. Often billed alongside MAGA, Sean Doron and Sven Vath. Next up: Brooklyn Pacha, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Gallagher Square | San Diego |
 | Sat, 5 Dec 2026 | Brooklyn Pacha | New York City |
 
 ## Recently played
 
+- Gallagher Square, San Diego · Sat, 28 Nov 2026
 - D-EDGE, Sao Paulo · Fri, 6 Nov 2026
 - 77, London · Fri, 30 Oct 2026
 - Crane Hotel Faralda, Amsterdam · Mon, 26 Oct 2026
@@ -20,10 +20,9 @@ Emanuel Satie is a house and techno artist based in Germany, with 112 gigs on so
 - TBA - Archi Club, Costanera, Buenos Aires · Sat, 3 Oct 2026
 - Pacha, Munich · Sat, 26 Sept 2026
 - Lula Club, Madrid · Fri, 25 Sept 2026
-- Knockdown Center, New York City · Sun, 20 Sept 2026
 
 ## Shares bills with
 
 MAGA, Sean Doron, Sven Vath
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/emanuelsatie/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/emanuelsatie/)*

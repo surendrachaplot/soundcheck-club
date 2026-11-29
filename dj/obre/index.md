@@ -1,6 +1,6 @@
 # Obre
 
-Obre is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Platforma Wolff, Bucharest on Sat, 5 Dec 2026.
+Obre is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Platforma Wolff, Bucharest on Sat, 5 Dec 2026.
 
 Obre is a techno and house artist based in Romania, with 10 gigs on soundcheck across Bucharest. Often billed alongside Mianda, Teodor Ghita and Brasi. Next up: Platforma Wolff, Bucharest on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Obre is a techno and house artist based in Romania, with 10 gigs on soundcheck a
 
 Mianda, Teodor Ghita, Brasi
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/obre/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/obre/)*

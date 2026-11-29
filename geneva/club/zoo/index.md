@@ -1,14 +1,13 @@
 # Zoo
 
-Zoo is a music venue in Geneva with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "WILD FREQUENCIES: BAUGRUPPE90 • Human Safari (live) • PROXYMA (hybrid live) • Buds Buzzy" on Sat, 28 Nov 2026.
+Zoo is a music venue in Geneva with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "CURATED: Stef Mendesidis (live) • Alex Nantaya • Azul" on Fri, 4 Dec 2026.
 
-Zoo is a music venue in Geneva listed on soundcheck. 10 upcoming gigs, with line-ups including AIEAIEAIE, Alex Nantaya, Antigone and BAUGRUPPE90 and 2 more. See dates, start times and who's playing. Place des Volontaires 4; 1204, Genève; Switzerland.
+Zoo is a music venue in Geneva listed on soundcheck. 9 upcoming gigs, with line-ups including AIEAIEAIE, Alex Nantaya, Antigone and Ecar and 2 more. See dates, start times and who's playing. Place des Volontaires 4; 1204, Genève; Switzerland.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | WILD FREQUENCIES: BAUGRUPPE90 • Human Safari (live) • PROXYMA (hybrid live) • Buds Buzzy | BAUGRUPPE90, Buds Buzzy, Human Safari, PROXYMA |
 | Fri, 4 Dec 2026 | CURATED: Stef Mendesidis (live) • Alex Nantaya • Azul | Alex Nantaya, Stef Mendesidis |
 | Sat, 5 Dec 2026 | LAST DANCE WITH GLITTER: Urumi • DJ Videuse de Salle & Qui est Qui as Glitter Karnage |  |
 | Sun, 6 Dec 2026 | MARCHÉ DES ZARTISANEXS [Zoo+DOUZE] |  |
@@ -23,4 +22,4 @@ Zoo is a music venue in Geneva listed on soundcheck. 10 upcoming gigs, with line
 
 Place des Volontaires 4; 1204, Genève; Switzerland, Geneva
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/geneva/club/zoo/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/geneva/club/zoo/)*

@@ -1,6 +1,6 @@
 # Zepherin Saint
 
-Zepherin Saint is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at The Arts Factory Byron Bay, Byron Bay on Sat, 5 Dec 2026.
+Zepherin Saint is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Arts Factory Byron Bay, Byron Bay on Sat, 5 Dec 2026.
 
 Zepherin Saint is a house and deep house artist based in United Kingdom, with 54 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Byron Bay and 5 more. Often billed alongside Mike Gurrieri, Zjoso and Chris NG. Next up: The Arts Factory Byron Bay, Byron Bay on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Zepherin Saint is a house and deep house artist based in United Kingdom, with 54
 
 Mike Gurrieri, Zjoso, Chris NG
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zepherinsaint/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zepherinsaint/)*

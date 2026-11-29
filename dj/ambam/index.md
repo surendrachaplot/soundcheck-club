@@ -1,19 +1,19 @@
 # AMBAM
 
-AMBAM is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Sky Club, Leipzig on Sat, 28 Nov 2026.
+AMBAM is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Airport Würzburg, Nürnberg on Fri, 4 Dec 2026.
 
-AMBAM is a techno and trance artist based in Germany, with 85 gigs on soundcheck across Augsburg, Barcelona, Berlin and Bielefeld and 19 more. Often billed alongside DeGuzman, Kacy and PENELOPE (DE). Next up: Sky Club, Leipzig on Sat 28 Nov.
+AMBAM is a techno and trance artist based in Germany, with 85 gigs on soundcheck across Augsburg, Barcelona, Berlin and Bielefeld and 19 more. Often billed alongside DeGuzman, Kacy and PENELOPE (DE). Next up: Airport Würzburg, Nürnberg on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Sky Club | Leipzig |
 | Fri, 4 Dec 2026 | Airport Würzburg | Nürnberg |
 | Sat, 19 Dec 2026 | Hans Bunte Areal | Freiburg |
 
 ## Recently played
 
+- Sky Club, Leipzig · Sat, 28 Nov 2026
 - Roof 175, Frankfurt · Sat, 14 Nov 2026
 - Tanzhaus West, Frankfurt · Fri, 30 Oct 2026
 - Club Sam's, Bielefeld · Sat, 17 Oct 2026
@@ -21,10 +21,9 @@ AMBAM is a techno and trance artist based in Germany, with 85 gigs on soundcheck
 - Tanzhaus West, Frankfurt · Fri, 25 Sept 2026
 - Essigfabrik, Cologne · Fri, 11 Sept 2026
 - Nidderbad, Frankfurt · Sat, 22 Aug 2026
-- MTW, Frankfurt · Fri, 17 Jul 2026
 
 ## Shares bills with
 
 DeGuzman, Kacy, PENELOPE (DE)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ambam/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ambam/)*

@@ -1,6 +1,6 @@
 # GRAVEDGR
 
-GRAVEDGR is a Techno and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at H0L0, New York City on Sat, 19 Dec 2026.
+GRAVEDGR is a Techno and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at H0L0, New York City on Sat, 19 Dec 2026.
 
 GRAVEDGR is a techno and hardcore artist based in United States of America, with 63 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Berlin and 33 more. Often billed alongside NOVAH, CARV and Basswell. Next up: H0L0, New York City on Sat 19 Dec.
 
@@ -28,4 +28,4 @@ GRAVEDGR is a techno and hardcore artist based in United States of America, with
 
 NOVAH, CARV, Basswell
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gravedgr/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gravedgr/)*

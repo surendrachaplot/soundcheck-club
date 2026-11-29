@@ -1,6 +1,6 @@
 # Amelia Leigh
 
-Amelia Leigh is a Jungle and Garage artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Beaver Works, Leeds on Fri, 11 Dec 2026.
+Amelia Leigh is a Jungle and Garage artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Beaver Works, Leeds on Fri, 11 Dec 2026.
 
 Amelia Leigh is a jungle and garage artist based in United Kingdom, with 56 gigs on soundcheck across Amsterdam, Bristol, Leeds and Liverpool and 5 more. Often billed alongside Sweetly, Simmo. and DJ BootyShake. Next up: Beaver Works, Leeds on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Amelia Leigh is a jungle and garage artist based in United Kingdom, with 56 gigs
 
 Sweetly, Simmo., DJ BootyShake
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amelialeigh/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amelialeigh/)*

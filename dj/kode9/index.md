@@ -1,6 +1,6 @@
 # Kode9
 
-Kode9 is a Bass and Experimental artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Monk Club, Rome on Sun, 29 Nov 2026.
+Kode9 is a Bass and Experimental artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Monk Club, Rome on Sun, 29 Nov 2026.
 
 Kode9 is a bass and experimental artist based in United Kingdom, with 143 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Bangkok and 53 more. Often billed alongside Tim Reaper, Mala and Skee Mask. Next up: Monk Club, Rome on Sun 29 Nov.
 
@@ -26,4 +26,4 @@ Kode9 is a bass and experimental artist based in United Kingdom, with 143 gigs o
 
 Tim Reaper, Mala, Skee Mask
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kode9/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kode9/)*

@@ -1,6 +1,6 @@
 # Lars Huismann
 
-Lars Huismann is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at RSO.BERLIN, Berlin on Sat, 28 Nov 2026.
+Lars Huismann is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at RSO.BERLIN, Berlin on Sat, 28 Nov 2026.
 
 Lars Huismann is a techno and house artist based in Germany, with 121 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Austin and 57 more. Often billed alongside SHDW, ANNĒ and Chontane. Next up: RSO.BERLIN, Berlin on Sat 28 Nov.
 
@@ -14,6 +14,7 @@ Lars Huismann is a techno and house artist based in Germany, with 121 gigs on so
 
 ## Recently played
 
+- RSO.BERLIN, Berlin · Sat, 28 Nov 2026
 - 20 Meadow, New York City · Sun, 22 Nov 2026
 - Plaza Mayor Medellin, Medellin · Sat, 14 Nov 2026
 - Echostage, Washington DC · Fri, 6 Nov 2026
@@ -21,10 +22,9 @@ Lars Huismann is a techno and house artist based in Germany, with 121 gigs on so
 - Smolna, Warsaw · Fri, 23 Oct 2026
 - Tresor / Globus, Berlin · Mon, 12 Oct 2026
 - Else, Berlin · Fri, 18 Sept 2026
-- MODULE, Copenhagen · Sat, 5 Sept 2026
 
 ## Shares bills with
 
 SHDW, ANNĒ, Chontane
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/larshuismann/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/larshuismann/)*

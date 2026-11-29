@@ -1,14 +1,13 @@
 # Bella Sarris
 
-Bella Sarris is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Stinsen, Stockholm on Fri, 27 Nov 2026.
+Bella Sarris is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Under Bron, Stockholm on Sat, 12 Dec 2026.
 
-Bella Sarris is a house and techno artist based in Sweden, with 90 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 14 more. Often billed alongside ISAbella, THC and Angel D'lite. Next up: Stinsen, Stockholm on Fri 27 Nov.
+Bella Sarris is a house and techno artist based in Sweden, with 90 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 14 more. Often billed alongside ISAbella, THC and Angel D'lite. Next up: Under Bron, Stockholm on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Stinsen | Stockholm |
 | Sat, 12 Dec 2026 | Under Bron | Stockholm |
 
 ## Recently played
@@ -26,4 +25,4 @@ Bella Sarris is a house and techno artist based in Sweden, with 90 gigs on sound
 
 ISAbella, THC, Angel D'lite
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bellasarris/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bellasarris/)*

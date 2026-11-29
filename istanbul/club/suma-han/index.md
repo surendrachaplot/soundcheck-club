@@ -1,14 +1,13 @@
 # Suma Han
 
-Suma Han is a music venue in Istanbul with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "MURAT UNCUOGLU + MANTI AT SUMA HAN" on Sat, 28 Nov 2026.
+Suma Han is a music venue in Istanbul with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Epifanix - ALL NIGHT LONG" on Sat, 5 Dec 2026.
 
-Suma Han is a music venue in Istanbul listed on soundcheck. 10 upcoming gigs, with line-ups including 2TAL, Alican, BOg and Boral Kibil and 2 more. See dates, start times and who's playing. Bankalar Cd.Yanıkkapı Sk. No: 3 Karaköy, 34420 Istanbul, Turkey.
+Suma Han is a music venue in Istanbul listed on soundcheck. 9 upcoming gigs, with line-ups including 2TAL, Alican, BOg and Boral Kibil and 2 more. See dates, start times and who's playing. Bankalar Cd.Yanıkkapı Sk. No: 3 Karaköy, 34420 Istanbul, Turkey.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | MURAT UNCUOGLU + MANTI AT SUMA HAN | MANTi, Murat Uncuoglu |
 | Sat, 5 Dec 2026 | Epifanix - ALL NIGHT LONG | Epifanix, Mythoos, SIN9 |
 | Sat, 5 Dec 2026 | BOg AT SUMA HAN | BOg |
 | Fri, 11 Dec 2026 | SONAR HOUSE SHOWCASE AT SUMA HAN | Junior, Mehmet Akar, Sin Djalin, Ugur Project |
@@ -23,4 +22,4 @@ Suma Han is a music venue in Istanbul listed on soundcheck. 10 upcoming gigs, wi
 
 Bankalar Cd.Yanıkkapı Sk. No: 3 Karaköy, 34420 Istanbul, Turkey, Istanbul
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/istanbul/club/suma-han/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/istanbul/club/suma-han/)*

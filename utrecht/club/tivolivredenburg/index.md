@@ -1,14 +1,13 @@
 # TivoliVredenburg
 
-TivoliVredenburg is a music venue in Utrecht with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "History of House Utrecht" on Sat, 28 Nov 2026.
+TivoliVredenburg is a music venue in Utrecht with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Joris Voorn, Nicky Elisabeth" on Fri, 4 Dec 2026.
 
-TivoliVredenburg is a music venue in Utrecht listed on soundcheck. 7 upcoming gigs, with line-ups including Dave Nunes, Doppelgang, Elias Mazian and Erick E and 2 more. See dates, start times and who's playing. Vredenburgkade 11, 3511 WC, Utrecht, Netherlands.
+TivoliVredenburg is a music venue in Utrecht listed on soundcheck. 6 upcoming gigs, with line-ups including Dave Nunes, Doppelgang, Elias Mazian and Fiene and 2 more. See dates, start times and who's playing. Vredenburgkade 11, 3511 WC, Utrecht, Netherlands.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | History of House Utrecht | Erick E, Funkerman, Housequake, ROOG |
 | Fri, 4 Dec 2026 | Joris Voorn, Nicky Elisabeth | Joris Voorn, Nicky Elisabeth |
 | Sat, 5 Dec 2026 | Motiv with Moody Mehran, Kara Okay and More | Kara Okay, Moody Mehran |
 | Sat, 12 Dec 2026 | Elias Mazian b2b Tsepo - All Night Long | Elias Mazian, Tsepo |
@@ -20,4 +19,4 @@ TivoliVredenburg is a music venue in Utrecht listed on soundcheck. 7 upcoming gi
 
 Vredenburgkade 11, 3511 WC, Utrecht, Netherlands, Utrecht
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/utrecht/club/tivolivredenburg/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/utrecht/club/tivolivredenburg/)*

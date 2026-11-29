@@ -1,14 +1,13 @@
 # The DBA
 
-The DBA is a music venue in Manchester with 17 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Me Gusta Collective presents T.NO" on Sat, 28 Nov 2026.
+The DBA is a music venue in Manchester with 16 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Calor Connect" on Wed, 2 Dec 2026.
 
-The DBA is a music venue in Manchester listed on soundcheck. 17 upcoming gigs, with line-ups including 4D, 4STR0, Fastlove and aalice and 2 more. See dates, start times and who's playing. 95 Cheetham Hill Rd, Cheetham Hill, Manchester M8 8PY.
+The DBA is a music venue in Manchester listed on soundcheck. 16 upcoming gigs, with line-ups including 4D, 4STR0, Fastlove and aalice and 2 more. See dates, start times and who's playing. 95 Cheetham Hill Rd, Cheetham Hill, Manchester M8 8PY.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Me Gusta Collective presents T.NO | Adele Tondu, Atiké, KATALYSSST, Obeka, T.NO |
 | Wed, 2 Dec 2026 | Calor Connect | DANCING WITH STANLEY, FOULMOUTH, Kuriboh, Qoqnut |
 | Thu, 3 Dec 2026 | VALIS 2.0 - The Modern Prometheus | Jarvis Bitcoin, S3ROC, Yyre, ZOLATEC |
 | Fri, 4 Dec 2026 | HEREAFTER 5th Birthday | 4D, Bobby O'Donnell, DUCK-E, Elleinad, Owen Drummond |
@@ -18,9 +17,10 @@ The DBA is a music venue in Manchester listed on soundcheck. 17 upcoming gigs, w
 | Fri, 18 Dec 2026 | FILTH XXXMAS | Connor (UK), Jarvis Bitcoin, Kuriboh, quarter ohm |
 | Sat, 19 Dec 2026 | RATRACE006 - LCN, Izzy Bolt, BBYBONG, T3NEYEZ + RESIDENTS | FOULMOUTH, Izzy Bolt, LCN, petra bomb |
 | Tue, 29 Dec 2026 | STUD | Danny Roach, Nick Charles |
+| Thu, 31 Dec 2026 | NEW QUEERS EVE 2026 |  |
 
 ## Address
 
 95 Cheetham Hill Rd, Cheetham Hill, Manchester M8 8PY, Manchester
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/the-dba/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/the-dba/)*

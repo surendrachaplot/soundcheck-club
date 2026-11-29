@@ -1,6 +1,6 @@
 # OMO (US)
 
-OMO (US) is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Moondog Cafe, Detroit on Fri, 4 Dec 2026.
+OMO (US) is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Moondog Cafe, Detroit on Fri, 4 Dec 2026.
 
 OMO (US) is a techno and experimental artist based in United States of America, with 30 gigs on soundcheck across Detroit. Often billed alongside Kuuma, RETCON and Seanni B. Next up: Moondog Cafe, Detroit on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ OMO (US) is a techno and experimental artist based in United States of America, 
 
 Kuuma, RETCON, Seanni B
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/omous/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/omous/)*

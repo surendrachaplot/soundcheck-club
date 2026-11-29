@@ -1,14 +1,13 @@
 # Orangerie Neukölln
 
-Orangerie Neukölln is a music venue in Berlin with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Behind the Groove with Bijon, Saulo & Friends" on Sat, 28 Nov 2026.
+Orangerie Neukölln is a music venue in Berlin with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Naked Grapes with MYKI" on Thu, 3 Dec 2026.
 
-Orangerie Neukölln is a music venue in Berlin listed on soundcheck. 8 upcoming gigs, with line-ups including aaandscha, Adri Alibi, Bijon and charli/e and 2 more. See dates, start times and who's playing. Schierker Str. 8, 12051 Berlin, Germany.
+Orangerie Neukölln is a music venue in Berlin listed on soundcheck. 7 upcoming gigs, with line-ups including aaandscha, Adri Alibi, charli/e and Chuki Juri and 2 more. See dates, start times and who's playing. Schierker Str. 8, 12051 Berlin, Germany.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Behind the Groove with Bijon, Saulo & Friends | Bijon, DJ Sanni, Jimmy Potts |
 | Thu, 3 Dec 2026 | Naked Grapes with MYKI | MYKI |
 | Thu, 10 Dec 2026 | Naked Grapes with charli/e | charli/e |
 | Sat, 12 Dec 2026 | Altered States with aaandscha, Chatbot Caro, Rapha b2b Green Ink | Green Ink, aaandscha |
@@ -21,4 +20,4 @@ Orangerie Neukölln is a music venue in Berlin listed on soundcheck. 8 upcoming 
 
 Schierker Str. 8, 12051 Berlin, Germany, Berlin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/orangerie-neuk-lln/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/orangerie-neuk-lln/)*

@@ -1,6 +1,6 @@
 # Tommy Chikara
 
-Tommy Chikara is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Shelter Amsterdam, Amsterdam on Sat, 2 Jan 2027.
+Tommy Chikara is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Shelter Amsterdam, Amsterdam on Sat, 2 Jan 2027.
 
 Tommy Chikara is a house and techno artist based in Netherlands, with 41 gigs on soundcheck across Amsterdam, Berlin, New York City and Paris. Often billed alongside Kyra Khaldi, Benjamin Berg and Hannecart. Next up: Shelter Amsterdam, Amsterdam on Sat 2 Jan.
 
@@ -25,4 +25,4 @@ Tommy Chikara is a house and techno artist based in Netherlands, with 41 gigs on
 
 Kyra Khaldi, Benjamin Berg, Hannecart
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tommychikara/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tommychikara/)*

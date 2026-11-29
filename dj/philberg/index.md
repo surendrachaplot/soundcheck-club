@@ -1,14 +1,13 @@
 # Phil Berg
 
-Phil Berg is a Techno and Club artist with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at H2o6, Riga on Sat, 28 Nov 2026.
+Phil Berg is a Techno and Club artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Village Underground Barcelona, Barcelona on Sat, 5 Dec 2026.
 
-Phil Berg is a techno and club artist based in Germany, with 170 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 56 more. Often billed alongside Lobster (NL), future.666 and Grace Dahl. Next up: H2o6, Riga on Sat 28 Nov.
+Phil Berg is a techno and club artist based in Germany, with 170 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 56 more. Often billed alongside Lobster (NL), future.666 and Grace Dahl. Next up: Village Underground Barcelona, Barcelona on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | H2o6 | Riga |
 | Sat, 5 Dec 2026 | Village Underground Barcelona | Barcelona |
 | Sun, 6 Dec 2026 | Studio Club Malaga | Malaga |
 | Sat, 12 Dec 2026 | RADION | Amsterdam |
@@ -19,6 +18,7 @@ Phil Berg is a techno and club artist based in Germany, with 170 gigs on soundch
 
 ## Recently played
 
+- H2o6, Riga · Sat, 28 Nov 2026
 - Crackhouse, Gdansk · Sat, 21 Nov 2026
 - Concept Haus, Manchester · Sat, 7 Nov 2026
 - Klub Progresja, Warsaw · Sat, 31 Oct 2026
@@ -26,10 +26,9 @@ Phil Berg is a techno and club artist based in Germany, with 170 gigs on soundch
 - AUX Club, Athens · Tue, 27 Oct 2026
 - Bajes Amsterdam, Amsterdam · Sat, 24 Oct 2026
 - Blast Galaxy, Amsterdam · Fri, 23 Oct 2026
-- TILLATEC, Amsterdam · Thu, 22 Oct 2026
 
 ## Shares bills with
 
 Lobster (NL), future.666, Grace Dahl
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/philberg/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/philberg/)*

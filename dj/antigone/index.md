@@ -1,6 +1,6 @@
 # Antigone
 
-Antigone is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at RSO.BERLIN, Berlin on Sat, 28 Nov 2026.
+Antigone is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at RSO.BERLIN, Berlin on Sat, 28 Nov 2026.
 
 Antigone is a techno and house artist based in France, with 94 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 40 more. Often billed alongside Parallx, Bours? and Afem Syko. Next up: RSO.BERLIN, Berlin on Sat 28 Nov.
 
@@ -17,6 +17,7 @@ Antigone is a techno and house artist based in France, with 94 gigs on soundchec
 
 ## Recently played
 
+- RSO.BERLIN, Berlin · Sat, 28 Nov 2026
 - Reactor Shanghai, Shanghai · Sat, 24 Oct 2026
 - Hotel Arena, Amsterdam · Wed, 21 Oct 2026
 - VENT, Tokyo · Fri, 18 Sept 2026
@@ -24,10 +25,9 @@ Antigone is a techno and house artist based in France, with 94 gigs on soundchec
 - Keppel Road Warehouse, Singapore · Sat, 20 Jun 2026
 - Faust, Seoul · Sat, 6 Jun 2026
 - Klymax Discotheque, Bali · Fri, 17 Apr 2026
-- Klymax Discotheque, Bali · Fri, 17 Apr 2026
 
 ## Shares bills with
 
 Parallx, Bours?, Afem Syko
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/antigone/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/antigone/)*

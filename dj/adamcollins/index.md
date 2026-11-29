@@ -1,14 +1,15 @@
 # Adam Collins
 
-Adam Collins is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Lion's Den, Miami on Thu, 3 Dec 2026.
+Adam Collins is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lion's Den, Miami on Thu, 3 Dec 2026.
 
-Adam Collins is a house and techno artist based in United States of America, with 47 gigs on soundcheck across Amsterdam, Beijing, Berlin and Ibiza and 15 more. Often billed alongside AMO, Corrina and Grant Dell. Next up: Lion's Den, Miami on Thu 3 Dec.
+Adam Collins is a house and techno artist based in United States of America, with 48 gigs on soundcheck across Amsterdam, Beijing, Berlin and Ibiza and 15 more. Often billed alongside AMO, Corrina and Grant Dell. Next up: Lion's Den, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | Lion's Den | Miami |
+| Fri, 4 Dec 2026 | MAD Radio NYC | New York City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Adam Collins is a house and techno artist based in United States of America, wit
 
 AMO, Corrina, Grant Dell
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adamcollins/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adamcollins/)*

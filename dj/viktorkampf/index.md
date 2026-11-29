@@ -1,6 +1,6 @@
 # Viktor Kampf
 
-Viktor Kampf is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Sensorium, Berlin on Wed, 16 Dec 2026.
+Viktor Kampf is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Sensorium, Berlin on Wed, 16 Dec 2026.
 
 Viktor Kampf is a techno and tech house artist based in Germany, with 111 gigs on soundcheck across Berlin and Brussels. Often billed alongside Ilyas S, Camilla Tarantino and PETDuo. Next up: Sensorium, Berlin on Wed 16 Dec.
 
@@ -27,4 +27,4 @@ Viktor Kampf is a techno and tech house artist based in Germany, with 111 gigs o
 
 Ilyas S, Camilla Tarantino, PETDuo
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/viktorkampf/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/viktorkampf/)*

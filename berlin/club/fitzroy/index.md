@@ -1,6 +1,6 @@
 # Fitzroy
 
-Fitzroy is a music venue in Berlin with 11 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Bruits x Scam" on Sun, 29 Nov 2026.
+Fitzroy is a music venue in Berlin with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Bruits x Scam" on Sun, 29 Nov 2026.
 
 Fitzroy is a music venue in Berlin listed on soundcheck. 11 upcoming gigs, with line-ups including ADNS, Ahni, Amowia and angelboy and 2 more. See dates, start times and who's playing. Holzmarktstraße 15, 10179 Berlin, Germany.
 
@@ -23,4 +23,4 @@ Fitzroy is a music venue in Berlin listed on soundcheck. 11 upcoming gigs, with 
 
 Holzmarktstraße 15, 10179 Berlin, Germany, Berlin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/fitzroy/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/fitzroy/)*

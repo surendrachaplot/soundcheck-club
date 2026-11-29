@@ -1,6 +1,6 @@
 # teller
 
-teller is a music venue in Seoul with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Giegling Seoul After" on Sun, 29 Nov 2026.
+teller is a music venue in Seoul with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Giegling Seoul After" on Sun, 29 Nov 2026.
 
 teller is a music venue in Seoul listed on soundcheck. 10 upcoming gigs, with line-ups including Baso, Cristian Sarde, Dakim and Don Chich and 2 more. See dates, start times and who's playing. B1, 39, Usadan-ro, Yongsan-gu, Seoul.
 
@@ -23,4 +23,4 @@ teller is a music venue in Seoul listed on soundcheck. 10 upcoming gigs, with li
 
 B1, 39, Usadan-ro, Yongsan-gu, Seoul, Seoul
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/teller/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/teller/)*

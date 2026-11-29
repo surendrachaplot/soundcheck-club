@@ -1,14 +1,13 @@
 # Rhadoo
 
-Rhadoo is a Minimal and House artist with 11 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Estadio Fray Nano , Mexico City on Sat, 28 Nov 2026.
+Rhadoo is a Minimal and House artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Club Guesthouse, Bucharest on Sat, 5 Dec 2026.
 
-Rhadoo is a minimal and house artist based in Romania, with 202 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 42 more. Often billed alongside Petre Inspirescu, Raresh and Cap. Next up: TBA - Estadio Fray Nano , Mexico City on Sat 28 Nov.
+Rhadoo is a minimal and house artist based in Romania, with 202 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 42 more. Often billed alongside Petre Inspirescu, Raresh and Cap. Next up: Club Guesthouse, Bucharest on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | TBA - Estadio Fray Nano  | Mexico City |
 | Sat, 5 Dec 2026 | Club Guesthouse | Bucharest |
 | Fri, 11 Dec 2026 | fi | Cologne |
 | Sat, 12 Dec 2026 | fabric | London |
@@ -22,6 +21,7 @@ Rhadoo is a minimal and house artist based in Romania, with 202 gigs on soundche
 
 ## Recently played
 
+- TBA - Estadio Fray Nano , Mexico City · Sat, 28 Nov 2026
 - Nowadays, New York City · Sat, 21 Nov 2026
 - essaim, Paris · Sun, 15 Nov 2026
 - Sonnenraum, Berlin · Sat, 14 Nov 2026
@@ -29,10 +29,9 @@ Rhadoo is a minimal and house artist based in Romania, with 202 gigs on soundche
 - The White Hotel, Manchester · Sun, 1 Nov 2026
 - Les Enfants Brillants, Barcelona · Fri, 30 Oct 2026
 - Under Bron, Stockholm · Sat, 10 Oct 2026
-- Les Beaux-Arts de Marseille - Inseamm., Marseille · Fri, 9 Oct 2026
 
 ## Shares bills with
 
 Petre Inspirescu, Raresh, Cap
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rhadoo/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rhadoo/)*

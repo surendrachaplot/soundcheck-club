@@ -1,6 +1,6 @@
 # Light.aka
 
-Light.aka is a Drum & Bass and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at UTOPIA / DYSTOPIA, Tokyo on Fri, 4 Dec 2026.
+Light.aka is a Drum & Bass and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at UTOPIA / DYSTOPIA, Tokyo on Fri, 4 Dec 2026.
 
 Light.aka is a drum & bass and house artist based in Japan, with 23 gigs on soundcheck across Osaka and Tokyo. Often billed alongside DADO, KEiTA and SN_Yeah. Next up: UTOPIA / DYSTOPIA, Tokyo on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Light.aka is a drum & bass and house artist based in Japan, with 23 gigs on soun
 
 DADO, KEiTA, SN_Yeah
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/light.aka/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/light.aka/)*

@@ -1,14 +1,13 @@
 # Fish56Octagon
 
-Fish56Octagon is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Electric Bristol, Bristol on Sat, 28 Nov 2026.
+Fish56Octagon is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Mint Warehouse, Leeds on Fri, 4 Dec 2026.
 
-Fish56Octagon is a house and techno artist based in United Kingdom, with 77 gigs on soundcheck across Adelaide, Amsterdam, Austria and Bangalore and 31 more. Often billed alongside Badger (UK), Ben Hemsley and 4am Kru. Next up: Electric Bristol, Bristol on Sat 28 Nov.
+Fish56Octagon is a house and techno artist based in United Kingdom, with 77 gigs on soundcheck across Adelaide, Amsterdam, Austria and Bangalore and 31 more. Often billed alongside Badger (UK), Ben Hemsley and 4am Kru. Next up: Mint Warehouse, Leeds on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Electric Bristol | Bristol |
 | Fri, 4 Dec 2026 | Mint Warehouse | Leeds |
 | Sat, 5 Dec 2026 | TBA - Foothills of Nandi, Karahalli | Bangalore |
 | Sat, 12 Dec 2026 | OST | Berlin |
@@ -20,6 +19,7 @@ Fish56Octagon is a house and techno artist based in United Kingdom, with 77 gigs
 
 ## Recently played
 
+- Electric Bristol, Bristol · Sat, 28 Nov 2026
 - Digital, Newcastle · Fri, 27 Nov 2026
 - DRUMSHEDS, London · Sat, 31 Oct 2026
 - TBA - Palais Nottingham, Nottingham · Fri, 30 Oct 2026
@@ -27,10 +27,9 @@ Fish56Octagon is a house and techno artist based in United Kingdom, with 77 gigs
 - The Dome, Liverpool · Sat, 10 Oct 2026
 - Rowans Tenpin Bowl, London · Thu, 17 Sept 2026
 - Index, Dublin · Fri, 7 Aug 2026
-- Rowans Tenpin Bowl, London · Thu, 4 Jun 2026
 
 ## Shares bills with
 
 Badger (UK), Ben Hemsley, 4am Kru
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fish56octagon/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fish56octagon/)*

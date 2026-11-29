@@ -1,14 +1,13 @@
 # Roman Flügel
 
-Roman Flügel is a Techno and House artist with 11 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Bassiani, Tbilisi on Sat, 28 Nov 2026.
+Roman Flügel is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Faith in Strangers, South-east on Fri, 4 Dec 2026.
 
-Roman Flügel is a techno and house artist based in Germany, with 239 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 80 more. Often billed alongside Gerd Janson, Sven Vath and Ivan Smagghe. Next up: Bassiani, Tbilisi on Sat 28 Nov.
+Roman Flügel is a techno and house artist based in Germany, with 239 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 80 more. Often billed alongside Gerd Janson, Sven Vath and Ivan Smagghe. Next up: Faith in Strangers, South East on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Bassiani | Tbilisi |
 | Fri, 4 Dec 2026 | Faith in Strangers | South-east |
 | Sat, 5 Dec 2026 | DRUMSHEDS | London |
 | Sat, 5 Dec 2026 | DRUMSHEDS | London |
@@ -22,6 +21,7 @@ Roman Flügel is a techno and house artist based in Germany, with 239 gigs on so
 
 ## Recently played
 
+- Bassiani, Tbilisi · Sat, 28 Nov 2026
 - Minimüzikhol, Istanbul · Fri, 27 Nov 2026
 - Distillery, Leipzig · Sat, 21 Nov 2026
 - GASHOUDER, Amsterdam · Tue, 17 Nov 2026
@@ -29,10 +29,9 @@ Roman Flügel is a techno and house artist based in Germany, with 239 gigs on so
 - WOMB, Tokyo · Fri, 13 Nov 2026
 - Modeci, Seoul · Thu, 12 Nov 2026
 - RASA, Singapore · Fri, 6 Nov 2026
-- Berghain | Panorama Bar | Säule, Berlin · Sat, 31 Oct 2026
 
 ## Shares bills with
 
 Gerd Janson, Sven Vath, Ivan Smagghe
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/romanflugel/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/romanflugel/)*

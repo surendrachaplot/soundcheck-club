@@ -14,8 +14,8 @@ Korrupt 131 at Chausseestrasse 131 on Fri 4 Dec, Berlin. 7 artists: Benua, Blck-
 - Blck-Swan
 - H7 (3)
 - PUSMUS
-- PyjamaMama
 - sallah
+- Seviliya
 - The Kiss
 
 *Source: [soundcheck](https://soundcheck.club/e/2584032-korrupt-131-at-chausseestrasse-131/)*

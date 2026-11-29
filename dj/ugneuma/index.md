@@ -1,19 +1,19 @@
 # Ugnė Uma
 
-Ugnė Uma is a Experimental and Electronica artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at MaHalla, Berlin on Sat, 28 Nov 2026.
+Ugnė Uma is a Experimental and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Various Venues (EartH theatre, Cafe OTO, ORMSIDE Projects), London on Thu, 18 Feb 2027.
 
-Ugnė Uma is an experimental and electronica artist based in Lithuania, with 10 gigs on soundcheck across Berlin, Bristol, London and Manchester and 3 more. Often billed alongside Buttechno, feeo and James Holden. Next up: MaHalla, Berlin on Sat 28 Nov.
+Ugnė Uma is an experimental and electronica artist based in Lithuania, with 10 gigs on soundcheck across Berlin, Bristol, London and Manchester and 3 more. Often billed alongside Buttechno, feeo and James Holden. Next up: TBA - Various Venues (EartH theatre, Cafe OTO, ORMSIDE Projects), London on Thu 18 Feb.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | MaHalla | Berlin |
 | Thu, 18 Feb 2027 | TBA - Various Venues (EartH theatre, Cafe OTO, ORMSIDE Projects) | London |
 | Sun, 21 Feb 2027 | EartH | London |
 
 ## Recently played
 
+- MaHalla, Berlin · Sat, 28 Nov 2026
 - TBA - Multiple Venues, Vienna · Fri, 4 Sept 2026
 - Aktionshaus, Berlin · Sat, 27 Jun 2026
 - Lafayette Anticipations, Paris · Tue, 5 May 2026
@@ -26,4 +26,4 @@ Ugnė Uma is an experimental and electronica artist based in Lithuania, with 10 
 
 Buttechno, feeo, James Holden
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ugneuma/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ugneuma/)*

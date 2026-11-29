@@ -1,6 +1,6 @@
 # microtear
 
-microtear is a Club and Hardcore artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Skylight Warehouse, Vancouver on Fri, 11 Dec 2026.
+microtear is a Club and Hardcore artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Skylight Warehouse, Vancouver on Fri, 11 Dec 2026.
 
 microtear is a club and hardcore artist based in Canada, with 9 gigs on soundcheck across Vancouver. Often billed alongside BINKY, soratora and Bÿständer. Next up: Skylight Warehouse, Vancouver on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ microtear is a club and hardcore artist based in Canada, with 9 gigs on soundche
 
 BINKY, soratora, Bÿständer
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/microtear/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/microtear/)*

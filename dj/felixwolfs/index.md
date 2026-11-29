@@ -1,6 +1,6 @@
 # Felix Wolfs
 
-Felix Wolfs is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Funkhaus Wien, Vienna on Fri, 4 Dec 2026.
+Felix Wolfs is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Funkhaus Wien, Vienna on Fri, 4 Dec 2026.
 
 Felix Wolfs is a disco and house artist based in Austria, with 4 gigs on soundcheck across Bratislava and Vienna. Often billed alongside André Dancekowski, Ariane V and BALI G. Next up: Funkhaus Wien, Vienna on Fri 4 Dec.
 
@@ -20,4 +20,4 @@ Felix Wolfs is a disco and house artist based in Austria, with 4 gigs on soundch
 
 André Dancekowski, Ariane V, BALI G
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/felixwolfs/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/felixwolfs/)*

@@ -1,14 +1,13 @@
 # Melody RA+RE
 
-Melody RA+RE is a House and Electro artist with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at NUMBER 90 LONDON, London on Sat, 28 Nov 2026.
+Melody RA+RE is a House and Electro artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at radial, London on Sat, 12 Dec 2026.
 
-Melody RA+RE is a house and electro artist based in France, with 133 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 31 more. Often billed alongside Dr Banana, The Ghost and Truly Madly. Next up: NUMBER 90 LONDON, London on Sat 28 Nov.
+Melody RA+RE is a house and electro artist based in France, with 133 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 31 more. Often billed alongside Dr Banana, The Ghost and Truly Madly. Next up: radial, London on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | NUMBER 90 LONDON | London |
 | Sat, 12 Dec 2026 | radial | London |
 | Sat, 19 Dec 2026 | Le 211 | Paris |
 | Thu, 31 Dec 2026 | E1 | London |
@@ -17,6 +16,7 @@ Melody RA+RE is a house and electro artist based in France, with 133 gigs on sou
 
 ## Recently played
 
+- NUMBER 90 LONDON, London · Sat, 28 Nov 2026
 - Rex Club, Paris · Sat, 24 Oct 2026
 - Klaproos, Amsterdam · Fri, 23 Oct 2026
 - Distrikt, Leeds · Sat, 17 Oct 2026
@@ -24,10 +24,9 @@ Melody RA+RE is a house and electro artist based in France, with 133 gigs on sou
 - Aviva Studios, Manchester · Fri, 9 Oct 2026
 - NUMBER 90 LONDON, London · Sat, 3 Oct 2026
 - Hotel Butterfly, Rome · Wed, 23 Sept 2026
-- UNO MALTA, Malta · Fri, 18 Sept 2026
 
 ## Shares bills with
 
 Dr Banana, The Ghost, Truly Madly
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/melodyrare/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/melodyrare/)*

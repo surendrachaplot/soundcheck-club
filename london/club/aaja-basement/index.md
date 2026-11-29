@@ -1,14 +1,13 @@
 # Aaja Basement
 
-Aaja Basement is a music venue in London with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Marco Simioni & Delta Machina (Live on AAJA Radio)" on Sun, 29 Nov 2026.
+Aaja Basement is a music venue in London with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Corefusion X This Thing Of Ours - MERRY CORE-MAS" on Fri, 4 Dec 2026.
 
-Aaja Basement is a music venue in London listed on soundcheck. 5 upcoming gigs, with line-ups including AMAR (UK), DELARA, Drinks On Me and fae (UK) and 2 more. See dates, start times and who's playing. 63 - 69 Deptford High Streeet, Basement of, accessed via Comet Place. SE8 4EP.
+Aaja Basement is a music venue in London listed on soundcheck. 4 upcoming gigs, with line-ups including AMAR (UK), DELARA, Drinks On Me and fae (UK) and 2 more. See dates, start times and who's playing. 63 - 69 Deptford High Streeet, Basement of, accessed via Comet Place. SE8 4EP.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Marco Simioni & Delta Machina (Live on AAJA Radio) | Marco Simioni |
 | Fri, 4 Dec 2026 | Corefusion X This Thing Of Ours - MERRY CORE-MAS |  |
 | Sat, 5 Dec 2026 | The Healing Process 013: Plus One | Drinks On Me, SHIFT K3Y, Stresshead |
 | Fri, 11 Dec 2026 | sWARM signals x MID WEEK SESSION presents HYPHAE | AMAR (UK), DELARA, GOIA AMO, Jordan K Joseph, Juan San Lucas, Love Sensation, Modlar, PAVEL__, Yazmin (UK), metrologic |
@@ -18,4 +17,4 @@ Aaja Basement is a music venue in London listed on soundcheck. 5 upcoming gigs, 
 
 63 - 69 Deptford High Streeet, Basement of, accessed via Comet Place. SE8 4EP, London
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/aaja-basement/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/aaja-basement/)*

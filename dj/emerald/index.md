@@ -1,14 +1,13 @@
 # Emerald
 
-Emerald is a House and Garage artist with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at The Love Inn, Bristol on Sat, 28 Nov 2026.
+Emerald is a House and Garage artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Umusic Shop Camden, London on Thu, 10 Dec 2026.
 
-Emerald is a house and garage artist based in United Kingdom, with 78 gigs on soundcheck across Amsterdam, Barcelona, Brighton and Bristol and 14 more. Often billed alongside Special Request, Aletha and Amaliah. Next up: The Love Inn, Bristol on Sat 28 Nov.
+Emerald is a house and garage artist based in United Kingdom, with 78 gigs on soundcheck across Amsterdam, Barcelona, Brighton and Bristol and 14 more. Often billed alongside Special Request, Aletha and Amaliah. Next up: Umusic Shop Camden, London on Thu 10 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | The Love Inn | Bristol |
 | Thu, 10 Dec 2026 | Umusic Shop Camden | London |
 | Fri, 18 Dec 2026 | Club Empire | London |
 | Thu, 31 Dec 2026 | E1 | London |
@@ -17,6 +16,7 @@ Emerald is a house and garage artist based in United Kingdom, with 78 gigs on so
 
 ## Recently played
 
+- The Love Inn, Bristol · Sat, 28 Nov 2026
 - The Fox and Firkin, London · Sat, 21 Nov 2026
 - FORGE, Sheffield · Sun, 25 Oct 2026
 - Zwart Goud Record Store, Amsterdam · Wed, 21 Oct 2026
@@ -24,10 +24,9 @@ Emerald is a house and garage artist based in United Kingdom, with 78 gigs on so
 - Gaffe, London · Sat, 12 Sept 2026
 - Shibuya Club Ball, Tokyo · Fri, 31 Jul 2026
 - Document, Bristol · Sat, 11 Jul 2026
-- The Cause, London · Sat, 6 Jun 2026
 
 ## Shares bills with
 
 Special Request, Aletha, Amaliah
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/emerald/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/emerald/)*

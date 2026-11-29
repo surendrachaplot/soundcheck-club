@@ -1,6 +1,6 @@
 # Atsushi Maeda
 
-Atsushi Maeda is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Oath, Tokyo on Mon, 30 Nov 2026.
+Atsushi Maeda is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Oath, Tokyo on Mon, 30 Nov 2026.
 
 Atsushi Maeda is a techno and house artist based in Japan, with 35 gigs on soundcheck across Bangkok, Hanoi, Hong Kong and Kuala Lumpur and 12 more. Often billed alongside Nao(rural), Toner(JP) and DJ Healthy. Next up: Oath, Tokyo on Mon 30 Nov.
 
@@ -27,4 +27,4 @@ Atsushi Maeda is a techno and house artist based in Japan, with 35 gigs on sound
 
 Nao(rural), Toner(JP), DJ Healthy
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/atsushimaeda/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/atsushimaeda/)*

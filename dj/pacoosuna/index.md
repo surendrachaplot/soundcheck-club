@@ -1,6 +1,6 @@
 # Paco Osuna
 
-Paco Osuna is a Tech House and House artist with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Jolene Downtown Miami, Miami on Tue, 1 Dec 2026.
+Paco Osuna is a Tech House and House artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Jolene Downtown Miami, Miami on Tue, 1 Dec 2026.
 
 Paco Osuna is a tech house and house artist based in Spain, with 261 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 55 more. Often billed alongside The Martinez Brothers, Melanie Ribbe and Marco Carola. Next up: Jolene Downtown Miami, Miami on Tue 1 Dec.
 
@@ -33,4 +33,4 @@ Paco Osuna is a tech house and house artist based in Spain, with 261 gigs on sou
 
 The Martinez Brothers, Melanie Ribbe, Marco Carola
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pacoosuna/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pacoosuna/)*

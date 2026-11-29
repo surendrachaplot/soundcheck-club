@@ -1,6 +1,6 @@
 # SANTØS
 
-SANTØS is a Techno and Industrial artist with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Tirana Olympic Park, Tirana on Sun, 29 Nov 2026.
+SANTØS is a Techno and Industrial artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tirana Olympic Park, Tirana on Sun, 29 Nov 2026.
 
 SANTØS is a techno and industrial artist based in Netherlands, with 119 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 37 more. Often billed alongside KARAH, KLOFAMA and 6EJOU. Next up: Tirana Olympic Park, Tirana on Sun 29 Nov.
 
@@ -31,4 +31,4 @@ SANTØS is a techno and industrial artist based in Netherlands, with 119 gigs on
 
 KARAH, KLOFAMA, 6EJOU
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/santos-nl/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/santos-nl/)*

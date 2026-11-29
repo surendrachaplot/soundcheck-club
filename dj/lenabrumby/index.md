@@ -1,6 +1,6 @@
 # Lena Brumby
 
-Lena Brumby is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Paloma, Berlin on Sat, 5 Dec 2026.
+Lena Brumby is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Paloma, Berlin on Sat, 5 Dec 2026.
 
 Lena Brumby is a house and techno artist based in Germany, with 49 gigs on soundcheck across Berlin. Often billed alongside Jessamine, Alex.Do and Rodmin. Next up: Paloma, Berlin on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Lena Brumby is a house and techno artist based in Germany, with 49 gigs on sound
 
 Jessamine, Alex.Do, Rodmin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lenabrumby/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lenabrumby/)*

@@ -1,6 +1,6 @@
 # LIIA
 
-LIIA is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Aldea Club, Bratislava on Fri, 4 Dec 2026.
+LIIA is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Aldea Club, Bratislava on Fri, 4 Dec 2026.
 
 LIIA is a techno and tech house artist based in Australia, with 60 gigs on soundcheck across Beijing, Bratislava, Melbourne and New South Wales and 1 more. Often billed alongside Bryan Ro, Manu Neves and Ravi Luchesi. Next up: Aldea Club, Bratislava on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ LIIA is a techno and tech house artist based in Australia, with 60 gigs on sound
 
 Bryan Ro, Manu Neves, Ravi Luchesi
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/liia/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/liia/)*

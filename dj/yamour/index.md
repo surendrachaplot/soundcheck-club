@@ -1,14 +1,13 @@
 # Yamour
 
-Yamour is a House and Techno artist with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Graphic Hangang, Seoul on Sat, 28 Nov 2026.
+Yamour is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at teller, Seoul on Sun, 29 Nov 2026.
 
-Yamour is a house and techno artist based in Germany, with 189 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Auckland and 46 more. Often billed alongside Konstantin, Edward and Leafar Legov. Next up: Graphic Hangang, Seoul on Sat 28 Nov.
+Yamour is a house and techno artist based in Germany, with 189 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Auckland and 46 more. Often billed alongside Konstantin, Edward and Leafar Legov. Next up: teller, Seoul on Sun 29 Nov.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Graphic Hangang | Seoul |
 | Sun, 29 Nov 2026 | teller | Seoul |
 | Fri, 4 Dec 2026 | TBA | Sydney |
 | Sat, 5 Dec 2026 | TBA | Melbourne |
@@ -21,6 +20,7 @@ Yamour is a house and techno artist based in Germany, with 189 gigs on soundchec
 
 ## Recently played
 
+- Graphic Hangang, Seoul · Sat, 28 Nov 2026
 - VENT, Tokyo · Fri, 27 Nov 2026
 - Doka, Amsterdam · Sat, 21 Nov 2026
 - Gaffe, London · Fri, 13 Nov 2026
@@ -28,10 +28,9 @@ Yamour is a house and techno artist based in Germany, with 189 gigs on soundchec
 - FVTVR, Paris · Fri, 6 Nov 2026
 - Shelter Amsterdam, Amsterdam · Sun, 25 Oct 2026
 - Klaproos, Amsterdam · Sun, 25 Oct 2026
-- Seaseaclub Barcelona, Barcelona · Sat, 10 Oct 2026
 
 ## Shares bills with
 
 Konstantin, Edward, Leafar Legov
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yamour/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yamour/)*

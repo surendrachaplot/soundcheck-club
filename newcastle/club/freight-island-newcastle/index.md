@@ -1,6 +1,6 @@
 # Freight Island Newcastle
 
-Freight Island Newcastle is a music venue in Newcastle with 15 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "FUCHSIA NIGHTS" on Sat, 28 Nov 2026.
+Freight Island Newcastle is a music venue in Newcastle with 15 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "RHYTHM TONIC" on Fri, 4 Dec 2026.
 
 Freight Island Newcastle is a music venue in Newcastle listed on soundcheck. 15 upcoming gigs. See dates, start times and who's playing. 54 Newgate St, Newcastle upon Tyne NE1 5RQ.
 
@@ -8,7 +8,6 @@ Freight Island Newcastle is a music venue in Newcastle listed on soundcheck. 15 
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | FUCHSIA NIGHTS |  |
 | Fri, 4 Dec 2026 | RHYTHM TONIC |  |
 | Sat, 5 Dec 2026 | FUCHSIA NIGHTS |  |
 | Fri, 11 Dec 2026 | RHYTHM TONIC |  |
@@ -18,9 +17,10 @@ Freight Island Newcastle is a music venue in Newcastle listed on soundcheck. 15 
 | Fri, 1 Jan 2027 | RHYTHM TONIC |  |
 | Fri, 8 Jan 2027 | RHYTHM TONIC |  |
 | Fri, 15 Jan 2027 | RHYTHM TONIC |  |
+| Fri, 22 Jan 2027 | RHYTHM TONIC |  |
 
 ## Address
 
 54 Newgate St, Newcastle upon Tyne NE1 5RQ, Newcastle
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/newcastle/club/freight-island-newcastle/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/newcastle/club/freight-island-newcastle/)*

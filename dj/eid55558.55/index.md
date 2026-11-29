@@ -1,8 +1,8 @@
 # eid55558.55
 
-eid55558.55 is a Bass and Hardcore artist with 1 upcoming gig listed on soundcheck as of Mon, 23 Nov 2026. Next at RSO.BERLIN, Berlin on Sat, 23 Jan 2027.
+eid55558.55 is a Bass and Hardcore artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at RSO.BERLIN, Berlin on Sat, 23 Jan 2027.
 
-eid55558.55 is a bass and hardcore artist based in Mongolia, with 3 gigs on soundcheck across Beijing, Berlin and Shanghai. Often billed alongside ABADIR, DISCIPLINE and Darcy. Next up: RSO.BERLIN, Berlin on Sat 23 Jan.
+eid55558.55 is a bass and hardcore artist based in Mongolia, with 3 gigs on soundcheck across Beijing, Berlin and Shanghai. Often billed alongside ABADIR, Bclip and DISCIPLINE. Next up: RSO.BERLIN, Berlin on Sat 23 Jan.
 
 ## Upcoming shows
 
@@ -17,6 +17,6 @@ eid55558.55 is a bass and hardcore artist based in Mongolia, with 3 gigs on soun
 
 ## Shares bills with
 
-ABADIR, DISCIPLINE, Darcy
+ABADIR, Bclip, DISCIPLINE
 
-*Updated Mon, 23 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eid55558.55/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eid55558.55/)*

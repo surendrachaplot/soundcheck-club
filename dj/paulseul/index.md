@@ -1,20 +1,20 @@
 # Paul Seul
 
-Paul Seul is a Techno and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Depot Mayfield, Manchester on Sat, 28 Nov 2026.
+Paul Seul is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Le Grand Sud, Lille on Fri, 18 Dec 2026.
 
-Paul Seul is a techno and hardcore artist based in France, with 60 gigs on soundcheck across Amsterdam, Basel, Beijing and Berlin and 23 more. Often billed alongside Lolalita, Von Bikräv and Gabber Eleganza. Next up: Depot Mayfield, Manchester on Sat 28 Nov.
+Paul Seul is a techno and hardcore artist based in France, with 60 gigs on soundcheck across Amsterdam, Basel, Beijing and Berlin and 23 more. Often billed alongside Lolalita, Von Bikräv and Gabber Eleganza. Next up: Le Grand Sud, Lille on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Depot Mayfield | Manchester |
 | Fri, 18 Dec 2026 | Le Grand Sud | Lille |
 | Sat, 19 Dec 2026 | DRUMSHEDS | London |
 | Sat, 19 Dec 2026 | DRUMSHEDS | London |
 
 ## Recently played
 
+- Depot Mayfield, Manchester · Sat, 28 Nov 2026
 - La Machine Du Moulin Rouge, Paris · Sat, 7 Nov 2026
 - The Cause, London · Fri, 6 Nov 2026
 - Le Cargö, West · Wed, 7 Oct 2026
@@ -22,10 +22,9 @@ Paul Seul is a techno and hardcore artist based in France, with 60 gigs on sound
 - OIL Club, Shenzhen · Sat, 22 Aug 2026
 - Final, Taipei · Fri, 21 Aug 2026
 - Pillbox Beijing, Beijing · Fri, 14 Aug 2026
-- ILLUM, Shanghai · Fri, 14 Aug 2026
 
 ## Shares bills with
 
 Lolalita, Von Bikräv, Gabber Eleganza
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/paulseul/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/paulseul/)*

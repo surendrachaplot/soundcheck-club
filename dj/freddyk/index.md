@@ -1,6 +1,6 @@
 # Freddy K
 
-Freddy K is a Techno and House artist with 15 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
+Freddy K is a Techno and House artist with 15 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
 
 Freddy K is a techno and house artist based in Germany, with 328 gigs on soundcheck across Alicante, Amsterdam, Antwerp and Athens and 83 more. Often billed alongside Alarico, Blasha & Allatt and Ogazón. Next up: MFCC Arena, Malta on Fri 4 Dec.
 
@@ -36,4 +36,4 @@ Freddy K is a techno and house artist based in Germany, with 328 gigs on soundch
 
 Alarico, Blasha & Allatt, Ogazón
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/freddyk/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/freddyk/)*

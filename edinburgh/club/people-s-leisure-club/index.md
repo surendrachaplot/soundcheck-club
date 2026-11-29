@@ -1,14 +1,13 @@
 # People's Leisure Club
 
-People's Leisure Club is a music venue in Edinburgh with 23 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Day & Night Party - 8 Years of DRIFT" on Sat, 28 Nov 2026.
+People's Leisure Club is a music venue in Edinburgh with 23 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Cold Ones" on Sun, 29 Nov 2026.
 
-People's Leisure Club is a music venue in Edinburgh listed on soundcheck. 23 upcoming gigs, with line-ups including FLIPSIDE., Big Miz, Bolam and BORLEY and 2 more. See dates, start times and who's playing. 45 Lothian Street, Edinburgh, EH1 1HB.
+People's Leisure Club is a music venue in Edinburgh listed on soundcheck. 23 upcoming gigs, with line-ups including ACHIRĀ, Big Miz, BORLEY and CU-SITH and 2 more. See dates, start times and who's playing. 45 Lothian Street, Edinburgh, EH1 1HB.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Day & Night Party - 8 Years of DRIFT | BPK (1), Bolam, Caligari_, Cornetta, FLIPSIDE., Jedda, Kami-O, Kitsta, Louspresso, Mod Sens, Nikki Guild, SSID, Vinyl Voyages |
 | Sun, 29 Nov 2026 | Cold Ones | DJ Cheers, Lietzsche, Yas Mine, daiz.y |
 | Thu, 3 Dec 2026 | ELEMENTS: Neon | BORLEY, PASO |
 | Fri, 4 Dec 2026 | Box Energy // DJ ESP Woody McBride (LIVE) // Jack Brown & Rueben Hughson | Jack Brown, Woody McBride |
@@ -18,9 +17,10 @@ People's Leisure Club is a music venue in Edinburgh listed on soundcheck. 23 upc
 | Fri, 11 Dec 2026 | La Beat Soul Club |  |
 | Sat, 12 Dec 2026 | Acid Kantina 1st Birthday | Lord Of The Isles |
 | Sat, 12 Dec 2026 | Fangs Disco Club: Office Christmas Party | Davie Miller, Jacuzzi General, Lara Sinclair, WOE is us |
+| Sun, 13 Dec 2026 | Mini Voyage with Other Lands, Low Season, Dam Ru |  |
 
 ## Address
 
 45 Lothian Street, Edinburgh, EH1 1HB, Edinburgh
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/edinburgh/club/people-s-leisure-club/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/edinburgh/club/people-s-leisure-club/)*

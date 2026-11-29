@@ -1,18 +1,18 @@
 # Day-Mar
 
-Day-Mar is a Hardcore and Gabber artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Fabrik, Madrid on Sat, 28 Nov 2026.
+Day-Mar is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Fabrik, Madrid on Sat, 19 Dec 2026.
 
-Day-Mar is a hardcore and gabber artist based in Netherlands, with 8 gigs on soundcheck across Amsterdam, Berlin, Cologne and Frankfurt and 3 more. Often billed alongside Korsakoff, Marc Acardipane and Ophidian. Next up: Fabrik, Madrid on Sat 28 Nov.
+Day-Mar is a hardcore and gabber artist based in Netherlands, with 8 gigs on soundcheck across Amsterdam, Berlin, Cologne and Frankfurt and 3 more. Often billed alongside Korsakoff, Marc Acardipane and Ophidian. Next up: Fabrik, Madrid on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Fabrik | Madrid |
 | Sat, 19 Dec 2026 | Fabrik | Madrid |
 
 ## Recently played
 
+- Fabrik, Madrid · Sat, 28 Nov 2026
 - TBA - Vienna, Vienna · Sat, 14 Feb 2026
 - P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt · Sat, 30 Aug 2025
 - Hemkade 48, Amsterdam · Sat, 26 Oct 2024
@@ -24,4 +24,4 @@ Day-Mar is a hardcore and gabber artist based in Netherlands, with 8 gigs on sou
 
 Korsakoff, Marc Acardipane, Ophidian
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/day-mar/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/day-mar/)*

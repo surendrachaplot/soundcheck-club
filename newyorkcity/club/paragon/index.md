@@ -1,14 +1,13 @@
 # Paragon
 
-Paragon is a music venue in New York City with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Pressure: Derrick Carter, Charlene Incarnate (Live), Rush Davis + Play Me Techno" on Sat, 28 Nov 2026.
+Paragon is a music venue in New York City with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Paradiso: Baltra, No_4mat, S4M23 + SINCERELY x SKIN2SKIN" on Fri, 4 Dec 2026.
 
-Paragon is a music venue in New York City listed on soundcheck. 10 upcoming gigs, with line-ups including 550am, _bbyboi, Adelaide and ALI IRL and 2 more. See dates, start times and who's playing. 990 Broadway Brooklyn, NY.
+Paragon is a music venue in New York City listed on soundcheck. 9 upcoming gigs, with line-ups including 550am, _bbyboi, Adelaide and ALI IRL and 2 more. See dates, start times and who's playing. 990 Broadway Brooklyn, NY.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Pressure: Derrick Carter, Charlene Incarnate (Live), Rush Davis + Play Me Techno | Derrick Carter, Feonix (2), Rush Davis, SKIN CONTACT, Trinity Forever, human plushie |
 | Fri, 4 Dec 2026 | Paradiso: Baltra, No_4mat, S4M23 + SINCERELY x SKIN2SKIN | Adelaide (1), Amarji King, Baltra, Christinathesaintt, Daniro, No_4mat, S4M23, saloame, zzzzach |
 | Sat, 5 Dec 2026 | Club Stars: Kim Ann Foxman, Ariel Zetina, Tommy Hart + Rollup | Ariel Zetina, Bianca Oblivion, Kim Ann Foxman, Tommy Hart, grunge mum, zorenLo |
 | Thu, 10 Dec 2026 | Doss & Friends | Doss |
@@ -23,4 +22,4 @@ Paragon is a music venue in New York City listed on soundcheck. 10 upcoming gigs
 
 990 Broadway Brooklyn, NY, New York City
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/paragon/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/paragon/)*

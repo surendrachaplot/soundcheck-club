@@ -1,6 +1,6 @@
 # Chris Bekker
 
-Chris Bekker is a Techno and Tech House artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Nachtflug & Starz, Cologne on Sun, 29 Nov 2026.
+Chris Bekker is a Techno and Tech House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Nachtflug & Starz, Cologne on Sun, 29 Nov 2026.
 
 Chris Bekker is a techno and tech house artist based in Germany, with 40 gigs on soundcheck across Amsterdam, Berlin, Budapest and Cologne and 4 more. Often billed alongside KEN (DE), Tobias Sommer and PADERKID. Next up: Nachtflug & Starz, Cologne on Sun 29 Nov.
 
@@ -28,4 +28,4 @@ Chris Bekker is a techno and tech house artist based in Germany, with 40 gigs on
 
 KEN (DE), Tobias Sommer, PADERKID
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisbekker/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisbekker/)*

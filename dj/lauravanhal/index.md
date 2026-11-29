@@ -1,14 +1,13 @@
 # Laura van Hal
 
-Laura van Hal is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at ANTIA, Netherlands on Fri, 27 Nov 2026.
+Laura van Hal is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Tresor / Globus, Berlin on Sat, 5 Dec 2026.
 
-Laura van Hal is a techno and house artist based in Netherlands, with 71 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 17 more. Often billed alongside Lea Occhi, Offtrack and Lobster (NL). Next up: ANTIA, Netherlands on Fri 27 Nov.
+Laura van Hal is a techno and house artist based in Netherlands, with 71 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 17 more. Often billed alongside Lea Occhi, Offtrack and Lobster (NL). Next up: Tresor / Globus, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | ANTIA | Netherlands |
 | Sat, 5 Dec 2026 | Tresor / Globus | Berlin |
 
 ## Recently played
@@ -26,4 +25,4 @@ Laura van Hal is a techno and house artist based in Netherlands, with 71 gigs on
 
 Lea Occhi, Offtrack, Lobster (NL)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lauravanhal/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lauravanhal/)*

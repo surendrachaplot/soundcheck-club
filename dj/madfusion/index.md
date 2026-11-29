@@ -1,18 +1,18 @@
 # Mad Fusion
 
-Mad Fusion is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Zinkbad Eventhalle, Zurich on Sat, 28 Nov 2026.
+Mad Fusion is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Zinkbad Eventhalle, Zurich on Sat, 30 Jan 2027.
 
-Mad Fusion is a techno and trance artist based in Switzerland, with 7 gigs on soundcheck across Osaka and Zurich. Often billed alongside Cortez, Daisuke Kakimoto and GCOD. Next up: Zinkbad Eventhalle, Zurich on Sat 28 Nov.
+Mad Fusion is a techno and trance artist based in Switzerland, with 7 gigs on soundcheck across Osaka and Zurich. Often billed alongside Cortez, Daisuke Kakimoto and GCOD. Next up: Zinkbad Eventhalle, Zurich on Sat 30 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Zinkbad Eventhalle | Zurich |
 | Sat, 30 Jan 2027 | Zinkbad Eventhalle | Zurich |
 
 ## Recently played
 
+- Zinkbad Eventhalle, Zurich · Sat, 28 Nov 2026
 - Zinkbad Eventhalle, Zurich · Sat, 24 Oct 2026
 - Zinkbad Eventhalle, Zurich · Sat, 3 Oct 2026
 - MÄX, Zurich · Sat, 19 Sept 2026
@@ -23,4 +23,4 @@ Mad Fusion is a techno and trance artist based in Switzerland, with 7 gigs on so
 
 Cortez (2), Daisuke Kakimoto, GCOD
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/madfusion/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/madfusion/)*

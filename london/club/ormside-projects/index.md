@@ -1,14 +1,13 @@
 # Ormside Projects
 
-Ormside Projects is a music venue in London with 14 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Lemon Lounge" on Sat, 28 Nov 2026.
+Ormside Projects is a music venue in London with 13 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Hootenanny: Erwan Keravec, Or Sobre Blau, Camberwell Group, Lily Beltane" on Wed, 2 Dec 2026.
 
-Ormside Projects is a music venue in London listed on soundcheck. 14 upcoming gigs, with line-ups including Ab.Diablo, Anina, Bitter Babe and Coe and 2 more. See dates, start times and who's playing. 32 Ormside St, London SE15 1TR, UK.
+Ormside Projects is a music venue in London listed on soundcheck. 13 upcoming gigs, with line-ups including Ab.Diablo, Anina, Bitter Babe and Coe and 2 more. See dates, start times and who's playing. 32 Ormside St, London SE15 1TR, UK.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Lemon Lounge | ddwy |
 | Wed, 2 Dec 2026 | Hootenanny: Erwan Keravec, Or Sobre Blau, Camberwell Group, Lily Beltane |  |
 | Thu, 3 Dec 2026 | wing! (WORTH SCANNING FOR) ft. Theadora and C.O.BS |  |
 | Fri, 4 Dec 2026 | Unbound presents: Nazar [live], Tristan Arp [live], Sharnie, DJ Winggold + Goh Well | DJ Winggold, Goh Well, Nazar, Sharnie, Tristan Arp |
@@ -18,9 +17,10 @@ Ormside Projects is a music venue in London listed on soundcheck. 14 upcoming gi
 | Sat, 12 Dec 2026 | All Centre with Mun Sing, Anina, Endless Mow (Live), DJ Pitch, Simkin, Coe | Anina, Coe (1), DJ Pitch, Mun Sing, Simkin |
 | Wed, 16 Dec 2026 | Representing Peace | Mohammad Adam |
 | Sat, 19 Dec 2026 | ORMSIDE presents: TBA |  |
+| Thu, 31 Dec 2026 | n Y e |  |
 
 ## Address
 
 32 Ormside St, London SE15 1TR, UK, London
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/ormside-projects/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/ormside-projects/)*

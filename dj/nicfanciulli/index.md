@@ -1,6 +1,6 @@
 # Nic Fanciulli
 
-Nic Fanciulli is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Radius, Chicago on Fri, 11 Dec 2026.
+Nic Fanciulli is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Radius, Chicago on Fri, 11 Dec 2026.
 
 Nic Fanciulli is a house and tech house artist based in United Kingdom, with 219 gigs on soundcheck across Amsterdam, Antwerp, Austin and Bali and 52 more. Often billed alongside Andrea Oliva, Raul Rodriguez and Chelina Manuhutu. Next up: Radius, Chicago on Fri 11 Dec.
 
@@ -29,4 +29,4 @@ Nic Fanciulli is a house and tech house artist based in United Kingdom, with 219
 
 Andrea Oliva, Raul Rodriguez, Chelina Manuhutu
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nicfanciulli/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nicfanciulli/)*

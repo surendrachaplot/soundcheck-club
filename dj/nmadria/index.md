@@ -1,6 +1,6 @@
 # nmadria
 
-nmadria is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Golden Gate, Berlin on Sat, 12 Dec 2026.
+nmadria is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Golden Gate, Berlin on Sat, 12 Dec 2026.
 
 nmadria is a techno and trance artist based in Germany, with 14 gigs on soundcheck across Berlin, Hannover and Munich. Often billed alongside Ponygirl, ANOMALISA and Adrija. Next up: Golden Gate, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ nmadria is a techno and trance artist based in Germany, with 14 gigs on soundche
 
 Ponygirl, ANOMALISA, Adrija
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nmadria/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nmadria/)*

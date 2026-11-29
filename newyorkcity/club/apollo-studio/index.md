@@ -1,6 +1,6 @@
 # Apollo Studio
 
-Apollo Studio is a music venue in New York City with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Apollo Studio presents" on Fri, 4 Dec 2026.
+Apollo Studio is a music venue in New York City with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Apollo Studio presents" on Fri, 4 Dec 2026.
 
 Apollo Studio is a music venue in New York City listed on soundcheck. 8 upcoming gigs. See dates, start times and who's playing. 72 Apollo St Brooklyn, NY 11222.
 
@@ -21,4 +21,4 @@ Apollo Studio is a music venue in New York City listed on soundcheck. 8 upcoming
 
 72 Apollo St Brooklyn, NY 11222, New York City
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/apollo-studio/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/apollo-studio/)*

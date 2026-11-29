@@ -1,17 +1,18 @@
 # HUNTER STEEL
 
-HUNTER STEEL is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Fri, 20 Nov 2026. Next at Paraiso Estereo, Miami on Fri, 20 Nov 2026.
+HUNTER STEEL is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Studio 60, Miami on Fri, 18 Dec 2026.
 
-HUNTER STEEL is a techno and trance artist based in United States of America, with 7 gigs on soundcheck across Miami. Often billed alongside Franky De Rey, DomnRob and Dadrev. Next up: Paraiso Estereo, Miami on Fri 20 Nov.
+HUNTER STEEL is a techno and trance artist based in United States of America, with 8 gigs on soundcheck across Miami. Often billed alongside Franky De Rey, DomnRob and ADELO. Next up: Studio 60, Miami on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 20 Nov 2026 | Paraiso Estereo | Miami |
+| Fri, 18 Dec 2026 | Studio 60 | Miami |
 
 ## Recently played
 
+- Paraiso Estereo, Miami · Fri, 20 Nov 2026
 - Casa Nube Wynwood, Miami · Fri, 2 Oct 2026
 - Club M2 Miami, Miami · Sat, 11 Jul 2026
 - Mita, Miami · Sat, 2 May 2026
@@ -21,6 +22,6 @@ HUNTER STEEL is a techno and trance artist based in United States of America, wi
 
 ## Shares bills with
 
-Franky De Rey, DomnRob, Dadrev
+Franky De Rey, DomnRob, ADELO
 
-*Updated Fri, 20 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/huntersteel/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/huntersteel/)*

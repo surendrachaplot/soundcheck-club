@@ -1,18 +1,18 @@
 # Da Tweekaz
 
-Da Tweekaz is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Messegelände Hannover, Hannover on Sat, 28 Nov 2026.
+Da Tweekaz is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Maimarkthalle, Mannheim on Sat, 5 Dec 2026.
 
-Da Tweekaz is a techno and hardcore artist based in Norway, with 27 gigs on soundcheck across Amsterdam, Brussels, Frankfurt and Glasgow and 14 more. Often billed alongside Angerfist, Coone and Yeyo. Next up: Messegelände Hannover, Hannover on Sat 28 Nov.
+Da Tweekaz is a techno and hardcore artist based in Norway, with 27 gigs on soundcheck across Amsterdam, Brussels, Frankfurt and Glasgow and 14 more. Often billed alongside Angerfist, Coone and Yeyo. Next up: Maimarkthalle, Mannheim on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Messegelände Hannover | Hannover |
 | Sat, 5 Dec 2026 | Maimarkthalle | Mannheim |
 
 ## Recently played
 
+- Messegelände Hannover, Hannover · Sat, 28 Nov 2026
 - Parc des Expositions Paris Nord, Paris · Fri, 30 Oct 2026
 - Chicago Social Club, Amsterdam · Wed, 21 Oct 2026
 - Suvilahti Power Plant, Helsinki · Fri, 22 May 2026
@@ -20,10 +20,9 @@ Da Tweekaz is a techno and hardcore artist based in Norway, with 27 gigs on soun
 - Brussels Expo, Brussels · Tue, 30 Dec 2025
 - Fabrik, Madrid · Sat, 22 Nov 2025
 - Zerotokyo, Tokyo · Fri, 7 Nov 2025
-- Club Hípico de Santiago, Santiago · Sat, 11 Oct 2025
 
 ## Shares bills with
 
 Angerfist, Coone, Yeyo
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/datweekaz/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/datweekaz/)*

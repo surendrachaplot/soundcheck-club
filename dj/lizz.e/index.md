@@ -1,6 +1,6 @@
 # lizz.e
 
-lizz.e is a House and Progressive House artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Shelter Amsterdam, Amsterdam on Fri, 25 Dec 2026.
+lizz.e is a House and Progressive House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Shelter Amsterdam, Amsterdam on Fri, 25 Dec 2026.
 
 lizz.e is a house and progressive house artist based in Netherlands, with 24 gigs on soundcheck across Amsterdam, Berlin, Nijmegen and Rotterdam and 2 more. Often billed alongside Boss Priester, Nathan Homan and Cromby. Next up: Shelter Amsterdam, Amsterdam on Fri 25 Dec.
 
@@ -28,4 +28,4 @@ lizz.e is a house and progressive house artist based in Netherlands, with 24 gig
 
 Boss Priester, Nathan Homan, Cromby
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lizz.e/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lizz.e/)*

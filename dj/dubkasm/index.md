@@ -1,18 +1,18 @@
 # Dubkasm
 
-Dubkasm is a Dub and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at The Trinity Centre, Bristol on Sat, 28 Nov 2026.
+Dubkasm is a Dub and Dubstep artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at fabric, London on Fri, 4 Dec 2026.
 
-Dubkasm is a dub and dubstep artist based in United Kingdom, with 17 gigs on soundcheck across Barcelona, Bristol, Bucharest and Geneva and 4 more. Often billed alongside Footsie, 4am Kru and A For Alpha. Next up: The Trinity Centre, Bristol on Sat 28 Nov.
+Dubkasm is a dub and dubstep artist based in United Kingdom, with 17 gigs on soundcheck across Barcelona, Bristol, Bucharest and Geneva and 4 more. Often billed alongside Footsie, 4am Kru and A For Alpha. Next up: fabric, London on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | The Trinity Centre | Bristol |
 | Fri, 4 Dec 2026 | fabric | London |
 
 ## Recently played
 
+- The Trinity Centre, Bristol · Sat, 28 Nov 2026
 - Zoo, Geneva · Fri, 13 Nov 2026
 - Ashton Court Estate, Bristol · Sat, 23 May 2026
 - The Fox and Firkin, London · Sat, 28 Mar 2026
@@ -20,10 +20,9 @@ Dubkasm is a dub and dubstep artist based in United Kingdom, with 17 gigs on sou
 - La Nau, Barcelona · Sat, 7 Feb 2026
 - The Brooklyn Monarch, New York City · Fri, 7 Nov 2025
 - Lakota, Bristol · Sat, 5 Jul 2025
-- Freo.Social, Perth · Sun, 8 Jun 2025
 
 ## Shares bills with
 
 Footsie, 4am Kru, A For Alpha
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dubkasm/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dubkasm/)*

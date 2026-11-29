@@ -1,6 +1,6 @@
 # DJ Achim Feuervogel
 
-DJ Achim Feuervogel is a Trance and Techno artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Lokschuppen Berlin, Berlin on Sat, 23 Jan 2027.
+DJ Achim Feuervogel is a Trance and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lokschuppen Berlin, Berlin on Sat, 23 Jan 2027.
 
 DJ Achim Feuervogel is a trance and techno artist based in Germany, with 78 gigs on soundcheck across Augsburg, Berlin, Budapest and Cologne and 16 more. Often billed alongside zwilling., Feta Felice and Amøn. Next up: Lokschuppen Berlin, Berlin on Sat 23 Jan.
 
@@ -28,4 +28,4 @@ DJ Achim Feuervogel is a trance and techno artist based in Germany, with 78 gigs
 
 zwilling., Feta Felice, Amøn
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djachimfeuervogel/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djachimfeuervogel/)*

@@ -1,14 +1,13 @@
 # livwutang
 
-livwutang is a Techno and House artist with 11 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Nowadays, New York City on Sat, 28 Nov 2026.
+livwutang is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Los Angeles, Los Angeles on Fri, 4 Dec 2026.
 
-livwutang is a techno and house artist based in United States of America, with 225 gigs on soundcheck across Amsterdam, Baltimore, Barcelona and Beijing and 56 more. Often billed alongside Kia (AU), CCL and Richard Akingbehin. Next up: Nowadays, New York City on Sat 28 Nov.
+livwutang is a techno and house artist based in United States of America, with 225 gigs on soundcheck across Amsterdam, Baltimore, Barcelona and Beijing and 56 more. Often billed alongside Kia (AU), CCL and Richard Akingbehin. Next up: TBA - Los Angeles, Los Angeles on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Nowadays | New York City |
 | Fri, 4 Dec 2026 | TBA - Los Angeles | Los Angeles |
 | Sat, 5 Dec 2026 | Fünk | Mexico City |
 | Fri, 11 Dec 2026 | TBA - A TRANSCENDENTAL SECRET LOCATION !!!  | Philadelphia |
@@ -22,6 +21,7 @@ livwutang is a techno and house artist based in United States of America, with 2
 
 ## Recently played
 
+- Nowadays, New York City · Sat, 28 Nov 2026
 - Open Ground, Wuppertal · Sat, 21 Nov 2026
 - TBA, Paris · Sat, 14 Nov 2026
 - Tokonoma Club, Frankfurt · Fri, 13 Nov 2026
@@ -29,10 +29,9 @@ livwutang is a techno and house artist based in United States of America, with 2
 - M.O.T, London · Fri, 6 Nov 2026
 - Garage Noord, Amsterdam · Sun, 25 Oct 2026
 - Doka, Amsterdam · Sat, 24 Oct 2026
-- CLUB RAUM, Amsterdam · Fri, 23 Oct 2026
 
 ## Shares bills with
 
 Kia (AU), CCL, Richard Akingbehin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/livwutang/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/livwutang/)*

@@ -1,14 +1,13 @@
 # KHIDI
 
-KHIDI is a music venue in Tbilisi with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "G2: Joyc, Karina Saakyan, Vulkanski" on Sat, 28 Nov 2026.
+KHIDI is a music venue in Tbilisi with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "KHIDI: Boyd Schidt, CRAVO, Dual Pistols & More" on Fri, 4 Dec 2026.
 
-KHIDI is a music venue in Tbilisi listed on soundcheck. 4 upcoming gigs, with line-ups including Architect, Boyd Schidt, CRAVO and Dual Pistols and 2 more. See dates, start times and who's playing. Vakhushti Bagrationi Bridge, Right Embankment, 0160 Tbilisi.
+KHIDI is a music venue in Tbilisi listed on soundcheck. 3 upcoming gigs, with line-ups including Architect, Boyd Schidt, CRAVO and Dual Pistols and 2 more. See dates, start times and who's playing. Vakhushti Bagrationi Bridge, Right Embankment, 0160 Tbilisi.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | G2: Joyc, Karina Saakyan, Vulkanski | Joyc, Karina Saakyan, Vulkanski |
 | Fri, 4 Dec 2026 | KHIDI: Boyd Schidt, CRAVO, Dual Pistols & More | Boyd Schidt, CRAVO, Dual Pistols, LOLSNAKE, P.E.A.R.L. |
 | Sat, 5 Dec 2026 | G2: Architect, Morbe, Nezha | Architect |
 | Sat, 12 Dec 2026 | G2: Josh Heywood, Tsukuyomi, Vnjoka | Josh Heywood, Tsukuyomi, Vnjoka |
@@ -17,4 +16,4 @@ KHIDI is a music venue in Tbilisi listed on soundcheck. 4 upcoming gigs, with li
 
 Vakhushti Bagrationi Bridge, Right Embankment, 0160 Tbilisi, Tbilisi
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/tbilisi/club/khidi/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/tbilisi/club/khidi/)*

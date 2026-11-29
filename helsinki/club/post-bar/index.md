@@ -1,14 +1,13 @@
 # Post Bar
 
-Post Bar is a music venue in Helsinki with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Club2ᴋ dubstep takeover: Soa420, Desto b2b Mary Young, Nea2ᴋ" on Sat, 28 Nov 2026.
+Post Bar is a music venue in Helsinki with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Interlink: Marcal, Paula Koski, CEB" on Fri, 4 Dec 2026.
 
-Post Bar is a music venue in Helsinki listed on soundcheck. 8 upcoming gigs, with line-ups including Aurora Halal, babybel, Catalina and CEB (FI) and 2 more. See dates, start times and who's playing. Kaikukatu 2.
+Post Bar is a music venue in Helsinki listed on soundcheck. 7 upcoming gigs, with line-ups including Aurora Halal, babybel, Catalina and CEB (FI) and 2 more. See dates, start times and who's playing. Kaikukatu 2.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Club2ᴋ dubstep takeover: Soa420, Desto b2b Mary Young, Nea2ᴋ | Desto, Mary Young, Nea2k, Soa420 |
 | Fri, 4 Dec 2026 | Interlink: Marcal, Paula Koski, CEB | CEB (FI), Marcal, Paula Koski |
 | Fri, 4 Dec 2026 | INTERLINK: Marcal, Paula Koski, CEB | CEB (FI), Marcal, Paula Koski |
 | Sat, 5 Dec 2026 | Trance Bar presents: Indepentrance — Darude, Orkidea, DJ GL4 aka Glayden | Darude, Glayden |
@@ -21,4 +20,4 @@ Post Bar is a music venue in Helsinki listed on soundcheck. 8 upcoming gigs, wit
 
 Kaikukatu 2, Helsinki
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/helsinki/club/post-bar/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/helsinki/club/post-bar/)*

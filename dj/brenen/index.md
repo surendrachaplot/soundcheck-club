@@ -1,18 +1,18 @@
 # Brenen
 
-Brenen is a Electro and House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Starlane Pizza Bar, London on Sat, 28 Nov 2026.
+Brenen is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Red Church, Bristol on Thu, 31 Dec 2026.
 
-Brenen is an electro and house artist based in United Kingdom, with 7 gigs on soundcheck across Bristol and London. Often billed alongside Myles Apps, Calla and Cristi Cons. Next up: Starlane Pizza Bar, London on Sat 28 Nov.
+Brenen is an electro and house artist based in United Kingdom, with 7 gigs on soundcheck across Bristol and London. Often billed alongside Myles Apps, Calla and Cristi Cons. Next up: The Red Church, Bristol on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Starlane Pizza Bar | London |
 | Thu, 31 Dec 2026 | The Red Church | Bristol |
 
 ## Recently played
 
+- Starlane Pizza Bar, London · Sat, 28 Nov 2026
 - Starlane Pizza Bar, London · Sat, 24 Oct 2026
 - The Rathouse, Bristol · Sat, 24 Oct 2026
 - Moon Club, Bristol · Sat, 17 Oct 2026
@@ -23,4 +23,4 @@ Brenen is an electro and house artist based in United Kingdom, with 7 gigs on so
 
 Myles Apps, Calla, Cristi Cons
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/brenen/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/brenen/)*

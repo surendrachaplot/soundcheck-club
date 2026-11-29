@@ -1,6 +1,6 @@
 # Ikii
 
-Ikii is a music venue in Berlin with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "VvoovV: Deep Listening Sessions" on Wed, 2 Dec 2026.
+Ikii is a music venue in Berlin with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "VvoovV: Deep Listening Sessions" on Wed, 2 Dec 2026.
 
 Ikii is a music venue in Berlin listed on soundcheck. 7 upcoming gigs, with line-ups including 0dysseus, Alejandro Mosso, Andrea Ida and Benjamin Freeney and 2 more. See dates, start times and who's playing. Herrfurthplatz 8, 12049 Berlin, Germany.
 
@@ -20,4 +20,4 @@ Ikii is a music venue in Berlin listed on soundcheck. 7 upcoming gigs, with line
 
 Herrfurthplatz 8, 12049 Berlin, Germany, Berlin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/ikii/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/ikii/)*

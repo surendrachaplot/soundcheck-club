@@ -1,6 +1,6 @@
 # Majdolen
 
-Majdolen is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Südpol, Hamburg on Sat, 5 Dec 2026.
+Majdolen is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Südpol, Hamburg on Sat, 5 Dec 2026.
 
 Majdolen is a techno and house artist based in Germany, with 64 gigs on soundcheck across Amsterdam, Athens, Berlin and Budapest and 5 more. Often billed alongside Dirty Daddy Don, Stathis (GR) and Luigi Di Venere. Next up: Südpol, Hamburg on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Majdolen is a techno and house artist based in Germany, with 64 gigs on soundche
 
 Dirty Daddy Don, Stathis (GR), Luigi Di Venere
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/majdolen/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/majdolen/)*

@@ -1,14 +1,13 @@
 # StereoBar
 
-StereoBar is a music venue in Montreal with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Hilel Lev (All Night Long)" on Sat, 28 Nov 2026.
+StereoBar is a music venue in Montreal with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Ced Ullberg - Lizzi - Roomservice" on Fri, 4 Dec 2026.
 
-StereoBar is a music venue in Montreal listed on soundcheck. 8 upcoming gigs, with line-ups including AGELESS, Cam Stockman, Dimitry and Flytz and 2 more. See dates, start times and who's playing. 856 Saint Catherine East, Montreal, Quebec, H2L2E3.
+StereoBar is a music venue in Montreal listed on soundcheck. 7 upcoming gigs, with line-ups including AGELESS, Cam Stockman, Dimitry and Flytz and 2 more. See dates, start times and who's playing. 856 Saint Catherine East, Montreal, Quebec, H2L2E3.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Hilel Lev (All Night Long) | Hilel Lev |
 | Fri, 4 Dec 2026 | Ced Ullberg - Lizzi - Roomservice |  |
 | Fri, 11 Dec 2026 | Tommy Phillips - Cam Stockman - Flytz | Cam Stockman, Flytz, Tommy Phillips |
 | Sat, 12 Dec 2026 | INVT (All Night Long) | INVT |
@@ -21,4 +20,4 @@ StereoBar is a music venue in Montreal listed on soundcheck. 8 upcoming gigs, wi
 
 856 Saint Catherine East, Montreal, Quebec, H2L2E3, Montreal
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/stereobar/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/stereobar/)*

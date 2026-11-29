@@ -1,8 +1,8 @@
 # Cris-H
 
-Cris-H is a Progressive House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at WestWeelde, Amsterdam on Sat, 5 Dec 2026.
+Cris-H is a Progressive House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at WestWeelde, Amsterdam on Sat, 5 Dec 2026.
 
-Cris-H is a progressive house and deep house artist based in United Kingdom, with 61 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Ibiza and 3 more. Often billed alongside Paul Sparkes, Prismode and Solvane. Next up: WestWeelde, Amsterdam on Sat 5 Dec.
+Cris-H is a progressive house and deep house artist based in United Kingdom, with 62 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 4 more. Often billed alongside Paul Sparkes, Prismode and Solvane. Next up: WestWeelde, Amsterdam on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Cris-H is a progressive house and deep house artist based in United Kingdom, wit
 | Sat, 5 Dec 2026 | WestWeelde | Amsterdam |
 | Sat, 12 Dec 2026 | Onder Hans | Amsterdam |
 | Thu, 31 Dec 2026 | Houtbaar Haarlem | Amsterdam |
+| Fri, 26 Feb 2027 | Shelter Antwerp | Antwerp |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Cris-H is a progressive house and deep house artist based in United Kingdom, wit
 
 Paul Sparkes, Prismode, Solvane
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cris-h/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cris-h/)*

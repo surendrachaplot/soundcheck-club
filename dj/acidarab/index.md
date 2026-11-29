@@ -1,14 +1,13 @@
 # Acid Arab
 
-Acid Arab is a Electro and Techno artist with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Principal Club, Thessaloniki on Sat, 28 Nov 2026.
+Acid Arab is a Electro and Techno artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hive Club, Zurich on Sat, 5 Dec 2026.
 
-Acid Arab is an electro and techno artist based in France, with 109 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 37 more. Often billed alongside NTO, TDJ and Goom Gum. Next up: Principal Club, Thessaloniki on Sat 28 Nov.
+Acid Arab is an electro and techno artist based in France, with 109 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 37 more. Often billed alongside NTO, TDJ and Goom Gum. Next up: Hive Club, Zurich on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Principal Club | Thessaloniki |
 | Sat, 5 Dec 2026 | Hive Club | Zurich |
 | Sat, 30 Jan 2027 | Zénith Paris - La Villette | Paris |
 | Wed, 10 Mar 2027 | Cité De La Musique | Paris |
@@ -17,6 +16,7 @@ Acid Arab is an electro and techno artist based in France, with 109 gigs on soun
 
 ## Recently played
 
+- Principal Club, Thessaloniki · Sat, 28 Nov 2026
 - Universe Athens, Athens · Fri, 27 Nov 2026
 - Hotel Arena, Amsterdam · Thu, 22 Oct 2026
 - Gretchen, Berlin · Fri, 16 Oct 2026
@@ -24,10 +24,9 @@ Acid Arab is an electro and techno artist based in France, with 109 gigs on soun
 - Cross Club, Prague · Sat, 10 Oct 2026
 - Akvárium Klub, Budapest · Sat, 3 Oct 2026
 - control, Bucharest · Fri, 2 Oct 2026
-- Praia Irmão, Lisbon · Sat, 15 Aug 2026
 
 ## Shares bills with
 
 NTO, TDJ, Goom Gum
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/acidarab/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/acidarab/)*

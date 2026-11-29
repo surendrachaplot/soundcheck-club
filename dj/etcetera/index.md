@@ -1,6 +1,6 @@
 # Et Cetera
 
-Et Cetera is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at K2 Comedy Club, Vilnius on Fri, 19 Feb 2027.
+Et Cetera is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at K2 Comedy Club, Vilnius on Fri, 19 Feb 2027.
 
 Et Cetera is a techno and industrial artist based in Lithuania, with 39 gigs on soundcheck across Berlin, Copenhagen, Riga and Sao Paulo and 1 more. Often billed alongside Mirror Slave, IP:VIII and Valdagger. Next up: K2 Comedy Club, Vilnius on Fri 19 Feb.
 
@@ -25,4 +25,4 @@ Et Cetera is a techno and industrial artist based in Lithuania, with 39 gigs on 
 
 Mirror Slave, IP:VIII, Valdagger
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/etcetera/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/etcetera/)*

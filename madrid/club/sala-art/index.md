@@ -1,14 +1,13 @@
 # Sala ART
 
-Sala ART is a music venue in Madrid with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "La Chismoteka: Release Party" on Sat, 28 Nov 2026.
+Sala ART is a music venue in Madrid with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "MyPleasure // ANNIVERSARY WEEK // Foreplay" on Sat, 5 Dec 2026.
 
-Sala ART is a music venue in Madrid listed on soundcheck. 6 upcoming gigs, with line-ups including Costa, Diskoan, Ketiov and Marcos in Dub and 2 more. See dates, start times and who's playing. P.º de la Florida, 2, 28008 Madrid.
+Sala ART is a music venue in Madrid listed on soundcheck. 5 upcoming gigs, with line-ups including Costa, Diskoan, Ketiov and Marcos in Dub and 1 more. See dates, start times and who's playing. P.º de la Florida, 2, 28008 Madrid.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | La Chismoteka: Release Party | ORFIGYAL |
 | Sat, 5 Dec 2026 | MyPleasure // ANNIVERSARY WEEK // Foreplay | Diskoan, Marcos in Dub |
 | Fri, 18 Dec 2026 | CHRØMA: STELLA BOSSI (BLACK FRIDAY OFFER) | Costa (2), STELLA BOSSI |
 | Sat, 2 Jan 2027 | MyPleasure // Re-load // New Year Festival | Ketiov, Marcos in Dub |
@@ -19,4 +18,4 @@ Sala ART is a music venue in Madrid listed on soundcheck. 6 upcoming gigs, with 
 
 P.º de la Florida, 2, 28008 Madrid, Madrid
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/sala-art/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/sala-art/)*

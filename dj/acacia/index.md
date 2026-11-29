@@ -1,17 +1,18 @@
 # Acacia
 
-Acacia is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 23 Nov 2026. Next at TBA - 3.5 Hours West of Gadigal, Sydney on Fri, 11 Dec 2026.
+Acacia is a Progressive House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Loom Lounge, Sydney on Thu, 3 Dec 2026.
 
-Acacia is an electronic artist based in Australia, with 1 gig on soundcheck across Sydney. Often billed alongside Bouki, Bozo and C.FRIM. Next up: TBA - 3.5 Hours West of Gadigal, Sydney on Fri 11 Dec.
+Acacia is a progressive house artist based in Australia, with 2 gigs on soundcheck across Sydney. Often billed alongside Lily FM, TIISHA and mi.key. Next up: Loom Lounge, Sydney on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | Loom Lounge | Sydney |
 | Fri, 11 Dec 2026 | TBA - 3.5 Hours West of Gadigal | Sydney |
 
 ## Shares bills with
 
-Bouki, Bozo, C.FRIM
+Lily FM, TIISHA, mi.key
 
-*Updated Mon, 23 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/acacia/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/acacia/)*

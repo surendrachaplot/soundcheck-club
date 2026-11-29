@@ -1,6 +1,6 @@
 # Hadone
 
-Hadone is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Paramour, Brussels on Sun, 29 Nov 2026.
+Hadone is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Paramour, Brussels on Sun, 29 Nov 2026.
 
 Hadone is a techno and house artist based in France, with 207 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 66 more. Often billed alongside UFO95, Chlär and DAX J. Next up: Paramour, Brussels on Sun 29 Nov.
 
@@ -30,4 +30,4 @@ Hadone is a techno and house artist based in France, with 207 gigs on soundcheck
 
 UFO95, Chlär, DAX J
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hadone/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hadone/)*

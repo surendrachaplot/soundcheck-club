@@ -1,6 +1,6 @@
 # OCCA
 
-OCCA is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Club Daphnia, Osaka on Sat, 5 Dec 2026.
+OCCA is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Club Daphnia, Osaka on Sat, 5 Dec 2026.
 
 OCCA is a techno and house artist based in Japan, with 156 gigs on soundcheck across Amsterdam, Athens, Bangkok and Barcelona and 26 more. Often billed alongside Spekki Webu, Diskonnected and OSHALEY. Next up: Club Daphnia, Osaka on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ OCCA is a techno and house artist based in Japan, with 156 gigs on soundcheck ac
 
 Spekki Webu, Diskonnected, OSHALEY
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/occa/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/occa/)*

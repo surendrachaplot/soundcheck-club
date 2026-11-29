@@ -1,6 +1,6 @@
 # Helena Hauff
 
-Helena Hauff is a Techno and Electro artist with 12 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Subdeck, Bratislava on Sat, 5 Dec 2026.
+Helena Hauff is a Techno and Electro artist with 12 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Subdeck, Bratislava on Sat, 5 Dec 2026.
 
 Helena Hauff is a techno and electro artist based in Germany, with 250 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Athens and 86 more. Often billed alongside DVS1, Ben UFO and Job Jobse. Next up: Subdeck, Bratislava on Sat 5 Dec.
 
@@ -36,4 +36,4 @@ Helena Hauff is a techno and electro artist based in Germany, with 250 gigs on s
 
 DVS1, Ben UFO, Job Jobse
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/helenahauff/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/helenahauff/)*

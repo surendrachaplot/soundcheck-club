@@ -1,6 +1,6 @@
 # SuttleK
 
-SuttleK is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at M7 Club, Barcelona on Sat, 5 Dec 2026.
+SuttleK is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at M7 Club, Barcelona on Sat, 5 Dec 2026.
 
 SuttleK is a techno and hardcore artist based in Spain, with 60 gigs on soundcheck across Barcelona. Often billed alongside Adviro, Hysteria and Leo Cotrozo. Next up: M7 Club, Barcelona on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ SuttleK is a techno and hardcore artist based in Spain, with 60 gigs on soundche
 
 Adviro, Hysteria, Leo Cotrozo
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/suttlek/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/suttlek/)*

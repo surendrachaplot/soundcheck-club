@@ -1,14 +1,13 @@
 # Studio Club Malaga
 
-Studio Club Malaga is a music venue in Malaga with 11 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Studio Club X GOXE" on Sat, 28 Nov 2026.
+Studio Club Malaga is a music venue in Malaga with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Studio Club Invites: Charlie Sparks" on Fri, 4 Dec 2026.
 
-Studio Club Malaga is a music venue in Malaga listed on soundcheck. 11 upcoming gigs, with line-ups including Adrian Mills, Agustin Giri, Aida Arko and Akua and 2 more. See dates, start times and who's playing. Avenida Palma de Mallorca 36, Torremolinos, Málaga.
+Studio Club Malaga is a music venue in Malaga listed on soundcheck. 10 upcoming gigs, with line-ups including Adrian Mills, Agustin Giri, Akua and Alci and 2 more. See dates, start times and who's playing. Avenida Palma de Mallorca 36, Torremolinos, Málaga.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Studio Club X GOXE | Aida Arko, BIIA, BIIANCO |
 | Fri, 4 Dec 2026 | Studio Club Invites: Charlie Sparks | Charlie Sparks, GEORGE RADSPORT, Part Time Killer |
 | Sat, 5 Dec 2026 | Studio Club presents: Biesmans - Kid Simius - Subb-an   | Biesmans, Kid Simius, Subb-an |
 | Sun, 6 Dec 2026 | STUDIO X STRUCTONE - SPECIAL TAKEOVER | Answer Code Request, Arcfilter, Freddy K, Hyperaktivist, Phil Berg |
@@ -18,9 +17,10 @@ Studio Club Malaga is a music venue in Malaga listed on soundcheck. 11 upcoming 
 | Sat, 19 Dec 2026 | STUDIO X COCOA | HoneyLuv, Miluhska, Ssero |
 | Sat, 26 Dec 2026 | Studio Club presents: Trancemaster Krause, Cara Elizabeth AND Montero | Cara Elizabeth, Montero, Trancemaster Krause |
 | Thu, 31 Dec 2026 | Studio Club - Fin de Año 2026 | Adrian Mills, Anabel Arroyo, Montero, ORBE, The Lady Machine, Vagabund, relajadita |
+| Fri, 1 Jan 2027 | STUDIO CLUB NEW YEAR | Alci, Auggië, Bambi-S, Bontan, Chelina Manuhutu, Cuartero, Felipe Bravo, Gabrielle Kwarteng, Gerd Janson, Jean Pierre, Joëlla Jackson, Perel, Riviani, SDK (IT), Skatman, Thimble |
 
 ## Address
 
 Avenida Palma de Mallorca 36, Torremolinos, Málaga, Malaga
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/malaga/club/studio-club-malaga/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/malaga/club/studio-club-malaga/)*

@@ -1,14 +1,13 @@
 # Bassiani
 
-Bassiani is a music venue in Tbilisi with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Horoom – Sat, 28.11.2026" on Sat, 28 Nov 2026.
+Bassiani is a music venue in Tbilisi with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Bassiani – Horoom – Fri, 04.12.2026" on Fri, 4 Dec 2026.
 
-Bassiani is a music venue in Tbilisi listed on soundcheck. 9 upcoming gigs, with line-ups including 98dots, Amelia Holt, ATEQ and Beka Wu and 2 more. See dates, start times and who's playing. Tsereteli street 2 , Tbilisi, Georgia.
+Bassiani is a music venue in Tbilisi listed on soundcheck. 8 upcoming gigs, with line-ups including 98dots, Amelia Holt, ATEQ and Beka Wu and 2 more. See dates, start times and who's playing. Tsereteli street 2 , Tbilisi, Georgia.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Horoom – Sat, 28.11.2026 | Cobert, Dito, HerShe, Roman Flügel |
 | Fri, 4 Dec 2026 | Bassiani – Horoom – Fri, 04.12.2026 | Beka Wu, Chami, DJ Nobu, Function, Hamatsuki, Jen Cardini, Kancheli, Sophie Phare |
 | Sat, 5 Dec 2026 | Horoom x Honey Trap: Amelia Holt, ninasupsa, Second Contact, Zitto | Amelia Holt, Second Contact, Zitto, ninasupsa |
 | Fri, 11 Dec 2026 | Bassiani x Non Series Quince | HVL, Ina Kacz, Kvanchi, Luigi Tozzi, Mathew Jonson, Polygonia, Psyk, skyra |
@@ -22,4 +21,4 @@ Bassiani is a music venue in Tbilisi listed on soundcheck. 9 upcoming gigs, with
 
 Tsereteli street 2 , Tbilisi, Georgia, Tbilisi
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/tbilisi/club/bassiani/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/tbilisi/club/bassiani/)*

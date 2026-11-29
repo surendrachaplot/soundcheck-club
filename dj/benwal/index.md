@@ -1,8 +1,8 @@
 # Benwal
 
-Benwal is a Techno and House artist with 16 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Factory Town, Miami on Fri, 4 Dec 2026.
+Benwal is a Techno and House artist with 17 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Factory Town, Miami on Fri, 4 Dec 2026.
 
-Benwal is a techno and house artist based in Netherlands, with 219 gigs on soundcheck across Amsterdam, Antwerp, Austin and Bali and 59 more. Often billed alongside Kyle Starkey, MALUGI and Bad Boombox. Next up: Factory Town, Miami on Fri 4 Dec.
+Benwal is a techno and house artist based in Netherlands, with 220 gigs on soundcheck across Amsterdam, Antwerp, Austin and Bali and 59 more. Often billed alongside Kyle Starkey, MALUGI and Bad Boombox. Next up: Factory Town, Miami on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -36,4 +36,4 @@ Benwal is a techno and house artist based in Netherlands, with 219 gigs on sound
 
 Kyle Starkey, MALUGI, Bad Boombox
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/benwal/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/benwal/)*

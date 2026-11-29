@@ -1,6 +1,6 @@
 # Ahni
 
-Ahni is a House and Bass artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Fitzroy, Berlin on Fri, 4 Dec 2026.
+Ahni is a House and Bass artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Fitzroy, Berlin on Fri, 4 Dec 2026.
 
 Ahni is a house and bass artist based in Australia, with 34 gigs on soundcheck across Berlin. Often billed alongside Manta, Inga Sama and materia hache. Next up: Fitzroy, Berlin on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Ahni is a house and bass artist based in Australia, with 34 gigs on soundcheck a
 
 Manta, Inga Sama, materia hache
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ahni/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ahni/)*

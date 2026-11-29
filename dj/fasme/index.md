@@ -1,14 +1,14 @@
 # Fasme
 
-Fasme is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 22 Nov 2026. Next at ://about blank, Berlin on Sat, 21 Nov 2026.
+Fasme is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Ilion Plus, Athens on Fri, 11 Dec 2026.
 
-Fasme is a techno and house artist based in France, with 44 gigs on soundcheck across Berlin, Bordeaux, Bratislava and Brussels and 11 more. Often billed alongside Binary Digit, LB aka LABAT and Laze. Next up: ://about blank, Berlin on Sat 21 Nov.
+Fasme is a techno and house artist based in France, with 45 gigs on soundcheck across Athens, Berlin, Bordeaux and Bratislava and 12 more. Often billed alongside Binary Digit, LB aka LABAT and Laze. Next up: Ilion Plus, Athens on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 21 Nov 2026 | ://about blank | Berlin |
+| Fri, 11 Dec 2026 | Ilion Plus | Athens |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Fasme is a techno and house artist based in France, with 44 gigs on soundcheck a
 
 Binary Digit, LB aka LABAT, Laze
 
-*Updated Sun, 22 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fasme/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fasme/)*

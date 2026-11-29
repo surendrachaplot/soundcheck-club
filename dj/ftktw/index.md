@@ -1,6 +1,6 @@
 # FTK (TW)
 
-FTK (TW) is a Techno and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
+FTK (TW) is a Techno and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
 
 FTK (TW) is a techno and drum & bass artist based in Taiwan, with 15 gigs on soundcheck across Bangkok, Lyon, Taipei and Taiwan and 1 more. Often billed alongside TEI TEI, KONTOMO and BEENIE PIMP. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
 
@@ -9,7 +9,7 @@ FTK (TW) is a techno and drum & bass artist based in Taiwan, with 15 gigs on sou
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 9 Dec 2026 | TBA - Lyon - Confluence | Lyon |
-| Fri, 25 Dec 2026 | TBA - 24.1629285, 120.6787932 | Taipei |
+| Fri, 25 Dec 2026 | TBA - 24.162□□□□, 120.678□□□□. ( 正確位置は当日公開 ) | Taipei |
 
 ## Recently played
 
@@ -26,4 +26,4 @@ FTK (TW) is a techno and drum & bass artist based in Taiwan, with 15 gigs on sou
 
 TEI TEI, KONTOMO, BEENIE PIMP
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ftktw/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ftktw/)*

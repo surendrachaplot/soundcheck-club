@@ -1,14 +1,13 @@
 # Music Box
 
-Music Box is a music venue in San Diego with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Amtrac" on Sat, 28 Nov 2026.
+Music Box is a music venue in San Diego with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Emancipator" on Fri, 4 Dec 2026.
 
-Music Box is a music venue in San Diego listed on soundcheck. 5 upcoming gigs, with line-ups including Amtrac and French 79. See dates, start times and who's playing. 1337 India St, San Diego, CA 92101.
+Music Box is a music venue in San Diego listed on soundcheck. 4 upcoming gigs, with line-ups including French 79. See dates, start times and who's playing. 1337 India St, San Diego, CA 92101.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Amtrac | Amtrac |
 | Fri, 4 Dec 2026 | Emancipator |  |
 | Fri, 18 Dec 2026 | LED presents Kompany [In the Round] |  |
 | Sat, 23 Jan 2027 | LED presents Effin with Nikita, the Wicked |  |
@@ -18,4 +17,4 @@ Music Box is a music venue in San Diego listed on soundcheck. 5 upcoming gigs, w
 
 1337 India St, San Diego, CA 92101, San Diego
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/sandiego/club/music-box/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/sandiego/club/music-box/)*

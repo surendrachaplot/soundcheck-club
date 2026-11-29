@@ -1,15 +1,13 @@
 # Kapsule
 
-Kapsule is a music venue in Liverpool with 11 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Sirens Call with Bradley Zero All Night Long" on Sat, 28 Nov 2026.
+Kapsule is a music venue in Liverpool with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "NICECATCH! PRESENTS Foehn & Jerome" on Fri, 4 Dec 2026.
 
-Kapsule is a music venue in Liverpool listed on soundcheck. 11 upcoming gigs, with line-ups including Aerofunk, Bradley Zero, Cersy and DMC. and 2 more. See dates, start times and who's playing. 3 Regent Road, Liverpool, L3 7DS.
+Kapsule is a music venue in Liverpool listed on soundcheck. 9 upcoming gigs, with line-ups including Aerofunk, Cersy, DMC. and Fadi Mohem and 2 more. See dates, start times and who's playing. 3 Regent Road, Liverpool, L3 7DS.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Sirens Call with Bradley Zero All Night Long | Bradley Zero |
-| Sat, 28 Nov 2026 | The Sirens Call with Bradley Zero All Night Long | Bradley Zero |
 | Fri, 4 Dec 2026 | NICECATCH! PRESENTS Foehn & Jerome | Foehn & Jerome |
 | Sat, 5 Dec 2026 | Gabbs at Temple | Gabbs |
 | Fri, 11 Dec 2026 | ENRG presents Jyoty Liverpool | Jyoty |
@@ -18,9 +16,10 @@ Kapsule is a music venue in Liverpool listed on soundcheck. 11 upcoming gigs, wi
 | Sat, 26 Dec 2026 | Kapsule Boxing Night with Voigtmann, DMC & Aerofunk All Night Long | Aerofunk, DMC., Voigtmann |
 | Sun, 27 Dec 2026 | mUmU  [The techno edition] w/ Fadi Mohem & Gary Beck | Fadi Mohem, Gary Beck, Lee Rands |
 | Sat, 30 Jan 2027 | mUmU 19th Birthday day / night - IWF & Kapsule | Cersy, Francesco Del Garda, Gabrielle Kwarteng, H-Foundation, Lee Rands, Malissa, Nicolas Lutz, Ogazón |
+| Fri, 19 Feb 2027 | Persona with Unai Trotti & Residents | FROND, Louie G, Ryan Ingleby, Unai Trotti |
 
 ## Address
 
 3 Regent Road, Liverpool, L3 7DS, Liverpool
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/liverpool/club/kapsule/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/liverpool/club/kapsule/)*

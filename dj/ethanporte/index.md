@@ -1,18 +1,18 @@
 # Ethan Porte
 
-Ethan Porte is a R&B and Afro House artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Setlist @ Somerset House, London on Sat, 28 Nov 2026.
+Ethan Porte is a R&B and Afro House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Ministry Of Sound, London on Sat, 26 Dec 2026.
 
-Ethan Porte is a r&b and afro house artist based in United Kingdom, with 6 gigs on soundcheck across London. Often billed alongside European 305, Miamor and Afroasis. Next up: Setlist @ Somerset House, London on Sat 28 Nov.
+Ethan Porte is a r&b and afro house artist based in United Kingdom, with 6 gigs on soundcheck across London. Often billed alongside European 305, Miamor and Afroasis. Next up: Ministry Of Sound, London on Sat 26 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Setlist @ Somerset House | London |
 | Sat, 26 Dec 2026 | Ministry Of Sound | London |
 
 ## Recently played
 
+- Setlist @ Somerset House, London · Sat, 28 Nov 2026
 - Zum Barbarossa, London · Tue, 10 Nov 2026
 - Orange Room, London · Sat, 1 Aug 2026
 - Ministry Of Sound, London · Fri, 26 Dec 2025
@@ -22,4 +22,4 @@ Ethan Porte is a r&b and afro house artist based in United Kingdom, with 6 gigs 
 
 European 305, Miamor, Afroasis
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ethanporte/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ethanporte/)*

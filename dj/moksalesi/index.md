@@ -1,18 +1,21 @@
 # Moksalesi
 
-Moksalesi is a Minimal and Techno artist with 2 upcoming gigs listed on soundcheck as of Fri, 27 Nov 2026. Next at DNA. CLUB, Berlin on Fri, 27 Nov 2026.
+Moksalesi is a Minimal and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Minimal Bar, Berlin on Tue, 1 Dec 2026.
 
-Moksalesi is a minimal and techno artist, with 2 gigs on soundcheck across Berlin. Often billed alongside DJ Black Moses, James Love and KANIKA. Next up: DNA. CLUB, Berlin on Fri 27 Nov.
+Moksalesi is a minimal and techno artist, with 2 gigs on soundcheck across Berlin. Often billed alongside DJ Black Moses, James Love and KANIKA. Next up: Minimal Bar, Berlin on Tue 1 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | DNA. CLUB | Berlin |
 | Tue, 1 Dec 2026 | Minimal Bar | Berlin |
+
+## Recently played
+
+- DNA. CLUB, Berlin · Fri, 27 Nov 2026
 
 ## Shares bills with
 
 DJ Black Moses, James Love, KANIKA
 
-*Updated Fri, 27 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/moksalesi/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/moksalesi/)*

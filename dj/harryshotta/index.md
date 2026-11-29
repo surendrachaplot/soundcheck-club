@@ -1,14 +1,13 @@
 # Harry Shotta
 
-Harry Shotta is a Drum & Bass and Jungle artist with 11 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Lab11, Birmingham on Sat, 28 Nov 2026.
+Harry Shotta is a Drum & Bass and Jungle artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Prospect Building, Bristol on Fri, 4 Dec 2026.
 
-Harry Shotta is a drum & bass and jungle artist based in United Kingdom, with 67 gigs on soundcheck across Amsterdam, Birmingham, Brighton and Bristol and 8 more. Often billed alongside IC3, Logan D and Eksman. Next up: Lab11, Birmingham on Sat 28 Nov.
+Harry Shotta is a drum & bass and jungle artist based in United Kingdom, with 67 gigs on soundcheck across Amsterdam, Birmingham, Brighton and Bristol and 8 more. Often billed alongside IC3, Logan D and Eksman. Next up: The Prospect Building, Bristol on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Lab11 | Birmingham |
 | Fri, 4 Dec 2026 | The Prospect Building | Bristol |
 | Sat, 5 Dec 2026 | Electric Brixton | London |
 | Fri, 11 Dec 2026 | Volks | Brighton |
@@ -22,6 +21,7 @@ Harry Shotta is a drum & bass and jungle artist based in United Kingdom, with 67
 
 ## Recently played
 
+- Lab11, Birmingham · Sat, 28 Nov 2026
 - FORGE, Sheffield · Fri, 27 Nov 2026
 - Warehouse Elementenstraat, Amsterdam · Sat, 21 Nov 2026
 - TBA - The Other Side (Friday) - Warehouse Elementenstraat (Saturday), Amsterdam · Fri, 20 Nov 2026
@@ -29,10 +29,9 @@ Harry Shotta is a drum & bass and jungle artist based in United Kingdom, with 67
 - The Boxing Club, Bristol · Fri, 13 Nov 2026
 - Fire, London · Sat, 26 Sept 2026
 - Depot, Cardiff · Sat, 19 Sept 2026
-- Sawmills, Bristol · Sat, 12 Sept 2026
 
 ## Shares bills with
 
 IC3, Logan D, Eksman
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/harryshotta/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/harryshotta/)*

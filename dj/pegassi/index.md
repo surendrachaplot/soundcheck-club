@@ -1,14 +1,13 @@
 # Pegassi
 
-Pegassi is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Depot Mayfield, Manchester on Sat, 28 Nov 2026.
+Pegassi is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Wool Store, Melbourne on Fri, 4 Dec 2026.
 
-Pegassi is a techno and trance artist based in Belgium, with 206 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Barcelona and 66 more. Often billed alongside Helena Lauwaert, Mischluft and Anetha. Next up: Depot Mayfield, Manchester on Sat 28 Nov.
+Pegassi is a techno and trance artist based in Belgium, with 206 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Barcelona and 66 more. Often billed alongside Helena Lauwaert, Mischluft and Anetha. Next up: The Wool Store, Melbourne on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Depot Mayfield | Manchester |
 | Fri, 4 Dec 2026 | The Wool Store | Melbourne |
 | Sat, 5 Dec 2026 | Carriageworks | Sydney |
 | Fri, 19 Feb 2027 | O der Klub | Vienna |
@@ -18,6 +17,7 @@ Pegassi is a techno and trance artist based in Belgium, with 206 gigs on soundch
 
 ## Recently played
 
+- Depot Mayfield, Manchester · Sat, 28 Nov 2026
 - Espacio Riesco Expo Centre, Santiago · Sat, 21 Nov 2026
 - The Queen Mary, Los Angeles · Fri, 20 Nov 2026
 - DRUMSHEDS, London · Sat, 14 Nov 2026
@@ -25,10 +25,9 @@ Pegassi is a techno and trance artist based in Belgium, with 206 gigs on soundch
 - It'll Do, Dallas-fort-worth · Sat, 7 Nov 2026
 - Tinker Field, Orlando · Fri, 6 Nov 2026
 - Descent, Boston · Thu, 5 Nov 2026
-- Sugarfactory, Amsterdam · Sun, 25 Oct 2026
 
 ## Shares bills with
 
 Helena Lauwaert, Mischluft, Anetha
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pegassi/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pegassi/)*

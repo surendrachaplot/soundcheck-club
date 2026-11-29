@@ -1,14 +1,13 @@
 # DJ Spen
 
-DJ Spen is a House and Deep House artist with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Cabaret Sauvage, Paris on Fri, 27 Nov 2026.
+DJ Spen is a House and Deep House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Leith Arches, Edinburgh on Fri, 11 Dec 2026.
 
-DJ Spen is a house and deep house artist based in United States of America, with 98 gigs on soundcheck across Amsterdam, Baltimore, Chicago and Dallas/Fort Worth and 28 more. Often billed alongside sillygirlcarmen, Micfreak and Neil Pierce. Next up: Cabaret Sauvage, Paris on Fri 27 Nov.
+DJ Spen is a house and deep house artist based in United States of America, with 98 gigs on soundcheck across Amsterdam, Baltimore, Chicago and Dallas/Fort Worth and 28 more. Often billed alongside sillygirlcarmen, Micfreak and Neil Pierce. Next up: Leith Arches, Edinburgh on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Cabaret Sauvage | Paris |
 | Fri, 11 Dec 2026 | Leith Arches | Edinburgh |
 | Thu, 17 Dec 2026 | TV Lounge | Detroit |
 | Sat, 19 Dec 2026 | TRANSMISSION DC | Washington DC |
@@ -31,4 +30,4 @@ DJ Spen is a house and deep house artist based in United States of America, with
 
 sillygirlcarmen, Micfreak, Neil Pierce
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djspen/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djspen/)*

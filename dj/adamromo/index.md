@@ -1,6 +1,6 @@
 # Adam Romo
 
-Adam Romo is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at The Greyhound, London on Wed, 9 Dec 2026.
+Adam Romo is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Greyhound, London on Wed, 9 Dec 2026.
 
 Adam Romo is a house and deep house artist based in United Kingdom, with 31 gigs on soundcheck across Amsterdam, Brighton, Ibiza and London and 1 more. Often billed alongside Marcos Loveday, RORO and JaeS. Next up: The Greyhound, London on Wed 9 Dec.
 
@@ -25,4 +25,4 @@ Adam Romo is a house and deep house artist based in United Kingdom, with 31 gigs
 
 Marcos Loveday, RORO, JaeS
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adamromo/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adamromo/)*

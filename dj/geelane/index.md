@@ -1,6 +1,6 @@
 # Gee Lane
 
-Gee Lane is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Nitsa Club, Barcelona on Sat, 5 Dec 2026.
+Gee Lane is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Nitsa Club, Barcelona on Sat, 5 Dec 2026.
 
 Gee Lane is a house and disco artist based in Spain, with 128 gigs on soundcheck across Amsterdam, Auckland, Bali and Barcelona and 37 more. Often billed alongside Kapote, Sam Ruffillo and Cody Currie. Next up: Nitsa Club, Barcelona on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Gee Lane is a house and disco artist based in Spain, with 128 gigs on soundcheck
 
 Kapote, Sam Ruffillo, Cody Currie
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/geelane/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/geelane/)*

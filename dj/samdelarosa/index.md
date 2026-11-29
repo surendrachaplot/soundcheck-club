@@ -1,8 +1,8 @@
 # Sam De La Rosa
 
-Sam De La Rosa is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Mon, 23 Nov 2026. Next at Sameheads, Berlin on Thu, 3 Dec 2026.
+Sam De La Rosa is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sameheads, Berlin on Thu, 3 Dec 2026.
 
-Sam De La Rosa is a techno and experimental artist, with 2 gigs on soundcheck across Berlin and Cork. Often billed alongside An-i, Brian Not Brian and Lesko. Next up: Sameheads, Berlin on Thu 3 Dec.
+Sam De La Rosa is a techno and experimental artist based in United States of America, with 2 gigs on soundcheck across Berlin and Cork. Often billed alongside An-i, Brian Not Brian and Lesko. Next up: Sameheads, Berlin on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -18,4 +18,4 @@ Sam De La Rosa is a techno and experimental artist, with 2 gigs on soundcheck ac
 
 An-i, Brian Not Brian, Lesko
 
-*Updated Mon, 23 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/samdelarosa/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/samdelarosa/)*

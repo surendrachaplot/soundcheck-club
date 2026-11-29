@@ -1,6 +1,6 @@
 # Winona Router
 
-Winona Router is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at The Arts Factory Byron Bay, Byron Bay on Sat, 5 Dec 2026.
+Winona Router is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Arts Factory Byron Bay, Byron Bay on Sat, 5 Dec 2026.
 
 Winona Router is a house and bass artist based in Australia, with 19 gigs on soundcheck across Brisbane, Byron Bay and Sydney. Often billed alongside venus, DJ Ingrid and Pinz. Next up: The Arts Factory Byron Bay, Byron Bay on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Winona Router is a house and bass artist based in Australia, with 19 gigs on sou
 
 venus, DJ Ingrid, Pinz
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/winonarouter/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/winonarouter/)*

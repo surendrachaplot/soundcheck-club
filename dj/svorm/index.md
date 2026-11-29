@@ -1,6 +1,6 @@
 # SVØRM
 
-SVØRM is a Techno and Hard Drum artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at 1201 Franklin St, Vancouver on Sat, 5 Dec 2026.
+SVØRM is a Techno and Hard Drum artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at 1201 Franklin St, Vancouver on Sat, 5 Dec 2026.
 
 SVØRM is a techno and hard drum artist based in Ukraine, with 4 gigs on soundcheck across Vancouver. Often billed alongside The Nu Po, Archaphael and CES-AR33. Next up: 1201 Franklin St, Vancouver on Sat 5 Dec.
 
@@ -20,4 +20,4 @@ SVØRM is a techno and hard drum artist based in Ukraine, with 4 gigs on soundch
 
 The Nu Po, Archaphael, CES-AR33
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/svorm/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/svorm/)*

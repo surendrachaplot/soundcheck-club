@@ -1,6 +1,6 @@
 # Budino
 
-Budino is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 28 Nov 2026.
+Budino is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 28 Nov 2026.
 
 Budino is a house and techno artist based in Italy, with 181 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgrade and 51 more. Often billed alongside Massimiliano Pagliara, Gabrielle Kwarteng and Cormac. Next up: Berghain | Panorama Bar | Säule, Berlin on Sat 28 Nov.
 
@@ -16,6 +16,7 @@ Budino is a house and techno artist based in Italy, with 181 gigs on soundcheck 
 
 ## Recently played
 
+- Berghain | Panorama Bar | Säule, Berlin · Sat, 28 Nov 2026
 - Good Room, New York City · Wed, 25 Nov 2026
 - CLUB RAUM, Amsterdam · Sat, 21 Nov 2026
 - The Lubber Fiend, Newcastle · Fri, 20 Nov 2026
@@ -23,10 +24,9 @@ Budino is a house and techno artist based in Italy, with 181 gigs on soundcheck 
 - NT's Loft, London · Sat, 7 Nov 2026
 - Het Leienpaleis, Antwerp · Fri, 30 Oct 2026
 - Noorderlicht Café, Amsterdam · Sat, 24 Oct 2026
-- San Francisco, Amsterdam · Sat, 24 Oct 2026
 
 ## Shares bills with
 
 Massimiliano Pagliara, Gabrielle Kwarteng, Cormac
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/budino/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/budino/)*

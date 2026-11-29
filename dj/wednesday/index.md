@@ -1,6 +1,6 @@
 # Wednesday
 
-Wednesday is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at FOLD, London on Sat, 28 Nov 2026.
+Wednesday is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at FOLD, London on Sat, 28 Nov 2026.
 
 Wednesday is a techno and trance artist based in United Kingdom, with 46 gigs on soundcheck across Amsterdam, Belgium, Berlin and Bristol and 6 more. Often billed alongside Sybil, ANNX and Aquamarine. Next up: FOLD, London on Sat 28 Nov.
 
@@ -14,6 +14,7 @@ Wednesday is a techno and trance artist based in United Kingdom, with 46 gigs on
 
 ## Recently played
 
+- FOLD, London · Sat, 28 Nov 2026
 - Ballroom at Palais, London · Sat, 7 Nov 2026
 - Gaffe, London · Sat, 24 Oct 2026
 - FOLD, London · Sat, 17 Oct 2026
@@ -21,10 +22,9 @@ Wednesday is a techno and trance artist based in United Kingdom, with 46 gigs on
 - Ballroom at Palais, London · Sat, 6 Jun 2026
 - Fitzroy, Berlin · Sat, 9 May 2026
 - Hackney Wick Multiple Venues, London · Sat, 2 May 2026
-- The Glove That Fits, London · Thu, 23 Apr 2026
 
 ## Shares bills with
 
 Sybil, ANNX, Aquamarine
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wednesday/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wednesday/)*

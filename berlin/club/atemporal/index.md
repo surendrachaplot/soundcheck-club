@@ -1,15 +1,13 @@
 # Atemporal
 
-Atemporal is a music venue in Berlin with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "The Portal presents a double release evening with Kimi Recor and Yasemin Vollmond" on Sat, 28 Nov 2026.
+Atemporal is a music venue in Berlin with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Okvsho - Listening Session" on Sun, 29 Nov 2026.
 
-Atemporal is a music venue in Berlin listed on soundcheck. 9 upcoming gigs, with line-ups including Okvsho, Phil Richarde, Reka and Synthtati and 1 more. See dates, start times and who's playing. Boxhagener Str. 96 1st floor left, 10245 Berlin.
+Atemporal is a music venue in Berlin listed on soundcheck. 7 upcoming gigs, with line-ups including Okvsho, Reka, Synthtati and Two Thou. See dates, start times and who's playing. Boxhagener Str. 96 1st floor left, 10245 Berlin.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | The Portal presents a double release evening with Kimi Recor and Yasemin Vollmond |  |
-| Sat, 28 Nov 2026 | Sattva Session | Phil Richarde |
 | Sun, 29 Nov 2026 | Okvsho - Listening Session | Okvsho |
 | Sun, 29 Nov 2026 | Sattva Session |  |
 | Mon, 30 Nov 2026 | Living Room Meditation- Mindfulness, somatic practice & sound |  |
@@ -22,4 +20,4 @@ Atemporal is a music venue in Berlin listed on soundcheck. 9 upcoming gigs, with
 
 Boxhagener Str. 96 1st floor left, 10245 Berlin, Berlin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/atemporal/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/atemporal/)*

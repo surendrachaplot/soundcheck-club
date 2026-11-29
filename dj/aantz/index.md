@@ -1,20 +1,20 @@
 # aantz
 
-aantz is a Ambient and Experimental artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Under Club, Buenos Aires on Sat, 28 Nov 2026.
+aantz is a Ambient and Experimental artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Casa Babylon Club, Argentina on Fri, 4 Dec 2026.
 
-aantz is an ambient and experimental artist based in Argentina, with 19 gigs on soundcheck across Argentina, Basel, Berlin and Buenos Aires and 2 more. Often billed alongside O/Y, Barker and 2THEMAX. Next up: Under Club, Buenos Aires on Sat 28 Nov.
+aantz is an ambient and experimental artist based in Argentina, with 19 gigs on soundcheck across Argentina, Basel, Berlin and Buenos Aires and 2 more. Often billed alongside O/Y, Barker and 2THEMAX. Next up: Casa Babylon Club, Argentina on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Under Club | Buenos Aires |
 | Fri, 4 Dec 2026 | Casa Babylon Club | Argentina |
 | Sun, 6 Dec 2026 | Foxy Live Bar | Argentina |
 | Wed, 9 Dec 2026 | Centro Cultural Antu Quillen | Argentina |
 
 ## Recently played
 
+- Under Club, Buenos Aires · Sat, 28 Nov 2026
 - La Cúpula del Palacio Libertad, Buenos Aires · Fri, 27 Nov 2026
 - Panke, Berlin · Sun, 15 Nov 2026
 - u.House, Buenos Aires · Sat, 7 Nov 2026
@@ -22,10 +22,9 @@ aantz is an ambient and experimental artist based in Argentina, with 19 gigs on 
 - Kaserne Basel, Basel · Thu, 17 Sept 2026
 - Tresor.West, Dortmund / Essen · Thu, 17 Sept 2026
 - Holdenweid, Basel · Fri, 4 Sept 2026
-- FOUND, Berlin · Sat, 29 Aug 2026
 
 ## Shares bills with
 
 O/Y, Barker, 2THEMAX
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aantz/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aantz/)*

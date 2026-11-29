@@ -1,6 +1,6 @@
 # Hermeneia
 
-Hermeneia is a Bass and Dancehall artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Medane Beach, Croatia on Thu, 17 Jun 2027.
+Hermeneia is a Bass and Dancehall artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Medane Beach, Croatia on Thu, 17 Jun 2027.
 
 Hermeneia is a bass and dancehall artist based in Poland, with 81 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 16 more. Often billed alongside GWAN, 2K88 and GTTRDMMRNG. Next up: Medane Beach, Croatia on Thu 17 Jun.
 
@@ -25,4 +25,4 @@ Hermeneia is a bass and dancehall artist based in Poland, with 81 gigs on soundc
 
 GWAN, 2K88, GTTRDMMRNG
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hermeneia/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hermeneia/)*

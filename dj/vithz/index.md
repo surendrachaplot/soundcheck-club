@@ -1,6 +1,6 @@
 # Vithz
 
-Vithz is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at DURO, Milan on Fri, 4 Dec 2026.
+Vithz is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at DURO, Milan on Fri, 4 Dec 2026.
 
 Vithz is a house and techno artist based in Italy, with 130 gigs on soundcheck across Amsterdam, Bali, Barcelona and Belgrade and 24 more. Often billed alongside Kenia, Black Loops and Gian-Paul. Next up: DURO, Milan on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Vithz is a house and techno artist based in Italy, with 130 gigs on soundcheck a
 
 Kenia, Black Loops, Gian-Paul
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vithz/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vithz/)*

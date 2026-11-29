@@ -1,14 +1,13 @@
 # The Concourse Project
 
-The Concourse Project is a music venue in Austin with 19 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Green Velvet" on Sat, 28 Nov 2026.
+The Concourse Project is a music venue in Austin with 19 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Franky Rizardo presents FLOW (Extended Set) - Austin" on Thu, 3 Dec 2026.
 
-The Concourse Project is a music venue in Austin listed on soundcheck. 19 upcoming gigs, with line-ups including Adriatique, Airrica, ALISHA and Azzecca and 2 more. See dates, start times and who's playing. 8509 Burleson Rd, Building 1, Austin, TX 78719, USA.
+The Concourse Project is a music venue in Austin listed on soundcheck. 19 upcoming gigs, with line-ups including Adriatique, ALISHA, Azzecca and Blaise Bracic and 2 more. See dates, start times and who's playing. 8509 Burleson Rd, Building 1, Austin, TX 78719, USA.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Green Velvet | Airrica, Green Velvet |
 | Thu, 3 Dec 2026 | Franky Rizardo presents FLOW (Extended Set) - Austin | ALISHA, Franky Rizardo |
 | Fri, 4 Dec 2026 | Maceo Plex | Maceo Plex |
 | Sat, 5 Dec 2026 | Trym | CLAWZ, LAMMER, Trym |
@@ -18,9 +17,10 @@ The Concourse Project is a music venue in Austin listed on soundcheck. 19 upcomi
 | Wed, 30 Dec 2026 | KlangKuenstler | KlangKuenstler |
 | Thu, 31 Dec 2026 | Gorgon City (3 Hour Set) + Azzecca — NYE - Austin | Azzecca, Gorgon City |
 | Sat, 2 Jan 2027 | Max Dean b2b Luke Dean | George Smeddles, Max Dean, Tommy Phillips |
+| Fri, 15 Jan 2027 | D.O.D | D.O.D. |
 
 ## Address
 
 8509 Burleson Rd, Building 1, Austin, TX 78719, USA, Austin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/austin/club/the-concourse-project/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/austin/club/the-concourse-project/)*

@@ -1,14 +1,13 @@
 # KUKO
 
-KUKO is a Techno and Trance artist with 13 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Depot Mayfield, Manchester on Sat, 28 Nov 2026.
+KUKO is a Techno and Trance artist with 12 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tirana Olympic Park, Tirana on Sun, 29 Nov 2026.
 
-KUKO is a techno and trance artist based in Germany, with 263 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 72 more. Often billed alongside Cloudy, Adrian Mills and Johannes Schuster. Next up: Depot Mayfield, Manchester on Sat 28 Nov.
+KUKO is a techno and trance artist based in Germany, with 263 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 72 more. Often billed alongside Cloudy, Adrian Mills and Johannes Schuster. Next up: Tirana Olympic Park, Tirana on Sun 29 Nov.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Depot Mayfield | Manchester |
 | Sun, 29 Nov 2026 | Tirana Olympic Park | Tirana |
 | Fri, 4 Dec 2026 | Hansemesse, Rostock | Mecklenburg-vorpommern |
 | Sat, 5 Dec 2026 | Zenith - Die Kulturhalle | Munich |
@@ -20,9 +19,11 @@ KUKO is a techno and trance artist based in Germany, with 263 gigs on soundcheck
 | Sat, 26 Dec 2026 | Complex Maastricht | Netherlands |
 | Fri, 1 Jan 2027 | Bootshaus | Cologne |
 | Fri, 19 Feb 2027 | Industry City | New-york-city |
+| Fri, 4 Jun 2027 | Clydeside Live | Glasgow |
 
 ## Recently played
 
+- Depot Mayfield, Manchester · Sat, 28 Nov 2026
 - Komplexo Tempo, Sao Paulo · Sat, 21 Nov 2026
 - Native Beach Club, Buenos Aires · Fri, 20 Nov 2026
 - The Ivy, Sydney · Sat, 14 Nov 2026
@@ -30,10 +31,9 @@ KUKO is a techno and trance artist based in Germany, with 263 gigs on soundcheck
 - TBA - MATREZ, Žorža Klemansoa 37, 11000, Belgrade · Sat, 7 Nov 2026
 - Jahrhunderthalle, Bochum · Sat, 31 Oct 2026
 - Gotec, Karlsruhe · Fri, 30 Oct 2026
-- Afas Live, Amsterdam · Fri, 23 Oct 2026
 
 ## Shares bills with
 
 Cloudy, Adrian Mills, Johannes Schuster
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kuko-de/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kuko-de/)*

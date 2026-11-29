@@ -1,6 +1,6 @@
 # Mat Eclair
 
-Mat Eclair is a House and Garage artist with 3 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Thuishaven, Amsterdam on Sun, 29 Nov 2026.
+Mat Eclair is a House and Garage artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Thuishaven, Amsterdam on Sun, 29 Nov 2026.
 
 Mat Eclair is a house and garage artist based in Denmark, with 7 gigs on soundcheck across Amsterdam, Copenhagen, Glasgow and Münster and 1 more. Often billed alongside Caleb Laurenson, Emma B and Gaskin. Next up: Thuishaven, Amsterdam on Sun 29 Nov.
 
@@ -23,4 +23,4 @@ Mat Eclair is a house and garage artist based in Denmark, with 7 gigs on soundch
 
 Caleb Laurenson, Emma B, Gaskin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mateclair/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mateclair/)*

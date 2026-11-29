@@ -1,15 +1,15 @@
 # Schrotty
 
-Schrotty is a music venue in Cologne with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "AOS w/ Ignez, DJ Fuckoff, Supergloss, Laurecroft & MORE" on Sat, 28 Nov 2026.
+Schrotty is a music venue in Cologne with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Connected x Radio Jahresabschluss @Schrotty" on Sat, 5 Dec 2026.
 
-Schrotty is a music venue in Cologne listed on soundcheck. 5 upcoming gigs, with line-ups including Bouncy Bitch, BOVSKI, Danilo Filipe and DJ Discostoff and 2 more. See dates, start times and who's playing. Vogelsanger Straße 406, 50827 Köln.
+Schrotty is a music venue in Cologne listed on soundcheck. 5 upcoming gigs, with line-ups including Bouncy Bitch, BOVSKI, Danilo Filipe and DJ Cringey and 2 more. See dates, start times and who's playing. Vogelsanger Straße 406, 50827 Köln.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | AOS w/ Ignez, DJ Fuckoff, Supergloss, Laurecroft & MORE | DJ Fuckoff, DJ Palga, Ignez, Krackk, Laure Croft, Medea, Penglord, Speckman, Supergloss, ferrari rot |
 | Sat, 5 Dec 2026 | Connected x Radio Jahresabschluss @Schrotty | Bouncy Bitch, DJ Discostoff, DJ SODBRENNEN, Danilo Filipe, Ferrand, Vagabund, kichererbsenstampf, nordcorreia.mp3 |
+| Fri, 11 Dec 2026 | Desire with L.zwo, Jannis Zielinski, DJ Cringey, ZAHNATZIN | DJ Cringey, Janis Zielinski, L.zwo, ZAHNATZIN |
 | Thu, 31 Dec 2026 | NIBIRII NYE - BOVSKI, DJ Tallboy B2B DJ Discostoff & MORE | BOVSKI, DJ Discostoff, DJ Tallboy |
 | Fri, 1 Jan 2027 | NIBIRII pres. OGUZ - SUNRISE SET | OGUZ |
 | Sat, 30 Jan 2027 | EhrenKlub x FERAL |  |
@@ -18,4 +18,4 @@ Schrotty is a music venue in Cologne listed on soundcheck. 5 upcoming gigs, with
 
 Vogelsanger Straße 406, 50827 Köln, Cologne
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/schrotty/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/schrotty/)*

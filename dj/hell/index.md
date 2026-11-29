@@ -1,14 +1,13 @@
 # DJ Hell
 
-DJ Hell is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at DSTRKT Club Berlin, Berlin on Sat, 28 Nov 2026.
+DJ Hell is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Club Malasaña, Madrid on Sat, 5 Dec 2026.
 
-DJ Hell is a techno and house artist based in Germany, with 154 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 50 more. Often billed alongside Binh, Paty Vapor and Helena Hauff. Next up: DSTRKT Club Berlin, Berlin on Sat 28 Nov.
+DJ Hell is a techno and house artist based in Germany, with 154 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 50 more. Often billed alongside Binh, Paty Vapor and Helena Hauff. Next up: Club Malasaña, Madrid on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | DSTRKT Club Berlin | Berlin |
 | Sat, 5 Dec 2026 | Club Malasaña | Madrid |
 | Mon, 7 Dec 2026 | Q35 WAREHOUSE | Turin |
 | Sat, 12 Dec 2026 | REC Napoli | Naples |
@@ -20,6 +19,7 @@ DJ Hell is a techno and house artist based in Germany, with 154 gigs on soundche
 
 ## Recently played
 
+- DSTRKT Club Berlin, Berlin · Sat, 28 Nov 2026
 - Palais Mascotte, Zurich · Fri, 27 Nov 2026
 - Moog Club, Barcelona · Thu, 19 Nov 2026
 - OST, Berlin · Sat, 31 Oct 2026
@@ -27,10 +27,9 @@ DJ Hell is a techno and house artist based in Germany, with 154 gigs on soundche
 - Momem - Museum of Modern Electronic Music, Frankfurt · Sat, 24 Oct 2026
 - Melkweg, Amsterdam · Fri, 23 Oct 2026
 - Fuse, Brussels · Sat, 17 Oct 2026
-- Richard Wagner Museum, Bavaria · Fri, 16 Oct 2026
 
 ## Shares bills with
 
 Binh, Paty Vapor, Helena Hauff
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hell/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hell/)*

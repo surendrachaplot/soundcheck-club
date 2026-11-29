@@ -1,15 +1,13 @@
 # Sub Club Melbourne
 
-Sub Club Melbourne is a music venue in Melbourne with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Novel Presents Philippa Pacho & Rene Wise" on Fri, 27 Nov 2026.
+Sub Club Melbourne is a music venue in Melbourne with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "CLUB.SUB" on Sat, 5 Dec 2026.
 
-Sub Club Melbourne is a music venue in Melbourne listed on soundcheck. 6 upcoming gigs, with line-ups including Deepa, Disruptive Pattern Material, House Mum and Kailyn Crabbe and 2 more. See dates, start times and who's playing. Flinders Ct, Melbourne VIC 3000, Australia.
+Sub Club Melbourne is a music venue in Melbourne listed on soundcheck. 4 upcoming gigs, with line-ups including Disruptive Pattern Material, House Mum, Kailyn Crabbe and KE-YEN and 2 more. See dates, start times and who's playing. Flinders Ct, Melbourne VIC 3000, Australia.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Novel Presents Philippa Pacho & Rene Wise | Philippa Pacho, Rene Wise |
-| Sat, 28 Nov 2026 | Marli & Friends | Deepa, Marli, Ruby Lou |
 | Sat, 5 Dec 2026 | CLUB.SUB | Disruptive Pattern Material, Kailyn Crabbe, Limbo (1), TAVONGA, Tong 桐 |
 | Fri, 11 Dec 2026 | Jawani 4eva - Melbourne |  |
 | Sat, 12 Dec 2026 | 188 Naarm & WEX presents KE-YEN | KE-YEN |
@@ -19,4 +17,4 @@ Sub Club Melbourne is a music venue in Melbourne listed on soundcheck. 6 upcomin
 
 Flinders Ct, Melbourne VIC 3000, Australia, Melbourne
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/sub-club-melbourne/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/sub-club-melbourne/)*

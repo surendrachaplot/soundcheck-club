@@ -1,6 +1,6 @@
 # tmk (CZ)
 
-tmk (CZ) is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Fuchs2, Prague on Fri, 4 Dec 2026.
+tmk (CZ) is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Fuchs2, Prague on Fri, 4 Dec 2026.
 
 tmk (CZ) is a techno and electro artist based in Czech Republic, with 68 gigs on soundcheck across Beijing, Bratislava, London and Prague. Often billed alongside SJ yellow, Nina Farrina and yo haan. Next up: Fuchs2, Prague on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ tmk (CZ) is a techno and electro artist based in Czech Republic, with 68 gigs on
 
 SJ yellow, Nina Farrina, yo haan
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tmkcz/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tmkcz/)*

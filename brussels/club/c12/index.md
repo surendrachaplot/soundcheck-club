@@ -1,14 +1,13 @@
 # C12
 
-C12 is a music venue in Brussels with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "GEGEN BRUSSELS" on Sat, 28 Nov 2026.
+C12 is a music venue in Brussels with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "C12 x VENERA with SPFDJ & EMILIJA, JEKKAMAÏ & C11 x Cocoon with Kafim" on Sat, 5 Dec 2026.
 
-C12 is a music venue in Brussels listed on soundcheck. 5 upcoming gigs, with line-ups including Aroh, Azo, Boris and Card Mercier and 2 more. See dates, start times and who's playing. 116 rue Marché aux Herbes 1000 Brussels.
+C12 is a music venue in Brussels listed on soundcheck. 4 upcoming gigs, with line-ups including Aroh, Azo, Clara D and Disjoli and 2 more. See dates, start times and who's playing. 116 rue Marché aux Herbes 1000 Brussels.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | GEGEN BRUSSELS | Boris, Card Mercier, Mar/us |
 | Sat, 5 Dec 2026 | C12 x VENERA with SPFDJ & EMILIJA, JEKKAMAÏ & C11 x Cocoon with Kafim | EMILIJA, Hysope, JEKKAMAÏ, Kafim, Kat (BE), SPFDJ |
 | Fri, 11 Dec 2026 | C12 Nite with Ogazón & Freddy K, Clara D, Luna Temmerman | Clara D, Freddy K, Luna Temmerman, Ogazón |
 | Sat, 19 Dec 2026 | C12 x Stanislawa with Maruwa, Miguel De Bois, Henry Keller | Henry Keller, Maruwa, Miguel De Bois, Stanislawa |
@@ -18,4 +17,4 @@ C12 is a music venue in Brussels listed on soundcheck. 5 upcoming gigs, with lin
 
 116 rue Marché aux Herbes 1000 Brussels, Brussels
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/brussels/club/c12/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/brussels/club/c12/)*

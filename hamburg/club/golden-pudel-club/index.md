@@ -1,14 +1,13 @@
 # Golden Pudel Club
 
-Golden Pudel Club is a music venue in Hamburg with 7 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "SLIC presents: CLUB ORIGINS with JAXX TMS, Femdelic, Nissa Carrington" on Sat, 28 Nov 2026.
+Golden Pudel Club is a music venue in Hamburg with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Das Ohr zum Sonntag: DOZSFEST (1/2)" on Sun, 29 Nov 2026.
 
-Golden Pudel Club is a music venue in Hamburg listed on soundcheck. 7 upcoming gigs, with line-ups including 0megavybe, Alas, beccs and Bennet (DE) and 2 more. See dates, start times and who's playing. St. Pauli Fischmarkt 27; 20359 Hamburg; Germany.
+Golden Pudel Club is a music venue in Hamburg listed on soundcheck. 6 upcoming gigs, with line-ups including 0megavybe, Alas, beccs and Bennet (DE) and 2 more. See dates, start times and who's playing. St. Pauli Fischmarkt 27; 20359 Hamburg; Germany.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | SLIC presents: CLUB ORIGINS with JAXX TMS, Femdelic, Nissa Carrington | Femdelic, JAXX TMS, Nissa Carrington, SLIC Unit |
 | Sun, 29 Nov 2026 | Das Ohr zum Sonntag: DOZSFEST (1/2) | DJ Sprinter, Sarah Q |
 | Thu, 3 Dec 2026 | Good Planets (are hard 2 find) with DJ Heartbreak & Naomi | DJ Dreams, Dj Heartbreak, Hufnagel, Naomi (Berlin) |
 | Fri, 4 Dec 2026 | Club Savvy with Merve, Bennet b2b evin, Ilja Franz | Bennet (DE), Ilja Franz, Merve, evin |
@@ -20,4 +19,4 @@ Golden Pudel Club is a music venue in Hamburg listed on soundcheck. 7 upcoming g
 
 St. Pauli Fischmarkt 27; 20359 Hamburg; Germany, Hamburg
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/golden-pudel-club/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/golden-pudel-club/)*

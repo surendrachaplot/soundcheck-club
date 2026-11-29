@@ -1,14 +1,13 @@
 # Document
 
-Document is a music venue in Bristol with 9 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Jazzy - Peace & Patience Tour - Bristol" on Sat, 28 Nov 2026.
+Document is a music venue in Bristol with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Bugged Out! presents: Sven Väth, Dave Clarke, Erol Alkan" on Fri, 4 Dec 2026.
 
-Document is a music venue in Bristol listed on soundcheck. 9 upcoming gigs, with line-ups including Artemis, A Sagittariun, Bateman and Break and 2 more. See dates, start times and who's playing. 30 Pennywell Rd, St Jude's, Bristol, BS5 0TH.
+Document is a music venue in Bristol listed on soundcheck. 8 upcoming gigs, with line-ups including Artemis, A Sagittariun, Bateman and Break and 2 more. See dates, start times and who's playing. 30 Pennywell Rd, St Jude's, Bristol, BS5 0TH.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Jazzy - Peace & Patience Tour - Bristol | Jazzy (IRL) |
 | Fri, 4 Dec 2026 | Bugged Out! presents: Sven Väth, Dave Clarke, Erol Alkan | A Sagittariun, Dave Clarke, Erol Alkan, Fall Forward, IMOGEN, Luke Una, Milly on Air, Sven Vath |
 | Sat, 5 Dec 2026 | Worried About Henry: Bristol | Artemis, Bateman, Break, Breakage, Hybrid Minds, Tempza, Window Kid |
 | Sat, 5 Dec 2026 | WAH Bristol - Hybrid Minds, Break, Window Kid & More | Break, Breakage, Hybrid Minds, Tempza, Window Kid |
@@ -22,4 +21,4 @@ Document is a music venue in Bristol listed on soundcheck. 9 upcoming gigs, with
 
 30 Pennywell Rd, St Jude's, Bristol, BS5 0TH, Bristol
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/document/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/document/)*

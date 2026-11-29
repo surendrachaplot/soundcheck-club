@@ -1,6 +1,6 @@
 # PARAPHER
 
-PARAPHER is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Faliro Sports Pavilion (Tae Kwon Do), Athens on Sat, 20 Mar 2027.
+PARAPHER is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Faliro Sports Pavilion (Tae Kwon Do), Athens on Sat, 20 Mar 2027.
 
 PARAPHER is a techno and industrial artist based in Greece, with 67 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 22 more. Often billed alongside MMCCCXCIX, Labåzuy and Sørenga. Next up: Faliro Sports Pavilion (Tae Kwon Do), Athens on Sat 20 Mar.
 
@@ -25,4 +25,4 @@ PARAPHER is a techno and industrial artist based in Greece, with 67 gigs on soun
 
 MMCCCXCIX, Labåzuy, Sørenga
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/parapher/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/parapher/)*

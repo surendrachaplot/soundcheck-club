@@ -1,6 +1,6 @@
 # Maxi Vega
 
-Maxi Vega is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Rooftop Palermo,, Buenos Aires on Sat, 19 Dec 2026.
+Maxi Vega is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Rooftop Palermo,, Buenos Aires on Sat, 19 Dec 2026.
 
 Maxi Vega is a techno and tech house artist based in Argentina, with 6 gigs on soundcheck across Buenos Aires. Often billed alongside Apste, Emanuel Satie and Frankey & Sandrino. Next up: Rooftop Palermo,, Buenos Aires on Sat 19 Dec.
 
@@ -22,4 +22,4 @@ Maxi Vega is a techno and tech house artist based in Argentina, with 6 gigs on s
 
 Apste, Emanuel Satie, Frankey & Sandrino
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maxivega/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maxivega/)*

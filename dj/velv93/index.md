@@ -1,6 +1,6 @@
 # Velv.93
 
-Velv.93 is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Botanique, Brussels on Sat, 28 Nov 2026.
+Velv.93 is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Botanique, Brussels on Sat, 28 Nov 2026.
 
 Velv.93 is an experimental and techno artist based in Sweden, with 10 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 4 more. Often billed alongside Vlada, Vaahzer and ISAbella. Next up: Botanique, Brussels on Sat 28 Nov.
 
@@ -12,6 +12,7 @@ Velv.93 is an experimental and techno artist based in Sweden, with 10 gigs on so
 
 ## Recently played
 
+- Botanique, Brussels · Sat, 28 Nov 2026
 - Haus der Visionäre, Berlin · Sun, 4 Oct 2026
 - TBA, Amsterdam · Thu, 2 Jul 2026
 - TBA, Berlin · Sun, 24 May 2026
@@ -19,10 +20,9 @@ Velv.93 is an experimental and techno artist based in Sweden, with 10 gigs on so
 - Berghain | Panorama Bar | Säule, Berlin · Thu, 1 Aug 2024
 - Paavli Kultuurivabrik, Tallinn · Sat, 10 Feb 2024
 - IKLECTIK, London · Fri, 4 Aug 2023
-- Trädgården, Stockholm · Sat, 22 Jul 2023
 
 ## Shares bills with
 
 Vlada, Vaahzer, ISAbella
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/velv93/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/velv93/)*

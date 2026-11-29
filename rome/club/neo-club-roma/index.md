@@ -1,14 +1,13 @@
 # NEO CLUB ROMA
 
-NEO CLUB ROMA is a music venue in Rome with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "BARBERINI SOUND" on Sat, 28 Nov 2026.
+NEO CLUB ROMA is a music venue in Rome with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "IMMACULATE" on Mon, 7 Dec 2026.
 
-NEO CLUB ROMA is a music venue in Rome listed on soundcheck. 4 upcoming gigs, with line-ups including Daniel Dee, David Easy, Flavio Rago and Marco Rea and 2 more. See dates, start times and who's playing. Via degli Argonauti 18, 00154 Roma (RM), Italy.
+NEO CLUB ROMA is a music venue in Rome listed on soundcheck. 3 upcoming gigs, with line-ups including Daniel Dee, Flavio Rago, Marco Rea and Max Beat and 2 more. See dates, start times and who's playing. Via degli Argonauti 18, 00154 Roma (RM), Italy.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | BARBERINI SOUND | David Easy |
 | Mon, 7 Dec 2026 | IMMACULATE |  |
 | Sun, 20 Dec 2026 | Against the falling sky | Daniel Dee, Ruben Karapetyan |
 | Thu, 31 Dec 2026 | CAPODANNO IN FAMIGLI | Flavio Rago, Marco Rea, Max Beat, Steeve Mask |
@@ -17,4 +16,4 @@ NEO CLUB ROMA is a music venue in Rome listed on soundcheck. 4 upcoming gigs, wi
 
 Via degli Argonauti 18, 00154 Roma (RM), Italy, Rome
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/rome/club/neo-club-roma/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/rome/club/neo-club-roma/)*

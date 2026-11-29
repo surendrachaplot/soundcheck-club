@@ -1,6 +1,6 @@
 # Neue Zukunft
 
-Neue Zukunft is a music venue in Berlin with 6 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Lost In Kyiv (FR / Pelagic Records), Aufhebung (BE)" on Mon, 30 Nov 2026.
+Neue Zukunft is a music venue in Berlin with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Lost In Kyiv (FR / Pelagic Records), Aufhebung (BE)" on Mon, 30 Nov 2026.
 
 Neue Zukunft is a music venue in Berlin listed on soundcheck. 6 upcoming gigs, with line-ups including ĀNJÍ, BAERK., Die Wilde Jagd and Fennesz and 2 more. See dates, start times and who's playing. Alt-Stralau 68, 10245 Berlin.
 
@@ -19,4 +19,4 @@ Neue Zukunft is a music venue in Berlin listed on soundcheck. 6 upcoming gigs, w
 
 Alt-Stralau 68, 10245 Berlin, Berlin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/neue-zukunft/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/neue-zukunft/)*

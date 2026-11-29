@@ -1,6 +1,6 @@
 # Xpansul
 
-Xpansul is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Lasociaciøn, Madrid on Sat, 12 Dec 2026.
+Xpansul is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lasociaciøn, Madrid on Sat, 12 Dec 2026.
 
 Xpansul is a techno and electronica artist based in Spain, with 34 gigs on soundcheck across Madrid. Often billed alongside Elesbaan, Jesus Riaño and Cristian Varela. Next up: Lasociaciøn, Madrid on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Xpansul is a techno and electronica artist based in Spain, with 34 gigs on sound
 
 Elesbaan, Jesus Riaño, Cristian Varela
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/xpansul/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/xpansul/)*

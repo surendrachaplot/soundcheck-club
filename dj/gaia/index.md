@@ -1,6 +1,6 @@
 # Gaia
 
-Gaia is a Tech House and Afro House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at The Cause, London on Sat, 6 Feb 2027.
+Gaia is a Tech House and Afro House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Cause, London on Sat, 6 Feb 2027.
 
 Gaia is a tech house and afro house artist based in Norway, with 16 gigs on soundcheck across Athens, Glasgow, Kanto and London and 4 more. Often billed alongside DH Moon, Abyss and Adam O. Next up: The Cause, London on Sat 6 Feb.
 
@@ -25,4 +25,4 @@ Gaia is a tech house and afro house artist based in Norway, with 16 gigs on soun
 
 DH Moon, Abyss, Adam O (1)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gaia/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gaia/)*

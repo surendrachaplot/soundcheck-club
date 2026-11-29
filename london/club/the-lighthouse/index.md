@@ -1,14 +1,13 @@
 # The Lighthouse
 
-The Lighthouse is a music venue in London with 5 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Bashment & Afrobeats - Shoreditch Party" on Sat, 28 Nov 2026.
+The Lighthouse is a music venue in London with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Bashment & Afrobeats - Shoreditch Party" on Sat, 5 Dec 2026.
 
-The Lighthouse is a music venue in London listed on soundcheck. 5 upcoming gigs. See dates, start times and who's playing. 62-68 Rivington Street, Shoreditch, London EC2A 3AY.
+The Lighthouse is a music venue in London listed on soundcheck. 4 upcoming gigs. See dates, start times and who's playing. 62-68 Rivington Street, Shoreditch, London EC2A 3AY.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Bashment & Afrobeats - Shoreditch Party |  |
 | Sat, 5 Dec 2026 | Bashment & Afrobeats - Shoreditch Party |  |
 | Sat, 12 Dec 2026 | Bashment & Afrobeats - Shoreditch Party |  |
 | Sat, 19 Dec 2026 | Bashment & Afrobeats - Shoreditch Party |  |
@@ -18,4 +17,4 @@ The Lighthouse is a music venue in London listed on soundcheck. 5 upcoming gigs.
 
 62-68 Rivington Street, Shoreditch, London EC2A 3AY, London
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-lighthouse/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-lighthouse/)*

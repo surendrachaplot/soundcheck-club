@@ -1,14 +1,13 @@
 # Süss War Gestern
 
-Süss War Gestern is a music venue in Berlin with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Konfettiparty & süss" on Sat, 28 Nov 2026.
+Süss War Gestern is a music venue in Berlin with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "THE UNKNOWN (𝘍𝘙𝘌𝘌 𝘌𝘕𝘛𝘙𝘠 𝘜𝘕𝘛𝘐𝘓 22:00 ⟶ 𝘋𝘖𝘕𝘈𝘛𝘐𝘖𝘕-𝘉𝘈𝘚𝘌𝘋 𝘈𝘍𝘛𝘌𝘙)" on Tue, 1 Dec 2026.
 
-Süss War Gestern is a music venue in Berlin listed on soundcheck. 8 upcoming gigs, with line-ups including BUTTCHIN, crydebleich, Daniel Mata and Dicso_Muzek and 2 more. See dates, start times and who's playing. Wühlischstraße 43, 10245 Berlin.
+Süss War Gestern is a music venue in Berlin listed on soundcheck. 7 upcoming gigs, with line-ups including Dicso_Muzek, DJ Fresh Garlic, Emilion Dollar Baby and Julien Josh and 2 more. See dates, start times and who's playing. Wühlischstraße 43, 10245 Berlin.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Konfettiparty & süss | BUTTCHIN, Daniel Mata, crydebleich |
 | Tue, 1 Dec 2026 | THE UNKNOWN (𝘍𝘙𝘌𝘌 𝘌𝘕𝘛𝘙𝘠 𝘜𝘕𝘛𝘐𝘓 22:00 ⟶ 𝘋𝘖𝘕𝘈𝘛𝘐𝘖𝘕-𝘉𝘈𝘚𝘌𝘋 𝘈𝘍𝘛𝘌𝘙) |  |
 | Sat, 5 Dec 2026 | THE UNKNOWN (𝘍𝘙𝘌𝘌 𝘌𝘕𝘛𝘙𝘠 𝘜𝘕𝘛𝘐𝘓 22:00 ⟶ 𝘛𝘏𝘙𝘌𝘌 𝘍𝘓𝘖𝘖𝘙𝘚) | DJ Fresh Garlic, Emilion Dollar Baby, Julien Josh, Lobo (DE), Nikklaas, Tommes K. Brandt |
 | Tue, 8 Dec 2026 | THE UNKNOWN (𝘍𝘙𝘌𝘌 𝘌𝘕𝘛𝘙𝘠 𝘜𝘕𝘛𝘐𝘓 22:00 ⟶ 𝘋𝘖𝘕𝘈𝘛𝘐𝘖𝘕-𝘉𝘈𝘚𝘌𝘋 𝘈𝘍𝘛𝘌𝘙) | maniac&me |
@@ -21,4 +20,4 @@ Süss War Gestern is a music venue in Berlin listed on soundcheck. 8 upcoming gi
 
 Wühlischstraße 43, 10245 Berlin, Berlin
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/s-ss-war-gestern/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/s-ss-war-gestern/)*

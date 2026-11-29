@@ -1,14 +1,13 @@
 # Yuta Yamada
 
-Yuta Yamada is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Yodo Groove (Yodobashi Ikebukuro), Tokyo on Sun, 29 Nov 2026.
+Yuta Yamada is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Z Maruyama, Tokyo on Fri, 4 Dec 2026.
 
-Yuta Yamada is a house and tech house artist based in Japan, with 84 gigs on soundcheck across Amsterdam, Barcelona, Berlin and London and 4 more. Often billed alongside Amps, GooPer and Aiko Inoue. Next up: Yodo Groove (Yodobashi Ikebukuro), Tokyo on Sun 29 Nov.
+Yuta Yamada is a house and tech house artist based in Japan, with 84 gigs on soundcheck across Amsterdam, Barcelona, Berlin and London and 4 more. Often billed alongside Amps, GooPer and Aiko Inoue. Next up: Z Maruyama, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Yodo Groove (Yodobashi Ikebukuro) | Tokyo |
 | Fri, 4 Dec 2026 | Z Maruyama | Tokyo |
 | Wed, 9 Dec 2026 | Enter Shibuya | Tokyo |
 | Sat, 12 Dec 2026 | Aoyama Hachi | Tokyo |
@@ -28,4 +27,4 @@ Yuta Yamada is a house and tech house artist based in Japan, with 84 gigs on sou
 
 Amps, GooPer, Aiko Inoue
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yutayamada/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yutayamada/)*

@@ -1,6 +1,6 @@
 # Grace Sands
 
-Grace Sands is a House and Deep House artist with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at The Cause, London on Sat, 5 Dec 2026.
+Grace Sands is a House and Deep House artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Cause, London on Sat, 5 Dec 2026.
 
 Grace Sands is a house and deep house artist based in United Kingdom, with 159 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brighton and 25 more. Often billed alongside Michelle Manetti, Roi Perez and Stuart Patterson. Next up: The Cause, London on Sat 5 Dec.
 
@@ -32,4 +32,4 @@ Grace Sands is a house and deep house artist based in United Kingdom, with 159 g
 
 Michelle Manetti, Roi Perez, Stuart Patterson
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gracesands/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gracesands/)*

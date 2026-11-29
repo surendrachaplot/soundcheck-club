@@ -1,6 +1,6 @@
 # Luzztro
 
-Luzztro is a music venue in Warsaw with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "WEDNESDANCE" on Wed, 2 Dec 2026.
+Luzztro is a music venue in Warsaw with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "WEDNESDANCE" on Wed, 2 Dec 2026.
 
 Luzztro is a music venue in Warsaw listed on soundcheck. 2 upcoming gigs, with line-ups including Andy Shade, kameleON, Mabu and Meskalino and 1 more. See dates, start times and who's playing. aleje Jerozolimskie 6, 00-374 Warszawa.
 
@@ -15,4 +15,4 @@ Luzztro is a music venue in Warsaw listed on soundcheck. 2 upcoming gigs, with l
 
 aleje Jerozolimskie 6, 00-374 Warszawa, Warsaw
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/warsaw/club/luzztro/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/warsaw/club/luzztro/)*

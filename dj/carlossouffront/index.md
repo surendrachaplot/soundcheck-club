@@ -1,18 +1,18 @@
 # Carlos Souffront
 
-Carlos Souffront is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Sat, 28 Nov 2026.
+Carlos Souffront is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Garden Tisno, Croatia on Thu, 19 Aug 2027.
 
-Carlos Souffront is a techno and acid artist based in United States of America, with 117 gigs on soundcheck across Austin, Belgrade, Berlin and Boston and 20 more. Often billed alongside Mike Servito, Patrick Russell and Derek Plaslaiko. Next up: F8 1192 Folsom, San Francisco/Oakland on Sat 28 Nov.
+Carlos Souffront is a techno and acid artist based in United States of America, with 117 gigs on soundcheck across Austin, Belgrade, Berlin and Boston and 20 more. Often billed alongside Mike Servito, Patrick Russell and Derek Plaslaiko. Next up: The Garden Tisno, Croatia on Thu 19 Aug.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | F8 1192 Folsom | San Francisco/Oakland |
 | Thu, 19 Aug 2027 | The Garden Tisno | Croatia |
 
 ## Recently played
 
+- F8 1192 Folsom, San Francisco/Oakland · Sat, 28 Nov 2026
 - Nowadays, New York City · Sat, 14 Nov 2026
 - TBA - Collapse, Pittsburgh · Fri, 13 Nov 2026
 - Société des arts technologiques, Montreal · Fri, 30 Oct 2026
@@ -20,10 +20,9 @@ Carlos Souffront is a techno and acid artist based in United States of America, 
 - TBA - 1012 4th Ave S, Nashville · Fri, 23 Oct 2026
 - VENT, Tokyo · Sat, 10 Oct 2026
 - TBA, Boston · Sat, 3 Oct 2026
-- Green Room NYC, New York City · Fri, 2 Oct 2026
 
 ## Shares bills with
 
 Mike Servito, Patrick Russell, Derek Plaslaiko
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carlossouffront/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carlossouffront/)*

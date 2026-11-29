@@ -1,6 +1,6 @@
 # Voice Actor
 
-Voice Actor is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Botanique, Brussels on Sat, 28 Nov 2026.
+Voice Actor is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Botanique, Brussels on Sat, 28 Nov 2026.
 
 Voice Actor is an experimental and ambient artist based in United Kingdom, with 47 gigs on soundcheck across Berlin, Bologna, Bristol and Brussels and 21 more. Often billed alongside Nosedrip, James Massiah and Smerz. Next up: Botanique, Brussels on Sat 28 Nov.
 
@@ -12,6 +12,7 @@ Voice Actor is an experimental and ambient artist based in United Kingdom, with 
 
 ## Recently played
 
+- Botanique, Brussels · Sat, 28 Nov 2026
 - National Concert Hall, Dublin · Sat, 24 Oct 2026
 - Blå, Oslo · Wed, 21 Oct 2026
 - Klub Żak, Gdansk · Sat, 10 Oct 2026
@@ -19,10 +20,9 @@ Voice Actor is an experimental and ambient artist based in United Kingdom, with 
 - Julia Stoschek Foundation, Berlin · Thu, 10 Sept 2026
 - Southwark Park, London · Sat, 29 Aug 2026
 - TBA - Southwark Park, London · Sat, 29 Aug 2026
-- Suvilahti Power Plant, Helsinki · Fri, 14 Aug 2026
 
 ## Shares bills with
 
 Nosedrip, James Massiah, Smerz
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/voiceactor/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/voiceactor/)*

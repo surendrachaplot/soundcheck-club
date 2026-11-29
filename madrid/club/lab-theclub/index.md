@@ -1,15 +1,14 @@
 # LAB theCLUB
 
-LAB theCLUB is a music venue in Madrid with 14 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Noventeros" on Sat, 28 Nov 2026.
+LAB theCLUB is a music venue in Madrid with 13 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Noventeros" on Sat, 28 Nov 2026.
 
-LAB theCLUB is a music venue in Madrid listed on soundcheck. 14 upcoming gigs, with line-ups including AAfrAA, Abdon, BASHKKA and Brenda Serna and 2 more. See dates, start times and who's playing. Estación de Chamartín. Primera planta s/n 28036 Madrid.
+LAB theCLUB is a music venue in Madrid listed on soundcheck. 13 upcoming gigs, with line-ups including AAfrAA, Abdon, BASHKKA and Brenda Serna and 2 more. See dates, start times and who's playing. Estación de Chamartín. Primera planta s/n 28036 Madrid.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
 | Sat, 28 Nov 2026 | Noventeros |  |
-| Sat, 28 Nov 2026 | Wally Lopez World Tour Closing | Wally Lopez |
 | Sat, 5 Dec 2026 | ROOM ONE with Raúl Pacheco, Sebastian Ledher | Raúl Pacheco, Sebastian Ledher |
 | Sun, 6 Dec 2026 | MyPleasure // ANNIVERSARY WEEK // Climax | BASHKKA, Call Super, Ketiov |
 | Sat, 12 Dec 2026 | Esencia Pura by DJ Marta |  |
@@ -18,9 +17,10 @@ LAB theCLUB is a music venue in Madrid listed on soundcheck. 14 upcoming gigs, w
 | Thu, 24 Dec 2026 | Nochebuena ((Radical)) |  |
 | Fri, 25 Dec 2026 | Space of Sound CHRISTMAS with De La Swing, Technasia | AAfrAA, Abdon, De La Swing, Nic Vesperi, Technasia, jose fajardo |
 | Sat, 26 Dec 2026 | Brenda Serna ALL NIGHT LONG | Brenda Serna (2) |
+| Sat, 26 Dec 2026 | Solo Viking pres. Ragnarok | Solo Viking |
 
 ## Address
 
 Estación de Chamartín. Primera planta s/n 28036 Madrid, Madrid
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/lab-theclub/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/lab-theclub/)*

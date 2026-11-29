@@ -1,6 +1,6 @@
 # Chinese Daughter
 
-Chinese Daughter is a Jungle and Drum & Bass artist with 4 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Night Tales, London on Fri, 18 Dec 2026.
+Chinese Daughter is a Jungle and Drum & Bass artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Night Tales, London on Fri, 18 Dec 2026.
 
 Chinese Daughter is a jungle and drum & bass artist based in United Kingdom, with 116 gigs on soundcheck across Amsterdam, Auckland, Brighton and Bristol and 16 more. Often billed alongside Benton (UK), Loefah and Darkstepper. Next up: Night Tales, London on Fri 18 Dec.
 
@@ -28,4 +28,4 @@ Chinese Daughter is a jungle and drum & bass artist based in United Kingdom, wit
 
 Benton (UK), Loefah, Darkstepper
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chinesedaughter/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chinesedaughter/)*

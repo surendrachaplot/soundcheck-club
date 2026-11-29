@@ -1,13 +1,14 @@
 # Dane Garfield
 
-Dane Garfield is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at The Monkey Loft, Seattle on Fri, 1 Jan 2027.
+Dane Garfield is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Monkey Loft, Seattle on Fri, 25 Dec 2026.
 
-Dane Garfield is a house and deep house artist based in United States of America, with 36 gigs on soundcheck across Seattle. Often billed alongside Brian Lyons, Julie Herrera and Lucky Cheese. Next up: The Monkey Loft, Seattle on Fri 1 Jan.
+Dane Garfield is a house and deep house artist based in United States of America, with 37 gigs on soundcheck across Seattle. Often billed alongside Brian Lyons, Julie Herrera and Lucky Cheese. Next up: The Monkey Loft, Seattle on Fri 25 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 25 Dec 2026 | The Monkey Loft | Seattle |
 | Fri, 1 Jan 2027 | The Monkey Loft | Seattle |
 
 ## Recently played
@@ -25,4 +26,4 @@ Dane Garfield is a house and deep house artist based in United States of America
 
 Brian Lyons, Julie Herrera, Lucky Cheese
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/danegarfield/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/danegarfield/)*

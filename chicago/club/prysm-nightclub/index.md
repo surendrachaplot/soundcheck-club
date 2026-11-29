@@ -1,14 +1,13 @@
 # Prysm Nightclub
 
-Prysm Nightclub is a music venue in Chicago with 11 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Serum: Yamagucci + The Botanist" on Sat, 28 Nov 2026.
+Prysm Nightclub is a music venue in Chicago with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Toy Tonics: Chicago Jam" on Sat, 5 Dec 2026.
 
-Prysm Nightclub is a music venue in Chicago listed on soundcheck. 11 upcoming gigs, with line-ups including FLETCH, Azzecca, Cole Terrazas and DJ Tennis and 2 more. See dates, start times and who's playing. 1543 N Kingsbury St.
+Prysm Nightclub is a music venue in Chicago listed on soundcheck. 10 upcoming gigs, with line-ups including FLETCH, Azzecca, Cole Terrazas and DJ Tennis and 2 more. See dates, start times and who's playing. 1543 N Kingsbury St.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Serum: Yamagucci + The Botanist | The Botanist, Yamagucci |
 | Sat, 5 Dec 2026 | Toy Tonics: Chicago Jam | Kapote, Sam Ruffillo |
 | Sat, 26 Dec 2026 | Transitions at SERUM: TOBEHONEST & NO STATIC | TOBEHONEST |
 | Sun, 27 Dec 2026 | Transitions at THE LAB: Dan Molinari & Rippy |  |
@@ -18,9 +17,10 @@ Prysm Nightclub is a music venue in Chicago listed on soundcheck. 11 upcoming gi
 | Fri, 22 Jan 2027 | The Lab: Romain Garcia | Romain Garcia |
 | Sat, 23 Jan 2027 | Serum: GENESI | GENESI |
 | Fri, 29 Jan 2027 | Transitions at SERUM: Marsolo & Kidoo | Kidoo, Marsolo |
+| Fri, 19 Feb 2027 | SERUM: Dubfire | Dubfire |
 
 ## Address
 
 1543 N Kingsbury St, Chicago
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/chicago/club/prysm-nightclub/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/chicago/club/prysm-nightclub/)*

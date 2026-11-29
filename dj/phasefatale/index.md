@@ -1,15 +1,13 @@
 # Phase Fatale
 
-Phase Fatale is a Techno and EBM artist with 8 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at RADION, Amsterdam on Fri, 27 Nov 2026.
+Phase Fatale is a Techno and EBM artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Jasna 1, Warsaw on Sat, 12 Dec 2026.
 
-Phase Fatale is a techno and ebm artist based in United States of America, with 242 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 76 more. Often billed alongside Pablo Bozzi, Unhuman and Soft Crash. Next up: RADION, Amsterdam on Fri 27 Nov.
+Phase Fatale is a techno and ebm artist based in United States of America, with 242 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 76 more. Often billed alongside Pablo Bozzi, Unhuman and Soft Crash. Next up: Jasna 1, Warsaw on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | RADION | Amsterdam |
-| Sat, 28 Nov 2026 | The Cause | London |
 | Sat, 12 Dec 2026 | Jasna 1 | Warsaw |
 | Fri, 18 Dec 2026 | The Groove Garden | Sri-lanka |
 | Fri, 1 Jan 2027 | CLUB RAUM | Amsterdam |
@@ -19,6 +17,7 @@ Phase Fatale is a techno and ebm artist based in United States of America, with 
 
 ## Recently played
 
+- The Cause, London · Sat, 28 Nov 2026
 - RADION, Amsterdam · Fri, 27 Nov 2026
 - KHIDI, Tbilisi · Fri, 20 Nov 2026
 - Berghain | Panorama Bar | Säule, Berlin · Sat, 14 Nov 2026
@@ -26,10 +25,9 @@ Phase Fatale is a techno and ebm artist based in United States of America, with 
 - Virage, Paris · Fri, 6 Nov 2026
 - TBA - secret warehouse, Denver · Sat, 31 Oct 2026
 - TBA - Brooklyn, New York City · Fri, 30 Oct 2026
-- TBA - Secret Location, Bogot · Sat, 24 Oct 2026
 
 ## Shares bills with
 
 Pablo Bozzi, Unhuman, Soft Crash
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/phasefatale/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/phasefatale/)*

@@ -1,14 +1,13 @@
 # Last Arch
 
-Last Arch is a music venue in London with 10 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Dance Culture - Return of the Dance" on Sat, 28 Nov 2026.
+Last Arch is a music venue in London with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Utility Cupboard Revival: BEADS, HEADHIGH, SELECTA" on Fri, 4 Dec 2026.
 
-Last Arch is a music venue in London listed on soundcheck. 10 upcoming gigs, with line-ups including BEADS, Ben Boe, Bunney and Conspiracy and 2 more. See dates, start times and who's playing. 392 Wandsworth Road SW84PH (Through the black gates, last arch).
+Last Arch is a music venue in London listed on soundcheck. 9 upcoming gigs, with line-ups including BEADS, Ben Boe, Bunney and Conspiracy and 2 more. See dates, start times and who's playing. 392 Wandsworth Road SW84PH (Through the black gates, last arch).
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Dance Culture - Return of the Dance | Fabio |
 | Fri, 4 Dec 2026 | Utility Cupboard Revival: BEADS, HEADHIGH, SELECTA | BEADS |
 | Fri, 11 Dec 2026 | Lambeth Livin presents: Barbaroi's Volume 1 | DJ Brockie, MC Det |
 | Sat, 12 Dec 2026 | VAULT PRESENTS // SWEENEY |  |
@@ -23,4 +22,4 @@ Last Arch is a music venue in London listed on soundcheck. 10 upcoming gigs, wit
 
 392 Wandsworth Road SW84PH (Through the black gates, last arch), London
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/last-arch/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/last-arch/)*

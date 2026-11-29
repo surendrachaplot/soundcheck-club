@@ -1,6 +1,6 @@
 # John Vincent
 
-John Vincent is a Hip-Hop and Afrobeats artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at Sigurd CPH, Copenhagen on Fri, 4 Dec 2026.
+John Vincent is a Hip-Hop and Afrobeats artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Sigurd CPH, Copenhagen on Fri, 4 Dec 2026.
 
 John Vincent is a hip-hop and afrobeats artist based in Denmark, with 39 gigs on soundcheck across Copenhagen and Lausanne. Often billed alongside ¡Harty!, Kaddi Sawaneh and Ruth Belai. Next up: Sigurd CPH, Copenhagen on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ John Vincent is a hip-hop and afrobeats artist based in Denmark, with 39 gigs on
 
 ¡Harty!, Kaddi Sawaneh, Ruth Belai
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/johnvincent/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/johnvincent/)*

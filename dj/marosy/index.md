@@ -1,8 +1,8 @@
 # Marosy
 
-Marosy is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Mon, 23 Nov 2026. Next at TBA - Metal Shop Loft, New York City on Sat, 5 Dec 2026.
+Marosy is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Metal Shop Loft, New York City on Sat, 5 Dec 2026.
 
-Marosy is a house and balearic artist, with 3 gigs on soundcheck across New York City. Often billed alongside Allie Bell, Pleasure Jams and Stewey Decimal. Next up: TBA - Metal Shop Loft, New York City on Sat 5 Dec.
+Marosy is a house and balearic artist based in United States of America, with 3 gigs on soundcheck across New York City. Often billed alongside Allie Bell, Pleasure Jams and Stewey Decimal. Next up: TBA - Metal Shop Loft, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -19,4 +19,4 @@ Marosy is a house and balearic artist, with 3 gigs on soundcheck across New York
 
 Allie Bell, Pleasure Jams, Stewey Decimal
 
-*Updated Mon, 23 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marosy/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marosy/)*

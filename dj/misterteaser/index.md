@@ -1,14 +1,15 @@
 # Mister Teaser
 
-Mister Teaser is a Electronica and Electro artist with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Madame Travessa (Porto), Porto on Mon, 7 Dec 2026.
+Mister Teaser is a Electronica and Electro artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Madame Travessa (Porto), Porto on Mon, 7 Dec 2026.
 
-Mister Teaser is an electronica and electro artist based in Portugal, with 134 gigs on soundcheck across Athens, Barcelona, Berlin and Budapest and 9 more. Often billed alongside Francis Canadas, Boogaloo Steve and Chris Video. Next up: TBA - Madame Travessa (Porto), Porto on Mon 7 Dec.
+Mister Teaser is an electronica and electro artist based in Portugal, with 135 gigs on soundcheck across Athens, Barcelona, Berlin and Budapest and 9 more. Often billed alongside Francis Canadas, Boogaloo Steve and Chris Video. Next up: TBA - Madame Travessa (Porto), Porto on Mon 7 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Mon, 7 Dec 2026 | TBA - Madame Travessa (Porto) | Porto |
+| Tue, 22 Dec 2026 | Ferro Bar | Porto |
 | Sat, 23 Jan 2027 | Minimal Bar | Berlin |
 
 ## Recently played
@@ -26,4 +27,4 @@ Mister Teaser is an electronica and electro artist based in Portugal, with 134 g
 
 Francis Canadas, Boogaloo Steve, Chris Video
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/misterteaser/)*
+*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/misterteaser/)*
