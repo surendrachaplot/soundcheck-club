@@ -1,13 +1,15 @@
 # Kryder
 
-Kryder is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Outernet Live, London on Sat, 30 Jan 2027.
+Kryder is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at La Casona de Camaná, Peru on Fri, 4 Dec 2026.
 
-Kryder is a house and tech house artist, with 9 gigs on soundcheck across Bratislava, Bristol, Guadalajara and London and 3 more. Often billed alongside Charlie Harvey, Chicane and Ciaran McAuley. Next up: Outernet Live, London on Sat 30 Jan.
+Kryder is a house and tech house artist based in United Kingdom, with 11 gigs on soundcheck across Bratislava, Bristol, Guadalajara and London and 5 more. Often billed alongside Charlie Harvey, Chicane and Ciaran McAuley. Next up: La Casona de Camaná, Peru on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | La Casona de Camaná | Peru |
+| Fri, 11 Dec 2026 | Tomorrowland Thailand | Thailand |
 | Sat, 30 Jan 2027 | Outernet Live | London |
 
 ## Recently played
@@ -25,4 +27,4 @@ Kryder is a house and tech house artist, with 9 gigs on soundcheck across Bratis
 
 Charlie Harvey, Chicane, Ciaran McAuley
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kryder/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kryder/)*

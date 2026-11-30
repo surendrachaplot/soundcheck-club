@@ -1,6 +1,6 @@
 # Gerardo Niva
 
-Gerardo Niva is a electronic artist with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Mondo, Madrid on Thu, 3 Dec 2026.
+Gerardo Niva is a electronic artist with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mondo, Madrid on Thu, 3 Dec 2026.
 
 Gerardo Niva is an electronic artist based in Spain, with 266 gigs on soundcheck across Madrid. Often billed alongside doccudder, DJ SWISHERMAN and Alba Franch. Next up: Mondo, Madrid on Thu 3 Dec.
 
@@ -35,4 +35,4 @@ Gerardo Niva is an electronic artist based in Spain, with 266 gigs on soundcheck
 
 doccudder, DJ SWISHERMAN, Alba Franch
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gerardoniva/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gerardoniva/)*

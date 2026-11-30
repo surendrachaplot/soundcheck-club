@@ -1,14 +1,13 @@
 # Pablo Miya
 
-Pablo Miya is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Departamento, Mexico City on Wed, 25 Nov 2026.
+Pablo Miya is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Departamento, Mexico City on Sat, 12 Dec 2026.
 
-Pablo Miya is a house and deep house artist based in Mexico, with 75 gigs on soundcheck across Guadalajara and Mexico City. Often billed alongside Miss Voltaghe, Duke Skylocker (Disco Dust) and Lake Chalco. Next up: Departamento, Mexico City on Wed 25 Nov.
+Pablo Miya is a house and deep house artist based in Mexico, with 75 gigs on soundcheck across Guadalajara and Mexico City. Often billed alongside Miss Voltaghe, Duke Skylocker (Disco Dust) and Lake Chalco. Next up: Departamento, Mexico City on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 25 Nov 2026 | Departamento | Mexico City |
 | Sat, 12 Dec 2026 | Departamento | Mexico City |
 
 ## Recently played
@@ -26,4 +25,4 @@ Pablo Miya is a house and deep house artist based in Mexico, with 75 gigs on sou
 
 Miss Voltaghe, Duke Skylocker (Disco Dust), Lake Chalco
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pablomiya/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pablomiya/)*

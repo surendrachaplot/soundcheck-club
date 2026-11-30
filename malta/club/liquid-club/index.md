@@ -1,6 +1,6 @@
 # Liquid Club
 
-Liquid Club is a music venue in Malta with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "T6E RESILIENCE by Techno Agency (O.S.M.W.S.T.A) (2 STAGE)" on Fri, 4 Dec 2026.
+Liquid Club is a music venue in Malta with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "T6E RESILIENCE by Techno Agency (O.S.M.W.S.T.A) (2 STAGE)" on Fri, 4 Dec 2026.
 
 Liquid Club is a music venue in Malta listed on soundcheck. 6 upcoming gigs, with line-ups including Aiden Lee, Billy Hills, dafne and Dicentra and 2 more. See dates, start times and who's playing. Triq Hal-Gharghur, San Ġwann, Malta.
 
@@ -19,4 +19,4 @@ Liquid Club is a music venue in Malta listed on soundcheck. 6 upcoming gigs, wit
 
 Triq Hal-Gharghur, San Ġwann, Malta, Malta
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/malta/club/liquid-club/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/malta/club/liquid-club/)*

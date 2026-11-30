@@ -1,6 +1,6 @@
 # Expressions with Rosie Ama, Ángel Negrín & LOVELL at La Cheetah Club
 
-Expressions with Rosie Ama, Ángel Negrín & LOVELL at La Cheetah Club on Sat 27 Feb, Glasgow. 3 artists: Angel Negrin, LOVELL and Rosie Ama. See the line-up on soundcheck.
+Expressions with Rosie Ama, Ángel Negrín & LOVELL at La Cheetah Club on Sat 27 Feb, Glasgow. 3 artists: Angel Negrin, LOVELL and Rosie Ama. House and Downtempo. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

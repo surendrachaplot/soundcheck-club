@@ -1,6 +1,6 @@
 # Robert De Neer
 
-Robert De Neer is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Toekomstmuziek, Amsterdam on Sat, 23 Jan 2027.
+Robert De Neer is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Toekomstmuziek, Amsterdam on Sat, 23 Jan 2027.
 
 Robert De Neer is a techno and house artist based in Italy, with 12 gigs on soundcheck across Amsterdam. Often billed alongside Caelestis, rebrånded and Vale.T. Next up: Toekomstmuziek, Amsterdam on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ Robert De Neer is a techno and house artist based in Italy, with 12 gigs on soun
 
 Caelestis, rebrånded, Vale.T
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/robertdeneer/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/robertdeneer/)*

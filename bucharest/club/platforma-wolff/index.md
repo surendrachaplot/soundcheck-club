@@ -1,14 +1,13 @@
 # Platforma Wolff
 
-Platforma Wolff is a music venue in Bucharest with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "PW x Playedby 12 Years Anniversary • Andrei Ciubuc, Zya" on Sun, 29 Nov 2026.
+Platforma Wolff is a music venue in Bucharest with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "PW x SNRS • Suciu (all night long)" on Fri, 4 Dec 2026.
 
-Platforma Wolff is a music venue in Bucharest listed on soundcheck. 9 upcoming gigs, with line-ups including Andrei Ciubuc, Barbu, Bodin and Calibre and 2 more. See dates, start times and who's playing. 1, Doctor Constantin Istrati Street, Sector 4, 040542, Bucharest.
+Platforma Wolff is a music venue in Bucharest listed on soundcheck. 8 upcoming gigs, with line-ups including Barbu, Bodin, Calibre and Carl H and 2 more. See dates, start times and who's playing. 1, Doctor Constantin Istrati Street, Sector 4, 040542, Bucharest.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | PW x Playedby 12 Years Anniversary • Andrei Ciubuc, Zya | Andrei Ciubuc, Zya (1) |
 | Fri, 4 Dec 2026 | PW x SNRS • Suciu (all night long) | Suciu |
 | Sat, 5 Dec 2026 | PW Residency • Carl H, Mianda, Obre | Carl H, Mianda, Obre |
 | Fri, 11 Dec 2026 | PW x FUEL • Gojnea76, ISAbella | Gojnea76, ISAbella |
@@ -22,4 +21,4 @@ Platforma Wolff is a music venue in Bucharest listed on soundcheck. 9 upcoming g
 
 1, Doctor Constantin Istrati Street, Sector 4, 040542, Bucharest, Bucharest
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/bucharest/club/platforma-wolff/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/bucharest/club/platforma-wolff/)*

@@ -1,6 +1,6 @@
 # Do Not Sit On The Furniture
 
-Do Not Sit On The Furniture is a music venue in Miami with 24 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Do Not Sit on Art Week: Deron" on Wed, 2 Dec 2026.
+Do Not Sit On The Furniture is a music venue in Miami with 24 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Do Not Sit on Art Week: Deron" on Wed, 2 Dec 2026.
 
 Do Not Sit On The Furniture is a music venue in Miami listed on soundcheck. 24 upcoming gigs, with line-ups including Betical, Britta Arnold, Camilo Franco and DAVI and 2 more. See dates, start times and who's playing. 423 16th St, Miami Beach, FL 33139.
 
@@ -23,4 +23,4 @@ Do Not Sit On The Furniture is a music venue in Miami listed on soundcheck. 24 u
 
 423 16th St, Miami Beach, FL 33139, Miami
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/miami/club/do-not-sit-on-the-furniture/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/miami/club/do-not-sit-on-the-furniture/)*

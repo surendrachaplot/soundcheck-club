@@ -1,6 +1,6 @@
 # Eventhuset
 
-Eventhuset is a music venue in Stockholm with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "CC Luna invites Berlin and Tiblisi Dj  Connor Wall and BMI (Bakur Metreveli Interplanetary)" on Sat, 5 Dec 2026.
+Eventhuset is a music venue in Stockholm with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "CC Luna invites Berlin and Tiblisi Dj  Connor Wall and BMI (Bakur Metreveli Interplanetary)" on Sat, 5 Dec 2026.
 
 Eventhuset is a music venue in Stockholm listed on soundcheck. 5 upcoming gigs, with line-ups including BMI (GE), CC Luna, Connor Wall and GT7 and 2 more. See dates, start times and who's playing. Vretensborgsvägen 5, 12630 Hägersten.
 
@@ -18,4 +18,4 @@ Eventhuset is a music venue in Stockholm listed on soundcheck. 5 upcoming gigs, 
 
 Vretensborgsvägen 5, 12630 Hägersten, Stockholm
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/stockholm/club/eventhuset/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/stockholm/club/eventhuset/)*

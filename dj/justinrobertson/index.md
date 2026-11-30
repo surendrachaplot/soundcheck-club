@@ -1,6 +1,6 @@
 # Justin Robertson
 
-Justin Robertson is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Golden Lion, Manchester on Thu, 31 Dec 2026.
+Justin Robertson is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Golden Lion, Manchester on Thu, 31 Dec 2026.
 
 Justin Robertson is a house and acid artist based in United Kingdom, with 41 gigs on soundcheck across Belfast, Brighton, Dublin and Edinburgh and 7 more. Often billed alongside DJ Paulette, Graeme Park and Erol Alkan. Next up: The Golden Lion, Manchester on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Justin Robertson is a house and acid artist based in United Kingdom, with 41 gig
 
 DJ Paulette, Graeme Park, Erol Alkan
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/justinrobertson/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/justinrobertson/)*

@@ -1,8 +1,8 @@
 # Goth-Trad
 
-Goth-Trad is a Dubstep and Bass artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Nakano Heavysick Zero, Tokyo on Sat, 5 Dec 2026.
+Goth-Trad is a Dubstep and Bass artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Nakano Heavysick Zero, Tokyo on Sat, 5 Dec 2026.
 
-Goth-Trad is a dubstep and bass artist based in Japan, with 90 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 16 more. Often billed alongside HELKTRAM, CITY1 and EVE. Next up: Nakano Heavysick Zero, Tokyo on Sat 5 Dec.
+Goth-Trad is a dubstep and bass artist based in Japan, with 91 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 16 more. Often billed alongside HELKTRAM, CITY1 and EVE. Next up: Nakano Heavysick Zero, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Goth-Trad is a dubstep and bass artist based in Japan, with 90 gigs on soundchec
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Nakano Heavysick Zero | Tokyo |
 | Fri, 11 Dec 2026 | Ampere | Antwerp |
+| Sat, 23 Jan 2027 | Shibuya Cyclone | Tokyo |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Goth-Trad is a dubstep and bass artist based in Japan, with 90 gigs on soundchec
 
 HELKTRAM, CITY1, EVE (1)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gothtrad/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gothtrad/)*

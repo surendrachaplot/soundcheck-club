@@ -1,6 +1,6 @@
 # Joey Name
 
-Joey Name is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at La Cheetah Club, Glasgow on Thu, 17 Dec 2026.
+Joey Name is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at La Cheetah Club, Glasgow on Thu, 17 Dec 2026.
 
 Joey Name is a house and electronica artist based in United Kingdom, with 18 gigs on soundcheck across Glasgow and Manchester. Often billed alongside Rufus, Roy Don and BLEEN. Next up: La Cheetah Club, Glasgow on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ Joey Name is a house and electronica artist based in United Kingdom, with 18 gig
 
 Rufus (2), Roy Don, BLEEN
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joeyname/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joeyname/)*

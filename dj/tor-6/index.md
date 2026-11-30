@@ -1,14 +1,15 @@
 # Tor (6)
 
-Tor (6) is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Waiting Room, London on Fri, 26 Feb 2027.
+Tor (6) is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Waiting Room, London on Fri, 26 Feb 2027.
 
-Tor is a techno and electronica artist, with 3 gigs on soundcheck across London and Vancouver. Often billed alongside Destrata, HomeSick and Jk Gaultier. Next up: The Waiting Room, London on Fri 26 Feb.
+Tor is a techno and electronica artist, with 4 gigs on soundcheck across London, Manchester and Vancouver. Often billed alongside Destrata, HomeSick and Jk Gaultier. Next up: The Waiting Room, London on Fri 26 Feb.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 26 Feb 2027 | The Waiting Room | London |
+| Sat, 27 Feb 2027 | Yes | Manchester |
 
 ## Recently played
 
@@ -19,4 +20,4 @@ Tor is a techno and electronica artist, with 3 gigs on soundcheck across London 
 
 Destrata, HomeSick, Jk Gaultier
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tor-6/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tor-6/)*

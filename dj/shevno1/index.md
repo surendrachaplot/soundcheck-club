@@ -1,6 +1,6 @@
 # SHEVNØ1
 
-SHEVNØ1 is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at EMB Eventspace, Berlin on Sat, 9 Jan 2027.
+SHEVNØ1 is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at EMB Eventspace, Berlin on Sat, 9 Jan 2027.
 
 SHEVNØ1 is a techno and industrial artist based in Germany, with 1 gig on soundcheck across Berlin. Next up: EMB Eventspace, Berlin on Sat 9 Jan.
 
@@ -10,4 +10,4 @@ SHEVNØ1 is a techno and industrial artist based in Germany, with 1 gig on sound
 | --- | --- | --- |
 | Sat, 9 Jan 2027 | EMB Eventspace | Berlin |
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shevno1/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shevno1/)*

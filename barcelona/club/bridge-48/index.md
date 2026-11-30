@@ -1,6 +1,6 @@
 # Bridge 48
 
-Bridge 48 is a music venue in Barcelona with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "El Living de Bridge" on Sun, 29 Nov 2026.
+Bridge 48 is a music venue in Barcelona with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "AUDE Listening Session: Ryūichi Sakamoto, 1996" on Mon, 30 Nov 2026.
 
 Bridge 48 is a music venue in Barcelona listed on soundcheck. 8 upcoming gigs, with line-ups including Burial, Cristaless, Freeka and Kryptonicadjs and 2 more. See dates, start times and who's playing. Carrer de Llull, 48, 08005 Barcelona, España.
 
@@ -8,12 +8,12 @@ Bridge 48 is a music venue in Barcelona listed on soundcheck. 8 upcoming gigs, w
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | El Living de Bridge |  |
 | Mon, 30 Nov 2026 | AUDE Listening Session: Ryūichi Sakamoto, 1996 |  |
 | Mon, 30 Nov 2026 | AUDE Listening Session: Burial, Untrue (2007) | Burial |
 | Thu, 3 Dec 2026 | B48 LIVE x THE GROOVE TELLERS #04 | Cristaless, Freeka, ROSS z |
 | Sat, 5 Dec 2026 | Kryptofabbrikk Records THE LAB BARCELONA | Kryptonicadjs, Rakel |
 | Sat, 12 Dec 2026 | Placeo pres. Terry Iarusci - Afternoon Showcase - Bridge48 |  |
+| Sat, 26 Dec 2026 | UNÁNIME The Last Pulse 26 |  |
 | Mon, 11 Jan 2027 | AUDE Listening Session: David Bowie, Blackstar (2016) |  |
 | Fri, 15 Jan 2027 | Back To Bed Vol.1 |  |
 
@@ -21,4 +21,4 @@ Bridge 48 is a music venue in Barcelona listed on soundcheck. 8 upcoming gigs, w
 
 Carrer de Llull, 48, 08005 Barcelona, España, Barcelona
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/bridge-48/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/bridge-48/)*

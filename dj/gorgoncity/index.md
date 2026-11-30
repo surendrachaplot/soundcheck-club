@@ -1,6 +1,6 @@
 # Gorgon City
 
-Gorgon City is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Steel Yard, London on Thu, 17 Dec 2026.
+Gorgon City is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Steel Yard, London on Thu, 17 Dec 2026.
 
 Gorgon City is a house and tech house artist based in United Kingdom, with 164 gigs on soundcheck across Amsterdam, Austin, Bali and Barcelona and 41 more. Often billed alongside Danny Howard, Azzecca and Sonny Fodera. Next up: The Steel Yard, London on Thu 17 Dec.
 
@@ -27,4 +27,4 @@ Gorgon City is a house and tech house artist based in United Kingdom, with 164 g
 
 Danny Howard, Azzecca, Sonny Fodera
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gorgoncity/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gorgoncity/)*

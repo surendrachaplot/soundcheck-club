@@ -1,6 +1,6 @@
 # Dam Swindle
 
-Dam Swindle is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Dahlia Stereo, Manchester on Thu, 3 Dec 2026.
+Dam Swindle is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Dahlia Stereo, Manchester on Thu, 3 Dec 2026.
 
 Dam Swindle is a house and disco artist based in Netherlands, with 203 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Austin and 50 more. Often billed alongside D Stone, BELLA (NL) and Cinthie. Next up: Dahlia Stereo, Manchester on Thu 3 Dec.
 
@@ -30,4 +30,4 @@ Dam Swindle is a house and disco artist based in Netherlands, with 203 gigs on s
 
 D Stone, BELLA (NL), Cinthie
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/damswindle/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/damswindle/)*

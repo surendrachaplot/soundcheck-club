@@ -1,6 +1,6 @@
 # World Kyoto
 
-World Kyoto is a music venue in Kyoto with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Morten IN KYOTO 2026" on Sat, 12 Dec 2026.
+World Kyoto is a music venue in Kyoto with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Morten IN KYOTO 2026" on Sat, 12 Dec 2026.
 
 World Kyoto is a music venue in Kyoto listed on soundcheck. 4 upcoming gigs, with line-ups including DubGuy, Moodymann, Morten and Nexus-6 and 1 more. See dates, start times and who's playing. 97 Shincho, Shimogyo-ku, Kyoto-shi, Kyoto, 600-8001 Japan.
 
@@ -17,4 +17,4 @@ World Kyoto is a music venue in Kyoto listed on soundcheck. 4 upcoming gigs, wit
 
 97 Shincho, Shimogyo-ku, Kyoto-shi, Kyoto, 600-8001 Japan, Kyoto
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/kyoto/club/world-kyoto/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/kyoto/club/world-kyoto/)*

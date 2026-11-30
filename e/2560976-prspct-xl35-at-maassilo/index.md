@@ -1,6 +1,6 @@
 # PRSPCT XL35 at Maassilo
 
-PRSPCT XL35 at Maassilo on Sat 27 Feb, Rotterdam. 17 artists: Bruhze, Counterstrike, DOLPHIN and Ed Rush and 13 more. See the line-up on soundcheck.
+PRSPCT XL35 at Maassilo on Sat 27 Feb, Rotterdam. 17 artists: Bruhze, Counterstrike, DOLPHIN and Ed Rush and 13 more. Drum & Bass and Hardcore. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

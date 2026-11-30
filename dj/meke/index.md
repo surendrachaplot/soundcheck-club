@@ -1,14 +1,15 @@
 # Meke
 
-Meke is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sekta Selekta, Krakow on Fri, 4 Dec 2026.
+Meke is a Electro and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Sekta Selekta, Krakow on Fri, 4 Dec 2026.
 
-Meke is an electro and techno artist based in Poland, with 133 gigs on soundcheck across Athens, Berlin, Krakow and Poznan and 2 more. Often billed alongside Kondrat, Badalian and Nadezh No. Next up: Sekta Selekta, Krakow on Fri 4 Dec.
+Meke is an electro and techno artist based in Poland, with 134 gigs on soundcheck across Athens, Berlin, Krakow and Poznan and 2 more. Often billed alongside Kondrat, Badalian and Nadezh No. Next up: Sekta Selekta, Krakow on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Sekta Selekta | Krakow |
+| Fri, 11 Dec 2026 | Sekta Selekta | Krakow |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Meke is an electro and techno artist based in Poland, with 133 gigs on soundchec
 
 Kondrat, Badalian, Nadezh No
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/meke/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/meke/)*

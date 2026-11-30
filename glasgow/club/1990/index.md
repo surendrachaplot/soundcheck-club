@@ -1,17 +1,17 @@
 # 1990
 
-1990 is a music venue in Glasgow with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "JUNGLE BELLS CHARITY FUNDRAISER" on Sat, 19 Dec 2026.
+1990 is a music venue in Glasgow with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "JUNGLE BELLS CHARITY FUNDRAISER" on Sat, 19 Dec 2026.
 
-1990 is a music venue in Glasgow listed on soundcheck. 1 upcoming gig, with line-ups including Fidget Spinner. See dates, start times and who's playing. 427 Sauchiehall Street G2 3LG.
+1990 is a music venue in Glasgow listed on soundcheck. 1 upcoming gig, with line-ups including Fidget Spinner and NIHASA. See dates, start times and who's playing. 427 Sauchiehall Street G2 3LG.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 19 Dec 2026 | JUNGLE BELLS CHARITY FUNDRAISER | Fidget Spinner |
+| Sat, 19 Dec 2026 | JUNGLE BELLS CHARITY FUNDRAISER | Fidget Spinner, NIHASA (2) |
 
 ## Address
 
 427 Sauchiehall Street G2 3LG, Glasgow
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/1990/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/1990/)*

@@ -1,6 +1,6 @@
 # glimmer
 
-glimmer is a music venue in Hamburg with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "glimmer glubnacht with JKS & DJ SWISHERMAN" on Fri, 4 Dec 2026.
+glimmer is a music venue in Hamburg with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "glimmer glubnacht with JKS & DJ SWISHERMAN" on Fri, 4 Dec 2026.
 
 glimmer is a music venue in Hamburg listed on soundcheck. 2 upcoming gigs, with line-ups including AKIIM, BENZA, BNZN and co:co and 2 more. See dates, start times and who's playing. Stockmeyerstraße 43, 20457 Hamburg, Germany.
 
@@ -15,4 +15,4 @@ glimmer is a music venue in Hamburg listed on soundcheck. 2 upcoming gigs, with 
 
 Stockmeyerstraße 43, 20457 Hamburg, Germany, Hamburg
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/glimmer/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/glimmer/)*

@@ -1,6 +1,6 @@
 # Big Hands
 
-Big Hands is a Experimental and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hausu, London on Sat, 19 Dec 2026.
+Big Hands is a Experimental and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hausu, London on Sat, 19 Dec 2026.
 
 Big Hands is an experimental and techno artist based in Italy, with 40 gigs on soundcheck across Amsterdam, Berlin, Bologna and London and 4 more. Often billed alongside Abraham Parker, Soreab and Sam Purcell. Next up: Hausu, London on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Big Hands is an experimental and techno artist based in Italy, with 40 gigs on s
 
 Abraham Parker, Soreab, Sam Purcell
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bighands/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bighands/)*

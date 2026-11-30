@@ -1,6 +1,6 @@
 # Optimo (Espacio)
 
-Optimo (Espacio) is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Phonox, London on Sat, 5 Dec 2026.
+Optimo (Espacio) is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Phonox, London on Sat, 5 Dec 2026.
 
 Optimo (Espacio) is a house and techno artist based in United Kingdom, with 204 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Athens and 48 more. Often billed alongside Daniel Avery, HAAi and Erol Alkan. Next up: Phonox, London on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ Optimo (Espacio) is a house and techno artist based in United Kingdom, with 204 
 
 Daniel Avery, HAAi, Erol Alkan
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/optimo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/optimo/)*

@@ -1,8 +1,8 @@
 # KIRSTY
 
-KIRSTY is a Techno and Hardcore artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at block., Dublin on Fri, 4 Dec 2026.
+KIRSTY is a Techno and Hardcore artist with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at block., Dublin on Fri, 4 Dec 2026.
 
-KIRSTY is a techno and hardcore artist based in Ireland, with 81 gigs on soundcheck across Amsterdam, Auckland, Belfast and Belgrade and 25 more. Often billed alongside Lolalita, KimberlaID and Mad Dog. Next up: block., Dublin on Fri 4 Dec.
+KIRSTY is a techno and hardcore artist based in Ireland, with 82 gigs on soundcheck across Amsterdam, Auckland, Belfast and Belgrade and 26 more. Often billed alongside Lolalita, Vieze Asbak and KimberlaID. Next up: block., Dublin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,7 @@ KIRSTY is a techno and hardcore artist based in Ireland, with 81 gigs on soundch
 | Thu, 31 Dec 2026 | Afas Live | Amsterdam |
 | Fri, 1 Jan 2027 | Hidden | Manchester |
 | Fri, 12 Mar 2027 | The Vaults | Cardiff |
+| Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 
 ## Recently played
 
@@ -31,6 +32,6 @@ KIRSTY is a techno and hardcore artist based in Ireland, with 81 gigs on soundch
 
 ## Shares bills with
 
-Lolalita, KimberlaID, Mad Dog
+Lolalita, Vieze Asbak, KimberlaID
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kirsty/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kirsty/)*

@@ -1,6 +1,6 @@
 # Ays (NL)
 
-Ays (NL) is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at BIRD, Rotterdam on Fri, 18 Dec 2026.
+Ays (NL) is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at BIRD, Rotterdam on Fri, 18 Dec 2026.
 
 Ays (NL) is a disco and house artist based in Netherlands, with 69 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Helsinki and 8 more. Often billed alongside Kuriosa, Antal and Charmaine. Next up: BIRD, Rotterdam on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Ays (NL) is a disco and house artist based in Netherlands, with 69 gigs on sound
 
 Kuriosa, Antal, Charmaine
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ays-1/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ays-1/)*

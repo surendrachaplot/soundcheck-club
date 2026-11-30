@@ -1,6 +1,6 @@
 # v midi
 
-v midi is a Electro and Experimental artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Péniche Éliane, Brussels on Fri, 4 Dec 2026.
+v midi is a Electro and Experimental artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Péniche Éliane, Brussels on Fri, 4 Dec 2026.
 
 v midi is an electro and experimental artist based in Belgium, with 5 gigs on soundcheck across Brussels. Often billed alongside Emma Caers, Nina Welch and Sixsixsixties. Next up: Péniche Éliane, Brussels on Fri 4 Dec.
 
@@ -21,4 +21,4 @@ v midi is an electro and experimental artist based in Belgium, with 5 gigs on so
 
 Emma Caers, Nina Welch, Sixsixsixties
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vmidi/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vmidi/)*

@@ -1,6 +1,6 @@
 # Anna Reusch
 
-Anna Reusch is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Parktheater Kempten, Bavaria on Fri, 4 Dec 2026.
+Anna Reusch is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Parktheater Kempten, Bavaria on Fri, 4 Dec 2026.
 
 Anna Reusch is a techno and house artist based in Germany, with 109 gigs on soundcheck across Amsterdam, Barcelona, Basel and Bavaria and 37 more. Often billed alongside Thomas Schumacher, A.D.H.S. and Bjørnson. Next up: Parktheater Kempten, Bavaria on Fri 4 Dec.
 
@@ -32,4 +32,4 @@ Anna Reusch is a techno and house artist based in Germany, with 109 gigs on soun
 
 Thomas Schumacher, A.D.H.S., Bjørnson
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/annareusch/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/annareusch/)*

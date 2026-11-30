@@ -1,6 +1,6 @@
 # HK/AS
 
-HK/AS is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Acud Macht NEU, Berlin on Fri, 11 Dec 2026.
+HK/AS is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Acud Macht NEU, Berlin on Fri, 11 Dec 2026.
 
 HK/AS is a techno and electronica artist, with 1 gig on soundcheck across Berlin. Often billed alongside Airshpd, Eric Oder and KÜRÜF. Next up: Acud Macht NEU, Berlin on Fri 11 Dec.
 
@@ -14,4 +14,4 @@ HK/AS is a techno and electronica artist, with 1 gig on soundcheck across Berlin
 
 Airshpd, Eric Oder, KÜRÜF
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hkas/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hkas/)*

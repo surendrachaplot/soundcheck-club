@@ -1,14 +1,15 @@
 # The Berkeley Suite
 
-The Berkeley Suite is a music venue in Glasgow with 25 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is a gig on Thu, 3 Dec 2026.
+The Berkeley Suite is a music venue in Glasgow with 26 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is a gig on Thu, 3 Dec 2026.
 
-The Berkeley Suite is a music venue in Glasgow listed on soundcheck. 25 upcoming gigs, with line-ups including Al Kent, Austin Ato, BEMZ and BETH and 2 more. See dates, start times and who's playing. 237 North Street; Glasgow, G3 7DL, Scotland, United Kingdom.
+The Berkeley Suite is a music venue in Glasgow listed on soundcheck. 26 upcoming gigs, with line-ups including Al Kent, Austin Ato, BEMZ and BETH and 2 more. See dates, start times and who's playing. 237 North Street; Glasgow, G3 7DL, Scotland, United Kingdom.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | Gig |  |
+| Thu, 3 Dec 2026 | GEMS: FREE PARTY |  |
 | Fri, 4 Dec 2026 | Co-Accused with The Hacker | Co-Accused, The Hacker |
 | Sat, 5 Dec 2026 | A Love From Outer Space |  |
 | Wed, 9 Dec 2026 | The Berkeley Suite presents: THE GLASGOW WAY | BEMZ (2), BETH, Carmen Baía, Gourlay |
@@ -17,10 +18,9 @@ The Berkeley Suite is a music venue in Glasgow listed on soundcheck. 25 upcoming
 | Sat, 12 Dec 2026 | Optimo (Espacio) - The Depths of Winter | Optimo (Espacio) |
 | Mon, 14 Dec 2026 | The Berkeley Suite presents: Ewan McVicar b2b Special Request | Ewan McVicar, Special Request |
 | Wed, 16 Dec 2026 | PILOT | Bruce Sangster |
-| Thu, 17 Dec 2026 | MISHRIT | Hu-Sane, Rahul.mp3 |
 
 ## Address
 
 237 North Street; Glasgow, G3 7DL, Scotland, United Kingdom, Glasgow
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/the-berkeley-suite/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/the-berkeley-suite/)*

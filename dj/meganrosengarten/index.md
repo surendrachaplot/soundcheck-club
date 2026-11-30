@@ -1,6 +1,6 @@
 # Megan Rosengarten
 
-Megan Rosengarten is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Reforesters Laboratory, New York City on Sat, 5 Dec 2026.
+Megan Rosengarten is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Reforesters Laboratory, New York City on Sat, 5 Dec 2026.
 
 Megan Rosengarten is a techno and experimental artist based in United States of America, with 29 gigs on soundcheck across Berlin and New York City. Often billed alongside Wren's Lullaby, Friedberg and DREAMINSLOW. Next up: Reforesters Laboratory, New York City on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Megan Rosengarten is a techno and experimental artist based in United States of 
 
 Wren's Lullaby, Friedberg, DREAMINSLOW
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/meganrosengarten/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/meganrosengarten/)*

@@ -1,6 +1,6 @@
 # Kweku
 
-Kweku is a Club and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Trenta Formiche, Rome on Tue, 1 Dec 2026.
+Kweku is a Club and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Trenta Formiche, Rome on Tue, 1 Dec 2026.
 
 Kweku is a club and techno artist based in United States of America, with 33 gigs on soundcheck across Milan, New York City and Rome. Often billed alongside Petal, Connector and Délé. Next up: Trenta Formiche, Rome on Tue 1 Dec.
 
@@ -27,4 +27,4 @@ Kweku is a club and techno artist based in United States of America, with 33 gig
 
 Petal, Connector, Délé
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kweku/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kweku/)*

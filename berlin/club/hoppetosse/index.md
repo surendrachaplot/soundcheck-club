@@ -1,14 +1,13 @@
 # Hoppetosse
 
-Hoppetosse is a music venue in Berlin with 13 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Playground" on Sun, 29 Nov 2026.
+Hoppetosse is a music venue in Berlin with 12 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Focal Point x Bizarre Trax" on Fri, 4 Dec 2026.
 
-Hoppetosse is a music venue in Berlin listed on soundcheck. 13 upcoming gigs, with line-ups including KT, Ace Vision, Adi (CO) and Alex Neri and 2 more. See dates, start times and who's playing. Eichenstrasse 4; Treptow; 12435 Berlin; Germany.
+Hoppetosse is a music venue in Berlin listed on soundcheck. 12 upcoming gigs, with line-ups including KT, Ace Vision, Adi (CO) and Alex Neri and 2 more. See dates, start times and who's playing. Eichenstrasse 4; Treptow; 12435 Berlin; Germany.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Playground | DJ Rino, Dyed Soundorom, Eli Verveine, Shonky |
 | Fri, 4 Dec 2026 | Focal Point x Bizarre Trax | B.Love, Felon5, Jade Seatle, Matthew Dexter |
 | Sat, 5 Dec 2026 | Pager Records | Klix (DE), Markus Sommer, Rayya, Thilini, Tom Ries |
 | Fri, 11 Dec 2026 | the Coven | Dea (6), Free Zing, Gabriel Rai, Oliver Moon, Penelope (2) |
@@ -18,9 +17,10 @@ Hoppetosse is a music venue in Berlin listed on soundcheck. 13 upcoming gigs, wi
 | Sat, 19 Dec 2026 | Axial | Ace Vision, Serenne, Timur Basha, Topper |
 | Thu, 24 Dec 2026 | KnusperHouse | Annett Gapstream, Marc Brauner, Martin Ka, Mømentum, Phonique, Red Pig Flower, Teenage Mutants |
 | Fri, 1 Jan 2027 | Wer kommt der kommt ... (NYE 1AM - 2ND JAN 9AM) | Coco, Empro |
+| Fri, 15 Jan 2027 | RAWAX LABEL  NIGHT @ Hoppetosse | Iron Curtis, Janeret, Johannes Albert, Move D, Robert Drewek, Steve Bug |
 
 ## Address
 
 Eichenstrasse 4; Treptow; 12435 Berlin; Germany, Berlin
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/hoppetosse/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/hoppetosse/)*

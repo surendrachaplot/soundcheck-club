@@ -1,6 +1,6 @@
 # Four Quarters
 
-Four Quarters is a music venue in London with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "LEVELS" on Fri, 11 Dec 2026.
+Four Quarters is a music venue in London with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "LEVELS" on Fri, 11 Dec 2026.
 
 Four Quarters is a music venue in London listed on soundcheck. 2 upcoming gigs, with line-ups including KOSIE, Malwen, Raab and Roy McKilljoy. See dates, start times and who's playing. 187 Rye Lane, Peckham, SE15 4TP.
 
@@ -15,4 +15,4 @@ Four Quarters is a music venue in London listed on soundcheck. 2 upcoming gigs, 
 
 187 Rye Lane, Peckham, SE15 4TP, London
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/four-quarters/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/four-quarters/)*

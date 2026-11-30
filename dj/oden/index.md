@@ -1,6 +1,6 @@
 # Oden
 
-Oden is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Church Nightclub, Denver on Fri, 4 Dec 2026.
+Oden is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Church Nightclub, Denver on Fri, 4 Dec 2026.
 
 Oden is a house and tech house artist based in France, with 153 gigs on soundcheck across Amsterdam, Antwerp, Austin and Bali and 45 more. Often billed alongside Fatzo, Sam Divine and Danny Howard. Next up: The Church Nightclub, Denver on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Oden is a house and tech house artist based in France, with 153 gigs on soundche
 
 Fatzo, Sam Divine, Danny Howard
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/oden/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/oden/)*

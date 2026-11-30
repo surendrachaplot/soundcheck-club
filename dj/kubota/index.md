@@ -1,6 +1,6 @@
 # KUBOTA
 
-KUBOTA is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Débris, Tokyo on Tue, 22 Dec 2026.
+KUBOTA is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Débris, Tokyo on Tue, 22 Dec 2026.
 
 KUBOTA is a house and techno artist based in Japan, with 102 gigs on soundcheck across Tokyo. Often billed alongside SIGNAL (JP), HARUTO and Shimpei Watanabe. Next up: Débris, Tokyo on Tue 22 Dec.
 
@@ -12,6 +12,7 @@ KUBOTA is a house and techno artist based in Japan, with 102 gigs on soundcheck 
 
 ## Recently played
 
+- Aoyama Hachi, Tokyo · Sun, 29 Nov 2026
 - Oath, Tokyo · Fri, 13 Nov 2026
 - Aoyama Hachi, Tokyo · Sun, 18 Oct 2026
 - Oath, Tokyo · Sat, 17 Oct 2026
@@ -19,10 +20,9 @@ KUBOTA is a house and techno artist based in Japan, with 102 gigs on soundcheck 
 - Aoyama Hachi, Tokyo · Sun, 27 Sept 2026
 - Numm, Tokyo · Fri, 11 Sept 2026
 - Azumaya, Tokyo · Sat, 15 Aug 2026
-- DJ Bar Bridge, Tokyo · Wed, 29 Jul 2026
 
 ## Shares bills with
 
 SIGNAL (JP), HARUTO, Shimpei Watanabe
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kubota/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kubota/)*

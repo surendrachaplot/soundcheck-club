@@ -1,6 +1,6 @@
 # Onakan Disko
 
-Onakan Disko is a Disco and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Colbo Next Door, New York City on Fri, 4 Dec 2026.
+Onakan Disko is a Disco and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Colbo Next Door, New York City on Fri, 4 Dec 2026.
 
 Onakan Disko is a disco and house artist based in Japan, with 44 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Boston and 9 more. Often billed alongside TonyDeepDisco, James Park. and Bizzarro Universe. Next up: Colbo Next Door, New York City on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Onakan Disko is a disco and house artist based in Japan, with 44 gigs on soundch
 
 TonyDeepDisco, James Park., Bizzarro Universe
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/onakandisko/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/onakandisko/)*

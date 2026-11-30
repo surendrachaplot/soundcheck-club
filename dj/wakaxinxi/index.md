@@ -1,6 +1,6 @@
 # WAKA XINXI
 
-WAKA XINXI is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at WOMB, Tokyo on Tue, 29 Dec 2026.
+WAKA XINXI is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at WOMB, Tokyo on Tue, 29 Dec 2026.
 
 WAKA XINXI is a techno and house artist based in Japan, with 182 gigs on soundcheck across Seoul and Tokyo. Often billed alongside YOSHI KANOU, Kulage and LiaRako. Next up: WOMB, Tokyo on Tue 29 Dec.
 
@@ -25,4 +25,4 @@ WAKA XINXI is a techno and house artist based in Japan, with 182 gigs on soundch
 
 YOSHI KANOU, Kulage, LiaRako
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wakaxinxi/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wakaxinxi/)*

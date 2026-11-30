@@ -1,8 +1,8 @@
 # Humboldthain Club
 
-Humboldthain Club is a music venue in Berlin with 22 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Open Decks & Tischtennis" on Tue, 1 Dec 2026.
+Humboldthain Club is a music venue in Berlin with 23 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Open Decks & Tischtennis" on Tue, 1 Dec 2026.
 
-Humboldthain Club is a music venue in Berlin listed on soundcheck. 22 upcoming gigs, with line-ups including DJ Hotcue, DJ Jetset, DJ Spaßgetränk and eZaY and 2 more. See dates, start times and who's playing. Hochstraße 46; 13357 Berlin; Germany.
+Humboldthain Club is a music venue in Berlin listed on soundcheck. 23 upcoming gigs, with line-ups including DJ Hotcue, DJ Jetset, DJ Spaßgetränk and eZaY and 2 more. See dates, start times and who's playing. Hochstraße 46; 13357 Berlin; Germany.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Humboldthain Club is a music venue in Berlin listed on soundcheck. 22 upcoming g
 
 Hochstraße 46; 13357 Berlin; Germany, Berlin
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/humboldthain-club/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/humboldthain-club/)*

@@ -1,6 +1,6 @@
 # Østre
 
-Østre is a music venue in Bergen with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Keep it Dark" on Fri, 4 Dec 2026.
+Østre is a music venue in Bergen with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Keep it Dark" on Fri, 4 Dec 2026.
 
 Østre is a music venue in Bergen listed on soundcheck. 2 upcoming gigs, with line-ups including Hildisvini, Reckless Kettle and upsammy. See dates, start times and who's playing. Østre Skostredet 3; 5017 Bergen; Norway.
 
@@ -15,4 +15,4 @@
 
 Østre Skostredet 3; 5017 Bergen; Norway, Bergen
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/bergen/club/stre/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/bergen/club/stre/)*

@@ -1,6 +1,6 @@
 # Jhobei
 
-Jhobei is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at fabric, London on Sat, 19 Dec 2026.
+Jhobei is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Sat, 19 Dec 2026.
 
 Jhobei is a house and electro artist based in United Kingdom, with 79 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bologna and 14 more. Often billed alongside B.Love, Voigtmann and Enzo Siragusa. Next up: fabric, London on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Jhobei is a house and electro artist based in United Kingdom, with 79 gigs on so
 
 B.Love, Voigtmann, Enzo Siragusa
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jhobei/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jhobei/)*

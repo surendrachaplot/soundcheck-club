@@ -1,6 +1,6 @@
 # Cobert
 
-Cobert is a Experimental and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Bassiani, Tbilisi on Thu, 31 Dec 2026.
+Cobert is a Experimental and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Bassiani, Tbilisi on Thu, 31 Dec 2026.
 
 Cobert is an experimental and house artist based in Georgia, with 41 gigs on soundcheck across Berlin, Lisbon and Tbilisi. Often billed alongside Gio Shengelia, Ottonian and Bero. Next up: Bassiani, Tbilisi on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Cobert is an experimental and house artist based in Georgia, with 41 gigs on sou
 
 Gio Shengelia, Ottonian, Bero
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cobert/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cobert/)*

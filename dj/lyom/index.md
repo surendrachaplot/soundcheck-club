@@ -1,6 +1,6 @@
 # LYOM
 
-LYOM is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Secret Location , Tokyo on Fri, 11 Dec 2026.
+LYOM is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Secret Location , Tokyo on Fri, 11 Dec 2026.
 
 LYOM is a techno and trance artist based in Japan, with 16 gigs on soundcheck across Seoul and Tokyo. Often billed alongside EMILIO, Calavera and STRATAH. Next up: TBA - Secret Location , Tokyo on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ LYOM is a techno and trance artist based in Japan, with 16 gigs on soundcheck ac
 
 EMILIO (3), Calavera, STRATAH
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lyom/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lyom/)*

@@ -1,6 +1,6 @@
 # Marie Malarie
 
-Marie Malarie is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hausu, London on Sat, 12 Dec 2026.
+Marie Malarie is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hausu, London on Sat, 12 Dec 2026.
 
 Marie Malarie is a house and techno artist based in United Kingdom, with 143 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 34 more. Often billed alongside Byron Yeates, FAFF and Michelle Manetti. Next up: Hausu, London on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Marie Malarie is a house and techno artist based in United Kingdom, with 143 gig
 
 Byron Yeates, FAFF, Michelle Manetti
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/malaria/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/malaria/)*

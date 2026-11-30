@@ -1,6 +1,6 @@
 # Eddy Smiles
 
-Eddy Smiles is a Breakbeat and Deep House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Withington Public Hall And Institute, Manchester on Sat, 20 Feb 2027.
+Eddy Smiles is a Breakbeat and Deep House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Withington Public Hall And Institute, Manchester on Sat, 20 Feb 2027.
 
 Eddy Smiles is a breakbeat and deep house artist, with 3 gigs on soundcheck across Manchester. Often billed alongside DJ Elsie, Hawsey and Shankie. Next up: Withington Public Hall And Institute, Manchester on Sat 20 Feb.
 
@@ -19,4 +19,4 @@ Eddy Smiles is a breakbeat and deep house artist, with 3 gigs on soundcheck acro
 
 DJ Elsie, Hawsey, Shankie
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eddysmiles/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eddysmiles/)*

@@ -1,6 +1,6 @@
 # DoubKore
 
-DoubKore is a Psytrance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Distillery N17, London on Sat, 27 Feb 2027.
+DoubKore is a Psytrance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Distillery N17, London on Sat, 27 Feb 2027.
 
 DoubKore is a psytrance artist based in United Kingdom, with 4 gigs on soundcheck across London and Melbourne. Often billed alongside Nikki S, Ebru Al and Artificial Llamas. Next up: Distillery N17, London on Sat 27 Feb.
 
@@ -20,4 +20,4 @@ DoubKore is a psytrance artist based in United Kingdom, with 4 gigs on soundchec
 
 Nikki S, Ebru Al, Artificial Llamas
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/doubkore/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/doubkore/)*

@@ -1,6 +1,6 @@
 # Noe Bortolussi
 
-Noe Bortolussi is a Progressive House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Tagada, Vienna on Thu, 17 Dec 2026.
+Noe Bortolussi is a Progressive House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Tagada, Vienna on Thu, 17 Dec 2026.
 
 Noe Bortolussi is a progressive house and deep house artist based in Argentina, with 21 gigs on soundcheck across Amsterdam, Leipzig, Rotterdam and Vienna. Often billed alongside Fede Frostl, Cris-H and Ean Adamson. Next up: Tagada, Vienna on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ Noe Bortolussi is a progressive house and deep house artist based in Argentina, 
 
 Fede Frostl, Cris-H, Ean Adamson
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/noebortolussi/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/noebortolussi/)*

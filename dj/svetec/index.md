@@ -1,6 +1,6 @@
 # Svetec
 
-Svetec is a Techno and Industrial artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Uebel & Gefährlich, Hamburg on Fri, 4 Dec 2026.
+Svetec is a Techno and Industrial artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Uebel & Gefährlich, Hamburg on Fri, 4 Dec 2026.
 
 Svetec is a techno and industrial artist based in Hungary, with 128 gigs on soundcheck across Amsterdam, Baden W Rttemberg, Barcelona and Basel and 43 more. Often billed alongside O.B.I. (DE), Kitti Kay and Sonic Rain. Next up: Uebel & Gefährlich, Hamburg on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Svetec is a techno and industrial artist based in Hungary, with 128 gigs on soun
 
 O.B.I. (DE), Kitti Kay, Sonic Rain
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/svetec/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/svetec/)*

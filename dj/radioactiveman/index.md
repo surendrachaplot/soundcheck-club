@@ -1,6 +1,6 @@
 # Radioactive Man
 
-Radioactive Man is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Old Blue Last, London on Sat, 19 Dec 2026.
+Radioactive Man is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Old Blue Last, London on Sat, 19 Dec 2026.
 
 Radioactive Man is an electro and techno artist based in United Kingdom, with 91 gigs on soundcheck across Amsterdam, Barcelona, Belfast and Berlin and 21 more. Often billed alongside Unai Trotti, Alien Communications and Craig Richards. Next up: The Old Blue Last, London on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Radioactive Man is an electro and techno artist based in United Kingdom, with 91
 
 Unai Trotti, Alien Communications, Craig Richards
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/radioactiveman/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/radioactiveman/)*

@@ -1,6 +1,6 @@
 # Circadian
 
-Circadian is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sala Dresden, Barcelona on Fri, 22 Jan 2027.
+Circadian is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sala Dresden, Barcelona on Fri, 22 Jan 2027.
 
 Circadian is a drum & bass and jungle artist based in United Kingdom, with 50 gigs on soundcheck across Adelaide, Amsterdam, Atlanta and Auckland and 32 more. Often billed alongside Koven, K Motionz and Skantia. Next up: Sala Dresden, Barcelona on Fri 22 Jan.
 
@@ -25,4 +25,4 @@ Circadian is a drum & bass and jungle artist based in United Kingdom, with 50 gi
 
 Koven, K Motionz, Skantia
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/circadian/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/circadian/)*

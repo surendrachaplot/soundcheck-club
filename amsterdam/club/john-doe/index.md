@@ -1,15 +1,14 @@
 # John Doe
 
-John Doe is a music venue in Amsterdam with 28 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "No Sundays Without Techno" on Sun, 29 Nov 2026.
+John Doe is a music venue in Amsterdam with 28 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Hard Mondays Amsterdam - Hard Techno Night with NØ1ELSE" on Mon, 30 Nov 2026.
 
-John Doe is a music venue in Amsterdam listed on soundcheck. 28 upcoming gigs, with line-ups including Alex Sharp, Kléo, Lando Riské and Marco Ramos and 2 more. See dates, start times and who's playing. Rembrandtplein 31, 1017 CT Amsterdam, Netherlands.
+John Doe is a music venue in Amsterdam listed on soundcheck. 28 upcoming gigs, with line-ups including Kléo, Lando Riské, Marco Ramos and NO1ELSE and 2 more. See dates, start times and who's playing. Rembrandtplein 31, 1017 CT Amsterdam, Netherlands.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | No Sundays Without Techno | Alex Sharp |
-| Mon, 30 Nov 2026 | Hard Mondays Amsterdam - HARD TECHNO NIGHT | NO1ELSE |
+| Mon, 30 Nov 2026 | Hard Mondays Amsterdam - Hard Techno Night with NØ1ELSE | NO1ELSE |
 | Tue, 1 Dec 2026 | [PHANTOM GROUP] KLUBNACHT w KLEØ B2B DANALISA / 4NGELDEV1L / SINNEMA / MØRD / ROCCO MURRO | Kléo, ROCCO MURRO |
 | Wed, 2 Dec 2026 | RAVELAND: Hard Techno & Hard Bounce |  |
 | Thu, 3 Dec 2026 | Amsterdam Techno Sessions | Marco Ramos |
@@ -18,9 +17,10 @@ John Doe is a music venue in Amsterdam listed on soundcheck. 28 upcoming gigs, w
 | Tue, 8 Dec 2026 | [Phantom Group] Klubnacht |  |
 | Wed, 9 Dec 2026 | RAVELAND: Hard Techno & Hard Bounce |  |
 | Thu, 10 Dec 2026 | Amsterdam Techno Sessions | Marco Ramos |
+| Sat, 12 Dec 2026 | Amsterdam Nights: Hard Techno Rave w/ Lando Riské [BE], Robin Hastings [CL], saskia laval  | Lando Riské, Robin Hastings, SASHE (2), saskia laval |
 
 ## Address
 
 Rembrandtplein 31, 1017 CT Amsterdam, Netherlands, Amsterdam
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/john-doe/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/john-doe/)*

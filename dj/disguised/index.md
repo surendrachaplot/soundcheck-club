@@ -1,6 +1,6 @@
 # Disguised
 
-Disguised is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Fabrik, Madrid on Sat, 5 Dec 2026.
+Disguised is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fabrik, Madrid on Sat, 5 Dec 2026.
 
 Disguised is a techno and house artist based in Germany, with 105 gigs on soundcheck across Amsterdam, Beijing, Berlin and Cologne and 19 more. Often billed alongside Kim She, AYLIN IDAH and Cryptofauna. Next up: Fabrik, Madrid on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Disguised is a techno and house artist based in Germany, with 105 gigs on soundc
 
 Kim She, AYLIN IDAH, Cryptofauna
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/disguised/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/disguised/)*

@@ -1,6 +1,6 @@
 # Bar Datcha
 
-Bar Datcha is a music venue in Montreal with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "TERRELL, DJ HIDI & Bisou Bizou" on Thu, 3 Dec 2026.
+Bar Datcha is a music venue in Montreal with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "TERRELL, DJ HIDI & Bisou Bizou" on Thu, 3 Dec 2026.
 
 Bar Datcha is a music venue in Montreal listed on soundcheck. 11 upcoming gigs, with line-ups including 999ADJ, BisouBizou, Claireyy and DUROCHER and 2 more. See dates, start times and who's playing. 98 Avenue Laurier O, Montréal, QC H2T 2N4, Canada.
 
@@ -23,4 +23,4 @@ Bar Datcha is a music venue in Montreal listed on soundcheck. 11 upcoming gigs, 
 
 98 Avenue Laurier O, Montréal, QC H2T 2N4, Canada, Montreal
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/bar-datcha/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/bar-datcha/)*

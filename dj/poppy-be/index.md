@@ -1,6 +1,6 @@
 # Poppy (BE)
 
-Poppy (BE) is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Bonnefooi, Brussels on Fri, 18 Dec 2026.
+Poppy (BE) is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bonnefooi, Brussels on Fri, 18 Dec 2026.
 
 Poppy (BE) is a house and electro artist based in Belgium, with 51 gigs on soundcheck across Amsterdam, Berlin, Brussels and Ghent and 2 more. Often billed alongside Ava Eva, PHIL and DJ Rino. Next up: Bonnefooi, Brussels on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Poppy (BE) is a house and electro artist based in Belgium, with 51 gigs on sound
 
 Ava Eva, PHIL (5), DJ Rino
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/poppy-be/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/poppy-be/)*

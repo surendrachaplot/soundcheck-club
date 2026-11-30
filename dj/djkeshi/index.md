@@ -1,6 +1,6 @@
 # DJ Keshi
 
-DJ Keshi is a Bass and Experimental artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at FLUCC, Vienna on Fri, 18 Dec 2026.
+DJ Keshi is a Bass and Experimental artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at FLUCC, Vienna on Fri, 18 Dec 2026.
 
 DJ Keshi is a bass and experimental artist based in Austria, with 26 gigs on soundcheck across Vienna. Often billed alongside Thao, neon.kotze and yarx. Next up: FLUCC, Vienna on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ DJ Keshi is a bass and experimental artist based in Austria, with 26 gigs on sou
 
 Thao, neon.kotze, yarx
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djkeshi/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djkeshi/)*

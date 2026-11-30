@@ -1,8 +1,8 @@
 # Fullbodydurag
 
-Fullbodydurag is a Ghetto Tech and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Northern Lights Lounge, Detroit on Sat, 5 Dec 2026.
+Fullbodydurag is a Ghetto Tech and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Northern Lights Lounge, Detroit on Sat, 5 Dec 2026.
 
-Fullbodydurag is a ghetto tech and house artist based in United States of America, with 87 gigs on soundcheck across Chicago, Denver, Detroit and New York City. Often billed alongside JMT, Disc Jockey George and Sheefy McFly. Next up: Northern Lights Lounge, Detroit on Sat 5 Dec.
+Fullbodydurag is a ghetto tech and house artist based in United States of America, with 88 gigs on soundcheck across Chicago, Denver, Detroit and New York City. Often billed alongside JMT, Disc Jockey George and Sheefy McFly. Next up: Northern Lights Lounge, Detroit on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Fullbodydurag is a ghetto tech and house artist based in United States of Americ
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Northern Lights Lounge | Detroit |
 | Sat, 12 Dec 2026 | The Giant Penny Whistle | Chicago |
+| Sat, 30 Jan 2027 | Paris Bar | Detroit |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Fullbodydurag is a ghetto tech and house artist based in United States of Americ
 
 JMT (2), Disc Jockey George, Sheefy McFly
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fullbodydurag/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fullbodydurag/)*

@@ -1,6 +1,6 @@
 # BBUBU
 
-BBUBU is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Machines Venue, Cluj-napoca on Fri, 11 Dec 2026.
+BBUBU is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Machines Venue, Cluj-napoca on Fri, 11 Dec 2026.
 
 BBUBU is a techno and hardcore artist based in Romania, with 17 gigs on soundcheck across Bucharest, Cluj Napoca and New York City. Often billed alongside OKTAI, Clast and NTHR. Next up: Machines Venue, Cluj Napoca on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ BBUBU is a techno and hardcore artist based in Romania, with 17 gigs on soundche
 
 OKTAI, Clast, NTHR
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bbubu/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bbubu/)*

@@ -1,13 +1,21 @@
 # Miki
 
-Miki is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Garden Tisno, Croatia on Thu, 26 Aug 2027.
+Miki is a Electro and Club artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at SEL OCTAGON TOKYO, Tokyo on Wed, 2 Dec 2026.
 
-Miki is a techno and electro artist based in Italy, with 52 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 16 more. Often billed alongside Alex Picone, Desyn and Gwenan. Next up: The Garden Tisno, Croatia on Thu 26 Aug.
+Miki is an electro and club artist based in Italy, with 61 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 16 more. Often billed alongside Lemi, Alex Picone and kazuma. Next up: SEL OCTAGON TOKYO, Tokyo on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 2 Dec 2026 | SEL OCTAGON TOKYO | Tokyo |
+| Sun, 6 Dec 2026 | SEL OCTAGON TOKYO | Tokyo |
+| Mon, 7 Dec 2026 | SEL OCTAGON TOKYO | Tokyo |
+| Wed, 9 Dec 2026 | SEL OCTAGON TOKYO | Tokyo |
+| Sun, 13 Dec 2026 | SEL OCTAGON TOKYO | Tokyo |
+| Mon, 14 Dec 2026 | SEL OCTAGON TOKYO | Tokyo |
+| Sun, 20 Dec 2026 | SEL OCTAGON TOKYO | Tokyo |
+| Sun, 27 Dec 2026 | SEL OCTAGON TOKYO | Tokyo |
 | Thu, 26 Aug 2027 | The Garden Tisno | Croatia |
 
 ## Recently played
@@ -23,6 +31,6 @@ Miki is a techno and electro artist based in Italy, with 52 gigs on soundcheck a
 
 ## Shares bills with
 
-Alex Picone, Desyn, Gwenan
+Lemi, Alex Picone, kazuma
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/miki/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/miki/)*

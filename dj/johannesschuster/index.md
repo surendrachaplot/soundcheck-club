@@ -1,6 +1,6 @@
 # Johannes Schuster
 
-Johannes Schuster is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at 8 Marvila, Lisbon on Tue, 1 Dec 2026.
+Johannes Schuster is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at 8 Marvila, Lisbon on Tue, 1 Dec 2026.
 
 Johannes Schuster is a techno and trance artist based in Germany, with 244 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 58 more. Often billed alongside KUKO, Cloudy and Neon Graveyard. Next up: 8 Marvila, Lisbon on Tue 1 Dec.
 
@@ -30,4 +30,4 @@ Johannes Schuster is a techno and trance artist based in Germany, with 244 gigs 
 
 KUKO, Cloudy, Neon Graveyard
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/johannesschuster/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/johannesschuster/)*

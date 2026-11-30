@@ -1,6 +1,6 @@
 # DJ SWISHA
 
-DJ SWISHA is a Club and House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Bossa Nova Civic Club, New York City on Fri, 4 Dec 2026.
+DJ SWISHA is a Club and House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bossa Nova Civic Club, New York City on Fri, 4 Dec 2026.
 
 DJ SWISHA is a club and house artist based in United States of America, with 234 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Atlanta and 58 more. Often billed alongside Kush Jones, AceMo and MoMA Ready. Next up: Bossa Nova Civic Club, New York City on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ DJ SWISHA is a club and house artist based in United States of America, with 234
 
 Kush Jones, AceMo, MoMA Ready
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djswisha/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djswisha/)*

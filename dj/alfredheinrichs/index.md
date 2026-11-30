@@ -1,6 +1,6 @@
 # Alfred Heinrichs
 
-Alfred Heinrichs is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Stromwerk Dresden, Dresden on Sat, 6 Mar 2027.
+Alfred Heinrichs is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Stromwerk Dresden, Dresden on Sat, 6 Mar 2027.
 
 Alfred Heinrichs is a techno and electro artist based in Germany, with 54 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dresden and 12 more. Often billed alongside Mark Dekoda, Nicolas Julian and Nusha. Next up: Stromwerk Dresden, Dresden on Sat 6 Mar.
 
@@ -26,4 +26,4 @@ Alfred Heinrichs is a techno and electro artist based in Germany, with 54 gigs o
 
 Mark Dekoda, Nicolas Julian, Nusha
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alfredheinrichs/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alfredheinrichs/)*

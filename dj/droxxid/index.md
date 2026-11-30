@@ -1,6 +1,6 @@
 # Droxxid
 
-Droxxid is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Mena Berlin, Berlin on Fri, 4 Dec 2026.
+Droxxid is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mena Berlin, Berlin on Fri, 4 Dec 2026.
 
 Droxxid is a techno and dub techno artist based in Spain, with 1 gig on soundcheck across Berlin. Often billed alongside Dardenne, Dj Berru and Kyra. Next up: Mena Berlin, Berlin on Fri 4 Dec.
 
@@ -14,4 +14,4 @@ Droxxid is a techno and dub techno artist based in Spain, with 1 gig on soundche
 
 Dardenne, Dj Berru, Kyra (1)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/droxxid/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/droxxid/)*

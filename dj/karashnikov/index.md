@@ -1,6 +1,6 @@
 # Karashnikov
 
-Karashnikov is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Flinders, Sydney on Fri, 4 Dec 2026.
+Karashnikov is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Flinders, Sydney on Fri, 4 Dec 2026.
 
 Karashnikov is a techno and industrial artist based in Finland, with 22 gigs on soundcheck across Antwerp, Brussels, Budapest and Dublin and 11 more. Often billed alongside Angel Karel, Brojski and LiXaa. Next up: The Flinders, Sydney on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Karashnikov is a techno and industrial artist based in Finland, with 22 gigs on 
 
 Angel Karel, Brojski, LiXaa
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/karashnikov/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/karashnikov/)*

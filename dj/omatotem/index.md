@@ -1,14 +1,13 @@
 # oma totem
 
-oma totem is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at RSO.BERLIN, Berlin on Sat, 28 Nov 2026.
+oma totem is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Lasociaciøn, Madrid on Fri, 11 Dec 2026.
 
-oma totem is a techno and house artist based in Spain, with 71 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Chengdu and 16 more. Often billed alongside mad miran, Lena Willikens and Phran. Next up: RSO.BERLIN, Berlin on Sat 28 Nov.
+oma totem is a techno and house artist based in Spain, with 71 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Chengdu and 16 more. Often billed alongside mad miran, Lena Willikens and Phran. Next up: Lasociaciøn, Madrid on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | RSO.BERLIN | Berlin |
 | Fri, 11 Dec 2026 | Lasociaciøn | Madrid |
 
 ## Recently played
@@ -26,4 +25,4 @@ oma totem is a techno and house artist based in Spain, with 71 gigs on soundchec
 
 mad miran, Lena Willikens, Phran
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/omatotem/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/omatotem/)*

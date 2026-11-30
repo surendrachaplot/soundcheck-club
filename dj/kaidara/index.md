@@ -1,6 +1,6 @@
 # Kaidara
 
-Kaidara is a Bass and Club artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Sala Upload Barcelona, Barcelona on Fri, 4 Dec 2026.
+Kaidara is a Bass and Club artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Sala Upload Barcelona, Barcelona on Fri, 4 Dec 2026.
 
 Kaidara is a bass and club artist based in Spain, with 30 gigs on soundcheck across Barcelona, Ghent, Madrid and New York City and 1 more. Often billed alongside DJ2D2, Kanti and PethbUri. Next up: Sala Upload Barcelona, Barcelona on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Kaidara is a bass and club artist based in Spain, with 30 gigs on soundcheck acr
 
 DJ2D2, Kanti, PethbUri
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kaidara/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kaidara/)*

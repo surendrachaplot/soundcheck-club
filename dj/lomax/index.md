@@ -1,6 +1,6 @@
 # Lomax
 
-Lomax is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at West Harlem, Kyoto on Fri, 4 Dec 2026.
+Lomax is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at West Harlem, Kyoto on Fri, 4 Dec 2026.
 
 Lomax is a house and techno artist based in Japan, with 159 gigs on soundcheck across Amsterdam, Birmingham, Ho Chi Minh City and Kyoto and 4 more. Often billed alongside Stones Taro, kitapon and droove. Next up: West Harlem, Kyoto on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Lomax is a house and techno artist based in Japan, with 159 gigs on soundcheck a
 
 Stones Taro, kitapon, droove
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lomax/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lomax/)*

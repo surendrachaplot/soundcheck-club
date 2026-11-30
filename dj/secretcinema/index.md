@@ -1,6 +1,6 @@
 # Secret Cinema
 
-Secret Cinema is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Hacienda La Luna, Morelos Mexico., Morelos on Sat, 5 Dec 2026.
+Secret Cinema is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Hacienda La Luna, Morelos Mexico., Morelos on Sat, 5 Dec 2026.
 
 Secret Cinema is a techno and house artist based in Netherlands, with 56 gigs on soundcheck across Amsterdam, Barcelona, Frankfurt and Geneva and 9 more. Often billed alongside ABOUT SOFIYA, Olympe and Benny Rodrigues. Next up: TBA - Hacienda La Luna, Morelos Mexico., Morelos on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Secret Cinema is a techno and house artist based in Netherlands, with 56 gigs on
 
 ABOUT SOFIYA, Olympe, Benny Rodrigues
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/secretcinema/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/secretcinema/)*

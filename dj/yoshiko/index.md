@@ -1,6 +1,6 @@
 # Yoshiko
 
-Yoshiko is a Techno and Hardcore artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Maimarkthalle, Mannheim on Sat, 5 Dec 2026.
+Yoshiko is a Techno and Hardcore artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Maimarkthalle, Mannheim on Sat, 5 Dec 2026.
 
 Yoshiko is a techno and hardcore artist based in Italy, with 47 gigs on soundcheck across Amsterdam, Antwerp, Austria and Barcelona and 27 more. Often billed alongside Dimitri K, The Dark Horror and KIRSTY. Next up: Maimarkthalle, Mannheim on Sat 5 Dec.
 
@@ -32,4 +32,4 @@ Yoshiko is a techno and hardcore artist based in Italy, with 47 gigs on soundche
 
 Dimitri K, The Dark Horror, KIRSTY
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yoshiko/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yoshiko/)*

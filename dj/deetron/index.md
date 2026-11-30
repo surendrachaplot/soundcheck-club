@@ -1,6 +1,6 @@
 # Deetron
 
-Deetron is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at REC Napoli, Naples on Sat, 5 Dec 2026.
+Deetron is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at REC Napoli, Naples on Sat, 5 Dec 2026.
 
 Deetron is a techno and house artist based in Switzerland, with 67 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 31 more. Often billed alongside Zenker Brothers, Tasha and Stenny. Next up: REC Napoli, Naples on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Deetron is a techno and house artist based in Switzerland, with 67 gigs on sound
 
 Zenker Brothers, Tasha, Stenny
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/deetron/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/deetron/)*

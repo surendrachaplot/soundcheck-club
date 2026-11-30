@@ -1,13 +1,14 @@
 # Kameliia
 
-Kameliia is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at KREUZWERK, Berlin on Sat, 26 Dec 2026.
+Kameliia is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at H26, Cologne on Sat, 19 Dec 2026.
 
-Kameliia is a techno and house artist based in Norway, with 93 gigs on soundcheck across Amsterdam, Athens, Berlin and Brussels and 31 more. Often billed alongside Philippa Pacho, Setaoc Mass and Yanamaste. Next up: KREUZWERK, Berlin on Sat 26 Dec.
+Kameliia is a techno and house artist based in Norway, with 94 gigs on soundcheck across Amsterdam, Athens, Berlin and Brussels and 32 more. Often billed alongside Philippa Pacho, Setaoc Mass and Yanamaste. Next up: H26, Cologne on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | H26 | Cologne |
 | Sat, 26 Dec 2026 | KREUZWERK | Berlin |
 
 ## Recently played
@@ -25,4 +26,4 @@ Kameliia is a techno and house artist based in Norway, with 93 gigs on soundchec
 
 Philippa Pacho, Setaoc Mass, Yanamaste
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kameliia/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kameliia/)*

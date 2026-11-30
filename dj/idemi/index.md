@@ -1,6 +1,6 @@
 # IDEMI
 
-IDEMI is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Radius, Chicago on Sat, 13 Feb 2027.
+IDEMI is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Radius, Chicago on Sat, 13 Feb 2027.
 
 IDEMI is a house and tech house artist based in United Kingdom, with 27 gigs on soundcheck across Aberdeen, Amsterdam, Austin and Brisbane and 15 more. Often billed alongside Marsolo, CHRIS STASSY and DJ Gigola. Next up: Radius, Chicago on Sat 13 Feb.
 
@@ -25,4 +25,4 @@ IDEMI is a house and tech house artist based in United Kingdom, with 27 gigs on 
 
 Marsolo, CHRIS STASSY, DJ Gigola
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/idemi/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/idemi/)*

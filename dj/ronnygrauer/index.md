@@ -1,6 +1,6 @@
 # Ronny Grauer
 
-Ronny Grauer is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Palais Mascotte, Zurich on Fri, 4 Dec 2026.
+Ronny Grauer is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Palais Mascotte, Zurich on Fri, 4 Dec 2026.
 
 Ronny Grauer is a house and tech house artist based in Switzerland, with 55 gigs on soundcheck across Zurich. Often billed alongside Dejan, Animal Trainer and Anthik. Next up: Palais Mascotte, Zurich on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Ronny Grauer is a house and tech house artist based in Switzerland, with 55 gigs
 
 Dejan, Animal Trainer, Anthik
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ronnygrauer/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ronnygrauer/)*

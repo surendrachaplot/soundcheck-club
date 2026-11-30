@@ -1,6 +1,6 @@
 # Mazzacles
 
-Mazzacles is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Club 77, Sydney on Sat, 5 Dec 2026.
+Mazzacles is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Club 77, Sydney on Sat, 5 Dec 2026.
 
 Mazzacles is a house and techno artist based in Australia, with 88 gigs on soundcheck across Auckland, Berlin, Byron Bay and Melbourne and 1 more. Often billed alongside Kato, Reenie and Simon Caldwell. Next up: Club 77, Sydney on Sat 5 Dec.
 
@@ -14,6 +14,7 @@ Mazzacles is a house and techno artist based in Australia, with 88 gigs on sound
 
 ## Recently played
 
+- TBA, Sydney · Sun, 29 Nov 2026
 - TBA, Sydney · Fri, 20 Nov 2026
 - Club 77, Sydney · Sat, 14 Nov 2026
 - Civic Underground, Sydney · Fri, 13 Nov 2026
@@ -21,10 +22,9 @@ Mazzacles is a house and techno artist based in Australia, with 88 gigs on sound
 - Goblin, Auckland · Sun, 25 Oct 2026
 - Poor Toms Oltra, Sydney · Sun, 18 Oct 2026
 - TBA, Sydney · Sat, 10 Oct 2026
-- Carriageworks, Sydney · Sat, 3 Oct 2026
 
 ## Shares bills with
 
 Kato, Reenie, Simon Caldwell
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mazzacles/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mazzacles/)*

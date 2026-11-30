@@ -1,6 +1,6 @@
 # Pochola
 
-Pochola is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Medane Beach, Croatia on Thu, 17 Jun 2027.
+Pochola is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Medane Beach, Croatia on Thu, 17 Jun 2027.
 
 Pochola is a club and bass artist based in Mexico, with 18 gigs on soundcheck across Berlin, Croatia, London and San Francisco/Oakland. Often billed alongside DJ Plead, Manuka Honey and Mobilegirl. Next up: Medane Beach, Croatia on Thu 17 Jun.
 
@@ -25,4 +25,4 @@ Pochola is a club and bass artist based in Mexico, with 18 gigs on soundcheck ac
 
 DJ Plead, Manuka Honey, Mobilegirl
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pochola/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pochola/)*

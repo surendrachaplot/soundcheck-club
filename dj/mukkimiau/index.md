@@ -1,6 +1,6 @@
 # MUKKIMIAU
 
-MUKKIMIAU is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Ritter Butzke, Berlin on Fri, 11 Dec 2026.
+MUKKIMIAU is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ritter Butzke, Berlin on Fri, 11 Dec 2026.
 
 MUKKIMIAU is a techno and house artist based in Germany, with 45 gigs on soundcheck across Berlin, Brussels, Frankfurt and Hamburg and 3 more. Often billed alongside Max Joni, LIZZN and ONNI. Next up: Ritter Butzke, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ MUKKIMIAU is a techno and house artist based in Germany, with 45 gigs on soundch
 
 Max Joni, LIZZN, ONNI
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mukkimiau/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mukkimiau/)*

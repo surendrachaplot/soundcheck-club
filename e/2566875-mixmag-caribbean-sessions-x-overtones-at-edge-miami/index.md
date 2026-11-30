@@ -1,6 +1,6 @@
 # Mixmag Caribbean Sessions x Overtones at Edge Miami
 
-Mixmag Caribbean Sessions x Overtones at Edge Miami on Sun 6 Dec, Miami. 5 artists: ALVES (PT), Franc Fala, Harvy Valencia and Rello and 1 more. House and Tech House. See the line-up on soundcheck.
+Mixmag Caribbean Sessions x Overtones at Edge Miami on Sun 6 Dec, Miami. 6 artists: ALVES (PT), Edd, Franc Fala and Harvy Valencia and 2 more. House and Tech House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,6 +11,7 @@ Mixmag Caribbean Sessions x Overtones at Edge Miami on Sun 6 Dec, Miami. 5 artis
 ## Line-up
 
 - ALVES (PT)
+- Edd (1)
 - Franc Fala
 - Harvy Valencia
 - Rello

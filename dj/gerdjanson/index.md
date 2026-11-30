@@ -1,6 +1,6 @@
 # Gerd Janson
 
-Gerd Janson is a House and Techno artist with 13 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+Gerd Janson is a House and Techno artist with 13 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
 Gerd Janson is a house and techno artist based in Germany, with 349 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 92 more. Often billed alongside Marcel Dettmann, Âme and PARAMIDA. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
@@ -36,4 +36,4 @@ Gerd Janson is a house and techno artist based in Germany, with 349 gigs on soun
 
 Marcel Dettmann, Âme, PARAMIDA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gerdjanson/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gerdjanson/)*

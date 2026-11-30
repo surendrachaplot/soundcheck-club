@@ -1,13 +1,14 @@
 # Breaka
 
-Breaka is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Razzmatazz, Barcelona on Sat, 19 Dec 2026.
+Breaka is a Bass and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Love Inn, Bristol on Thu, 17 Dec 2026.
 
-Breaka is a bass and breakbeat artist based in United Kingdom, with 125 gigs on soundcheck across Amsterdam, Antwerp, Austin and Barcelona and 43 more. Often billed alongside Bakey, Yushh and Dubrunner. Next up: Razzmatazz, Barcelona on Sat 19 Dec.
+Breaka is a bass and breakbeat artist based in United Kingdom, with 126 gigs on soundcheck across Amsterdam, Antwerp, Austin and Barcelona and 43 more. Often billed alongside Bakey, Yushh and Dubrunner. Next up: The Love Inn, Bristol on Thu 17 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 17 Dec 2026 | The Love Inn | Bristol |
 | Sat, 19 Dec 2026 | Razzmatazz | Barcelona |
 
 ## Recently played
@@ -25,4 +26,4 @@ Breaka is a bass and breakbeat artist based in United Kingdom, with 125 gigs on 
 
 Bakey, Yushh, Dubrunner
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/breaka/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/breaka/)*

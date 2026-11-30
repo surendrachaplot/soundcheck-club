@@ -1,6 +1,6 @@
 # Dimmish
 
-Dimmish is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Madrid on Fri, 10 Nov 2028.
+Dimmish is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Madrid on Fri, 10 Nov 2028.
 
 Dimmish is a tech house and house artist based in Italy, with 87 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Bucharest and 24 more. Often billed alongside Stefano Noferini, ACA (YU) and ALISHA. Next up: TBA, Madrid on Fri 10 Nov.
 
@@ -25,4 +25,4 @@ Dimmish is a tech house and house artist based in Italy, with 87 gigs on soundch
 
 Stefano Noferini, ACA (YU), ALISHA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dimmish/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dimmish/)*

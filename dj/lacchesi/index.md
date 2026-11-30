@@ -1,14 +1,13 @@
 # Lacchesi
 
-Lacchesi is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
+Lacchesi is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Sat, 19 Dec 2026.
 
-Lacchesi is a techno and house artist based in France, with 198 gigs on soundcheck across Amsterdam, Athens, Bangkok and Barcelona and 60 more. Often billed alongside Lorenzo Lacchesi, Mac Declos and Anetha. Next up: Lardner Park, Melbourne on Fri 27 Nov.
+Lacchesi is a techno and house artist based in France, with 198 gigs on soundcheck across Amsterdam, Athens, Bangkok and Barcelona and 60 more. Often billed alongside Lorenzo Lacchesi, Mac Declos and Anetha. Next up: fabric, London on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Lardner Park | Melbourne |
 | Sat, 19 Dec 2026 | fabric | London |
 | Sat, 9 Jan 2027 | Elysée Montmartre | Paris |
 
@@ -27,4 +26,4 @@ Lacchesi is a techno and house artist based in France, with 198 gigs on soundche
 
 Lorenzo Lacchesi, Mac Declos, Anetha
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lacchesi/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lacchesi/)*

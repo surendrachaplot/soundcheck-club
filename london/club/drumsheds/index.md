@@ -1,14 +1,13 @@
 # DRUMSHEDS
 
-DRUMSHEDS is a music venue in London with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "SOLD OUT Piano People w/ South Gidi, DJ LAG b2b General C'Mamane" on Sun, 29 Nov 2026.
+DRUMSHEDS is a music venue in London with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Resistance London with Paul Kalkbrenner, Miss Monique, Kölsch, Sven Väth and many more" on Sat, 5 Dec 2026.
 
-DRUMSHEDS is a music venue in London listed on soundcheck. 7 upcoming gigs, with line-ups including Adrian Mills, Alex Farell, Anetha and Anz and 2 more. See dates, start times and who's playing. 6 Glover Drive, Edmonton, London, N18 3HF.
+DRUMSHEDS is a music venue in London listed on soundcheck. 6 upcoming gigs, with line-ups including Adrian Mills, Alex Farell, Anetha and Anz and 2 more. See dates, start times and who's playing. 6 Glover Drive, Edmonton, London, N18 3HF.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | SOLD OUT Piano People w/ South Gidi, DJ LAG b2b General C'Mamane | DJ LAG, Dj Maphorisa, Nésa Thea, cruz ctrl |
 | Sat, 5 Dec 2026 | Resistance London with Paul Kalkbrenner, Miss Monique, Kölsch, Sven Väth and many more | ANNA, Dana Ruh, Deer Jade, FAE (3), Gerd Janson, Miss Monique, Paul Kalkbrenner, Qrion, Roman Flügel, Sven Vath |
 | Sat, 5 Dec 2026 | RESISTANCE with Paul Kalkbrenner, Miss Monique, Kölsch and many more  | ANNA, Dana Ruh, Deer Jade, Gerd Janson, Miss Monique, Paul Kalkbrenner, Qrion, Roman Flügel |
 | Sat, 19 Dec 2026 | Teletech London | Adrian Mills, Alex Farell, Anetha, Benwal, Clouds, Faster Horses, HANAA, KIRSTY, Kobosil, Laze, Lolalita, MCR-T, MXGN, MarcelDune, NOVAH, Paul Seul, SLVL, SPFDJ, Trym, Vivace (UK), Yoshiko, seretide |
@@ -20,4 +19,4 @@ DRUMSHEDS is a music venue in London listed on soundcheck. 7 upcoming gigs, with
 
 6 Glover Drive, Edmonton, London, N18 3HF, London
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/drumsheds/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/drumsheds/)*

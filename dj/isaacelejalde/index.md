@@ -1,6 +1,6 @@
 # Isaac Elejalde
 
-Isaac Elejalde is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Golden Gate, Berlin on Thu, 17 Dec 2026.
+Isaac Elejalde is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Golden Gate, Berlin on Thu, 17 Dec 2026.
 
 Isaac Elejalde is a house and minimal artist based in Venezuela, with 60 gigs on soundcheck across Barcelona, Berlin, Bucharest and Budapest and 3 more. Often billed alongside Hypnoize, vault. and Aggy. Next up: Golden Gate, Berlin on Thu 17 Dec.
 
@@ -26,4 +26,4 @@ Isaac Elejalde is a house and minimal artist based in Venezuela, with 60 gigs on
 
 Hypnoize, vault., Aggy
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/isaacelejalde/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/isaacelejalde/)*

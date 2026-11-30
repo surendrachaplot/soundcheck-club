@@ -1,6 +1,6 @@
 # Camion Bazar
 
-Camion Bazar is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Masada, Milan on Sun, 6 Dec 2026.
+Camion Bazar is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Masada, Milan on Sun, 6 Dec 2026.
 
 Camion Bazar is a house and techno artist based in France, with 76 gigs on soundcheck across Bangkok, Berlin, Bordeaux and Brussels and 18 more. Often billed alongside Romain Play, Benedetta and Mathilde Rocaboy. Next up: Masada, Milan on Sun 6 Dec.
 
@@ -27,4 +27,4 @@ Camion Bazar is a house and techno artist based in France, with 76 gigs on sound
 
 Romain Play, Benedetta, Mathilde Rocaboy
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/camionbazar/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/camionbazar/)*

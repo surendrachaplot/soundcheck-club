@@ -1,6 +1,6 @@
 # IOSIO
 
-IOSIO is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Parc Des Expositions, Paris on Sat, 19 Dec 2026.
+IOSIO is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Parc Des Expositions, Paris on Sat, 19 Dec 2026.
 
 IOSIO is a techno and trance artist based in Netherlands, with 40 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Eindhoven and 9 more. Often billed alongside Cynthia Spiering, BØĘRY and THISO. Next up: Parc Des Expositions, Paris on Sat 19 Dec.
 
@@ -28,4 +28,4 @@ IOSIO is a techno and trance artist based in Netherlands, with 40 gigs on soundc
 
 Cynthia Spiering, BØĘRY, THISO
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/iosio/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/iosio/)*

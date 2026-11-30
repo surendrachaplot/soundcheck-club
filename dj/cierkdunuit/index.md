@@ -1,6 +1,6 @@
 # Cierk du Nuit
 
-Cierk du Nuit is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Muziekcentrum Kinky Star, Ghent on Sat, 12 Dec 2026.
+Cierk du Nuit is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Muziekcentrum Kinky Star, Ghent on Sat, 12 Dec 2026.
 
 Cierk du Nuit is a techno and hardcore artist based in Belgium, with 20 gigs on soundcheck across Antwerp, Brussels and Ghent. Often billed alongside Monster Mush, AMARE and Doreen Van Steen. Next up: Muziekcentrum Kinky Star, Ghent on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Cierk du Nuit is a techno and hardcore artist based in Belgium, with 20 gigs on 
 
 Monster Mush, AMARE, Doreen Van Steen
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cierkdunuit/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cierkdunuit/)*

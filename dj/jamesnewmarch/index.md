@@ -1,6 +1,6 @@
 # James Newmarch
 
-James Newmarch is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Bassement, Madrid on Sun, 6 Dec 2026.
+James Newmarch is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Bassement, Madrid on Sun, 6 Dec 2026.
 
 James Newmarch is a techno and house artist based in United Kingdom, with 85 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brighton and 22 more. Often billed alongside Voicedrone, Alba Heidari and Anabel Arroyo. Next up: The Bassement, Madrid on Sun 6 Dec.
 
@@ -29,4 +29,4 @@ James Newmarch is a techno and house artist based in United Kingdom, with 85 gig
 
 Voicedrone, Alba Heidari, Anabel Arroyo
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jamesnewmarch/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jamesnewmarch/)*

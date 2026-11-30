@@ -1,6 +1,6 @@
 # Nicole Spagnol
 
-Nicole Spagnol is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Bad Bobs (Rooftop Terrace), Temple Bar, Dublin on Sat, 5 Dec 2026.
+Nicole Spagnol is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bad Bobs (Rooftop Terrace), Temple Bar, Dublin on Sat, 5 Dec 2026.
 
 Nicole Spagnol is a house and tech house artist based in Brazil, with 46 gigs on soundcheck across Dublin and Galway. Often billed alongside Soulnezz, SOUZAC and Cam Roberts. Next up: Bad Bobs (Rooftop Terrace), Temple Bar, Dublin on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Nicole Spagnol is a house and tech house artist based in Brazil, with 46 gigs on
 
 Soulnezz, SOUZAC, Cam Roberts
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nicolespagnol/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nicolespagnol/)*

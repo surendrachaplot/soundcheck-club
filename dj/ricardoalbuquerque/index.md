@@ -1,6 +1,6 @@
 # Ricardo Albuquerque
 
-Ricardo Albuquerque is a Deep House and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - P12 Beach Club, Jurerê, Florianopolis, Brazil on Fri, 19 Mar 2027.
+Ricardo Albuquerque is a Deep House and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - P12 Beach Club, Jurerê, Florianopolis, Brazil on Fri, 19 Mar 2027.
 
 Ricardo Albuquerque is a deep house and house artist based in Brazil, with 11 gigs on soundcheck across Brazil, Buenos Aires, Miami and Rio de Janeiro and 2 more. Often billed alongside Kike Roldan, Patrick M and Brian Cid. Next up: TBA - P12 Beach Club, Jurerê, Florianopolis, Brazil on Fri 19 Mar.
 
@@ -26,4 +26,4 @@ Ricardo Albuquerque is a deep house and house artist based in Brazil, with 11 gi
 
 Kike Roldan, Patrick M, Brian Cid
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ricardoalbuquerque/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ricardoalbuquerque/)*

@@ -1,6 +1,6 @@
 # Yazzus
 
-Yazzus is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - San Francisco, San Francisco/Oakland on Fri, 4 Dec 2026.
+Yazzus is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - San Francisco, San Francisco/Oakland on Fri, 4 Dec 2026.
 
 Yazzus is a techno and house artist based in United Kingdom, with 196 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 53 more. Often billed alongside DJ TOOL, Hyperaktivist and D.Dan. Next up: TBA - San Francisco, San Francisco/Oakland on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Yazzus is a techno and house artist based in United Kingdom, with 196 gigs on so
 
 DJ TOOL, Hyperaktivist, D.Dan
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yazzus/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yazzus/)*

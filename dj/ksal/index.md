@@ -1,6 +1,6 @@
 # KSAL
 
-KSAL is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sala Muv, Madrid on Fri, 11 Dec 2026.
+KSAL is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sala Muv, Madrid on Fri, 11 Dec 2026.
 
 KSAL is a techno and house artist based in Spain, with 23 gigs on soundcheck across Barcelona and Madrid. Often billed alongside ANJELIKA SAHAKIAN, Miguel Rivas and Ana Sant. Next up: Sala Muv, Madrid on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ KSAL is a techno and house artist based in Spain, with 23 gigs on soundcheck acr
 
 ANJELIKA SAHAKIAN, Miguel Rivas, Ana Sant
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ksal/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ksal/)*

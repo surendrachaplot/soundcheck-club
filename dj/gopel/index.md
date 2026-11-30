@@ -1,14 +1,15 @@
 # GO$PEL
 
-GO$PEL is a Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Airport Würzburg, Nürnberg on Fri, 8 Jan 2027.
+GO$PEL is a Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Airport Würzburg, Nürnberg on Fri, 8 Jan 2027.
 
-GO$PEL is a techno artist based in Germany, with 2 gigs on soundcheck across Nürnberg and Oberhausen. Often billed alongside 333CXT, Alignment and Anuuk. Next up: Airport Würzburg, Nürnberg on Fri 8 Jan.
+GO$PEL is a techno artist based in Germany, with 3 gigs on soundcheck across Eindhoven, Nürnberg and Oberhausen. Often billed alongside Alignment, KRUELTY and KX CHR. Next up: Airport Würzburg, Nürnberg on Fri 8 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 8 Jan 2027 | Airport Würzburg | Nürnberg |
+| Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 
 ## Recently played
 
@@ -16,6 +17,6 @@ GO$PEL is a techno artist based in Germany, with 2 gigs on soundcheck across Nü
 
 ## Shares bills with
 
-333CXT, Alignment, Anuuk
+Alignment, KRUELTY, KX CHR
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gopel/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gopel/)*

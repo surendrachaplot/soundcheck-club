@@ -1,6 +1,6 @@
 # Nils Ohrmann
 
-Nils Ohrmann is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Golden Gate, Berlin on Sat, 5 Dec 2026.
+Nils Ohrmann is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Golden Gate, Berlin on Sat, 5 Dec 2026.
 
 Nils Ohrmann is a house and techno artist based in Germany, with 97 gigs on soundcheck across Berlin, Hamburg, Lausanne and Prague. Often billed alongside Edgar Peng, Sqim and Dompe. Next up: Golden Gate, Berlin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Nils Ohrmann is a house and techno artist based in Germany, with 97 gigs on soun
 
 Edgar Peng, Sqim, Dompe
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nilsohrmann/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nilsohrmann/)*

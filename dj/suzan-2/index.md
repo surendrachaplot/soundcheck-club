@@ -1,6 +1,6 @@
 # SUZAN (2)
 
-SUZAN (2) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at vurt., Seoul on Sat, 5 Dec 2026.
+SUZAN (2) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at vurt., Seoul on Sat, 5 Dec 2026.
 
 SUZAN is a techno and house artist based in South Korea, with 37 gigs on soundcheck across Seoul. Often billed alongside ANSOL, Djilogue and SJK. Next up: vurt., Seoul on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ SUZAN is a techno and house artist based in South Korea, with 37 gigs on soundch
 
 ANSOL, Djilogue, SJK (1)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/suzan-2/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/suzan-2/)*

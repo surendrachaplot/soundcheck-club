@@ -1,6 +1,6 @@
 # Unmute W/ Sweely at Unmute
 
-Unmute W/ Sweely on Fri 18 Dec, Hanoi. 3 artists: CONR, Emmytee and Sweely. Techno. See the line-up on soundcheck.
+Unmute W/ Sweely on Fri 18 Dec, Hanoi. 3 artists: CON.R, Emmytee and Sweely. Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,7 +10,7 @@ Unmute W/ Sweely on Fri 18 Dec, Hanoi. 3 artists: CONR, Emmytee and Sweely. Tech
 
 ## Line-up
 
-- CONR
+- CON.R
 - Emmytee
 - Sweely
 

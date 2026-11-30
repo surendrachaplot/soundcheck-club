@@ -1,6 +1,6 @@
 # Automatic Writing
 
-Automatic Writing is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Shelter Amsterdam, Amsterdam on Fri, 11 Dec 2026.
+Automatic Writing is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Shelter Amsterdam, Amsterdam on Fri, 11 Dec 2026.
 
 Automatic Writing is a house and techno artist based in France, with 75 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bucharest and 12 more. Often billed alongside Darween, Guillermo Jamas and Jacan. Next up: Shelter Amsterdam, Amsterdam on Fri 11 Dec.
 
@@ -28,4 +28,4 @@ Automatic Writing is a house and techno artist based in France, with 75 gigs on 
 
 Darween, Guillermo Jamas, Jacan
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/automaticwriting/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/automaticwriting/)*

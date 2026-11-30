@@ -1,6 +1,6 @@
 # DJ Reas
 
-DJ Reas is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Audio Club, Geneva on Fri, 4 Dec 2026.
+DJ Reas is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Audio Club, Geneva on Fri, 4 Dec 2026.
 
 DJ Reas is a techno and house artist based in Switzerland, with 55 gigs on soundcheck across Geneva and Lausanne. Often billed alongside La Forêt, DJ Deep and David Armada. Next up: Audio Club, Geneva on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ DJ Reas is a techno and house artist based in Switzerland, with 55 gigs on sound
 
 La Forêt, DJ Deep, David Armada
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/reas/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/reas/)*

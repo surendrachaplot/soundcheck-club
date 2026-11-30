@@ -1,6 +1,6 @@
 # Karina Schneider
 
-Karina Schneider is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
+Karina Schneider is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
 
 Karina Schneider is a techno and house artist based in Germany, with 78 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Hamburg and 3 more. Often billed alongside Marc Schneider, Beau Didier and AMORAL. Next up: Tresor / Globus, Berlin on Mon 28 Dec.
 
@@ -27,4 +27,4 @@ Karina Schneider is a techno and house artist based in Germany, with 78 gigs on 
 
 Marc Schneider, Beau Didier, AMORAL
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/karinaschneider/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/karinaschneider/)*

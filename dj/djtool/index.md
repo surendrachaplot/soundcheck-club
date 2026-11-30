@@ -1,6 +1,6 @@
 # DJ TOOL
 
-DJ TOOL is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+DJ TOOL is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 DJ TOOL is a techno and house artist based in Denmark, with 233 gigs on soundcheck across Amsterdam, Athens, Austin and Barcelona and 60 more. Often billed alongside Yazzus, Hyperaktivist and D.Dan. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -29,4 +29,4 @@ DJ TOOL is a techno and house artist based in Denmark, with 233 gigs on soundche
 
 Yazzus, Hyperaktivist, D.Dan
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djtool/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djtool/)*

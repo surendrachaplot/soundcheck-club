@@ -1,6 +1,6 @@
 # Margo (GER)
 
-Margo (GER) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Fitzroy, Berlin on Fri, 4 Dec 2026.
+Margo (GER) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Fitzroy, Berlin on Fri, 4 Dec 2026.
 
 Margo (GER) is a house and techno artist based in Germany, with 46 gigs on soundcheck across Berlin, Brussels, Hamburg and Hannover and 1 more. Often billed alongside Margo, BODYSHIFT and Carluschka. Next up: Fitzroy, Berlin on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Margo (GER) is a house and techno artist based in Germany, with 46 gigs on sound
 
 Margo, BODYSHIFT, Carluschka
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/margo-ger/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/margo-ger/)*

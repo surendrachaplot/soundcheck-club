@@ -1,6 +1,6 @@
 # Zenker Brothers
 
-Zenker Brothers is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tresor / Globus, Berlin on Sat, 19 Dec 2026.
+Zenker Brothers is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tresor / Globus, Berlin on Sat, 19 Dec 2026.
 
 Zenker Brothers is a techno and house artist based in Germany, with 162 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belfast and 48 more. Often billed alongside Stenny, Skee Mask and re:ni. Next up: Tresor / Globus, Berlin on Sat 19 Dec.
 
@@ -27,4 +27,4 @@ Zenker Brothers is a techno and house artist based in Germany, with 162 gigs on 
 
 Stenny, Skee Mask, re:ni
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zenkerbrothers/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zenkerbrothers/)*

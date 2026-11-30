@@ -1,6 +1,6 @@
 # DJ TEETH
 
-DJ TEETH is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at FOLD, London on Sat, 12 Dec 2026.
+DJ TEETH is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at FOLD, London on Sat, 12 Dec 2026.
 
 DJ TEETH is a techno and house artist based in Germany, with 50 gigs on soundcheck across Berlin, Bristol, Ghent and London and 8 more. Often billed alongside TPR (DE), E-Talking and Carl H. Next up: FOLD, London on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ DJ TEETH is a techno and house artist based in Germany, with 50 gigs on soundche
 
 TPR (DE), E-Talking, Carl H
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djteeth/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djteeth/)*

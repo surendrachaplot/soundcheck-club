@@ -1,14 +1,13 @@
 # Mac Declos
 
-Mac Declos is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at FOLD, London on Sat, 28 Nov 2026.
+Mac Declos is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Südpol, Hamburg on Fri, 4 Dec 2026.
 
-Mac Declos is a techno and house artist based in France, with 226 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 64 more. Often billed alongside Anetha, Lacchesi and Chlär. Next up: FOLD, London on Sat 28 Nov.
+Mac Declos is a techno and house artist based in France, with 226 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 64 more. Often billed alongside Anetha, Lacchesi and Chlär. Next up: Südpol, Hamburg on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | FOLD | London |
 | Fri, 4 Dec 2026 | Südpol | Hamburg |
 | Sat, 5 Dec 2026 | KALT | Strasbourg |
 | Sat, 26 Dec 2026 | KREUZWERK | Berlin |
@@ -30,4 +29,4 @@ Mac Declos is a techno and house artist based in France, with 226 gigs on soundc
 
 Anetha, Lacchesi, Chlär
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/macdeclos/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/macdeclos/)*

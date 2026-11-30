@@ -1,6 +1,6 @@
 # AnDe Trois
 
-AnDe Trois is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Kindergarten Club, Bologna on Mon, 7 Dec 2026.
+AnDe Trois is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Kindergarten Club, Bologna on Mon, 7 Dec 2026.
 
 AnDe Trois is a techno and industrial artist based in Italy, with 12 gigs on soundcheck across Amsterdam, Bangkok, Bologna and Cyprus and 6 more. Often billed alongside Doumu, Joris Turenhout and ALEXANDER M. Next up: Kindergarten Club, Bologna on Mon 7 Dec.
 
@@ -26,4 +26,4 @@ AnDe Trois is a techno and industrial artist based in Italy, with 12 gigs on sou
 
 Doumu, Joris Turenhout, ALEXANDER M
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/andetrois/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/andetrois/)*

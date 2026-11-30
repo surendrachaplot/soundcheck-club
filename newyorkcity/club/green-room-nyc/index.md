@@ -1,6 +1,6 @@
 # Green Room NYC
 
-Green Room NYC is a music venue in New York City with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Golden Record NYC x pregame present Krol B2B Aline Brooklyn" on Fri, 4 Dec 2026.
+Green Room NYC is a music venue in New York City with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Golden Record NYC x pregame present Krol B2B Aline Brooklyn" on Fri, 4 Dec 2026.
 
 Green Room NYC is a music venue in New York City listed on soundcheck. 4 upcoming gigs, with line-ups including Aline Brooklyn, AG, Armii1n and D3NIM and 2 more. See dates, start times and who's playing. 195 Morgan Ave, Brooklyn, NY 11237.
 
@@ -17,4 +17,4 @@ Green Room NYC is a music venue in New York City listed on soundcheck. 4 upcomin
 
 195 Morgan Ave, Brooklyn, NY 11237, New York City
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/green-room-nyc/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/green-room-nyc/)*

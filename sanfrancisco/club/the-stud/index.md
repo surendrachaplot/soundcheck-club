@@ -1,6 +1,6 @@
 # The Stud
 
-The Stud is a music venue in San Francisco/Oakland with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Yala Papa: Middle Eastern X Latin Party" on Fri, 11 Dec 2026.
+The Stud is a music venue in San Francisco/Oakland with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Yala Papa: Middle Eastern X Latin Party" on Fri, 11 Dec 2026.
 
 The Stud is a music venue in San Francisco/Oakland listed on soundcheck. 2 upcoming gigs. See dates, start times and who's playing. 1123 Folsom St, San Francisco, CA 94103.
 
@@ -15,4 +15,4 @@ The Stud is a music venue in San Francisco/Oakland listed on soundcheck. 2 upcom
 
 1123 Folsom St, San Francisco, CA 94103, San Francisco/Oakland
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/the-stud/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/the-stud/)*

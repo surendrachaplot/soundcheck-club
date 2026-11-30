@@ -1,6 +1,6 @@
 # JAKRIN
 
-JAKRIN is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+JAKRIN is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
 JAKRIN is a techno and house artist based in Thailand, with 89 gigs on soundcheck across Bali, Bangkok, Hanoi and Seoul and 1 more. Often billed alongside Payu, Jirus (MELA) and DZ GAS. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
@@ -28,4 +28,4 @@ JAKRIN is a techno and house artist based in Thailand, with 89 gigs on soundchec
 
 Payu, Jirus (MELA), DZ GAS
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jakrin/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jakrin/)*

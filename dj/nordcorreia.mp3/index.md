@@ -1,6 +1,6 @@
 # nordcorreia.mp3
 
-nordcorreia.mp3 is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Schrotty, Cologne on Sat, 5 Dec 2026.
+nordcorreia.mp3 is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Schrotty, Cologne on Sat, 5 Dec 2026.
 
 nordcorreia.mp3 is a techno and trance artist based in Germany, with 65 gigs on soundcheck across Amsterdam, Berlin, Budapest and Cologne and 10 more. Often billed alongside Amøn, LSG and DICE. Next up: Schrotty, Cologne on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ nordcorreia.mp3 is a techno and trance artist based in Germany, with 65 gigs on 
 
 Amøn, LSG, DICE
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nordcorreia.mp3/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nordcorreia.mp3/)*

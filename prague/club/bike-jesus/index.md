@@ -1,6 +1,6 @@
 # Bike Jesus
 
-Bike Jesus is a music venue in Prague with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Fejká" on Wed, 2 Dec 2026.
+Bike Jesus is a music venue in Prague with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Fejká" on Wed, 2 Dec 2026.
 
 Bike Jesus is a music venue in Prague listed on soundcheck. 5 upcoming gigs, with line-ups including 2NDRA, AVHD, BERLIN and Big Lil and 2 more. See dates, start times and who's playing. ostrov Štvanice 1125, 170 00 Praha 7-Holešovice, Czechia.
 
@@ -18,4 +18,4 @@ Bike Jesus is a music venue in Prague listed on soundcheck. 5 upcoming gigs, wit
 
 ostrov Štvanice 1125, 170 00 Praha 7-Holešovice, Czechia, Prague
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/prague/club/bike-jesus/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/prague/club/bike-jesus/)*

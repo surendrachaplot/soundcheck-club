@@ -1,6 +1,6 @@
 # Thrasher
 
-Thrasher is a Hardcore and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Beaver Works, Leeds on Fri, 11 Dec 2026.
+Thrasher is a Hardcore and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Beaver Works, Leeds on Fri, 11 Dec 2026.
 
 Thrasher is a hardcore and drum & bass artist based in Netherlands, with 33 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 12 more. Often billed alongside The Outside Agency, DOLPHIN and Krista Bourgeois. Next up: Beaver Works, Leeds on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Thrasher is a hardcore and drum & bass artist based in Netherlands, with 33 gigs
 
 The Outside Agency, DOLPHIN, Krista Bourgeois
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thrasher/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thrasher/)*

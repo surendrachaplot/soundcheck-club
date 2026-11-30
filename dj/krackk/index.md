@@ -1,6 +1,6 @@
 # Krackk
 
-Krackk is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Wigwam, Dublin on Fri, 4 Dec 2026.
+Krackk is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Wigwam, Dublin on Fri, 4 Dec 2026.
 
 Krackk is a techno and trance artist based in Germany, with 132 gigs on soundcheck across Berlin, Cologne, Dortmund / Essen and Dresden and 12 more. Often billed alongside Robin Tasi, Amilli and DJ Autobahn. Next up: Wigwam, Dublin on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Krackk is a techno and trance artist based in Germany, with 132 gigs on soundche
 
 Robin Tasi, Amilli, DJ Autobahn
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/krackk/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/krackk/)*

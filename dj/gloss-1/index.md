@@ -1,6 +1,6 @@
 # Gloss (1)
 
-Gloss (1) is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Société des arts technologiques, Montreal on Sat, 30 Jan 2027.
+Gloss (1) is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Société des arts technologiques, Montreal on Sat, 30 Jan 2027.
 
 Gloss is an electronic artist, with 2 gigs on soundcheck across Glasgow and Montreal. Often billed alongside Frankie Teardrop, Syd Woz and ZDBT. Next up: Société des arts technologiques, Montreal on Sat 30 Jan.
 
@@ -18,4 +18,4 @@ Gloss is an electronic artist, with 2 gigs on soundcheck across Glasgow and Mont
 
 Frankie Teardrop, Syd Woz, ZDBT
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gloss-1/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gloss-1/)*

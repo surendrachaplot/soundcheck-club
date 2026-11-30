@@ -1,6 +1,6 @@
 # Sekitova
 
-Sekitova is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Mitsuki, Tokyo on Wed, 2 Dec 2026.
+Sekitova is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mitsuki, Tokyo on Wed, 2 Dec 2026.
 
 Sekitova is a house and techno artist based in Japan, with 157 gigs on soundcheck across Kyoto, Osaka, Seoul and Taipei and 1 more. Often billed alongside FELINE (JP), okadada and AMANE. Next up: Mitsuki, Tokyo on Wed 2 Dec.
 
@@ -27,4 +27,4 @@ Sekitova is a house and techno artist based in Japan, with 157 gigs on soundchec
 
 FELINE (JP), okadada, AMANE
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sekitova/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sekitova/)*

@@ -1,6 +1,6 @@
 # Collect LX Factory
 
-Collect LX Factory is a music venue in Lisbon with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "COLLECT w/ JOSH KEIT" on Mon, 30 Nov 2026.
+Collect LX Factory is a music venue in Lisbon with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "COLLECT w/ JOSH KEIT" on Mon, 30 Nov 2026.
 
 Collect LX Factory is a music venue in Lisbon listed on soundcheck. 2 upcoming gigs, with line-ups including Billi, Cruz (PT), Elless & Benn and Francisca Urbano and 2 more. See dates, start times and who's playing. R. Rodrigues de Faria 103, 1300-501 Lisboa.
 
@@ -15,4 +15,4 @@ Collect LX Factory is a music venue in Lisbon listed on soundcheck. 2 upcoming g
 
 R. Rodrigues de Faria 103, 1300-501 Lisboa, Lisbon
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/collect-lx-factory/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/collect-lx-factory/)*

@@ -1,6 +1,6 @@
 # Donna
 
-Donna is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Charlatan, Ghent on Thu, 3 Dec 2026.
+Donna is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Charlatan, Ghent on Thu, 3 Dec 2026.
 
 Donna is a club and techno artist based in Germany, with 18 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Ghent and 5 more. Often billed alongside Samantha Togni, ASHTREY and Anahita Shamsaei. Next up: Charlatan, Ghent on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Donna is a club and techno artist based in Germany, with 18 gigs on soundcheck a
 
 Samantha Togni, ASHTREY, Anahita Shamsaei
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/donna/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/donna/)*

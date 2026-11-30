@@ -1,6 +1,6 @@
 # Crystal O
 
-Crystal O is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Das Werk, Vienna on Fri, 18 Dec 2026.
+Crystal O is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Das Werk, Vienna on Fri, 18 Dec 2026.
 
 Crystal O is a techno and trance artist based in Austria, with 86 gigs on soundcheck across Berlin and Vienna. Often billed alongside Joey, KILIÅN and keha. Next up: Das Werk, Vienna on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Crystal O is a techno and trance artist based in Austria, with 86 gigs on soundc
 
 Joey (2), KILIÅN, keha
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/crystalo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/crystalo/)*

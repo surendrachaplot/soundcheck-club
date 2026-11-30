@@ -1,6 +1,6 @@
 # Reka Zalan
 
-Reka Zalan is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
+Reka Zalan is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
 
 Reka Zalan is a techno and house artist based in Germany, with 127 gigs on soundcheck across Amsterdam, Barcelona, Belgrade and Berlin and 27 more. Often billed alongside THNTS, Rill and V:SONNTAG. Next up: Tresor / Globus, Berlin on Mon 28 Dec.
 
@@ -27,4 +27,4 @@ Reka Zalan is a techno and house artist based in Germany, with 127 gigs on sound
 
 THNTS, Rill, V:SONNTAG
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rekazalan-de/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rekazalan-de/)*

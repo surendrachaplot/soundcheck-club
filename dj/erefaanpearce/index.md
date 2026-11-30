@@ -1,6 +1,6 @@
 # Erefaan Pearce
 
-Erefaan Pearce is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Castle of Good Hope, Cape-town on Sat, 16 Jan 2027.
+Erefaan Pearce is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Castle of Good Hope, Cape-town on Sat, 16 Jan 2027.
 
 Erefaan Pearce is an electronic artist based in South Africa, with 1 gig on soundcheck across Cape Town. Often billed alongside !Sooks, Daniel Avery and Ellen Allien. Next up: The Castle of Good Hope, Cape Town on Sat 16 Jan.
 
@@ -14,4 +14,4 @@ Erefaan Pearce is an electronic artist based in South Africa, with 1 gig on soun
 
 !Sooks, Daniel Avery, Ellen Allien
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/erefaanpearce/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/erefaanpearce/)*

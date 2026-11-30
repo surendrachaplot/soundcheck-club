@@ -1,8 +1,8 @@
 # Clara Cuvé
 
-Clara Cuvé is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
+Clara Cuvé is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
 
-Clara Cuvé is a techno and house artist based in Germany, with 284 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 82 more. Often billed alongside Kobosil, I Hate Models and 999999999. Next up: MFCC Arena, Malta on Fri 4 Dec.
+Clara Cuvé is a techno and house artist based in Germany, with 285 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 82 more. Often billed alongside Kobosil, I Hate Models and 999999999. Next up: MFCC Arena, Malta on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Clara Cuvé is a techno and house artist based in Germany, with 284 gigs on soun
 | Fri, 4 Dec 2026 | MFCC Arena | Malta |
 | Mon, 7 Dec 2026 | Gate Milano | Milan |
 | Sat, 12 Dec 2026 | Uebel & Gefährlich | Hamburg |
+| Fri, 25 Dec 2026 | Hans Bunte Areal | Freiburg |
 | Sat, 27 Feb 2027 | Mudgeeraba Showground | Gold-coast |
 | Fri, 5 Mar 2027 | Moyston | Melbourne |
 | Sat, 1 May 2027 | Komplex Berlin | Berlin |
@@ -32,4 +33,4 @@ Clara Cuvé is a techno and house artist based in Germany, with 284 gigs on soun
 
 Kobosil, I Hate Models, 999999999
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/claracuve/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/claracuve/)*

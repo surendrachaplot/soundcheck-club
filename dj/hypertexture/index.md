@@ -1,6 +1,6 @@
 # hypertexture
 
-hypertexture is a Trance and Psytrance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Zemin Art Gallery, Berlin on Thu, 10 Dec 2026.
+hypertexture is a Trance and Psytrance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Zemin Art Gallery, Berlin on Thu, 10 Dec 2026.
 
 hypertexture is a trance and psytrance artist based in Germany, with 2 gigs on soundcheck across Berlin. Often billed alongside ( ether o ), Aexhy and Apexsion. Next up: Zemin Art Gallery, Berlin on Thu 10 Dec.
 
@@ -18,4 +18,4 @@ hypertexture is a trance and psytrance artist based in Germany, with 2 gigs on s
 
 ( ether o ), Aexhy, Apexsion
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hypertexture/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hypertexture/)*

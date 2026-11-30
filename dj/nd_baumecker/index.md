@@ -1,6 +1,6 @@
 # nd_baumecker
 
-nd_baumecker is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 25 Dec 2026.
+nd_baumecker is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 25 Dec 2026.
 
 nd_baumecker is a house and techno artist based in Germany, with 139 gigs on soundcheck across Athens, Bali, Bangkok and Barcelona and 43 more. Often billed alongside Jorkes, Steffi and Efdemin. Next up: Berghain | Panorama Bar | Säule, Berlin on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ nd_baumecker is a house and techno artist based in Germany, with 139 gigs on sou
 
 Jorkes, Steffi, Efdemin
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nd_baumecker/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nd_baumecker/)*

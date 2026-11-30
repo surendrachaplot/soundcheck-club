@@ -1,6 +1,6 @@
 # Skepsis
 
-Skepsis is a Drum & Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TAC (Tottenham Arts Collective), London on Sat, 27 Feb 2027.
+Skepsis is a Drum & Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TAC (Tottenham Arts Collective), London on Sat, 27 Feb 2027.
 
 Skepsis is a drum & bass and bass artist based in United Kingdom, with 68 gigs on soundcheck across Amsterdam, Auckland, Berlin and Birmingham and 26 more. Often billed alongside Darkzy, Window Kid and Charlie Tee. Next up: TAC (Tottenham Arts Collective), London on Sat 27 Feb.
 
@@ -25,4 +25,4 @@ Skepsis is a drum & bass and bass artist based in United Kingdom, with 68 gigs o
 
 Darkzy, Window Kid, Charlie Tee
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/skepsis/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/skepsis/)*

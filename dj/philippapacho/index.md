@@ -1,14 +1,13 @@
 # Philippa Pacho
 
-Philippa Pacho is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
+Philippa Pacho is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Studio Club Malaga, Malaga on Fri, 11 Dec 2026.
 
-Philippa Pacho is a techno and house artist based in Sweden, with 278 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bangkok and 84 more. Often billed alongside Blue Hour, Fadi Mohem and Rene Wise. Next up: Lardner Park, Melbourne on Fri 27 Nov.
+Philippa Pacho is a techno and house artist based in Sweden, with 278 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bangkok and 84 more. Often billed alongside Blue Hour, Fadi Mohem and Rene Wise. Next up: Studio Club Malaga, Malaga on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Lardner Park | Melbourne |
 | Fri, 11 Dec 2026 | Studio Club Malaga | Malaga |
 | Sat, 12 Dec 2026 | The Bassement | Madrid |
 | Sat, 19 Dec 2026 | Soul SKG | Thessaloniki |
@@ -33,4 +32,4 @@ Philippa Pacho is a techno and house artist based in Sweden, with 278 gigs on so
 
 Blue Hour, Fadi Mohem, Rene Wise
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/philippapacho/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/philippapacho/)*

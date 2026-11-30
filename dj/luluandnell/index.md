@@ -1,6 +1,6 @@
 # Lulu & Nell
 
-Lulu & Nell is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Golden Gate, Berlin on Fri, 18 Dec 2026.
+Lulu & Nell is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Golden Gate, Berlin on Fri, 18 Dec 2026.
 
 Lulu & Nell are a house and techno duo based in Germany, with 12 gigs on soundcheck across Berlin, Leipzig and Vienna. Often billed alongside Davy (Crème Club), Boris & Davy and Felix Lücke. Next up: Golden Gate, Berlin on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Lulu & Nell are a house and techno duo based in Germany, with 12 gigs on soundch
 
 Davy (Crème Club), Boris & Davy, Felix Lücke
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/luluandnell/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/luluandnell/)*

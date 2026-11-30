@@ -1,6 +1,6 @@
 # Mia Koden
 
-Mia Koden is a Bass and Techno artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Kauz, Zurich on Fri, 4 Dec 2026.
+Mia Koden is a Bass and Techno artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Kauz, Zurich on Fri, 4 Dec 2026.
 
 Mia Koden is a bass and techno artist based in United Kingdom, with 166 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Athens and 56 more. Often billed alongside DjRUM, Skee Mask and Mala. Next up: Kauz, Zurich on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Mia Koden is a bass and techno artist based in United Kingdom, with 166 gigs on 
 
 DjRUM, Skee Mask, Mala
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/miakoden/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/miakoden/)*

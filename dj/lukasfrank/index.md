@@ -1,6 +1,6 @@
 # LUKAS & FRANK
 
-LUKAS & FRANK is a Afro House and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Café Schöne Aussichten (CSA), Hamburg on Sat, 5 Dec 2026.
+LUKAS & FRANK is a Afro House and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Café Schöne Aussichten (CSA), Hamburg on Sat, 5 Dec 2026.
 
 LUKAS & FRANK are an afro house and house duo based in Germany, with 15 gigs on soundcheck across Brighton, Düsseldorf, Edinburgh and Hamburg and 8 more. Often billed alongside Noel Holler. Next up: Café Schöne Aussichten (CSA), Hamburg on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ LUKAS & FRANK are an afro house and house duo based in Germany, with 15 gigs on 
 
 Noel Holler
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lukasfrank/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lukasfrank/)*

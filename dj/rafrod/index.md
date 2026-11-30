@@ -1,6 +1,6 @@
 # Raf & Rod
 
-Raf & Rod is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Bosc Tancat / Diverbosc, Barcelona on Fri, 1 Jan 2027.
+Raf & Rod is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Bosc Tancat / Diverbosc, Barcelona on Fri, 1 Jan 2027.
 
 Raf & Rod are a house and techno duo based in Brazil, with 50 gigs on soundcheck across Barcelona, Berlin, Ibiza and Madrid and 1 more. Often billed alongside Omar M, XipNoize and Sampol. Next up: Bosc Tancat / Diverbosc, Barcelona on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Raf & Rod are a house and techno duo based in Brazil, with 50 gigs on soundcheck
 
 Omar M, XipNoize, Sampol
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rafrod/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rafrod/)*

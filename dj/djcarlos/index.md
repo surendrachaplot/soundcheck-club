@@ -1,6 +1,6 @@
 # DJ Carlos
 
-DJ Carlos is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sacré, Paris on Sat, 12 Dec 2026.
+DJ Carlos is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sacré, Paris on Sat, 12 Dec 2026.
 
 DJ Carlos is a disco and house artist based in Barbados, with 1 gig on soundcheck across Paris. Often billed alongside Felmann and Magnolia. Next up: Sacré, Paris on Sat 12 Dec.
 
@@ -14,4 +14,4 @@ DJ Carlos is a disco and house artist based in Barbados, with 1 gig on soundchec
 
 Felmann, Magnolia
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djcarlos/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djcarlos/)*

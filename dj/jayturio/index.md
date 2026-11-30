@@ -1,6 +1,6 @@
 # Jay Turio
 
-Jay Turio is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at or, Tokyo on Sat, 30 Jan 2027.
+Jay Turio is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at or, Tokyo on Sat, 30 Jan 2027.
 
 Jay Turio is a trance and techno artist based in France, with 49 gigs on soundcheck across Tokyo. Often billed alongside BEPPU, Okamon and Gilles de la Mare. Next up: or, Tokyo on Sat 30 Jan.
 
@@ -12,6 +12,7 @@ Jay Turio is a trance and techno artist based in France, with 49 gigs on soundch
 
 ## Recently played
 
+- DeTour, Tokyo · Sun, 29 Nov 2026
 - DeTour, Tokyo · Sun, 25 Oct 2026
 - Nagomix, Tokyo · Fri, 23 Oct 2026
 - DeTour, Tokyo · Fri, 9 Oct 2026
@@ -19,10 +20,9 @@ Jay Turio is a trance and techno artist based in France, with 49 gigs on soundch
 - Nagomix, Tokyo · Fri, 25 Sept 2026
 - DeTour, Tokyo · Sat, 19 Sept 2026
 - DeTour, Tokyo · Sun, 30 Aug 2026
-- Nagomix, Tokyo · Fri, 28 Aug 2026
 
 ## Shares bills with
 
 BEPPU, Okamon, Gilles de la Mare
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jayturio/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jayturio/)*

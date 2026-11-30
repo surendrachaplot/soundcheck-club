@@ -1,6 +1,6 @@
 # Fischmonger
 
-Fischmonger is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tempio del Futuro Perduto, Milan on Fri, 4 Dec 2026.
+Fischmonger is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tempio del Futuro Perduto, Milan on Fri, 4 Dec 2026.
 
 Fischmonger is a techno and hardcore artist based in China, with 66 gigs on soundcheck across Amsterdam, Beijing, Berlin and Freiburg and 8 more. Often billed alongside SHU, Meguru and PRYMARA. Next up: Tempio del Futuro Perduto, Milan on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Fischmonger is a techno and hardcore artist based in China, with 66 gigs on soun
 
 SHU (2), Meguru, PRYMARA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fischmonger/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fischmonger/)*

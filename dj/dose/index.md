@@ -1,6 +1,6 @@
 # Dose
 
-Dose is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Castle, Tampa Bay on Sat, 12 Dec 2026.
+Dose is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Castle, Tampa Bay on Sat, 12 Dec 2026.
 
 Dose is a techno and trance artist based in United Kingdom, with 6 gigs on soundcheck across Berlin, Cologne, Miami and Tampa Bay. Often billed alongside Doc Brown, AMPRS&ND and Adam Beyer. Next up: The Castle, Tampa Bay on Sat 12 Dec.
 
@@ -22,4 +22,4 @@ Dose is a techno and trance artist based in United Kingdom, with 6 gigs on sound
 
 Doc Brown, AMPRS&ND, Adam Beyer
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dose/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dose/)*

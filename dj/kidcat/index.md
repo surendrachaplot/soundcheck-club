@@ -1,6 +1,6 @@
 # Kidcat
 
-Kidcat is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Renate, Berlin on Fri, 11 Dec 2026.
+Kidcat is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Renate, Berlin on Fri, 11 Dec 2026.
 
 Kidcat is a house and techno artist based in Germany, with 78 gigs on soundcheck across Amsterdam, Berlin, Bratislava and Copenhagen and 5 more. Often billed alongside ilbroccolovolante, Jimmie and zikade. Next up: Renate, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Kidcat is a house and techno artist based in Germany, with 78 gigs on soundcheck
 
 ilbroccolovolante, Jimmie, zikade
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kidcat/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kidcat/)*

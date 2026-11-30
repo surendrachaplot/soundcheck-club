@@ -1,6 +1,6 @@
 # Speckman
 
-Speckman is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Prince Charles, Berlin on Sat, 19 Dec 2026.
+Speckman is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Prince Charles, Berlin on Sat, 19 Dec 2026.
 
 Speckman is a house and techno artist based in Germany, with 62 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 9 more. Often billed alongside EliaHaze, Penglord and DJ SOURCE. Next up: Prince Charles, Berlin on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Speckman is a house and techno artist based in Germany, with 62 gigs on soundche
 
 EliaHaze, Penglord, DJ SOURCE
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/speckman/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/speckman/)*

@@ -1,6 +1,6 @@
 # Franck Roger
 
-Franck Roger is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Hotel Montepiedra, Alicante on Thu, 27 May 2027.
+Franck Roger is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Hotel Montepiedra, Alicante on Thu, 27 May 2027.
 
 Franck Roger is a house and deep house artist based in France, with 36 gigs on soundcheck across Alicante, Barcelona, Bordeaux and Chicago and 13 more. Often billed alongside Karlainthemix, Afshin and Danny Fortunato. Next up: Hotel Montepiedra, Alicante on Thu 27 May.
 
@@ -25,4 +25,4 @@ Franck Roger is a house and deep house artist based in France, with 36 gigs on s
 
 Karlainthemix, Afshin, Danny Fortunato
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/franckroger/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/franckroger/)*

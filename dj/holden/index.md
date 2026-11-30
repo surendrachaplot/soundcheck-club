@@ -1,6 +1,6 @@
 # Holden
 
-Holden is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Dom im Berg, Austria on Thu, 4 Mar 2027.
+Holden is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Dom im Berg, Austria on Thu, 4 Mar 2027.
 
 Holden is a techno and house artist, with 2 gigs on soundcheck across Austria and London. Often billed alongside Abdullah Miniawy, Ark and Batu. Next up: Dom im Berg, Austria on Thu 4 Mar.
 
@@ -18,4 +18,4 @@ Holden is a techno and house artist, with 2 gigs on soundcheck across Austria an
 
 Abdullah Miniawy, Ark, Batu
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/holden/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/holden/)*

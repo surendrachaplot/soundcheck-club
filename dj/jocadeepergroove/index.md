@@ -1,8 +1,8 @@
 # JOC (A Deeper Groove)
 
-JOC (A Deeper Groove) is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Pen And Pencil, Manchester on Sat, 27 Feb 2027.
+JOC (A Deeper Groove) is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Pen And Pencil, Manchester on Sat, 27 Feb 2027.
 
-JOC (A Deeper Groove) is a house and disco artist based in United Kingdom, with 22 gigs on soundcheck across Edinburgh, Glasgow, Manchester and Medellin. Often billed alongside Steph (A Deeper Groove), Chris Hewitt and Gary Beck. Next up: The Pen And Pencil, Manchester on Sat 27 Feb.
+JOC (A Deeper Groove) is a house and deep house artist based in United Kingdom, with 22 gigs on soundcheck across Edinburgh, Glasgow, Manchester and Medellin. Often billed alongside Steph (A Deeper Groove), Chris Hewitt and Gary Beck. Next up: The Pen And Pencil, Manchester on Sat 27 Feb.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ JOC (A Deeper Groove) is a house and disco artist based in United Kingdom, with 
 
 Steph (A Deeper Groove), Chris Hewitt, Gary Beck
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jocadeepergroove/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jocadeepergroove/)*

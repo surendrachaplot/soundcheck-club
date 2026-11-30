@@ -1,6 +1,6 @@
 # Whammy Bar
 
-Whammy Bar is a music venue in Auckland with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Club Epoch Vol. 03" on Sat, 19 Dec 2026.
+Whammy Bar is a music venue in Auckland with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Club Epoch Vol. 03" on Sat, 19 Dec 2026.
 
 Whammy Bar is a music venue in Auckland listed on soundcheck. 2 upcoming gigs, with line-ups including Christoph El Truento and FARRON. See dates, start times and who's playing. 183 Karangahape Rd, Auckland, 1010, New Zealand.
 
@@ -15,4 +15,4 @@ Whammy Bar is a music venue in Auckland listed on soundcheck. 2 upcoming gigs, w
 
 183 Karangahape Rd, Auckland, 1010, New Zealand, Auckland
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/auckland/club/whammy-bar/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/auckland/club/whammy-bar/)*

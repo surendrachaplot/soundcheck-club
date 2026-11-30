@@ -1,6 +1,6 @@
 # Placid
 
-Placid is a Acid and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Pipe & Slippers, Bristol on Fri, 4 Dec 2026.
+Placid is a Acid and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Pipe & Slippers, Bristol on Fri, 4 Dec 2026.
 
 Placid is an acid and house artist based in United Kingdom, with 44 gigs on soundcheck across Bristol, Glasgow, Leeds and London and 1 more. Often billed alongside Owain K, Zobol and Posthuman. Next up: The Pipe & Slippers, Bristol on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Placid is an acid and house artist based in United Kingdom, with 44 gigs on soun
 
 Owain K, Zobol, Posthuman
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/placid/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/placid/)*

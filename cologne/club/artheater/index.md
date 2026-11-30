@@ -1,6 +1,6 @@
 # Artheater
 
-Artheater is a music venue in Cologne with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Klaudia Gawlas / Michael Klotz uvm. by ARTOFURBANLIFE & HIGH VOLTAGE" on Fri, 4 Dec 2026.
+Artheater is a music venue in Cologne with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Klaudia Gawlas / Michael Klotz uvm. by ARTOFURBANLIFE & HIGH VOLTAGE" on Fri, 4 Dec 2026.
 
 Artheater is a music venue in Cologne listed on soundcheck. 6 upcoming gigs, with line-ups including alleira, Boris, EDNA and Elisen and 2 more. See dates, start times and who's playing. Ehrenfeldgürtel 127; 50823 Cologne; Germany.
 
@@ -19,4 +19,4 @@ Artheater is a music venue in Cologne listed on soundcheck. 6 upcoming gigs, wit
 
 Ehrenfeldgürtel 127; 50823 Cologne; Germany, Cologne
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/artheater/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/artheater/)*

@@ -1,6 +1,6 @@
 # ROD
 
-ROD is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at fabric, London on Sat, 5 Dec 2026.
+ROD is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Sat, 5 Dec 2026.
 
 ROD is a techno and house artist based in Netherlands, with 54 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Dortmund / Essen and 9 more. Often billed alongside Benny Rodrigues, Speedy J and Cynthia Spiering. Next up: fabric, London on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ ROD is a techno and house artist based in Netherlands, with 54 gigs on soundchec
 
 Benny Rodrigues, Speedy J, Cynthia Spiering
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rod/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rod/)*

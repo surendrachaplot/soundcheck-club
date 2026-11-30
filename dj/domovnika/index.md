@@ -1,6 +1,6 @@
 # Domovnika
 
-Domovnika is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Prisma, Berlin on Tue, 15 Dec 2026.
+Domovnika is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Prisma, Berlin on Tue, 15 Dec 2026.
 
 Domovnika is a techno and house artist based in Germany, with 41 gigs on soundcheck across Berlin, Madrid and Prague. Often billed alongside KÜRÜF, Kalimanda and DJ Kodah. Next up: Prisma, Berlin on Tue 15 Dec.
 
@@ -26,4 +26,4 @@ Domovnika is a techno and house artist based in Germany, with 41 gigs on soundch
 
 KÜRÜF, Kalimanda, DJ Kodah
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/domovnika/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/domovnika/)*

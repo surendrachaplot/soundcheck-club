@@ -1,6 +1,6 @@
 # Pastel Funeral
 
-Pastel Funeral is a Experimental and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at ILLUM, Shanghai on Fri, 4 Dec 2026.
+Pastel Funeral is a Experimental and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ILLUM, Shanghai on Fri, 4 Dec 2026.
 
 Pastel Funeral is an experimental and hip-hop artist, with 3 gigs on soundcheck across Shanghai, Shenzhen and Zurich. Often billed alongside MAQ 22 and FoxPaw. Next up: ILLUM, Shanghai on Fri 4 Dec.
 
@@ -19,4 +19,4 @@ Pastel Funeral is an experimental and hip-hop artist, with 3 gigs on soundcheck 
 
 MAQ 22, FoxPaw
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pastelfuneral/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pastelfuneral/)*

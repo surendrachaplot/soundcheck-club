@@ -1,6 +1,6 @@
 # Aaron Paar
 
-Aaron Paar is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Apotheke, Los Angeles on Sun, 29 Nov 2026.
+Aaron Paar is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Apotheke, Los Angeles on Sun, 29 Nov 2026.
 
 Aaron Paar is a house and deep house artist based in United States of America, with 39 gigs on soundcheck across Los Angeles, New York City, San Diego and Washington DC. Often billed alongside SEEPS, Chloëdees and Juliet Mendoza. Next up: Apotheke, Los Angeles on Sun 29 Nov.
 
@@ -12,6 +12,7 @@ Aaron Paar is a house and deep house artist based in United States of America, w
 
 ## Recently played
 
+- Apotheke, Los Angeles · Sun, 29 Nov 2026
 - The Airliner, Los Angeles · Sat, 10 Oct 2026
 - Zebulon, Los Angeles · Sat, 26 Sept 2026
 - The Air Conditioned Lounge, San Diego · Fri, 18 Sept 2026
@@ -19,10 +20,9 @@ Aaron Paar is a house and deep house artist based in United States of America, w
 - public records, New York City · Fri, 24 Jul 2026
 - The Bridge, Los Angeles · Sun, 28 Jun 2026
 - TBA - IYKYK , Los Angeles · Sat, 27 Jun 2026
-- The Good Bar & Eatery, Los Angeles · Sat, 6 Jun 2026
 
 ## Shares bills with
 
 SEEPS, Chloëdees, Juliet Mendoza
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aaronpaar/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aaronpaar/)*

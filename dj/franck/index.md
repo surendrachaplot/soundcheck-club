@@ -1,6 +1,6 @@
 # franck
 
-franck is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Comfort Zone, Toronto on Fri, 4 Dec 2026.
+franck is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Comfort Zone, Toronto on Fri, 4 Dec 2026.
 
 franck is a techno and trance artist based in United Kingdom, with 236 gigs on soundcheck across Aberdeen, Adelaide, Amsterdam and Antwerp and 76 more. Often billed alongside Charlie Sparks, Cloudy and 999999999. Next up: The Comfort Zone, Toronto on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ franck is a techno and trance artist based in United Kingdom, with 236 gigs on s
 
 Charlie Sparks, Cloudy, 999999999
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/franck/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/franck/)*

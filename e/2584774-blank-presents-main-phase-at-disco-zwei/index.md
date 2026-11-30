@@ -1,6 +1,6 @@
 # Blank presents: Main Phase at Disco Zwei
 
-Blank presents: Main Phase at Disco Zwei on Sat 5 Dec, Mannheim. 3 artists: Lizzle, Main Phase and NRG Krew. See the line-up on soundcheck.
+Blank presents: Main Phase at Disco Zwei on Sat 5 Dec, Mannheim. 3 artists: Lizzle, Main Phase and NRG Krew. House and Garage. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

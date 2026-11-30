@@ -1,6 +1,6 @@
 # Tuttz
 
-Tuttz is a Hardcore and Pop artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sala Upload Barcelona, Barcelona on Fri, 4 Dec 2026.
+Tuttz is a Hardcore and Pop artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sala Upload Barcelona, Barcelona on Fri, 4 Dec 2026.
 
 Tuttz is a hardcore and pop artist based in Spain, with 4 gigs on soundcheck across Barcelona. Often billed alongside Hundred Tauro, gitano del futuro and Bulma. Next up: Sala Upload Barcelona, Barcelona on Fri 4 Dec.
 
@@ -20,4 +20,4 @@ Tuttz is a hardcore and pop artist based in Spain, with 4 gigs on soundcheck acr
 
 Hundred Tauro, gitano del futuro, Bulma
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tuttz/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tuttz/)*

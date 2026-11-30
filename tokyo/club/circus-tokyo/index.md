@@ -1,6 +1,6 @@
 # Circus Tokyo
 
-Circus Tokyo is a music venue in Tokyo with 17 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Ramko Helvetica One Man Live -After Party-" on Thu, 3 Dec 2026.
+Circus Tokyo is a music venue in Tokyo with 17 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Ramko Helvetica One Man Live -After Party-" on Thu, 3 Dec 2026.
 
 Circus Tokyo is a music venue in Tokyo listed on soundcheck. 17 upcoming gigs, with line-ups including Alix Perez, Andrew (TREKKIE TRAX), Benny L and Carpainter and 2 more. See dates, start times and who's playing. 3-26-16 Shibuya, Shibuya-ku, Tokyo, Japan, 150-0002.
 
@@ -23,4 +23,4 @@ Circus Tokyo is a music venue in Tokyo listed on soundcheck. 17 upcoming gigs, w
 
 3-26-16 Shibuya, Shibuya-ku, Tokyo, Japan, 150-0002, Tokyo
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/circus-tokyo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/circus-tokyo/)*

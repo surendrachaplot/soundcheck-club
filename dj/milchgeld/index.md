@@ -1,6 +1,6 @@
 # Milchgeld
 
-Milchgeld is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at PKH Warehouse, Berlin on Sat, 5 Dec 2026.
+Milchgeld is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at PKH Warehouse, Berlin on Sat, 5 Dec 2026.
 
 Milchgeld is a techno and tech house artist based in Germany, with 21 gigs on soundcheck across Berlin and Brandenburg. Often billed alongside Sonse, DaSoMaZo and NYXEA. Next up: PKH Warehouse, Berlin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Milchgeld is a techno and tech house artist based in Germany, with 21 gigs on so
 
 Sonse, DaSoMaZo, NYXEA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/milchgeld/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/milchgeld/)*

@@ -1,14 +1,13 @@
 # Michael Serafini
 
-Michael Serafini is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at smartbar, Chicago on Sun, 29 Nov 2026.
+Michael Serafini is a House and Disco artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Schubas, Chicago on Fri, 4 Dec 2026.
 
-Michael Serafini is a house and disco artist based in United States of America, with 245 gigs on soundcheck across Chicago, Detroit, New York City and San Francisco/Oakland. Often billed alongside Derrick Carter, Garrett David and Shaun J. Wright. Next up: smartbar, Chicago on Sun 29 Nov.
+Michael Serafini is a house and disco artist based in United States of America, with 245 gigs on soundcheck across Chicago, Detroit, New York City and San Francisco/Oakland. Often billed alongside Derrick Carter, Garrett David and Shaun J. Wright. Next up: Schubas, Chicago on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | smartbar | Chicago |
 | Fri, 4 Dec 2026 | Schubas | Chicago |
 | Sun, 6 Dec 2026 | smartbar | Chicago |
 | Sun, 13 Dec 2026 | smartbar | Chicago |
@@ -17,6 +16,7 @@ Michael Serafini is a house and disco artist based in United States of America, 
 
 ## Recently played
 
+- smartbar, Chicago · Sun, 29 Nov 2026
 - smartbar, Chicago · Sat, 28 Nov 2026
 - smartbar, Chicago · Sun, 22 Nov 2026
 - smartbar, Chicago · Sun, 15 Nov 2026
@@ -24,10 +24,9 @@ Michael Serafini is a house and disco artist based in United States of America, 
 - smartbar, Chicago · Sun, 1 Nov 2026
 - smartbar, Chicago · Sun, 25 Oct 2026
 - smartbar, Chicago · Sun, 18 Oct 2026
-- public records, New York City · Sat, 17 Oct 2026
 
 ## Shares bills with
 
 Derrick Carter, Garrett David, Shaun J. Wright
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelserafini/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelserafini/)*

@@ -1,6 +1,6 @@
-# M7 presenta [Up Room] FLAKØ, MAry Ann & Dieux [Main Room] Adviro, De los Santos & Vres at M7 Club
+# M7 presenta [Up Room] FLAKØ, Mary Ann & Dieux [Main Room] Adviro, De los Santos & Vres at M7 Club
 
-M7 presenta [Up Room] FLAKØ, MAry Ann & Dieux [Main Room] Adviro, De los Santos & Vres at M7 Club on Mon 7 Dec, Barcelona. 2 artists: Adviro and FLAKØ. Techno. See the line-up on soundcheck.
+M7 presenta [Up Room] FLAKØ, Mary Ann & Dieux [Main Room] Adviro, De los Santos & Vres at M7 Club on Mon 7 Dec, Barcelona. 2 artists: Adviro and FLAKØ. Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

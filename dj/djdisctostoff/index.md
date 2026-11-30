@@ -1,6 +1,6 @@
 # DJ Discostoff
 
-DJ Discostoff is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at OXI, Berlin on Fri, 4 Dec 2026.
+DJ Discostoff is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at OXI, Berlin on Fri, 4 Dec 2026.
 
 DJ Discostoff is a techno and trance artist based in Germany, with 45 gigs on soundcheck across Basel, Berlin, Cologne and Dortmund / Essen and 1 more. Often billed alongside DJ Tallboy, Rosilicious and Pamela Rave. Next up: OXI, Berlin on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ DJ Discostoff is a techno and trance artist based in Germany, with 45 gigs on so
 
 DJ Tallboy, Rosilicious, Pamela Rave
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djdisctostoff/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djdisctostoff/)*

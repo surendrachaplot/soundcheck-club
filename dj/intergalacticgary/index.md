@@ -1,6 +1,6 @@
 # Intergalactic Gary
 
-Intergalactic Gary is a Techno and Italo Disco artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Benelux BAR, Amsterdam on Sun, 6 Dec 2026.
+Intergalactic Gary is a Techno and Italo Disco artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Benelux BAR, Amsterdam on Sun, 6 Dec 2026.
 
 Intergalactic Gary is a techno and italo disco artist based in Netherlands, with 72 gigs on soundcheck across Amsterdam, Antwerp, Athens and Belgrade and 19 more. Often billed alongside I-F, Marsman and Mowgli (NL). Next up: Benelux BAR, Amsterdam on Sun 6 Dec.
 
@@ -27,4 +27,4 @@ Intergalactic Gary is a techno and italo disco artist based in Netherlands, with
 
 I-F, Marsman, Mowgli (NL)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/intergalacticgary/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/intergalacticgary/)*

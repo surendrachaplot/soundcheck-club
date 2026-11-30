@@ -1,8 +1,8 @@
 # GWELD
 
-GWELD is a Techno and Industrial artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tunnel, Milan on Sat, 5 Dec 2026.
+GWELD is a Techno and Industrial artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tunnel, Milan on Sat, 5 Dec 2026.
 
-GWELD is a techno and industrial artist based in Netherlands, with 12 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Budapest and 6 more. Often billed alongside KASSIS, BSLS and BØĘRY. Next up: Tunnel, Milan on Sat 5 Dec.
+GWELD is a techno and industrial artist based in Netherlands, with 13 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Budapest and 7 more. Often billed alongside KASSIS, BØĘRY and BSLS. Next up: Tunnel, Milan on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ GWELD is a techno and industrial artist based in Netherlands, with 12 gigs on so
 | Fri, 18 Dec 2026 | OST | Berlin |
 | Sat, 19 Dec 2026 | The Grey Space In The Middle | The Hague |
 | Thu, 31 Dec 2026 | Club Vaag | Antwerp |
+| Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 
 ## Recently played
 
@@ -26,6 +27,6 @@ GWELD is a techno and industrial artist based in Netherlands, with 12 gigs on so
 
 ## Shares bills with
 
-KASSIS, BSLS, BØĘRY
+KASSIS, BØĘRY, BSLS
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gweld/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gweld/)*

@@ -1,14 +1,13 @@
 # Shanda
 
-Shanda is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Südpol, Hamburg on Fri, 27 Nov 2026.
+Shanda is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
 
-Shanda is a techno and house artist based in China, with 97 gigs on soundcheck across Barcelona, Beijing, Berlin and Düsseldorf and 12 more. Often billed alongside AngeliKa, Taste of Blue and Kim She. Next up: Südpol, Hamburg on Fri 27 Nov.
+Shanda is a techno and house artist based in China, with 97 gigs on soundcheck across Barcelona, Beijing, Berlin and Düsseldorf and 12 more. Often billed alongside AngeliKa, Taste of Blue and Kim She. Next up: ÆDEN, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Südpol | Hamburg |
 | Fri, 11 Dec 2026 | ÆDEN | Berlin |
 
 ## Recently played
@@ -26,4 +25,4 @@ Shanda is a techno and house artist based in China, with 97 gigs on soundcheck a
 
 AngeliKa, Taste of Blue, Kim She
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shanda/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shanda/)*

@@ -1,6 +1,6 @@
 # Wolffer
 
-Wolffer is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at M.N.Roy, Mexico City on Sat, 5 Dec 2026.
+Wolffer is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at M.N.Roy, Mexico City on Sat, 5 Dec 2026.
 
 Wolffer is a house and deep house artist based in Mexico, with 61 gigs on soundcheck across Guadalajara and Mexico City. Often billed alongside GOLDEN PINEAPPLE, Irena Stanisic and Jimeno Arnaud. Next up: M.N.Roy, Mexico City on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Wolffer is a house and deep house artist based in Mexico, with 61 gigs on soundc
 
 GOLDEN PINEAPPLE, Irena Stanisic, Jimeno Arnaud
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wolffer/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wolffer/)*

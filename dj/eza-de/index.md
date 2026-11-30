@@ -1,14 +1,15 @@
 # EZA (DE)
 
-EZA (DE) is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lokschuppen Berlin, Berlin on Wed, 2 Dec 2026.
+EZA (DE) is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Lokschuppen Berlin, Berlin on Wed, 2 Dec 2026.
 
-EZA (DE) is a techno and trance artist based in Germany, with 51 gigs on soundcheck across Berlin. Often billed alongside e.leptic, bbymeister and Patchy. Next up: Lokschuppen Berlin, Berlin on Wed 2 Dec.
+EZA (DE) is a techno and trance artist based in Germany, with 52 gigs on soundcheck across Berlin. Often billed alongside e.leptic, bbymeister and Patchy. Next up: Lokschuppen Berlin, Berlin on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 2 Dec 2026 | Lokschuppen Berlin | Berlin |
+| Fri, 18 Dec 2026 | PKH Warehouse | Berlin |
 | Sat, 19 Dec 2026 | Lokschuppen Berlin | Berlin |
 
 ## Recently played
@@ -26,4 +27,4 @@ EZA (DE) is a techno and trance artist based in Germany, with 51 gigs on soundch
 
 e.leptic, bbymeister, Patchy
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eza-de/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eza-de/)*

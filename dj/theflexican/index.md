@@ -1,6 +1,6 @@
 # The Flexican
 
-The Flexican is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Lofi, Amsterdam on Thu, 31 Dec 2026.
+The Flexican is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Lofi, Amsterdam on Thu, 31 Dec 2026.
 
 The Flexican is a house and bass artist based in Netherlands, with 16 gigs on soundcheck across Amsterdam and Netherlands. Often billed alongside Benny2, Berkan V8 and Cromby. Next up: Lofi, Amsterdam on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ The Flexican is a house and bass artist based in Netherlands, with 16 gigs on so
 
 Benny2, Berkan V8, Cromby
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/theflexican/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/theflexican/)*

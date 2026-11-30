@@ -1,6 +1,6 @@
 # Karim Bitar
 
-Karim Bitar is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Alaska Waterloo, London on Fri, 11 Dec 2026.
+Karim Bitar is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Alaska Waterloo, London on Fri, 11 Dec 2026.
 
 Karim Bitar is a house and bass artist, with 15 gigs on soundcheck across London. Often billed alongside Kenzel, Amaliah and DJ Ironing Board. Next up: Alaska Waterloo, London on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Karim Bitar is a house and bass artist, with 15 gigs on soundcheck across London
 
 Kenzel, Amaliah, DJ Ironing Board
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/karimbitar/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/karimbitar/)*

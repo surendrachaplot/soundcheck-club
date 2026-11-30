@@ -1,6 +1,6 @@
 # Cafe-Gallery
 
-Cafe-Gallery is a music venue in Tbilisi with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Foil Nest" on Sat, 5 Dec 2026.
+Cafe-Gallery is a music venue in Tbilisi with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Foil Nest" on Sat, 5 Dec 2026.
 
 Cafe-Gallery is a music venue in Tbilisi listed on soundcheck. 3 upcoming gigs, with line-ups including Additivv, Backsknell, gwän and Kashpitzky and 2 more. See dates, start times and who's playing.
 
@@ -12,4 +12,4 @@ Cafe-Gallery is a music venue in Tbilisi listed on soundcheck. 3 upcoming gigs, 
 | Sun, 6 Dec 2026 | Post Traumatic Syndrome | Backsknell, Seqta, gwän |
 | Sat, 19 Dec 2026 | TREEBAL SHOWCASE at CAFE GALLERY: Additivv • Marcuss • SALLY KIPA • Obri | Additivv, Obri, SALLY KIPA |
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/tbilisi/club/cafe-gallery/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tbilisi/club/cafe-gallery/)*

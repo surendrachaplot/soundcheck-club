@@ -1,14 +1,13 @@
 # Robbie Doherty
 
-Robbie Doherty is a House and Tech House artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lofi, Amsterdam on Sun, 29 Nov 2026.
+Robbie Doherty is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Phonox, London on Fri, 11 Dec 2026.
 
-Robbie Doherty is a house and tech house artist based in United Kingdom, with 169 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Auckland and 38 more. Often billed alongside Prunk, Dennis Quin and ALISHA. Next up: Lofi, Amsterdam on Sun 29 Nov.
+Robbie Doherty is a house and tech house artist based in United Kingdom, with 169 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Auckland and 38 more. Often billed alongside Prunk, Dennis Quin and ALISHA. Next up: Phonox, London on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Lofi | Amsterdam |
 | Fri, 11 Dec 2026 | Phonox | London |
 | Sat, 12 Dec 2026 | Klokgebouw | Eindhoven |
 | Sat, 12 Dec 2026 | BASIS | Utrecht |
@@ -18,6 +17,7 @@ Robbie Doherty is a house and tech house artist based in United Kingdom, with 16
 
 ## Recently played
 
+- Lofi, Amsterdam · Sun, 29 Nov 2026
 - NX Newcastle, Newcastle · Fri, 27 Nov 2026
 - Ministry Of Sound, London · Sat, 21 Nov 2026
 - Woldenberg Riverfront Park, New-orleans · Fri, 13 Nov 2026
@@ -25,10 +25,9 @@ Robbie Doherty is a house and tech house artist based in United Kingdom, with 16
 - Depot Mayfield, Manchester · Fri, 6 Nov 2026
 - Pllek, Amsterdam · Sat, 24 Oct 2026
 - Levenslang Amsterdam, Amsterdam · Fri, 23 Oct 2026
-- The Loft Amsterdam, Amsterdam · Thu, 22 Oct 2026
 
 ## Shares bills with
 
 Prunk, Dennis Quin, ALISHA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/robbiedoherty/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/robbiedoherty/)*

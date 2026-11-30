@@ -1,14 +1,15 @@
 # Shogo Ito
 
-Shogo Ito is a Techno and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at WOMB, Tokyo on Tue, 29 Dec 2026.
+Shogo Ito is a Techno and Progressive House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at WOMB, Tokyo on Tue, 29 Dec 2026.
 
-Shogo Ito is a techno and progressive house artist based in Japan, with 68 gigs on soundcheck across Bangkok, Osaka and Tokyo. Often billed alongside U:ICHI, Drunken Kong and AHREUM. Next up: WOMB, Tokyo on Tue 29 Dec.
+Shogo Ito is a techno and progressive house artist based in Japan, with 69 gigs on soundcheck across Bangkok, Osaka and Tokyo. Often billed alongside U:ICHI, Drunken Kong and AHREUM. Next up: WOMB, Tokyo on Tue 29 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Tue, 29 Dec 2026 | WOMB | Tokyo |
+| Thu, 31 Dec 2026 | or | Tokyo |
 | Fri, 15 Jan 2027 | R Lounge | Tokyo |
 
 ## Recently played
@@ -26,4 +27,4 @@ Shogo Ito is a techno and progressive house artist based in Japan, with 68 gigs 
 
 U:ICHI, Drunken Kong, AHREUM
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shogoito/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shogoito/)*

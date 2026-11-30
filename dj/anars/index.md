@@ -1,14 +1,13 @@
 # Ana Rs
 
-Ana Rs is a Techno and Experimental artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at RSO.BERLIN, Berlin on Sat, 28 Nov 2026.
+Ana Rs is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Drugstore Beograd, Belgrade on Fri, 11 Dec 2026.
 
-Ana Rs is a techno and experimental artist based in Montenegro, with 51 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Belgrade and 25 more. Often billed alongside CONCEPTUAL, MOE (LB) and NEUX. Next up: RSO.BERLIN, Berlin on Sat 28 Nov.
+Ana Rs is a techno and experimental artist based in Montenegro, with 51 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Belgrade and 25 more. Often billed alongside CONCEPTUAL, MOE (LB) and NEUX. Next up: Drugstore Beograd, Belgrade on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | RSO.BERLIN | Berlin |
 | Fri, 11 Dec 2026 | Drugstore Beograd | Belgrade |
 | Sat, 26 Dec 2026 | KREUZWERK | Berlin |
 
@@ -27,4 +26,4 @@ Ana Rs is a techno and experimental artist based in Montenegro, with 51 gigs on 
 
 CONCEPTUAL, MOE (LB), NEUX
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anars/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anars/)*

@@ -1,14 +1,13 @@
 # Monsieur Van Pratt
 
-Monsieur Van Pratt is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Departamento, Mexico City on Wed, 25 Nov 2026.
+Monsieur Van Pratt is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Foro Niebla, Mexico City on Sat, 26 Dec 2026.
 
-Monsieur Van Pratt is a house and disco artist based in Mexico, with 77 gigs on soundcheck across Amsterdam, Berlin, Guadalajara and Helsinki and 3 more. Often billed alongside Bustin' Loose, Disco 86 and Juan Soto. Next up: Departamento, Mexico City on Wed 25 Nov.
+Monsieur Van Pratt is a house and disco artist based in Mexico, with 77 gigs on soundcheck across Amsterdam, Berlin, Guadalajara and Helsinki and 3 more. Often billed alongside Bustin' Loose, Disco 86 and Juan Soto. Next up: Foro Niebla, Mexico City on Sat 26 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 25 Nov 2026 | Departamento | Mexico City |
 | Sat, 26 Dec 2026 | Foro Niebla | Mexico City |
 
 ## Recently played
@@ -26,4 +25,4 @@ Monsieur Van Pratt is a house and disco artist based in Mexico, with 77 gigs on 
 
 Bustin' Loose, Disco 86, Juan Soto
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/monsieurvanpratt/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/monsieurvanpratt/)*

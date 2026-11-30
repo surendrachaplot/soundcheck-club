@@ -1,8 +1,8 @@
 # KLOFAMA
 
-KLOFAMA is a Techno and Industrial artist with 12 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hansemesse, Rostock, Mecklenburg-vorpommern on Fri, 4 Dec 2026.
+KLOFAMA is a Techno and Industrial artist with 13 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hansemesse, Rostock, Mecklenburg-vorpommern on Fri, 4 Dec 2026.
 
-KLOFAMA is a techno and industrial artist based in Netherlands, with 119 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 51 more. Often billed alongside KARAH, SLVL and Fantasm. Next up: Hansemesse, Rostock, Mecklenburg Vorpommern on Fri 4 Dec.
+KLOFAMA is a techno and industrial artist based in Netherlands, with 120 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 51 more. Often billed alongside KARAH, SLVL and Fantasm. Next up: Hansemesse, Rostock, Mecklenburg Vorpommern on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -36,4 +36,4 @@ KLOFAMA is a techno and industrial artist based in Netherlands, with 119 gigs on
 
 KARAH, SLVL, Fantasm
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/klofama/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/klofama/)*

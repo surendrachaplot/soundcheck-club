@@ -1,6 +1,6 @@
 # Kohra
 
-Kohra is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Ya Teng Homestay, Thailand on Fri, 12 Feb 2027.
+Kohra is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ya Teng Homestay, Thailand on Fri, 12 Feb 2027.
 
 Kohra is a techno and trance artist, with 19 gigs on soundcheck across Bangkok, Berlin, Bristol and Hong Kong and 9 more. Often billed alongside Sunju Hargun, Inner Zone and James Selva. Next up: Ya Teng Homestay, Thailand on Fri 12 Feb.
 
@@ -25,4 +25,4 @@ Kohra is a techno and trance artist, with 19 gigs on soundcheck across Bangkok, 
 
 Sunju Hargun, Inner Zone, James Selva
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kohra/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kohra/)*

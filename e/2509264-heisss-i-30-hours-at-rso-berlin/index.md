@@ -1,6 +1,6 @@
 # HEISSS I 30 hours at RSO.BERLIN
 
-HEISSS I 30 hours at RSO.BERLIN on Sat 19 Dec, Berlin. 14 artists: Cirkle, Elvin, Eoin DJ and Fafi Abdel Nour and 10 more. Techno and House. See the line-up on soundcheck.
+HEISSS I 30 hours at RSO.BERLIN on Sat 19 Dec, Berlin. 15 artists: Cirkle, Elvin, Eoin DJ and Fafi Abdel Nour and 11 more. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -23,6 +23,7 @@ HEISSS I 30 hours at RSO.BERLIN on Sat 19 Dec, Berlin. 14 artists: Cirkle, Elvin
 - Paula Koski
 - Schicktanz
 - Temudo
+- Triqi
 - Vysion
 
 *Source: [soundcheck](https://soundcheck.club/e/2509264-heisss-i-30-hours-at-rso-berlin/)*

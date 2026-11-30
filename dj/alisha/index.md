@@ -1,6 +1,6 @@
 # ALISHA
 
-ALISHA is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Concourse Project, Austin on Thu, 3 Dec 2026.
+ALISHA is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Concourse Project, Austin on Thu, 3 Dec 2026.
 
 ALISHA is a house and tech house artist based in United Kingdom, with 191 gigs on soundcheck across Aberdeen, Amsterdam, Austin and Barcelona and 34 more. Often billed alongside East End Dubs, Jamie Jones and Max Dean. Next up: The Concourse Project, Austin on Thu 3 Dec.
 
@@ -30,4 +30,4 @@ ALISHA is a house and tech house artist based in United Kingdom, with 191 gigs o
 
 East End Dubs, Jamie Jones, Max Dean
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alisha/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alisha/)*

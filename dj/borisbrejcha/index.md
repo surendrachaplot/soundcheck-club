@@ -1,13 +1,14 @@
 # Boris Brejcha
 
-Boris Brejcha is a Techno and Minimal Techno artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at District Arena at Terraform, Bangalore on Fri, 18 Dec 2026.
+Boris Brejcha is a Techno and Minimal Techno artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Pavilhão do Rio, Lisbon on Tue, 1 Dec 2026.
 
-Boris Brejcha is a techno and minimal techno artist based in Germany, with 147 gigs on soundcheck across Amsterdam, Argentina, Athens and Austin and 67 more. Often billed alongside Moritz Hofbauer, Ann Clue and Deniz Bul. Next up: District Arena at Terraform, Bangalore on Fri 18 Dec.
+Boris Brejcha is a techno and minimal techno artist based in Germany, with 147 gigs on soundcheck across Amsterdam, Argentina, Athens and Austin and 67 more. Often billed alongside Moritz Hofbauer, Ann Clue and Deniz Bul. Next up: TBA - Pavilhão do Rio, Lisbon on Tue 1 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Tue, 1 Dec 2026 | TBA - Pavilhão do Rio | Lisbon |
 | Fri, 18 Dec 2026 | District Arena at Terraform | Bangalore |
 | Fri, 15 Jan 2027 | Arena Joondalup | Perth |
 | Sat, 16 Jan 2027 | Sydney Showgrounds | Sydney |
@@ -32,4 +33,4 @@ Boris Brejcha is a techno and minimal techno artist based in Germany, with 147 g
 
 Moritz Hofbauer, Ann Clue, Deniz Bul
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/borisbrejcha/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/borisbrejcha/)*

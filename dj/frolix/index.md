@@ -1,6 +1,6 @@
 # Frolix
 
-Frolix is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Goya Social Club, Madrid on Fri, 11 Dec 2026.
+Frolix is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Goya Social Club, Madrid on Fri, 11 Dec 2026.
 
 Frolix is a tech house and house artist based in Spain, with 1 gig on soundcheck across Madrid. Often billed alongside Adrien Calvet, Melcuisto and Palimpseste. Next up: Goya Social Club, Madrid on Fri 11 Dec.
 
@@ -14,4 +14,4 @@ Frolix is a tech house and house artist based in Spain, with 1 gig on soundcheck
 
 Adrien Calvet, Melcuisto, Palimpseste
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/frolix/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/frolix/)*

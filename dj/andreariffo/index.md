@@ -1,6 +1,6 @@
 # Andrea Riffo
 
-Andrea Riffo is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Club 1, Santiago on Thu, 31 Dec 2026.
+Andrea Riffo is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Club 1, Santiago on Thu, 31 Dec 2026.
 
 Andrea Riffo is a techno and electronica artist based in Chile, with 20 gigs on soundcheck across Barcelona, Berlin, Riga and Santiago. Often billed alongside DUPØUY, EXKIZO and Joaks. Next up: Club 1, Santiago on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Andrea Riffo is a techno and electronica artist based in Chile, with 20 gigs on 
 
 DUPØUY, EXKIZO, Joaks
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/andreariffo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/andreariffo/)*

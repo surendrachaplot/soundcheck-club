@@ -1,6 +1,6 @@
 # Cloudy
 
-Cloudy is a Techno and Trance artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Fabrik, Madrid on Sat, 5 Dec 2026.
+Cloudy is a Techno and Trance artist with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fabrik, Madrid on Sat, 5 Dec 2026.
 
 Cloudy is a techno and trance artist based in Germany, with 271 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Athens and 76 more. Often billed alongside Adrian Mills, KUKO and Serafina. Next up: Fabrik, Madrid on Sat 5 Dec.
 
@@ -34,4 +34,4 @@ Cloudy is a techno and trance artist based in Germany, with 271 gigs on soundche
 
 Adrian Mills, KUKO, Serafina
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cloudy/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cloudy/)*

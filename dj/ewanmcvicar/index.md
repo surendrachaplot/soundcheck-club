@@ -1,6 +1,6 @@
 # Ewan McVicar
 
-Ewan McVicar is a House and Techno artist with 12 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Berkeley Suite, Glasgow on Mon, 14 Dec 2026.
+Ewan McVicar is a House and Techno artist with 12 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Berkeley Suite, Glasgow on Mon, 14 Dec 2026.
 
 Ewan McVicar is a house and techno artist based in United Kingdom, with 193 gigs on soundcheck across Aberdeen, Amsterdam, Athens and Austria and 44 more. Often billed alongside Special Request, Dom Dolla and Overmono. Next up: The Berkeley Suite, Glasgow on Mon 14 Dec.
 
@@ -36,4 +36,4 @@ Ewan McVicar is a house and techno artist based in United Kingdom, with 193 gigs
 
 Special Request, Dom Dolla, Overmono
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ewanmcvicar/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ewanmcvicar/)*

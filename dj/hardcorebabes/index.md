@@ -1,6 +1,6 @@
 # Hardcore Babes
 
-Hardcore Babes is a Jungle and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Dome, Liverpool on Fri, 14 May 2027.
+Hardcore Babes is a Jungle and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Dome, Liverpool on Fri, 14 May 2027.
 
 Hardcore Babes is a jungle and drum & bass artist based in United Kingdom, with 22 gigs on soundcheck across Brighton, Liverpool, London and Manchester and 2 more. Often billed alongside Pacemaker, 4am Kru and Sexy Lady Massive. Next up: The Dome, Liverpool on Fri 14 May.
 
@@ -25,4 +25,4 @@ Hardcore Babes is a jungle and drum & bass artist based in United Kingdom, with 
 
 Pacemaker, 4am Kru, Sexy Lady Massive
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hardcorebabes/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hardcorebabes/)*

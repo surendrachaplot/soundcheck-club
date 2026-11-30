@@ -1,6 +1,6 @@
 # Amnesia Milano
 
-Amnesia Milano is a music venue in Milan with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Cuartero, Sante Sansone, WHITE OFF" on Sat, 5 Dec 2026.
+Amnesia Milano is a music venue in Milan with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Cuartero, Sante Sansone, WHITE OFF" on Sat, 5 Dec 2026.
 
 Amnesia Milano is a music venue in Milan listed on soundcheck. 4 upcoming gigs, with line-ups including Ale De Tuglie, Cuartero, Giulio Domi and Jamback and 2 more. See dates, start times and who's playing. Via Alfonso Gatto angolo Viale Forlanini, 20134 Milano (MI), Italy.
 
@@ -17,4 +17,4 @@ Amnesia Milano is a music venue in Milan listed on soundcheck. 4 upcoming gigs, 
 
 Via Alfonso Gatto angolo Viale Forlanini, 20134 Milano (MI), Italy, Milan
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/milan/club/amnesia-milano/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/milan/club/amnesia-milano/)*

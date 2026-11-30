@@ -1,6 +1,6 @@
 # Miguelle
 
-Miguelle is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Miguelle is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 Miguelle is a tech house and house artist based in Venezuela, with 125 gigs on soundcheck across Amsterdam, Austin, Barcelona and Boston and 22 more. Often billed alongside TONS, Ben Sterling and Marco Carola. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -27,4 +27,4 @@ Miguelle is a tech house and house artist based in Venezuela, with 125 gigs on s
 
 TONS, Ben Sterling, Marco Carola
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/miguelle/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/miguelle/)*

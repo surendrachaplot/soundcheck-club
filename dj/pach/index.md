@@ -1,6 +1,6 @@
 # PACH
 
-PACH is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Mint XL, Leeds on Fri, 11 Dec 2026.
+PACH is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mint XL, Leeds on Fri, 11 Dec 2026.
 
 PACH is a house and tech house artist based in United Kingdom, with 70 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Birmingham and 12 more. Often billed alongside ADMNTi, Marlie and Enzo Siragusa. Next up: Mint XL, Leeds on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ PACH is a house and tech house artist based in United Kingdom, with 70 gigs on s
 
 ADMNTi, Marlie, Enzo Siragusa
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pach/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pach/)*

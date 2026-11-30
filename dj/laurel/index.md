@@ -1,17 +1,18 @@
 # Laurel
 
-Laurel is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Fri, 27 Nov 2026. Next at Video Club, Bogotá on Fri, 27 Nov 2026.
+Laurel is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Tunnel Club, Pereira on Sat, 12 Dec 2026.
 
-Laurel is a techno and electronica artist based in Colombia, with 27 gigs on soundcheck across Berlin and Bogotá. Often billed alongside Iris Leidenschaft, QV and Surfer Rosa. Next up: Video Club, Bogotá on Fri 27 Nov.
+Laurel is a techno and electronica artist based in Colombia, with 28 gigs on soundcheck across Berlin, Bogotá and Pereira. Often billed alongside Iris Leidenschaft, QV and Thyme. Next up: Tunnel Club, Pereira on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Video Club | Bogotá |
+| Sat, 12 Dec 2026 | Tunnel Club | Pereira |
 
 ## Recently played
 
+- Video Club, Bogotá · Fri, 27 Nov 2026
 - El Espacio, Bogotá · Fri, 13 Nov 2026
 - Kaputt Club / Proyecto Kinder, Bogotá · Fri, 13 Nov 2026
 - Antisistema, Bogotá · Fri, 6 Nov 2026
@@ -19,10 +20,9 @@ Laurel is a techno and electronica artist based in Colombia, with 27 gigs on sou
 - Kaputt Club / Proyecto Kinder, Bogotá · Sat, 3 Oct 2026
 - Video Club, Bogotá · Fri, 14 Aug 2026
 - Kaputt Club / Proyecto Kinder, Bogotá · Fri, 7 Aug 2026
-- Video Club, Bogotá · Sat, 1 Aug 2026
 
 ## Shares bills with
 
-Iris Leidenschaft, QV (1), Surfer Rosa
+Iris Leidenschaft, QV (1), Thyme
 
-*Updated Fri, 27 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/laurel/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/laurel/)*

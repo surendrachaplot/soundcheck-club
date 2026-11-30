@@ -1,14 +1,13 @@
 # Diverge
 
-Diverge is a Jungle and Drum & Bass artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Wardrobe, Leeds on Sun, 29 Nov 2026.
+Diverge is a Jungle and Drum & Bass artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Joshua Brooks, Manchester on Fri, 4 Dec 2026.
 
-Diverge is a jungle and drum & bass artist based in United Kingdom, with 77 gigs on soundcheck across Berlin, Brighton, Bristol and Dallas Fort Worth and 9 more. Often billed alongside LD50, Solo and Goldie. Next up: The Wardrobe, Leeds on Sun 29 Nov.
+Diverge is a jungle and drum & bass artist based in United Kingdom, with 77 gigs on soundcheck across Berlin, Brighton, Bristol and Dallas Fort Worth and 9 more. Often billed alongside LD50, Solo and Goldie. Next up: Joshua Brooks, Manchester on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | The Wardrobe | Leeds |
 | Fri, 4 Dec 2026 | Joshua Brooks | Manchester |
 | Sat, 5 Dec 2026 | Volks | Brighton |
 | Thu, 10 Dec 2026 | Ductwork Dallas | Dallas-fort-worth |
@@ -19,6 +18,7 @@ Diverge is a jungle and drum & bass artist based in United Kingdom, with 77 gigs
 
 ## Recently played
 
+- The Wardrobe, Leeds · Sun, 29 Nov 2026
 - Sidney & Matilda, Sheffield · Sat, 21 Nov 2026
 - Wharf Chambers, Leeds · Fri, 25 Sept 2026
 - Paragon, New York City · Fri, 4 Sept 2026
@@ -26,10 +26,9 @@ Diverge is a jungle and drum & bass artist based in United Kingdom, with 77 gigs
 - World Headquarters, Newcastle · Fri, 17 Jul 2026
 - Gretchen, Berlin · Sat, 27 Jun 2026
 - Wharf Chambers, Leeds · Fri, 10 Apr 2026
-- Joshua Brooks, Manchester · Fri, 3 Apr 2026
 
 ## Shares bills with
 
 LD50, Solo (3), Goldie
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/diverge/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/diverge/)*

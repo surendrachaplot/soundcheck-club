@@ -1,6 +1,6 @@
 # Alex Kassian
 
-Alex Kassian is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Nitsa Club, Barcelona on Sat, 5 Dec 2026.
+Alex Kassian is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Nitsa Club, Barcelona on Sat, 5 Dec 2026.
 
 Alex Kassian is a house and techno artist based in Germany, with 206 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Athens and 68 more. Often billed alongside PARAMIDA, Running Hot and Job Jobse. Next up: Nitsa Club, Barcelona on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Alex Kassian is a house and techno artist based in Germany, with 206 gigs on sou
 
 PARAMIDA, Running Hot, Job Jobse
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alkassian/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alkassian/)*

@@ -1,6 +1,6 @@
 # Inigo Kennedy
 
-Inigo Kennedy is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Mia Mao, Paris on Sat, 19 Dec 2026.
+Inigo Kennedy is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mia Mao, Paris on Sat, 19 Dec 2026.
 
 Inigo Kennedy is a techno and acid artist based in United Kingdom, with 15 gigs on soundcheck across Barcelona, Detroit, Latvia and London and 5 more. Often billed alongside Tensal, 30drop and A DJ Named SNE. Next up: Mia Mao, Paris on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Inigo Kennedy is a techno and acid artist based in United Kingdom, with 15 gigs 
 
 Tensal, 30drop, A DJ Named SNE
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/inigokennedy/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/inigokennedy/)*

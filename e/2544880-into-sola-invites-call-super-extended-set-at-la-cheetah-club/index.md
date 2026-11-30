@@ -1,6 +1,6 @@
-# INTO SOLA Invites - Call Super (Extended Set) at La Cheetah Club
+# INTO SOLA invites Call Super (Extended Set) at La Cheetah Club
 
-INTO SOLA Invites - Call Super (Extended Set) at La Cheetah Club on Fri 26 Feb, Glasgow. 2 artists: Call Super and David Scott. Techno and House. See the line-up on soundcheck.
+INTO SOLA invites Call Super (Extended Set) at La Cheetah Club on Fri 26 Feb, Glasgow. 2 artists: Call Super and David Scott. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

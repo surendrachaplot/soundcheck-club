@@ -1,6 +1,6 @@
 # Shoplifting
 
-Shoplifting is a Electronica and Dubstep artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Maxim Gorki Theater, Berlin on Fri, 11 Dec 2026.
+Shoplifting is a Electronica and Dubstep artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Maxim Gorki Theater, Berlin on Fri, 11 Dec 2026.
 
 Shoplifting is an electronica and dubstep artist based in United Kingdom, with 5 gigs on soundcheck across Berlin, London, Prague and Tokyo. Often billed alongside 300SkullsAndCounting, Estevez and ANTHEM. Next up: Maxim Gorki Theater, Berlin on Fri 11 Dec.
 
@@ -21,4 +21,4 @@ Shoplifting is an electronica and dubstep artist based in United Kingdom, with 5
 
 300SkullsAndCounting, Estevez (1), ANTHEM
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shoplifting/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shoplifting/)*

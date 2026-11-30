@@ -1,6 +1,6 @@
 # FAUZIA
 
-FAUZIA is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Ormside Projects, London on Sat, 5 Dec 2026.
+FAUZIA is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Ormside Projects, London on Sat, 5 Dec 2026.
 
 FAUZIA is a techno and bass artist based in United Kingdom, with 42 gigs on soundcheck across Amsterdam, Berlin, Bristol and Bucharest and 3 more. Often billed alongside Pariah, Flowdan and Mantra. Next up: Ormside Projects, London on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ FAUZIA is a techno and bass artist based in United Kingdom, with 42 gigs on soun
 
 Pariah, Flowdan, Mantra
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fauzia/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fauzia/)*

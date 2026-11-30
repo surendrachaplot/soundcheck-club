@@ -1,6 +1,6 @@
 # Psyked
 
-Psyked is a Hardcore and Garage artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Beaver Works, Leeds on Fri, 11 Dec 2026.
+Psyked is a Hardcore and Garage artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Beaver Works, Leeds on Fri, 11 Dec 2026.
 
 Psyked is a hardcore and garage artist based in Germany, with 3 gigs on soundcheck across Berlin, Bristol and Leeds. Often billed alongside Amelia Leigh, BERRA and CICELY. Next up: Beaver Works, Leeds on Fri 11 Dec.
 
@@ -19,4 +19,4 @@ Psyked is a hardcore and garage artist based in Germany, with 3 gigs on soundche
 
 Amelia Leigh, BERRA, CICELY
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/psyked/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/psyked/)*

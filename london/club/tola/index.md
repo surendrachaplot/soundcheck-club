@@ -1,6 +1,6 @@
 # Tola
 
-Tola is a music venue in London with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Finger on the Pulse " on Fri, 4 Dec 2026.
+Tola is a music venue in London with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Finger on the Pulse " on Fri, 4 Dec 2026.
 
 Tola is a music venue in London listed on soundcheck. 5 upcoming gigs, with line-ups including ad*n, Bluetoof, Calm Stiege and Chaitu and 2 more. See dates, start times and who's playing. 56 Peckham High Street SE15 5DP.
 
@@ -18,4 +18,4 @@ Tola is a music venue in London listed on soundcheck. 5 upcoming gigs, with line
 
 56 Peckham High Street SE15 5DP, London
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/tola/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/tola/)*

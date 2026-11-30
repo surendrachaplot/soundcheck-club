@@ -1,6 +1,6 @@
 # BioTec -official-
 
-BioTec -official- is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Der Weiße Hase, Berlin on Sat, 5 Dec 2026.
+BioTec -official- is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Der Weiße Hase, Berlin on Sat, 5 Dec 2026.
 
 BioTec -official- is a techno and tech house artist based in Germany, with 15 gigs on soundcheck across Berlin. Often billed alongside NIKO INCRAVALLE, Bisk and Ben Green. Next up: Der Weiße Hase, Berlin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ BioTec -official- is a techno and tech house artist based in Germany, with 15 gi
 
 NIKO INCRAVALLE, Bisk, Ben Green
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/biotec-official-/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/biotec-official-/)*

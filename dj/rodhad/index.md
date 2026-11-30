@@ -1,6 +1,6 @@
 # Rødhåd
 
-Rødhåd is a Techno and House artist with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
+Rødhåd is a Techno and House artist with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
 
 Rødhåd is a techno and house artist based in Germany, with 263 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 81 more. Often billed alongside Ben Klock, Fadi Mohem and JakoJako. Next up: MFCC Arena, Malta on Fri 4 Dec.
 
@@ -35,4 +35,4 @@ Rødhåd is a techno and house artist based in Germany, with 263 gigs on soundch
 
 Ben Klock, Fadi Mohem, JakoJako
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rodhad/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rodhad/)*

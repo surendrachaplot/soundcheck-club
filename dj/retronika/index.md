@@ -1,6 +1,6 @@
 # Retronika
 
-Retronika is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Mad Radio Miami, Miami on Fri, 4 Dec 2026.
+Retronika is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mad Radio Miami, Miami on Fri, 4 Dec 2026.
 
 Retronika is an electro and house artist based in Uruguay, with 18 gigs on soundcheck across Miami. Often billed alongside San Dee, Blame (EC) and Ostara. Next up: Mad Radio Miami, Miami on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Retronika is an electro and house artist based in Uruguay, with 18 gigs on sound
 
 San Dee, Blame (EC), Ostara
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/retronika/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/retronika/)*

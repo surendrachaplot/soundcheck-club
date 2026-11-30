@@ -1,13 +1,14 @@
 # Xana
 
-Xana is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at R Lounge, Tokyo on Thu, 31 Dec 2026.
+Xana is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at SEL OCTAGON TOKYO, Tokyo on Wed, 23 Dec 2026.
 
-Xana is a techno and experimental artist based in Malaysia, with 19 gigs on soundcheck across Kuala Lumpur, Miami, Tampa Bay and Tokyo. Often billed alongside 1-800-Lolita, SATURNSARii and Mai iachetti. Next up: R Lounge, Tokyo on Thu 31 Dec.
+Xana is a techno and experimental artist based in Malaysia, with 20 gigs on soundcheck across Kuala Lumpur, Miami, Tampa Bay and Tokyo. Often billed alongside 1-800-Lolita, SATURNSARii and Mai iachetti. Next up: SEL OCTAGON TOKYO, Tokyo on Wed 23 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 23 Dec 2026 | SEL OCTAGON TOKYO | Tokyo |
 | Thu, 31 Dec 2026 | R Lounge | Tokyo |
 
 ## Recently played
@@ -25,4 +26,4 @@ Xana is a techno and experimental artist based in Malaysia, with 19 gigs on soun
 
 1-800-Lolita, SATURNSARii, Mai iachetti
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/xana/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/xana/)*

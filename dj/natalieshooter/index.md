@@ -1,13 +1,14 @@
 # Natalie Shooter
 
-Natalie Shooter is a Funk / Soul and Afrobeat artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Bal Chavaux, Paris on Fri, 11 Dec 2026.
+Natalie Shooter is a Funk / Soul and Afrobeat artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Jago, London on Fri, 4 Dec 2026.
 
-Natalie Shooter is a funk / soul and afrobeat artist based in United Kingdom, with 30 gigs on soundcheck across Dubai, Hamburg, London and Paris. Often billed alongside Ernesto Chahoud, Beirut Groove Collective and Hamish & Toby. Next up: Bal Chavaux, Paris on Fri 11 Dec.
+Natalie Shooter is a funk / soul and afrobeat artist based in United Kingdom, with 31 gigs on soundcheck across Dubai, Hamburg, London and Paris. Often billed alongside Ernesto Chahoud, Beirut Groove Collective and Hamish & Toby. Next up: The Jago, London on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | The Jago | London |
 | Fri, 11 Dec 2026 | Bal Chavaux | Paris |
 | Fri, 22 Jan 2027 | The Fox and Firkin | London |
 
@@ -26,4 +27,4 @@ Natalie Shooter is a funk / soul and afrobeat artist based in United Kingdom, wi
 
 Ernesto Chahoud, Beirut Groove Collective, Hamish & Toby
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/natalieshooter/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/natalieshooter/)*

@@ -1,6 +1,6 @@
 # Main Phase
 
-Main Phase is a Garage and Bass artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Mia Mao, Paris on Fri, 4 Dec 2026.
+Main Phase is a Garage and Bass artist with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mia Mao, Paris on Fri, 4 Dec 2026.
 
 Main Phase is a garage and bass artist based in Denmark, with 223 gigs on soundcheck across Aberdeen, Adelaide, Amsterdam and Antwerp and 67 more. Often billed alongside Interplanetary Criminal, Silva Bumpa and Dr Dubplate. Next up: Mia Mao, Paris on Fri 4 Dec.
 
@@ -34,4 +34,4 @@ Main Phase is a garage and bass artist based in Denmark, with 223 gigs on soundc
 
 Interplanetary Criminal, Silva Bumpa, Dr Dubplate
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mainphase/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mainphase/)*

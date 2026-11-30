@@ -1,6 +1,6 @@
 # babysquid
 
-babysquid is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tap1, Copenhagen on Fri, 4 Dec 2026.
+babysquid is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tap1, Copenhagen on Fri, 4 Dec 2026.
 
 babysquid is a techno and house artist based in Romania, with 42 gigs on soundcheck across Copenhagen and Malmo. Often billed alongside DJ BENDER, DJ Greatfruit Grapefruit and DJ Spice. Next up: Tap1, Copenhagen on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ babysquid is a techno and house artist based in Romania, with 42 gigs on soundch
 
 DJ BENDER, DJ Greatfruit Grapefruit, DJ Spice
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/babysquid/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/babysquid/)*

@@ -1,6 +1,6 @@
 # Maara
 
-Maara is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Stereo, Montreal on Sat, 5 Dec 2026.
+Maara is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Stereo, Montreal on Sat, 5 Dec 2026.
 
 Maara is a techno and house artist based in Canada, with 183 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 60 more. Often billed alongside Angel D'lite, Roza Terenzi and D. Tiffany. Next up: Stereo, Montreal on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Maara is a techno and house artist based in Canada, with 183 gigs on soundcheck 
 
 Angel D'lite, Roza Terenzi, D. Tiffany
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maara/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maara/)*

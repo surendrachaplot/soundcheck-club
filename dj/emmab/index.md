@@ -1,6 +1,6 @@
 # Emma B
 
-Emma B is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Shelter Amsterdam, Amsterdam on Fri, 8 Jan 2027.
+Emma B is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Shelter Amsterdam, Amsterdam on Fri, 8 Jan 2027.
 
 Emma B is a house and techno artist based in France, with 110 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 31 more. Often billed alongside Deborah Aime La Bagarre, Baccus and Solah. Next up: Shelter Amsterdam, Amsterdam on Fri 8 Jan.
 
@@ -26,4 +26,4 @@ Emma B is a house and techno artist based in France, with 110 gigs on soundcheck
 
 Deborah Aime La Bagarre, Baccus, Solah
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/emmab/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/emmab/)*

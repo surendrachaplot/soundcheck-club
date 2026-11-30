@@ -1,6 +1,6 @@
 # Mark Hall
 
-Mark Hall is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Golden Gate, Berlin on Sat, 19 Dec 2026.
+Mark Hall is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Golden Gate, Berlin on Sat, 19 Dec 2026.
 
 Mark Hall is an electronic artist based in Switzerland, with 4 gigs on soundcheck across Barcelona, Berlin, Munich and Zurich. Often billed alongside ADO (DE), Add FM and Ado. Next up: Golden Gate, Berlin on Sat 19 Dec.
 
@@ -20,4 +20,4 @@ Mark Hall is an electronic artist based in Switzerland, with 4 gigs on soundchec
 
 ADO (DE), Add FM, Ado
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/markhall/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/markhall/)*

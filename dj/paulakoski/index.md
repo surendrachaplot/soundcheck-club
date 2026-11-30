@@ -1,14 +1,13 @@
 # Paula Koski
 
-Paula Koski is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at FOLD, London on Sat, 28 Nov 2026.
+Paula Koski is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Post Bar, Helsinki on Fri, 4 Dec 2026.
 
-Paula Koski is a techno and house artist based in Finland, with 151 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 44 more. Often billed alongside Justine Perry, CEB (FI) and Ben Klock. Next up: FOLD, London on Sat 28 Nov.
+Paula Koski is a techno and house artist based in Finland, with 151 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 44 more. Often billed alongside Justine Perry, CEB (FI) and Ben Klock. Next up: Post Bar, Helsinki on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | FOLD | London |
 | Fri, 4 Dec 2026 | Post Bar | Helsinki |
 | Fri, 4 Dec 2026 | Post Bar | Helsinki |
 | Fri, 11 Dec 2026 | Artheater | Cologne |
@@ -33,4 +32,4 @@ Paula Koski is a techno and house artist based in Finland, with 151 gigs on soun
 
 Justine Perry, CEB (FI), Ben Klock
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/paulakoski/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/paulakoski/)*

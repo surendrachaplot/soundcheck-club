@@ -1,6 +1,6 @@
 # DJ-CK
 
-DJ-CK is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Low Profile Studios, London on Fri, 11 Dec 2026.
+DJ-CK is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Low Profile Studios, London on Fri, 11 Dec 2026.
 
 DJ-CK is a house and club artist based in Ireland, with 45 gigs on soundcheck across Antwerp, Cork, Dublin and London and 1 more. Often billed alongside Katiaki, Toraigh and GLUT Sound. Next up: Low Profile Studios, London on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ DJ-CK is a house and club artist based in Ireland, with 45 gigs on soundcheck ac
 
 Katiaki, Toraigh, GLUT Sound
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dj-ck/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dj-ck/)*

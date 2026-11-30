@@ -1,6 +1,6 @@
 # MCMLXXXV
 
-MCMLXXXV is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Nitsa Club, Barcelona on Sat, 5 Dec 2026.
+MCMLXXXV is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Nitsa Club, Barcelona on Sat, 5 Dec 2026.
 
 MCMLXXXV is a techno and house artist based in Germany, with 211 gigs on soundcheck across Amsterdam, Antwerp, Austin and Bangkok and 64 more. Often billed alongside CEM, Dj Saliva and JASSS. Next up: Nitsa Club, Barcelona on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ MCMLXXXV is a techno and house artist based in Germany, with 211 gigs on soundch
 
 CEM, Dj Saliva, JASSS
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mcmlxxxv/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mcmlxxxv/)*

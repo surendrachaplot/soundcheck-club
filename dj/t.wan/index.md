@@ -1,6 +1,6 @@
 # T.Wan
 
-T.Wan is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Bossa Nova Civic Club, New York City on Thu, 7 Jan 2027.
+T.Wan is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Bossa Nova Civic Club, New York City on Thu, 7 Jan 2027.
 
 T.Wan is a techno and house artist based in United States of America, with 50 gigs on soundcheck across Baltimore, Boston, Detroit and New York City and 4 more. Often billed alongside Yaya Flows, 30000AD and Kiernan Laveaux. Next up: Bossa Nova Civic Club, New York City on Thu 7 Jan.
 
@@ -25,4 +25,4 @@ T.Wan is a techno and house artist based in United States of America, with 50 gi
 
 Yaya Flows, 30000AD, Kiernan Laveaux
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/t.wan/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/t.wan/)*

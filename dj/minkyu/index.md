@@ -1,6 +1,6 @@
 # Minkyu
 
-Minkyu is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Unmute, Hanoi on Sat, 19 Dec 2026.
+Minkyu is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Unmute, Hanoi on Sat, 19 Dec 2026.
 
 Minkyu is a techno and electro artist based in South Korea, with 50 gigs on soundcheck across Bangkok, Barcelona, Hanoi and Ho Chi Minh City and 3 more. Often billed alongside Yoel, Antwork and Hakim.. Next up: Unmute, Hanoi on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Minkyu is a techno and electro artist based in South Korea, with 50 gigs on soun
 
 Yoel, Antwork, Hakim.
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/minkyu/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/minkyu/)*

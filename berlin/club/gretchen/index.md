@@ -1,8 +1,8 @@
 # Gretchen
 
-Gretchen is a music venue in Berlin with 21 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "OKVSHO +experience *live" on Mon, 30 Nov 2026.
+Gretchen is a music venue in Berlin with 22 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "OKVSHO +experience *live" on Mon, 30 Nov 2026.
 
-Gretchen is a music venue in Berlin listed on soundcheck. 21 upcoming gigs, with line-ups including Allynx, Ant TC1, Beardyman and DJ Storm and 2 more. See dates, start times and who's playing. Obentrautstr.19-21; 10963 Kreuzberg; Berlin; Germany.
+Gretchen is a music venue in Berlin listed on soundcheck. 22 upcoming gigs, with line-ups including Allynx, Ant TC1, Beardyman and DJ Storm and 2 more. See dates, start times and who's playing. Obentrautstr.19-21; 10963 Kreuzberg; Berlin; Germany.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Gretchen is a music venue in Berlin listed on soundcheck. 21 upcoming gigs, with
 
 Obentrautstr.19-21; 10963 Kreuzberg; Berlin; Germany, Berlin
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/gretchen/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/gretchen/)*

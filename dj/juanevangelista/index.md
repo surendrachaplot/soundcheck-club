@@ -1,6 +1,6 @@
 # Juan Evangelista
 
-Juan Evangelista is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Drugstore Beograd, Belgrade on Fri, 11 Dec 2026.
+Juan Evangelista is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Drugstore Beograd, Belgrade on Fri, 11 Dec 2026.
 
 Juan Evangelista is a techno and house artist based in Argentina, with 58 gigs on soundcheck across Barcelona, Beijing, Belgrade and Berlin and 14 more. Often billed alongside Alejandro Franco, Alexander Kowalski and Fab Massimo. Next up: Drugstore Beograd, Belgrade on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Juan Evangelista is a techno and house artist based in Argentina, with 58 gigs o
 
 Alejandro Franco, Alexander Kowalski, Fab Massimo
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/juanevangelista/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/juanevangelista/)*

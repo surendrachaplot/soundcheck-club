@@ -1,14 +1,13 @@
 # DART
 
-DART is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Sparty, Budapest on Sun, 29 Nov 2026.
+DART is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Matakana Country Park, Auckland on Sun, 27 Dec 2026.
 
-DART is a techno and house artist based in Ireland, with 125 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Barcelona and 28 more. Often billed alongside Kyle Starkey, Ben Hemsley and NewTone. Next up: Sparty, Budapest on Sun 29 Nov.
+DART is a techno and house artist based in Ireland, with 125 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Barcelona and 28 more. Often billed alongside Kyle Starkey, Ben Hemsley and NewTone. Next up: Matakana Country Park, Auckland on Sun 27 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Sparty | Budapest |
 | Sun, 27 Dec 2026 | Matakana Country Park | Auckland |
 | Mon, 28 Dec 2026 | Glenworth Valley | Sydney |
 | Mon, 28 Dec 2026 | Barunah Plains | Victoria |
@@ -19,6 +18,7 @@ DART is a techno and house artist based in Ireland, with 125 gigs on soundcheck 
 
 ## Recently played
 
+- Sparty, Budapest · Sun, 29 Nov 2026
 - Night Tales, London · Fri, 27 Nov 2026
 - Thuishaven, Amsterdam · Sun, 22 Nov 2026
 - TBA - Matilo Park, Rotterdam · Sat, 21 Nov 2026
@@ -26,10 +26,9 @@ DART is a techno and house artist based in Ireland, with 125 gigs on soundcheck 
 - The Liquid Room Warehouse, Edinburgh · Sat, 14 Nov 2026
 - Macadam, Nantes · Tue, 10 Nov 2026
 - Depot Mayfield, Manchester · Fri, 6 Nov 2026
-- Lofi, Amsterdam · Sat, 24 Oct 2026
 
 ## Shares bills with
 
 Kyle Starkey, Ben Hemsley, NewTone
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dart-ie/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dart-ie/)*

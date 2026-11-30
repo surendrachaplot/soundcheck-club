@@ -1,6 +1,6 @@
 # Mike Starr
 
-Mike Starr is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at OXI, Berlin on Sat, 5 Dec 2026.
+Mike Starr is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at OXI, Berlin on Sat, 5 Dec 2026.
 
 Mike Starr is a house and techno artist based in United Kingdom, with 101 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 26 more. Often billed alongside Natalie Robinson, Virginia and BASHKKA. Next up: OXI, Berlin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Mike Starr is a house and techno artist based in United Kingdom, with 101 gigs o
 
 Natalie Robinson, Virginia, BASHKKA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mikestarr/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mikestarr/)*

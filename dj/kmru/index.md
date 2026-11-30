@@ -1,14 +1,13 @@
 # KMRU
 
-KMRU is a Experimental and Ambient artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at A4 - Space for Contemporary Culture, Bratislava on Tue, 24 Nov 2026.
+KMRU is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 12 Dec 2026.
 
-KMRU is an experimental and ambient artist based in Kenya, with 50 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bratislava and 25 more. Often billed alongside Aho Ssan, Carmen Villain and The Bug. Next up: A4 - Space for Contemporary Culture, Bratislava on Tue 24 Nov.
+KMRU is an experimental and ambient artist based in Kenya, with 50 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bratislava and 25 more. Often billed alongside Aho Ssan, Carmen Villain and The Bug. Next up: Berghain | Panorama Bar | Säule, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Tue, 24 Nov 2026 | A4 - Space for Contemporary Culture | Bratislava |
 | Sat, 12 Dec 2026 | Berghain / Panorama Bar / Säule | Berlin |
 
 ## Recently played
@@ -26,4 +25,4 @@ KMRU is an experimental and ambient artist based in Kenya, with 50 gigs on sound
 
 Aho Ssan, Carmen Villain, The Bug
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kmru/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kmru/)*

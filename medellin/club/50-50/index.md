@@ -1,6 +1,6 @@
 # 50 | 50
 
-50 | 50 is a music venue in Medellin with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "TraTraTrax: privaditos tour <3 pres. Ben UFO " on Sun, 6 Dec 2026.
+50 | 50 is a music venue in Medellin with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "TraTraTrax: privaditos tour <3 pres. Ben UFO " on Sun, 6 Dec 2026.
 
 50 | 50 is a music venue in Medellin listed on soundcheck. 2 upcoming gigs, with line-ups including Ben UFO, dj lomalinda, Julianna and Jus-Ed and 2 more. See dates, start times and who's playing. Cra. 50 #34-62 Piso 2, La Candelaria, Medellín.
 
@@ -15,4 +15,4 @@
 
 Cra. 50 #34-62 Piso 2, La Candelaria, Medellín, Medellin
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/medellin/club/50-50/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/medellin/club/50-50/)*

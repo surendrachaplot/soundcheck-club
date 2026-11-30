@@ -1,6 +1,6 @@
 # McChuills Music Bar
 
-McChuills Music Bar is a music venue in Glasgow with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Let's Go Back presents Direct From The USA: Woody McBride" on Sat, 5 Dec 2026.
+McChuills Music Bar is a music venue in Glasgow with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Let's Go Back presents Direct From The USA: Woody McBride" on Sat, 5 Dec 2026.
 
 McChuills Music Bar is a music venue in Glasgow listed on soundcheck. 6 upcoming gigs, with line-ups including Anna Gram, Bonzai Bonner, Co-Accused and David Vunk and 2 more. See dates, start times and who's playing. 80 High St, Glasgow G1 1NL.
 
@@ -19,4 +19,4 @@ McChuills Music Bar is a music venue in Glasgow listed on soundcheck. 6 upcoming
 
 80 High St, Glasgow G1 1NL, Glasgow
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/mcchuills-music-bar/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/mcchuills-music-bar/)*

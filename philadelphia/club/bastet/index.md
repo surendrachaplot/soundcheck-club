@@ -1,6 +1,6 @@
 # Bastet
 
-Bastet is a music venue in Philadelphia with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Club Congress with DJ Holographic" on Sat, 5 Dec 2026.
+Bastet is a music venue in Philadelphia with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Club Congress with DJ Holographic" on Sat, 5 Dec 2026.
 
 Bastet is a music venue in Philadelphia listed on soundcheck. 3 upcoming gigs, with line-ups including Bridget B, DJ Holographic, DJ Love and DJ Matpat and 2 more. See dates, start times and who's playing. 601 Spring Garden St, Philadelphia PA 19123.
 
@@ -16,4 +16,4 @@ Bastet is a music venue in Philadelphia listed on soundcheck. 3 upcoming gigs, w
 
 601 Spring Garden St, Philadelphia PA 19123, Philadelphia
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/philadelphia/club/bastet/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/philadelphia/club/bastet/)*

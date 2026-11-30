@@ -1,6 +1,6 @@
 # MRV (1)
 
-MRV (1) is a Techno and Club artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Secret Location Cracow Old Town, Krakow on Fri, 4 Dec 2026.
+MRV (1) is a Techno and Club artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Secret Location Cracow Old Town, Krakow on Fri, 4 Dec 2026.
 
 MRV is a techno and club artist based in Poland, with 69 gigs on soundcheck across Krakow and Warsaw. Often billed alongside RAJZ, Bartman and Abrew. Next up: TBA - Secret Location Cracow Old Town, Krakow on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ MRV is a techno and club artist based in Poland, with 69 gigs on soundcheck acro
 
 RAJZ, Bartman, Abrew
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mrv-1/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mrv-1/)*

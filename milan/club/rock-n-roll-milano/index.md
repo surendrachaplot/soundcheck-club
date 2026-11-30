@@ -1,6 +1,6 @@
 # Rock'n'Roll Milano
 
-Rock'n'Roll Milano is a music venue in Milan with 1 upcoming gig listed on soundcheck as of Fri, 27 Nov 2026. The next is "Karmadrome: Indie-Club" on Fri, 27 Nov 2026.
+Rock'n'Roll Milano is a music venue in Milan with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "Karmadrome: Indie-Club X-Mas Party" on Sat, 26 Dec 2026.
 
 Rock'n'Roll Milano is a music venue in Milan listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. Via Giuseppe Bruschetti, 11, 20125 Milano MI, Italy.
 
@@ -8,10 +8,10 @@ Rock'n'Roll Milano is a music venue in Milan listed on soundcheck. 1 upcoming gi
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Karmadrome: Indie-Club |  |
+| Sat, 26 Dec 2026 | Karmadrome: Indie-Club X-Mas Party |  |
 
 ## Address
 
 Via Giuseppe Bruschetti, 11, 20125 Milano MI, Italy, Milan
 
-*Updated Fri, 27 Nov 2026 · source: [soundcheck](https://soundcheck.club/milan/club/rock-n-roll-milano/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/milan/club/rock-n-roll-milano/)*

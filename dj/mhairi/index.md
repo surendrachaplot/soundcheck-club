@@ -1,6 +1,6 @@
 # Mha iri
 
-Mha iri is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at SWG3, Glasgow on Fri, 4 Dec 2026.
+Mha iri is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at SWG3, Glasgow on Fri, 4 Dec 2026.
 
 Mha iri is a techno and tech house artist based in United Kingdom, with 125 gigs on soundcheck across Amsterdam, Athens, Auckland and Barcelona and 49 more. Often billed alongside Alan Fitzpatrick, Eli Brown and Joyhauser. Next up: SWG3, Glasgow on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Mha iri is a techno and tech house artist based in United Kingdom, with 125 gigs
 
 Alan Fitzpatrick, Eli Brown, Joyhauser
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mhairi/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mhairi/)*

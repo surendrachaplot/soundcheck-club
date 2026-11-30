@@ -1,6 +1,6 @@
 # Blue Room
 
-Blue Room is a music venue in Montreal with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Mind Space X Transition Invites: ABOVE AVERAGE" on Fri, 4 Dec 2026.
+Blue Room is a music venue in Montreal with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Mind Space X Transition Invites: ABOVE AVERAGE" on Fri, 4 Dec 2026.
 
 Blue Room is a music venue in Montreal listed on soundcheck. 3 upcoming gigs, with line-ups including ADJ, ARJ (IR), Berkaï and ccil and 2 more. See dates, start times and who's playing. 3956 Boul. Saint-Laurent, Montréal, QC H2W 1Y3 3rd Floor.
 
@@ -16,4 +16,4 @@ Blue Room is a music venue in Montreal listed on soundcheck. 3 upcoming gigs, wi
 
 3956 Boul. Saint-Laurent, Montréal, QC H2W 1Y3 3rd Floor, Montreal
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/blue-room/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/blue-room/)*

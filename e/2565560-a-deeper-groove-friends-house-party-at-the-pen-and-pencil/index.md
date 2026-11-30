@@ -1,6 +1,6 @@
 # A Deeper Groove & Friends House Party at The Pen And Pencil
 
-A Deeper Groove & Friends House Party at The Pen And Pencil on Sat 27 Feb, Manchester. 4 artists: Chris Hewitt, JOC (A Deeper Groove), Ross Purcell and Steph (A Deeper Groove). See the line-up on soundcheck.
+A Deeper Groove & Friends House Party at The Pen And Pencil on Sat 27 Feb, Manchester. 4 artists: Chris Hewitt, JOC (A Deeper Groove), Ross Purcell and Steph (A Deeper Groove). Deep House and Afro House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

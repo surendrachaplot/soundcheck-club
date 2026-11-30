@@ -1,6 +1,6 @@
 # POLTERGST
 
-POLTERGST is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Essigfabrik, Cologne on Fri, 11 Dec 2026.
+POLTERGST is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Essigfabrik, Cologne on Fri, 11 Dec 2026.
 
 POLTERGST is a techno and trance artist based in Germany, with 9 gigs on soundcheck across Bavaria, Cologne, Dortmund / Essen and Dublin and 5 more. Often billed alongside ZEUZ, Alfred Heinrichs and Ave (DE). Next up: Essigfabrik, Cologne on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ POLTERGST is a techno and trance artist based in Germany, with 9 gigs on soundch
 
 ZEUZ, Alfred Heinrichs, Ave (DE)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/poltergst/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/poltergst/)*

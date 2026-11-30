@@ -1,14 +1,13 @@
 # RONA.
 
-RONA. is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
+RONA. is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Footscray Community Arts Centre, Melbourne on Sat, 5 Dec 2026.
 
-RONA. is a house and techno artist based in Australia, with 31 gigs on soundcheck across Adelaide, Australian Capital Territory, Brisbane and Byron Bay and 3 more. Often billed alongside DJ PGZ, Pretty Girl and Bertie. Next up: Lardner Park, Melbourne on Fri 27 Nov.
+RONA. is a house and techno artist based in Australia, with 31 gigs on soundcheck across Adelaide, Australian Capital Territory, Brisbane and Byron Bay and 3 more. Often billed alongside DJ PGZ, Pretty Girl and Bertie. Next up: Footscray Community Arts Centre, Melbourne on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Lardner Park | Melbourne |
 | Sat, 5 Dec 2026 | Footscray Community Arts Centre | Melbourne |
 | Sat, 27 Feb 2027 | Thoroughbred Park | Australian-capital-territory |
 
@@ -27,4 +26,4 @@ RONA. is a house and techno artist based in Australia, with 31 gigs on soundchec
 
 DJ PGZ, Pretty Girl, Bertie
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rona./)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rona./)*

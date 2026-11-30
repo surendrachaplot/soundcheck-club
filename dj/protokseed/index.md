@@ -1,6 +1,6 @@
 # Protokseed
 
-Protokseed is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at D! Club, Lausanne on Fri, 11 Dec 2026.
+Protokseed is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at D! Club, Lausanne on Fri, 11 Dec 2026.
 
 Protokseed is a techno and hardcore artist based in France, with 48 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Berlin and 17 more. Often billed alongside Sköne, FLKN and DXPE (ES). Next up: D! Club, Lausanne on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Protokseed is a techno and hardcore artist based in France, with 48 gigs on soun
 
 Sköne, FLKN, DXPE (ES)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/protokseed/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/protokseed/)*

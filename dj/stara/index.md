@@ -1,6 +1,6 @@
 # Stara
 
-Stara is a Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Ciało, Wroclaw on Sat, 12 Dec 2026.
+Stara is a Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ciało, Wroclaw on Sat, 12 Dec 2026.
 
 Stara is a techno artist based in Australia, with 3 gigs on soundcheck across London, Poznan and Wroclaw. Often billed alongside ME-ERROR, MGSK and Muzan. Next up: Ciało, Wroclaw on Sat 12 Dec.
 
@@ -19,4 +19,4 @@ Stara is a techno artist based in Australia, with 3 gigs on soundcheck across Lo
 
 ME-ERROR, MGSK, Muzan
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/stara/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/stara/)*

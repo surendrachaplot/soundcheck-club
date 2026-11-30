@@ -1,6 +1,6 @@
 # Janus Rasmussen
 
-Janus Rasmussen is a Electronica and IDM artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Botanique, Brussels on Fri, 9 Apr 2027.
+Janus Rasmussen is a Electronica and IDM artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Botanique, Brussels on Fri, 9 Apr 2027.
 
 Janus Rasmussen is an electronica and idm artist based in Iceland, with 26 gigs on soundcheck across Amsterdam, Athens, Berlin and Brussels and 10 more. Often billed alongside Kiasmos, Garbage Delight and Natascha Polké. Next up: Botanique, Brussels on Fri 9 Apr.
 
@@ -25,4 +25,4 @@ Janus Rasmussen is an electronica and idm artist based in Iceland, with 26 gigs 
 
 Kiasmos, Garbage Delight, Natascha Polké
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/janusrasmussen/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/janusrasmussen/)*

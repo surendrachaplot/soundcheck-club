@@ -1,6 +1,6 @@
 # Laurent Garnier
 
-Laurent Garnier is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
+Laurent Garnier is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
 
 Laurent Garnier is a techno and house artist based in France, with 108 gigs on soundcheck across Amsterdam, Barcelona, Basel and Belgrade and 36 more. Often billed alongside Anetha, DJ Gigola and DJ Deep. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
 
@@ -27,4 +27,4 @@ Laurent Garnier is a techno and house artist based in France, with 108 gigs on s
 
 Anetha, DJ Gigola, DJ Deep
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/laurentgarnier/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/laurentgarnier/)*

@@ -1,6 +1,6 @@
 # Abercrombie Hotel
 
-Abercrombie Hotel is a music venue in Sydney with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "unfurling feat. Olivia Mendez [FRA]" on Fri, 4 Dec 2026.
+Abercrombie Hotel is a music venue in Sydney with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "unfurling feat. Olivia Mendez [FRA]" on Fri, 4 Dec 2026.
 
 Abercrombie Hotel is a music venue in Sydney listed on soundcheck. 8 upcoming gigs, with line-ups including Ali Bilal, Helena Hauff, Hidden Spheres and James Parker and 2 more. See dates, start times and who's playing. 100 Broadway; Ultimo, NSW 2007; Australia.
 
@@ -21,4 +21,4 @@ Abercrombie Hotel is a music venue in Sydney listed on soundcheck. 8 upcoming gi
 
 100 Broadway; Ultimo, NSW 2007; Australia, Sydney
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/abercrombie-hotel/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/abercrombie-hotel/)*

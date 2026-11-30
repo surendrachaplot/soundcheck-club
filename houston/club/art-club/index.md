@@ -1,6 +1,6 @@
 # Art Club
 
-Art Club is a music venue in Houston with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Ash Lauryn" on Fri, 4 Dec 2026.
+Art Club is a music venue in Houston with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Ash Lauryn" on Fri, 4 Dec 2026.
 
 Art Club is a music venue in Houston listed on soundcheck. 7 upcoming gigs, with line-ups including AC Slater, Ash Lauryn, D.Dan and Juan Atkins and 1 more. See dates, start times and who's playing. 401 Franklin St, Houston, TX 77201, USA.
 
@@ -20,4 +20,4 @@ Art Club is a music venue in Houston listed on soundcheck. 7 upcoming gigs, with
 
 401 Franklin St, Houston, TX 77201, USA, Houston
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/houston/club/art-club/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/houston/club/art-club/)*

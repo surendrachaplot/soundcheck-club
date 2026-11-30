@@ -1,6 +1,6 @@
 # Saigon Prince Hotel
 
-Saigon Prince Hotel is a Club and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Toronto on Sat, 19 Dec 2026.
+Saigon Prince Hotel is a Club and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Toronto on Sat, 19 Dec 2026.
 
 Saigon Prince Hotel is a club and house artist based in Canada, with 6 gigs on soundcheck across Toronto. Often billed alongside Ester Shiner, dj miss and moii-chan. Next up: TBA, Toronto on Sat 19 Dec.
 
@@ -22,4 +22,4 @@ Saigon Prince Hotel is a club and house artist based in Canada, with 6 gigs on s
 
 Ester Shiner, dj miss, moii-chan
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/saigonprincehotel/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/saigonprincehotel/)*

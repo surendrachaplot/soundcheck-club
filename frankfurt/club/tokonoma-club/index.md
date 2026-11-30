@@ -1,14 +1,13 @@
 # Tokonoma Club
 
-Tokonoma Club is a music venue in Frankfurt with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "(FULL CIRCLE)" on Fri, 27 Nov 2026.
+Tokonoma Club is a music venue in Frankfurt with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Circle x Die Orakel" on Fri, 4 Dec 2026.
 
-Tokonoma Club is a music venue in Frankfurt listed on soundcheck. 5 upcoming gigs, with line-ups including Anna Hjalmarsson, Answer Code Request, Bliss Inc. and Byron Yeates and 2 more. See dates, start times and who's playing. Gutleutstraße 320,60327 Frankfurt.
+Tokonoma Club is a music venue in Frankfurt listed on soundcheck. 4 upcoming gigs, with line-ups including Anna Hjalmarsson, Diamin, DJ Fuckoff and DJ MELL G and 2 more. See dates, start times and who's playing. Gutleutstraße 320,60327 Frankfurt.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | (FULL CIRCLE) | Anna Hjalmarsson, Answer Code Request, Bliss Inc., Byron Yeates, Cosmic Cherry, DJ Hyperdrive, DJ MELL G, DJ Stingray 313, JSPRV35, Maruwa, Massimiliano Pagliara, Meilgaarden, SAFA, Sansibar, Silverlining, The Lady Machine, Tiago Walter, Vera, Wigbert, ZSZS, not even noticed |
 | Fri, 4 Dec 2026 | Circle x Die Orakel | Diamin, Garrett David, Oliver Hafenbauer, Super Venus, Tiago Walter |
 | Sat, 5 Dec 2026 | Club Bizarre | Heepmann, Luigi Di Venere, Preta, Pureblast, ferrari rot |
 | Fri, 11 Dec 2026 | Tanz in Frankfurt with Len Faki, GiGi FM | Anna Hjalmarsson, GiGi FM, Len Faki, Q NANi, Q'uwa, Wigbert, oblique (DE) |
@@ -18,4 +17,4 @@ Tokonoma Club is a music venue in Frankfurt listed on soundcheck. 5 upcoming gig
 
 Gutleutstraße 320,60327 Frankfurt, Frankfurt
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/frankfurt/club/tokonoma-club/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/frankfurt/club/tokonoma-club/)*

@@ -1,6 +1,6 @@
 # Cooly G
 
-Cooly G is a Amapiano and Bass artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at radial, London on Fri, 29 Jan 2027.
+Cooly G is a Amapiano and Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at radial, London on Fri, 29 Jan 2027.
 
 Cooly G is an amapiano and bass artist based in United Kingdom, with 27 gigs on soundcheck across Bristol, Bucharest, London and Manchester and 3 more. Often billed alongside Kode9, Shannen SP and DJ Nigga Fox. Next up: radial, London on Fri 29 Jan.
 
@@ -25,4 +25,4 @@ Cooly G is an amapiano and bass artist based in United Kingdom, with 27 gigs on 
 
 Kode9, Shannen SP, DJ Nigga Fox
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/coolyg/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/coolyg/)*

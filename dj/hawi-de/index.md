@@ -1,6 +1,6 @@
 # hawi
 
-hawi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at CLUB RAUM, Amsterdam on Sat, 26 Dec 2026.
+hawi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at CLUB RAUM, Amsterdam on Sat, 26 Dec 2026.
 
 hawi is a house and techno artist based in Germany, with 24 gigs on soundcheck across Amsterdam, Berlin, Ho Chi Minh City and Munich. Often billed alongside Thalo Santana, Thabo and Blame Anthony. Next up: CLUB RAUM, Amsterdam on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ hawi is a house and techno artist based in Germany, with 24 gigs on soundcheck a
 
 Thalo Santana, Thabo, Blame Anthony
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hawi-de/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hawi-de/)*

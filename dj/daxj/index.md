@@ -1,6 +1,6 @@
 # DAX J
 
-DAX J is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Fabrik, Madrid on Sat, 5 Dec 2026.
+DAX J is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fabrik, Madrid on Sat, 5 Dec 2026.
 
 DAX J is a techno and house artist based in United Kingdom, with 310 gigs on soundcheck across Amsterdam, Athens, Atlanta and Barcelona and 93 more. Often billed alongside SPFDJ, Daria Kolosova and Chlär. Next up: Fabrik, Madrid on Sat 5 Dec.
 
@@ -33,4 +33,4 @@ DAX J is a techno and house artist based in United Kingdom, with 310 gigs on sou
 
 SPFDJ, Daria Kolosova, Chlär
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/daxj/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/daxj/)*

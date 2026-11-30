@@ -1,13 +1,14 @@
 # Hipp-e
 
-Hipp-e is a Tech House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Home of Plenty, South-australia on Thu, 31 Dec 2026.
+Hipp-e is a Tech House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Room Service, Denver on Fri, 11 Dec 2026.
 
-Hipp-e is a tech house and deep house artist based in United States of America, with 6 gigs on soundcheck across Croatia, Denver, London and Los Angeles and 2 more. Often billed alongside H-Foundation, HALO and Katia Curie. Next up: Home of Plenty, South Australia on Thu 31 Dec.
+Hipp-e is a tech house and deep house artist based in United States of America, with 7 gigs on soundcheck across Croatia, Denver, London and Los Angeles and 2 more. Often billed alongside H-Foundation, HALO and Katia Curie. Next up: Room Service, Denver on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Room Service | Denver |
 | Thu, 31 Dec 2026 | Home of Plenty | South-australia |
 | Fri, 1 Jan 2027 | Gilpin Park | Melbourne |
 | Thu, 26 Aug 2027 | The Garden Tisno | Croatia |
@@ -22,4 +23,4 @@ Hipp-e is a tech house and deep house artist based in United States of America, 
 
 H-Foundation, HALO, Katia Curie
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hippe/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hippe/)*

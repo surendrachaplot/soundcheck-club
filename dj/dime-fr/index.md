@@ -1,6 +1,6 @@
 # Dimë
 
-Dimë is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at KALT, Strasbourg on Sat, 26 Dec 2026.
+Dimë is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at KALT, Strasbourg on Sat, 26 Dec 2026.
 
 Dimë is a house and techno artist based in France, with 35 gigs on soundcheck across Berlin, Mexico City, Paris and Strasbourg. Often billed alongside Chill (FR), STU (FR) and Diliman. Next up: KALT, Strasbourg on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Dimë is a house and techno artist based in France, with 35 gigs on soundcheck a
 
 Chill (FR), STU (FR), Diliman
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dime-fr/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dime-fr/)*

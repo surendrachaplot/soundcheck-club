@@ -1,6 +1,6 @@
 # Ario
 
-Ario is a Techno and Ambient artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at vurt., Seoul on Sat, 5 Dec 2026.
+Ario is a Techno and Ambient artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at vurt., Seoul on Sat, 5 Dec 2026.
 
 Ario is a techno and ambient artist based in United Kingdom, with 92 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Belfast and 18 more. Often billed alongside F-on, Yoshitaka Shirakura and Endurance. Next up: vurt., Seoul on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Ario is a techno and ambient artist based in United Kingdom, with 92 gigs on sou
 
 F-on, Yoshitaka Shirakura, Endurance
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ario/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ario/)*

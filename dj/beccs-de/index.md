@@ -1,6 +1,6 @@
 # beccs
 
-beccs is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Golden Gate, Berlin on Fri, 4 Dec 2026.
+beccs is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Golden Gate, Berlin on Fri, 4 Dec 2026.
 
 beccs is a tech house and house artist based in Germany, with 84 gigs on soundcheck across Berlin, Frankfurt, Hamburg and Hannover and 6 more. Often billed alongside Anton Jonathan, DJ Babyblade and Murphy. Next up: Golden Gate, Berlin on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ beccs is a tech house and house artist based in Germany, with 84 gigs on soundch
 
 Anton Jonathan, DJ Babyblade, Murphy
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/beccs-de/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/beccs-de/)*

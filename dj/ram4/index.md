@@ -1,6 +1,6 @@
 # RAM4
 
-RAM4 is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at newonce.bar, Warsaw on Sat, 12 Dec 2026.
+RAM4 is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at newonce.bar, Warsaw on Sat, 12 Dec 2026.
 
 RAM4 is a garage and house artist based in Poland, with 1 gig on soundcheck across Warsaw. Often billed alongside Andy Soul and BROTHER TIM. Next up: newonce.bar, Warsaw on Sat 12 Dec.
 
@@ -14,4 +14,4 @@ RAM4 is a garage and house artist based in Poland, with 1 gig on soundcheck acro
 
 Andy Soul, BROTHER TIM
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ram4/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ram4/)*

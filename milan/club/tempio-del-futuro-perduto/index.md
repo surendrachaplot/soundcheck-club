@@ -1,6 +1,6 @@
 # Tempio del Futuro Perduto
 
-Tempio del Futuro Perduto is a music venue in Milan with 14 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Oriental Techno Club x Foundation Club: Mariio, Fischmonger, P.Simons" on Fri, 4 Dec 2026.
+Tempio del Futuro Perduto is a music venue in Milan with 14 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Oriental Techno Club x Foundation Club: Mariio, Fischmonger, P.Simons" on Fri, 4 Dec 2026.
 
 Tempio del Futuro Perduto is a music venue in Milan listed on soundcheck. 14 upcoming gigs, with line-ups including Acidalia, Alimac, An Chen and Antikorpo and 2 more. See dates, start times and who's playing. via Luigi Nono 9 20100 Milan, Italy.
 
@@ -23,4 +23,4 @@ Tempio del Futuro Perduto is a music venue in Milan listed on soundcheck. 14 upc
 
 via Luigi Nono 9 20100 Milan, Italy, Milan
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/milan/club/tempio-del-futuro-perduto/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/milan/club/tempio-del-futuro-perduto/)*

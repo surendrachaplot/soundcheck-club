@@ -1,6 +1,6 @@
 # Luci B
 
-Luci B is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Specka, Madrid on Fri, 25 Dec 2026.
+Luci B is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Specka, Madrid on Fri, 25 Dec 2026.
 
 Luci B is an electronica and techno artist, with 3 gigs on soundcheck across Madrid. Often billed alongside Cilla (AU), Os Irmãos and Deto. Next up: Specka, Madrid on Fri 25 Dec.
 
@@ -19,4 +19,4 @@ Luci B is an electronica and techno artist, with 3 gigs on soundcheck across Mad
 
 Cilla (AU), Os Irmãos, Deto
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lucib/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lucib/)*

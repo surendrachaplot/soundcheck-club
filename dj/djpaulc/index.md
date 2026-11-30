@@ -1,14 +1,13 @@
 # DJ Paul C
 
-DJ Paul C is a Drum & Bass and Jungle artist with 13 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at KEYBAR, New York City on Sun, 29 Nov 2026.
+DJ Paul C is a Drum & Bass and Jungle artist with 13 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at KEYBAR, New York City on Sun, 6 Dec 2026.
 
-DJ Paul C is a drum & bass and jungle artist based in United States of America, with 67 gigs on soundcheck across Copenhagen and New York City. Often billed alongside Hector Mamajuana, MIZTAH LEX and Christian Bruna. Next up: KEYBAR, New York City on Sun 29 Nov.
+DJ Paul C is a drum & bass and jungle artist based in United States of America, with 68 gigs on soundcheck across Copenhagen and New York City. Often billed alongside Hector Mamajuana, MIZTAH LEX and Christian Bruna. Next up: KEYBAR, New York City on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | KEYBAR | New York City |
 | Sun, 6 Dec 2026 | KEYBAR | New York City |
 | Sun, 13 Dec 2026 | KEYBAR | New York City |
 | Sun, 20 Dec 2026 | KEYBAR | New York City |
@@ -20,9 +19,11 @@ DJ Paul C is a drum & bass and jungle artist based in United States of America, 
 | Sun, 31 Jan 2027 | KEYBAR | New York City |
 | Sun, 7 Feb 2027 | KEYBAR | New York City |
 | Sun, 14 Feb 2027 | KEYBAR | New York City |
+| Sun, 21 Feb 2027 | KEYBAR | New York City |
 
 ## Recently played
 
+- KEYBAR, New York City · Sun, 29 Nov 2026
 - KEYBAR, New York City · Sun, 22 Nov 2026
 - KEYBAR, New York City · Sun, 15 Nov 2026
 - KEYBAR, New York City · Sun, 8 Nov 2026
@@ -30,10 +31,9 @@ DJ Paul C is a drum & bass and jungle artist based in United States of America, 
 - KEYBAR, New York City · Sun, 25 Oct 2026
 - Den Anden Side, Copenhagen · Sat, 24 Oct 2026
 - KEYBAR, New York City · Sun, 18 Oct 2026
-- KEYBAR, New York City · Sun, 11 Oct 2026
 
 ## Shares bills with
 
 Hector Mamajuana, MIZTAH LEX, Christian Bruna
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djpaulc/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djpaulc/)*

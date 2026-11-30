@@ -1,6 +1,6 @@
 # Afrodisiac
 
-Afrodisiac is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Capers Thornbury, Melbourne on Sat, 5 Dec 2026.
+Afrodisiac is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Capers Thornbury, Melbourne on Sat, 5 Dec 2026.
 
 Afrodisiac is a house and techno artist based in Australia, with 68 gigs on soundcheck across Berlin, Melbourne, Munich and Sydney and 1 more. Often billed alongside Baby G, Hannah D and Activator (AU). Next up: Capers Thornbury, Melbourne on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Afrodisiac is a house and techno artist based in Australia, with 68 gigs on soun
 
 Baby G, Hannah D, Activator (AU)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/afrodisiac/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/afrodisiac/)*

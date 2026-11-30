@@ -1,6 +1,6 @@
 # Laidlaw
 
-Laidlaw is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at block., Dublin on Fri, 11 Dec 2026.
+Laidlaw is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at block., Dublin on Fri, 11 Dec 2026.
 
 Laidlaw is a house and tech house artist based in United Kingdom, with 214 gigs on soundcheck across Aberdeen, Amsterdam, Atlanta and Austria and 42 more. Often billed alongside Enzo Siragusa, Dr Banana and Julian Anthony. Next up: block., Dublin on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Laidlaw is a house and tech house artist based in United Kingdom, with 214 gigs 
 
 Enzo Siragusa, Dr Banana, Julian Anthony
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/laidlaw-uk/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/laidlaw-uk/)*

@@ -1,6 +1,6 @@
 # Bella Backe
 
-Bella Backe is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
+Bella Backe is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
 
 Bella Backe is a house and afro house artist based in Sweden, with 78 gigs on soundcheck across Bali, Gothenburg, Ibiza and London and 3 more. Often billed alongside Caleb Jackson, Callyy and Mixed Methods. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
 
@@ -25,4 +25,4 @@ Bella Backe is a house and afro house artist based in Sweden, with 78 gigs on so
 
 Caleb Jackson, Callyy, Mixed Methods
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bellabacke/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bellabacke/)*

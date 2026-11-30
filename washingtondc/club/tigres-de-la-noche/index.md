@@ -1,6 +1,6 @@
 # Tigres de la Noche
 
-Tigres de la Noche is a music venue in Washington DC with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Hear + There: John Raffaele, lady lavender, renai" on Fri, 4 Dec 2026.
+Tigres de la Noche is a music venue in Washington DC with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Hear + There: John Raffaele, lady lavender, renai" on Fri, 4 Dec 2026.
 
 Tigres de la Noche is a music venue in Washington DC listed on soundcheck. 9 upcoming gigs, with line-ups including Durante, John Raffaele, lady lavender and renai. See dates, start times and who's playing. Alley Entrance, 405 Morse Street Northeast 2nd Floor, Washington, DC 20002, USA.
 
@@ -22,4 +22,4 @@ Tigres de la Noche is a music venue in Washington DC listed on soundcheck. 9 upc
 
 Alley Entrance, 405 Morse Street Northeast 2nd Floor, Washington, DC 20002, USA, Washington DC
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/washingtondc/club/tigres-de-la-noche/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/washingtondc/club/tigres-de-la-noche/)*

@@ -1,6 +1,6 @@
 # Legz
 
-Legz is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Plot 22, Sheffield on Fri, 11 Dec 2026.
+Legz is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Plot 22, Sheffield on Fri, 11 Dec 2026.
 
 Legz is an electronic artist based in United Kingdom, with 1 gig on soundcheck across Sheffield. Next up: Plot 22, Sheffield on Fri 11 Dec.
 
@@ -10,4 +10,4 @@ Legz is an electronic artist based in United Kingdom, with 1 gig on soundcheck a
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Plot 22 | Sheffield |
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/legz/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/legz/)*

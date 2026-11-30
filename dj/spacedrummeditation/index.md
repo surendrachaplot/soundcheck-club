@@ -1,14 +1,13 @@
 # Space Drum Meditation
 
-Space Drum Meditation is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Shunter, Rotterdam on Fri, 27 Nov 2026.
+Space Drum Meditation is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at OXI, Berlin on Thu, 31 Dec 2026.
 
-Space Drum Meditation is a techno and experimental artist based in Germany, with 41 gigs on soundcheck across Adelaide, Amsterdam, Berlin and Brussels and 14 more. Often billed alongside Spekki Webu, Woody92 and CCL. Next up: Shunter, Rotterdam on Fri 27 Nov.
+Space Drum Meditation is a techno and experimental artist based in Germany, with 41 gigs on soundcheck across Adelaide, Amsterdam, Berlin and Brussels and 14 more. Often billed alongside Spekki Webu, Woody92 and CCL. Next up: OXI, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Shunter | Rotterdam |
 | Thu, 31 Dec 2026 | OXI | Berlin |
 
 ## Recently played
@@ -26,4 +25,4 @@ Space Drum Meditation is a techno and experimental artist based in Germany, with
 
 Spekki Webu, Woody92, CCL
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/spacedrummeditation/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/spacedrummeditation/)*

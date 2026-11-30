@@ -1,17 +1,18 @@
 # GIO THELLO
 
-GIO THELLO is a Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 14 Nov 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 14 Nov 2026.
+GIO THELLO is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Coven Bar, Berlin on Wed, 30 Dec 2026.
 
-GIO THELLO is a techno artist based in Germany, with 8 gigs on soundcheck across Berlin and Munich. Often billed alongside BASHKKA, Jamaica Suk and Katy Bähm. Next up: Berghain | Panorama Bar | Säule, Berlin on Sat 14 Nov.
+GIO THELLO is a techno and tech house artist based in Germany, with 9 gigs on soundcheck across Berlin and Munich. Often billed alongside BASHKKA, Jamaica Suk and Katy Bähm. Next up: The Coven Bar, Berlin on Wed 30 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 14 Nov 2026 | Berghain / Panorama Bar / Säule | Berlin |
+| Wed, 30 Dec 2026 | The Coven Bar | Berlin |
 
 ## Recently played
 
+- Berghain | Panorama Bar | Säule, Berlin · Sat, 14 Nov 2026
 - Berghain | Panorama Bar | Säule, Berlin · Sat, 12 Sept 2026
 - Ritter Butzke, Berlin · Sat, 25 Jul 2026
 - BLITZ, Munich · Sat, 27 Jun 2026
@@ -24,4 +25,4 @@ GIO THELLO is a techno artist based in Germany, with 8 gigs on soundcheck across
 
 BASHKKA, Jamaica Suk, Katy Bähm
 
-*Updated Sat, 14 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/giothello/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/giothello/)*

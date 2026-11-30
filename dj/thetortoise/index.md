@@ -1,6 +1,6 @@
 # The Tortoise
 
-The Tortoise is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Solace, Melbourne on Sat, 5 Dec 2026.
+The Tortoise is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Solace, Melbourne on Sat, 5 Dec 2026.
 
 The Tortoise is a house and tech house artist based in Australia, with 1 gig on soundcheck across Melbourne. Often billed alongside DAWS, DJ Possum and Myles Mac. Next up: Solace, Melbourne on Sat 5 Dec.
 
@@ -14,4 +14,4 @@ The Tortoise is a house and tech house artist based in Australia, with 1 gig on 
 
 DAWS, DJ Possum, Myles Mac
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thetortoise/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thetortoise/)*

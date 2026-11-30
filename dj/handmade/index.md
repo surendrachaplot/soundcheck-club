@@ -1,6 +1,6 @@
 # Handmade
 
-Handmade is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
+Handmade is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
 
 Handmade is a techno and house artist based in Germany, with 117 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Berlin and 18 more. Often billed alongside VCO, Madalba and Fireground. Next up: Tresor / Globus, Berlin on Mon 28 Dec.
 
@@ -27,4 +27,4 @@ Handmade is a techno and house artist based in Germany, with 117 gigs on soundch
 
 VCO, Madalba, Fireground
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/handmade/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/handmade/)*

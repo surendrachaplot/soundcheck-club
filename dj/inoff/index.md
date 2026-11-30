@@ -1,15 +1,13 @@
 # INOFF
 
-INOFF is a House and Electronica artist with 13 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Sidecar, Barcelona on Sun, 29 Nov 2026.
+INOFF is a House and Electronica artist with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Chica Club, Barcelona on Wed, 2 Dec 2026.
 
-INOFF is a house and electronica artist based in Spain, with 36 gigs on soundcheck across Amsterdam and Barcelona. Often billed alongside Victor Hugo, Markuss and PINI. Next up: Sidecar, Barcelona on Sun 29 Nov.
+INOFF is a house and electronica artist based in Spain, with 36 gigs on soundcheck across Amsterdam and Barcelona. Often billed alongside Victor Hugo, Markuss and PINI. Next up: Chica Club, Barcelona on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Sidecar | Barcelona |
-| Sun, 29 Nov 2026 | Sidecar | Barcelona |
 | Wed, 2 Dec 2026 | Chica Club | Barcelona |
 | Sun, 6 Dec 2026 | Sidecar | Barcelona |
 | Wed, 9 Dec 2026 | Chica Club | Barcelona |
@@ -20,20 +18,21 @@ INOFF is a house and electronica artist based in Spain, with 36 gigs on soundche
 | Sun, 10 Jan 2027 | Sidecar | Barcelona |
 | Sun, 17 Jan 2027 | Sidecar | Barcelona |
 | Sun, 24 Jan 2027 | Sidecar | Barcelona |
+| Sun, 31 Jan 2027 | Sidecar | Barcelona |
 
 ## Recently played
 
+- Sidecar, Barcelona · Sun, 29 Nov 2026
+- Sidecar, Barcelona · Sun, 29 Nov 2026
 - Chica Club, Barcelona · Wed, 25 Nov 2026
 - Sidecar, Barcelona · Sun, 22 Nov 2026
 - Chica Club, Barcelona · Wed, 18 Nov 2026
 - Sidecar, Barcelona · Sun, 15 Nov 2026
 - Chica Club, Barcelona · Wed, 11 Nov 2026
 - Sidecar, Barcelona · Sun, 8 Nov 2026
-- Sidecar, Barcelona · Sun, 1 Nov 2026
-- Pharmacy, Barcelona · Sat, 31 Oct 2026
 
 ## Shares bills with
 
 Victor Hugo, Markuss, PINI
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/inoff/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/inoff/)*

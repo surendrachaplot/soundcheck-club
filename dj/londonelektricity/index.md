@@ -1,8 +1,8 @@
 # London Elektricity
 
-London Elektricity is a Drum & Bass and Jungle artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Phoenix Landing, Boston on Thu, 3 Dec 2026.
+London Elektricity is a Drum & Bass and Jungle artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Phoenix Landing, Boston on Thu, 3 Dec 2026.
 
-London Elektricity is a drum & bass and jungle artist based in United Kingdom, with 65 gigs on soundcheck across Auckland, Berlin, Boston and Bristol and 31 more. Often billed alongside Makoto, Degs and Nu:Tone. Next up: Phoenix Landing, Boston on Thu 3 Dec.
+London Elektricity is a drum & bass and jungle artist based in United Kingdom, with 66 gigs on soundcheck across Auckland, Berlin, Boston and Bristol and 31 more. Often billed alongside Makoto, Degs and Nu:Tone. Next up: Phoenix Landing, Boston on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ London Elektricity is a drum & bass and jungle artist based in United Kingdom, w
 | Thu, 3 Dec 2026 | Phoenix Landing | Boston |
 | Sat, 5 Dec 2026 | The Woodshop | New York City |
 | Fri, 18 Dec 2026 | Komedia Bath | West-wales |
+| Sat, 26 Dec 2026 | Cakeshop | Seoul |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ London Elektricity is a drum & bass and jungle artist based in United Kingdom, w
 
 Makoto, Degs, Nu:Tone
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/londonelektricity/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/londonelektricity/)*

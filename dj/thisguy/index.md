@@ -1,6 +1,6 @@
 # This Guy
 
-This Guy is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Stage and Radio, Manchester on Fri, 11 Dec 2026.
+This Guy is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Stage and Radio, Manchester on Fri, 11 Dec 2026.
 
 This Guy is a techno and house artist based in United Kingdom, with 28 gigs on soundcheck across Manchester. Often billed alongside Deventi, Ally Shone and Jess Rose. Next up: Stage and Radio, Manchester on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ This Guy is a techno and house artist based in United Kingdom, with 28 gigs on s
 
 Deventi, Ally Shone, Jess Rose
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thisguy/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thisguy/)*

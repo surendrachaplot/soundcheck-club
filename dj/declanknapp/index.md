@@ -1,6 +1,6 @@
 # Declan Knapp
 
-Declan Knapp is a Garage and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at fabric, London on Sat, 30 Jan 2027.
+Declan Knapp is a Garage and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Sat, 30 Jan 2027.
 
 Declan Knapp is a garage and drum & bass artist based in United Kingdom, with 7 gigs on soundcheck across Birmingham, Leeds and London. Often billed alongside Fish56Octagon, Freestylers and Jem Haynes. Next up: fabric, London on Sat 30 Jan.
 
@@ -23,4 +23,4 @@ Declan Knapp is a garage and drum & bass artist based in United Kingdom, with 7 
 
 Fish56Octagon, Freestylers, Jem Haynes
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/declanknapp/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/declanknapp/)*

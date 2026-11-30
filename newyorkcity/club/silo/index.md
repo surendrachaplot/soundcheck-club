@@ -1,6 +1,6 @@
 # SILO
 
-SILO is a music venue in New York City with 31 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Open Decks with STEEN & LIFE AFTER TRANCE" on Mon, 30 Nov 2026.
+SILO is a music venue in New York City with 31 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Open Decks with STEEN & LIFE AFTER TRANCE" on Mon, 30 Nov 2026.
 
 SILO is a music venue in New York City listed on soundcheck. 31 upcoming gigs, with line-ups including Anthony Romano, Bella Hex, Broken Hill and ceviché and 2 more. See dates, start times and who's playing. 90 Scott Ave, East Williamsburg, Brooklyn.
 
@@ -23,4 +23,4 @@ SILO is a music venue in New York City listed on soundcheck. 31 upcoming gigs, w
 
 90 Scott Ave, East Williamsburg, Brooklyn, New York City
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/silo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/silo/)*

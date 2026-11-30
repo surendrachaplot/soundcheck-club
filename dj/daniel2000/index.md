@@ -1,6 +1,6 @@
 # Daniel 2000
 
-Daniel 2000 is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Nitsa Club, Barcelona on Fri, 4 Dec 2026.
+Daniel 2000 is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Nitsa Club, Barcelona on Fri, 4 Dec 2026.
 
 Daniel 2000 is an electronica and house artist based in Spain, with 21 gigs on soundcheck across Barcelona, Berlin, Madrid and Paris. Often billed alongside John Heaven, Nile Fee and Marcelo Pantani. Next up: Nitsa Club, Barcelona on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Daniel 2000 is an electronica and house artist based in Spain, with 21 gigs on s
 
 John Heaven, Nile Fee, Marcelo Pantani
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/daniel2000/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/daniel2000/)*

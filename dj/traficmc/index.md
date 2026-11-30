@@ -1,6 +1,6 @@
 # Trafic MC
 
-Trafic MC is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Clock Factory, Bristol on Sat, 23 Jan 2027.
+Trafic MC is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Clock Factory, Bristol on Sat, 23 Jan 2027.
 
 Trafic MC is a drum & bass and jungle artist based in United Kingdom, with 34 gigs on soundcheck across Amsterdam, Birmingham, Brighton and Bristol and 6 more. Often billed alongside Crossy, Inja and Aries. Next up: Clock Factory, Bristol on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ Trafic MC is a drum & bass and jungle artist based in United Kingdom, with 34 gi
 
 Crossy, Inja, Aries
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/traficmc/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/traficmc/)*

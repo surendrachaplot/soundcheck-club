@@ -1,6 +1,6 @@
 # DJ Sotofett
 
-DJ Sotofett is a Dub and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at I Candelai, Sicily on Fri, 4 Dec 2026.
+DJ Sotofett is a Dub and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at I Candelai, Sicily on Fri, 4 Dec 2026.
 
 DJ Sotofett is a dub and house artist based in Norway, with 95 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 30 more. Often billed alongside LNS, DJ Fett Burger and Ireen Amnes. Next up: I Candelai, Sicily on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ DJ Sotofett is a dub and house artist based in Norway, with 95 gigs on soundchec
 
 LNS, DJ Fett Burger, Ireen Amnes
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djsotofett/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djsotofett/)*

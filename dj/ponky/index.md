@@ -1,6 +1,6 @@
 # Pōnky
 
-Pōnky is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Le Cargö, West on Sat, 5 Dec 2026.
+Pōnky is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Le Cargö, West on Sat, 5 Dec 2026.
 
 Pōnky is a techno and house artist based in France, with 55 gigs on soundcheck across Amsterdam, Berlin, Cologne and Cyprus and 14 more. Often billed alongside FENIM0RE, Caniche and MADMAN. Next up: Le Cargö, West on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Pōnky is a techno and house artist based in France, with 55 gigs on soundcheck 
 
 FENIM0RE, Caniche, MADMAN (2)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ponky/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ponky/)*

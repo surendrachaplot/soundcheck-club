@@ -1,14 +1,15 @@
 # Bimbo Hypnosis
 
-Bimbo Hypnosis is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Massive, Seattle on Thu, 17 Dec 2026.
+Bimbo Hypnosis is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Massive, Seattle on Thu, 17 Dec 2026.
 
-Bimbo Hypnosis is a techno and house artist based in United States of America, with 15 gigs on soundcheck across New York City and Seattle. Often billed alongside Mirin Doja, Succubass and 550am. Next up: Massive, Seattle on Thu 17 Dec.
+Bimbo Hypnosis is a techno and house artist based in United States of America, with 16 gigs on soundcheck across New York City and Seattle. Often billed alongside Mirin Doja, Succubass and 550am. Next up: Massive, Seattle on Thu 17 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 17 Dec 2026 | Massive | Seattle |
+| Sun, 10 Jan 2027 | Bossa Nova Civic Club | New York City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Bimbo Hypnosis is a techno and house artist based in United States of America, w
 
 Mirin Doja, Succubass, 550am
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bimbohypnosis/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bimbohypnosis/)*

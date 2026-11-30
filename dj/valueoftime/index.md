@@ -1,6 +1,6 @@
 # Value of Time
 
-Value of Time is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at nueve cero nueve, Mexico City on Thu, 10 Dec 2026.
+Value of Time is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at nueve cero nueve, Mexico City on Thu, 10 Dec 2026.
 
 Value of Time is a house and tech house artist based in Mexico, with 2 gigs on soundcheck across Mexico City. Often billed alongside TRIVEAT, Andrreas and Dani Barbosa. Next up: nueve cero nueve, Mexico City on Thu 10 Dec.
 
@@ -18,4 +18,4 @@ Value of Time is a house and tech house artist based in Mexico, with 2 gigs on s
 
 TRIVEAT, Andrreas, Dani Barbosa
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/valueoftime/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/valueoftime/)*

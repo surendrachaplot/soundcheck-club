@@ -1,8 +1,8 @@
 # Majes
 
-Majes is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Warehouse, Nantes on Fri, 11 Dec 2026.
+Majes is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Warehouse, Nantes on Fri, 11 Dec 2026.
 
-Majes is a techno and acid artist based in France, with 5 gigs on soundcheck across Amsterdam, Nantes, Rennes and Toulouse and 1 more. Often billed alongside 25EMEHEURE, ANXHELA and Britney Speed (FR). Next up: Warehouse, Nantes on Fri 11 Dec.
+Majes is a techno and acid artist based in France, with 6 gigs on soundcheck across Amsterdam, Eindhoven, Nantes and Rennes and 2 more. Often billed alongside JAAX, KAAI and KX CHR. Next up: Warehouse, Nantes on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Majes is a techno and acid artist based in France, with 5 gigs on soundcheck acr
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Warehouse | Nantes |
 | Sat, 12 Dec 2026 | Parc des Expositions du Pays de Lorient | West |
+| Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 
 ## Recently played
 
@@ -19,6 +20,6 @@ Majes is a techno and acid artist based in France, with 5 gigs on soundcheck acr
 
 ## Shares bills with
 
-25EMEHEURE, ANXHELA, Britney Speed (FR)
+JAAX, KAAI, KX CHR
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/majes-fr/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/majes-fr/)*

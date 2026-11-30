@@ -1,6 +1,6 @@
 # human plushie
 
-human plushie is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Warehouse Location, Philadelphia on Sat, 12 Dec 2026.
+human plushie is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Warehouse Location, Philadelphia on Sat, 12 Dec 2026.
 
 human plushie is a techno and house artist based in United States of America, with 32 gigs on soundcheck across Baltimore, Boston, Nashville and New York City and 4 more. Often billed alongside rippenzack, Sambee and 6LOV3. Next up: TBA - Warehouse Location, Philadelphia on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ human plushie is a techno and house artist based in United States of America, wi
 
 rippenzack, Sambee, 6LOV3
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/humanplushie/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/humanplushie/)*

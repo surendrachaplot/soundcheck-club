@@ -1,14 +1,15 @@
 # Nadezh No
 
-Nadezh No is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sekta Selekta, Krakow on Fri, 4 Dec 2026.
+Nadezh No is a Electro and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Sekta Selekta, Krakow on Fri, 4 Dec 2026.
 
-Nadezh No is a techno and electro artist, with 147 gigs on soundcheck across Athens, Berlin, Krakow and Warsaw. Often billed alongside Badalian, Meke and nuarrrrr. Next up: Sekta Selekta, Krakow on Fri 4 Dec.
+Nadezh No is an electro and techno artist, with 148 gigs on soundcheck across Athens, Berlin, Krakow and Warsaw. Often billed alongside Badalian, Meke and nuarrrrr. Next up: Sekta Selekta, Krakow on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Sekta Selekta | Krakow |
+| Fri, 11 Dec 2026 | Sekta Selekta | Krakow |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Nadezh No is a techno and electro artist, with 147 gigs on soundcheck across Ath
 
 Badalian, Meke, nuarrrrr
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nadezhno/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nadezhno/)*

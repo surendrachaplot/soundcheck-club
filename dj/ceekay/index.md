@@ -1,6 +1,6 @@
 # CEEKAY
 
-CEEKAY is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Joshua Brooks, Manchester on Fri, 5 Mar 2027.
+CEEKAY is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Joshua Brooks, Manchester on Fri, 5 Mar 2027.
 
 CEEKAY is a techno and dub techno artist based in United Kingdom, with 28 gigs on soundcheck across Liverpool and Manchester. Often billed alongside MAD Beats, Zoe Azad and Connor (UK). Next up: Joshua Brooks, Manchester on Fri 5 Mar.
 
@@ -25,4 +25,4 @@ CEEKAY is a techno and dub techno artist based in United Kingdom, with 28 gigs o
 
 MAD Beats, Zoe Azad, Connor (UK)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ceekay/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ceekay/)*

@@ -1,6 +1,6 @@
 # Heavy Sick Zero
 
-Heavy Sick Zero is a music venue in Tokyo with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "SUNZERO" on Mon, 30 Nov 2026.
+Heavy Sick Zero is a music venue in Tokyo with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "SUNZERO" on Mon, 30 Nov 2026.
 
 Heavy Sick Zero is a music venue in Tokyo listed on soundcheck. 2 upcoming gigs, with line-ups including DJ INDRA, DJ SOUL SLINGER, 反核機動隊 and L?K?O and 2 more. See dates, start times and who's playing. 5-41-8, Nakano-ku Nakano, Tokyo.
 
@@ -15,4 +15,4 @@ Heavy Sick Zero is a music venue in Tokyo listed on soundcheck. 2 upcoming gigs,
 
 5-41-8, Nakano-ku Nakano, Tokyo, Tokyo
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/heavy-sick-zero/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/heavy-sick-zero/)*

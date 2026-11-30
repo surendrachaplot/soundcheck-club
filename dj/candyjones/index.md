@@ -1,6 +1,6 @@
 # Candy Jones
 
-Candy Jones is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Paloma, Berlin on Sun, 13 Dec 2026.
+Candy Jones is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Paloma, Berlin on Sun, 13 Dec 2026.
 
 Candy Jones is a house and techno artist based in Germany, with 26 gigs on soundcheck across Berlin, Cologne, Dortmund / Essen and Leipzig and 1 more. Often billed alongside 11:68PM, Luca Mariaux and Saber. Next up: Paloma, Berlin on Sun 13 Dec.
 
@@ -26,4 +26,4 @@ Candy Jones is a house and techno artist based in Germany, with 26 gigs on sound
 
 11:68PM, Luca Mariaux, Saber (2)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/candyjones/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/candyjones/)*

@@ -1,6 +1,6 @@
 # Seth Troxler
 
-Seth Troxler is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Jolene Downtown Miami, Miami on Mon, 30 Nov 2026.
+Seth Troxler is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Jolene Downtown Miami, Miami on Mon, 30 Nov 2026.
 
 Seth Troxler is a house and techno artist based in United States of America, with 357 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 65 more. Often billed alongside DJ Tennis, Chloé Caillet and Sossa. Next up: Jolene Downtown Miami, Miami on Mon 30 Nov.
 
@@ -32,4 +32,4 @@ Seth Troxler is a house and techno artist based in United States of America, wit
 
 DJ Tennis, Chloé Caillet, Sossa
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sethtroxler/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sethtroxler/)*

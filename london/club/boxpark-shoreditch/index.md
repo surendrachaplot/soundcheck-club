@@ -1,14 +1,13 @@
 # Boxpark Shoreditch
 
-Boxpark Shoreditch is a music venue in London with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "FREE! Hip Hop - Rnb - Afrobeats - Dancehall" on Fri, 27 Nov 2026.
+Boxpark Shoreditch is a music venue in London with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Coors Presents: Saturday Sessions" on Sat, 5 Dec 2026.
 
-Boxpark Shoreditch is a music venue in London listed on soundcheck. 5 upcoming gigs. See dates, start times and who's playing. 2-10 Bethnal Green Rd, London E1 6GY.
+Boxpark Shoreditch is a music venue in London listed on soundcheck. 4 upcoming gigs. See dates, start times and who's playing. 2-10 Bethnal Green Rd, London E1 6GY.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | FREE! Hip Hop - Rnb - Afrobeats - Dancehall |  |
 | Sat, 5 Dec 2026 | Coors Presents: Saturday Sessions |  |
 | Sat, 12 Dec 2026 | Coors Presents: Saturday Sessions |  |
 | Sat, 19 Dec 2026 | Coors Presents: Saturday Sessions |  |
@@ -18,4 +17,4 @@ Boxpark Shoreditch is a music venue in London listed on soundcheck. 5 upcoming g
 
 2-10 Bethnal Green Rd, London E1 6GY, London
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/boxpark-shoreditch/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/boxpark-shoreditch/)*

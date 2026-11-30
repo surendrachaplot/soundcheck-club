@@ -1,6 +1,6 @@
 # MC Creed
 
-MC Creed is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Steel Yard, London on Fri, 1 Jan 2027.
+MC Creed is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Steel Yard, London on Fri, 1 Jan 2027.
 
 MC Creed is a garage and house artist based in United Kingdom, with 39 gigs on soundcheck across London. Often billed alongside MC DT, MC CKP and Pied Piper. Next up: The Steel Yard, London on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ MC Creed is a garage and house artist based in United Kingdom, with 39 gigs on s
 
 MC DT, MC CKP, Pied Piper
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mccreed/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mccreed/)*

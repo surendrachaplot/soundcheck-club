@@ -1,6 +1,6 @@
 # Nexus-6
 
-Nexus-6 is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at World Kyoto, Kyoto on Mon, 28 Dec 2026.
+Nexus-6 is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at World Kyoto, Kyoto on Mon, 28 Dec 2026.
 
 Nexus-6 is a techno and acid artist based in United States of America, with 10 gigs on soundcheck across Kyoto and San Francisco/Oakland. Often billed alongside grep, Richard Haig and emilyinamillion. Next up: World Kyoto, Kyoto on Mon 28 Dec.
 
@@ -25,4 +25,4 @@ Nexus-6 is a techno and acid artist based in United States of America, with 10 g
 
 grep, Richard Haig, emilyinamillion
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nexus-6/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nexus-6/)*

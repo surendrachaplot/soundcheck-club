@@ -1,6 +1,6 @@
 # Steffi
 
-Steffi is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at CLUB RAUM, Amsterdam on Sat, 5 Dec 2026.
+Steffi is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at CLUB RAUM, Amsterdam on Sat, 5 Dec 2026.
 
 Steffi is a techno and house artist based in Netherlands, with 152 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belfast and 28 more. Often billed alongside Virginia, Blasha & Allatt and Tasha. Next up: CLUB RAUM, Amsterdam on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Steffi is a techno and house artist based in Netherlands, with 152 gigs on sound
 
 Virginia, Blasha & Allatt, Tasha
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/steffi/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/steffi/)*

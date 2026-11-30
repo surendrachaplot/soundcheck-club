@@ -1,6 +1,6 @@
 # Dave Nunes
 
-Dave Nunes is a Amapiano and Afrobeats artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TivoliVredenburg, Utrecht on Thu, 31 Dec 2026.
+Dave Nunes is a Amapiano and Afrobeats artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TivoliVredenburg, Utrecht on Thu, 31 Dec 2026.
 
 Dave Nunes is an amapiano and afrobeats artist based in Netherlands, with 25 gigs on soundcheck across Amsterdam, Barcelona, Copenhagen and Dubai and 7 more. Often billed alongside Tida Kamara, Diego Armando and Doppelgang. Next up: TivoliVredenburg, Utrecht on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Dave Nunes is an amapiano and afrobeats artist based in Netherlands, with 25 gig
 
 Tida Kamara, Diego Armando, Doppelgang
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davenunes/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davenunes/)*

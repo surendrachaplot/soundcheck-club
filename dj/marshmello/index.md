@@ -1,6 +1,6 @@
 # MarshmeLLo
 
-MarshmeLLo is a House and Broken Beat artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Palais, London on Sat, 20 Feb 2027.
+MarshmeLLo is a House and Broken Beat artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Palais, London on Sat, 20 Feb 2027.
 
 MarshmeLLo is a house and broken beat artist based in United Kingdom, with 37 gigs on soundcheck across Amsterdam, Copenhagen, Leeds and London. Often billed alongside Leanne Wright, Zakia and Alexander Nut. Next up: Palais, London on Sat 20 Feb.
 
@@ -25,4 +25,4 @@ MarshmeLLo is a house and broken beat artist based in United Kingdom, with 37 gi
 
 Leanne Wright, Zakia, Alexander Nut
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marshmello/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marshmello/)*

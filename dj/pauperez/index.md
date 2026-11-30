@@ -1,6 +1,6 @@
 # Pau Pérez
 
-Pau Pérez is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Spook Club, Valencia on Sat, 19 Dec 2026.
+Pau Pérez is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Spook Club, Valencia on Sat, 19 Dec 2026.
 
 Pau Pérez is a house and tech house artist based in Spain, with 121 gigs on soundcheck across Barcelona, Berlin, Ibiza and Lisbon and 6 more. Often billed alongside Sueezo, Pin and Varis. Next up: Spook Club, Valencia on Sat 19 Dec.
 
@@ -27,4 +27,4 @@ Pau Pérez is a house and tech house artist based in Spain, with 121 gigs on sou
 
 Sueezo, Pin, Varis
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pauperez/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pauperez/)*

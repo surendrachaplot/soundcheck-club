@@ -1,6 +1,6 @@
 # Ellia Jaya
 
-Ellia Jaya is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Mint XL, Leeds on Fri, 18 Dec 2026.
+Ellia Jaya is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mint XL, Leeds on Fri, 18 Dec 2026.
 
 Ellia Jaya is a house and tech house artist based in United Kingdom, with 98 gigs on soundcheck across Aberdeen, Amsterdam, Austria and Bali and 23 more. Often billed alongside Gaskin, Ellam and L.P. Rhythm. Next up: Mint XL, Leeds on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ Ellia Jaya is a house and tech house artist based in United Kingdom, with 98 gig
 
 Gaskin, Ellam, L.P. Rhythm
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/elliajaya/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/elliajaya/)*

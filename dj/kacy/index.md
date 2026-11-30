@@ -1,6 +1,6 @@
 # Kacy
 
-Kacy is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Pracht, Frankfurt on Wed, 2 Dec 2026.
+Kacy is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Pracht, Frankfurt on Wed, 2 Dec 2026.
 
 Kacy is a techno and trance artist based in Germany, with 87 gigs on soundcheck across Augsburg, Berlin, Frankfurt and Hamburg and 5 more. Often billed alongside Polytoxic, CiKi and DeGuzman. Next up: Pracht, Frankfurt on Wed 2 Dec.
 
@@ -28,4 +28,4 @@ Kacy is a techno and trance artist based in Germany, with 87 gigs on soundcheck 
 
 Polytoxic, CiKi, DeGuzman
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kacy/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kacy/)*

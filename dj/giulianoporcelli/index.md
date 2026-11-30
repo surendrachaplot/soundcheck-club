@@ -1,19 +1,19 @@
 # Giuliano Porcelli
 
-Giuliano Porcelli is a Tech House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - TBA , Sofia on Sun, 29 Nov 2026.
+Giuliano Porcelli is a Tech House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - TBA , Sofia on Fri, 25 Dec 2026.
 
-Giuliano Porcelli is a tech house and techno artist based in Italy, with 70 gigs on soundcheck across Amsterdam, Florence, Geneva and Ibiza and 3 more. Often billed alongside Destro and Alex Sharp. Next up: TBA - TBA , Sofia on Sun 29 Nov.
+Giuliano Porcelli is a tech house and techno artist based in Italy, with 70 gigs on soundcheck across Amsterdam, Florence, Geneva and Ibiza and 3 more. Often billed alongside Destro and Alex Sharp. Next up: TBA - TBA , Sofia on Fri 25 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | TBA - TBA  | Sofia |
 | Fri, 25 Dec 2026 | TBA - TBA  | Sofia |
 | Sun, 27 Dec 2026 | TBA - TBA  | Sofia |
 
 ## Recently played
 
+- TBA - TBA , Sofia · Sun, 29 Nov 2026
 - TBA - TBA , Sofia · Fri, 27 Nov 2026
 - TBA - TBA , Sofia · Fri, 30 Oct 2026
 - TBA - TBA , Sofia · Sun, 25 Oct 2026
@@ -21,10 +21,9 @@ Giuliano Porcelli is a tech house and techno artist based in Italy, with 70 gigs
 - TBA - TBA , Sofia · Sun, 27 Sept 2026
 - TBA - TBA , Sofia · Fri, 25 Sept 2026
 - TBA - TBA , Sofia · Sun, 30 Aug 2026
-- TBA - TBA , Sofia · Fri, 28 Aug 2026
 
 ## Shares bills with
 
 Destro (2), Alex Sharp
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/giulianoporcelli/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/giulianoporcelli/)*

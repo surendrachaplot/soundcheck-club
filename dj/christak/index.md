@@ -1,14 +1,13 @@
 # Christa K
 
-Christa K is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at frachtkante, Berlin on Sat, 28 Nov 2026.
+Christa K is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Golden Gate, Berlin on Thu, 3 Dec 2026.
 
-Christa K is a house and techno artist based in Germany, with 72 gigs on soundcheck across Berlin, Dresden, Hamburg and Leipzig and 1 more. Often billed alongside ATTA (GER), groovyjuri and DJ SPORTSCHUH. Next up: frachtkante, Berlin on Sat 28 Nov.
+Christa K is a house and techno artist based in Germany, with 72 gigs on soundcheck across Berlin, Dresden, Hamburg and Leipzig and 1 more. Often billed alongside ATTA (GER), groovyjuri and DJ SPORTSCHUH. Next up: Golden Gate, Berlin on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | frachtkante | Berlin |
 | Thu, 3 Dec 2026 | Golden Gate | Berlin |
 | Thu, 31 Dec 2026 | Renate | Berlin |
 
@@ -27,4 +26,4 @@ Christa K is a house and techno artist based in Germany, with 72 gigs on soundch
 
 ATTA (GER), groovyjuri, DJ SPORTSCHUH
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/christak/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/christak/)*

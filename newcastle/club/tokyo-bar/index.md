@@ -1,14 +1,13 @@
 # Tokyo Bar
 
-Tokyo Bar is a music venue in Newcastle with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Club 909" on Sun, 29 Nov 2026.
+Tokyo Bar is a music venue in Newcastle with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Club 909" on Sun, 6 Dec 2026.
 
-Tokyo Bar is a music venue in Newcastle listed on soundcheck. 5 upcoming gigs. See dates, start times and who's playing. 17 Westgate Road; Newcastle upon Tyne; NE1 1SE; United Kingdom.
+Tokyo Bar is a music venue in Newcastle listed on soundcheck. 4 upcoming gigs. See dates, start times and who's playing. 17 Westgate Road; Newcastle upon Tyne; NE1 1SE; United Kingdom.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Club 909 |  |
 | Sun, 6 Dec 2026 | Club 909 |  |
 | Sun, 13 Dec 2026 | Club 909 |  |
 | Sun, 20 Dec 2026 | Club 909 |  |
@@ -18,4 +17,4 @@ Tokyo Bar is a music venue in Newcastle listed on soundcheck. 5 upcoming gigs. S
 
 17 Westgate Road; Newcastle upon Tyne; NE1 1SE; United Kingdom, Newcastle
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/newcastle/club/tokyo-bar/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newcastle/club/tokyo-bar/)*

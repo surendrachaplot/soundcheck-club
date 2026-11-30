@@ -1,6 +1,6 @@
 # Eurydome
 
-Eurydome is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Club 1, Santiago on Thu, 31 Dec 2026.
+Eurydome is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Club 1, Santiago on Thu, 31 Dec 2026.
 
 Eurydome is a techno and electronica artist based in Chile, with 3 gigs on soundcheck across Santiago. Often billed alongside Andrea Riffo, DUPØUY and Joaks. Next up: Club 1, Santiago on Thu 31 Dec.
 
@@ -19,4 +19,4 @@ Eurydome is a techno and electronica artist based in Chile, with 3 gigs on sound
 
 Andrea Riffo, DUPØUY, Joaks
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eurydome/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eurydome/)*

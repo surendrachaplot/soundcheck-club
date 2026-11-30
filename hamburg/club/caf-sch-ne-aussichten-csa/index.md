@@ -1,6 +1,6 @@
 # Café Schöne Aussichten (CSA)
 
-Café Schöne Aussichten (CSA) is a music venue in Hamburg with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "LUKAS & FRANK live in Hamburg 2026" on Sat, 5 Dec 2026.
+Café Schöne Aussichten (CSA) is a music venue in Hamburg with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "LUKAS & FRANK live in Hamburg 2026" on Sat, 5 Dec 2026.
 
 Café Schöne Aussichten (CSA) is a music venue in Hamburg listed on soundcheck. 2 upcoming gigs, with line-ups including Andre Zimmer, Carluschka, Finnegan and JOJO PENSE and 1 more. See dates, start times and who's playing. Gorch-Fock-Wall 4, 20354 Hamburg, Germany.
 
@@ -15,4 +15,4 @@ Café Schöne Aussichten (CSA) is a music venue in Hamburg listed on soundcheck.
 
 Gorch-Fock-Wall 4, 20354 Hamburg, Germany, Hamburg
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/caf-sch-ne-aussichten-csa/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/caf-sch-ne-aussichten-csa/)*

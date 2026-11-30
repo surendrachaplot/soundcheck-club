@@ -1,6 +1,6 @@
 # Neat MC
 
-Neat MC is a Garage and Afro House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Steel Yard, London on Fri, 1 Jan 2027.
+Neat MC is a Garage and Afro House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Steel Yard, London on Fri, 1 Jan 2027.
 
 Neat MC is a garage and afro house artist based in United Kingdom, with 8 gigs on soundcheck across London. Often billed alongside MC Creed, DJ Luck and DJ Luck & MC Neat. Next up: The Steel Yard, London on Fri 1 Jan.
 
@@ -24,4 +24,4 @@ Neat MC is a garage and afro house artist based in United Kingdom, with 8 gigs o
 
 MC Creed, DJ Luck, DJ Luck & MC Neat
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/neatmc/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/neatmc/)*

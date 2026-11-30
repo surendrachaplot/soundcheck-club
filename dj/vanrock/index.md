@@ -1,6 +1,6 @@
 # VanRock
 
-VanRock is a House and Club artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Adelphi ART House, London on Wed, 2 Dec 2026.
+VanRock is a House and Club artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Adelphi ART House, London on Wed, 2 Dec 2026.
 
 VanRock is a house and club artist based in United Kingdom, with 244 gigs on soundcheck across London. Often billed alongside NYCity Soundz, Mr Fresh Official and Eddie Van Poppel. Next up: Adelphi ART House, London on Wed 2 Dec.
 
@@ -25,4 +25,4 @@ VanRock is a house and club artist based in United Kingdom, with 244 gigs on sou
 
 NYCity Soundz, Mr Fresh Official, Eddie Van Poppel
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vanrock/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vanrock/)*

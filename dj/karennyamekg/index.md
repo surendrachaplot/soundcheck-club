@@ -1,6 +1,6 @@
 # Karen Nyame KG
 
-Karen Nyame KG is a House and Amapiano artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Colour Factory, London on Fri, 18 Dec 2026.
+Karen Nyame KG is a House and Amapiano artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Colour Factory, London on Fri, 18 Dec 2026.
 
 Karen Nyame KG is a house and amapiano artist based in United Kingdom, with 69 gigs on soundcheck across Amsterdam, Berlin, Brussels and Dublin and 15 more. Often billed alongside Fiyahdred, Ikonika and AYAYA. Next up: Colour Factory, London on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Karen Nyame KG is a house and amapiano artist based in United Kingdom, with 69 g
 
 Fiyahdred, Ikonika, AYAYA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/karennyamekg/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/karennyamekg/)*

@@ -1,6 +1,6 @@
 # bungo
 
-bungo is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at club asia, Tokyo on Mon, 30 Nov 2026.
+bungo is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at club asia, Tokyo on Mon, 30 Nov 2026.
 
 bungo is a house and techno artist based in Japan, with 147 gigs on soundcheck across Kyoto and Tokyo. Often billed alongside YELLOWUHURU, 5harpy and YO.AN. Next up: club asia, Tokyo on Mon 30 Nov.
 
@@ -28,4 +28,4 @@ bungo is a house and techno artist based in Japan, with 147 gigs on soundcheck a
 
 YELLOWUHURU, 5harpy, YO.AN
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bungo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bungo/)*

@@ -1,6 +1,6 @@
 # Maissouille
 
-Maissouille is a Hardcore artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Parc des Expositions du Pays de Lorient, West on Sat, 12 Dec 2026.
+Maissouille is a Hardcore artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Parc des Expositions du Pays de Lorient, West on Sat, 12 Dec 2026.
 
 Maissouille is a hardcore artist based in France, with 2 gigs on soundcheck across Berlin and West. Often billed alongside Alliezz, DJ Henk and DJ Steuerhinterziehung. Next up: Parc des Expositions du Pays de Lorient, West on Sat 12 Dec.
 
@@ -15,4 +15,4 @@ Maissouille is a hardcore artist based in France, with 2 gigs on soundcheck acro
 
 Alliezz, DJ Henk, DJ Steuerhinterziehung
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maissouille/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maissouille/)*

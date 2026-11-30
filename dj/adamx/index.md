@@ -1,6 +1,6 @@
 # Adam X
 
-Adam X is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Nowadays, New York City on Sat, 5 Dec 2026.
+Adam X is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Nowadays, New York City on Sat, 5 Dec 2026.
 
 Adam X is a techno and acid artist based in Germany, with 85 gigs on soundcheck across Amsterdam, Baltimore, Berlin and Brussels and 23 more. Often billed alongside MAEDON, Frankie Bones and Orphx. Next up: Nowadays, New York City on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Adam X is a techno and acid artist based in Germany, with 85 gigs on soundcheck 
 
 MAEDON, Frankie Bones, Orphx
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adamx/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adamx/)*

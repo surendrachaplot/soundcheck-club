@@ -1,13 +1,14 @@
 # Tom Peters
 
-Tom Peters is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Rumi, New York City on Sun, 13 Dec 2026.
+Tom Peters is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Silence Please, New York City on Sat, 5 Dec 2026.
 
-Tom Peters is a techno and house artist based in Germany, with 116 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 19 more. Often billed alongside B-VERS, Bertolt Meyer and Primal State. Next up: Rumi, New York City on Sun 13 Dec.
+Tom Peters is a techno and house artist based in Germany, with 117 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 19 more. Often billed alongside B-VERS, Bertolt Meyer and Primal State. Next up: Silence Please, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Silence Please | New York City |
 | Sun, 13 Dec 2026 | Rumi | New York City |
 | Sat, 26 Dec 2026 | RSO.BERLIN | Berlin |
 | Wed, 30 Dec 2026 | Macarena Club | Barcelona |
@@ -27,4 +28,4 @@ Tom Peters is a techno and house artist based in Germany, with 116 gigs on sound
 
 B-VERS, Bertolt Meyer, Primal State
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tompeters/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tompeters/)*

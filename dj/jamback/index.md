@@ -1,14 +1,13 @@
 # Jamback
 
-Jamback is a House and Tech House artist with 14 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Thuishaven, Amsterdam on Sun, 29 Nov 2026.
+Jamback is a House and Tech House artist with 13 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
-Jamback is a house and tech house artist based in Netherlands, with 219 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Austin and 50 more. Often billed alongside East End Dubs, Marsolo and Rossi. Next up: Thuishaven, Amsterdam on Sun 29 Nov.
+Jamback is a house and tech house artist based in Netherlands, with 219 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Austin and 50 more. Often billed alongside East End Dubs, Marsolo and Rossi. Next up: Factory Town, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Thuishaven | Amsterdam |
 | Wed, 2 Dec 2026 | Factory Town | Miami |
 | Thu, 3 Dec 2026 | Jolene Downtown Miami | Miami |
 | Sat, 5 Dec 2026 | Factory Town | Miami |
@@ -20,9 +19,11 @@ Jamback is a house and tech house artist based in Netherlands, with 219 gigs on 
 | Wed, 6 Jan 2027 | Carriageworks | Sydney |
 | Sat, 9 Jan 2027 | Gloucester Park | Perth |
 | Fri, 14 May 2027 | De Plas | Belgium |
+| Sat, 29 May 2027 | Ashton Court Estate | Bristol |
 
 ## Recently played
 
+- Thuishaven, Amsterdam · Sun, 29 Nov 2026
 - Depot Mayfield, Manchester · Fri, 27 Nov 2026
 - Mint XL, Leeds · Sat, 21 Nov 2026
 - Index, Dublin · Fri, 20 Nov 2026
@@ -30,10 +31,9 @@ Jamback is a house and tech house artist based in Netherlands, with 219 gigs on 
 - SWG3, Glasgow · Fri, 13 Nov 2026
 - SWG3, Glasgow · Fri, 13 Nov 2026
 - Unit 51, Aberdeen · Thu, 12 Nov 2026
-- 93 Feet East, London · Sun, 8 Nov 2026
 
 ## Shares bills with
 
 East End Dubs, Marsolo, Rossi
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jamback/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jamback/)*

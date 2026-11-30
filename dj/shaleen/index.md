@@ -1,14 +1,13 @@
 # Shaleen
 
-Shaleen is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at RSO.BERLIN, Berlin on Sat, 28 Nov 2026.
+Shaleen is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fuchs2, Prague on Fri, 18 Dec 2026.
 
-Shaleen is a techno and house artist based in Germany, with 163 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 26 more. Often billed alongside Ellen Allien, JANEIN and Stigmatique. Next up: RSO.BERLIN, Berlin on Sat 28 Nov.
+Shaleen is a techno and house artist based in Germany, with 163 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 26 more. Often billed alongside Ellen Allien, JANEIN and Stigmatique. Next up: Fuchs2, Prague on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | RSO.BERLIN | Berlin |
 | Fri, 18 Dec 2026 | Fuchs2 | Prague |
 | Sat, 19 Dec 2026 | Tresor.West | Dortmund / Essen |
 | Sat, 26 Dec 2026 | Signal | New York City |
@@ -32,4 +31,4 @@ Shaleen is a techno and house artist based in Germany, with 163 gigs on soundche
 
 Ellen Allien, JANEIN, Stigmatique
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shaleen/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shaleen/)*

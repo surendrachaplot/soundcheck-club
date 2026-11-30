@@ -1,6 +1,6 @@
 # Echonomist
 
-Echonomist is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at CLOUD.9 MARBELLA, South on Fri, 4 Dec 2026.
+Echonomist is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at CLOUD.9 MARBELLA, South on Fri, 4 Dec 2026.
 
 Echonomist is a house and techno artist based in Greece, with 152 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bangkok and 45 more. Often billed alongside Jenia Tarsol, Denis Horvat and Avangart Tabldot. Next up: CLOUD.9 MARBELLA, South on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Echonomist is a house and techno artist based in Greece, with 152 gigs on soundc
 
 Jenia Tarsol, Denis Horvat, Avangart Tabldot
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/echonomist/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/echonomist/)*

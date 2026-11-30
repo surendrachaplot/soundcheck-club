@@ -1,6 +1,6 @@
 # Zephyr (2)
 
-Zephyr (2) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Ampere, Antwerp on Thu, 31 Dec 2026.
+Zephyr (2) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ampere, Antwerp on Thu, 31 Dec 2026.
 
 Zephyr is a house and techno artist based in France, with 11 gigs on soundcheck across Antwerp. Often billed alongside Digby, Pirrès and Alexander Skancke. Next up: Ampere, Antwerp on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Zephyr is a house and techno artist based in France, with 11 gigs on soundcheck 
 
 Digby, Pirrès, Alexander Skancke
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zephyr-2/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zephyr-2/)*

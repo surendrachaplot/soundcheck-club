@@ -1,6 +1,6 @@
 # Funkhaus Wien
 
-Funkhaus Wien is a music venue in Vienna with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Bravo invites Dancekowski" on Fri, 4 Dec 2026.
+Funkhaus Wien is a music venue in Vienna with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Bravo invites Dancekowski" on Fri, 4 Dec 2026.
 
 Funkhaus Wien is a music venue in Vienna listed on soundcheck. 8 upcoming gigs, with line-ups including André Dancekowski, Felix Wolfs, Gerd Janson and Mareia and 2 more. See dates, start times and who's playing.
 
@@ -17,4 +17,4 @@ Funkhaus Wien is a music venue in Vienna listed on soundcheck. 8 upcoming gigs, 
 | Sat, 16 Jan 2027 | traveling without moving |  |
 | Sat, 13 Feb 2027 | traveling without moving |  |
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/funkhaus-wien/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/funkhaus-wien/)*

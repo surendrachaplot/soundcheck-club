@@ -1,6 +1,6 @@
 # Hemkade 48
 
-Hemkade 48 is a music venue in Amsterdam with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "ANTS Amsterdam" on Sat, 12 Dec 2026.
+Hemkade 48 is a music venue in Amsterdam with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "ANTS Amsterdam" on Sat, 12 Dec 2026.
 
 Hemkade 48 is a music venue in Amsterdam listed on soundcheck. 6 upcoming gigs, with line-ups including Aaron Hibell, Chris Avantgarde, davyboi and East End Dubs and 2 more. See dates, start times and who's playing. Hemkade 48, 1506 PS Zaandam.
 
@@ -19,4 +19,4 @@ Hemkade 48 is a music venue in Amsterdam listed on soundcheck. 6 upcoming gigs, 
 
 Hemkade 48, 1506 PS Zaandam, Amsterdam
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/hemkade-48/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/hemkade-48/)*

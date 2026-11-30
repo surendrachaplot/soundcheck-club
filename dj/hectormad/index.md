@@ -1,6 +1,6 @@
 # Hector MAD
 
-Hector MAD is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Madrid on Sat, 19 Dec 2026.
+Hector MAD is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Madrid on Sat, 19 Dec 2026.
 
 Hector MAD is a techno and electro artist based in Spain, with 52 gigs on soundcheck across Barcelona, Madrid, Naples and North and 1 more. Often billed alongside Cynth, Ikari and Nebari. Next up: TBA, Madrid on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Hector MAD is a techno and electro artist based in Spain, with 52 gigs on soundc
 
 Cynth, Ikari, Nebari
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hectormad/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hectormad/)*

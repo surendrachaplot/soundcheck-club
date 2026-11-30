@@ -1,6 +1,6 @@
 # AMBRR
 
-AMBRR is a Club and R&B artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Timber Loft, London on Sun, 27 Dec 2026.
+AMBRR is a Club and R&B artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Timber Loft, London on Sun, 27 Dec 2026.
 
 AMBRR is a club and r&b artist based in United Kingdom, with 16 gigs on soundcheck across Glasgow, London, Los Angeles and Paris and 1 more. Often billed alongside ELLADHC, Ryan Lovell and Wilfy D. Next up: The Timber Loft, London on Sun 27 Dec.
 
@@ -25,4 +25,4 @@ AMBRR is a club and r&b artist based in United Kingdom, with 16 gigs on soundche
 
 ELLADHC, Ryan Lovell, Wilfy D
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ambrr/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ambrr/)*

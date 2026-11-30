@@ -1,6 +1,6 @@
 # Headrow House
 
-Headrow House is a music venue in Leeds with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Milo Korbenski" on Wed, 2 Dec 2026.
+Headrow House is a music venue in Leeds with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Milo Korbenski" on Wed, 2 Dec 2026.
 
 Headrow House is a music venue in Leeds listed on soundcheck. 9 upcoming gigs, with line-ups including Capo Lee, Reeko and Tarzsa. See dates, start times and who's playing. Bramleys Yard, 19 The Headrow, Leeds, LS1 6PU, United Kingdom.
 
@@ -22,4 +22,4 @@ Headrow House is a music venue in Leeds listed on soundcheck. 9 upcoming gigs, w
 
 Bramleys Yard, 19 The Headrow, Leeds, LS1 6PU, United Kingdom, Leeds
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/leeds/club/headrow-house/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/leeds/club/headrow-house/)*

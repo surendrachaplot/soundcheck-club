@@ -1,6 +1,6 @@
 # Killian
 
-Killian is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Civic Underground, Sydney on Sat, 5 Dec 2026.
+Killian is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Civic Underground, Sydney on Sat, 5 Dec 2026.
 
 Killian is a techno and house artist based in Australia, with 32 gigs on soundcheck across Brisbane, Byron Bay, Dublin and Glasgow and 5 more. Often billed alongside 1tbsp, SOLTERA and D-Grade. Next up: Civic Underground, Sydney on Sat 5 Dec.
 
@@ -15,6 +15,7 @@ Killian is a techno and house artist based in Australia, with 32 gigs on soundch
 
 ## Recently played
 
+- Poor Toms Oltra, Sydney · Sun, 29 Nov 2026
 - Club 77, Sydney · Sat, 17 Oct 2026
 - Aux Gazelles, Vienna · Sat, 20 Jun 2026
 - Phonox, London · Fri, 15 May 2026
@@ -22,10 +23,9 @@ Killian is a techno and house artist based in Australia, with 32 gigs on soundch
 - Phonox, London · Fri, 8 May 2026
 - The Night Cat, Melbourne · Sat, 31 Jan 2026
 - Echo & Bounce, Brisbane · Fri, 30 Jan 2026
-- Oxford Art Factory, Sydney · Sat, 24 Jan 2026
 
 ## Shares bills with
 
 1tbsp, SOLTERA, D-Grade
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/killian/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/killian/)*

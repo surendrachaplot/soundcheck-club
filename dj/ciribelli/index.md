@@ -1,6 +1,6 @@
 # Ciribelli
 
-Ciribelli is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Rua da Alfândega, 50, Rio de Janeiro on Fri, 11 Dec 2026.
+Ciribelli is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Rua da Alfândega, 50, Rio de Janeiro on Fri, 11 Dec 2026.
 
 Ciribelli is a house and tech house artist based in Brazil, with 2 gigs on soundcheck across Rio de Janeiro. Often billed alongside Leo Janeiro, Marta Supernova and Maz (BR). Next up: Rua da Alfândega, 50, Rio de Janeiro on Fri 11 Dec.
 
@@ -15,4 +15,4 @@ Ciribelli is a house and tech house artist based in Brazil, with 2 gigs on sound
 
 Leo Janeiro, Marta Supernova, Maz (BR)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ciribelli/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ciribelli/)*

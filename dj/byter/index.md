@@ -1,15 +1,19 @@
 # Byter
 
-Byter is a EBM and Club artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Tue, 1 Dec 2026.
+Byter is a EBM and Club artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Tue, 1 Dec 2026.
 
-Byter is an ebm and club artist based in United States of America, with 19 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Hex Embrace, Hopelesss and KAJE. Next up: F8 1192 Folsom, San Francisco/Oakland on Tue 1 Dec.
+Byter is an ebm and club artist based in United States of America, with 23 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Hex Embrace, Hopelesss and ERINYES. Next up: F8 1192 Folsom, San Francisco/Oakland on Tue 1 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Tue, 1 Dec 2026 | F8 1192 Folsom | San Francisco/Oakland |
+| Tue, 8 Dec 2026 | F8 1192 Folsom | San Francisco/Oakland |
+| Tue, 15 Dec 2026 | F8 1192 Folsom | San Francisco/Oakland |
+| Tue, 22 Dec 2026 | F8 1192 Folsom | San Francisco/Oakland |
 | Sat, 26 Dec 2026 | F8 1192 Folsom | San Francisco/Oakland |
+| Tue, 29 Dec 2026 | F8 1192 Folsom | San Francisco/Oakland |
 
 ## Recently played
 
@@ -24,6 +28,6 @@ Byter is an ebm and club artist based in United States of America, with 19 gigs 
 
 ## Shares bills with
 
-Hex Embrace, Hopelesss, KAJE
+Hex Embrace, Hopelesss, ERINYES
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/byter/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/byter/)*

@@ -1,6 +1,6 @@
 # F*CK Fantasm at Zenith - Die Kulturhalle
 
-F*CK Fantasm at Zenith - Die Kulturhalle on Sat 27 Feb, Munich. 1 artist: Fantasm. See the line-up on soundcheck.
+F*CK Fantasm at Zenith - Die Kulturhalle on Sat 27 Feb, Munich. 1 artist: Fantasm. Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

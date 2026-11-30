@@ -1,6 +1,6 @@
 # Romare
 
-Romare is a House and Electronica artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Cabaret Sauvage, Paris on Fri, 15 Jan 2027.
+Romare is a House and Electronica artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Cabaret Sauvage, Paris on Fri, 15 Jan 2027.
 
 Romare is a house and electronica artist based in United Kingdom, with 87 gigs on soundcheck across Amsterdam, Austin, Berlin and Brighton and 28 more. Often billed alongside Nightmares on Wax, Tamati and Tarzsa. Next up: Cabaret Sauvage, Paris on Fri 15 Jan.
 
@@ -28,4 +28,4 @@ Romare is a house and electronica artist based in United Kingdom, with 87 gigs o
 
 Nightmares on Wax, Tamati, Tarzsa
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/romare/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/romare/)*

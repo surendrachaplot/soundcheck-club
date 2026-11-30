@@ -1,13 +1,14 @@
 # Schacke
 
-Schacke is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at RSO.BERLIN, Berlin on Thu, 31 Dec 2026.
+Schacke is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mayhem, Copenhagen on Sat, 12 Dec 2026.
 
-Schacke is a techno and trance artist based in Denmark, with 220 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 64 more. Often billed alongside Peachlyfe, Vixen and Mohajer. Next up: RSO.BERLIN, Berlin on Thu 31 Dec.
+Schacke is a techno and trance artist based in Denmark, with 221 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 64 more. Often billed alongside Peachlyfe, Vixen and Mohajer. Next up: Mayhem, Copenhagen on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | Mayhem | Copenhagen |
 | Thu, 31 Dec 2026 | RSO.BERLIN | Berlin |
 | Sat, 16 Jan 2027 | WAS. | Utrecht |
 
@@ -26,4 +27,4 @@ Schacke is a techno and trance artist based in Denmark, with 220 gigs on soundch
 
 Peachlyfe, Vixen, Mohajer
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/schacke/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/schacke/)*

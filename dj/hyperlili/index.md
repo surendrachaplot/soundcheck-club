@@ -1,6 +1,6 @@
 # HyperLili
 
-HyperLili is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Den Anden Side, Copenhagen on Sat, 26 Dec 2026.
+HyperLili is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Den Anden Side, Copenhagen on Sat, 26 Dec 2026.
 
 HyperLili is a techno and trance artist based in Netherlands, with 57 gigs on soundcheck across Amsterdam, Basel, Berlin and Bordeaux and 7 more. Often billed alongside Jeans (NL), Cosmox and CyberFairy777. Next up: Den Anden Side, Copenhagen on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ HyperLili is a techno and trance artist based in Netherlands, with 57 gigs on so
 
 Jeans (NL), Cosmox, CyberFairy777
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hyperlili/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hyperlili/)*

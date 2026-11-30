@@ -1,6 +1,6 @@
 # Dimitri From Paris
 
-Dimitri From Paris is a House and Disco artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at DJ Bar Bridge Shinjuku, Tokyo on Sat, 5 Dec 2026.
+Dimitri From Paris is a House and Disco artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at DJ Bar Bridge Shinjuku, Tokyo on Sat, 5 Dec 2026.
 
 Dimitri From Paris is a house and disco artist based in France, with 112 gigs on soundcheck across Antwerp, Barcelona, Berlin and Birmingham and 21 more. Often billed alongside Melvo Baptiste, Melon Bomb and Sophie Lloyd. Next up: DJ Bar Bridge Shinjuku, Tokyo on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Dimitri From Paris is a house and disco artist based in France, with 112 gigs on
 
 Melvo Baptiste, Melon Bomb, Sophie Lloyd
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dimitrifromparis/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dimitrifromparis/)*

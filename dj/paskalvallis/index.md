@@ -1,6 +1,6 @@
 # Paskal Vallis
 
-Paskal Vallis is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Guadalajara, Jalisco, Guadalajara on Sat, 5 Dec 2026.
+Paskal Vallis is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Guadalajara, Jalisco, Guadalajara on Sat, 5 Dec 2026.
 
 Paskal Vallis is a techno and house artist based in Mexico, with 1 gig on soundcheck across Guadalajara. Often billed alongside Cameron St Denis, Mystery Affair and Portugal. Next up: Guadalajara, Jalisco, Guadalajara on Sat 5 Dec.
 
@@ -14,4 +14,4 @@ Paskal Vallis is a techno and house artist based in Mexico, with 1 gig on soundc
 
 Cameron St Denis, Mystery Affair, Portugal
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/paskalvallis/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/paskalvallis/)*

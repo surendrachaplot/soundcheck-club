@@ -1,6 +1,6 @@
 # EDEN LIVE presents HVOB at Gazarte
 
-EDEN LIVE presents HVOB at Gazarte on Thu 3 Dec, Athens. 1 artist: HVOB. Techno and Downtempo. See the line-up on soundcheck.
+EDEN LIVE presents HVOB at Gazarte on Thu 3 Dec, Athens. 2 artists: HVOB and Maria Politi. Techno and Downtempo. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,5 +11,6 @@ EDEN LIVE presents HVOB at Gazarte on Thu 3 Dec, Athens. 1 artist: HVOB. Techno 
 ## Line-up
 
 - HVOB
+- Maria Politi
 
 *Source: [soundcheck](https://soundcheck.club/e/2536356-eden-live-presents-hvob-at-gazarte/)*

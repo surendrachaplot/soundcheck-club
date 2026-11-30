@@ -1,6 +1,6 @@
 # Osler Records
 
-Osler Records is a music venue in Toronto with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "DEEP: Chapter Three - Jazz Fusion Explorations" on Mon, 30 Nov 2026.
+Osler Records is a music venue in Toronto with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "DEEP: Chapter Three - Jazz Fusion Explorations" on Mon, 30 Nov 2026.
 
 Osler Records is a music venue in Toronto listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. 2 A Osler St, Toronto, ON M6P 4A2, Canada.
 
@@ -14,4 +14,4 @@ Osler Records is a music venue in Toronto listed on soundcheck. 1 upcoming gig. 
 
 2 A Osler St, Toronto, ON M6P 4A2, Canada, Toronto
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/osler-records/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/osler-records/)*

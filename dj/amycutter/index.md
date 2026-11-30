@@ -1,6 +1,6 @@
 # Amy Cutter
 
-Amy Cutter is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at radial, London on Sat, 5 Dec 2026.
+Amy Cutter is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at radial, London on Sat, 5 Dec 2026.
 
 Amy Cutter is a house and tech house artist based in United Kingdom, with 31 gigs on soundcheck across London. Often billed alongside Jamie Bloomfield, Jive Talk and Laurence. Next up: radial, London on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Amy Cutter is a house and tech house artist based in United Kingdom, with 31 gig
 
 Jamie Bloomfield, Jive Talk, Laurence
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amycutter/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amycutter/)*

@@ -1,6 +1,6 @@
 # Lauschangriff
 
-Lauschangriff is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "ESTRAMBØTICO" on Thu, 3 Dec 2026.
+Lauschangriff is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "ESTRAMBØTICO" on Thu, 3 Dec 2026.
 
 Lauschangriff is a music venue in Berlin listed on soundcheck. 2 upcoming gigs, with line-ups including Cypher, DDAARR, Eklekt1k and Passwardy and 1 more. See dates, start times and who's playing. Rigaer Strasse 103; Friedrichshain; 10247 Berlin; Germany.
 
@@ -15,4 +15,4 @@ Lauschangriff is a music venue in Berlin listed on soundcheck. 2 upcoming gigs, 
 
 Rigaer Strasse 103; Friedrichshain; 10247 Berlin; Germany, Berlin
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/lauschangriff/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/lauschangriff/)*

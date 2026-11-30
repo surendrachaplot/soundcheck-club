@@ -1,6 +1,6 @@
 # Joule
 
-Joule is a music venue in Osaka with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "HOUSETRIBE OSAKA LAUNCH PARTY" on Sat, 12 Dec 2026.
+Joule is a music venue in Osaka with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "HOUSETRIBE OSAKA LAUNCH PARTY" on Sat, 12 Dec 2026.
 
 Joule is a music venue in Osaka listed on soundcheck. 5 upcoming gigs, with line-ups including coolsurf, DJ Sodeyama, fb5 and Joe Claussell and 2 more. See dates, start times and who's playing. 2-11-7 Nishi-Shinsaibashi, Chuo-Ku, Osaka-shi, 542-0086 Japan.
 
@@ -18,4 +18,4 @@ Joule is a music venue in Osaka listed on soundcheck. 5 upcoming gigs, with line
 
 2-11-7 Nishi-Shinsaibashi, Chuo-Ku, Osaka-shi, 542-0086 Japan, Osaka
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/osaka/club/joule/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/osaka/club/joule/)*

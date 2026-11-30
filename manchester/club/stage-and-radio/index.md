@@ -1,8 +1,8 @@
 # Stage and Radio
 
-Stage and Radio is a music venue in Manchester with 27 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Overstep presents: House Electro & Acid" on Wed, 2 Dec 2026.
+Stage and Radio is a music venue in Manchester with 29 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Overstep presents: House Electro & Acid" on Wed, 2 Dec 2026.
 
-Stage and Radio is a music venue in Manchester listed on soundcheck. 27 upcoming gigs, with line-ups including Adele Tondu, Alex Milo, April (UK) and Ayy Den and 2 more. See dates, start times and who's playing. 43 Port St, Manchester M1 2EQ.
+Stage and Radio is a music venue in Manchester listed on soundcheck. 29 upcoming gigs, with line-ups including Adele Tondu, Alex Milo, April (UK) and Ayy Den and 2 more. See dates, start times and who's playing. 43 Port St, Manchester M1 2EQ.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Stage and Radio is a music venue in Manchester listed on soundcheck. 27 upcoming
 
 43 Port St, Manchester M1 2EQ, Manchester
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/stage-and-radio/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/stage-and-radio/)*

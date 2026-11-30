@@ -1,6 +1,6 @@
 # Cosmic Gate
 
-Cosmic Gate is a Trance and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Genting, Malaysia, Kuala Lumpur on Sat, 30 Jan 2027.
+Cosmic Gate is a Trance and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Genting, Malaysia, Kuala Lumpur on Sat, 30 Jan 2027.
 
 Cosmic Gate is a trance and progressive house artist based in Germany, with 72 gigs on soundcheck across Amsterdam, Auckland, Austin and Belfast and 31 more. Often billed alongside Luccio, Armin van Buuren and Ferry Corsten. Next up: TBA - Genting, Malaysia, Kuala Lumpur on Sat 30 Jan.
 
@@ -26,4 +26,4 @@ Cosmic Gate is a trance and progressive house artist based in Germany, with 72 g
 
 Luccio, Armin van Buuren, Ferry Corsten
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cosmicgate/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cosmicgate/)*

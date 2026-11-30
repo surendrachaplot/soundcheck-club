@@ -1,6 +1,6 @@
 # Adela
 
-Adela is a Deep House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Lab.Club, London on Fri, 11 Dec 2026.
+Adela is a Deep House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Lab.Club, London on Fri, 11 Dec 2026.
 
 Adela is a deep house and progressive house artist based in United Kingdom, with 53 gigs on soundcheck across Athens and London. Often billed alongside Benebe, Faded Society and Glittcherz. Next up: Lab.Club, London on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Adela is a deep house and progressive house artist based in United Kingdom, with
 
 Benebe, Faded Society, Glittcherz
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adela/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adela/)*

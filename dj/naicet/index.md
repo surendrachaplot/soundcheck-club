@@ -1,14 +1,13 @@
 # Naicet
 
-Naicet is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Südpol, Hamburg on Fri, 27 Nov 2026.
+Naicet is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Beate Uwe, Berlin on Sat, 12 Dec 2026.
 
-Naicet is a techno and house artist based in Germany, with 66 gigs on soundcheck across Berlin, Copenhagen, Dresden and Hamburg and 4 more. Often billed alongside Elias Goldmund, Daniel Neuland and Martin Ka. Next up: Südpol, Hamburg on Fri 27 Nov.
+Naicet is a techno and house artist based in Germany, with 66 gigs on soundcheck across Berlin, Copenhagen, Dresden and Hamburg and 4 more. Often billed alongside Elias Goldmund, Daniel Neuland and Martin Ka. Next up: Beate Uwe, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Südpol | Hamburg |
 | Sat, 12 Dec 2026 | Beate Uwe | Berlin |
 
 ## Recently played
@@ -26,4 +25,4 @@ Naicet is a techno and house artist based in Germany, with 66 gigs on soundcheck
 
 Elias Goldmund, Daniel Neuland, Martin Ka
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/naicet/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/naicet/)*

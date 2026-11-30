@@ -1,6 +1,6 @@
 # NOOM
 
-NOOM is a Psytrance and IDM artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Sydney on Wed, 30 Dec 2026.
+NOOM is a Psytrance and IDM artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Sydney on Wed, 30 Dec 2026.
 
 NOOM is a psytrance and idm artist based in Switzerland, with 1 gig on soundcheck across Sydney. Often billed alongside $CRAIC, Chiaro and DJ GOANNA. Next up: TBA, Sydney on Wed 30 Dec.
 
@@ -14,4 +14,4 @@ NOOM is a psytrance and idm artist based in Switzerland, with 1 gig on soundchec
 
 $CRAIC, Chiaro, DJ GOANNA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/noom/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/noom/)*

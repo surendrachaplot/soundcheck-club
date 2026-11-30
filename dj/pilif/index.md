@@ -1,6 +1,6 @@
 # pilif
 
-pilif is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Klub Močvara, Zagreb on Sat, 12 Dec 2026.
+pilif is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Klub Močvara, Zagreb on Sat, 12 Dec 2026.
 
 pilif is a drum & bass and jungle artist based in Croatia, with 1 gig on soundcheck across Zagreb. Often billed alongside Tim Reaper and Yesh. Next up: Klub Močvara, Zagreb on Sat 12 Dec.
 
@@ -14,4 +14,4 @@ pilif is a drum & bass and jungle artist based in Croatia, with 1 gig on soundch
 
 Tim Reaper, Yesh
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pilif/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pilif/)*

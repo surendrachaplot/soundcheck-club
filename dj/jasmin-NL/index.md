@@ -1,6 +1,6 @@
 # Jasmín
 
-Jasmín is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at CLUB RAUM, Amsterdam on Fri, 1 Jan 2027.
+Jasmín is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at CLUB RAUM, Amsterdam on Fri, 1 Jan 2027.
 
 Jasmín is a techno and house artist based in Netherlands, with 116 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgrade and 24 more. Often billed alongside Fafi Abdel Nour, mad miran and Nèna. Next up: CLUB RAUM, Amsterdam on Fri 1 Jan.
 
@@ -26,4 +26,4 @@ Jasmín is a techno and house artist based in Netherlands, with 116 gigs on soun
 
 Fafi Abdel Nour, mad miran, Nèna
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jasmin-NL/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jasmin-NL/)*

@@ -1,14 +1,13 @@
 # Psyk
 
-Psyk is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Outline, Mexico City on Wed, 25 Nov 2026.
+Psyk is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at FOLD, London on Sat, 5 Dec 2026.
 
-Psyk is a techno and house artist based in Spain, with 132 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 45 more. Often billed alongside ORBE, Luigi Tozzi and Laura BCR. Next up: Outline, Mexico City on Wed 25 Nov.
+Psyk is a techno and house artist based in Spain, with 132 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 45 more. Often billed alongside ORBE, Luigi Tozzi and Laura BCR. Next up: FOLD, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 25 Nov 2026 | Outline | Mexico City |
 | Sat, 5 Dec 2026 | FOLD | London |
 | Fri, 11 Dec 2026 | Bassiani | Tbilisi |
 | Sat, 12 Dec 2026 | Tresor / Globus | Berlin |
@@ -34,4 +33,4 @@ Psyk is a techno and house artist based in Spain, with 132 gigs on soundcheck ac
 
 ORBE, Luigi Tozzi, Laura BCR
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/psyk/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/psyk/)*

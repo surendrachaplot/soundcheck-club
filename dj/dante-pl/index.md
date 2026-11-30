@@ -1,6 +1,6 @@
 # Danté
 
-Danté is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Crackhouse, Gdansk on Fri, 4 Dec 2026.
+Danté is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Crackhouse, Gdansk on Fri, 4 Dec 2026.
 
 Danté is a techno and house artist based in Poland, with 33 gigs on soundcheck across Amsterdam, Bergen, Berlin and Budapest and 11 more. Often billed alongside Sept, CRANZ and Laure Croft. Next up: Crackhouse, Gdansk on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Danté is a techno and house artist based in Poland, with 33 gigs on soundcheck 
 
 Sept, CRANZ, Laure Croft
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dante-pl/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dante-pl/)*

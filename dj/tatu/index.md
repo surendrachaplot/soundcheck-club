@@ -1,6 +1,6 @@
 # Tatu
 
-Tatu is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Ääniwalli, Helsinki on Fri, 11 Dec 2026.
+Tatu is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ääniwalli, Helsinki on Fri, 11 Dec 2026.
 
 Tatu is a techno and house artist based in Finland, with 11 gigs on soundcheck across Helsinki and Madrid. Often billed alongside Vulker, DJ2OYCE and Paulina Casi Rubio. Next up: Ääniwalli, Helsinki on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Tatu is a techno and house artist based in Finland, with 11 gigs on soundcheck a
 
 Vulker, DJ2OYCE, Paulina Casi Rubio
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tatu/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tatu/)*

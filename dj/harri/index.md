@@ -1,6 +1,6 @@
 # DJ Harri
 
-DJ Harri is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Sub Club, Glasgow on Sat, 12 Dec 2026.
+DJ Harri is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Sub Club, Glasgow on Sat, 12 Dec 2026.
 
 DJ Harri is a house and techno artist based in United Kingdom, with 63 gigs on soundcheck across Cork, Dundee, Edinburgh and Glasgow. Often billed alongside Domenic Cappello, Telford and Stevie Cox. Next up: Sub Club, Glasgow on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ DJ Harri is a house and techno artist based in United Kingdom, with 63 gigs on s
 
 Domenic Cappello, Telford, Stevie Cox
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/harri/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/harri/)*

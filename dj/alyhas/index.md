@@ -1,6 +1,6 @@
 # Alyhas
 
-Alyhas is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - 75013, Paris on Sat, 12 Dec 2026.
+Alyhas is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - 75013, Paris on Sat, 12 Dec 2026.
 
 Alyhas is a house and electro artist based in France, with 70 gigs on soundcheck across Bangkok, Brussels, Marseille and Milan and 3 more. Often billed alongside Taieb Chékir, Blanco and IAMBP. Next up: TBA - 75013, Paris on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Alyhas is a house and electro artist based in France, with 70 gigs on soundcheck
 
 Taieb Chékir, Blanco, IAMBP
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alyhas/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alyhas/)*

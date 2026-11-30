@@ -1,14 +1,13 @@
 # Setaoc Mass
 
-Setaoc Mass is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at FOLD, London on Sat, 28 Nov 2026.
+Setaoc Mass is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Ministerium Club, Lisbon on Fri, 4 Dec 2026.
 
-Setaoc Mass is a techno and house artist based in United Kingdom, with 228 gigs on soundcheck across Adelaide, Amsterdam, Athens and Atlanta and 78 more. Often billed alongside Philippa Pacho, Blasha & Allatt and Altinbas. Next up: FOLD, London on Sat 28 Nov.
+Setaoc Mass is a techno and house artist based in United Kingdom, with 228 gigs on soundcheck across Adelaide, Amsterdam, Athens and Atlanta and 78 more. Often billed alongside Philippa Pacho, Blasha & Allatt and Altinbas. Next up: Ministerium Club, Lisbon on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | FOLD | London |
 | Fri, 4 Dec 2026 | Ministerium Club | Lisbon |
 | Sat, 5 Dec 2026 | Gare Porto | Porto |
 | Fri, 11 Dec 2026 | Kompass Klub | Ghent |
@@ -34,4 +33,4 @@ Setaoc Mass is a techno and house artist based in United Kingdom, with 228 gigs 
 
 Philippa Pacho, Blasha & Allatt, Altinbas
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/setaocmass/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/setaocmass/)*

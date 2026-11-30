@@ -1,6 +1,6 @@
 # Enjoint
 
-Enjoint is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Oddity Club, Athens on Sat, 19 Dec 2026.
+Enjoint is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Oddity Club, Athens on Sat, 19 Dec 2026.
 
 Enjoint is a techno and trance artist based in Greece, with 16 gigs on soundcheck across Athens and Thessaloniki. Often billed alongside Clowl, Decø and MAXImum. Next up: Oddity Club, Athens on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Enjoint is a techno and trance artist based in Greece, with 16 gigs on soundchec
 
 Clowl, Decø, MAXImum
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/enjoint/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/enjoint/)*

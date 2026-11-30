@@ -1,8 +1,8 @@
 # Oxford Art Factory
 
-Oxford Art Factory is a music venue in Sydney with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "CLUBHAUS x The Door List: The Factory Party" on Fri, 4 Dec 2026.
+Oxford Art Factory is a music venue in Sydney with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "CLUBHAUS x The Door List: The Factory Party" on Fri, 4 Dec 2026.
 
-Oxford Art Factory is a music venue in Sydney listed on soundcheck. 6 upcoming gigs, with line-ups including 4am Kru, Animistic Beliefs, Bambii and C.FRIM and 2 more. See dates, start times and who's playing. 38-46 Oxford St; Darlinghurst NSW 2010.
+Oxford Art Factory is a music venue in Sydney listed on soundcheck. 7 upcoming gigs, with line-ups including 4am Kru, Animistic Beliefs, Bambii and Bellaire and 2 more. See dates, start times and who's playing. 38-46 Oxford St; Darlinghurst NSW 2010.
 
 ## What's on
 
@@ -14,9 +14,10 @@ Oxford Art Factory is a music venue in Sydney listed on soundcheck. 6 upcoming g
 | Sat, 12 Dec 2026 | Basshaven presents, Cotto, All night long |  |
 | Fri, 8 Jan 2027 | Run The Numbers presents 4am Kru | 4am Kru, Fashionably Late, Ninyo (AU), swisherman |
 | Fri, 22 Jan 2027 | DANIEL ALLAN |  |
+| Sat, 27 Feb 2027 | Bellaire (FR) - Oxford Art Factory, Sydney | Bellaire |
 
 ## Address
 
 38-46 Oxford St; Darlinghurst NSW 2010, Sydney
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/oxford-art-factory/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/oxford-art-factory/)*

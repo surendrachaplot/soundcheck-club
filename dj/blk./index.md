@@ -1,6 +1,6 @@
 # blk.
 
-blk. is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Warehouse, Leeds on Sat, 5 Dec 2026.
+blk. is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Warehouse, Leeds on Sat, 5 Dec 2026.
 
 blk. is a techno and trance artist based in Ireland, with 153 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Atlanta and 46 more. Often billed alongside Azyr, Black Traffic and Charlie Sparks. Next up: The Warehouse, Leeds on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ blk. is a techno and trance artist based in Ireland, with 153 gigs on soundcheck
 
 Azyr, Black Traffic, Charlie Sparks
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/blk./)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/blk./)*

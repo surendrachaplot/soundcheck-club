@@ -1,6 +1,6 @@
 # WATA
 
-WATA is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Gwardia Kaszubska, Gdansk on Fri, 2 Jul 2027.
+WATA is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Gwardia Kaszubska, Gdansk on Fri, 2 Jul 2027.
 
 WATA is an electronic artist based in Chile, with 1 gig on soundcheck across Gdansk. Often billed alongside Kali, Monya and Pirania. Next up: Gwardia Kaszubska, Gdansk on Fri 2 Jul.
 
@@ -14,4 +14,4 @@ WATA is an electronic artist based in Chile, with 1 gig on soundcheck across Gda
 
 Kali, Monya, Pirania
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wata/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wata/)*

@@ -1,6 +1,6 @@
 # SASS Music Club
 
-SASS Music Club is a music venue in Vienna with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Donnerstag nacht with OMIZS, Coco Love, Rope" on Thu, 3 Dec 2026.
+SASS Music Club is a music venue in Vienna with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Donnerstag nacht with OMIZS, Coco Love, Rope" on Thu, 3 Dec 2026.
 
 SASS Music Club is a music venue in Vienna listed on soundcheck. 7 upcoming gigs, with line-ups including Anni Herzer, Crazy Sonic, Joules (AT) and Joyce Muniz and 2 more. See dates, start times and who's playing. Karlsplatz 1, 1010 Wien, Austria.
 
@@ -20,4 +20,4 @@ SASS Music Club is a music venue in Vienna listed on soundcheck. 7 upcoming gigs
 
 Karlsplatz 1, 1010 Wien, Austria, Vienna
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/sass-music-club/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/sass-music-club/)*

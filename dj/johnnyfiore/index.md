@@ -1,6 +1,6 @@
 # Johnny Fiore
 
-Johnny Fiore is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Protocol, London on Sat, 12 Dec 2026.
+Johnny Fiore is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Protocol, London on Sat, 12 Dec 2026.
 
 Johnny Fiore is a tech house and house artist, with 26 gigs on soundcheck across London and Rome. Often billed alongside Dimanté, Enrico Chirchiello and Francesco Poggi. Next up: Protocol, London on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Johnny Fiore is a tech house and house artist, with 26 gigs on soundcheck across
 
 Dimanté, Enrico Chirchiello, Francesco Poggi
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/johnnyfiore/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/johnnyfiore/)*

@@ -1,6 +1,6 @@
 # Benebe
 
-Benebe is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Hoxton Cabin, London on Fri, 11 Dec 2026.
+Benebe is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Hoxton Cabin, London on Fri, 11 Dec 2026.
 
 Benebe is a house and techno artist based in United Kingdom, with 62 gigs on soundcheck across London, Taipei and Tokyo. Often billed alongside Kafn, DJ Cash in Hand and Adela. Next up: Hoxton Cabin, London on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Benebe is a house and techno artist based in United Kingdom, with 62 gigs on sou
 
 Kafn, DJ Cash in Hand, Adela
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/benebe/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/benebe/)*

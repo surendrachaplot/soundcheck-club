@@ -1,6 +1,6 @@
 # Budakid
 
-Budakid is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at THE OTHER SIDE, Amsterdam on Sat, 16 Jan 2027.
+Budakid is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at THE OTHER SIDE, Amsterdam on Sat, 16 Jan 2027.
 
 Budakid is a house and progressive house artist based in Netherlands, with 44 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 19 more. Often billed alongside Matthias Meyer, Guy J and Guy Mantzur. Next up: THE OTHER SIDE, Amsterdam on Sat 16 Jan.
 
@@ -25,4 +25,4 @@ Budakid is a house and progressive house artist based in Netherlands, with 44 gi
 
 Matthias Meyer, Guy J, Guy Mantzur
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/budakid/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/budakid/)*

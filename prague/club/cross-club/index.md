@@ -1,14 +1,13 @@
 # Cross Club
 
-Cross Club is a music venue in Prague with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "SUNDEJ SE SUNDAY" on Sun, 29 Nov 2026.
+Cross Club is a music venue in Prague with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "LOS TEKKENOS" on Mon, 30 Nov 2026.
 
-Cross Club is a music venue in Prague listed on soundcheck. 8 upcoming gigs, with line-ups including AMAR DURGA, Ansea, Aztek and Chris.SU and 2 more. See dates, start times and who's playing. Plynární 1096/23, Praha 7, Czech Republic.
+Cross Club is a music venue in Prague listed on soundcheck. 7 upcoming gigs, with line-ups including AMAR DURGA, Ansea, Aztek and Chris.SU and 2 more. See dates, start times and who's playing. Plynární 1096/23, Praha 7, Czech Republic.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | SUNDEJ SE SUNDAY |  |
 | Mon, 30 Nov 2026 | LOS TEKKENOS | Aztek |
 | Fri, 4 Dec 2026 | DRUM AND BUS STATION with Fourward, SMOOTH, Chris.SU 7 MC FEDORA | Chris.SU, Ejdm, Fourward, Nonalis, PSKLR |
 | Fri, 4 Dec 2026 | Drum and Bus | Chris.SU, Ejdm, Fourward, Nonalis, PSKLR |
@@ -21,4 +20,4 @@ Cross Club is a music venue in Prague listed on soundcheck. 8 upcoming gigs, wit
 
 Plynární 1096/23, Praha 7, Czech Republic, Prague
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/prague/club/cross-club/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/prague/club/cross-club/)*

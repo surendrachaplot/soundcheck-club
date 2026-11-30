@@ -1,6 +1,6 @@
 # ORFIGYAL
 
-ORFIGYAL is a Reggaeton and Neo Perreo artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Razzmatazz, Barcelona on Fri, 4 Dec 2026.
+ORFIGYAL is a Reggaeton and Neo Perreo artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Razzmatazz, Barcelona on Fri, 4 Dec 2026.
 
 ORFIGYAL is a reggaeton and neo perreo artist based in Spain, with 45 gigs on soundcheck across Barcelona, Berlin, Boston and Brussels and 6 more. Often billed alongside Mena G, NAD1A and TINA (ES). Next up: Razzmatazz, Barcelona on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ ORFIGYAL is a reggaeton and neo perreo artist based in Spain, with 45 gigs on so
 
 Mena G, NAD1A, TINA (ES)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/orfigyal/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/orfigyal/)*

@@ -1,6 +1,6 @@
 # davalo
 
-davalo is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Vybe Department Ibiza, Ibiza on Fri, 4 Dec 2026.
+davalo is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Vybe Department Ibiza, Ibiza on Fri, 4 Dec 2026.
 
 davalo is a house and tech house artist, with 5 gigs on soundcheck across Bogotá, Buenos Aires and Ibiza. Often billed alongside AIME, Aaron Martin and Alex Bessofen. Next up: Vybe Department Ibiza, Ibiza on Fri 4 Dec.
 
@@ -21,4 +21,4 @@ davalo is a house and tech house artist, with 5 gigs on soundcheck across Bogot�
 
 AIME, Aaron Martin, Alex Bessofen
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davalo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davalo/)*

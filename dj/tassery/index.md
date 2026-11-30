@@ -1,8 +1,8 @@
 # TASSERY
 
-TASSERY is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Music Station, Lisbon on Mon, 30 Nov 2026.
+TASSERY is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Music Station, Lisbon on Mon, 30 Nov 2026.
 
-TASSERY is a techno and trance artist based in France, with 70 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Cologne and 23 more. Often billed alongside Ben Techy, Golpe and KARAH. Next up: Music Station, Lisbon on Mon 30 Nov.
+TASSERY is a techno and trance artist based in France, with 71 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Cologne and 23 more. Often billed alongside Ben Techy, KARAH and CALLUSH. Next up: Music Station, Lisbon on Mon 30 Nov.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ TASSERY is a techno and trance artist based in France, with 70 gigs on soundchec
 | Fri, 18 Dec 2026 | Tama | Poznan |
 | Thu, 31 Dec 2026 | Klokgebouw | Eindhoven |
 | Sat, 13 Mar 2027 | Turbinenhalle | North-rhine-westphalia |
+| Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 
 ## Recently played
 
@@ -26,6 +27,6 @@ TASSERY is a techno and trance artist based in France, with 70 gigs on soundchec
 
 ## Shares bills with
 
-Ben Techy, Golpe, KARAH
+Ben Techy, KARAH, CALLUSH
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tassery/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tassery/)*

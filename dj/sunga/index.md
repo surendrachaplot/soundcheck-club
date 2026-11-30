@@ -1,6 +1,6 @@
 # Sunga
 
-Sunga is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at club asia, Tokyo on Sat, 5 Dec 2026.
+Sunga is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at club asia, Tokyo on Sat, 5 Dec 2026.
 
 Sunga is a house and techno artist based in Japan, with 124 gigs on soundcheck across Bangkok, Beijing, Chubu and Kanto and 3 more. Often billed alongside Mamazu, YO.AN and DJ Kensei. Next up: club asia, Tokyo on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Sunga is a house and techno artist based in Japan, with 124 gigs on soundcheck a
 
 Mamazu, YO.AN, DJ Kensei
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sunga/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sunga/)*

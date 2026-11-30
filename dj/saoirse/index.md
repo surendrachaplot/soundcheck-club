@@ -1,14 +1,13 @@
 # Saoirse
 
-Saoirse is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at GASHOUDER, Amsterdam on Sat, 28 Nov 2026.
+Saoirse is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at CLUB RAUM, Amsterdam on Fri, 11 Dec 2026.
 
-Saoirse is a house and techno artist based in Ireland, with 202 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 46 more. Often billed alongside Mella Dee, Shanti Celeste and Peach. Next up: GASHOUDER, Amsterdam on Sat 28 Nov.
+Saoirse is a house and techno artist based in Ireland, with 202 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 46 more. Often billed alongside Mella Dee, Shanti Celeste and Peach. Next up: CLUB RAUM, Amsterdam on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | GASHOUDER | Amsterdam |
 | Fri, 11 Dec 2026 | CLUB RAUM | Amsterdam |
 | Sat, 26 Dec 2026 | Index | Dublin |
 | Sat, 13 Feb 2027 | essaim | Paris |
@@ -30,4 +29,4 @@ Saoirse is a house and techno artist based in Ireland, with 202 gigs on soundche
 
 Mella Dee, Shanti Celeste, Peach
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/saoirse/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/saoirse/)*

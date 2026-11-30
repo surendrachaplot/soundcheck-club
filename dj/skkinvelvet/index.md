@@ -1,13 +1,14 @@
 # SKKIN VELVET
 
-SKKIN VELVET is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at ://about blank, Berlin on Fri, 11 Dec 2026.
+SKKIN VELVET is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fundbureau, Hamburg on Sat, 5 Dec 2026.
 
-SKKIN VELVET is a techno and trance artist based in Germany, with 81 gigs on soundcheck across Berlin, Hamburg and Hannover. Often billed alongside KENZ, MKHXR and DJ Pinky Promise. Next up: ://about blank, Berlin on Fri 11 Dec.
+SKKIN VELVET is a techno and trance artist based in Germany, with 82 gigs on soundcheck across Berlin, Hamburg and Hannover. Often billed alongside KENZ, MKHXR and DJ Pinky Promise. Next up: Fundbureau, Hamburg on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Fundbureau | Hamburg |
 | Fri, 11 Dec 2026 | ://about blank | Berlin |
 
 ## Recently played
@@ -25,4 +26,4 @@ SKKIN VELVET is a techno and trance artist based in Germany, with 81 gigs on sou
 
 KENZ, MKHXR, DJ Pinky Promise
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/skkinvelvet/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/skkinvelvet/)*

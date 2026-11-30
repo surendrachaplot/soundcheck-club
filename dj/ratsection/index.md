@@ -1,6 +1,6 @@
 # Rat Section
 
-Rat Section is a Experimental and Club artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Various Venues (EartH theatre, Cafe OTO, ORMSIDE Projects), London on Thu, 18 Feb 2027.
+Rat Section is a Experimental and Club artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Various Venues (EartH theatre, Cafe OTO, ORMSIDE Projects), London on Thu, 18 Feb 2027.
 
 Rat Section is an experimental and club artist based in United Kingdom, with 55 gigs on soundcheck across Amsterdam, Bangkok, Basel and Beijing and 17 more. Often billed alongside NEW YORK, Covco and Mellowdramatics. Next up: TBA - Various Venues (EartH theatre, Cafe OTO, ORMSIDE Projects), London on Thu 18 Feb.
 
@@ -26,4 +26,4 @@ Rat Section is an experimental and club artist based in United Kingdom, with 55 
 
 NEW YORK, Covco, Mellowdramatics
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ratsection/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ratsection/)*

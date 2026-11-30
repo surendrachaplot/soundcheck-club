@@ -1,6 +1,6 @@
 # Lee Burridge
 
-Lee Burridge is a Deep House and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Joshua Brooks, Manchester on Fri, 18 Dec 2026.
+Lee Burridge is a Deep House and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Joshua Brooks, Manchester on Fri, 18 Dec 2026.
 
 Lee Burridge is a deep house and house artist based in United Kingdom, with 167 gigs on soundcheck across Austin, Bali, Barcelona and Belgrade and 42 more. Often billed alongside Jim Rider, Tim Green and Double Touch. Next up: Joshua Brooks, Manchester on Fri 18 Dec.
 
@@ -15,6 +15,7 @@ Lee Burridge is a deep house and house artist based in United Kingdom, with 167 
 
 ## Recently played
 
+- Bourke Street Courtyard, Melbourne · Sun, 29 Nov 2026
 - The Ivy, Sydney · Sat, 28 Nov 2026
 - Beach Hotel - Byron Bay, Byron-bay · Fri, 20 Nov 2026
 - The Wildlands, Melbourne · Fri, 20 Nov 2026
@@ -22,10 +23,9 @@ Lee Burridge is a deep house and house artist based in United Kingdom, with 167 
 - Zumana Bali, Bali · Fri, 13 Nov 2026
 - RASA, Singapore · Sat, 7 Nov 2026
 - RASA, Singapore · Sat, 7 Nov 2026
-- VENT, Tokyo · Fri, 6 Nov 2026
 
 ## Shares bills with
 
 Jim Rider, Tim Green, Double Touch
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/leeburridge/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/leeburridge/)*

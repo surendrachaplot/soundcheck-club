@@ -1,6 +1,6 @@
 # Bikini Club
 
-Bikini Club is a music venue in Barcelona with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "NOM pres. Nick Warren (Extended Set) + Volmaan" on Sat, 5 Dec 2026.
+Bikini Club is a music venue in Barcelona with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "NOM pres. Nick Warren (Extended Set) + Volmaan" on Sat, 5 Dec 2026.
 
 Bikini Club is a music venue in Barcelona listed on soundcheck. 7 upcoming gigs, with line-ups including Agatha Pher, BizZa, MoonkiZa and Nick Warren and 2 more. See dates, start times and who's playing. L'Illia, Avinguda Diagonal, 547, 08029 Barcelona.
 
@@ -20,4 +20,4 @@ Bikini Club is a music venue in Barcelona listed on soundcheck. 7 upcoming gigs,
 
 L'Illia, Avinguda Diagonal, 547, 08029 Barcelona, Barcelona
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/bikini-club/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/bikini-club/)*

@@ -1,6 +1,6 @@
 # MiTSUYAS
 
-MiTSUYAS is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Compufunk Records, Osaka on Fri, 4 Dec 2026.
+MiTSUYAS is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Compufunk Records, Osaka on Fri, 4 Dec 2026.
 
 MiTSUYAS is a techno and house artist based in Japan, with 58 gigs on soundcheck across Osaka, Seoul and Tokyo. Often billed alongside Kohei, Shingo and AKNL. Next up: Compufunk Records, Osaka on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ MiTSUYAS is a techno and house artist based in Japan, with 58 gigs on soundcheck
 
 Kohei, Shingo, AKNL
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mitsuyas/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mitsuyas/)*

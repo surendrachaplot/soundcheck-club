@@ -1,6 +1,6 @@
 # Michael Nowak
 
-Michael Nowak is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Pimpernel, Munich on Fri, 4 Dec 2026.
+Michael Nowak is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Pimpernel, Munich on Fri, 4 Dec 2026.
 
 Michael Nowak is a house and electro artist based in Germany, with 88 gigs on soundcheck across Austria and Munich. Often billed alongside NOWAK, Alice DiMar and ROBOTIQ. Next up: Pimpernel, Munich on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Michael Nowak is a house and electro artist based in Germany, with 88 gigs on so
 
 NOWAK, Alice DiMar, ROBOTIQ
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelnowak/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelnowak/)*

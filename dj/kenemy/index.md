@@ -1,6 +1,6 @@
 # Kenemy
 
-Kenemy is a Experimental and Pop artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sinners and Saints, Washington DC on Sat, 12 Dec 2026.
+Kenemy is a Experimental and Pop artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sinners and Saints, Washington DC on Sat, 12 Dec 2026.
 
 Kenemy is an experimental and pop artist based in United States of America, with 2 gigs on soundcheck across Baltimore and Washington DC. Often billed alongside Franxx, Girlypop Princess and IDKRYAN. Next up: Sinners and Saints, Washington DC on Sat 12 Dec.
 
@@ -18,4 +18,4 @@ Kenemy is an experimental and pop artist based in United States of America, with
 
 Franxx, Girlypop Princess, IDKRYAN
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kenemy/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kenemy/)*

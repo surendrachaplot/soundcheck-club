@@ -1,14 +1,15 @@
 # Alessa (ES)
 
-Alessa (ES) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at City Hall, Barcelona on Thu, 3 Dec 2026.
+Alessa (ES) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at City Hall, Barcelona on Thu, 3 Dec 2026.
 
-Alessa (ES) is a house and techno artist, with 23 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Adriana Ruas, Alexxx and Alfonsvs. Next up: City Hall, Barcelona on Thu 3 Dec.
+Alessa (ES) is a house and techno artist, with 24 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Adriana Ruas, Alexxx and Alfonsvs. Next up: City Hall, Barcelona on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | City Hall | Barcelona |
+| Tue, 8 Dec 2026 | City Hall | Barcelona |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Alessa (ES) is a house and techno artist, with 23 gigs on soundcheck across Barc
 
 Adriana Ruas, Alexxx, Alfonsvs
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alessa-es/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alessa-es/)*

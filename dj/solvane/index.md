@@ -1,6 +1,6 @@
 # Solvane
 
-Solvane is a Techno and Progressive House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hive Club, Zurich on Sat, 12 Dec 2026.
+Solvane is a Techno and Progressive House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hive Club, Zurich on Sat, 12 Dec 2026.
 
 Solvane is a techno and progressive house artist based in Germany, with 136 gigs on soundcheck across Amsterdam, Antwerp, Baden W Rttemberg and Barcelona and 27 more. Often billed alongside Prismode, Markus Klee and Super Flu. Next up: Hive Club, Zurich on Sat 12 Dec.
 
@@ -28,4 +28,4 @@ Solvane is a techno and progressive house artist based in Germany, with 136 gigs
 
 Prismode, Markus Klee, Super Flu
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/solvane/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/solvane/)*

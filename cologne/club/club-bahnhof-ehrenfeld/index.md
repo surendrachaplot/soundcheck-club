@@ -1,6 +1,6 @@
 # Club Bahnhof Ehrenfeld
 
-Club Bahnhof Ehrenfeld is a music venue in Cologne with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "Sina Bathaie — White Lotus World Tour: Back Together - Cologne" on Mon, 30 Nov 2026.
+Club Bahnhof Ehrenfeld is a music venue in Cologne with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "Sina Bathaie — White Lotus World Tour: Back Together - Cologne" on Mon, 30 Nov 2026.
 
 Club Bahnhof Ehrenfeld is a music venue in Cologne listed on soundcheck. 1 upcoming gig, with line-ups including Sina Bathaie. See dates, start times and who's playing. Bartholomäus-Schink-Strasse 65 / 67; 50825 Cologne; Germany.
 
@@ -14,4 +14,4 @@ Club Bahnhof Ehrenfeld is a music venue in Cologne listed on soundcheck. 1 upcom
 
 Bartholomäus-Schink-Strasse 65 / 67; 50825 Cologne; Germany, Cologne
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/club-bahnhof-ehrenfeld/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/club-bahnhof-ehrenfeld/)*

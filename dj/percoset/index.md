@@ -1,6 +1,6 @@
 # PERCOSET
 
-PERCOSET is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Angāra Koncertzāle, Riga on Sat, 26 Dec 2026.
+PERCOSET is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Angāra Koncertzāle, Riga on Sat, 26 Dec 2026.
 
 PERCOSET is a hardcore and techno artist based in Latvia, with 33 gigs on soundcheck across Riga. Often billed alongside hitomori, maniken05 and porfod. Next up: Angāra Koncertzāle, Riga on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ PERCOSET is a hardcore and techno artist based in Latvia, with 33 gigs on soundc
 
 hitomori, maniken05, porfod
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/percoset/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/percoset/)*

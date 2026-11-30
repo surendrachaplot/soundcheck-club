@@ -1,14 +1,13 @@
 # Petre Inspirescu
 
-Petre Inspirescu is a House and Minimal artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Supermarket, Zurich on Sat, 28 Nov 2026.
+Petre Inspirescu is a House and Minimal artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at fi, Cologne on Fri, 11 Dec 2026.
 
-Petre Inspirescu is a house and minimal artist based in Romania, with 88 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 26 more. Often billed alongside Rhadoo, Raresh and RPR Soundsystem. Next up: Supermarket, Zurich on Sat 28 Nov.
+Petre Inspirescu is a house and minimal artist based in Romania, with 88 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 26 more. Often billed alongside Rhadoo, Raresh and RPR Soundsystem. Next up: fi, Cologne on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Supermarket | Zurich |
 | Fri, 11 Dec 2026 | fi | Cologne |
 | Sat, 12 Dec 2026 | fabric | London |
 | Sat, 12 Dec 2026 | Ampere | Antwerp |
@@ -29,4 +28,4 @@ Petre Inspirescu is a house and minimal artist based in Romania, with 88 gigs on
 
 Rhadoo, Raresh, RPR Soundsystem
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/petreinspirescu/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/petreinspirescu/)*

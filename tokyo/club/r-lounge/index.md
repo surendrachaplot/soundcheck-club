@@ -1,14 +1,13 @@
 # R Lounge
 
-R Lounge is a music venue in Tokyo with 14 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Amakuchi Party Vol.26 甘口ミク × 天使電影 りりぱっ！" on Sun, 29 Nov 2026.
+R Lounge is a music venue in Tokyo with 13 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "DJ JUMBLE -YEAR-END DJ PARTY-" on Thu, 3 Dec 2026.
 
-R Lounge is a music venue in Tokyo listed on soundcheck. 14 upcoming gigs, with line-ups including AHREUM, ALLY, ATT and Attik and 2 more. See dates, start times and who's playing. Tosen Udagawa Bld. 6F/7F, 4-7, Udagawa, Shibuya, Tokyo, 150-0042, JPN.
+R Lounge is a music venue in Tokyo listed on soundcheck. 13 upcoming gigs, with line-ups including AHREUM, ALLY, ATT and Attik and 2 more. See dates, start times and who's playing. Tosen Udagawa Bld. 6F/7F, 4-7, Udagawa, Shibuya, Tokyo, 150-0042, JPN.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Amakuchi Party Vol.26 甘口ミク × 天使電影 りりぱっ！ |  |
 | Thu, 3 Dec 2026 | DJ JUMBLE -YEAR-END DJ PARTY- |  |
 | Fri, 4 Dec 2026 | AXIS presents SHUTTER | MUSCLE ∞ BROTHERS |
 | Sat, 5 Dec 2026 | E=mc2 4th Anniversary | Attik |
@@ -18,9 +17,10 @@ R Lounge is a music venue in Tokyo listed on soundcheck. 14 upcoming gigs, with 
 | Sat, 19 Dec 2026 | HI-LITE  10th Anniversary |  |
 | Tue, 22 Dec 2026 | 大忘年会 -GREAT YEAR-END PARTY 2026 SPECIAL DJ NIGHT- | ALLY |
 | Sat, 26 Dec 2026 | BUZZx3 16TH ANNIVERSARY | ATT, Ken Ishii, Nobuharu Morimoto, Remo-con, Takami, ndk (2) |
+| Sun, 27 Dec 2026 | Jay Reeve presents MELODIC MADNESS × SANCTUARIZE | NATSUMI |
 
 ## Address
 
 Tosen Udagawa Bld. 6F/7F, 4-7, Udagawa, Shibuya, Tokyo, 150-0042, JPN, Tokyo
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/r-lounge/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/r-lounge/)*

@@ -1,6 +1,6 @@
 # James Holroyd
 
-James Holroyd is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Golden Lion, Manchester on Fri, 22 Jan 2027.
+James Holroyd is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Golden Lion, Manchester on Fri, 22 Jan 2027.
 
 James Holroyd is a house and acid artist based in United Kingdom, with 42 gigs on soundcheck across Birmingham, Ibiza, Leeds and Liverpool and 3 more. Often billed alongside Il Bosco, Crazy P and Jon Dasilva. Next up: The Golden Lion, Manchester on Fri 22 Jan.
 
@@ -26,4 +26,4 @@ James Holroyd is a house and acid artist based in United Kingdom, with 42 gigs o
 
 Il Bosco, Crazy P, Jon Dasilva
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jamesholroyd/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jamesholroyd/)*

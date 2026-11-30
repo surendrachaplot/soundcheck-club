@@ -1,6 +1,6 @@
 # Eternity
 
-Eternity is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Labyrinth, Oslo on Sat, 26 Dec 2026.
+Eternity is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Labyrinth, Oslo on Sat, 26 Dec 2026.
 
 Eternity is a techno and hardcore artist, with 3 gigs on soundcheck across Berlin, Munich and Oslo. Often billed alongside .Cheka, ACE and ALIS.. Next up: Labyrinth, Oslo on Sat 26 Dec.
 
@@ -19,4 +19,4 @@ Eternity is a techno and hardcore artist, with 3 gigs on soundcheck across Berli
 
 .Cheka, ACE, ALIS.
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eternity/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eternity/)*

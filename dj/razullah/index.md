@@ -1,6 +1,6 @@
 # Raz Ullah
 
-Raz Ullah is a Electronica and Experimental artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Future Yard, Liverpool on Thu, 10 Dec 2026.
+Raz Ullah is a Electronica and Experimental artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Future Yard, Liverpool on Thu, 10 Dec 2026.
 
 Raz Ullah is an electronica and experimental artist based in United Kingdom, with 1 gig on soundcheck across Liverpool. Often billed alongside Pyramid Eyes and Scholars Of The Peak. Next up: Future Yard, Liverpool on Thu 10 Dec.
 
@@ -14,4 +14,4 @@ Raz Ullah is an electronica and experimental artist based in United Kingdom, wit
 
 Pyramid Eyes, Scholars Of The Peak
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/razullah/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/razullah/)*

@@ -1,6 +1,6 @@
 # Lokschuppen Berlin
 
-Lokschuppen Berlin is a music venue in Berlin with 46 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "wieder: BOILER ROOM SETUP + MARKETPLACE" on Sun, 29 Nov 2026.
+Lokschuppen Berlin is a music venue in Berlin with 46 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "SIGNALS - 5€ Tickets - with DJ Traytex, bbymeister, EZA" on Wed, 2 Dec 2026.
 
 Lokschuppen Berlin is a music venue in Berlin listed on soundcheck. 46 upcoming gigs, with line-ups including 3LEEZA, 4NOUK, 5euroGoldi and YOVA and 2 more. See dates, start times and who's playing. Warschauer Brücke, Revaler Straße 99 Zugang über, 10245 Berlin, Germany.
 
@@ -8,7 +8,6 @@ Lokschuppen Berlin is a music venue in Berlin listed on soundcheck. 46 upcoming 
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | wieder: BOILER ROOM SETUP + MARKETPLACE | DJ Jetset, EGE363 |
 | Wed, 2 Dec 2026 | SIGNALS - 5€ Tickets - with DJ Traytex, bbymeister, EZA | DJ Traytex, EZA (DE), bbymeister |
 | Thu, 3 Dec 2026 | Chantal's House of Shame |  |
 | Fri, 4 Dec 2026 | MILLIAMPERE x BZZ BZZ /w DJ DRECKISCH, JOKESONYOU, CADZOW and many more | CADZOW, DJ DRECKISCH, JOKESONYOU, Morelia, Pixie Dust, SPEEDO (2), Shemm, YËDM |
@@ -18,9 +17,10 @@ Lokschuppen Berlin is a music venue in Berlin listed on soundcheck. 46 upcoming 
 | Thu, 10 Dec 2026 | Chantal's House of Shame |  |
 | Fri, 11 Dec 2026 | OBSIDIA pres. 3LEEZA ALL NIGHT LONG | 3LEEZA |
 | Sat, 12 Dec 2026 | Trancecore with ANXHELA, Danilo Filipe, CARGO, Quince, ELOISA & many more | ANXHELA, Alex Friday, CARGO (DE), Cobb Douglas, DETOXX, Danilo Filipe, ELOISA, FEROTONINO, Felinae, H1pnos1s, Maschérie, QUINCE (2), djvonnebenan, kichererbsenstampf |
+| Sun, 13 Dec 2026 | wieder: BOILER ROOM SETUP + MARKETPLACE |  |
 
 ## Address
 
 Warschauer Brücke, Revaler Straße 99 Zugang über, 10245 Berlin, Germany, Berlin
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/lokschuppen-berlin/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/lokschuppen-berlin/)*

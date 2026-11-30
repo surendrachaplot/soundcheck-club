@@ -1,6 +1,6 @@
 # Liberty Hall
 
-Liberty Hall is a music venue in Sydney with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "JIGITZ — 50 BALLERINAS TOUR - SYDNEY" on Fri, 11 Dec 2026.
+Liberty Hall is a music venue in Sydney with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "JIGITZ — 50 BALLERINAS TOUR - SYDNEY" on Fri, 11 Dec 2026.
 
 Liberty Hall is a music venue in Sydney listed on soundcheck. 3 upcoming gigs, with line-ups including Killian, Moktar and Roza Terenzi. See dates, start times and who's playing. Entertainment Quarter, Building 220, The, Lang Rd, Moore Park NSW 2021.
 
@@ -16,4 +16,4 @@ Liberty Hall is a music venue in Sydney listed on soundcheck. 3 upcoming gigs, w
 
 Entertainment Quarter, Building 220, The, Lang Rd, Moore Park NSW 2021, Sydney
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/liberty-hall/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/liberty-hall/)*

@@ -1,14 +1,13 @@
 # Brasi
 
-Brasi is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Nido Marseille, Marseille on Sat, 28 Nov 2026.
+Brasi is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Les Enfants Brillants, Barcelona on Fri, 4 Dec 2026.
 
-Brasi is a techno and house artist based in Italy, with 154 gigs on soundcheck across Amsterdam, Antwerp, Bali and Bangkok and 39 more. Often billed alongside Jane Fitz, Niff and Alexia Glensy. Next up: Nido Marseille, Marseille on Sat 28 Nov.
+Brasi is a techno and house artist based in Italy, with 154 gigs on soundcheck across Amsterdam, Antwerp, Bali and Bangkok and 39 more. Often billed alongside Jane Fitz, Niff and Alexia Glensy. Next up: Les Enfants Brillants, Barcelona on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Nido Marseille | Marseille |
 | Fri, 4 Dec 2026 | Les Enfants Brillants | Barcelona |
 | Thu, 31 Dec 2026 | TBA | Barcelona |
 
@@ -27,4 +26,4 @@ Brasi is a techno and house artist based in Italy, with 154 gigs on soundcheck a
 
 Jane Fitz, Niff, Alexia Glensy
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/brasi/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/brasi/)*

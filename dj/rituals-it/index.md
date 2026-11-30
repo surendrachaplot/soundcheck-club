@@ -1,6 +1,6 @@
 # rituals (IT)
 
-rituals (IT) is a Afro House and Minimal artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Artefact Milano, Milan on Sat, 5 Dec 2026.
+rituals (IT) is a Afro House and Minimal artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Artefact Milano, Milan on Sat, 5 Dec 2026.
 
 rituals (IT) is an afro house and minimal artist, with 5 gigs on soundcheck across London, Milan and Rio de Janeiro. Often billed alongside &ME, ABYSS 369 and Aims. Next up: Artefact Milano, Milan on Sat 5 Dec.
 
@@ -21,4 +21,4 @@ rituals (IT) is an afro house and minimal artist, with 5 gigs on soundcheck acro
 
 &ME, ABYSS 369, Aims
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rituals-it/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rituals-it/)*

@@ -1,6 +1,6 @@
 # Tony H
 
-Tony H is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Monkey Loft, Seattle on Fri, 25 Dec 2026.
+Tony H is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Monkey Loft, Seattle on Fri, 25 Dec 2026.
 
 Tony H is a house and tech house artist based in United States of America, with 54 gigs on soundcheck across Detroit, Los Angeles, Miami and Seattle and 1 more. Often billed alongside Julie Herrera, Christine Michelle and Dane Garfield. Next up: The Monkey Loft, Seattle on Fri 25 Dec.
 
@@ -26,4 +26,4 @@ Tony H is a house and tech house artist based in United States of America, with 
 
 Julie Herrera, Christine Michelle, Dane Garfield
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tonyh/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tonyh/)*

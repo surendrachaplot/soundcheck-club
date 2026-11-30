@@ -1,6 +1,6 @@
 # ETHICS
 
-ETHICS is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Cause, London on Fri, 18 Dec 2026.
+ETHICS is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Cause, London on Fri, 18 Dec 2026.
 
 ETHICS is a drum & bass and jungle artist based in United Kingdom, with 17 gigs on soundcheck across Bristol, London and Southampton. Often billed alongside Deselecta, Sideshow and Betsy Mae. Next up: The Cause, London on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ ETHICS is a drum & bass and jungle artist based in United Kingdom, with 17 gigs 
 
 Deselecta, Sideshow, Betsy Mae
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ethics/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ethics/)*

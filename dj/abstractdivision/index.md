@@ -1,6 +1,6 @@
 # Abstract Division
 
-Abstract Division is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Coliseo Medplus, Bogot on Fri, 4 Dec 2026.
+Abstract Division is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Coliseo Medplus, Bogot on Fri, 4 Dec 2026.
 
 Abstract Division is a techno and house artist based in Netherlands, with 53 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogot and 15 more. Often billed alongside Grace Dahl, ROD and Rødhåd. Next up: Coliseo Medplus, Bogot on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Abstract Division is a techno and house artist based in Netherlands, with 53 gig
 
 Grace Dahl, ROD, Rødhåd
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/abstractdivision/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/abstractdivision/)*

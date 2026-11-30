@@ -1,6 +1,6 @@
 # Timoka
 
-Timoka is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sensorium, Berlin on Wed, 9 Dec 2026.
+Timoka is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sensorium, Berlin on Wed, 9 Dec 2026.
 
 Timoka is a techno and tech house artist based in Germany, with 2 gigs on soundcheck across Berlin. Often billed alongside ASTRANA, André Skuda and Basshirte. Next up: Sensorium, Berlin on Wed 9 Dec.
 
@@ -18,4 +18,4 @@ Timoka is a techno and tech house artist based in Germany, with 2 gigs on soundc
 
 ASTRANA, André Skuda, Basshirte
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/timoka/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/timoka/)*

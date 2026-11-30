@@ -1,6 +1,6 @@
 # House of Yes
 
-House of Yes is a music venue in New York City with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "House of Grooves: Eli Escobar All Night + Sissies of Mercy" on Fri, 4 Dec 2026.
+House of Yes is a music venue in New York City with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "House of Grooves: Eli Escobar All Night + Sissies of Mercy" on Fri, 4 Dec 2026.
 
 House of Yes is a music venue in New York City listed on soundcheck. 5 upcoming gigs, with line-ups including Alice Iguchi, Catz 'N Dogz, Dantiez and Eelke Kleijn and 2 more. See dates, start times and who's playing. 2 Wyckoff Avenue; Brooklyn, NY 11237; USA.
 
@@ -18,4 +18,4 @@ House of Yes is a music venue in New York City listed on soundcheck. 5 upcoming 
 
 2 Wyckoff Avenue; Brooklyn, NY 11237; USA, New York City
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/house-of-yes/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/house-of-yes/)*

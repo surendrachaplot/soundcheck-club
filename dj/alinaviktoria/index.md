@@ -1,6 +1,6 @@
 # Alina Viktoria
 
-Alina Viktoria is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sensorium, Berlin on Fri, 4 Dec 2026.
+Alina Viktoria is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sensorium, Berlin on Fri, 4 Dec 2026.
 
 Alina Viktoria is a techno and trance artist based in Germany, with 75 gigs on soundcheck across Berlin, Budapest, Cologne and Dresden and 7 more. Often billed alongside SACID, Dexy's Midnight and Aexhy. Next up: Sensorium, Berlin on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Alina Viktoria is a techno and trance artist based in Germany, with 75 gigs on s
 
 SACID, Dexy's Midnight, Aexhy
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alinaviktoria/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alinaviktoria/)*

@@ -1,6 +1,6 @@
 # Aali Rehman
 
-Aali Rehman is a Minimal Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Library Bar Dtla, Los Angeles on Sat, 12 Dec 2026.
+Aali Rehman is a Minimal Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Library Bar Dtla, Los Angeles on Sat, 12 Dec 2026.
 
 Aali Rehman is a minimal techno and house artist based in United States of America, with 2 gigs on soundcheck across Los Angeles. Often billed alongside Emil Toledo. Next up: Library Bar Dtla, Los Angeles on Sat 12 Dec.
 
@@ -18,4 +18,4 @@ Aali Rehman is a minimal techno and house artist based in United States of Ameri
 
 Emil Toledo
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aalirehman/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aalirehman/)*

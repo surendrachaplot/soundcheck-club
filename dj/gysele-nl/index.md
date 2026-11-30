@@ -1,6 +1,6 @@
 # Gysèle
 
-Gysèle is a Hardcore and Gabber artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at export, Rotterdam on Sat, 23 Jan 2027.
+Gysèle is a Hardcore and Gabber artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at export, Rotterdam on Sat, 23 Jan 2027.
 
 Gysèle is a hardcore and gabber artist based in Netherlands, with 48 gigs on soundcheck across Amsterdam, Belgrade, Berlin and Dresden and 3 more. Often billed alongside Akemiö Grey, Da Gremlin and HyperLili. Next up: export, Rotterdam on Sat 23 Jan.
 
@@ -26,4 +26,4 @@ Gysèle is a hardcore and gabber artist based in Netherlands, with 48 gigs on so
 
 Akemiö Grey, Da Gremlin, HyperLili
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gysele-nl/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gysele-nl/)*

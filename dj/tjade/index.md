@@ -1,6 +1,6 @@
 # Tjade
 
-Tjade is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hangaren, Copenhagen on Thu, 31 Dec 2026.
+Tjade is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hangaren, Copenhagen on Thu, 31 Dec 2026.
 
 Tjade is a house and techno artist based in Netherlands, with 134 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Bali and 25 more. Often billed alongside Lucky Done Gone, Moody Mehran and Bella Claxton. Next up: Hangaren, Copenhagen on Thu 31 Dec.
 
@@ -29,4 +29,4 @@ Tjade is a house and techno artist based in Netherlands, with 134 gigs on soundc
 
 Lucky Done Gone, Moody Mehran, Bella Claxton
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tjade/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tjade/)*

@@ -1,15 +1,13 @@
 # LOLSNAKE
 
-LOLSNAKE is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at FOLD, London on Sat, 28 Nov 2026.
+LOLSNAKE is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at KHIDI, Tbilisi on Fri, 4 Dec 2026.
 
-LOLSNAKE is a techno and house artist based in United States of America, with 254 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 68 more. Often billed alongside VINVAR, Juliana Huxtable and Rakans. Next up: FOLD, London on Sat 28 Nov.
+LOLSNAKE is a techno and house artist based in United States of America, with 254 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 68 more. Often billed alongside VINVAR, Juliana Huxtable and Rakans. Next up: KHIDI, Tbilisi on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | FOLD | London |
-| Sun, 29 Nov 2026 | La Cité Fertile | Paris |
 | Fri, 4 Dec 2026 | KHIDI | Tbilisi |
 | Thu, 10 Dec 2026 | Berghain / Panorama Bar / Säule | Berlin |
 | Sat, 12 Dec 2026 | Jasna 1 | Warsaw |
@@ -17,6 +15,7 @@ LOLSNAKE is a techno and house artist based in United States of America, with 25
 
 ## Recently played
 
+- La Cité Fertile, Paris · Sun, 29 Nov 2026
 - FOLD, London · Sat, 28 Nov 2026
 - Eventhuset, Stockholm · Sat, 21 Nov 2026
 - Berghain | Panorama Bar | Säule, Berlin · Sat, 14 Nov 2026
@@ -24,10 +23,9 @@ LOLSNAKE is a techno and house artist based in United States of America, with 25
 - Ankali & Planeta Za, Prague · Fri, 13 Nov 2026
 - TBA - 3 LOCAIS / 3 LOCATIONS, Sao-paulo · Fri, 6 Nov 2026
 - Elysia, Basel · Sat, 31 Oct 2026
-- TBA - Secret Location, Bogot · Sat, 24 Oct 2026
 
 ## Shares bills with
 
 VINVAR, Juliana Huxtable, Rakans
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lolsnake/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lolsnake/)*

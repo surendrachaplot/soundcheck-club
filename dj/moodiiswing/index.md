@@ -1,6 +1,6 @@
 # Mood II Swing
 
-Mood II Swing is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Pearl, Vancouver on Fri, 15 Jan 2027.
+Mood II Swing is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Pearl, Vancouver on Fri, 15 Jan 2027.
 
 Mood II Swing is a house and deep house artist based in United States of America, with 39 gigs on soundcheck across Berlin, Chicago, Detroit and Geneva and 13 more. Often billed alongside Jamesey, Matt L-S and Prunk. Next up: The Pearl, Vancouver on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ Mood II Swing is a house and deep house artist based in United States of America
 
 Jamesey, Matt L-S, Prunk
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/moodiiswing/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/moodiiswing/)*

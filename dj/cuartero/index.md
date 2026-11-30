@@ -1,6 +1,6 @@
 # Cuartero
 
-Cuartero is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Amnesia Milano, Milan on Sat, 5 Dec 2026.
+Cuartero is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Amnesia Milano, Milan on Sat, 5 Dec 2026.
 
 Cuartero is a tech house and house artist based in Spain, with 106 gigs on soundcheck across Amsterdam, Barcelona, Buenos Aires and Dubai and 15 more. Often billed alongside East End Dubs, Manda Moor and Fleur Shore. Next up: Amnesia Milano, Milan on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Cuartero is a tech house and house artist based in Spain, with 106 gigs on sound
 
 East End Dubs, Manda Moor, Fleur Shore
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cuartero/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cuartero/)*

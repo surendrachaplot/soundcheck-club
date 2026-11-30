@@ -1,10 +1,10 @@
 # 'sutura' TECHNO ADDICT at Night Club Blvck Water at Blvck Water
 
-'sutura' TECHNO ADDICT at Night Club Blvck Water on Sat 28 Nov, Osaka. 3 artists: amor (JP), dyn (JP) and ZAGUN. Techno. See the line-up on soundcheck.
+'sutura' TECHNO ADDICT at Night Club Blvck Water on Tue 1 Dec, Osaka. 3 artists: amor (JP), dyn (JP) and ZAGUN. Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
-| Date | Sat, 28 Nov 2026 |
+| Date | Tue, 1 Dec 2026 |
 | Venue | Blvck Water |
 | City | Osaka |
 

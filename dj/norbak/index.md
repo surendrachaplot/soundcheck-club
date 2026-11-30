@@ -1,6 +1,6 @@
 # Nørbak
 
-Nørbak is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Plaza Monumental de Barcelona, Barcelona on Sat, 12 Dec 2026.
+Nørbak is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Plaza Monumental de Barcelona, Barcelona on Sat, 12 Dec 2026.
 
 Nørbak is a techno and house artist based in Portugal, with 168 gigs on soundcheck across Amsterdam, Athens, Austria and Barcelona and 55 more. Often billed alongside Temudo, Quelza and CRAVO. Next up: Plaza Monumental de Barcelona, Barcelona on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Nørbak is a techno and house artist based in Portugal, with 168 gigs on soundch
 
 Temudo, Quelza, CRAVO
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/norbak/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/norbak/)*

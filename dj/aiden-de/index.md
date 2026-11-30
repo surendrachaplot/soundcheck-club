@@ -1,6 +1,6 @@
 # Aiden (DE)
 
-Aiden (DE) is a Techno and Industrial artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Postgarage, Austria on Fri, 4 Dec 2026.
+Aiden (DE) is a Techno and Industrial artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Postgarage, Austria on Fri, 4 Dec 2026.
 
 Aiden (DE) is a techno and industrial artist based in United States of America, with 104 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 47 more. Often billed alongside Kobosil, Somewhen and In Verruf. Next up: Postgarage, Austria on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Aiden (DE) is a techno and industrial artist based in United States of America, 
 
 Kobosil, Somewhen, In Verruf
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aiden-de/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aiden-de/)*

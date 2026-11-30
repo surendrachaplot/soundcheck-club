@@ -1,6 +1,6 @@
 # Nibius
 
-Nibius is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Ministerium Club, Lisbon on Sat, 5 Dec 2026.
+Nibius is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Ministerium Club, Lisbon on Sat, 5 Dec 2026.
 
 Nibius is a house and techno artist based in Portugal, with 30 gigs on soundcheck across Lisbon. Often billed alongside Pitcho, Fonzi and Tíago. Next up: Ministerium Club, Lisbon on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Nibius is a house and techno artist based in Portugal, with 30 gigs on soundchec
 
 Pitcho, Fonzi (2), Tíago
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nibius/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nibius/)*

@@ -1,6 +1,6 @@
 # YENKOV
 
-YENKOV is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Unité.22, Marseille on Fri, 11 Dec 2026.
+YENKOV is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Unité.22, Marseille on Fri, 11 Dec 2026.
 
 YENKOV is a techno and trance artist based in France, with 55 gigs on soundcheck across Berlin, Brussels, Buenos Aires and Copenhagen and 6 more. Often billed alongside Laze, Etienne De Crecy and VANROOSE. Next up: Unité.22, Marseille on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ YENKOV is a techno and trance artist based in France, with 55 gigs on soundcheck
 
 Laze, Etienne De Crecy, VANROOSE
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yenkov/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yenkov/)*

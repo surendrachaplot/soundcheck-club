@@ -1,6 +1,6 @@
 # BOg
 
-BOg is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Suma Han, Istanbul on Sat, 5 Dec 2026.
+BOg is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Suma Han, Istanbul on Sat, 5 Dec 2026.
 
 BOg is a house and techno artist based in France, with 20 gigs on soundcheck across Berlin, Brussels, Copenhagen and Dallas/Fort Worth and 12 more. Often billed alongside Alessandro Parisi, Benji DF and Bertram. Next up: Suma Han, Istanbul on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ BOg is a house and techno artist based in France, with 20 gigs on soundcheck acr
 
 Alessandro Parisi, Benji DF, Bertram
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bog/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bog/)*

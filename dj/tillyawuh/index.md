@@ -1,6 +1,6 @@
 # Till Yawuh
 
-Till Yawuh is a Deep House and Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at WWWβ, Tokyo on Sat, 30 Jan 2027.
+Till Yawuh is a Deep House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at WWWβ, Tokyo on Sat, 30 Jan 2027.
 
 Till Yawuh is a deep house and disco artist based in Japan, with 1 gig on soundcheck across Tokyo. Often billed alongside Takuya Matsumoto and XTAL. Next up: WWWβ, Tokyo on Sat 30 Jan.
 
@@ -14,4 +14,4 @@ Till Yawuh is a deep house and disco artist based in Japan, with 1 gig on soundc
 
 Takuya Matsumoto, XTAL
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tillyawuh/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tillyawuh/)*

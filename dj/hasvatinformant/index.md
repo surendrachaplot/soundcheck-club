@@ -1,14 +1,13 @@
 # Hasvat Informant
 
-Hasvat Informant is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
+Hasvat Informant is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Carousel Bar & Ballroom, Sydney on Fri, 11 Dec 2026.
 
-Hasvat Informant is a techno and trance artist based in Australia, with 75 gigs on soundcheck across Adelaide, Amsterdam, Berlin and Brisbane and 10 more. Often billed alongside Mama Snake, Cloudy Ku and Simrana. Next up: Lardner Park, Melbourne on Fri 27 Nov.
+Hasvat Informant is a techno and trance artist based in Australia, with 75 gigs on soundcheck across Adelaide, Amsterdam, Berlin and Brisbane and 10 more. Often billed alongside Mama Snake, Cloudy Ku and Simrana. Next up: Carousel Bar & Ballroom, Sydney on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Lardner Park | Melbourne |
 | Fri, 11 Dec 2026 | Carousel Bar & Ballroom | Sydney |
 
 ## Recently played
@@ -26,4 +25,4 @@ Hasvat Informant is a techno and trance artist based in Australia, with 75 gigs 
 
 Mama Snake, Cloudy Ku, Simrana
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hasvatinformant/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hasvatinformant/)*

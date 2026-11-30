@@ -1,14 +1,13 @@
 # David Barbarossa
 
-David Barbarossa is a Disco and Balearic artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at La Cheetah Club, Glasgow on Sun, 29 Nov 2026.
+David Barbarossa is a Disco and Balearic artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Rum Shack, Glasgow on Fri, 4 Dec 2026.
 
-David Barbarossa is a disco and balearic artist based in United Kingdom, with 212 gigs on soundcheck across Edinburgh, Glasgow and Sheffield. Often billed alongside OOFT, Fergus Clark and Percy Main. Next up: La Cheetah Club, Glasgow on Sun 29 Nov.
+David Barbarossa is a disco and balearic artist based in United Kingdom, with 212 gigs on soundcheck across Edinburgh, Glasgow and Sheffield. Often billed alongside OOFT, Fergus Clark and Percy Main. Next up: The Rum Shack, Glasgow on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | La Cheetah Club | Glasgow |
 | Fri, 4 Dec 2026 | The Rum Shack | Glasgow |
 | Sun, 6 Dec 2026 | La Cheetah Club | Glasgow |
 | Sun, 13 Dec 2026 | La Cheetah Club | Glasgow |
@@ -18,6 +17,7 @@ David Barbarossa is a disco and balearic artist based in United Kingdom, with 21
 
 ## Recently played
 
+- La Cheetah Club, Glasgow · Sun, 29 Nov 2026
 - Sneaky Pete's, Edinburgh · Sat, 28 Nov 2026
 - La Cheetah Club, Glasgow · Sun, 22 Nov 2026
 - The Caley Bar, Edinburgh · Sat, 21 Nov 2026
@@ -25,10 +25,9 @@ David Barbarossa is a disco and balearic artist based in United Kingdom, with 21
 - La Cheetah Club, Glasgow · Sun, 8 Nov 2026
 - The Ivory Hotel, Glasgow · Fri, 6 Nov 2026
 - La Cheetah Club, Glasgow · Sun, 1 Nov 2026
-- La Cheetah Club, Glasgow · Sun, 25 Oct 2026
 
 ## Shares bills with
 
 OOFT, Fergus Clark, Percy Main
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davidbarbarossa/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davidbarbarossa/)*

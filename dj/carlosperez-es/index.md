@@ -1,6 +1,6 @@
 # Carlos Pérez
 
-Carlos Pérez is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Barraca, Valencia on Sat, 23 Jan 2027.
+Carlos Pérez is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Barraca, Valencia on Sat, 23 Jan 2027.
 
 Carlos Pérez is a techno and tech house artist based in Spain, with 19 gigs on soundcheck across Amsterdam, Barcelona, Berlin and London and 4 more. Often billed alongside Lino Fuso, K-Style and Cambric. Next up: Barraca, Valencia on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ Carlos Pérez is a techno and tech house artist based in Spain, with 19 gigs on 
 
 Lino Fuso, K-Style, Cambric
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carlosperez-es/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carlosperez-es/)*

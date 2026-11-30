@@ -1,6 +1,6 @@
 # Rubbermiro
 
-Rubbermiro is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - DTLA, Los Angeles on Fri, 15 Jan 2027.
+Rubbermiro is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - DTLA, Los Angeles on Fri, 15 Jan 2027.
 
 Rubbermiro is a techno and house artist, with 11 gigs on soundcheck across Los Angeles. Often billed alongside Frida Henson, AuruM. and Humongous Frog. Next up: TBA - DTLA, Los Angeles on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ Rubbermiro is a techno and house artist, with 11 gigs on soundcheck across Los A
 
 Frida Henson, AuruM., Humongous Frog
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rubbermiro/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rubbermiro/)*

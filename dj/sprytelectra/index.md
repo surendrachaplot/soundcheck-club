@@ -1,6 +1,6 @@
 # Spryt Electra
 
-Spryt Electra is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - The Handlebar, Oxford, South-east on Sun, 6 Dec 2026.
+Spryt Electra is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - The Handlebar, Oxford, South-east on Sun, 6 Dec 2026.
 
 Spryt Electra is a techno and electronica artist based in United Kingdom, with 4 gigs on soundcheck across Birmingham, Brighton, London and South East. Often billed alongside Bovine Boy, Best Boy Electric and Hugo. Next up: TBA - The Handlebar, Oxford, South East on Sun 6 Dec.
 
@@ -20,4 +20,4 @@ Spryt Electra is a techno and electronica artist based in United Kingdom, with 4
 
 Bovine Boy, Best Boy Electric, Hugo
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sprytelectra/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sprytelectra/)*

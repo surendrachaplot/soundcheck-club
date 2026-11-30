@@ -1,6 +1,6 @@
 # Mousse T.
 
-Mousse T. is a House and Disco artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Dome, Liverpool on Sat, 12 Dec 2026.
+Mousse T. is a House and Disco artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Dome, Liverpool on Sat, 12 Dec 2026.
 
 Mousse T. is a house and disco artist based in Germany, with 108 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Bali and 32 more. Often billed alongside Dave Lee, Horse Meat Disco and Melvo Baptiste. Next up: The Dome, Liverpool on Sat 12 Dec.
 
@@ -31,4 +31,4 @@ Mousse T. is a house and disco artist based in Germany, with 108 gigs on soundch
 
 Dave Lee, Horse Meat Disco, Melvo Baptiste
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mousset/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mousset/)*

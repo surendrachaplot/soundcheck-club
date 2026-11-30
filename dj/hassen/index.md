@@ -1,6 +1,6 @@
 # Hassen
 
-Hassen is a Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at ÆDEN, Berlin on Fri, 18 Dec 2026.
+Hassen is a Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ÆDEN, Berlin on Fri, 18 Dec 2026.
 
 Hassen is a techno artist based in Italy, with 1 gig on soundcheck across Berlin. Often billed alongside Alberto Tolo, BLØEM and Gabrielle (DE). Next up: ÆDEN, Berlin on Fri 18 Dec.
 
@@ -14,4 +14,4 @@ Hassen is a techno artist based in Italy, with 1 gig on soundcheck across Berlin
 
 Alberto Tolo, BLØEM, Gabrielle (DE)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hassen/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hassen/)*

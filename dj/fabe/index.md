@@ -1,6 +1,6 @@
 # Fabe
 
-Fabe is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at fabric, London on Fri, 18 Dec 2026.
+Fabe is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Fri, 18 Dec 2026.
 
 Fabe is a house and tech house artist based in Germany, with 115 gigs on soundcheck across Amsterdam, Atlanta, Bali and Barcelona and 32 more. Often billed alongside Lauren Lo Sung, Rich NXT and Sidney Charles. Next up: fabric, London on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ Fabe is a house and tech house artist based in Germany, with 115 gigs on soundch
 
 Lauren Lo Sung, Rich NXT, Sidney Charles
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fabe/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fabe/)*

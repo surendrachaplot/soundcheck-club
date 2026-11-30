@@ -1,14 +1,15 @@
 # Charlotte Lion
 
-Charlotte Lion is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at ://about blank, Berlin on Fri, 4 Dec 2026.
+Charlotte Lion is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at ://about blank, Berlin on Fri, 4 Dec 2026.
 
-Charlotte Lion is a techno and trance artist based in Germany, with 28 gigs on soundcheck across Baden W Rttemberg, Basel, Berlin and Hamburg and 2 more. Often billed alongside maniaclina, Stuckeyrella and Grace Thompson. Next up: ://about blank, Berlin on Fri 4 Dec.
+Charlotte Lion is a techno and trance artist based in Germany, with 29 gigs on soundcheck across Baden W Rttemberg, Basel, Berlin and Hamburg and 3 more. Often billed alongside maniaclina, Stuckeyrella and Grace Thompson. Next up: ://about blank, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | ://about blank | Berlin |
+| Sat, 5 Dec 2026 | Delgalleria - Espa | Helsinki |
 | Sat, 12 Dec 2026 | Elysia | Basel |
 | Sat, 12 Dec 2026 | Elysia | Basel |
 | Sat, 19 Dec 2026 | Tropi | Baden-w-rttemberg |
@@ -29,4 +30,4 @@ Charlotte Lion is a techno and trance artist based in Germany, with 28 gigs on s
 
 maniaclina, Stuckeyrella, Grace Thompson
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/charlottelion/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/charlottelion/)*

@@ -1,6 +1,6 @@
 # REC.000
 
-REC.000 is a Industrial and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TAG Culture Rome, Rome on Sat, 12 Dec 2026.
+REC.000 is a Industrial and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TAG Culture Rome, Rome on Sat, 12 Dec 2026.
 
 REC.000 is an industrial and techno artist based in Italy, with 1 gig on soundcheck across Rome. Often billed alongside Genetica and PRO G. Next up: TAG Culture Rome, Rome on Sat 12 Dec.
 
@@ -14,4 +14,4 @@ REC.000 is an industrial and techno artist based in Italy, with 1 gig on soundch
 
 Genetica, PRO G
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rec.000/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rec.000/)*

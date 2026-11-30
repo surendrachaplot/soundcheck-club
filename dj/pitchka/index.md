@@ -1,6 +1,6 @@
 # PITCHKA
 
-PITCHKA is a Pop and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Rubix Warehouse & Tetris Studios, Melbourne on Fri, 11 Dec 2026.
+PITCHKA is a Pop and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Rubix Warehouse & Tetris Studios, Melbourne on Fri, 11 Dec 2026.
 
 PITCHKA is a pop and house artist based in Australia, with 3 gigs on soundcheck across Melbourne. Often billed alongside Zalina, Aquenta and Deepa. Next up: Rubix Warehouse & Tetris Studios, Melbourne on Fri 11 Dec.
 
@@ -19,4 +19,4 @@ PITCHKA is a pop and house artist based in Australia, with 3 gigs on soundcheck 
 
 Zalina, Aquenta, Deepa
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pitchka/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pitchka/)*

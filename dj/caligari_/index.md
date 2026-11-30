@@ -1,6 +1,6 @@
 # Caligari_
 
-Caligari_ is a Dubstep and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Greyhound, London on Fri, 4 Dec 2026.
+Caligari_ is a Dubstep and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Greyhound, London on Fri, 4 Dec 2026.
 
 Caligari_ is a dubstep and techno artist based in United Kingdom, with 12 gigs on soundcheck across Edinburgh and London. Often billed alongside DR-O, Caldera and Labyrinthine. Next up: The Greyhound, London on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Caligari_ is a dubstep and techno artist based in United Kingdom, with 12 gigs o
 
 DR-O, Caldera, Labyrinthine
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/caligari_/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/caligari_/)*

@@ -1,6 +1,6 @@
 # Reeshy
 
-Reeshy is a House and Tech House artist with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Digital, Newcastle on Fri, 4 Dec 2026.
+Reeshy is a House and Tech House artist with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Digital, Newcastle on Fri, 4 Dec 2026.
 
 Reeshy is a house and tech house artist based in United Kingdom, with 127 gigs on soundcheck across Amsterdam, Austria, Barcelona and Birmingham and 19 more. Often billed alongside Enzo Siragusa, Laidlaw and Julian Anthony. Next up: Digital, Newcastle on Fri 4 Dec.
 
@@ -35,4 +35,4 @@ Reeshy is a house and tech house artist based in United Kingdom, with 127 gigs o
 
 Enzo Siragusa, Laidlaw, Julian Anthony
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/reeshy/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/reeshy/)*

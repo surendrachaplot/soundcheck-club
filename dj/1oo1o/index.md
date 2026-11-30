@@ -1,15 +1,17 @@
 # 1OO1O
 
-1OO1O is a Techno and Breakbeat artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Mexico City on Sat, 5 Dec 2026.
+1OO1O is a Techno and Breakbeat artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Mexico City on Sat, 5 Dec 2026.
 
-1OO1O is a techno and breakbeat artist based in Mexico, with 72 gigs on soundcheck across Bogotá, Denver, Guadalajara and Los Angeles and 10 more. Often billed alongside Regal86, Loris and Un Dilema. Next up: TBA, Mexico City on Sat 5 Dec.
+1OO1O is a techno and breakbeat artist based in Mexico, with 74 gigs on soundcheck across Bogotá, Denver, Guadalajara and Los Angeles and 12 more. Often billed alongside Regal86, Loris and Un Dilema. Next up: TBA, Mexico City on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | TBA | Mexico City |
+| Fri, 11 Dec 2026 | Club Daphnia | Osaka |
 | Fri, 18 Dec 2026 | Heim Shanghai | Shanghai |
+| Sat, 19 Dec 2026 | Cakeshop | Seoul |
 | Fri, 25 Dec 2026 | OIL Club | Shenzhen |
 
 ## Recently played
@@ -27,4 +29,4 @@
 
 Regal86, Loris, Un Dilema
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/1oo1o/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/1oo1o/)*

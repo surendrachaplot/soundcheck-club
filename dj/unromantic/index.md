@@ -1,6 +1,6 @@
 # Unromantic
 
-Unromantic is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Toms Hamburg, Hamburg on Sat, 12 Dec 2026.
+Unromantic is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Toms Hamburg, Hamburg on Sat, 12 Dec 2026.
 
 Unromantic is a techno and trance artist based in Germany, with 20 gigs on soundcheck across Berlin, Hamburg and Wroclaw. Often billed alongside TWOFACEDKIMMY, TMB and AH-N!CE. Next up: Toms Hamburg, Hamburg on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Unromantic is a techno and trance artist based in Germany, with 20 gigs on sound
 
 TWOFACEDKIMMY, TMB (1), AH-N!CE
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/unromantic/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/unromantic/)*

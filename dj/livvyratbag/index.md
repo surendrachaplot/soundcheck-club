@@ -1,6 +1,6 @@
 # Livvy Ratbag
 
-Livvy Ratbag is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Bird, Perth on Sat, 5 Dec 2026.
+Livvy Ratbag is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Bird, Perth on Sat, 5 Dec 2026.
 
 Livvy Ratbag is a house and acid artist based in Australia, with 3 gigs on soundcheck across Perth. Often billed alongside BASHKKA, Basic Mind and DJ Sliding Doors. Next up: The Bird, Perth on Sat 5 Dec.
 
@@ -19,4 +19,4 @@ Livvy Ratbag is a house and acid artist based in Australia, with 3 gigs on sound
 
 BASHKKA, Basic Mind, DJ Sliding Doors
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/livvyratbag/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/livvyratbag/)*

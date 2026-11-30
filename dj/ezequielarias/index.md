@@ -1,6 +1,6 @@
 # Ezequiel Arias
 
-Ezequiel Arias is a Progressive House and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The River Hotel, Perth on Sun, 24 Jan 2027.
+Ezequiel Arias is a Progressive House and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The River Hotel, Perth on Sun, 24 Jan 2027.
 
 Ezequiel Arias is a progressive house and house artist based in Argentina, with 72 gigs on soundcheck across Amsterdam, Baltimore, Barcelona and Budapest and 26 more. Often billed alongside Jody Wisternoff, Romain Garcia and Dosem. Next up: The River Hotel, Perth on Sun 24 Jan.
 
@@ -26,4 +26,4 @@ Ezequiel Arias is a progressive house and house artist based in Argentina, with 
 
 Jody Wisternoff, Romain Garcia, Dosem
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ezequielarias/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ezequielarias/)*

@@ -1,18 +1,18 @@
 # Alex Sharp
 
-Alex Sharp is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at John Doe, Amsterdam on Sun, 29 Nov 2026.
+Alex Sharp is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Supperclub Cruise, Amsterdam on Sat, 5 Dec 2026.
 
-Alex Sharp is a techno and tech house artist based in Romania, with 359 gigs on soundcheck across Amsterdam, Barcelona, London and Sao Paulo. Often billed alongside Lino Fuso, SOROUSH and Main Identity. Next up: John Doe, Amsterdam on Sun 29 Nov.
+Alex Sharp is a techno and tech house artist based in Romania, with 359 gigs on soundcheck across Amsterdam, Barcelona, London and Sao Paulo. Often billed alongside Lino Fuso, SOROUSH and Main Identity. Next up: Supperclub Cruise, Amsterdam on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | John Doe | Amsterdam |
 | Sat, 5 Dec 2026 | Supperclub Cruise | Amsterdam |
 
 ## Recently played
 
+- John Doe, Amsterdam · Sun, 29 Nov 2026
 - John Doe, Amsterdam · Sun, 22 Nov 2026
 - John Doe, Amsterdam · Sun, 15 Nov 2026
 - John Doe, Amsterdam · Sun, 8 Nov 2026
@@ -20,10 +20,9 @@ Alex Sharp is a techno and tech house artist based in Romania, with 359 gigs on 
 - John Doe, Amsterdam · Fri, 30 Oct 2026
 - John Doe, Amsterdam · Sun, 25 Oct 2026
 - John Doe, Amsterdam · Fri, 23 Oct 2026
-- John Doe, Amsterdam · Wed, 21 Oct 2026
 
 ## Shares bills with
 
 Lino Fuso, SOROUSH, Main Identity
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/asharp-nl/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/asharp-nl/)*

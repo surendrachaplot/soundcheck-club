@@ -1,6 +1,6 @@
 # Atdge Seoul
 
-Atdge Seoul is a music venue in Seoul with 16 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Guerilla Event: KYVU, New Identity (Tokyo)" on Tue, 1 Dec 2026.
+Atdge Seoul is a music venue in Seoul with 16 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Guerilla Event: KYVU, New Identity (Tokyo)" on Tue, 1 Dec 2026.
 
 Atdge Seoul is a music venue in Seoul listed on soundcheck. 16 upcoming gigs, with line-ups including AL.P0, Andriy K., Cozyhoon and E3 and 2 more. See dates, start times and who's playing. 29, Bogwang-ro 59-gil, Yongsan-gu, Seoul.
 
@@ -23,4 +23,4 @@ Atdge Seoul is a music venue in Seoul listed on soundcheck. 16 upcoming gigs, wi
 
 29, Bogwang-ro 59-gil, Yongsan-gu, Seoul, Seoul
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/atdge-seoul/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/atdge-seoul/)*

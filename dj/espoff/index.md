@@ -1,6 +1,6 @@
 # espoff
 
-espoff is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at MONKEY LOVE, Warsaw on Thu, 31 Dec 2026.
+espoff is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at MONKEY LOVE, Warsaw on Thu, 31 Dec 2026.
 
 espoff is a house and disco artist based in Poland, with 28 gigs on soundcheck across Warsaw. Often billed alongside Easy Audio, bart ender and MT-V. Next up: MONKEY LOVE, Warsaw on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ espoff is a house and disco artist based in Poland, with 28 gigs on soundcheck a
 
 Easy Audio, bart ender, MT-V
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/espoff/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/espoff/)*

@@ -1,6 +1,6 @@
 # Laura Palmer
 
-Laura Palmer is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Transformator, Wroclaw on Thu, 31 Dec 2026.
+Laura Palmer is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Transformator, Wroclaw on Thu, 31 Dec 2026.
 
 Laura Palmer is a techno and electronica artist based in Italy, with 12 gigs on soundcheck across Krakow, Rome, Warsaw and Wroclaw. Often billed alongside VRAXX, AMBAM and Adnable. Next up: Transformator, Wroclaw on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Laura Palmer is a techno and electronica artist based in Italy, with 12 gigs on 
 
 VRAXX, AMBAM, Adnable
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/laurapalmer/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/laurapalmer/)*

@@ -1,6 +1,6 @@
 # L.zwo
 
-L.zwo is a Techno and Trance artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Flanders Expo Centre, Ghent on Sat, 5 Dec 2026.
+L.zwo is a Techno and Trance artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Flanders Expo Centre, Ghent on Sat, 5 Dec 2026.
 
 L.zwo is a techno and trance artist based in Germany, with 117 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 25 more. Often billed alongside 2HOT2PLAY, Antonym and OCIN. Next up: Flanders Expo Centre, Ghent on Sat 5 Dec.
 
@@ -33,4 +33,4 @@ L.zwo is a techno and trance artist based in Germany, with 117 gigs on soundchec
 
 2HOT2PLAY, Antonym, OCIN
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/l.zwo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/l.zwo/)*

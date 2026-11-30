@@ -1,17 +1,18 @@
 # Doma
 
-Doma is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Fri, 13 Nov 2026. Next at Nordstern, Basel on Fri, 13 Nov 2026.
+Doma is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Palazzo Permanens, Budapest on Fri, 4 Dec 2026.
 
-Doma is a techno and trance artist based in Germany, with 67 gigs on soundcheck across Basel, Freiburg, Geneva and Karlsruhe and 6 more. Often billed alongside Kobosil, Alex Nantaya and CALLUSH. Next up: Nordstern, Basel on Fri 13 Nov.
+Doma is a techno and trance artist based in Germany, with 68 gigs on soundcheck across Basel, Budapest, Freiburg and Geneva and 7 more. Often billed alongside Kobosil, Alex Nantaya and CALLUSH. Next up: Palazzo Permanens, Budapest on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 13 Nov 2026 | Nordstern | Basel |
+| Fri, 4 Dec 2026 | Palazzo Permanens | Budapest |
 
 ## Recently played
 
+- Nordstern, Basel · Fri, 13 Nov 2026
 - Nué Seoul, Seoul · Sat, 24 Oct 2026
 - Labor5, Zurich · Fri, 29 May 2026
 - Zinkbad Eventhalle, Zurich · Fri, 1 May 2026
@@ -19,10 +20,9 @@ Doma is a techno and trance artist based in Germany, with 67 gigs on soundcheck 
 - Kraftwerk, Zurich · Sat, 7 Feb 2026
 - Nordstern, Basel · Sat, 20 Dec 2025
 - Nordstern, Basel · Fri, 21 Nov 2025
-- Der Hirsch, Nürnberg · Fri, 7 Nov 2025
 
 ## Shares bills with
 
 Kobosil, Alex Nantaya, CALLUSH
 
-*Updated Fri, 13 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/doma-ch/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/doma-ch/)*

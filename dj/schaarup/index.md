@@ -1,6 +1,6 @@
 # SCHAARUP
 
-SCHAARUP is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Culture Box, Copenhagen on Sat, 23 Jan 2027.
+SCHAARUP is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Culture Box, Copenhagen on Sat, 23 Jan 2027.
 
 SCHAARUP is a house and techno artist based in Denmark, with 91 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cologne and 5 more. Often billed alongside Baime, Aja Gulris and NILU. Next up: Culture Box, Copenhagen on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ SCHAARUP is a house and techno artist based in Denmark, with 91 gigs on soundche
 
 Baime, Aja Gulris, NILU
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/schaarup/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/schaarup/)*

@@ -1,6 +1,6 @@
 # Mala
 
-Mala is a Dubstep and Bass artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at fabric, London on Fri, 4 Dec 2026.
+Mala is a Dubstep and Bass artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Fri, 4 Dec 2026.
 
 Mala is a dubstep and bass artist based in United Kingdom, with 126 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Auckland and 46 more. Often billed alongside Mia Koden, SGT Pokes and Kode9. Next up: fabric, London on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Mala is a dubstep and bass artist based in United Kingdom, with 126 gigs on soun
 
 Mia Koden, SGT Pokes, Kode9
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mala/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mala/)*

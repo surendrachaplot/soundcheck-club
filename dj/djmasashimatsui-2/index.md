@@ -1,6 +1,6 @@
 # DJ MASASHI MATSUI
 
-DJ MASASHI MATSUI is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Solfa, Tokyo on Thu, 10 Dec 2026.
+DJ MASASHI MATSUI is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Solfa, Tokyo on Thu, 10 Dec 2026.
 
 DJ MASASHI MATSUI is a house and acid artist based in Japan, with 3 gigs on soundcheck across Tokyo. Often billed alongside Arao, KASHIWAGI and Krankent. Next up: Solfa, Tokyo on Thu 10 Dec.
 
@@ -19,4 +19,4 @@ DJ MASASHI MATSUI is a house and acid artist based in Japan, with 3 gigs on soun
 
 Arao, KASHIWAGI, Krankent
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djmasashimatsui-2/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djmasashimatsui-2/)*

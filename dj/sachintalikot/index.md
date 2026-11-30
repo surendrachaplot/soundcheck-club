@@ -1,6 +1,6 @@
 # SACHIN TALIKOT
 
-SACHIN TALIKOT is a Minimal and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Taco Kat, Orlando on Fri, 11 Dec 2026.
+SACHIN TALIKOT is a Minimal and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Taco Kat, Orlando on Fri, 11 Dec 2026.
 
 SACHIN TALIKOT is a minimal and deep house artist based in United States of America, with 28 gigs on soundcheck across Miami, New York City, Orlando and Tampa Bay. Often billed alongside Andravida, Cataclisma and Diana NC. Next up: Taco Kat, Orlando on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ SACHIN TALIKOT is a minimal and deep house artist based in United States of Amer
 
 Andravida, Cataclisma, Diana NC
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sachintalikot/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sachintalikot/)*

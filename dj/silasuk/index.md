@@ -1,6 +1,6 @@
 # SILAS (UK)
 
-SILAS (UK) is a Tech House and Grime artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Kizuna, London on Fri, 18 Dec 2026.
+SILAS (UK) is a Tech House and Grime artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kizuna, London on Fri, 18 Dec 2026.
 
 SILAS (UK) is a tech house and grime artist, with 2 gigs on soundcheck across Brighton and London. Often billed alongside Boylan, P Jam and Paul Hilditch. Next up: Kizuna, London on Fri 18 Dec.
 
@@ -18,4 +18,4 @@ SILAS (UK) is a tech house and grime artist, with 2 gigs on soundcheck across Br
 
 Boylan, P Jam, Paul Hilditch
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/silasuk/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/silasuk/)*

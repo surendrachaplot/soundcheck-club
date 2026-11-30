@@ -1,6 +1,6 @@
 # CHRYSALIS
 
-CHRYSALIS is a Club and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at ZeyZey, Miami on Thu, 3 Dec 2026.
+CHRYSALIS is a Club and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ZeyZey, Miami on Thu, 3 Dec 2026.
 
 CHRYSALIS is a club and house artist based in United States of America, with 53 gigs on soundcheck across Amsterdam, Los Angeles, Miami and New Orleans and 3 more. Often billed alongside Cquestt, Alxander Ivey and Silhouwet. Next up: ZeyZey, Miami on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ CHRYSALIS is a club and house artist based in United States of America, with 53 
 
 Cquestt, Alxander Ivey, Silhouwet
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chrysalis/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chrysalis/)*

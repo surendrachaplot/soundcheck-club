@@ -1,6 +1,6 @@
 # Roland Gonzales
 
-Roland Gonzales is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at 416 Snack Bar, Toronto on Tue, 15 Dec 2026.
+Roland Gonzales is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at 416 Snack Bar, Toronto on Tue, 15 Dec 2026.
 
 Roland Gonzales is a house and disco artist based in Canada, with 148 gigs on soundcheck across Kyoto, Montreal, New York City and Toronto and 1 more. Often billed alongside Sakiko Nagai, Toronto Hustle and Gil Masuda. Next up: 416 Snack Bar, Toronto on Tue 15 Dec.
 
@@ -25,4 +25,4 @@ Roland Gonzales is a house and disco artist based in Canada, with 148 gigs on so
 
 Sakiko Nagai, Toronto Hustle, Gil Masuda
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rolandgonzales/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rolandgonzales/)*

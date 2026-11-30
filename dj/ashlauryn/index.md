@@ -1,6 +1,6 @@
 # Ash Lauryn
 
-Ash Lauryn is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Art Club, Houston on Fri, 4 Dec 2026.
+Ash Lauryn is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Art Club, Houston on Fri, 4 Dec 2026.
 
 Ash Lauryn is a house and techno artist based in United States of America, with 154 gigs on soundcheck across Amsterdam, Atlanta, Austin and Baltimore and 40 more. Often billed alongside The AM/AMX, JADALAREIGN and Kai Alce. Next up: Art Club, Houston on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Ash Lauryn is a house and techno artist based in United States of America, with 
 
 The AM/AMX, JADALAREIGN, Kai Alce
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ashlauryn/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ashlauryn/)*

@@ -1,6 +1,6 @@
 # Pogsta
 
-Pogsta is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - SECRET, Washington DC on Fri, 8 Jan 2027.
+Pogsta is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - SECRET, Washington DC on Fri, 8 Jan 2027.
 
 Pogsta is a techno and house artist based in United States of America, with 8 gigs on soundcheck across Baltimore and Washington DC. Often billed alongside Machin3lf, BENLOGIK and Bastet (US). Next up: TBA - SECRET, Washington DC on Fri 8 Jan.
 
@@ -24,4 +24,4 @@ Pogsta is a techno and house artist based in United States of America, with 8 gi
 
 Machin3lf, BENLOGIK, Bastet (US)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pogsta/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pogsta/)*

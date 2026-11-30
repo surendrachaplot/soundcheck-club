@@ -1,6 +1,6 @@
 # Terva
 
-Terva is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Käärmeenpesä, Helsinki on Thu, 31 Dec 2026.
+Terva is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Käärmeenpesä, Helsinki on Thu, 31 Dec 2026.
 
 Terva is an electronic artist based in Finland, with 1 gig on soundcheck across Helsinki. Often billed alongside Annigato, Nikolucky and P o B. Next up: Käärmeenpesä, Helsinki on Thu 31 Dec.
 
@@ -14,4 +14,4 @@ Terva is an electronic artist based in Finland, with 1 gig on soundcheck across 
 
 Annigato, Nikolucky, P o B
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/terva/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/terva/)*

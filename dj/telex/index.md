@@ -1,6 +1,6 @@
 # Telex
 
-Telex is a Garage and Dubstep artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Dalston Den, London on Fri, 11 Dec 2026.
+Telex is a Garage and Dubstep artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Dalston Den, London on Fri, 11 Dec 2026.
 
 Telex is a garage and dubstep artist based in United Kingdom, with 1 gig on soundcheck across London. Often billed alongside Donnie on a Bike, Nou (UK) and jude. Next up: Dalston Den, London on Fri 11 Dec.
 
@@ -14,4 +14,4 @@ Telex is a garage and dubstep artist based in United Kingdom, with 1 gig on soun
 
 Donnie on a Bike, Nou (UK), jude
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/telex/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/telex/)*

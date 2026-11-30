@@ -1,6 +1,6 @@
 # New Century Locker
 
-New Century Locker is a music venue in Manchester with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Y U QT" on Fri, 4 Dec 2026.
+New Century Locker is a music venue in Manchester with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Y U QT" on Fri, 4 Dec 2026.
 
 New Century Locker is a music venue in Manchester listed on soundcheck. 8 upcoming gigs, with line-ups including 1991 (UK), Charlie Bones, Egyptian Lover and Hannah Holland and 2 more. See dates, start times and who's playing. 34 Hanover St Manchester M4 4AH.
 
@@ -21,4 +21,4 @@ New Century Locker is a music venue in Manchester listed on soundcheck. 8 upcomi
 
 34 Hanover St Manchester M4 4AH, Manchester
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/new-century-locker/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/new-century-locker/)*

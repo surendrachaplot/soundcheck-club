@@ -1,8 +1,8 @@
 # SLVL
 
-SLVL is a Techno and Industrial artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
+SLVL is a Techno and Industrial artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
 
-SLVL is a techno and industrial artist based in Netherlands, with 99 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Beijing and 39 more. Often billed alongside KLOFAMA, KRUELTY and KARAH. Next up: Zenith - Die Kulturhalle, Munich on Sat 5 Dec.
+SLVL is a techno and industrial artist based in Netherlands, with 100 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Beijing and 40 more. Often billed alongside KLOFAMA, KRUELTY and KARAH. Next up: Zenith - Die Kulturhalle, Munich on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -16,6 +16,7 @@ SLVL is a techno and industrial artist based in Netherlands, with 99 gigs on sou
 | Thu, 31 Dec 2026 | Garage Klub | Antwerp |
 | Thu, 31 Dec 2026 | Afas Live | Amsterdam |
 | Fri, 14 May 2027 | De Plas | Belgium |
+| Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 
 ## Recently played
 
@@ -32,4 +33,4 @@ SLVL is a techno and industrial artist based in Netherlands, with 99 gigs on sou
 
 KLOFAMA, KRUELTY, KARAH
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/slvl/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/slvl/)*

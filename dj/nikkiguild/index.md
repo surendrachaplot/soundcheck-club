@@ -1,6 +1,6 @@
 # Nikki Guild
 
-Nikki Guild is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Bongo Club, Edinburgh on Sat, 26 Dec 2026.
+Nikki Guild is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Bongo Club, Edinburgh on Sat, 26 Dec 2026.
 
 Nikki Guild is a house and disco artist based in United Kingdom, with 22 gigs on soundcheck across Edinburgh. Often billed alongside ona:v, Iona.Violet and Jedda. Next up: The Bongo Club, Edinburgh on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Nikki Guild is a house and disco artist based in United Kingdom, with 22 gigs on
 
 ona:v, Iona.Violet, Jedda
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nikkiguild/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nikkiguild/)*

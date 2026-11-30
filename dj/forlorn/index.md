@@ -1,6 +1,6 @@
 # forlorn
 
-forlorn is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Jolene, Copenhagen on Fri, 4 Dec 2026.
+forlorn is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Jolene, Copenhagen on Fri, 4 Dec 2026.
 
 forlorn is an experimental and techno artist, with 15 gigs on soundcheck across Atlanta, Copenhagen, Malmo and Prague. Often billed alongside Cirkeline, Dungeon Acid and Suzie The Cockroach. Next up: Jolene, Copenhagen on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ forlorn is an experimental and techno artist, with 15 gigs on soundcheck across 
 
 Cirkeline, Dungeon Acid, Suzie The Cockroach
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/forlorn/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/forlorn/)*

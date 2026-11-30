@@ -1,6 +1,6 @@
 # DJ SAMOA
 
-DJ SAMOA is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Aguaverde Wine Lodge , Uruguay on Tue, 5 Jan 2027.
+DJ SAMOA is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Aguaverde Wine Lodge , Uruguay on Tue, 5 Jan 2027.
 
 DJ SAMOA is an electronic artist based in Uruguay, with 1 gig on soundcheck across Uruguay. Often billed alongside Deep Mariano, Gulp and Manglus. Next up: TBA - Aguaverde Wine Lodge , Uruguay on Tue 5 Jan.
 
@@ -14,4 +14,4 @@ DJ SAMOA is an electronic artist based in Uruguay, with 1 gig on soundcheck acro
 
 Deep Mariano, Gulp, Manglus
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djsamoa/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djsamoa/)*

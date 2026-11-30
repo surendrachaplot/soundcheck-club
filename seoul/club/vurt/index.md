@@ -1,6 +1,6 @@
 # vurt.
 
-vurt. is a music venue in Seoul with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Astral Industries x vurt. Part 1" on Sat, 5 Dec 2026.
+vurt. is a music venue in Seoul with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Astral Industries x vurt. Part 1" on Sat, 5 Dec 2026.
 
 vurt. is a music venue in Seoul listed on soundcheck. 7 upcoming gigs, with line-ups including Ario, Atsushi Maeda, Compuma and DJ Yazi and 2 more. See dates, start times and who's playing. 11, Dongmak-ro, Mapo-gu, Seoul, South Korea..
 
@@ -20,4 +20,4 @@ vurt. is a music venue in Seoul listed on soundcheck. 7 upcoming gigs, with line
 
 11, Dongmak-ro, Mapo-gu, Seoul, South Korea., Seoul
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/vurt/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/vurt/)*

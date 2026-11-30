@@ -1,6 +1,6 @@
 # Cheh
 
-Cheh is a Dancehall and Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Kongresai, Vilnius on Fri, 4 Dec 2026.
+Cheh is a Dancehall and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kongresai, Vilnius on Fri, 4 Dec 2026.
 
 Cheh is a dancehall and disco artist based in Lebanon, with 2 gigs on soundcheck across Vilnius. Often billed alongside Atgaiva, Bena and Chameleonas. Next up: Kongresai, Vilnius on Fri 4 Dec.
 
@@ -18,4 +18,4 @@ Cheh is a dancehall and disco artist based in Lebanon, with 2 gigs on soundcheck
 
 Atgaiva, Bena, Chameleonas
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cheh/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cheh/)*

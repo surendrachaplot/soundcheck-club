@@ -1,6 +1,6 @@
 # MIX TOKYO DJ PARTY 'NEO' at ZEROTOKYO
 
-MIX TOKYO DJ PARTY 'NEO' at ZEROTOKYO on Sat 27 Feb, Tokyo. 3 artists: Aiobahn, Fra and NOR. See the line-up on soundcheck.
+MIX TOKYO DJ PARTY 'NEO' at ZEROTOKYO on Sat 27 Feb, Tokyo. 3 artists: Aiobahn, Fra and NOR. Club. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

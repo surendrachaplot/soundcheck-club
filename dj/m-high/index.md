@@ -1,6 +1,6 @@
 # M-High
 
-M-High is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Klokgebouw, Eindhoven on Sat, 12 Dec 2026.
+M-High is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Klokgebouw, Eindhoven on Sat, 12 Dec 2026.
 
 M-High is a house and tech house artist based in Netherlands, with 199 gigs on soundcheck across Amsterdam, Austin, Bangkok and Barcelona and 40 more. Often billed alongside Prunk, Job de Jong and Jamback. Next up: Klokgebouw, Eindhoven on Sat 12 Dec.
 
@@ -30,4 +30,4 @@ M-High is a house and tech house artist based in Netherlands, with 199 gigs on s
 
 Prunk, Job de Jong, Jamback
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/m-high/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/m-high/)*

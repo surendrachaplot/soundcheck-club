@@ -1,6 +1,6 @@
 # Ms. Renegade
 
-Ms. Renegade is a Breakbeat and Bass artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Fållan, Stockholm on Fri, 22 Jan 2027.
+Ms. Renegade is a Breakbeat and Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Fållan, Stockholm on Fri, 22 Jan 2027.
 
 Ms. Renegade is a breakbeat and bass artist based in Sweden, with 17 gigs on soundcheck across Gothenburg, London and Stockholm. Often billed alongside FANNY (SE), Marble and Namasenda. Next up: Fållan, Stockholm on Fri 22 Jan.
 
@@ -25,4 +25,4 @@ Ms. Renegade is a breakbeat and bass artist based in Sweden, with 17 gigs on sou
 
 FANNY (SE), Marble, Namasenda
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ms.renegade/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ms.renegade/)*

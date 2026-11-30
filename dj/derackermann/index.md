@@ -1,6 +1,6 @@
 # der Ackermann
 
-der Ackermann is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Kater, Berlin on Thu, 10 Dec 2026.
+der Ackermann is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Kater, Berlin on Thu, 10 Dec 2026.
 
 der Ackermann is a house and tech house artist based in Germany, with 2 gigs on soundcheck across Berlin. Often billed alongside Gebrüder Teichmann, HANNAHHANSEN and Steve Challier. Next up: Kater, Berlin on Thu 10 Dec.
 
@@ -15,4 +15,4 @@ der Ackermann is a house and tech house artist based in Germany, with 2 gigs on 
 
 Gebrüder Teichmann, HANNAHHANSEN, Steve Challier
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/derackermann/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/derackermann/)*

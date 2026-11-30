@@ -1,6 +1,6 @@
 # Gilla Band
 
-Gilla Band is a Post-Punk and EBM artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Subzero, Prague on Sun, 31 Jan 2027.
+Gilla Band is a Post-Punk and EBM artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Subzero, Prague on Sun, 31 Jan 2027.
 
 Gilla Band is a post-punk and ebm artist, with 6 gigs on soundcheck across Bristol, London, Los Angeles and Nantes and 1 more. Often billed alongside Butch Kassidy, Warmduscher and Alex G. Next up: Subzero, Prague on Sun 31 Jan.
 
@@ -22,4 +22,4 @@ Gilla Band is a post-punk and ebm artist, with 6 gigs on soundcheck across Brist
 
 Butch Kassidy, Warmduscher, Alex G
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gillaband/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gillaband/)*

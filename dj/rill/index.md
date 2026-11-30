@@ -1,6 +1,6 @@
 # Rill
 
-Rill is a Techno and Breakbeat artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at MODULE, Copenhagen on Fri, 4 Dec 2026.
+Rill is a Techno and Breakbeat artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at MODULE, Copenhagen on Fri, 4 Dec 2026.
 
 Rill is a techno and breakbeat artist based in Germany, with 68 gigs on soundcheck across Berlin, Copenhagen, Düsseldorf and Edinburgh and 13 more. Often billed alongside Reka Zalan, Hang Aoki and Hanna Baertig. Next up: MODULE, Copenhagen on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Rill is a techno and breakbeat artist based in Germany, with 68 gigs on soundche
 
 Reka Zalan, Hang Aoki, Hanna Baertig
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rill/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rill/)*

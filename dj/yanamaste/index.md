@@ -1,6 +1,6 @@
 # Yanamaste
 
-Yanamaste is a Techno and House artist with 16 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Gare Porto, Porto on Mon, 30 Nov 2026.
+Yanamaste is a Techno and House artist with 16 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Gare Porto, Porto on Mon, 30 Nov 2026.
 
 Yanamaste is a techno and house artist based in Georgia, with 280 gigs on soundcheck across Alicante, Amsterdam, Athens and Atlanta and 81 more. Often billed alongside Alarico, Chlär and Grace Dahl. Next up: Gare Porto, Porto on Mon 30 Nov.
 
@@ -36,4 +36,4 @@ Yanamaste is a techno and house artist based in Georgia, with 280 gigs on soundc
 
 Alarico, Chlär, Grace Dahl
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yanamaste/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yanamaste/)*

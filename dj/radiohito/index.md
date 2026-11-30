@@ -1,14 +1,13 @@
 # Radio Hito
 
-Radio Hito is a Experimental and Electro artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Botanique, Brussels on Sat, 28 Nov 2026.
+Radio Hito is a Experimental and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Communale Saint-Ouen, Paris on Thu, 10 Dec 2026.
 
-Radio Hito is an experimental and electro artist based in Belgium, with 21 gigs on soundcheck across Amsterdam, Athens, Berlin and Bristol and 6 more. Often billed alongside Kyoka, Midori Hirano and Tomoko Sauvage. Next up: Botanique, Brussels on Sat 28 Nov.
+Radio Hito is an experimental and electro artist based in Belgium, with 21 gigs on soundcheck across Amsterdam, Athens, Berlin and Bristol and 6 more. Often billed alongside Kyoka, Midori Hirano and Tomoko Sauvage. Next up: Communale Saint-Ouen, Paris on Thu 10 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Botanique | Brussels |
 | Thu, 10 Dec 2026 | Communale Saint-Ouen | Paris |
 
 ## Recently played
@@ -26,4 +25,4 @@ Radio Hito is an experimental and electro artist based in Belgium, with 21 gigs 
 
 Kyoka, Midori Hirano, Tomoko Sauvage
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/radiohito/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/radiohito/)*

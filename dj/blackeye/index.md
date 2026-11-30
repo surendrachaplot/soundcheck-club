@@ -1,6 +1,6 @@
 # Black Eye
 
-Black Eye is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Clock Factory, Bristol on Thu, 31 Dec 2026.
+Black Eye is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Clock Factory, Bristol on Thu, 31 Dec 2026.
 
 Black Eye is a drum & bass and jungle artist based in Iran, with 1 gig on soundcheck across Bristol. Often billed alongside Amelia Leigh, DJ S (UK) and Deselecta. Next up: Clock Factory, Bristol on Thu 31 Dec.
 
@@ -14,4 +14,4 @@ Black Eye is a drum & bass and jungle artist based in Iran, with 1 gig on soundc
 
 Amelia Leigh, DJ S (UK), Deselecta
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/blackeye/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/blackeye/)*

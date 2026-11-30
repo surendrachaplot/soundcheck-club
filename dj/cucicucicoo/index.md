@@ -1,6 +1,6 @@
 # cuci cuci coo
 
-cuci cuci coo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at renae, Manchester on Sat, 19 Dec 2026.
+cuci cuci coo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at renae, Manchester on Sat, 19 Dec 2026.
 
 cuci cuci coo is a techno and house artist based in United Kingdom, with 7 gigs on soundcheck across Liverpool and Manchester. Often billed alongside Andriy K., Archypness and colell. Next up: renae, Manchester on Sat 19 Dec.
 
@@ -23,4 +23,4 @@ cuci cuci coo is a techno and house artist based in United Kingdom, with 7 gigs 
 
 Andriy K., Archypness, colell
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cucicucicoo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cucicucicoo/)*

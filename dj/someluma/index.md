@@ -1,6 +1,6 @@
 # Someluma
 
-Someluma is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Village Underground Lisboa, Lisbon on Mon, 7 Dec 2026.
+Someluma is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Village Underground Lisboa, Lisbon on Mon, 7 Dec 2026.
 
 Someluma is a techno and house artist based in Portugal, with 1 gig on soundcheck across Lisbon. Often billed alongside kazarov. Next up: Village Underground Lisboa, Lisbon on Mon 7 Dec.
 
@@ -14,4 +14,4 @@ Someluma is a techno and house artist based in Portugal, with 1 gig on soundchec
 
 kazarov
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/someluma/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/someluma/)*

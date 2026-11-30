@@ -1,6 +1,6 @@
 # Barrio Cafe
 
-Barrio Cafe is a music venue in Brussels with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "Brussels Rave Night: Hard Frequencies" on Fri, 11 Dec 2026.
+Barrio Cafe is a music venue in Brussels with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "Brussels Rave Night: Hard Frequencies" on Fri, 11 Dec 2026.
 
 Barrio Cafe is a music venue in Brussels listed on soundcheck. 1 upcoming gig, with line-ups including Insolence and Minopolska. See dates, start times and who's playing. Pl. de la Chapelle 6, 1000 Bruxelles, Belgium.
 
@@ -14,4 +14,4 @@ Barrio Cafe is a music venue in Brussels listed on soundcheck. 1 upcoming gig, w
 
 Pl. de la Chapelle 6, 1000 Bruxelles, Belgium, Brussels
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/brussels/club/barrio-cafe/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/brussels/club/barrio-cafe/)*

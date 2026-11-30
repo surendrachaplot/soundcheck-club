@@ -1,6 +1,6 @@
 # Drugstore Beograd
 
-Drugstore Beograd is a music venue in Belgrade with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "BLACK IDOL X NIT" on Wed, 2 Dec 2026.
+Drugstore Beograd is a music venue in Belgrade with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "BLACK IDOL X NIT" on Wed, 2 Dec 2026.
 
 Drugstore Beograd is a music venue in Belgrade listed on soundcheck. 5 upcoming gigs, with line-ups including .Paragon, Alarico, aleksssa and Ana Rs and 2 more. See dates, start times and who's playing. Bulevar Despota Stefana 115 - Poenkareova.
 
@@ -18,4 +18,4 @@ Drugstore Beograd is a music venue in Belgrade listed on soundcheck. 5 upcoming 
 
 Bulevar Despota Stefana 115 - Poenkareova, Belgrade
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/drugstore-beograd/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/drugstore-beograd/)*

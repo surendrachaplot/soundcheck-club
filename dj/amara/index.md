@@ -1,14 +1,15 @@
 # amara
 
-amara is a Club and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Klokgebouw, Eindhoven on Thu, 31 Dec 2026.
+amara is a Club and Electro artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Klokgebouw, Eindhoven on Thu, 31 Dec 2026.
 
-amara is a club and electro artist based in Spain, with 25 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Eindhoven and 4 more. Often billed alongside T.NO, awhlkuhn and KLOFAMA. Next up: Klokgebouw, Eindhoven on Thu 31 Dec.
+amara is a club and electro artist based in Spain, with 26 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Eindhoven and 4 more. Often billed alongside KLOFAMA, SANTØS and T.NO. Next up: Klokgebouw, Eindhoven on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 31 Dec 2026 | Klokgebouw | Eindhoven |
+| Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ amara is a club and electro artist based in Spain, with 25 gigs on soundcheck ac
 
 ## Shares bills with
 
-T.NO, awhlkuhn, KLOFAMA
+KLOFAMA, SANTØS, T.NO
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amara/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amara/)*

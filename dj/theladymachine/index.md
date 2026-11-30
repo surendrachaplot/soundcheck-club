@@ -1,14 +1,13 @@
 # The Lady Machine
 
-The Lady Machine is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tokonoma Club, Frankfurt on Fri, 27 Nov 2026.
+The Lady Machine is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at RSO.BERLIN, Berlin on Sat, 5 Dec 2026.
 
-The Lady Machine is a techno and house artist based in Brazil, with 221 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 55 more. Often billed alongside Freddy K, Blasha & Allatt and DVS1. Next up: Tokonoma Club, Frankfurt on Fri 27 Nov.
+The Lady Machine is a techno and house artist based in Brazil, with 221 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 55 more. Often billed alongside Freddy K, Blasha & Allatt and DVS1. Next up: RSO.BERLIN, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Tokonoma Club | Frankfurt |
 | Sat, 5 Dec 2026 | RSO.BERLIN | Berlin |
 | Fri, 11 Dec 2026 | FVTVR | Paris |
 | Sat, 19 Dec 2026 | FOLD | London |
@@ -32,4 +31,4 @@ The Lady Machine is a techno and house artist based in Brazil, with 221 gigs on 
 
 Freddy K, Blasha & Allatt, DVS1
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/theladymachine/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/theladymachine/)*

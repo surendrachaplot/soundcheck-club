@@ -1,6 +1,6 @@
 # Steve (IT)
 
-Steve (IT) is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Jazz Cafe, London on Sat, 9 Jan 2027.
+Steve (IT) is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Jazz Cafe, London on Sat, 9 Jan 2027.
 
 Steve (IT) is an electronic artist based in Italy, with 2 gigs on soundcheck across London. Often billed alongside Ricky Morrison, Bobby. and CJ Mackintosh. Next up: The Jazz Cafe, London on Sat 9 Jan.
 
@@ -18,4 +18,4 @@ Steve (IT) is an electronic artist based in Italy, with 2 gigs on soundcheck acr
 
 Ricky Morrison, Bobby., CJ Mackintosh
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/steve-it/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/steve-it/)*

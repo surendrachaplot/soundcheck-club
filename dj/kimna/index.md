@@ -1,6 +1,6 @@
 # KIMNA
 
-KIMNA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at UNDERCITY, Seoul on Sat, 26 Dec 2026.
+KIMNA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at UNDERCITY, Seoul on Sat, 26 Dec 2026.
 
 KIMNA is a techno and house artist based in South Korea, with 31 gigs on soundcheck across Amsterdam, Seoul, South Korea and Tokyo. Often billed alongside No/ah, Gosha and Vorus. Next up: UNDERCITY, Seoul on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ KIMNA is a techno and house artist based in South Korea, with 31 gigs on soundch
 
 No/ah, Gosha, Vorus
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kimna/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kimna/)*

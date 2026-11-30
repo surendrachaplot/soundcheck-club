@@ -1,6 +1,6 @@
 # Kamafaka
 
-Kamafaka is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Arzenal, Budapest on Sat, 19 Dec 2026.
+Kamafaka is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Arzenal, Budapest on Sat, 19 Dec 2026.
 
 Kamafaka is a techno and trance artist based in Hungary, with 95 gigs on soundcheck across Amsterdam, Belgrade, Berlin and Bologna and 8 more. Often billed alongside Technokool, Akác and CRIME. Next up: Arzenal, Budapest on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Kamafaka is a techno and trance artist based in Hungary, with 95 gigs on soundch
 
 Technokool, Akác, CRIME
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kamafaka/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kamafaka/)*

@@ -1,6 +1,6 @@
 # SALLY KIPA
 
-SALLY KIPA is a Trance and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Cafe-Gallery, Tbilisi on Sat, 19 Dec 2026.
+SALLY KIPA is a Trance and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Cafe-Gallery, Tbilisi on Sat, 19 Dec 2026.
 
 SALLY KIPA is a trance and house artist based in Georgia, with 19 gigs on soundcheck across Berlin and Tbilisi. Often billed alongside Gio Shengelia, Glitz N' Groove and Kote Japaridze. Next up: Cafe-Gallery, Tbilisi on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ SALLY KIPA is a trance and house artist based in Georgia, with 19 gigs on soundc
 
 Gio Shengelia, Glitz N' Groove, Kote Japaridze
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sallykipa/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sallykipa/)*

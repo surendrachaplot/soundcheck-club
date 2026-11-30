@@ -1,6 +1,6 @@
 # Banco Vini
 
-Banco Vini is a music venue in Turin with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "Presentazione A PEOPLE’S HISTORY OF MUSIC DURING TIMES OF AUTHORITARIANISM." on Mon, 30 Nov 2026.
+Banco Vini is a music venue in Turin with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "Presentazione A PEOPLE’S HISTORY OF MUSIC DURING TIMES OF AUTHORITARIANISM." on Mon, 30 Nov 2026.
 
 Banco Vini is a music venue in Turin listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Banco Vini is a music venue in Turin listed on soundcheck. 1 upcoming gig. See d
 | --- | --- | --- |
 | Mon, 30 Nov 2026 | Presentazione A PEOPLE’S HISTORY OF MUSIC DURING TIMES OF AUTHORITARIANISM. |  |
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/turin/club/banco-vini/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/turin/club/banco-vini/)*

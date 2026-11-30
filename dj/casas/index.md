@@ -1,6 +1,6 @@
 # Casas
 
-Casas is a Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Z Maruyama, Tokyo on Fri, 18 Dec 2026.
+Casas is a Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Z Maruyama, Tokyo on Fri, 18 Dec 2026.
 
 Casas is a tech house artist based in Spain, with 1 gig on soundcheck across Tokyo. Often billed alongside CLESENT, Daitto and Nicola Calbi. Next up: Z Maruyama, Tokyo on Fri 18 Dec.
 
@@ -14,4 +14,4 @@ Casas is a tech house artist based in Spain, with 1 gig on soundcheck across Tok
 
 CLESENT, Daitto, Nicola Calbi
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/casas/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/casas/)*

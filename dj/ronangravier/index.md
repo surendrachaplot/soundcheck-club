@@ -1,6 +1,6 @@
 # Ronan gravier
 
-Ronan gravier is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sexto Station, Lisbon on Fri, 4 Dec 2026.
+Ronan gravier is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sexto Station, Lisbon on Fri, 4 Dec 2026.
 
 Ronan gravier is a house and deep house artist based in France, with 5 gigs on soundcheck across Hanoi, Ho Chi Minh City and Lisbon. Often billed alongside SEN10ZA, FastArth and Jamaimoi. Next up: Sexto Station, Lisbon on Fri 4 Dec.
 
@@ -21,4 +21,4 @@ Ronan gravier is a house and deep house artist based in France, with 5 gigs on s
 
 SEN10ZA, FastArth, Jamaimoi
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ronangravier/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ronangravier/)*

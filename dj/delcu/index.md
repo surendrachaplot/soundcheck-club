@@ -1,6 +1,6 @@
 # Delcu
 
-Delcu is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Quadrado da Urca, Rio de Janeiro on Sat, 2 Jan 2027.
+Delcu is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Quadrado da Urca, Rio de Janeiro on Sat, 2 Jan 2027.
 
 Delcu is a techno and house artist based in Brazil, with 58 gigs on soundcheck across Berlin, Dortmund / Essen, Ibiza and Lisbon and 5 more. Often billed alongside EVEHIVE, BADSISTA and Kontronatura. Next up: TBA - Quadrado da Urca, Rio de Janeiro on Sat 2 Jan.
 
@@ -25,4 +25,4 @@ Delcu is a techno and house artist based in Brazil, with 58 gigs on soundcheck a
 
 EVEHIVE, BADSISTA, Kontronatura
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/delcu/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/delcu/)*

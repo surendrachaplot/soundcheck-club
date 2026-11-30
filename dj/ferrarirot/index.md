@@ -1,6 +1,6 @@
 # ferrari rot
 
-ferrari rot is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tokonoma Club, Frankfurt on Sat, 5 Dec 2026.
+ferrari rot is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tokonoma Club, Frankfurt on Sat, 5 Dec 2026.
 
 ferrari rot is a techno and house artist based in Germany, with 154 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 30 more. Often billed alongside evin, MALUGI and Surf 2 Glory. Next up: Tokonoma Club, Frankfurt on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ ferrari rot is a techno and house artist based in Germany, with 154 gigs on soun
 
 evin, MALUGI, Surf 2 Glory
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ferrarirot/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ferrarirot/)*

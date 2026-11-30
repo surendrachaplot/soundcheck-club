@@ -1,8 +1,8 @@
 # Layton Giordani
 
-Layton Giordani is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Barunah Plains, Victoria on Mon, 28 Dec 2026.
+Layton Giordani is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Barunah Plains, Victoria on Mon, 28 Dec 2026.
 
-Layton Giordani is a techno and house artist based in United States of America, with 139 gigs on soundcheck across Amsterdam, Atlanta, Austin and Bali and 46 more. Often billed alongside Adam Beyer, John Summit and Green Velvet. Next up: Barunah Plains, Victoria on Mon 28 Dec.
+Layton Giordani is a techno and house artist based in United States of America, with 140 gigs on soundcheck across Amsterdam, Atlanta, Austin and Bali and 46 more. Often billed alongside Adam Beyer, John Summit and Green Velvet. Next up: Barunah Plains, Victoria on Mon 28 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Layton Giordani is a techno and house artist based in United States of America, 
 | Thu, 31 Dec 2026 | Plaza Hotel Sydney | Sydney |
 | Thu, 31 Dec 2026 | Plaza Hotel Sydney | Sydney |
 | Sat, 2 Jan 2027 | Arena Joondalup | Perth |
+| Sat, 27 Feb 2027 | Rebel | Toronto |
 
 ## Recently played
 
@@ -29,4 +30,4 @@ Layton Giordani is a techno and house artist based in United States of America, 
 
 Adam Beyer, John Summit, Green Velvet
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/laytongiordani/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/laytongiordani/)*

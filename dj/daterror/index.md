@@ -1,6 +1,6 @@
 # Da Terror
 
-Da Terror is a Trance artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Slay, Glasgow on Fri, 11 Dec 2026.
+Da Terror is a Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Slay, Glasgow on Fri, 11 Dec 2026.
 
 Da Terror is a trance artist based in Spain, with 7 gigs on soundcheck across Glasgow and Madrid. Often billed alongside DJ Marta, Frank Trax and Juanma (CL). Next up: Slay, Glasgow on Fri 11 Dec.
 
@@ -23,4 +23,4 @@ Da Terror is a trance artist based in Spain, with 7 gigs on soundcheck across Gl
 
 DJ Marta, Frank Trax, Juanma (CL)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/daterror/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/daterror/)*

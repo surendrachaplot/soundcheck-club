@@ -1,8 +1,8 @@
 # HSC (1)
 
-HSC (1) is a Deep House and Minimal Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at rake?raka?, Osaka on Mon, 30 Nov 2026.
+HSC (1) is a Deep House and Minimal Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at rake?raka?, Osaka on Mon, 30 Nov 2026.
 
-HSC is a deep house and minimal techno artist based in Japan, with 258 gigs on soundcheck across Osaka, Seoul, Taipei and Taiwan and 1 more. Often billed alongside ALTF4, Cine and OSHALEY. Next up: rake?raka?, Osaka on Mon 30 Nov.
+HSC is a deep house and minimal techno artist based in Japan, with 259 gigs on soundcheck across Osaka, Seoul, Taipei and Taiwan and 1 more. Often billed alongside ALTF4, Cine and OSHALEY. Next up: rake?raka?, Osaka on Mon 30 Nov.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ HSC is a deep house and minimal techno artist based in Japan, with 258 gigs on s
 | --- | --- | --- |
 | Mon, 30 Nov 2026 | rake?raka? | Osaka |
 | Sat, 5 Dec 2026 | Triangle | Osaka |
+| Fri, 11 Dec 2026 | rake?raka? | Osaka |
 | Sat, 19 Dec 2026 | TBA - レッドカーペット | Osaka |
 
 ## Recently played
@@ -27,4 +28,4 @@ HSC is a deep house and minimal techno artist based in Japan, with 258 gigs on s
 
 ALTF4, Cine, OSHALEY
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hsc-1/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hsc-1/)*

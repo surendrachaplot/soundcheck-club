@@ -1,14 +1,13 @@
 # Tauceti (FR)
 
-Tauceti (FR) is a Techno and Minimal Techno artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Brooklyn Warehouse, New York City on Sun, 29 Nov 2026.
+Tauceti (FR) is a Techno and Minimal Techno artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - East Vancouver, Vancouver on Fri, 4 Dec 2026.
 
-Tauceti (FR) is a techno and minimal techno artist based in France, with 98 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belgrade and 34 more. Often billed alongside Tommy Four Seven, Psyk and Decoder. Next up: TBA - Brooklyn Warehouse, New York City on Sun 29 Nov.
+Tauceti (FR) is a techno and minimal techno artist based in France, with 98 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belgrade and 34 more. Often billed alongside Tommy Four Seven, Psyk and Decoder. Next up: TBA - East Vancouver, Vancouver on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | TBA - Brooklyn Warehouse | New York City |
 | Fri, 4 Dec 2026 | TBA - East Vancouver | Vancouver |
 | Fri, 11 Dec 2026 | Studio Club Malaga | Malaga |
 | Sat, 12 Dec 2026 | Circolo Amelia | Milan |
@@ -21,6 +20,7 @@ Tauceti (FR) is a techno and minimal techno artist based in France, with 98 gigs
 
 ## Recently played
 
+- TBA - Brooklyn Warehouse, New York City · Sun, 29 Nov 2026
 - TBA, Boston · Sat, 28 Nov 2026
 - TBA - Los Angeles, Los Angeles · Wed, 25 Nov 2026
 - TBA - TRXX WRHS, Minneapolis-st-paul · Sat, 21 Nov 2026
@@ -28,10 +28,9 @@ Tauceti (FR) is a techno and minimal techno artist based in France, with 98 gigs
 - RSO.BERLIN, Berlin · Sat, 7 Nov 2026
 - De Thomaskerk, Amsterdam · Fri, 23 Oct 2026
 - CLUB RAUM, Amsterdam · Thu, 22 Oct 2026
-- Bien Public, Bordeaux · Sat, 17 Oct 2026
 
 ## Shares bills with
 
 Tommy Four Seven, Psyk, Decoder
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/taucetifr/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/taucetifr/)*

@@ -1,6 +1,6 @@
 # La Marbrerie
 
-La Marbrerie is a music venue in Paris with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Toy Tonics Jam" on Fri, 4 Dec 2026.
+La Marbrerie is a music venue in Paris with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Toy Tonics Jam" on Fri, 4 Dec 2026.
 
 La Marbrerie is a music venue in Paris listed on soundcheck. 3 upcoming gigs, with line-ups including Barbara Boeing, Davide Dev, geneva and IAMBP and 2 more. See dates, start times and who's playing. 21 Rue Alexis Lepere, 93100 Montreuil.
 
@@ -16,4 +16,4 @@ La Marbrerie is a music venue in Paris listed on soundcheck. 3 upcoming gigs, wi
 
 21 Rue Alexis Lepere, 93100 Montreuil, Paris
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/paris/club/la-marbrerie/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/paris/club/la-marbrerie/)*

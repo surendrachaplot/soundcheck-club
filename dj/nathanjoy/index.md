@@ -1,6 +1,6 @@
 # Nathan Joy
 
-Nathan Joy is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at mess Biarritz, South-west on Fri, 18 Dec 2026.
+Nathan Joy is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at mess Biarritz, South-west on Fri, 18 Dec 2026.
 
 Nathan Joy is an electronic artist based in France, with 3 gigs on soundcheck across South West. Often billed alongside Camille Doe, Paula Tape and Rollover Djs. Next up: mess Biarritz, South West on Fri 18 Dec.
 
@@ -19,4 +19,4 @@ Nathan Joy is an electronic artist based in France, with 3 gigs on soundcheck ac
 
 Camille Doe, Paula Tape, Rollover Djs
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nathanjoy/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nathanjoy/)*

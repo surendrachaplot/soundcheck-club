@@ -1,6 +1,6 @@
 # Beswerda
 
-Beswerda is a Techno and Progressive House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Het Sieraad, Amsterdam on Fri, 18 Dec 2026.
+Beswerda is a Techno and Progressive House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Het Sieraad, Amsterdam on Fri, 18 Dec 2026.
 
 Beswerda is a techno and progressive house artist based in Netherlands, with 58 gigs on soundcheck across Amsterdam, Beijing, Brussels and Budapest and 12 more. Often billed alongside Colyn, VNTM and Mees Salomé. Next up: Het Sieraad, Amsterdam on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ Beswerda is a techno and progressive house artist based in Netherlands, with 58 
 
 Colyn, VNTM, Mees Salomé
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/beswerda/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/beswerda/)*

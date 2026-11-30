@@ -1,6 +1,6 @@
 # ROÜGE
 
-ROÜGE is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at KALT, Strasbourg on Fri, 22 Jan 2027.
+ROÜGE is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at KALT, Strasbourg on Fri, 22 Jan 2027.
 
 ROÜGE is a techno and trance artist based in France, with 120 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 43 more. Often billed alongside I Hate Models, Bours? and EARGASM GOD. Next up: KALT, Strasbourg on Fri 22 Jan.
 
@@ -25,4 +25,4 @@ ROÜGE is a techno and trance artist based in France, with 120 gigs on soundchec
 
 I Hate Models, Bours?, EARGASM GOD
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rouge/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rouge/)*

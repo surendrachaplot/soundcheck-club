@@ -1,6 +1,6 @@
 # Marc Homer
 
-Marc Homer is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at SOS, Detroit on Sat, 5 Dec 2026.
+Marc Homer is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at SOS, Detroit on Sat, 5 Dec 2026.
 
 Marc Homer is a techno and house artist based in Germany, with 41 gigs on soundcheck across Atlanta, Berlin, Detroit and Los Angeles and 3 more. Often billed alongside Wax Assassin, we1sman and Khloe. Next up: SOS, Detroit on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Marc Homer is a techno and house artist based in Germany, with 41 gigs on soundc
 
 Wax Assassin, we1sman, Khloe
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marchomer/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marchomer/)*

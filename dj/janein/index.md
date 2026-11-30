@@ -1,6 +1,6 @@
 # JANEIN
 
-JANEIN is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at OXI, Berlin on Tue, 1 Dec 2026.
+JANEIN is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at OXI, Berlin on Tue, 1 Dec 2026.
 
 JANEIN is a techno and house artist based in Germany, with 113 gigs on soundcheck across Amsterdam, Auckland, Bangkok and Basel and 28 more. Often billed alongside Stigmatique, Shaleen and Anna Hjalmarsson. Next up: OXI, Berlin on Tue 1 Dec.
 
@@ -26,4 +26,4 @@ JANEIN is a techno and house artist based in Germany, with 113 gigs on soundchec
 
 Stigmatique, Shaleen, Anna Hjalmarsson
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/janein/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/janein/)*

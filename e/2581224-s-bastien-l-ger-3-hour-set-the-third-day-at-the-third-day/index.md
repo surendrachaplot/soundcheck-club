@@ -1,6 +1,6 @@
 # Sébastien Léger (3 Hour Set) - The Third Day at The Third Day
 
-Sébastien Léger (3 Hour Set) - The Third Day on Sat 27 Feb, Melbourne. 1 artist: Sebastien Leger. See the line-up on soundcheck.
+Sébastien Léger (3 Hour Set) - The Third Day on Sat 27 Feb, Melbourne. 1 artist: Sebastien Leger. House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

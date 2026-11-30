@@ -1,6 +1,6 @@
 # WITTGENSTEIN
 
-WITTGENSTEIN is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Kunst Block Balve, Munich on Thu, 31 Dec 2026.
+WITTGENSTEIN is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kunst Block Balve, Munich on Thu, 31 Dec 2026.
 
 WITTGENSTEIN is a house and minimal artist based in Germany, with 48 gigs on soundcheck across Bangkok, Munich and Vienna. Often billed alongside Elpe, VSMR and A-DEE. Next up: Kunst Block Balve, Munich on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ WITTGENSTEIN is a house and minimal artist based in Germany, with 48 gigs on sou
 
 Elpe, VSMR, A-DEE
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wittgenstein/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wittgenstein/)*

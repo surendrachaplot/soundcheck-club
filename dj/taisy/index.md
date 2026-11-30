@@ -1,6 +1,6 @@
 # Taisy
 
-Taisy is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Golden Gate, Berlin on Thu, 3 Dec 2026.
+Taisy is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Golden Gate, Berlin on Thu, 3 Dec 2026.
 
 Taisy is a house and tech house artist based in Germany, with 20 gigs on soundcheck across Berlin, Hamburg and Münster. Often billed alongside VALI THUN, DJ Babyblade and Rittmus. Next up: Golden Gate, Berlin on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Taisy is a house and tech house artist based in Germany, with 20 gigs on soundch
 
 VALI THUN, DJ Babyblade, Rittmus
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/taisy/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/taisy/)*

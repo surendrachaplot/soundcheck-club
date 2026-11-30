@@ -1,6 +1,6 @@
 # Le Poisson Rouge
 
-Le Poisson Rouge is a music venue in New York City with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "UNKLE PRESENTS: UNKLE SOUNDS" on Wed, 16 Dec 2026.
+Le Poisson Rouge is a music venue in New York City with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "UNKLE PRESENTS: UNKLE SOUNDS" on Wed, 16 Dec 2026.
 
 Le Poisson Rouge is a music venue in New York City listed on soundcheck. 5 upcoming gigs, with line-ups including corto.alto, Romare and UNKLE. See dates, start times and who's playing. 158 Bleecker Street; New York, NY 10012; United States.
 
@@ -18,4 +18,4 @@ Le Poisson Rouge is a music venue in New York City listed on soundcheck. 5 upcom
 
 158 Bleecker Street; New York, NY 10012; United States, New York City
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/le-poisson-rouge/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/le-poisson-rouge/)*

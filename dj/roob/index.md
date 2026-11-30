@@ -1,6 +1,6 @@
 # ROOB
 
-ROOB is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Baalsaal, Hamburg on Sat, 19 Dec 2026.
+ROOB is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Baalsaal, Hamburg on Sat, 19 Dec 2026.
 
 ROOB is a techno and acid artist based in Germany, with 28 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Aseptic, Endrew and Syntax Error. Next up: Baalsaal, Hamburg on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ ROOB is a techno and acid artist based in Germany, with 28 gigs on soundcheck ac
 
 Aseptic, Endrew, Syntax Error
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/roob/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/roob/)*

@@ -1,6 +1,6 @@
 # Peach
 
-Peach is a House and Techno artist with 12 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at fabric, London on Sat, 12 Dec 2026.
+Peach is a House and Techno artist with 12 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Sat, 12 Dec 2026.
 
 Peach is a house and techno artist based in Canada, with 247 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Bali and 66 more. Often billed alongside Shanti Celeste, Gabrielle Kwarteng and Palms Trax. Next up: fabric, London on Sat 12 Dec.
 
@@ -36,4 +36,4 @@ Peach is a house and techno artist based in Canada, with 247 gigs on soundcheck 
 
 Shanti Celeste, Gabrielle Kwarteng, Palms Trax
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/peach/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/peach/)*

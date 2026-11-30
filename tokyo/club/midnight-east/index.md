@@ -1,6 +1,6 @@
 # MIDNIGHT EAST
 
-MIDNIGHT EAST is a music venue in Tokyo with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "OK" on Fri, 4 Dec 2026.
+MIDNIGHT EAST is a music venue in Tokyo with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "OK" on Fri, 4 Dec 2026.
 
 MIDNIGHT EAST is a music venue in Tokyo listed on soundcheck. 3 upcoming gigs, with line-ups including CMYK, Daichi, DJ Kensei and Drunken Kong and 2 more. See dates, start times and who's playing. 2-14-8 Dogenzaka, Shibuya-ku, Tokyo, 150-0043 Japan.
 
@@ -16,4 +16,4 @@ MIDNIGHT EAST is a music venue in Tokyo listed on soundcheck. 3 upcoming gigs, w
 
 2-14-8 Dogenzaka, Shibuya-ku, Tokyo, 150-0043 Japan, Tokyo
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/midnight-east/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/midnight-east/)*

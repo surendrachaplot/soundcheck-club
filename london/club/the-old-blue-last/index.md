@@ -1,14 +1,13 @@
 # The Old Blue Last
 
-The Old Blue Last is a music venue in London with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Sunday Jazz" on Sun, 29 Nov 2026.
+The Old Blue Last is a music venue in London with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Sunday Jazz" on Sun, 6 Dec 2026.
 
-The Old Blue Last is a music venue in London listed on soundcheck. 7 upcoming gigs, with line-ups including Alien Communications, Electro Elvis and Radioactive Man. See dates, start times and who's playing. 39 Great Eastern Road; Shoreditch; London EC2A 3ES; United Kingdom.
+The Old Blue Last is a music venue in London listed on soundcheck. 6 upcoming gigs, with line-ups including Alien Communications, Electro Elvis and Radioactive Man. See dates, start times and who's playing. 39 Great Eastern Road; Shoreditch; London EC2A 3ES; United Kingdom.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Sunday Jazz |  |
 | Sun, 6 Dec 2026 | Sunday Jazz |  |
 | Sun, 13 Dec 2026 | Sunday Jazz |  |
 | Sat, 19 Dec 2026 | Radioactive Man vs Wang Christmas Quiz 2026 |  |
@@ -20,4 +19,4 @@ The Old Blue Last is a music venue in London listed on soundcheck. 7 upcoming gi
 
 39 Great Eastern Road; Shoreditch; London EC2A 3ES; United Kingdom, London
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-old-blue-last/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-old-blue-last/)*

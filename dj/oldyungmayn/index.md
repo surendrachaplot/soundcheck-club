@@ -1,6 +1,6 @@
 # Oldyungmayn
 
-Oldyungmayn is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Lioncity, Brussels on Sat, 12 Dec 2026.
+Oldyungmayn is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Lioncity, Brussels on Sat, 12 Dec 2026.
 
 Oldyungmayn is a techno and house artist based in United Arab Emirates, with 57 gigs on soundcheck across Amsterdam, Athens, Berlin and Brussels and 11 more. Often billed alongside CEM, Assyouti and Dj Saliva. Next up: Lioncity, Brussels on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Oldyungmayn is a techno and house artist based in United Arab Emirates, with 57 
 
 CEM, Assyouti, Dj Saliva
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/oldyungmayn/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/oldyungmayn/)*

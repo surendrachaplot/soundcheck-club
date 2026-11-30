@@ -1,14 +1,13 @@
 # OKO DJ
 
-OKO DJ is a Experimental and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Botanique, Brussels on Sat, 28 Nov 2026.
+OKO DJ is a Experimental and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Astron Club, Athens on Sat, 5 Dec 2026.
 
-OKO DJ is an experimental and techno artist based in France, with 105 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 37 more. Often billed alongside Eiger Drums Propaganda, Nosedrip and Onarrivenow. Next up: Botanique, Brussels on Sat 28 Nov.
+OKO DJ is an experimental and techno artist based in France, with 105 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 37 more. Often billed alongside Eiger Drums Propaganda, Nosedrip and Onarrivenow. Next up: Astron Club, Athens on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Botanique | Brussels |
 | Sat, 5 Dec 2026 | Astron Club | Athens |
 | Fri, 11 Dec 2026 | Big Table | Athens |
 
@@ -27,4 +26,4 @@ OKO DJ is an experimental and techno artist based in France, with 105 gigs on so
 
 Eiger Drums Propaganda, Nosedrip, Onarrivenow
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/okodj/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/okodj/)*

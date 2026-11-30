@@ -1,6 +1,6 @@
 # Thekla
 
-Thekla is a music venue in Bristol with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "Dubtendo presents: Boatendo Round 2" on Fri, 11 Dec 2026.
+Thekla is a music venue in Bristol with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "Dubtendo presents: Boatendo Round 2" on Fri, 11 Dec 2026.
 
 Thekla is a music venue in Bristol listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. The Grove, East Mud Dock, Bristol BS1 4RB, United Kingdom.
 
@@ -14,4 +14,4 @@ Thekla is a music venue in Bristol listed on soundcheck. 1 upcoming gig. See dat
 
 The Grove, East Mud Dock, Bristol BS1 4RB, United Kingdom, Bristol
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/thekla/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/thekla/)*

@@ -1,6 +1,6 @@
 # G6 (1)
 
-G6 (1) is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Malinalco, Estado-de-m-xico on Sat, 19 Dec 2026.
+G6 (1) is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Malinalco, Estado-de-m-xico on Sat, 19 Dec 2026.
 
 G6 is an electronic artist based in Mexico, with 1 gig on soundcheck across Estado De M Xico. Often billed alongside Cabe and Gohtobi. Next up: TBA - Malinalco, Estado De M Xico on Sat 19 Dec.
 
@@ -14,4 +14,4 @@ G6 is an electronic artist based in Mexico, with 1 gig on soundcheck across Esta
 
 Cabe, Gohtobi
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/g6-1/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/g6-1/)*

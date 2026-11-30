@@ -1,6 +1,6 @@
 # Evian Christ
 
-Evian Christ is a Trance and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Jasna 1, Warsaw on Sat, 5 Dec 2026.
+Evian Christ is a Trance and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Jasna 1, Warsaw on Sat, 5 Dec 2026.
 
 Evian Christ is a trance and techno artist based in United Kingdom, with 98 gigs on soundcheck across Adelaide, Amsterdam, Athens and Austria and 35 more. Often billed alongside seretide, Torus and Malibu. Next up: Jasna 1, Warsaw on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Evian Christ is a trance and techno artist based in United Kingdom, with 98 gigs
 
 seretide, Torus, Malibu
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/evianchrist/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/evianchrist/)*

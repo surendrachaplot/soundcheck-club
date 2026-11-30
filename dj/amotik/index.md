@@ -1,14 +1,13 @@
 # Amotik
 
-Amotik is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Rote Sonne, Munich on Sat, 28 Nov 2026.
+Amotik is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at RADION, Amsterdam on Sat, 5 Dec 2026.
 
-Amotik is a techno and house artist based in United Kingdom, with 156 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belgrade and 52 more. Often billed alongside Lea Occhi, Answer Code Request and Ne/Re/A. Next up: Rote Sonne, Munich on Sat 28 Nov.
+Amotik is a techno and house artist based in United Kingdom, with 156 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belgrade and 52 more. Often billed alongside Lea Occhi, Answer Code Request and Ne/Re/A. Next up: RADION, Amsterdam on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Rote Sonne | Munich |
 | Sat, 5 Dec 2026 | RADION | Amsterdam |
 | Thu, 31 Dec 2026 | TBA - Brooklyn | New York City |
 
@@ -27,4 +26,4 @@ Amotik is a techno and house artist based in United Kingdom, with 156 gigs on so
 
 Lea Occhi, Answer Code Request, Ne/Re/A
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amotik/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amotik/)*

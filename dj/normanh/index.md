@@ -1,8 +1,8 @@
 # Norman H
 
-Norman H is a Progressive House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Bardo Speakeasy, Mexico City on Fri, 4 Dec 2026.
+Norman H is a Progressive House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bardo Speakeasy, Mexico City on Fri, 4 Dec 2026.
 
-Norman H is a progressive house and deep house artist, with 5 gigs on soundcheck across London and Mexico City. Often billed alongside Andy Moya, Audioglider and Dimaio. Next up: Bardo Speakeasy, Mexico City on Fri 4 Dec.
+Norman H is a progressive house and deep house artist based in United Kingdom, with 5 gigs on soundcheck across London and Mexico City. Often billed alongside Andy Moya, Audioglider and Dimaio. Next up: Bardo Speakeasy, Mexico City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Norman H is a progressive house and deep house artist, with 5 gigs on soundcheck
 
 Andy Moya, Audioglider, Dimaio
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/normanh/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/normanh/)*

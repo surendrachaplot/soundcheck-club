@@ -1,6 +1,6 @@
 # Charlie
 
-Charlie is a music venue in Munich with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "together is the answer" on Sat, 5 Dec 2026.
+Charlie is a music venue in Munich with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "together is the answer" on Sat, 5 Dec 2026.
 
 Charlie is a music venue in Munich listed on soundcheck. 3 upcoming gigs, with line-ups including Foreign Affair, Kabasa, Le TIZI and Tiefschwarz. See dates, start times and who's playing. Schyrenstr.8 , 81543 München, Germany.
 
@@ -16,4 +16,4 @@ Charlie is a music venue in Munich listed on soundcheck. 3 upcoming gigs, with l
 
 Schyrenstr.8 , 81543 München, Germany, Munich
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/munich/club/charlie/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/munich/club/charlie/)*

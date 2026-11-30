@@ -1,6 +1,6 @@
 # Signal
 
-Signal is a music venue in New York City with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Night & Day: Lena Willikens, Byron Yeates, Noizar, Kurilo, Mariposa" on Fri, 4 Dec 2026.
+Signal is a music venue in New York City with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Night & Day: Lena Willikens, Byron Yeates, Noizar, Kurilo, Mariposa" on Fri, 4 Dec 2026.
 
 Signal is a music venue in New York City listed on soundcheck. 11 upcoming gigs, with line-ups including 98dots, Alien Communications, Amba and Annie Lew and 2 more. See dates, start times and who's playing. 175 Morgan Ave, Brooklyn, NY 11237.
 
@@ -23,4 +23,4 @@ Signal is a music venue in New York City listed on soundcheck. 11 upcoming gigs,
 
 175 Morgan Ave, Brooklyn, NY 11237, New York City
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/signal/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/signal/)*

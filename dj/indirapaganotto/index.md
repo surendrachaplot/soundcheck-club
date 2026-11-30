@@ -1,6 +1,6 @@
 # Indira Paganotto
 
-Indira Paganotto is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Coliseo Medplus, Bogot on Fri, 4 Dec 2026.
+Indira Paganotto is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Coliseo Medplus, Bogot on Fri, 4 Dec 2026.
 
 Indira Paganotto is a techno and house artist based in Spain, with 233 gigs on soundcheck across Amsterdam, Antwerp, Argentina and Athens and 68 more. Often billed alongside Joseph Capriati, Patrick Mason and Nico Moreno. Next up: Coliseo Medplus, Bogot on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Indira Paganotto is a techno and house artist based in Spain, with 233 gigs on s
 
 Joseph Capriati, Patrick Mason, Nico Moreno
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/indirapaganotto/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/indirapaganotto/)*

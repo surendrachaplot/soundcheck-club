@@ -1,6 +1,6 @@
 # DJ Masda
 
-DJ Masda is a Techno and House artist with 14 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+DJ Masda is a Techno and House artist with 14 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
 DJ Masda is a techno and house artist based in Japan, with 243 gigs on soundcheck across Amsterdam, Bali, Bangkok and Bangladesh and 65 more. Often billed alongside Binh, Nicolas Lutz and Craig Richards. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
@@ -36,4 +36,4 @@ DJ Masda is a techno and house artist based in Japan, with 243 gigs on soundchec
 
 Binh, Nicolas Lutz, Craig Richards
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djmasda/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djmasda/)*

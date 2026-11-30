@@ -1,6 +1,6 @@
 # EYEMAY
 
-EYEMAY is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Triangle, Osaka on Sat, 5 Dec 2026.
+EYEMAY is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Triangle, Osaka on Sat, 5 Dec 2026.
 
 EYEMAY is a techno and hardcore artist based in Japan, with 22 gigs on soundcheck across Osaka and Tokyo. Often billed alongside w (MELTDØWN), EVE and TYPE-O RISK SYSTEM. Next up: Triangle, Osaka on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ EYEMAY is a techno and hardcore artist based in Japan, with 22 gigs on soundchec
 
 w (MELTDØWN), EVE (1), TYPE-O RISK SYSTEM
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eyemay/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eyemay/)*

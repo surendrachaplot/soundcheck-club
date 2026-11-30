@@ -1,6 +1,6 @@
 # Grafix
 
-Grafix is a Drum & Bass and Bass artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Doornroosje, Nijmegen on Fri, 18 Dec 2026.
+Grafix is a Drum & Bass and Bass artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Doornroosje, Nijmegen on Fri, 18 Dec 2026.
 
 Grafix is a drum & bass and bass artist based in United Kingdom, with 60 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Auckland and 39 more. Often billed alongside Wilkinson, Camo & Krooked and Culture Shock. Next up: Doornroosje, Nijmegen on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ Grafix is a drum & bass and bass artist based in United Kingdom, with 60 gigs on
 
 Wilkinson, Camo & Krooked, Culture Shock
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/grafix/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/grafix/)*

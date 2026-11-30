@@ -1,6 +1,6 @@
 # Fatima Hajji
 
-Fatima Hajji is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hangar, Belgrade on Sat, 5 Dec 2026.
+Fatima Hajji is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hangar, Belgrade on Sat, 5 Dec 2026.
 
 Fatima Hajji is a techno and house artist based in Spain, with 228 gigs on soundcheck across Amsterdam, Athens, Austin and Barcelona and 78 more. Often billed alongside Alignment, Trym and Shlømo. Next up: Hangar, Belgrade on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Fatima Hajji is a techno and house artist based in Spain, with 228 gigs on sound
 
 Alignment, Trym, Shlømo
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fatimahajji/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fatimahajji/)*

@@ -1,6 +1,6 @@
 # LITANY
 
-LITANY is a House and UK Funky artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Honey's at Star Love, Los Angeles on Thu, 3 Dec 2026.
+LITANY is a House and UK Funky artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Honey's at Star Love, Los Angeles on Thu, 3 Dec 2026.
 
 LITANY is a house and uk funky artist based in United States of America, with 2 gigs on soundcheck across Los Angeles and San Francisco/Oakland. Often billed alongside DJ Holographic, JLittle and Kilo. Next up: Honey's at Star Love, Los Angeles on Thu 3 Dec.
 
@@ -18,4 +18,4 @@ LITANY is a house and uk funky artist based in United States of America, with 2 
 
 DJ Holographic, JLittle, Kilo
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/litany/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/litany/)*

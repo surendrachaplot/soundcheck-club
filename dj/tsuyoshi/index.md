@@ -1,6 +1,6 @@
 # Tsuyoshi Suzuki
 
-Tsuyoshi Suzuki is a Psytrance and Techno artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Koenji Cave, Tokyo on Sat, 5 Dec 2026.
+Tsuyoshi Suzuki is a Psytrance and Techno artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Koenji Cave, Tokyo on Sat, 5 Dec 2026.
 
 Tsuyoshi Suzuki is a psytrance and techno artist based in Japan, with 60 gigs on soundcheck across Athens, Beijing, Kanto and Melbourne and 2 more. Often billed alongside Drunken Kong, ERIMIYA and BERLINER KINDL. Next up: Koenji Cave, Tokyo on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ Tsuyoshi Suzuki is a psytrance and techno artist based in Japan, with 60 gigs on
 
 Drunken Kong, ERIMIYA, BERLINER KINDL
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tsuyoshi/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tsuyoshi/)*

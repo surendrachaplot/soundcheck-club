@@ -1,8 +1,8 @@
 # Faust
 
-Faust is a music venue in Seoul with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "nacht" on Fri, 4 Dec 2026.
+Faust is a music venue in Seoul with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "nacht" on Fri, 4 Dec 2026.
 
-Faust is a music venue in Seoul listed on soundcheck. 4 upcoming gigs, with line-ups including Acidwork, DARIMI TABLE, DJ SIN and Ginger (KR) and 2 more. See dates, start times and who's playing. 3F, 127-15, Itaewon, Yongsan, Seoul 04406, South Korea.
+Faust is a music venue in Seoul listed on soundcheck. 5 upcoming gigs, with line-ups including Acidwork, DARIMI TABLE, DINA and DJ SIN and 2 more. See dates, start times and who's playing. 3F, 127-15, Itaewon, Yongsan, Seoul 04406, South Korea.
 
 ## What's on
 
@@ -11,10 +11,11 @@ Faust is a music venue in Seoul listed on soundcheck. 4 upcoming gigs, with line
 | Fri, 4 Dec 2026 | nacht | DARIMI TABLE, Ginger (KR), Marcus L, Mars Parck, ROS3 |
 | Sat, 5 Dec 2026 | NACHT | Kev (KR), Kim Bo Yeon, NOVA ANIMUS, Stann Lumo, Suman |
 | Fri, 11 Dec 2026 | PARISH INVITES: Haumea (NL) ꧁The Second Ritual꧂ | Acidwork, Haeterna, Haumea, JAEHAN (2), NUSNOOM |
+| Sat, 12 Dec 2026 | INVITES: DINA | DINA, GPG (KR), Jino, Mars Parck, Stann Lumo |
 | Thu, 24 Dec 2026 | Blackberry by Lazberry | DJ SIN, Hansy, Mars Parck, NUSNOOM |
 
 ## Address
 
 3F, 127-15, Itaewon, Yongsan, Seoul 04406, South Korea, Seoul
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/faust/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/faust/)*

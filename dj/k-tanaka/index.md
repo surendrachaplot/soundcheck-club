@@ -1,6 +1,6 @@
 # K-Tanaka
 
-K-Tanaka is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Nakano Heavysick Zero, Tokyo on Sat, 26 Dec 2026.
+K-Tanaka is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Nakano Heavysick Zero, Tokyo on Sat, 26 Dec 2026.
 
 K-Tanaka is a techno and electro artist based in Japan, with 3 gigs on soundcheck across Okinawa and Tokyo. Often billed alongside AE35, Homma Honganji and POiSON GiRL FRiEND. Next up: Nakano Heavysick Zero, Tokyo on Sat 26 Dec.
 
@@ -19,4 +19,4 @@ K-Tanaka is a techno and electro artist based in Japan, with 3 gigs on soundchec
 
 AE35, Homma Honganji, POiSON GiRL FRiEND
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/k-tanaka/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/k-tanaka/)*

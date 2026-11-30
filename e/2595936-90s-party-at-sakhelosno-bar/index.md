@@ -1,6 +1,6 @@
 # 90s Party at Sakhelosno BAR
 
-90s Party at Sakhelosno BAR on Fri 11 Dec, Tbilisi. 3 artists: DM, LEON and QEBA. Pop. See the line-up on soundcheck.
+90s Party at Sakhelosno BAR on Fri 11 Dec, Tbilisi. 3 artists: DM, LEON and QEBA. Disco and Pop. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

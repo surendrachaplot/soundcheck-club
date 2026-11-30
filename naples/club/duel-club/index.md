@@ -1,6 +1,6 @@
 # Duel Club
 
-Duel Club is a music venue in Naples with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "ADUNANZA ~ 104 • Jewel Kid + Alex Bohemien + Marco Ceraso" on Sat, 5 Dec 2026.
+Duel Club is a music venue in Naples with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "ADUNANZA ~ 104 • Jewel Kid + Alex Bohemien + Marco Ceraso" on Sat, 5 Dec 2026.
 
 Duel Club is a music venue in Naples listed on soundcheck. 6 upcoming gigs, with line-ups including Alex Bohemien, Harmonia, Hito and Jewel Kid and 2 more. See dates, start times and who's playing. Via Antiniana 2/a, 80078 Pozzuoli, Napoli, Italy.
 
@@ -19,4 +19,4 @@ Duel Club is a music venue in Naples listed on soundcheck. 6 upcoming gigs, with
 
 Via Antiniana 2/a, 80078 Pozzuoli, Napoli, Italy, Naples
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/naples/club/duel-club/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/naples/club/duel-club/)*

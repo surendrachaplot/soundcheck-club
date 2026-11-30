@@ -1,14 +1,15 @@
 # Stann Lumo
 
-Stann Lumo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Faust, Seoul on Sat, 5 Dec 2026.
+Stann Lumo is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Faust, Seoul on Sat, 5 Dec 2026.
 
-Stann Lumo is a techno and house artist based in South Korea, with 162 gigs on soundcheck across Amsterdam, Berlin, Glasgow and Seoul and 1 more. Often billed alongside Mars Parck, NUSNOOM and DAMIE (KR). Next up: Faust, Seoul on Sat 5 Dec.
+Stann Lumo is a techno and house artist based in South Korea, with 163 gigs on soundcheck across Amsterdam, Berlin, Glasgow and Seoul and 1 more. Often billed alongside Mars Parck, NUSNOOM and DAMIE (KR). Next up: Faust, Seoul on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Faust | Seoul |
+| Sat, 12 Dec 2026 | Faust | Seoul |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Stann Lumo is a techno and house artist based in South Korea, with 162 gigs on s
 
 Mars Parck, NUSNOOM, DAMIE (KR)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/stannlumo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/stannlumo/)*

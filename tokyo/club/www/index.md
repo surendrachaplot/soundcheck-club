@@ -1,17 +1,18 @@
-# WWW
+# WWWβ
 
-WWW is a music venue in Tokyo with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "【界放】 YOSUTE × DIMENSION" on Fri, 11 Dec 2026.
+WWWβ is a music venue in Tokyo with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Hella Drama" on Fri, 25 Dec 2026.
 
-WWW is a music venue in Tokyo listed on soundcheck. 1 upcoming gig, with line-ups including ashu, Elen Payne, Hinode and KAMIKAZE and 2 more. See dates, start times and who's playing. 13-7 Udagawacho, Shibuya-ku, Tokyo, Japan, 150-0042.
+WWWβ is a music venue in Tokyo listed on soundcheck. 2 upcoming gigs, with line-ups including eijin, KOTSU, rimi and Takuya Matsumoto and 2 more. See dates, start times and who's playing. 13-17 Udagawa Shibuya Tokyo 150-0042 Japan.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Fri, 11 Dec 2026 | 【界放】 YOSUTE × DIMENSION | Elen Payne, Hinode, KAMIKAZE, KANON (1), KUNPEI, KYLE MIKASA, MUSCLE ∞ BROTHERS, Monk000, TAIYO (2), ashu |
+| Fri, 25 Dec 2026 | Hella Drama | KOTSU, eijin, rimi |
+| Sat, 30 Jan 2027 | House of Jade presents 'Till Yawuh - Hoodina EP' Release Party | Takuya Matsumoto, Till Yawuh, XTAL |
 
 ## Address
 
-13-7 Udagawacho, Shibuya-ku, Tokyo, Japan, 150-0042, Tokyo
+13-17 Udagawa Shibuya Tokyo 150-0042 Japan, Tokyo
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/www/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/www/)*

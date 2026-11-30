@@ -1,6 +1,6 @@
 # Thabo
 
-Thabo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Prince Charles, Berlin on Thu, 31 Dec 2026.
+Thabo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Prince Charles, Berlin on Thu, 31 Dec 2026.
 
 Thabo is a house and techno artist based in Germany, with 89 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 20 more. Often billed alongside Thalo Santana, Butterhands and Blame Anthony. Next up: Prince Charles, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Thabo is a house and techno artist based in Germany, with 89 gigs on soundcheck 
 
 Thalo Santana, Butterhands, Blame Anthony
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thabogetsome/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thabogetsome/)*

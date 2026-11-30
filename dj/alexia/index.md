@@ -1,6 +1,6 @@
 # Alexia
 
-Alexia is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Garden Tisno, Croatia on Thu, 26 Aug 2027.
+Alexia is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Garden Tisno, Croatia on Thu, 26 Aug 2027.
 
 Alexia is a tech house and techno artist based in United States of America, with 9 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Croatia and 2 more. Often billed alongside S.Moreira, The Ghost and 131bpm. Next up: The Garden Tisno, Croatia on Thu 26 Aug.
 
@@ -25,4 +25,4 @@ Alexia is a tech house and techno artist based in United States of America, with
 
 S.Moreira, The Ghost, 131bpm
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alexia/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alexia/)*

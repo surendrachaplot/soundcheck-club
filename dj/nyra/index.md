@@ -1,8 +1,8 @@
 # Nyra
 
-Nyra is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at RAW- Lokschuppen + Astra Kulturhaus, Berlin on Wed, 30 Dec 2026.
+Nyra is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at RAW- Lokschuppen + Astra Kulturhaus, Berlin on Wed, 30 Dec 2026.
 
-Nyra is a house and techno artist based in United Kingdom, with 68 gigs on soundcheck across Amsterdam, Antwerp, Athens and Belfast and 22 more. Often billed alongside Amaliah, Chloé Caillet and DJ Cringey. Next up: RAW- Lokschuppen + Astra Kulturhaus, Berlin on Wed 30 Dec.
+Nyra is a house and techno artist based in United Kingdom, with 69 gigs on soundcheck across Amsterdam, Antwerp, Athens and Belfast and 23 more. Often billed alongside Amaliah, Chloé Caillet and DJ Cringey. Next up: RAW- Lokschuppen + Astra Kulturhaus, Berlin on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Nyra is a house and techno artist based in United Kingdom, with 68 gigs on sound
 | Fri, 1 Jan 2027 | Bootshaus | Cologne |
 | Sat, 23 Jan 2027 | The System | Sheffield |
 | Sat, 13 Mar 2027 | Turbinenhalle | North-rhine-westphalia |
+| Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 
 ## Recently played
 
@@ -28,4 +29,4 @@ Nyra is a house and techno artist based in United Kingdom, with 68 gigs on sound
 
 Amaliah, Chloé Caillet, DJ Cringey
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nyra/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nyra/)*

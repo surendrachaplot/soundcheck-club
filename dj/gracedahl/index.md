@@ -1,6 +1,6 @@
 # Grace Dahl
 
-Grace Dahl is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at RSO.BERLIN, Berlin on Thu, 31 Dec 2026.
+Grace Dahl is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at RSO.BERLIN, Berlin on Thu, 31 Dec 2026.
 
 Grace Dahl is a techno and house artist based in Netherlands, with 265 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 72 more. Often billed alongside Lobster (NL), Alarico and Yanamaste. Next up: RSO.BERLIN, Berlin on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Grace Dahl is a techno and house artist based in Netherlands, with 265 gigs on s
 
 Lobster (NL), Alarico, Yanamaste
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gracedahl/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gracedahl/)*

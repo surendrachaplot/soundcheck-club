@@ -1,14 +1,13 @@
 # Major League Djz
 
-Major League Djz is a Afro House and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Waagnatie Expo & Events, Antwerp on Sat, 28 Nov 2026.
+Major League Djz is a Afro House and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fållan, Stockholm on Fri, 11 Dec 2026.
 
-Major League Djz is an afro house and house artist based in South Africa, with 116 gigs on soundcheck across Amsterdam, Antwerp, Austin and Barcelona and 34 more. Often billed alongside Honey Dijon, DJ Tennis and Kitty Amor. Next up: Waagnatie Expo & Events, Antwerp on Sat 28 Nov.
+Major League Djz is an afro house and house artist based in South Africa, with 116 gigs on soundcheck across Amsterdam, Antwerp, Austin and Barcelona and 34 more. Often billed alongside Honey Dijon, DJ Tennis and Kitty Amor. Next up: Fållan, Stockholm on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Waagnatie Expo & Events | Antwerp |
 | Fri, 11 Dec 2026 | Fållan | Stockholm |
 | Thu, 31 Dec 2026 | Ministry Of Sound | London |
 
@@ -27,4 +26,4 @@ Major League Djz is an afro house and house artist based in South Africa, with 1
 
 Honey Dijon, DJ Tennis, Kitty Amor
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/majorleaguedjz/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/majorleaguedjz/)*

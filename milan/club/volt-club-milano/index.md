@@ -1,6 +1,6 @@
 # Volt Club Milano
 
-Volt Club Milano is a music venue in Milan with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "MASSIMILIANO PAGLIARA + we.amps" on Thu, 3 Dec 2026.
+Volt Club Milano is a music venue in Milan with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "MASSIMILIANO PAGLIARA + we.amps" on Thu, 3 Dec 2026.
 
 Volt Club Milano is a music venue in Milan listed on soundcheck. 9 upcoming gigs, with line-ups including ALDAVE, Auggië, Ivory and JAMIIE and 1 more. See dates, start times and who's playing. Via Molino delle Armi, 16, 20123 Milano MI, Italy.
 
@@ -22,4 +22,4 @@ Volt Club Milano is a music venue in Milan listed on soundcheck. 9 upcoming gigs
 
 Via Molino delle Armi, 16, 20123 Milano MI, Italy, Milan
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/milan/club/volt-club-milano/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/milan/club/volt-club-milano/)*

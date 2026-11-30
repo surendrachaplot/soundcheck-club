@@ -1,14 +1,15 @@
 # LIEKS
 
-LIEKS is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at De Plas, Belgium on Fri, 14 May 2027.
+LIEKS is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at De Plas, Belgium on Fri, 14 May 2027.
 
-LIEKS is a techno and trance artist based in Netherlands, with 38 gigs on soundcheck across Amsterdam, Antwerp, Belgium and Berlin and 14 more. Often billed alongside BLNK, BØĘRY and TiTi. Next up: De Plas, Belgium on Fri 14 May.
+LIEKS is a techno and trance artist based in Netherlands, with 39 gigs on soundcheck across Amsterdam, Antwerp, Belgium and Berlin and 15 more. Often billed alongside BLNK, BØĘRY and TiTi. Next up: De Plas, Belgium on Fri 14 May.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 14 May 2027 | De Plas | Belgium |
+| Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ LIEKS is a techno and trance artist based in Netherlands, with 38 gigs on soundc
 
 BLNK, BØĘRY, TiTi
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lieks-ams/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lieks-ams/)*

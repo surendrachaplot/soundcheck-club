@@ -1,6 +1,6 @@
 # Spice 99
 
-Spice 99 is a music venue in Stockholm with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Spice 99 Grand Opening Weekend" on Fri, 11 Dec 2026.
+Spice 99 is a music venue in Stockholm with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Spice 99 Grand Opening Weekend" on Fri, 11 Dec 2026.
 
 Spice 99 is a music venue in Stockholm listed on soundcheck. 2 upcoming gigs, with line-ups including Alexi Delano, Daniel Bertholdsson, Ey.rah and Jesper Dahlbäck and 2 more. See dates, start times and who's playing. Götgatan 99, 116 62, Stockholm.
 
@@ -15,4 +15,4 @@ Spice 99 is a music venue in Stockholm listed on soundcheck. 2 upcoming gigs, wi
 
 Götgatan 99, 116 62, Stockholm, Stockholm
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/stockholm/club/spice-99/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/stockholm/club/spice-99/)*

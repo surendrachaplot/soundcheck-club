@@ -1,6 +1,6 @@
 # G I N A
 
-G I N A is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Dolphin, Philadelphia on Fri, 4 Dec 2026.
+G I N A is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Dolphin, Philadelphia on Fri, 4 Dec 2026.
 
 G I N A is a techno and house artist based in United States of America, with 246 gigs on soundcheck across Barcelona, Bratislava, Frankfurt and Liverpool and 7 more. Often billed alongside Shearn, Dave Tidey and Andi. Next up: The Dolphin, Philadelphia on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ G I N A is a techno and house artist based in United States of America, with 246
 
 Shearn, Dave Tidey, Andi
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gina/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gina/)*

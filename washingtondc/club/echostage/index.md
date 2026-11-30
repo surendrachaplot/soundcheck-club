@@ -1,6 +1,6 @@
 # Echostage
 
-Echostage is a music venue in Washington DC with 23 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Max Styler (Extended Set) w/ Discip, MISHA" on Fri, 4 Dec 2026.
+Echostage is a music venue in Washington DC with 23 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Max Styler (Extended Set) w/ Discip, MISHA" on Fri, 4 Dec 2026.
 
 Echostage is a music venue in Washington DC listed on soundcheck. 23 upcoming gigs, with line-ups including Adam Beyer, ANASI, Bella Renee and Beltran and 2 more. See dates, start times and who's playing. 2135 Queens Chapel Road NE, Washington, DC 20018.
 
@@ -23,4 +23,4 @@ Echostage is a music venue in Washington DC listed on soundcheck. 23 upcoming gi
 
 2135 Queens Chapel Road NE, Washington, DC 20018, Washington DC
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/washingtondc/club/echostage/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/washingtondc/club/echostage/)*

@@ -1,6 +1,6 @@
 # Oxhy
 
-Oxhy is a Experimental and Club artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Vespers Club, London on Fri, 11 Dec 2026.
+Oxhy is a Experimental and Club artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Vespers Club, London on Fri, 11 Dec 2026.
 
 Oxhy is an experimental and club artist based in United Kingdom, with 25 gigs on soundcheck across Barcelona, Krakow, London and Madrid and 7 more. Often billed alongside Bassvictim, Charles Verni and Choronzon. Next up: Vespers Club, London on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Oxhy is an experimental and club artist based in United Kingdom, with 25 gigs on
 
 Bassvictim, Charles Verni, Choronzon
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/oxhy/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/oxhy/)*

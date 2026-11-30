@@ -1,6 +1,6 @@
 # Bad Boombox
 
-Bad Boombox is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hangaren, Copenhagen on Sat, 12 Dec 2026.
+Bad Boombox is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hangaren, Copenhagen on Sat, 12 Dec 2026.
 
 Bad Boombox is a techno and trance artist based in Bulgaria, with 246 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 73 more. Often billed alongside Mischluft, Janis Zielinski and Ollie Lishman. Next up: Hangaren, Copenhagen on Sat 12 Dec.
 
@@ -28,4 +28,4 @@ Bad Boombox is a techno and trance artist based in Bulgaria, with 246 gigs on so
 
 Mischluft, Janis Zielinski, Ollie Lishman
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/badboombox/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/badboombox/)*

@@ -1,6 +1,6 @@
 # Reptant
 
-Reptant is a Electro and Techno artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Nowadays, New York City on Thu, 31 Dec 2026.
+Reptant is a Electro and Techno artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Nowadays, New York City on Thu, 31 Dec 2026.
 
 Reptant is an electro and techno artist based in Australia, with 159 gigs on soundcheck across Amsterdam, Athens, Barcelona and Bergen and 49 more. Often billed alongside Kia (AU), Miscmeg and Moopie. Next up: Nowadays, New York City on Thu 31 Dec.
 
@@ -31,4 +31,4 @@ Reptant is an electro and techno artist based in Australia, with 159 gigs on sou
 
 Kia (AU), Miscmeg, Moopie
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/reptant/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/reptant/)*

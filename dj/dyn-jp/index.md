@@ -1,18 +1,19 @@
 # dyn (JP)
 
-dyn (JP) is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Blvck Water, Osaka on Sat, 12 Dec 2026.
+dyn (JP) is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Blvck Water, Osaka on Tue, 1 Dec 2026.
 
-dyn (JP) is a techno and acid artist based in Japan, with 35 gigs on soundcheck across Osaka. Often billed alongside ZAGUN, amor (JP) and 死者蘇生CH. Next up: Blvck Water, Osaka on Sat 12 Dec.
+dyn (JP) is a techno and acid artist based in Japan, with 36 gigs on soundcheck across Osaka. Often billed alongside ZAGUN, amor (JP) and 死者蘇生CH. Next up: Blvck Water, Osaka on Tue 1 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Tue, 1 Dec 2026 | Blvck Water | Osaka |
 | Sat, 12 Dec 2026 | Blvck Water | Osaka |
+| Sat, 26 Dec 2026 | Blvck Water | Osaka |
 
 ## Recently played
 
-- Blvck Water, Osaka · Sat, 28 Nov 2026
 - Blvck Water, Osaka · Tue, 24 Nov 2026
 - Blvck Water, Osaka · Sun, 22 Nov 2026
 - Blvck Water, Osaka · Sat, 21 Nov 2026
@@ -20,9 +21,10 @@ dyn (JP) is a techno and acid artist based in Japan, with 35 gigs on soundcheck 
 - Triangle, Osaka · Sat, 14 Nov 2026
 - Blvck Water, Osaka · Sat, 14 Nov 2026
 - Blvck Water, Osaka · Mon, 9 Nov 2026
+- Blvck Water, Osaka · Tue, 3 Nov 2026
 
 ## Shares bills with
 
 ZAGUN, amor (JP), 死者蘇生CH
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dyn-jp/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dyn-jp/)*

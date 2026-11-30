@@ -1,6 +1,6 @@
 # Max Kulchinsky
 
-Max Kulchinsky is a House and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Mad Radio Miami, Miami on Thu, 3 Dec 2026.
+Max Kulchinsky is a House and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mad Radio Miami, Miami on Thu, 3 Dec 2026.
 
 Max Kulchinsky is a house and funk / soul artist based in United States of America, with 13 gigs on soundcheck across Miami, New York City, Philadelphia and Tokyo. Often billed alongside Billy Bevevino, Castillonaire and Connector. Next up: Mad Radio Miami, Miami on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Max Kulchinsky is a house and funk / soul artist based in United States of Ameri
 
 Billy Bevevino, Castillonaire, Connector
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maxkulchinsky/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maxkulchinsky/)*

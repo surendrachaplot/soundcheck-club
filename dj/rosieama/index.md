@@ -1,6 +1,6 @@
 # Rosie Ama
 
-Rosie Ama is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 5 Dec 2026.
+Rosie Ama is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 5 Dec 2026.
 
 Rosie Ama is a house and techno artist based in United Kingdom, with 39 gigs on soundcheck across Amsterdam, Berlin, Bristol and Glasgow and 6 more. Often billed alongside Matt Cowell, Harry James and Ally Tropical. Next up: Berghain | Panorama Bar | Säule, Berlin on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Rosie Ama is a house and techno artist based in United Kingdom, with 39 gigs on 
 
 Matt Cowell, Harry James, Ally Tropical
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rosieama/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rosieama/)*

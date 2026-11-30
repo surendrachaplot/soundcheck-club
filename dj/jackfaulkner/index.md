@@ -1,13 +1,14 @@
 # JACK FAULKNER
 
-JACK FAULKNER is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Mantamar Beach Club, Puerto-vallarta on Thu, 11 Mar 2027.
+JACK FAULKNER is a Deep House and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Los Angeles on Fri, 18 Dec 2026.
 
-JACK FAULKNER is a deep house and house artist based in United States of America, with 20 gigs on soundcheck across Los Angeles and Puerto Vallarta. Often billed alongside Noir D Costas, David Harness and Sou Saudade. Next up: Mantamar Beach Club, Puerto Vallarta on Thu 11 Mar.
+JACK FAULKNER is a deep house and house artist based in United States of America, with 21 gigs on soundcheck across Los Angeles and Puerto Vallarta. Often billed alongside Noir D Costas, Tedd Patterson and David Harness. Next up: TBA, Los Angeles on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 18 Dec 2026 | TBA | Los Angeles |
 | Thu, 11 Mar 2027 | Mantamar Beach Club | Puerto-vallarta |
 
 ## Recently played
@@ -23,6 +24,6 @@ JACK FAULKNER is a deep house and house artist based in United States of America
 
 ## Shares bills with
 
-Noir D Costas, David Harness, Sou Saudade
+Noir D Costas, Tedd Patterson, David Harness
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jackfaulkner/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jackfaulkner/)*

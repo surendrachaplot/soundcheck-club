@@ -1,6 +1,6 @@
 # nachbar
 
-nachbar is a music venue in Amsterdam with 14 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "RAVING CHARLIE: Hard Techno / Rave w/ FL!M [TH] / PURE2 / ROBBY" on Wed, 2 Dec 2026.
+nachbar is a music venue in Amsterdam with 14 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "RAVING CHARLIE: Hard Techno / Rave w/ FL!M [TH] / PURE2 / ROBBY" on Wed, 2 Dec 2026.
 
 nachbar is a music venue in Amsterdam listed on soundcheck. 14 upcoming gigs, with line-ups including DJ Crystal Bitch, Fischmonger, FL!M and Hagelslag and 2 more. See dates, start times and who's playing. Nieuwezijds Voorburgwal 169a.
 
@@ -23,4 +23,4 @@ nachbar is a music venue in Amsterdam listed on soundcheck. 14 upcoming gigs, wi
 
 Nieuwezijds Voorburgwal 169a, Amsterdam
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/nachbar/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/nachbar/)*

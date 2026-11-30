@@ -1,6 +1,6 @@
 # Vivian Li
 
-Vivian Li is a Ambient and Downtempo artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Société des arts technologiques, Montreal on Sat, 9 Jan 2027.
+Vivian Li is a Ambient and Downtempo artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Société des arts technologiques, Montreal on Sat, 9 Jan 2027.
 
 Vivian Li is an ambient and downtempo artist based in Canada, with 6 gigs on soundcheck across Montreal. Often billed alongside ArtSaves, Matthew Herbert and Safia Nihil. Next up: Société des arts technologiques, Montreal on Sat 9 Jan.
 
@@ -22,4 +22,4 @@ Vivian Li is an ambient and downtempo artist based in Canada, with 6 gigs on sou
 
 ArtSaves, Matthew Herbert, Safia Nihil
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vivianli/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vivianli/)*

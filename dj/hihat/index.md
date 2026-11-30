@@ -1,6 +1,6 @@
 # HiHat
 
-HiHat is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Clubheim Olympia, Cologne on Sat, 5 Dec 2026.
+HiHat is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Clubheim Olympia, Cologne on Sat, 5 Dec 2026.
 
 HiHat is a techno and trance artist based in Germany, with 136 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dortmund / Essen and 6 more. Often billed alongside DJ Palga, DJ Fucks Himself and Arno. Next up: Clubheim Olympia, Cologne on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ HiHat is a techno and trance artist based in Germany, with 136 gigs on soundchec
 
 DJ Palga, DJ Fucks Himself, Arno
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hihat/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hihat/)*

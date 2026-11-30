@@ -1,6 +1,6 @@
 # Lennie
 
-Lennie is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Café Katoen, Amsterdam on Thu, 10 Dec 2026.
+Lennie is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Café Katoen, Amsterdam on Thu, 10 Dec 2026.
 
 Lennie is a minimal and house artist based in Netherlands, with 3 gigs on soundcheck across Amsterdam. Often billed alongside 36framez, Call Super and Doppelgang. Next up: Café Katoen, Amsterdam on Thu 10 Dec.
 
@@ -19,4 +19,4 @@ Lennie is a minimal and house artist based in Netherlands, with 3 gigs on soundc
 
 36framez, Call Super, Doppelgang
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lennie/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lennie/)*

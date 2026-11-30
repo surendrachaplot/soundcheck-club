@@ -1,6 +1,6 @@
 # N7
 
-N7 is a music venue in London with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "EMP - End of Year Party" on Thu, 17 Dec 2026.
+N7 is a music venue in London with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "EMP - End of Year Party" on Thu, 17 Dec 2026.
 
 N7 is a music venue in London listed on soundcheck. 2 upcoming gigs, with line-ups including Marc & Spenca. See dates, start times and who's playing. Unit 2, 303 Holloway Road, London N7 8HS.
 
@@ -15,4 +15,4 @@ N7 is a music venue in London listed on soundcheck. 2 upcoming gigs, with line-u
 
 Unit 2, 303 Holloway Road, London N7 8HS, London
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/n7/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/n7/)*

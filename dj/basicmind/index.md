@@ -1,6 +1,6 @@
 # Basic Mind
 
-Basic Mind is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - 1 Pakenham Street, Fremantle, Perth on Sat, 12 Dec 2026.
+Basic Mind is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - 1 Pakenham Street, Fremantle, Perth on Sat, 12 Dec 2026.
 
 Basic Mind is a house and electro artist based in Australia, with 3 gigs on soundcheck across Barcelona and Perth. Often billed alongside Ewan Jansen, Sharad and Abscal. Next up: TBA - 1 Pakenham Street, Fremantle, Perth on Sat 12 Dec.
 
@@ -19,4 +19,4 @@ Basic Mind is a house and electro artist based in Australia, with 3 gigs on soun
 
 Ewan Jansen, Sharad, Abscal
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/basicmind/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/basicmind/)*

@@ -1,6 +1,6 @@
 # Mark Holcomb
 
-Mark Holcomb is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Xanadu, New York City on Sat, 5 Dec 2026.
+Mark Holcomb is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Xanadu, New York City on Sat, 5 Dec 2026.
 
 Mark Holcomb is a house and techno artist based in United States of America, with 24 gigs on soundcheck across Detroit, New York City, Pittsburgh and Washington DC. Often billed alongside Eric Umble, Kilopatrah Jones and Alissa Brianna. Next up: Xanadu, New York City on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Mark Holcomb is a house and techno artist based in United States of America, wit
 
 Eric Umble, Kilopatrah Jones, Alissa Brianna
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/markholcomb/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/markholcomb/)*

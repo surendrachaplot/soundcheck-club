@@ -1,6 +1,6 @@
 # DJ Blue Funk
 
-DJ Blue Funk is a Disco and Funk / Soul artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Dusty's Bar, Minneapolis/St Paul on Fri, 4 Dec 2026.
+DJ Blue Funk is a Disco and Funk / Soul artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Dusty's Bar, Minneapolis/St Paul on Fri, 4 Dec 2026.
 
 DJ Blue Funk is a disco and funk / soul artist based in Japan, with 43 gigs on soundcheck across Chicago, Minneapolis/St Paul and Tokyo. Often billed alongside Phriz, Mike Pifer and QJ. Next up: Dusty's Bar, Minneapolis/St Paul on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ DJ Blue Funk is a disco and funk / soul artist based in Japan, with 43 gigs on s
 
 Phriz, Mike Pifer, QJ (2)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djbluefunk/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djbluefunk/)*

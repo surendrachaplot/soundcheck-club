@@ -1,8 +1,8 @@
 # JAZZY (2)
 
-JAZZY (2) is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Ministerium Club, Lisbon on Thu, 3 Dec 2026.
+JAZZY (2) is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Ministerium Club, Lisbon on Thu, 3 Dec 2026.
 
-JAZZY is a techno and house artist based in Germany, with 103 gigs on soundcheck across Amsterdam, Antwerp, Austin and Barcelona and 40 more. Often billed alongside Holy Priest, Sonny Fodera and Azyr. Next up: Ministerium Club, Lisbon on Thu 3 Dec.
+JAZZY is a techno and house artist based in Germany, with 104 gigs on soundcheck across Amsterdam, Antwerp, Austin and Barcelona and 41 more. Often billed alongside Holy Priest, KARAH and Sonny Fodera. Next up: Ministerium Club, Lisbon on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -15,6 +15,7 @@ JAZZY is a techno and house artist based in Germany, with 103 gigs on soundcheck
 | Sat, 12 Dec 2026 | MÄX | Zurich |
 | Fri, 18 Dec 2026 | Studio Club Malaga | Malaga |
 | Fri, 14 May 2027 | De Plas | Belgium |
+| Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 
 ## Recently played
 
@@ -29,6 +30,6 @@ JAZZY is a techno and house artist based in Germany, with 103 gigs on soundcheck
 
 ## Shares bills with
 
-Holy Priest, Sonny Fodera, Azyr
+Holy Priest, KARAH, Sonny Fodera
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jazzy-2/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jazzy-2/)*

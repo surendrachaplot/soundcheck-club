@@ -1,6 +1,6 @@
 # Lens (2)
 
-Lens (2) is a Drum & Bass and Dubstep artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Runnymede Hall, Toronto on Fri, 4 Dec 2026.
+Lens (2) is a Drum & Bass and Dubstep artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Runnymede Hall, Toronto on Fri, 4 Dec 2026.
 
 Lens is a drum & bass and dubstep artist based in United Kingdom, with 38 gigs on soundcheck across Barcelona, Birmingham, Brighton and Brisbane and 27 more. Often billed alongside Degs, Mozey and MPH. Next up: Runnymede Hall, Toronto on Fri 4 Dec.
 
@@ -33,4 +33,4 @@ Lens is a drum & bass and dubstep artist based in United Kingdom, with 38 gigs o
 
 Degs, Mozey, MPH (1)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lens-2/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lens-2/)*

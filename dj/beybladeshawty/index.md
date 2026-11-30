@@ -1,6 +1,6 @@
 # BEYBLADE SHAWTY
 
-BEYBLADE SHAWTY is a Club and Ghetto Tech artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Bossa Nova Civic Club, New York City on Mon, 30 Nov 2026.
+BEYBLADE SHAWTY is a Club and Ghetto Tech artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bossa Nova Civic Club, New York City on Mon, 30 Nov 2026.
 
 BEYBLADE SHAWTY is a club and ghetto tech artist based in United States of America, with 51 gigs on soundcheck across Detroit and New York City. Often billed alongside Petal, LeCamille and BABEITSPURR. Next up: Bossa Nova Civic Club, New York City on Mon 30 Nov.
 
@@ -26,4 +26,4 @@ BEYBLADE SHAWTY is a club and ghetto tech artist based in United States of Ameri
 
 Petal, LeCamille, BABEITSPURR
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/beybladeshawty/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/beybladeshawty/)*

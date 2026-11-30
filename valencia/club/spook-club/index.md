@@ -1,6 +1,6 @@
 # Spook Club
 
-Spook Club is a music venue in Valencia with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "42 ANIVERSARIO [80s 90s]: Wolfgang Flür (ex-kraftwerk) + Patrick Codenys (Front 242)" on Fri, 4 Dec 2026.
+Spook Club is a music venue in Valencia with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "42 ANIVERSARIO [80s 90s]: Wolfgang Flür (ex-kraftwerk) + Patrick Codenys (Front 242)" on Fri, 4 Dec 2026.
 
 Spook Club is a music venue in Valencia listed on soundcheck. 10 upcoming gigs, with line-ups including Alarico, Alexis Cabrera, alvar. and Andres Campo and 2 more. See dates, start times and who's playing. Pinedo Valencia.
 
@@ -23,4 +23,4 @@ Spook Club is a music venue in Valencia listed on soundcheck. 10 upcoming gigs, 
 
 Pinedo Valencia, Valencia
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/valencia/club/spook-club/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/valencia/club/spook-club/)*

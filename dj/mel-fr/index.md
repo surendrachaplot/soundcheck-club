@@ -1,6 +1,6 @@
 # Mel (FR)
 
-Mel (FR) is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at la Maison de la Conversation, Paris on Fri, 11 Dec 2026.
+Mel (FR) is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at la Maison de la Conversation, Paris on Fri, 11 Dec 2026.
 
 Mel (FR) is a techno and minimal artist based in France, with 20 gigs on soundcheck across Bordeaux, Brussels, Lyon and Paris and 1 more. Often billed alongside Domi (FR), Jolly (FR) and Massaï. Next up: la Maison de la Conversation, Paris on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Mel (FR) is a techno and minimal artist based in France, with 20 gigs on soundch
 
 Domi (FR), Jolly (FR), Massaï
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mel-fr/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mel-fr/)*

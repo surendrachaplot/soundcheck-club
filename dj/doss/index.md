@@ -1,6 +1,6 @@
 # Doss
 
-Doss is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Paragon, New York City on Thu, 10 Dec 2026.
+Doss is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Paragon, New York City on Thu, 10 Dec 2026.
 
 Doss is a club and techno artist based in United States of America, with 63 gigs on soundcheck across Athens, Atlanta, Austin and Berlin and 21 more. Often billed alongside CFCF, Ninajirachi and Yves Tumor. Next up: Paragon, New York City on Thu 10 Dec.
 
@@ -26,4 +26,4 @@ Doss is a club and techno artist based in United States of America, with 63 gigs
 
 CFCF, Ninajirachi, Yves Tumor
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/doss/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/doss/)*

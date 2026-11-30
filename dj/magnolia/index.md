@@ -1,14 +1,13 @@
 # Magnolia
 
-Magnolia is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Departamento, Mexico City on Wed, 25 Nov 2026.
+Magnolia is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Sacré, Paris on Sat, 12 Dec 2026.
 
-Magnolia is a house and disco artist based in Switzerland, with 25 gigs on soundcheck across Amsterdam, Bristol, Chicago and London and 5 more. Often billed alongside Bustin' Loose, Sam Karlson and Tatiana. Next up: Departamento, Mexico City on Wed 25 Nov.
+Magnolia is a house and disco artist based in Switzerland, with 25 gigs on soundcheck across Amsterdam, Bristol, Chicago and London and 5 more. Often billed alongside Bustin' Loose, Sam Karlson and Tatiana. Next up: Sacré, Paris on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 25 Nov 2026 | Departamento | Mexico City |
 | Sat, 12 Dec 2026 | Sacré | Paris |
 | Sat, 16 Jan 2027 | The Jazz Cafe | London |
 
@@ -27,4 +26,4 @@ Magnolia is a house and disco artist based in Switzerland, with 25 gigs on sound
 
 Bustin' Loose, Sam Karlson, Tatiana
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/magnolia/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/magnolia/)*

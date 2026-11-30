@@ -1,6 +1,6 @@
 # Frøy
 
-Frøy is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Secret Location Oslo, Oslo on Thu, 31 Dec 2026.
+Frøy is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Secret Location Oslo, Oslo on Thu, 31 Dec 2026.
 
 Frøy is an electronic artist based in Norway, with 1 gig on soundcheck across Oslo. Often billed alongside Aydin Imani, Brix and Skodde. Next up: Secret Location Oslo, Oslo on Thu 31 Dec.
 
@@ -14,4 +14,4 @@ Frøy is an electronic artist based in Norway, with 1 gig on soundcheck across O
 
 Aydin Imani, Brix, Skodde
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/froy/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/froy/)*

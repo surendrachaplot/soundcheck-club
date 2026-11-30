@@ -1,6 +1,6 @@
 # Carluschka
 
-Carluschka is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Kater, Berlin on Sat, 19 Dec 2026.
+Carluschka is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Kater, Berlin on Sat, 19 Dec 2026.
 
 Carluschka is a house and techno artist based in Germany, with 137 gigs on soundcheck across Basel, Berlin, Cologne and Dresden and 10 more. Often billed alongside MATHILDA, BNZN and DJ Pinky Promise. Next up: Kater, Berlin on Sat 19 Dec.
 
@@ -28,4 +28,4 @@ Carluschka is a house and techno artist based in Germany, with 137 gigs on sound
 
 MATHILDA (2), BNZN, DJ Pinky Promise
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carluschka/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carluschka/)*

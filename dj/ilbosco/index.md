@@ -1,6 +1,6 @@
 # Il Bosco
 
-Il Bosco is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The White Hotel, Manchester on Sat, 5 Dec 2026.
+Il Bosco is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The White Hotel, Manchester on Sat, 5 Dec 2026.
 
 Il Bosco is a house and disco artist based in United Kingdom, with 50 gigs on soundcheck across Berlin, Bristol, Hamburg and Ibiza and 3 more. Often billed alongside Pharaoh Brunson, Kickin Pigeon and Royal Male. Next up: The White Hotel, Manchester on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Il Bosco is a house and disco artist based in United Kingdom, with 50 gigs on so
 
 Pharaoh Brunson, Kickin Pigeon, Royal Male
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ilbosco/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ilbosco/)*

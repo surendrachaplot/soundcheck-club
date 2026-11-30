@@ -1,6 +1,6 @@
 # Hoxton Cabin
 
-Hoxton Cabin is a music venue in London with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Two years in the basement" on Fri, 4 Dec 2026.
+Hoxton Cabin is a music venue in London with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Two years in the basement" on Fri, 4 Dec 2026.
 
 Hoxton Cabin is a music venue in London listed on soundcheck. 3 upcoming gigs, with line-ups including AAKAARA, acidhousewife3000, Benebe and dbeater and 2 more. See dates, start times and who's playing. 132 Kingsland Rd, London E2 8DP, United Kingdom.
 
@@ -16,4 +16,4 @@ Hoxton Cabin is a music venue in London listed on soundcheck. 3 upcoming gigs, w
 
 132 Kingsland Rd, London E2 8DP, United Kingdom, London
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/hoxton-cabin/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/hoxton-cabin/)*

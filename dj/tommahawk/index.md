@@ -1,6 +1,6 @@
 # Tommahawk
 
-Tommahawk is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Fusion Club, Münster on Sat, 5 Dec 2026.
+Tommahawk is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fusion Club, Münster on Sat, 5 Dec 2026.
 
 Tommahawk is a techno and house artist based in Germany, with 85 gigs on soundcheck across Amsterdam, Berlin, Cologne and Copenhagen and 15 more. Often billed alongside Sabura, MikAH and A.N.I.. Next up: Fusion Club, Münster on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Tommahawk is a techno and house artist based in Germany, with 85 gigs on soundch
 
 Sabura, MikAH, A.N.I.
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tommahawk/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tommahawk/)*

@@ -1,6 +1,6 @@
 # Fool's Paradise - Albert Hall Manchester at Albert Hall
 
-Fool's Paradise - Albert Hall Manchester on Sat 27 Feb, Manchester. 8 artists: David Penn, Groove P, Horse Meat Disco and Jon Fitz and 4 more. See the line-up on soundcheck.
+Fool's Paradise - Albert Hall Manchester on Sat 27 Feb, Manchester. 8 artists: David Penn, Groove P, Horse Meat Disco and Jon Fitz and 4 more. House and Disco. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

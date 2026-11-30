@@ -1,8 +1,8 @@
 # KX CHR
 
-KX CHR is a Techno and Industrial artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Warehouse, Nantes on Fri, 11 Dec 2026.
+KX CHR is a Techno and Industrial artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Warehouse, Nantes on Fri, 11 Dec 2026.
 
-KX CHR is a techno and industrial artist based in France, with 55 gigs on soundcheck across Ankara, Athens, Barcelona and Belfast and 30 more. Often billed alongside OMAKS, Alex Farell and Nik Kastel. Next up: Warehouse, Nantes on Fri 11 Dec.
+KX CHR is a techno and industrial artist based in France, with 56 gigs on soundcheck across Ankara, Athens, Barcelona and Belfast and 31 more. Often billed alongside OMAKS, Alex Farell and Holy Priest. Next up: Warehouse, Nantes on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ KX CHR is a techno and industrial artist based in France, with 55 gigs on soundc
 | Sat, 19 Dec 2026 | Airport Würzburg | Nürnberg |
 | Thu, 24 Dec 2026 | Oddity Club | Athens |
 | Wed, 30 Dec 2026 | Brussels Expo | Brussels |
+| Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 
 ## Recently played
 
@@ -26,6 +27,6 @@ KX CHR is a techno and industrial artist based in France, with 55 gigs on soundc
 
 ## Shares bills with
 
-OMAKS, Alex Farell, Nik Kastel
+OMAKS, Alex Farell, Holy Priest
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kxchr/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kxchr/)*

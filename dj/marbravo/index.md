@@ -1,6 +1,6 @@
 # Mar Bravo
 
-Mar Bravo is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Madrid on Sat, 5 Dec 2026.
+Mar Bravo is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Madrid on Sat, 5 Dec 2026.
 
 Mar Bravo is a house and electro artist based in Spain, with 19 gigs on soundcheck across Madrid. Often billed alongside Sazky, MARYO and Raisa. Next up: TBA, Madrid on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Mar Bravo is a house and electro artist based in Spain, with 19 gigs on soundche
 
 Sazky, MARYO, Raisa
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marbravo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marbravo/)*

@@ -1,6 +1,6 @@
 # Idjut Boys
 
-Idjut Boys is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Filly Brook, London on Fri, 1 Jan 2027.
+Idjut Boys is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Filly Brook, London on Fri, 1 Jan 2027.
 
 Idjut Boys is a disco and house artist based in United Kingdom, with 35 gigs on soundcheck across Athens, Bali, Barcelona and Berlin and 11 more. Often billed alongside C.L.A.W.S., Galen and Grace Sands. Next up: Filly Brook, London on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Idjut Boys is a disco and house artist based in United Kingdom, with 35 gigs on 
 
 C.L.A.W.S., Galen, Grace Sands
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/idjutboys/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/idjutboys/)*

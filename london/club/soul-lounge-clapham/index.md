@@ -1,6 +1,6 @@
 # Soul Lounge Clapham
 
-Soul Lounge Clapham is a music venue in London with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Bashment & Afrobeats - Clapham Party" on Sat, 5 Dec 2026.
+Soul Lounge Clapham is a music venue in London with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Bashment & Afrobeats - Clapham Party" on Sat, 5 Dec 2026.
 
 Soul Lounge Clapham is a music venue in London listed on soundcheck. 5 upcoming gigs. See dates, start times and who's playing. 76 Clapham High St, London SW4 7UL.
 
@@ -18,4 +18,4 @@ Soul Lounge Clapham is a music venue in London listed on soundcheck. 5 upcoming 
 
 76 Clapham High St, London SW4 7UL, London
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/soul-lounge-clapham/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/soul-lounge-clapham/)*

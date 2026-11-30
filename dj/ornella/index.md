@@ -1,6 +1,6 @@
 # Ornella
 
-Ornella is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Music Station, Lisbon on Mon, 30 Nov 2026.
+Ornella is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Music Station, Lisbon on Mon, 30 Nov 2026.
 
 Ornella is a techno and trance artist based in Portugal, with 134 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 27 more. Often billed alongside Madson Carpenter, Stëh and Kobosil. Next up: Music Station, Lisbon on Mon 30 Nov.
 
@@ -31,4 +31,4 @@ Ornella is a techno and trance artist based in Portugal, with 134 gigs on soundc
 
 Madson Carpenter, Stëh, Kobosil
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ornella/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ornella/)*

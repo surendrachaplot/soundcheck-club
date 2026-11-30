@@ -1,6 +1,6 @@
 # Bakean
 
-Bakean is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Rex Club, Paris on Wed, 2 Dec 2026.
+Bakean is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Rex Club, Paris on Wed, 2 Dec 2026.
 
 Bakean is a house and techno artist, with 19 gigs on soundcheck across Bali, Ibiza, Istanbul and Lisbon and 3 more. Often billed alongside Edouard!, IBÁN MENDOZA and Adam Ten. Next up: Rex Club, Paris on Wed 2 Dec.
 
@@ -25,4 +25,4 @@ Bakean is a house and techno artist, with 19 gigs on soundcheck across Bali, Ibi
 
 Edouard!, IBÁN MENDOZA, Adam Ten
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bakean/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bakean/)*

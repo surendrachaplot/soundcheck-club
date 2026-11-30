@@ -1,14 +1,13 @@
 # Skin On Skin
 
-Skin On Skin is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
+Skin On Skin is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Matakana Country Park, Auckland on Sun, 27 Dec 2026.
 
-Skin On Skin is a techno and house artist based in South Sudan, with 166 gigs on soundcheck across Aberdeen, Adelaide, Amsterdam and Antwerp and 67 more. Often billed alongside Mall Grab, KETTAMA and DJ Gigola. Next up: Lardner Park, Melbourne on Fri 27 Nov.
+Skin On Skin is a techno and house artist based in South Sudan, with 166 gigs on soundcheck across Aberdeen, Adelaide, Amsterdam and Antwerp and 67 more. Often billed alongside Mall Grab, KETTAMA and DJ Gigola. Next up: Matakana Country Park, Auckland on Sun 27 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Lardner Park | Melbourne |
 | Sun, 27 Dec 2026 | Matakana Country Park | Auckland |
 | Thu, 31 Dec 2026 | Unit | Tokyo |
 | Thu, 31 Dec 2026 | Saloon | Tokyo |
@@ -32,4 +31,4 @@ Skin On Skin is a techno and house artist based in South Sudan, with 166 gigs on
 
 Mall Grab, KETTAMA, DJ Gigola
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/skinonskin/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/skinonskin/)*

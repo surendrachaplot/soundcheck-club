@@ -1,6 +1,6 @@
 # SVS (1)
 
-SVS (1) is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at UMI, Brussels on Fri, 1 Jan 2027.
+SVS (1) is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at UMI, Brussels on Fri, 1 Jan 2027.
 
 SVS is an electro and house artist based in Belgium, with 30 gigs on soundcheck across Amsterdam, Brussels, Ghent and Madrid. Often billed alongside Nikita, Adi and Leef. Next up: UMI, Brussels on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ SVS is an electro and house artist based in Belgium, with 30 gigs on soundcheck 
 
 Nikita, Adi, Leef
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/svs-1/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/svs-1/)*

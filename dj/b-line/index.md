@@ -1,6 +1,6 @@
 # b-line
 
-b-line is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at E1, London on Sun, 27 Dec 2026.
+b-line is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at E1, London on Sun, 27 Dec 2026.
 
 b-line is a drum & bass and jungle artist based in United Kingdom, with 14 gigs on soundcheck across Amsterdam, Birmingham, Leeds and London and 1 more. Often billed alongside Logan D, Harry Shotta and Grima & Azza. Next up: E1, London on Sun 27 Dec.
 
@@ -25,4 +25,4 @@ b-line is a drum & bass and jungle artist based in United Kingdom, with 14 gigs 
 
 Logan D, Harry Shotta, Grima & Azza
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/b-line/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/b-line/)*

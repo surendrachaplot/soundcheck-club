@@ -1,14 +1,13 @@
 # Tiago Walter
 
-Tiago Walter is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tokonoma Club, Frankfurt on Fri, 27 Nov 2026.
+Tiago Walter is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Tokonoma Club, Frankfurt on Fri, 4 Dec 2026.
 
-Tiago Walter is a house and techno artist based in Germany, with 32 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 6 more. Often billed alongside Cosmic Cherry, Jannis Brinkmann and Phil Evans. Next up: Tokonoma Club, Frankfurt on Fri 27 Nov.
+Tiago Walter is a house and techno artist based in Germany, with 32 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 6 more. Often billed alongside Cosmic Cherry, Jannis Brinkmann and Phil Evans. Next up: Tokonoma Club, Frankfurt on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Tokonoma Club | Frankfurt |
 | Fri, 4 Dec 2026 | Tokonoma Club | Frankfurt |
 
 ## Recently played
@@ -26,4 +25,4 @@ Tiago Walter is a house and techno artist based in Germany, with 32 gigs on soun
 
 Cosmic Cherry, Jannis Brinkmann, Phil Evans
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tiagowalter/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tiagowalter/)*

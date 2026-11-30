@@ -1,6 +1,6 @@
 # AeN
 
-AeN is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Slow Club- Other Side of Tama, Poznan on Fri, 4 Dec 2026.
+AeN is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Slow Club- Other Side of Tama, Poznan on Fri, 4 Dec 2026.
 
 AeN is a techno and trance artist based in United Kingdom, with 6 gigs on soundcheck across Poznan and Wroclaw. Often billed alongside Joana, AEREA and Bad Boombox. Next up: Slow Club- Other Side of Tama, Poznan on Fri 4 Dec.
 
@@ -22,4 +22,4 @@ AeN is a techno and trance artist based in United Kingdom, with 6 gigs on soundc
 
 Joana, AEREA, Bad Boombox
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aen/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aen/)*

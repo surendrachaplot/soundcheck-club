@@ -1,6 +1,6 @@
 # Anton Kubikov
 
-Anton Kubikov is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Secret Location, Bali on Sat, 20 Mar 2027.
+Anton Kubikov is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Secret Location, Bali on Sat, 20 Mar 2027.
 
 Anton Kubikov is a techno and house artist based in Russia, with 45 gigs on soundcheck across Bali, Beijing, Berlin and Budapest and 6 more. Often billed alongside Robert Drewek, Daniel Neighbour and Ark3r. Next up: TBA - Secret Location, Bali on Sat 20 Mar.
 
@@ -25,4 +25,4 @@ Anton Kubikov is a techno and house artist based in Russia, with 45 gigs on soun
 
 Robert Drewek, Daniel Neighbour, Ark3r
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/antonkubikov/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/antonkubikov/)*

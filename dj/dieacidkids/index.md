@@ -1,6 +1,6 @@
 # DIE ACID KIDS
 
-DIE ACID KIDS is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Baalsaal, Hamburg on Fri, 4 Dec 2026.
+DIE ACID KIDS is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Baalsaal, Hamburg on Fri, 4 Dec 2026.
 
 DIE ACID KIDS is a techno and house artist based in Germany, with 1 gig on soundcheck across Hamburg. Often billed alongside Andra (DE), Julean and Sofia Kourtesis. Next up: Baalsaal, Hamburg on Fri 4 Dec.
 
@@ -14,4 +14,4 @@ DIE ACID KIDS is a techno and house artist based in Germany, with 1 gig on sound
 
 Andra (DE), Julean, Sofia Kourtesis
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dieacidkids/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dieacidkids/)*

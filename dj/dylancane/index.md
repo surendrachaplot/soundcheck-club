@@ -1,6 +1,6 @@
 # DYLANCANE
 
-DYLANCANE is a Minimal Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Studio26, Rome on Sat, 5 Dec 2026.
+DYLANCANE is a Minimal Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Studio26, Rome on Sat, 5 Dec 2026.
 
 DYLANCANE is a minimal techno and tech house artist based in Italy, with 4 gigs on soundcheck across Central, Düsseldorf and Rome. Often billed alongside ANNYAH and TECHSIA. Next up: Studio26, Rome on Sat 5 Dec.
 
@@ -20,4 +20,4 @@ DYLANCANE is a minimal techno and tech house artist based in Italy, with 4 gigs 
 
 ANNYAH, TECHSIA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dylancane/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dylancane/)*

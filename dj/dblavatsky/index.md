@@ -1,14 +1,15 @@
 # D.Blavatsky
 
-D.Blavatsky is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Le Red Room, Montreal on Sat, 5 Dec 2026.
+D.Blavatsky is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Le Red Room, Montreal on Sat, 5 Dec 2026.
 
-D.Blavatsky is a techno and hardcore artist based in Canada, with 59 gigs on soundcheck across Athens, Berlin, Calgary and London and 5 more. Often billed alongside Neo Edo, Malice Doll and Beamskii. Next up: Le Red Room, Montreal on Sat 5 Dec.
+D.Blavatsky is a techno and hardcore artist based in Canada, with 60 gigs on soundcheck across Athens, Berlin, Calgary and London and 5 more. Often billed alongside Neo Edo, Malice Doll and Beamskii. Next up: Le Red Room, Montreal on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Le Red Room | Montreal |
+| Thu, 31 Dec 2026 | NWHR | Montreal |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ D.Blavatsky is a techno and hardcore artist based in Canada, with 59 gigs on sou
 
 Neo Edo, Malice Doll, Beamskii
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dblavatsky/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dblavatsky/)*

@@ -1,6 +1,6 @@
 # DarkMatter
 
-DarkMatter is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Monument031, Gothenburg on Fri, 25 Dec 2026.
+DarkMatter is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Monument031, Gothenburg on Fri, 25 Dec 2026.
 
 DarkMatter is a techno and industrial artist, with 2 gigs on soundcheck across Gothenburg and Wroclaw. Often billed alongside ARANEA, RYX and SYS.END. Next up: TBA - Monument031, Gothenburg on Fri 25 Dec.
 
@@ -18,4 +18,4 @@ DarkMatter is a techno and industrial artist, with 2 gigs on soundcheck across G
 
 ARANEA, RYX (1), SYS.END
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/darkmatter/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/darkmatter/)*

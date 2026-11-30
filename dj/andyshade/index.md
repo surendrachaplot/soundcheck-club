@@ -1,6 +1,6 @@
 # Andy Shade
 
-Andy Shade is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Luzztro, Warsaw on Sat, 12 Dec 2026.
+Andy Shade is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Luzztro, Warsaw on Sat, 12 Dec 2026.
 
 Andy Shade is a house and techno artist, with 2 gigs on soundcheck across Warsaw. Often billed alongside CJ Art, Essex and Hraach. Next up: Luzztro, Warsaw on Sat 12 Dec.
 
@@ -18,4 +18,4 @@ Andy Shade is a house and techno artist, with 2 gigs on soundcheck across Warsaw
 
 CJ Art, Essex, Hraach
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/andyshade/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/andyshade/)*

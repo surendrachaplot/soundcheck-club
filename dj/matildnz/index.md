@@ -1,6 +1,6 @@
 # matildnz
 
-matildnz is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Amp, Münster on Sat, 5 Dec 2026.
+matildnz is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Amp, Münster on Sat, 5 Dec 2026.
 
 matildnz is a techno and house artist based in Germany, with 11 gigs on soundcheck across Cologne, Dortmund / Essen, Hamburg and Münster. Often billed alongside 909 Schneider, Greta Perola and Poetter. Next up: Amp, Münster on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ matildnz is a techno and house artist based in Germany, with 11 gigs on soundche
 
 909 Schneider, Greta Perola, Poetter
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/matildnz/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/matildnz/)*

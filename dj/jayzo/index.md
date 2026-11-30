@@ -1,8 +1,8 @@
 # Jayzo
 
-Jayzo is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Melkweg, Amsterdam on Sat, 12 Dec 2026.
+Jayzo is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Melkweg, Amsterdam on Sat, 12 Dec 2026.
 
-Jayzo is a techno and tech house artist based in Netherlands, with 153 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 24 more. Often billed alongside Dexon, Soothsayer and Steven Shade. Next up: Melkweg, Amsterdam on Sat 12 Dec.
+Jayzo is a techno and tech house artist based in Netherlands, with 154 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 24 more. Often billed alongside Dexon, Soothsayer and Steven Shade. Next up: Melkweg, Amsterdam on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Jayzo is a techno and tech house artist based in Netherlands, with 153 gigs on s
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Melkweg | Amsterdam |
 | Fri, 25 Dec 2026 | Tanzhaus West | Frankfurt |
+| Tue, 26 Jan 2027 | Melkweg | Amsterdam |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Jayzo is a techno and tech house artist based in Netherlands, with 153 gigs on s
 
 Dexon, Soothsayer, Steven Shade
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jayzo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jayzo/)*

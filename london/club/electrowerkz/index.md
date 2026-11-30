@@ -1,14 +1,15 @@
 # Electrowerkz
 
-Electrowerkz is a music venue in London with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "BASH" on Sat, 5 Dec 2026.
+Electrowerkz is a music venue in London with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "BASH" on Sat, 5 Dec 2026.
 
-Electrowerkz is a music venue in London listed on soundcheck. 7 upcoming gigs, with line-ups including Chris de Buerre, Cowlick, Dance and Electronic and 2 more. See dates, start times and who's playing. 7 Torrens Street; Islington; London EC1V 1NQ; United Kingdom.
+Electrowerkz is a music venue in London listed on soundcheck. 8 upcoming gigs, with line-ups including Chris de Buerre, Cowlick, Dance and Dj.Malefica and 2 more. See dates, start times and who's playing. 7 Torrens Street; Islington; London EC1V 1NQ; United Kingdom.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | BASH | Chris de Buerre, Cowlick, Fedde Le Grand, Ryussi, SIGGY, Sam Londt, Wildblood and Queenie |
+| Fri, 11 Dec 2026 | Slimelight AntiXmas: Torture Garden middle floor takeover | Dj.Malefica, Ricardo Castro, Steve Weeks |
 | Thu, 17 Dec 2026 | GRIP [ XXX SPORTS NIGHT ] |  |
 | Fri, 18 Dec 2026 | HUNTER: SAVAGE |  |
 | Sun, 27 Dec 2026 | Riot London End of Year Party |  |
@@ -20,4 +21,4 @@ Electrowerkz is a music venue in London listed on soundcheck. 7 upcoming gigs, w
 
 7 Torrens Street; Islington; London EC1V 1NQ; United Kingdom, London
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/electrowerkz/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/electrowerkz/)*

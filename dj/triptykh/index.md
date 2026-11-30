@@ -1,6 +1,6 @@
 # TRIPTYKH
 
-TRIPTYKH is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Pier 80 Warehouse, San Francisco/Oakland on Sat, 2 Jan 2027.
+TRIPTYKH is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Pier 80 Warehouse, San Francisco/Oakland on Sat, 2 Jan 2027.
 
 TRIPTYKH is a techno and industrial artist based in United States of America, with 65 gigs on soundcheck across Antwerp, Atlanta, Auckland and Austin and 39 more. Often billed alongside Aiden (DE), Ueberrest and I Hate Models. Next up: Pier 80 Warehouse, San Francisco/Oakland on Sat 2 Jan.
 
@@ -27,4 +27,4 @@ TRIPTYKH is a techno and industrial artist based in United States of America, wi
 
 Aiden (DE), Ueberrest, I Hate Models
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/triptykh/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/triptykh/)*

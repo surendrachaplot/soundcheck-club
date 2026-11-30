@@ -1,6 +1,6 @@
 # Neel
 
-Neel is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Mesmeric Sofia, Sofia on Fri, 18 Dec 2026.
+Neel is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mesmeric Sofia, Sofia on Fri, 18 Dec 2026.
 
 Neel is a techno and electronica artist based in Italy, with 120 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 36 more. Often billed alongside Anthony Linell, .VRIL and Donato Dozzy. Next up: Mesmeric Sofia, Sofia on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Neel is a techno and electronica artist based in Italy, with 120 gigs on soundch
 
 Anthony Linell, .VRIL, Donato Dozzy
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/neel/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/neel/)*

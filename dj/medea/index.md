@@ -1,6 +1,6 @@
 # Medea
 
-Medea is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tresor.West, Dortmund / Essen on Sat, 19 Dec 2026.
+Medea is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tresor.West, Dortmund / Essen on Sat, 19 Dec 2026.
 
 Medea is a techno and trance artist based in Germany, with 71 gigs on soundcheck across Athens, Berlin, Cologne and Dortmund / Essen and 4 more. Often billed alongside Dychromatic, Shaleen and Robin Tasi. Next up: Tresor.West, Dortmund / Essen on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Medea is a techno and trance artist based in Germany, with 71 gigs on soundcheck
 
 Dychromatic, Shaleen, Robin Tasi
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/medea/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/medea/)*

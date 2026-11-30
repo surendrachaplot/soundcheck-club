@@ -1,6 +1,6 @@
 # Franky Rizardo
 
-Franky Rizardo is a House and Tech House artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Franky Rizardo is a House and Tech House artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 Franky Rizardo is a house and tech house artist based in Netherlands, with 272 gigs on soundcheck across Amsterdam, Austin, Bali and Barcelona and 58 more. Often billed alongside Marco Carola, East End Dubs and Mason Collective. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -33,4 +33,4 @@ Franky Rizardo is a house and tech house artist based in Netherlands, with 272 g
 
 Marco Carola, East End Dubs, Mason Collective
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/frankyrizardo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/frankyrizardo/)*

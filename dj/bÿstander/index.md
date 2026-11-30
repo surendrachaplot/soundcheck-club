@@ -1,6 +1,6 @@
 # Bÿständer
 
-Bÿständer is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Skylight Warehouse, Vancouver on Fri, 11 Dec 2026.
+Bÿständer is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Skylight Warehouse, Vancouver on Fri, 11 Dec 2026.
 
 Bÿständer is a techno and industrial artist based in Turkey, with 42 gigs on soundcheck across Montreal and Vancouver. Often billed alongside C-Star, Behrad Tehrani and MED!C. Next up: Skylight Warehouse, Vancouver on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Bÿständer is a techno and industrial artist based in Turkey, with 42 gigs on s
 
 C-Star, Behrad Tehrani, MED!C
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bÿstander/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bÿstander/)*

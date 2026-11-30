@@ -1,6 +1,6 @@
 # New City Gas
 
-New City Gas is a music venue in Montreal with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Josh Baker, Jay Pryor" on Tue, 29 Dec 2026.
+New City Gas is a music venue in Montreal with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Josh Baker, Jay Pryor" on Tue, 29 Dec 2026.
 
 New City Gas is a music venue in Montreal listed on soundcheck. 5 upcoming gigs, with line-ups including Bakermat, D.O.D., Ely Oaks and Josh Baker. See dates, start times and who's playing. 950 Ottawa St, Montreal, Quebec H3C 2J9.
 
@@ -18,4 +18,4 @@ New City Gas is a music venue in Montreal listed on soundcheck. 5 upcoming gigs,
 
 950 Ottawa St, Montreal, Quebec H3C 2J9, Montreal
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/new-city-gas/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/new-city-gas/)*

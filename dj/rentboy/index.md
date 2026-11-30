@@ -1,6 +1,6 @@
 # Rent Boy
 
-Rent Boy is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Monarch, San Francisco/Oakland on Sat, 12 Dec 2026.
+Rent Boy is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Monarch, San Francisco/Oakland on Sat, 12 Dec 2026.
 
 Rent Boy is a techno and house artist based in Italy, with 11 gigs on soundcheck across San Francisco/Oakland and Turin. Often billed alongside Minimal Larsen, Puro and Cescx. Next up: Monarch, San Francisco/Oakland on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Rent Boy is a techno and house artist based in Italy, with 11 gigs on soundcheck
 
 Minimal Larsen, Puro, Cescx
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rentboy/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rentboy/)*

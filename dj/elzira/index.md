@@ -1,6 +1,6 @@
 # ELZIRA
 
-ELZIRA is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at OXI, Berlin on Fri, 4 Dec 2026.
+ELZIRA is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at OXI, Berlin on Fri, 4 Dec 2026.
 
 ELZIRA is a techno and trance artist based in Germany, with 3 gigs on soundcheck across Berlin. Often billed alongside Athina, Ben Techy and Brizze. Next up: OXI, Berlin on Fri 4 Dec.
 
@@ -19,4 +19,4 @@ ELZIRA is a techno and trance artist based in Germany, with 3 gigs on soundcheck
 
 Athina, Ben Techy, Brizze
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/elzira/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/elzira/)*

@@ -1,6 +1,6 @@
 # Jeremy Sylvester
 
-Jeremy Sylvester is a Garage and House artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hidden, Manchester on Fri, 11 Dec 2026.
+Jeremy Sylvester is a Garage and House artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hidden, Manchester on Fri, 11 Dec 2026.
 
 Jeremy Sylvester is a garage and house artist based in United Kingdom, with 122 gigs on soundcheck across Amsterdam, Berlin, Birmingham and Brighton and 22 more. Often billed alongside DJ Perception, Lady Passion and Mikey DJ. Next up: Hidden, Manchester on Fri 11 Dec.
 
@@ -29,4 +29,4 @@ Jeremy Sylvester is a garage and house artist based in United Kingdom, with 122 
 
 DJ Perception, Lady Passion, Mikey DJ
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jeremysylvester/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jeremysylvester/)*

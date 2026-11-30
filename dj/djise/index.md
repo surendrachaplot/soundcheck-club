@@ -1,6 +1,6 @@
 # DJ ISE
 
-DJ ISE is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at 囲 -Kakoi-, Tokyo on Sat, 12 Dec 2026.
+DJ ISE is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at 囲 -Kakoi-, Tokyo on Sat, 12 Dec 2026.
 
 DJ ISE is a house and deep house artist based in Japan, with 114 gigs on soundcheck across Osaka and Tokyo. Often billed alongside Masayoshi Kimura, DQ Sakura and KIMURA. Next up: 囲 -Kakoi-, Tokyo on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ DJ ISE is a house and deep house artist based in Japan, with 114 gigs on soundch
 
 Masayoshi Kimura, DQ Sakura, KIMURA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djise/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djise/)*

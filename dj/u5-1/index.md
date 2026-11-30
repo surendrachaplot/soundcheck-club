@@ -1,6 +1,6 @@
 # u5 (1)
 
-u5 (1) is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Saloon, Tokyo on Sun, 6 Dec 2026.
+u5 (1) is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Saloon, Tokyo on Sun, 6 Dec 2026.
 
 u5 is an electronic artist based in Japan, with 1 gig on soundcheck across Tokyo. Often billed alongside KUNPEI, SAMO (JP) and YUVIE. Next up: Saloon, Tokyo on Sun 6 Dec.
 
@@ -14,4 +14,4 @@ u5 is an electronic artist based in Japan, with 1 gig on soundcheck across Tokyo
 
 KUNPEI, SAMO (JP), YUVIE
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/u5-1/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/u5-1/)*

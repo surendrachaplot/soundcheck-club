@@ -1,6 +1,6 @@
 # Dorothy Chandler Pavilion
 
-Dorothy Chandler Pavilion is a music venue in Los Angeles with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "L.A. County Holiday Celebration" on Sun, 20 Dec 2026.
+Dorothy Chandler Pavilion is a music venue in Los Angeles with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "L.A. County Holiday Celebration" on Sun, 20 Dec 2026.
 
 Dorothy Chandler Pavilion is a music venue in Los Angeles listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Dorothy Chandler Pavilion is a music venue in Los Angeles listed on soundcheck. 
 | --- | --- | --- |
 | Sun, 20 Dec 2026 | L.A. County Holiday Celebration |  |
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/losangeles/club/dorothy-chandler-pavilion/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/losangeles/club/dorothy-chandler-pavilion/)*

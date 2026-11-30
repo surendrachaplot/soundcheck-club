@@ -1,6 +1,6 @@
 # Vanio
 
-Vanio is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Not For Sale Gallery, London on Fri, 1 Jan 2027.
+Vanio is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Not For Sale Gallery, London on Fri, 1 Jan 2027.
 
 Vanio is a techno and house artist based in United Kingdom, with 4 gigs on soundcheck across London. Often billed alongside Fresh Lov3, Rowland and Boruch. Next up: Not For Sale Gallery, London on Fri 1 Jan.
 
@@ -20,4 +20,4 @@ Vanio is a techno and house artist based in United Kingdom, with 4 gigs on sound
 
 Fresh Lov3, Rowland, Boruch
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vanio/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vanio/)*

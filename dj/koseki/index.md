@@ -1,6 +1,6 @@
 # Koseki
 
-Koseki is a Deep House and Minimal Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Resume Valencia, Valencia on Fri, 11 Dec 2026.
+Koseki is a Deep House and Minimal Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Resume Valencia, Valencia on Fri, 11 Dec 2026.
 
 Koseki is a deep house and minimal techno artist based in Spain, with 3 gigs on soundcheck across Valencia. Often billed alongside Blanch, Caballeri and Felipe Valenzuela. Next up: Resume Valencia, Valencia on Fri 11 Dec.
 
@@ -16,4 +16,4 @@ Koseki is a deep house and minimal techno artist based in Spain, with 3 gigs on 
 
 Blanch, Caballeri, Felipe Valenzuela
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/koseki/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/koseki/)*

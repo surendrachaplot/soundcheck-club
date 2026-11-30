@@ -1,6 +1,6 @@
 # Substation
 
-Substation is a music venue in Seattle with 17 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Cr1tter" on Sat, 5 Dec 2026.
+Substation is a music venue in Seattle with 17 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Cr1tter" on Sat, 5 Dec 2026.
 
 Substation is a music venue in Seattle listed on soundcheck. 17 upcoming gigs, with line-ups including 1tbsp. See dates, start times and who's playing. 645 NW 45th St, Seattle WA 98107.
 
@@ -23,4 +23,4 @@ Substation is a music venue in Seattle listed on soundcheck. 17 upcoming gigs, w
 
 645 NW 45th St, Seattle WA 98107, Seattle
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/seattle/club/substation/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/seattle/club/substation/)*

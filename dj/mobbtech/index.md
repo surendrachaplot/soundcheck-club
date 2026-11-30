@@ -1,6 +1,6 @@
 # Mobbtech
 
-Mobbtech is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at And Club, Johannesburg on Fri, 11 Dec 2026.
+Mobbtech is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at And Club, Johannesburg on Fri, 11 Dec 2026.
 
 Mobbtech is a techno and house artist based in South Africa, with 2 gigs on soundcheck across Cape Town and Johannesburg. Often billed alongside Dokta Ooz, Andi Dill and Avi Subban. Next up: And Club, Johannesburg on Fri 11 Dec.
 
@@ -18,4 +18,4 @@ Mobbtech is a techno and house artist based in South Africa, with 2 gigs on soun
 
 Dokta Ooz, Andi Dill, Avi Subban
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mobbtech/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mobbtech/)*

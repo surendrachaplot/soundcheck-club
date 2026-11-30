@@ -1,6 +1,6 @@
 # Original Sin
 
-Original Sin is a Drum & Bass and Jungle artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hype Park, Krakow on Sat, 12 Dec 2026.
+Original Sin is a Drum & Bass and Jungle artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hype Park, Krakow on Sat, 12 Dec 2026.
 
 Original Sin is a drum & bass and jungle artist based in United Kingdom, with 32 gigs on soundcheck across Birmingham, Brighton, Bristol and Geneva and 13 more. Often billed alongside IC3, Majistrate and Eksman. Next up: Hype Park, Krakow on Sat 12 Dec.
 
@@ -28,4 +28,4 @@ Original Sin is a drum & bass and jungle artist based in United Kingdom, with 32
 
 IC3, Majistrate, Eksman
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/originalsin/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/originalsin/)*

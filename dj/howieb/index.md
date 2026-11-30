@@ -1,6 +1,6 @@
 # Howie B
 
-Howie B is a Hip-Hop and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at club asia, Tokyo on Mon, 30 Nov 2026.
+Howie B is a Hip-Hop and Electronica artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at club asia, Tokyo on Mon, 30 Nov 2026.
 
 Howie B is a hip-hop and electronica artist based in United Kingdom, with 15 gigs on soundcheck across Bangkok, Edinburgh, Kyoto and London and 5 more. Often billed alongside DJ Krush, Gilles Peterson and Jerry Dammers. Next up: club asia, Tokyo on Mon 30 Nov.
 
@@ -26,4 +26,4 @@ Howie B is a hip-hop and electronica artist based in United Kingdom, with 15 gig
 
 DJ Krush, Gilles Peterson, Jerry Dammers
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/howieb/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/howieb/)*

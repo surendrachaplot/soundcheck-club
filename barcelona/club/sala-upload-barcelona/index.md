@@ -1,6 +1,6 @@
 # Sala Upload Barcelona
 
-Sala Upload Barcelona is a music venue in Barcelona with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "BLEX ∞" on Fri, 4 Dec 2026.
+Sala Upload Barcelona is a music venue in Barcelona with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "BLEX ∞" on Fri, 4 Dec 2026.
 
 Sala Upload Barcelona is a music venue in Barcelona listed on soundcheck. 4 upcoming gigs, with line-ups including Axis Mundi, Beatrice (DE), Diego Montiel and ENGALANAN and 2 more. See dates, start times and who's playing. Av. Francesc Ferrer i Guàrdia, 13, 08038 Barcelona.
 
@@ -17,4 +17,4 @@ Sala Upload Barcelona is a music venue in Barcelona listed on soundcheck. 4 upco
 
 Av. Francesc Ferrer i Guàrdia, 13, 08038 Barcelona, Barcelona
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/sala-upload-barcelona/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/sala-upload-barcelona/)*

@@ -1,6 +1,6 @@
 # Takuya Nakamura
 
-Takuya Nakamura is a Jungle and Jazz artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Foundry, Philadelphia on Thu, 3 Dec 2026.
+Takuya Nakamura is a Jungle and Jazz artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Foundry, Philadelphia on Thu, 3 Dec 2026.
 
 Takuya Nakamura is a jungle and jazz artist based in Japan, with 125 gigs on soundcheck across Amsterdam, Atlanta, Austin and Bangkok and 43 more. Often billed alongside rmzi, Aanandi and Doc Scott. Next up: The Foundry, Philadelphia on Thu 3 Dec.
 
@@ -31,4 +31,4 @@ Takuya Nakamura is a jungle and jazz artist based in Japan, with 125 gigs on sou
 
 rmzi, Aanandi, Doc Scott
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/takuyanakamura/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/takuyanakamura/)*

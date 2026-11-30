@@ -1,6 +1,6 @@
 # Cem (DE)
 
-Cem (DE) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Nitsa Club, Barcelona on Sat, 5 Dec 2026.
+Cem (DE) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Nitsa Club, Barcelona on Sat, 5 Dec 2026.
 
 Cem (DE) is a techno and house artist, with 5 gigs on soundcheck across Barcelona, Beijing, Leipzig and Munich and 1 more. Often billed alongside MCMLXXXV, 131bpm and 2AT. Next up: Nitsa Club, Barcelona on Sat 5 Dec.
 
@@ -21,4 +21,4 @@ Cem (DE) is a techno and house artist, with 5 gigs on soundcheck across Barcelon
 
 MCMLXXXV, 131bpm, 2AT
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cem-de/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cem-de/)*

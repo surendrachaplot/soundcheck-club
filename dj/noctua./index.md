@@ -1,6 +1,6 @@
 # Noctua.
 
-Noctua. is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at ://about blank, Berlin on Sat, 9 Jan 2027.
+Noctua. is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ://about blank, Berlin on Sat, 9 Jan 2027.
 
 Noctua. is an electronic artist based in Germany, with 1 gig on soundcheck across Berlin. Often billed alongside Aniza (DE), BECCA and Bonq. Next up: ://about blank, Berlin on Sat 9 Jan.
 
@@ -14,4 +14,4 @@ Noctua. is an electronic artist based in Germany, with 1 gig on soundcheck acros
 
 Aniza (DE), BECCA, Bonq
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/noctua./)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/noctua./)*

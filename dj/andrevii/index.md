@@ -1,6 +1,6 @@
 # Andre VII
 
-Andre VII is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Crobar - Buenos Aires, Buenos Aires on Sat, 5 Dec 2026.
+Andre VII is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Crobar - Buenos Aires, Buenos Aires on Sat, 5 Dec 2026.
 
 Andre VII is a techno and house artist based in Mexico, with 71 gigs on soundcheck across Barcelona, Berlin, Bogotá and Buenos Aires and 7 more. Often billed alongside Cabizbajo, Mijo and ROCCO DESENTIS. Next up: Crobar - Buenos Aires, Buenos Aires on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Andre VII is a techno and house artist based in Mexico, with 71 gigs on soundche
 
 Cabizbajo, Mijo, ROCCO DESENTIS
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/andrevii/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/andrevii/)*

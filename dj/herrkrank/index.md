@@ -1,13 +1,14 @@
 # Herr Krank
 
-Herr Krank is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at La Java, Paris on Sat, 12 Dec 2026.
+Herr Krank is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at La Java, Paris on Sat, 12 Dec 2026.
 
-Herr Krank is a house and techno artist based in France, with 61 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 18 more. Often billed alongside Deborah Aime La Bagarre, Emma B and Baccus. Next up: La Java, Paris on Sat 12 Dec.
+Herr Krank is a house and techno artist based in France, with 62 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 18 more. Often billed alongside Deborah Aime La Bagarre, Emma B and Baccus. Next up: La Java, Paris on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | La Java | Paris |
 | Sat, 12 Dec 2026 | La Java | Paris |
 
 ## Recently played
@@ -25,4 +26,4 @@ Herr Krank is a house and techno artist based in France, with 61 gigs on soundch
 
 Deborah Aime La Bagarre, Emma B, Baccus
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/herrkrank/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/herrkrank/)*

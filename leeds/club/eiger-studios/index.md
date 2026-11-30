@@ -1,6 +1,6 @@
 # Eiger Studios
 
-Eiger Studios is a music venue in Leeds with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Biodiversity 004 - basic chanel b2b Dj wiggles" on Fri, 4 Dec 2026.
+Eiger Studios is a music venue in Leeds with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Biodiversity 004 - basic chanel b2b Dj wiggles" on Fri, 4 Dec 2026.
 
 Eiger Studios is a music venue in Leeds listed on soundcheck. 8 upcoming gigs, with line-ups including AAMEE, basic chanel, Chappy and Chris Liberator and 2 more. See dates, start times and who's playing. Unit 1, Fairfield House, New Craven Gate Industrial Estate, Leeds, LS11 5NF.
 
@@ -21,4 +21,4 @@ Eiger Studios is a music venue in Leeds listed on soundcheck. 8 upcoming gigs, w
 
 Unit 1, Fairfield House, New Craven Gate Industrial Estate, Leeds, LS11 5NF, Leeds
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/leeds/club/eiger-studios/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/leeds/club/eiger-studios/)*

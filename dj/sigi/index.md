@@ -1,6 +1,6 @@
 # SIGI
 
-SIGI is a Italo Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Cross Club, Prague on Fri, 11 Dec 2026.
+SIGI is a Italo Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Cross Club, Prague on Fri, 11 Dec 2026.
 
 SIGI is an italo disco artist, with 2 gigs on soundcheck across Antwerp and Prague. Often billed alongside Ansea, KRISTIE KARDIO and KikiDontCry. Next up: Cross Club, Prague on Fri 11 Dec.
 
@@ -18,4 +18,4 @@ SIGI is an italo disco artist, with 2 gigs on soundcheck across Antwerp and Prag
 
 Ansea, KRISTIE KARDIO, KikiDontCry
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sigi/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sigi/)*

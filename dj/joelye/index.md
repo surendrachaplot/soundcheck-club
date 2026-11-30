@@ -1,6 +1,6 @@
 # Joe Lye
 
-Joe Lye is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Light Bar, London on Fri, 1 Jan 2027.
+Joe Lye is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Light Bar, London on Fri, 1 Jan 2027.
 
 Joe Lye is a disco and house artist based in United Kingdom, with 1 gig on soundcheck across London. Often billed alongside Colin Dale, Grace Sands and Katie Barber. Next up: The Light Bar, London on Fri 1 Jan.
 
@@ -14,4 +14,4 @@ Joe Lye is a disco and house artist based in United Kingdom, with 1 gig on sound
 
 Colin Dale, Grace Sands, Katie Barber
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joelye/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joelye/)*

@@ -1,6 +1,6 @@
 # Alarico
 
-Alarico is a Techno and House artist with 14 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Crackhouse, Gdansk on Fri, 4 Dec 2026.
+Alarico is a Techno and House artist with 14 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Crackhouse, Gdansk on Fri, 4 Dec 2026.
 
 Alarico is a techno and house artist based in Italy, with 326 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 93 more. Often billed alongside Chlär, Funk Assault and Yanamaste. Next up: Crackhouse, Gdansk on Fri 4 Dec.
 
@@ -36,4 +36,4 @@ Alarico is a techno and house artist based in Italy, with 326 gigs on soundcheck
 
 Chlär, Funk Assault, Yanamaste
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alarico/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alarico/)*

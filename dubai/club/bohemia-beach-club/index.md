@@ -1,6 +1,6 @@
 # Bohemia Beach Club
 
-Bohemia Beach Club is a music venue in Dubai with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Bohemia presents John Bowtie B2B Paul Svenson, Kori Hall B2B FKR, Stasi Sanlin" on Sat, 5 Dec 2026.
+Bohemia Beach Club is a music venue in Dubai with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Bohemia presents John Bowtie B2B Paul Svenson, Kori Hall B2B FKR, Stasi Sanlin" on Sat, 5 Dec 2026.
 
 Bohemia Beach Club is a music venue in Dubai listed on soundcheck. 7 upcoming gigs, with line-ups including Avangart Tabldot, East End Dubs, John Bowtie and Miguelle and 2 more. See dates, start times and who's playing. FIVE Palm Jumeirah - No 1 - The Palm Jumeirah -  Dubai - United Arab Emirates.
 
@@ -20,4 +20,4 @@ Bohemia Beach Club is a music venue in Dubai listed on soundcheck. 7 upcoming gi
 
 FIVE Palm Jumeirah - No 1 - The Palm Jumeirah -  Dubai - United Arab Emirates, Dubai
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dubai/club/bohemia-beach-club/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dubai/club/bohemia-beach-club/)*

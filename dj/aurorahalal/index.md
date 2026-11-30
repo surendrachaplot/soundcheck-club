@@ -1,6 +1,6 @@
 # Aurora Halal
 
-Aurora Halal is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Nowadays, New York City on Sat, 5 Dec 2026.
+Aurora Halal is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Nowadays, New York City on Sat, 5 Dec 2026.
 
 Aurora Halal is a techno and house artist based in United States of America, with 253 gigs on soundcheck across Adelaide, Amsterdam, Athens and Atlanta and 63 more. Often billed alongside DJ Nobu, Avalon Emerson and Ben UFO. Next up: Nowadays, New York City on Sat 5 Dec.
 
@@ -34,4 +34,4 @@ Aurora Halal is a techno and house artist based in United States of America, wit
 
 DJ Nobu, Avalon Emerson, Ben UFO
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aurorahalal/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aurorahalal/)*

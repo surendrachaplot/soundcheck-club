@@ -1,6 +1,6 @@
 # Harry Shotta
 
-Harry Shotta is a Drum & Bass and Jungle artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Prospect Building, Bristol on Fri, 4 Dec 2026.
+Harry Shotta is a Drum & Bass and Jungle artist with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Prospect Building, Bristol on Fri, 4 Dec 2026.
 
 Harry Shotta is a drum & bass and jungle artist based in United Kingdom, with 67 gigs on soundcheck across Amsterdam, Birmingham, Brighton and Bristol and 8 more. Often billed alongside IC3, Logan D and Eksman. Next up: The Prospect Building, Bristol on Fri 4 Dec.
 
@@ -34,4 +34,4 @@ Harry Shotta is a drum & bass and jungle artist based in United Kingdom, with 67
 
 IC3, Logan D, Eksman
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/harryshotta/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/harryshotta/)*

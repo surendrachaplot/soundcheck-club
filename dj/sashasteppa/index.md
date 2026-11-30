@@ -1,6 +1,6 @@
 # Sasha Steppa
 
-Sasha Steppa is a Dub and Dubstep artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at fabric, London on Fri, 4 Dec 2026.
+Sasha Steppa is a Dub and Dubstep artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Fri, 4 Dec 2026.
 
 Sasha Steppa is a dub and dubstep artist based in United Kingdom, with 15 gigs on soundcheck across Bristol, Geneva and London. Often billed alongside Dubkasm, Ray Keith and Gorgon Sound. Next up: fabric, London on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Sasha Steppa is a dub and dubstep artist based in United Kingdom, with 15 gigs o
 
 Dubkasm, Ray Keith, Gorgon Sound
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sashasteppa/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sashasteppa/)*

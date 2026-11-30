@@ -1,6 +1,6 @@
 # Seedreak
 
-Seedreak is a Electro and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at KALT, Strasbourg on Sat, 26 Dec 2026.
+Seedreak is a Electro and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at KALT, Strasbourg on Sat, 26 Dec 2026.
 
 Seedreak is an electro and tech house artist based in France, with 13 gigs on soundcheck across Freiburg and Strasbourg. Often billed alongside Austher, 1client and AKA AKA. Next up: KALT, Strasbourg on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Seedreak is an electro and tech house artist based in France, with 13 gigs on so
 
 Austher, 1client, AKA AKA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/seedreak/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/seedreak/)*

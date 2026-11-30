@@ -1,14 +1,15 @@
 # Kanamemandala
 
-Kanamemandala is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Cube, Tokyo on Sat, 12 Dec 2026.
+Kanamemandala is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Cube, Tokyo on Sat, 12 Dec 2026.
 
-Kanamemandala is a techno and trance artist based in Japan, with 15 gigs on soundcheck across Tokyo. Often billed alongside roomquake, Eichi Abe and JUN INAGAWA. Next up: Cube, Tokyo on Sat 12 Dec.
+Kanamemandala is a techno and trance artist based in Japan, with 16 gigs on soundcheck across Tokyo. Often billed alongside roomquake, Eichi Abe and JUN INAGAWA. Next up: Cube, Tokyo on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Cube | Tokyo |
+| Sat, 26 Dec 2026 | Saloon | Tokyo |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Kanamemandala is a techno and trance artist based in Japan, with 15 gigs on soun
 
 roomquake, Eichi Abe, JUN INAGAWA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kanamemandala/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kanamemandala/)*

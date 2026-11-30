@@ -1,6 +1,6 @@
 # Per Hammar
 
-Per Hammar is a Minimal and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at NEU, Stockholm on Fri, 11 Dec 2026.
+Per Hammar is a Minimal and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at NEU, Stockholm on Fri, 11 Dec 2026.
 
 Per Hammar is a minimal and house artist based in Sweden, with 125 gigs on soundcheck across Amsterdam, Auckland, Austin and Bangkok and 46 more. Often billed alongside Olga Korol, Pentti Igor and TINDRA. Next up: NEU, Stockholm on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Per Hammar is a minimal and house artist based in Sweden, with 125 gigs on sound
 
 Olga Korol, Pentti Igor, TINDRA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/perhammar/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/perhammar/)*

@@ -1,8 +1,8 @@
 # Lakota
 
-Lakota is a music venue in Bristol with 13 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Jungle Cakes X Psyked X Frontline XL" on Fri, 4 Dec 2026.
+Lakota is a music venue in Bristol with 14 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Jungle Cakes X Psyked X Frontline XL" on Fri, 4 Dec 2026.
 
-Lakota is a music venue in Bristol listed on soundcheck. 13 upcoming gigs, with line-ups including 2HOT2PLAY, Fatman D, IC3 and Nicky Blackmarket and 2 more. See dates, start times and who's playing. 6 Upper York Street; Bristol, BS2 8QN, United Kingdom.
+Lakota is a music venue in Bristol listed on soundcheck. 14 upcoming gigs, with line-ups including 2HOT2PLAY, Betsy Mae, Dillinja and Fatman D and 2 more. See dates, start times and who's playing. 6 Upper York Street; Bristol, BS2 8QN, United Kingdom.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Lakota is a music venue in Bristol listed on soundcheck. 13 upcoming gigs, with 
 
 6 Upper York Street; Bristol, BS2 8QN, United Kingdom, Bristol
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/lakota/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/lakota/)*

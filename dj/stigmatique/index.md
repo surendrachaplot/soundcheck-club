@@ -1,6 +1,6 @@
 # Stigmatique
 
-Stigmatique is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sektor Evolution, Dresden on Fri, 4 Dec 2026.
+Stigmatique is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sektor Evolution, Dresden on Fri, 4 Dec 2026.
 
 Stigmatique is a techno and house artist based in Germany, with 61 gigs on soundcheck across Berlin, Cologne, Dortmund / Essen and Dresden and 10 more. Often billed alongside JANEIN, Shaleen and Anna Hjalmarsson. Next up: Sektor Evolution, Dresden on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Stigmatique is a techno and house artist based in Germany, with 61 gigs on sound
 
 JANEIN, Shaleen, Anna Hjalmarsson
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/stigmatique/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/stigmatique/)*

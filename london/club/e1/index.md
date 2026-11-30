@@ -1,6 +1,6 @@
 # E1
 
-E1 is a music venue in London with 24 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "FERAL X ALIVE: Parfait & Neon Graveyard" on Fri, 4 Dec 2026.
+E1 is a music venue in London with 24 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "FERAL X ALIVE: Parfait & Neon Graveyard" on Fri, 4 Dec 2026.
 
 E1 is a music venue in London listed on soundcheck. 24 upcoming gigs, with line-ups including 2HOT2PLAY, ABEL (UK), Âme and AnD and 2 more. See dates, start times and who's playing. 110 Pennington Street, Wapping, London E1W 2BB.
 
@@ -9,7 +9,7 @@ E1 is a music venue in London listed on soundcheck. 24 upcoming gigs, with line-
 | Date | Gig | Line-up |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | FERAL X ALIVE: Parfait & Neon Graveyard | MISS FRENXH, Neon Graveyard, Parfait |
-| Fri, 4 Dec 2026 | The Menendez Brothers & Friends (04th Dec) | The Menendez Brothers |
+| Fri, 4 Dec 2026 | The Menendez Brothers & Friends (04th Dec) | NESH, The Menendez Brothers |
 | Fri, 11 Dec 2026 | Teletech: KRUELTY [All Night Long] London | KRUELTY |
 | Sat, 12 Dec 2026 | Âme DJ '5 hours set', Patrice Bäumel all night long | ABEL (UK), Motip White, Patrice Bäumel, Redfreya, Roxie Li, Âme |
 | Sat, 12 Dec 2026 | Danny Tenaglia (Daytime Session) | Danny Tenaglia |
@@ -23,4 +23,4 @@ E1 is a music venue in London listed on soundcheck. 24 upcoming gigs, with line-
 
 110 Pennington Street, Wapping, London E1W 2BB, London
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/e1/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/e1/)*

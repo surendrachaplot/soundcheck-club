@@ -1,6 +1,6 @@
 # Where Are My Keys - Miami Basel (4 Days) at The Pickle
 
-Where Are My Keys - Miami Basel (4 Days) at The Pickle on Thu 3 Dec, Miami. 45 artists: 1morning, Alex Pastor, Alexander Franco and ALKMST and 41 more. See the line-up on soundcheck.
+Where Are My Keys - Miami Basel (4 Days) at The Pickle on Thu 3 Dec, Miami. 48 artists: 1morning, Alex Pastor, Alexander Franco and ALKMST and 44 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -22,6 +22,7 @@ Where Are My Keys - Miami Basel (4 Days) at The Pickle on Thu 3 Dec, Miami. 45 a
 - David Berrie
 - Demi Riquisimo
 - Desyn
+- Dixon
 - Dyed Soundorom
 - Dylan Payne
 - Edward
@@ -37,13 +38,15 @@ Where Are My Keys - Miami Basel (4 Days) at The Pickle on Thu 3 Dec, Miami. 45 a
 - Lulah Francs
 - Maher Daniel
 - Make A Dance
+- Max Kraushaar
 - Midnight Magic
 - Mike Servito
 - Mystic Bill
 - Puma
 - R/V Calypso
-- Radar (RU)
+- Radar
 - Raphael Carrau
+- Rebolledo
 - Ricardo Villalobos
 - Rimaye
 - San Dee

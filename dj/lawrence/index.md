@@ -1,14 +1,13 @@
 # Lawrence
 
-Lawrence is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at teller, Seoul on Sun, 29 Nov 2026.
+Lawrence is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tender, Melbourne on Thu, 3 Dec 2026.
 
-Lawrence is a house and techno artist based in Germany, with 73 gigs on soundcheck across Amsterdam, Athens, Basel and Berlin and 22 more. Often billed alongside Konstantin, Edward and Map.ache. Next up: teller, Seoul on Sun 29 Nov.
+Lawrence is a house and techno artist based in Germany, with 73 gigs on soundcheck across Amsterdam, Athens, Basel and Berlin and 22 more. Often billed alongside Konstantin, Edward and Map.ache. Next up: Tender, Melbourne on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | teller | Seoul |
 | Thu, 3 Dec 2026 | Tender | Melbourne |
 | Fri, 4 Dec 2026 | TBA | Sydney |
 | Sat, 5 Dec 2026 | TBA | Melbourne |
@@ -18,6 +17,7 @@ Lawrence is a house and techno artist based in Germany, with 73 gigs on soundche
 
 ## Recently played
 
+- teller, Seoul · Sun, 29 Nov 2026
 - Graphic Hangang, Seoul · Sat, 28 Nov 2026
 - VENT, Tokyo · Fri, 27 Nov 2026
 - Klaproos, Amsterdam · Sun, 25 Oct 2026
@@ -25,10 +25,9 @@ Lawrence is a house and techno artist based in Germany, with 73 gigs on soundche
 - Bassiani, Tbilisi · Fri, 9 Oct 2026
 - Club der Visionaere, Berlin · Mon, 5 Oct 2026
 - Collect LX Factory, Lisbon · Sat, 26 Sept 2026
-- La Cité Fertile, Paris · Sat, 19 Sept 2026
 
 ## Shares bills with
 
 Konstantin, Edward, Map.ache
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lawrence/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lawrence/)*

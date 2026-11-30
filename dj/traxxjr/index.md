@@ -1,6 +1,6 @@
 # Traxx Jr
 
-Traxx Jr is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Distillery, Leipzig on Thu, 31 Dec 2026.
+Traxx Jr is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Distillery, Leipzig on Thu, 31 Dec 2026.
 
 Traxx Jr is a house and techno artist based in Germany, with 40 gigs on soundcheck across Leipzig and Paris. Often billed alongside Dardara, MAY/O and mp.ulle. Next up: Distillery, Leipzig on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Traxx Jr is a house and techno artist based in Germany, with 40 gigs on soundche
 
 Dardara, MAY/O, mp.ulle
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/traxxjr/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/traxxjr/)*

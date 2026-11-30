@@ -1,6 +1,6 @@
 # FLORA THA EXPLORA
 
-FLORA THA EXPLORA is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at 93 Feet East, London on Sat, 12 Dec 2026.
+FLORA THA EXPLORA is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at 93 Feet East, London on Sat, 12 Dec 2026.
 
 FLORA THA EXPLORA is a house and tech house artist based in United Kingdom, with 25 gigs on soundcheck across London. Often billed alongside Rhiavas, DRIA and Jerome Six. Next up: 93 Feet East, London on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ FLORA THA EXPLORA is a house and tech house artist based in United Kingdom, with
 
 Rhiavas, DRIA, Jerome Six
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/florathaexplora/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/florathaexplora/)*

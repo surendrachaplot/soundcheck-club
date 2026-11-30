@@ -1,6 +1,6 @@
 # Nicholas G. Padilla
 
-Nicholas G. Padilla is a House and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Loft 10, Miami on Wed, 2 Dec 2026.
+Nicholas G. Padilla is a House and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Loft 10, Miami on Wed, 2 Dec 2026.
 
 Nicholas G. Padilla is a house and baile funk artist based in United States of America, with 14 gigs on soundcheck across Miami. Often billed alongside Sel.6, Alexx in Chainss and Bakke. Next up: Loft 10, Miami on Wed 2 Dec.
 
@@ -25,4 +25,4 @@ Nicholas G. Padilla is a house and baile funk artist based in United States of A
 
 Sel.6, Alexx in Chainss, Bakke
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nicholasg.padilla/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nicholasg.padilla/)*

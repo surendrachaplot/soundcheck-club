@@ -1,6 +1,6 @@
 # HALO
 
-HALO is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Bar Datcha, Montreal on Sat, 5 Dec 2026.
+HALO is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bar Datcha, Montreal on Sat, 5 Dec 2026.
 
 HALO is a house and minimal artist based in United States of America, with 48 gigs on soundcheck across Chicago, Croatia, Detroit and London and 10 more. Often billed alongside Krane, Adam Rose and Enzo Muro. Next up: Bar Datcha, Montreal on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ HALO is a house and minimal artist based in United States of America, with 48 gi
 
 Krane, Adam Rose, Enzo Muro
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/halo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/halo/)*

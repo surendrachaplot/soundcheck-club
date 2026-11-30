@@ -1,8 +1,8 @@
 # The Rocketman
 
-The Rocketman is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hans Bunte Areal, Freiburg on Sat, 19 Dec 2026.
+The Rocketman is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hans Bunte Areal, Freiburg on Sat, 19 Dec 2026.
 
-The Rocketman is a techno and trance artist based in Netherlands, with 46 gigs on soundcheck across Amsterdam, Bangkok, Belfast and Berlin and 24 more. Often billed alongside Maddix, Hannah Laing and Amber Broos. Next up: Hans Bunte Areal, Freiburg on Sat 19 Dec.
+The Rocketman is a techno and trance artist based in Netherlands, with 47 gigs on soundcheck across Amsterdam, Bangkok, Belfast and Berlin and 25 more. Often billed alongside Maddix, Hannah Laing and Amber Broos. Next up: Hans Bunte Areal, Freiburg on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ The Rocketman is a techno and trance artist based in Netherlands, with 46 gigs o
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Hans Bunte Areal | Freiburg |
 | Wed, 30 Dec 2026 | Brussels Expo | Brussels |
+| Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ The Rocketman is a techno and trance artist based in Netherlands, with 46 gigs o
 
 Maddix, Hannah Laing, Amber Broos
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/therocketman/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/therocketman/)*

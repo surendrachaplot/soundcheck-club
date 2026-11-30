@@ -1,6 +1,6 @@
 # Earworm
 
-Earworm is a music venue in Singapore with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Live at the Worm: Mantravine" on Wed, 2 Dec 2026.
+Earworm is a music venue in Singapore with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Live at the Worm: Mantravine" on Wed, 2 Dec 2026.
 
 Earworm is a music venue in Singapore listed on soundcheck. 9 upcoming gigs, with line-ups including Bongomann, Dean Chew, Dexter Colt and TASHASAN. See dates, start times and who's playing. 16 North Canal Rd, Singapore 048828.
 
@@ -22,4 +22,4 @@ Earworm is a music venue in Singapore listed on soundcheck. 9 upcoming gigs, wit
 
 16 North Canal Rd, Singapore 048828, Singapore
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/singapore/club/earworm/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/singapore/club/earworm/)*

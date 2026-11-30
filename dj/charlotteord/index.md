@@ -1,6 +1,6 @@
 # Charlotte Ord
 
-Charlotte Ord is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Mint XL, Leeds on Thu, 31 Dec 2026.
+Charlotte Ord is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mint XL, Leeds on Thu, 31 Dec 2026.
 
 Charlotte Ord is a house and garage artist based in United Kingdom, with 49 gigs on soundcheck across Amsterdam, Edinburgh, Leeds and London and 2 more. Often billed alongside Reeshy, Locky and Captain Wallop. Next up: Mint XL, Leeds on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Charlotte Ord is a house and garage artist based in United Kingdom, with 49 gigs
 
 Reeshy, Locky, Captain Wallop
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/charlotteord/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/charlotteord/)*

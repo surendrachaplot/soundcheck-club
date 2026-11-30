@@ -1,14 +1,13 @@
 # Lexï
 
-Lexï is a Tech House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
+Lexï is a Tech House and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Barunah Plains, Victoria on Mon, 28 Dec 2026.
 
-Lexï is a tech house and electronica artist based in Australia, with 3 gigs on soundcheck across Melbourne and Victoria. Often billed alongside AKEYLAH, Love, Jess and ANNĒ. Next up: Lardner Park, Melbourne on Fri 27 Nov.
+Lexï is a tech house and electronica artist based in Australia, with 3 gigs on soundcheck across Melbourne and Victoria. Often billed alongside AKEYLAH, Love, Jess and ANNĒ. Next up: Barunah Plains, Victoria on Mon 28 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Lardner Park | Melbourne |
 | Mon, 28 Dec 2026 | Barunah Plains | Victoria |
 
 ## Recently played
@@ -20,4 +19,4 @@ Lexï is a tech house and electronica artist based in Australia, with 3 gigs on 
 
 AKEYLAH, Love, Jess, ANNĒ
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lexï/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lexï/)*

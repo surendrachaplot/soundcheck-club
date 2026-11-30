@@ -1,6 +1,6 @@
 # Ludviq
 
-Ludviq is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Madrid on Sat, 5 Dec 2026.
+Ludviq is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Madrid on Sat, 5 Dec 2026.
 
 Ludviq is a house and acid artist based in Mexico, with 67 gigs on soundcheck across Barcelona, Berlin, Lyon and Madrid and 5 more. Often billed alongside Heinech, sergione and Intruso. Next up: TBA, Madrid on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Ludviq is a house and acid artist based in Mexico, with 67 gigs on soundcheck ac
 
 Heinech, sergione, Intruso
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ludviq/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ludviq/)*

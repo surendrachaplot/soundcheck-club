@@ -1,6 +1,6 @@
 # LNRD
 
-LNRD is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - secret Location via Telegram , Berlin on Sat, 12 Dec 2026.
+LNRD is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - secret Location via Telegram , Berlin on Sat, 12 Dec 2026.
 
 LNRD is a techno and trance artist, with 3 gigs on soundcheck across Berlin and Rome. Often billed alongside Kowa, Amorelie and ClubSubbe. Next up: TBA - secret Location via Telegram , Berlin on Sat 12 Dec.
 
@@ -19,4 +19,4 @@ LNRD is a techno and trance artist, with 3 gigs on soundcheck across Berlin and 
 
 Kowa, Amorelie, ClubSubbe
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lnrd/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lnrd/)*

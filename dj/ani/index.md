@@ -1,8 +1,8 @@
 # A.N.I.
 
-A.N.I. is a Techno and Trance artist with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
+A.N.I. is a Techno and Trance artist with 12 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
 
-A.N.I. is a techno and trance artist based in Germany, with 226 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 51 more. Often billed alongside SaltySis, DJ Jordan and IGDA. Next up: Zenith - Die Kulturhalle, Munich on Sat 5 Dec.
+A.N.I. is a techno and trance artist based in Germany, with 227 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 51 more. Often billed alongside SaltySis, DJ Jordan and IGDA. Next up: Zenith - Die Kulturhalle, Munich on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -14,6 +14,7 @@ A.N.I. is a techno and trance artist based in Germany, with 226 gigs on soundche
 | Sat, 12 Dec 2026 | Z-Bau | Nürnberg |
 | Fri, 18 Dec 2026 | Messe Stuttgart | Stuttgart |
 | Sat, 19 Dec 2026 | Audiodrome | Turin |
+| Fri, 25 Dec 2026 | Hans Bunte Areal | Freiburg |
 | Wed, 30 Dec 2026 | Brussels Expo | Brussels |
 | Thu, 31 Dec 2026 | Afas Live | Amsterdam |
 | Fri, 22 Jan 2027 | TBA | Berlin |
@@ -35,4 +36,4 @@ A.N.I. is a techno and trance artist based in Germany, with 226 gigs on soundche
 
 SaltySis, DJ Jordan, IGDA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ani/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ani/)*

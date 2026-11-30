@@ -1,6 +1,6 @@
 # Holywanderer
 
-Holywanderer is a EBM and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at 119, Berlin on Sat, 5 Dec 2026.
+Holywanderer is a EBM and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at 119, Berlin on Sat, 5 Dec 2026.
 
 Holywanderer is an ebm and electro artist, with 14 gigs on soundcheck across Berlin. Often billed alongside Heshumi, doctor doms and nuarrrrr. Next up: 119, Berlin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Holywanderer is an ebm and electro artist, with 14 gigs on soundcheck across Ber
 
 Heshumi, doctor doms, nuarrrrr
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/holywanderer/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/holywanderer/)*

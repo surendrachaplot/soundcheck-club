@@ -1,6 +1,6 @@
 # Yamagucci
 
-Yamagucci is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Historic Virginia Key Beach Park, Miami on Thu, 3 Dec 2026.
+Yamagucci is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Historic Virginia Key Beach Park, Miami on Thu, 3 Dec 2026.
 
 Yamagucci is a house and techno artist based in United States of America, with 72 gigs on soundcheck across Amsterdam, Austin, Bali and Barcelona and 25 more. Often billed alongside Adam Ten, BLOND:ISH and Bontan. Next up: Historic Virginia Key Beach Park, Miami on Thu 3 Dec.
 
@@ -27,4 +27,4 @@ Yamagucci is a house and techno artist based in United States of America, with 7
 
 Adam Ten, BLOND:ISH, Bontan
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yamagucci/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yamagucci/)*

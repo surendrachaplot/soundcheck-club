@@ -1,6 +1,6 @@
 # DJ Sonnenbrand
 
-DJ Sonnenbrand is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at WDM, Hannover on Sat, 6 Feb 2027.
+DJ Sonnenbrand is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at WDM, Hannover on Sat, 6 Feb 2027.
 
 DJ Sonnenbrand is a trance and techno artist based in Germany, with 112 gigs on soundcheck across Berlin, Cologne, Dresden and Düsseldorf and 13 more. Often billed alongside DJ WASSERFALL, Paraçek and KLING&KLANG. Next up: WDM, Hannover on Sat 6 Feb.
 
@@ -25,4 +25,4 @@ DJ Sonnenbrand is a trance and techno artist based in Germany, with 112 gigs on 
 
 DJ WASSERFALL, Paraçek, KLING&KLANG
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djsonnenbrand/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djsonnenbrand/)*

@@ -1,6 +1,6 @@
 # Yohei Hibiki
 
-Yohei Hibiki is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at R Lounge, Tokyo on Thu, 10 Dec 2026.
+Yohei Hibiki is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at R Lounge, Tokyo on Thu, 10 Dec 2026.
 
 Yohei Hibiki is a techno and house artist based in Japan, with 56 gigs on soundcheck across Osaka and Tokyo. Often billed alongside SIGNAL (JP), Ayana Pattra and MOTOKA. Next up: R Lounge, Tokyo on Thu 10 Dec.
 
@@ -12,6 +12,7 @@ Yohei Hibiki is a techno and house artist based in Japan, with 56 gigs on soundc
 
 ## Recently played
 
+- Aoyama Hachi, Tokyo · Sun, 29 Nov 2026
 - Ginza Records & Audio Kuramae, Tokyo · Thu, 15 Oct 2026
 - R Lounge, Tokyo · Sat, 19 Sept 2026
 - R Lounge, Tokyo · Sat, 5 Sept 2026
@@ -19,10 +20,9 @@ Yohei Hibiki is a techno and house artist based in Japan, with 56 gigs on soundc
 - DUNGEON akihabara, Tokyo · Sat, 29 Aug 2026
 - Aoyama Hachi, Tokyo · Sun, 5 Jul 2026
 - Bank30, Tokyo · Sun, 7 Jun 2026
-- R Lounge, Tokyo · Thu, 21 May 2026
 
 ## Shares bills with
 
 SIGNAL (JP), Ayana Pattra, MOTOKA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yoheihibiki/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yoheihibiki/)*

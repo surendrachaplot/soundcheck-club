@@ -1,6 +1,6 @@
 # PURPLX
 
-PURPLX is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at ://about blank, Berlin on Fri, 4 Dec 2026.
+PURPLX is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ://about blank, Berlin on Fri, 4 Dec 2026.
 
 PURPLX is a trance and techno artist based in Germany, with 1 gig on soundcheck across Berlin. Often billed alongside *Tia*, Alexander Pohl and Amin Fallaha. Next up: ://about blank, Berlin on Fri 4 Dec.
 
@@ -14,4 +14,4 @@ PURPLX is a trance and techno artist based in Germany, with 1 gig on soundcheck 
 
 *Tia*, Alexander Pohl, Amin Fallaha
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/purplx/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/purplx/)*

@@ -1,14 +1,13 @@
 # AAT (NL)
 
-AAT (NL) is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lofi, Amsterdam on Sun, 29 Nov 2026.
+AAT (NL) is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Fri, 18 Dec 2026.
 
-AAT (NL) is a house and tech house artist based in Netherlands, with 95 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bucharest and 13 more. Often billed alongside Prunk, Michel de Hey and Benny Rodrigues. Next up: Lofi, Amsterdam on Sun 29 Nov.
+AAT (NL) is a house and techno artist based in Netherlands, with 95 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bucharest and 13 more. Often billed alongside Prunk, Michel de Hey and Benny Rodrigues. Next up: fabric, London on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Lofi | Amsterdam |
 | Fri, 18 Dec 2026 | fabric | London |
 | Thu, 31 Dec 2026 | Whitehouse | The Hague |
 | Sat, 6 Feb 2027 | Now&Wow | Rotterdam |
@@ -16,6 +15,7 @@ AAT (NL) is a house and tech house artist based in Netherlands, with 95 gigs on 
 
 ## Recently played
 
+- Lofi, Amsterdam · Sun, 29 Nov 2026
 - Sektor 6D, Warsaw · Fri, 27 Nov 2026
 - Martiniplaza, Amsterdam · Sat, 21 Nov 2026
 - Complex Maastricht, Netherlands · Fri, 13 Nov 2026
@@ -23,10 +23,9 @@ AAT (NL) is a house and tech house artist based in Netherlands, with 95 gigs on 
 - Maassilo, Rotterdam · Sat, 31 Oct 2026
 - DRUMSHEDS, London · Sat, 31 Oct 2026
 - GASHOUDER, Amsterdam · Sat, 24 Oct 2026
-- Thuishaven, Amsterdam · Sat, 24 Oct 2026
 
 ## Shares bills with
 
 Prunk, Michel de Hey, Benny Rodrigues
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aat-nl/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aat-nl/)*

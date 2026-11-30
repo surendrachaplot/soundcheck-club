@@ -1,14 +1,13 @@
 # Stella Zekri
 
-Stella Zekri is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at ASIAT Park, Brussels on Sat, 28 Nov 2026.
+Stella Zekri is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Haus der Visionäre, Berlin on Sun, 13 Dec 2026.
 
-Stella Zekri is a house and techno artist based in France, with 206 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 34 more. Often billed alongside Camilla Rae, 131bpm and CCL. Next up: ASIAT Park, Brussels on Sat 28 Nov.
+Stella Zekri is a house and techno artist based in France, with 206 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 34 more. Often billed alongside Camilla Rae, 131bpm and CCL. Next up: Haus der Visionäre, Berlin on Sun 13 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | ASIAT Park | Brussels |
 | Sun, 13 Dec 2026 | Haus der Visionäre | Berlin |
 | Fri, 18 Dec 2026 | Doka | Amsterdam |
 | Thu, 31 Dec 2026 | Signal | New York City |
@@ -29,4 +28,4 @@ Stella Zekri is a house and techno artist based in France, with 206 gigs on soun
 
 Camilla Rae, 131bpm, CCL
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/stellazekri/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/stellazekri/)*

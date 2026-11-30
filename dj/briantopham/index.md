@@ -1,6 +1,6 @@
 # Brian Topham
 
-Brian Topham is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 5 Dec 2026.
+Brian Topham is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 5 Dec 2026.
 
 Brian Topham is a house and electro artist based in Peru, with 18 gigs on soundcheck across Barcelona and London. Often billed alongside Christian Arcila, Rufo and Nulek. Next up: Seaseaclub Barcelona, Barcelona on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Brian Topham is a house and electro artist based in Peru, with 18 gigs on soundc
 
 Christian Arcila, Rufo, Nulek
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/briantopham/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/briantopham/)*

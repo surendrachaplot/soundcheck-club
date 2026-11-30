@@ -1,6 +1,6 @@
 # Psycho Mind Transmission
 
-Psycho Mind Transmission is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Luma, Milan on Thu, 31 Dec 2026.
+Psycho Mind Transmission is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Luma, Milan on Thu, 31 Dec 2026.
 
 Psycho Mind Transmission is an electro and techno artist based in Italy, with 34 gigs on soundcheck across Berlin, Milan and Rome. Often billed alongside Enrico Vivaldi, Dove Quiete and Marc Anthony Bowen. Next up: Luma, Milan on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Psycho Mind Transmission is an electro and techno artist based in Italy, with 34
 
 Enrico Vivaldi, Dove Quiete, Marc Anthony Bowen
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/psychomindtransmission/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/psychomindtransmission/)*

@@ -1,14 +1,13 @@
 # Paramour
 
-Paramour is a music venue in Brussels with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Still" on Sun, 29 Nov 2026.
+Paramour is a music venue in Brussels with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Electronic Garden Sessions" on Thu, 3 Dec 2026.
 
-Paramour is a music venue in Brussels listed on soundcheck. 6 upcoming gigs, with line-ups including Adam Bkr, AKOMPANIAMENT, Aquiles Navarro and Casper and 2 more. See dates, start times and who's playing. 104 Rue d'Arlon, 1000 Buxelles.
+Paramour is a music venue in Brussels listed on soundcheck. 5 upcoming gigs, with line-ups including Adam Bkr, AKOMPANIAMENT, Aquiles Navarro and Casper and 2 more. See dates, start times and who's playing. 104 Rue d'Arlon, 1000 Buxelles.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Still | Hadone |
 | Thu, 3 Dec 2026 | Electronic Garden Sessions | Groove Principality, Mombo |
 | Fri, 4 Dec 2026 | Midnight Voodoo with Aquiles Navarro ◊ Monstera Occulta ◊ Adam Bkr ◊ El Nicoya | Adam Bkr, Aquiles Navarro, El Nicoya, Monstera Occulta |
 | Sat, 5 Dec 2026 | Futurepast | AKOMPANIAMENT, Casper, Mogus, T.A.M.22 |
@@ -19,4 +18,4 @@ Paramour is a music venue in Brussels listed on soundcheck. 6 upcoming gigs, wit
 
 104 Rue d'Arlon, 1000 Buxelles, Brussels
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/brussels/club/paramour/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/brussels/club/paramour/)*

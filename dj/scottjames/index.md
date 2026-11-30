@@ -1,6 +1,6 @@
 # Scott James
 
-Scott James is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - VARIOUS, Malta on Thu, 16 Sept 2027.
+Scott James is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - VARIOUS, Malta on Thu, 16 Sept 2027.
 
 Scott James is an electronic artist based in Canada, with 1 gig on soundcheck across Malta. Often billed alongside Ace Shyllon, Danny T and Ethan Gray. Next up: TBA - VARIOUS, Malta on Thu 16 Sept.
 
@@ -14,4 +14,4 @@ Scott James is an electronic artist based in Canada, with 1 gig on soundcheck ac
 
 Ace Shyllon, Danny T, Ethan Gray
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/scottjames/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/scottjames/)*

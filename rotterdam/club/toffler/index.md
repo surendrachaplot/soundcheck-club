@@ -1,6 +1,6 @@
 # Toffler
 
-Toffler is a music venue in Rotterdam with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "TOFFLER presents Justin Tinderdate B2B Elotrance (3HR set)" on Fri, 4 Dec 2026.
+Toffler is a music venue in Rotterdam with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "TOFFLER presents Justin Tinderdate B2B Elotrance (3HR set)" on Fri, 4 Dec 2026.
 
 Toffler is a music venue in Rotterdam listed on soundcheck. 7 upcoming gigs, with line-ups including Ben Horton, Bumpr, Elotrance and Fabio Santos and 2 more. See dates, start times and who's playing. Weena-Zuid 33, 3012 NH, Rotterdam, Netherlands.
 
@@ -20,4 +20,4 @@ Toffler is a music venue in Rotterdam listed on soundcheck. 7 upcoming gigs, wit
 
 Weena-Zuid 33, 3012 NH, Rotterdam, Netherlands, Rotterdam
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/rotterdam/club/toffler/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/rotterdam/club/toffler/)*

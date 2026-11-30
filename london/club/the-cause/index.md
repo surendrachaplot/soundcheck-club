@@ -1,6 +1,6 @@
 # The Cause
 
-The Cause is a music venue in London with 16 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "The Cause presents CRACKER... A Proper Festive Rave Up" on Sat, 5 Dec 2026.
+The Cause is a music venue in London with 16 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "The Cause presents CRACKER... A Proper Festive Rave Up" on Sat, 5 Dec 2026.
 
 The Cause is a music venue in London listed on soundcheck. 16 upcoming gigs, with line-ups including KT, A For Alpha, ALLKNIGHT and Amaliah and 2 more. See dates, start times and who's playing. 60 Dock Road, London, E16 1YZ.
 
@@ -23,4 +23,4 @@ The Cause is a music venue in London listed on soundcheck. 16 upcoming gigs, wit
 
 60 Dock Road, London, E16 1YZ, London
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-cause/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-cause/)*

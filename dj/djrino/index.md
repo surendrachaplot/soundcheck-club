@@ -1,14 +1,13 @@
 # DJ Rino
 
-DJ Rino is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hoppetosse, Berlin on Sun, 29 Nov 2026.
+DJ Rino is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fünk, Mexico City on Sat, 12 Dec 2026.
 
-DJ Rino is a house and techno artist based in Belgium, with 114 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgium and 20 more. Often billed alongside Kuba'97, Walrus and Dana Kuehr. Next up: Hoppetosse, Berlin on Sun 29 Nov.
+DJ Rino is a house and techno artist based in Belgium, with 114 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgium and 20 more. Often billed alongside Kuba'97, Walrus and Dana Kuehr. Next up: Fünk, Mexico City on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Hoppetosse | Berlin |
 | Sat, 12 Dec 2026 | Fünk | Mexico City |
 | Fri, 18 Dec 2026 | Last Arch | London |
 | Sat, 19 Dec 2026 | Buda BXL | Brussels |
@@ -17,6 +16,7 @@ DJ Rino is a house and techno artist based in Belgium, with 114 gigs on soundche
 
 ## Recently played
 
+- Hoppetosse, Berlin · Sun, 29 Nov 2026
 - TBA - Brussels, Brussels · Sat, 21 Nov 2026
 - UMI, Brussels · Sat, 21 Nov 2026
 - Gaffe, London · Sat, 7 Nov 2026
@@ -24,10 +24,9 @@ DJ Rino is a house and techno artist based in Belgium, with 114 gigs on soundche
 - Masada, Milan · Sat, 31 Oct 2026
 - Garage Noord, Amsterdam · Sun, 25 Oct 2026
 - Het Salon, Amsterdam · Sat, 24 Oct 2026
-- Pllek, Amsterdam · Fri, 23 Oct 2026
 
 ## Shares bills with
 
 Kuba'97, Walrus, Dana Kuehr
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djrino/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djrino/)*

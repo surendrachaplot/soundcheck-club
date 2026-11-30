@@ -1,6 +1,6 @@
 # RED PILLS
 
-RED PILLS is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Weetamix, Geneva on Fri, 18 Dec 2026.
+RED PILLS is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Weetamix, Geneva on Fri, 18 Dec 2026.
 
 RED PILLS is a techno and industrial artist based in France, with 1 gig on soundcheck across Geneva. Often billed alongside Brady, KZX and Mysthy. Next up: Weetamix, Geneva on Fri 18 Dec.
 
@@ -14,4 +14,4 @@ RED PILLS is a techno and industrial artist based in France, with 1 gig on sound
 
 Brady, KZX (1), Mysthy
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/redpills/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/redpills/)*

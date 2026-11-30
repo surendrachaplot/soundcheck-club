@@ -1,6 +1,6 @@
 # RAWKORED
 
-RAWKORED is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Korpuss, Riga on Fri, 4 Dec 2026.
+RAWKORED is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Korpuss, Riga on Fri, 4 Dec 2026.
 
 RAWKORED is a techno and hardcore artist based in Latvia, with 10 gigs on soundcheck across Riga and Sheffield. Often billed alongside XSYNC19, ANASI and Shoto. Next up: Korpuss, Riga on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ RAWKORED is a techno and hardcore artist based in Latvia, with 10 gigs on soundc
 
 XSYNC19, ANASI, Shoto
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rawkored/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rawkored/)*

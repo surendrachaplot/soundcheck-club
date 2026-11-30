@@ -1,6 +1,6 @@
 # Hugo Mesi
 
-Hugo Mesi is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Hall, Tallinn on Thu, 11 Nov 2027.
+Hugo Mesi is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Hall, Tallinn on Thu, 11 Nov 2027.
 
 Hugo Mesi is a techno and electronica artist based in Estonia, with 24 gigs on soundcheck across Tallinn. Often billed alongside Micaela Saraceno, Daniel Raichert and Fake Versace. Next up: Hall, Tallinn on Thu 11 Nov.
 
@@ -25,4 +25,4 @@ Hugo Mesi is a techno and electronica artist based in Estonia, with 24 gigs on s
 
 Micaela Saraceno, Daniel Raichert, Fake Versace
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hugomesi/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hugomesi/)*

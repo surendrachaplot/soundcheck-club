@@ -1,6 +1,6 @@
 # Octoptic
 
-Octoptic is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Bajo Mundo, Mexico-city on Sat, 17 Jul 2027.
+Octoptic is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Bajo Mundo, Mexico-city on Sat, 17 Jul 2027.
 
 Octoptic is a techno and electronica artist based in Mexico, with 87 gigs on soundcheck across Barcelona, Berlin, Ghent and Guadalajara and 2 more. Often billed alongside Ranma Entero, Bluecommand and Dj Fucci. Next up: Bajo Mundo, Mexico City on Sat 17 Jul.
 
@@ -25,4 +25,4 @@ Octoptic is a techno and electronica artist based in Mexico, with 87 gigs on sou
 
 Ranma Entero, Bluecommand, Dj Fucci
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/octoptic/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/octoptic/)*

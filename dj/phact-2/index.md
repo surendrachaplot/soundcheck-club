@@ -1,6 +1,6 @@
 # Phact (UK)
 
-Phact (UK) is a Minimal Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Greyhound, London on Sat, 12 Dec 2026.
+Phact (UK) is a Minimal Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Greyhound, London on Sat, 12 Dec 2026.
 
 Phact (UK) is a minimal techno and house artist based in United Kingdom, with 7 gigs on soundcheck across London. Often billed alongside Son of Paul, Mantis and Mantis (UK). Next up: The Greyhound, London on Sat 12 Dec.
 
@@ -23,4 +23,4 @@ Phact (UK) is a minimal techno and house artist based in United Kingdom, with 7 
 
 Son of Paul, Mantis (5), Mantis (UK)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/phact-2/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/phact-2/)*

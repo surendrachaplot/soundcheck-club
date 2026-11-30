@@ -1,6 +1,6 @@
 # Zinkbad Eventhalle
 
-Zinkbad Eventhalle is a music venue in Zurich with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Explicit XXL" on Sat, 12 Dec 2026.
+Zinkbad Eventhalle is a music venue in Zurich with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Explicit XXL" on Sat, 12 Dec 2026.
 
 Zinkbad Eventhalle is a music venue in Zurich listed on soundcheck. 3 upcoming gigs, with line-ups including DJ Ace, Liad Krispin, Mad Fusion and Madwave and 2 more. See dates, start times and who's playing. Geerenweg 2, 8048 Zürich, Schweiz.
 
@@ -16,4 +16,4 @@ Zinkbad Eventhalle is a music venue in Zurich listed on soundcheck. 3 upcoming g
 
 Geerenweg 2, 8048 Zürich, Schweiz, Zurich
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/zurich/club/zinkbad-eventhalle/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/zurich/club/zinkbad-eventhalle/)*

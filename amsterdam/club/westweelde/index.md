@@ -1,6 +1,6 @@
 # WestWeelde
 
-WestWeelde is a music venue in Amsterdam with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Evoque - Winter Edition" on Sat, 5 Dec 2026.
+WestWeelde is a music venue in Amsterdam with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Evoque - Winter Edition" on Sat, 5 Dec 2026.
 
 WestWeelde is a music venue in Amsterdam listed on soundcheck. 4 upcoming gigs, with line-ups including Cris-H, Guy Mantzur and Kasper Koman. See dates, start times and who's playing. Klönneplein 4.
 
@@ -17,4 +17,4 @@ WestWeelde is a music venue in Amsterdam listed on soundcheck. 4 upcoming gigs, 
 
 Klönneplein 4, Amsterdam
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/westweelde/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/westweelde/)*

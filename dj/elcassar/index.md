@@ -1,6 +1,6 @@
 # El Cassar
 
-El Cassar is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lab.Club, London on Fri, 11 Dec 2026.
+El Cassar is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Lab.Club, London on Fri, 11 Dec 2026.
 
 El Cassar is a tech house and house artist based in United Kingdom, with 30 gigs on soundcheck across London and Malta. Often billed alongside Cristian Ebasta, Ty Henry and Enrico Chirchiello. Next up: Lab.Club, London on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ El Cassar is a tech house and house artist based in United Kingdom, with 30 gigs
 
 Cristian Ebasta, Ty Henry, Enrico Chirchiello
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/elcassar/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/elcassar/)*

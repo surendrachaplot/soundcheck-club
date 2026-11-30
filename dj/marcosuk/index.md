@@ -1,6 +1,6 @@
 # Marcos (HH/FQR)
 
-Marcos (HH/FQR) is a House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The DBA, Manchester on Fri, 11 Dec 2026.
+Marcos (HH/FQR) is a House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The DBA, Manchester on Fri, 11 Dec 2026.
 
 Marcos (HH/FQR) is a house artist based in United Kingdom, with 3 gigs on soundcheck across Manchester. Often billed alongside Fastlove, Aiden Francis and Angel D'lite. Next up: The DBA, Manchester on Fri 11 Dec.
 
@@ -19,4 +19,4 @@ Marcos (HH/FQR) is a house artist based in United Kingdom, with 3 gigs on soundc
 
 Fastlove, Aiden Francis, Angel D'lite
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marcosuk/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marcosuk/)*

@@ -1,6 +1,6 @@
 # bellxsxs
 
-bellxsxs is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at OneSixOne, Melbourne on Fri, 11 Dec 2026.
+bellxsxs is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at OneSixOne, Melbourne on Fri, 11 Dec 2026.
 
 bellxsxs is a house and techno artist based in Australia, with 55 gigs on soundcheck across Melbourne and Victoria. Often billed alongside Boogs, Ben Silver and Jordan Corey. Next up: OneSixOne, Melbourne on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ bellxsxs is a house and techno artist based in Australia, with 55 gigs on soundc
 
 Boogs, Ben Silver, Jordan Corey
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bellxsxs/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bellxsxs/)*

@@ -1,6 +1,6 @@
 # MEGURO
 
-MEGURO is a Bass and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Shinjuku Duusraa, Tokyo on Sat, 19 Dec 2026.
+MEGURO is a Bass and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Shinjuku Duusraa, Tokyo on Sat, 19 Dec 2026.
 
 MEGURO is a bass and ghetto tech artist based in Japan, with 52 gigs on soundcheck across Taipei, Taiwan and Tokyo. Often billed alongside ATM, Frankie $ and HALU(Tribal Connection). Next up: Shinjuku Duusraa, Tokyo on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ MEGURO is a bass and ghetto tech artist based in Japan, with 52 gigs on soundche
 
 ATM, Frankie $, HALU(Tribal Connection)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/meguro/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/meguro/)*

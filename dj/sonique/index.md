@@ -1,6 +1,6 @@
 # Sonique
 
-Sonique is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Bodega 17 (Cll. 17 # 68B-48), Bogotá on Sat, 5 Dec 2026.
+Sonique is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Bodega 17 (Cll. 17 # 68B-48), Bogotá on Sat, 5 Dec 2026.
 
 Sonique is a house and electro artist based in Colombia, with 60 gigs on soundcheck across Bogotá, London and Medellin. Often billed alongside Guille Katorzi, GAËL and Japp Beats. Next up: TBA - Bodega 17 (Cll. 17 # 68B-48), Bogotá on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Sonique is a house and electro artist based in Colombia, with 60 gigs on soundch
 
 Guille Katorzi, GAËL, Japp Beats
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sonique/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sonique/)*

@@ -1,6 +1,6 @@
 # Sub Zero
 
-Sub Zero is a Drum & Bass and Bass artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at E1, London on Sun, 27 Dec 2026.
+Sub Zero is a Drum & Bass and Bass artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at E1, London on Sun, 27 Dec 2026.
 
 Sub Zero is a drum & bass and bass artist based in United Kingdom, with 64 gigs on soundcheck across Amsterdam, Antwerp, Birmingham and Brighton and 14 more. Often billed alongside Harry Shotta, Eksman and Logan D. Next up: E1, London on Sun 27 Dec.
 
@@ -27,4 +27,4 @@ Sub Zero is a drum & bass and bass artist based in United Kingdom, with 64 gigs 
 
 Harry Shotta, Eksman, Logan D
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/subzero/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/subzero/)*

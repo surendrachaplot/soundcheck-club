@@ -1,20 +1,20 @@
 # Luis Ripa
 
-Luis Ripa is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Thuishaven, Amsterdam on Sun, 29 Nov 2026.
+Luis Ripa is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Renate, Berlin on Sat, 12 Dec 2026.
 
-Luis Ripa is a house and techno artist based in Netherlands, with 25 gigs on soundcheck across Amsterdam, Berlin, Hamburg and Leeds and 1 more. Often billed alongside Mees Mattern, Khun and Fabio Santos. Next up: Thuishaven, Amsterdam on Sun 29 Nov.
+Luis Ripa is a house and techno artist based in Netherlands, with 25 gigs on soundcheck across Amsterdam, Berlin, Hamburg and Leeds and 1 more. Often billed alongside Mees Mattern, Khun and Fabio Santos. Next up: Renate, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Thuishaven | Amsterdam |
 | Sat, 12 Dec 2026 | Renate | Berlin |
 | Sat, 19 Dec 2026 | Inter-City | The Hague |
 | Thu, 31 Dec 2026 | Mojo | Hamburg |
 
 ## Recently played
 
+- Thuishaven, Amsterdam · Sun, 29 Nov 2026
 - The Loft Amsterdam, Amsterdam · Sat, 28 Nov 2026
 - TESTBED, Leeds · Fri, 27 Nov 2026
 - Shelter Amsterdam, Amsterdam · Sat, 7 Nov 2026
@@ -22,10 +22,9 @@ Luis Ripa is a house and techno artist based in Netherlands, with 25 gigs on sou
 - Distrikt, Leeds · Fri, 18 Sept 2026
 - Thuishaven, Amsterdam · Sun, 9 Aug 2026
 - Shelter Amsterdam, Amsterdam · Sat, 8 Aug 2026
-- Colorado Charlie, The Hague · Sat, 1 Aug 2026
 
 ## Shares bills with
 
 Mees Mattern, Khun, Fabio Santos
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/luisripa/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/luisripa/)*

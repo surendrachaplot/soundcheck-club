@@ -1,6 +1,6 @@
 # Prozak (IRL)
 
-Prozak (IRL) is a Garage and Bass artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Distrikt, Leeds on Fri, 4 Dec 2026.
+Prozak (IRL) is a Garage and Bass artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Distrikt, Leeds on Fri, 4 Dec 2026.
 
 Prozak (IRL) is a garage and bass artist based in Ireland, with 139 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 36 more. Often billed alongside Silva Bumpa, Soul Mass Transit System and Conducta. Next up: Distrikt, Leeds on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Prozak (IRL) is a garage and bass artist based in Ireland, with 139 gigs on soun
 
 Silva Bumpa, Soul Mass Transit System, Conducta
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/prozak-irl/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/prozak-irl/)*

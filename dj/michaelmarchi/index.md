@@ -1,6 +1,6 @@
 # Michael Marchi
 
-Michael Marchi is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Sensorium, Berlin on Wed, 2 Dec 2026.
+Michael Marchi is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Sensorium, Berlin on Wed, 2 Dec 2026.
 
 Michael Marchi is a techno and house artist based in Italy, with 6 gigs on soundcheck across Berlin and Florence. Often billed alongside ANTYA, Anunnaki and April the pink. Next up: Sensorium, Berlin on Wed 2 Dec.
 
@@ -22,4 +22,4 @@ Michael Marchi is a techno and house artist based in Italy, with 6 gigs on sound
 
 ANTYA, Anunnaki, April the pink
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelmarchi/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelmarchi/)*

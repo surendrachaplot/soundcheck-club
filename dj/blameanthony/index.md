@@ -1,6 +1,6 @@
 # Blame Anthony
 
-Blame Anthony is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Golden Gate, Berlin on Sat, 12 Dec 2026.
+Blame Anthony is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Golden Gate, Berlin on Sat, 12 Dec 2026.
 
 Blame Anthony is a house and techno artist based in United Kingdom, with 15 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Ibiza and 1 more. Often billed alongside Thabo, Butterhands and Thalo Santana. Next up: Golden Gate, Berlin on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Blame Anthony is a house and techno artist based in United Kingdom, with 15 gigs
 
 Thabo, Butterhands, Thalo Santana
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/blameanthony/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/blameanthony/)*

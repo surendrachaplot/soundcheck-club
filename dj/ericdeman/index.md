@@ -1,6 +1,6 @@
 # Eric de Man
 
-Eric de Man is a Acid and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Thuishaven, Amsterdam on Sat, 9 Jan 2027.
+Eric de Man is a Acid and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Thuishaven, Amsterdam on Sat, 9 Jan 2027.
 
 Eric de Man is an acid and house artist based in Netherlands, with 20 gigs on soundcheck across Amsterdam and Utrecht. Often billed alongside Alexander Koning, Remy Unger and Erick E. Next up: Thuishaven, Amsterdam on Sat 9 Jan.
 
@@ -25,4 +25,4 @@ Eric de Man is an acid and house artist based in Netherlands, with 20 gigs on so
 
 Alexander Koning, Remy Unger, Erick E
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ericdeman/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ericdeman/)*

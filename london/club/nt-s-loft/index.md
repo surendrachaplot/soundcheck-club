@@ -1,6 +1,6 @@
 # NT's Loft
 
-NT's Loft is a music venue in London with 21 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "DISCO TEHRAN IN LONDON" on Fri, 4 Dec 2026.
+NT's Loft is a music venue in London with 21 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "DISCO TEHRAN IN LONDON" on Fri, 4 Dec 2026.
 
 NT's Loft is a music venue in London listed on soundcheck. 21 upcoming gigs, with line-ups including DJ Assault, Douvelle19, harpriya and Higgo and 2 more. See dates, start times and who's playing. 207, 1 Westgate St, Hackney, London E8 3RL.
 
@@ -23,4 +23,4 @@ NT's Loft is a music venue in London listed on soundcheck. 21 upcoming gigs, wit
 
 207, 1 Westgate St, Hackney, London E8 3RL, London
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/nt-s-loft/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/nt-s-loft/)*

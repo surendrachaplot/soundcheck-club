@@ -1,6 +1,6 @@
 # Owain K
 
-Owain K is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Pipe & Slippers, Bristol on Fri, 4 Dec 2026.
+Owain K is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Pipe & Slippers, Bristol on Fri, 4 Dec 2026.
 
 Owain K is a house and acid artist based in United Kingdom, with 77 gigs on soundcheck across Bristol, Cardiff, London and Manchester and 1 more. Often billed alongside Placid, Zobol and Alien Communications. Next up: The Pipe & Slippers, Bristol on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Owain K is a house and acid artist based in United Kingdom, with 77 gigs on soun
 
 Placid, Zobol, Alien Communications
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/owaink/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/owaink/)*

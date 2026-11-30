@@ -1,6 +1,6 @@
 # Linska
 
-Linska is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at 99 Scott Ave, New York City on Fri, 4 Dec 2026.
+Linska is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at 99 Scott Ave, New York City on Fri, 4 Dec 2026.
 
 Linska is a techno and house artist based in United Kingdom, with 55 gigs on soundcheck across Amsterdam, Austin, Bogotá and Boston and 23 more. Often billed alongside Gorgon City, Adam Beyer and Eli Brown. Next up: 99 Scott Ave, New York City on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Linska is a techno and house artist based in United Kingdom, with 55 gigs on sou
 
 Gorgon City, Adam Beyer, Eli Brown
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/linska/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/linska/)*

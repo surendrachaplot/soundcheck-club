@@ -1,6 +1,6 @@
 # Eschschloraque
 
-Eschschloraque is a music venue in Berlin with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Weird Tunes for Winter" on Wed, 2 Dec 2026.
+Eschschloraque is a music venue in Berlin with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Weird Tunes for Winter" on Wed, 2 Dec 2026.
 
 Eschschloraque is a music venue in Berlin listed on soundcheck. 8 upcoming gigs, with line-ups including Bial HClap and MissVergnügen. See dates, start times and who's playing. Rosenthaler Str. 39, 10178 Berlin, Germany.
 
@@ -21,4 +21,4 @@ Eschschloraque is a music venue in Berlin listed on soundcheck. 8 upcoming gigs,
 
 Rosenthaler Str. 39, 10178 Berlin, Germany, Berlin
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/eschschloraque/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/eschschloraque/)*

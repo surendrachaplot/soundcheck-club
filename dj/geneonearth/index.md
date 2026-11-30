@@ -1,6 +1,6 @@
 # Gene On Earth
 
-Gene On Earth is a House and Tech House artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at fabric, London on Sat, 12 Dec 2026.
+Gene On Earth is a House and Tech House artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Sat, 12 Dec 2026.
 
 Gene On Earth is a house and tech house artist based in United States of America, with 230 gigs on soundcheck across Amsterdam, Atlanta, Austin and Bali and 65 more. Often billed alongside The Ghost, Dyed Soundorom and tINI. Next up: fabric, London on Sat 12 Dec.
 
@@ -32,4 +32,4 @@ Gene On Earth is a house and tech house artist based in United States of America
 
 The Ghost, Dyed Soundorom, tINI
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/geneonearth/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/geneonearth/)*

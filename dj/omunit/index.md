@@ -1,6 +1,6 @@
 # Om Unit
 
-Om Unit is a Bass and Dub artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Menagerie, Belfast on Sat, 5 Dec 2026.
+Om Unit is a Bass and Dub artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Menagerie, Belfast on Sat, 5 Dec 2026.
 
 Om Unit is a bass and dub artist based in United Kingdom, with 124 gigs on soundcheck across Amsterdam, Antwerp, Athens and Auckland and 51 more. Often billed alongside mad miran, Ehua and Roza Terenzi. Next up: The Menagerie, Belfast on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ Om Unit is a bass and dub artist based in United Kingdom, with 124 gigs on sound
 
 mad miran, Ehua, Roza Terenzi
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/omunit/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/omunit/)*

@@ -1,6 +1,6 @@
 # Lety
 
-Lety is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Nordstern, Basel on Fri, 4 Dec 2026.
+Lety is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Nordstern, Basel on Fri, 4 Dec 2026.
 
 Lety is an electronic artist based in Germany, with 1 gig on soundcheck across Basel. Often billed alongside Gomorra, Herrrouine and Schrotthagen. Next up: Nordstern, Basel on Fri 4 Dec.
 
@@ -14,4 +14,4 @@ Lety is an electronic artist based in Germany, with 1 gig on soundcheck across B
 
 Gomorra, Herrrouine, Schrotthagen
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lety-de/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lety-de/)*

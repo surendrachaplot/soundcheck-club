@@ -1,6 +1,6 @@
 # ROESTIG
 
-ROESTIG is a Club and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Trix, Antwerp on Sat, 12 Dec 2026.
+ROESTIG is a Club and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Trix, Antwerp on Sat, 12 Dec 2026.
 
 ROESTIG is a club and house artist based in Belgium, with 4 gigs on soundcheck across Antwerp, Brussels and Ghent. Often billed alongside AMIRA, Ado and BOg. Next up: Trix, Antwerp on Sat 12 Dec.
 
@@ -20,4 +20,4 @@ ROESTIG is a club and house artist based in Belgium, with 4 gigs on soundcheck a
 
 AMIRA, Ado, BOg
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/roestig/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/roestig/)*

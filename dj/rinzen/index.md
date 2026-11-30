@@ -1,6 +1,6 @@
 # Rinzen
 
-Rinzen is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at SILO, New York City on Sat, 26 Dec 2026.
+Rinzen is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at SILO, New York City on Sat, 26 Dec 2026.
 
 Rinzen is a techno and house artist based in United States of America, with 49 gigs on soundcheck across Amsterdam, Austin, Calgary and Chicago and 12 more. Often billed alongside Robby East, Le Youth and Massane. Next up: SILO, New York City on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ Rinzen is a techno and house artist based in United States of America, with 49 g
 
 Robby East, Le Youth, Massane
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rinzen/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rinzen/)*

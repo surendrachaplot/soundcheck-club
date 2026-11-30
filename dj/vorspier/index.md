@@ -1,6 +1,6 @@
 # Vorspier
 
-Vorspier is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - New warehouse, San Francisco/Oakland on Sat, 12 Dec 2026.
+Vorspier is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - New warehouse, San Francisco/Oakland on Sat, 12 Dec 2026.
 
 Vorspier is an electronica and techno artist based in United States of America, with 2 gigs on soundcheck across San Francisco/Oakland. Often billed alongside 9-System, Adra and Drumcell. Next up: TBA - New warehouse, San Francisco/Oakland on Sat 12 Dec.
 
@@ -18,4 +18,4 @@ Vorspier is an electronica and techno artist based in United States of America, 
 
 9-System, Adra, Drumcell
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vorspier/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vorspier/)*

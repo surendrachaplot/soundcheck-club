@@ -1,6 +1,6 @@
 # NUMBER 90 LONDON
 
-NUMBER 90 LONDON is a music venue in London with 12 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Half Baked 17th Birthday W/ Margaret Dygas, Tristan da Cunha, Silverlining & More" on Sat, 5 Dec 2026.
+NUMBER 90 LONDON is a music venue in London with 12 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Half Baked 17th Birthday W/ Margaret Dygas, Tristan da Cunha, Silverlining & More" on Sat, 5 Dec 2026.
 
 NUMBER 90 LONDON is a music venue in London listed on soundcheck. 12 upcoming gigs, with line-ups including Alba Heidari, Alexander Skancke, Alisdair and Anish Kumar and 2 more. See dates, start times and who's playing. 90 Main Yard; Wallis Road; London E9 5LN; United Kingdom.
 
@@ -23,4 +23,4 @@ NUMBER 90 LONDON is a music venue in London listed on soundcheck. 12 upcoming gi
 
 90 Main Yard; Wallis Road; London E9 5LN; United Kingdom, London
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/number-90-london/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/number-90-london/)*

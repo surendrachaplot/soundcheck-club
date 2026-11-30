@@ -1,6 +1,6 @@
 # Tada
 
-Tada is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at ZUBAR, Tokyo on Sun, 20 Dec 2026.
+Tada is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ZUBAR, Tokyo on Sun, 20 Dec 2026.
 
 Tada is a house and techno artist based in Colombia, with 38 gigs on soundcheck across Bangkok, Bogotá, Medellin and Tokyo. Often billed alongside DJ TADA, AKARI and Jirus (MELA). Next up: ZUBAR, Tokyo on Sun 20 Dec.
 
@@ -25,4 +25,4 @@ Tada is a house and techno artist based in Colombia, with 38 gigs on soundcheck 
 
 DJ TADA, AKARI, Jirus (MELA)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tada/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tada/)*

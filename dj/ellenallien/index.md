@@ -1,6 +1,6 @@
 # Ellen Allien
 
-Ellen Allien is a Techno and House artist with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Coliseo Medplus, Bogot on Fri, 4 Dec 2026.
+Ellen Allien is a Techno and House artist with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Coliseo Medplus, Bogot on Fri, 4 Dec 2026.
 
 Ellen Allien is a techno and house artist based in Germany, with 304 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 82 more. Often billed alongside Dr. Rubinstein, Shaleen and Daria Kolosova. Next up: Coliseo Medplus, Bogot on Fri 4 Dec.
 
@@ -35,4 +35,4 @@ Ellen Allien is a techno and house artist based in Germany, with 304 gigs on sou
 
 Dr. Rubinstein, Shaleen, Daria Kolosova
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ellenallien/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ellenallien/)*

@@ -1,13 +1,14 @@
 # widdows95
 
-widdows95 is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Macel Studios, Toronto on Sun, 3 Jan 2027.
+widdows95 is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Quebec City on Fri, 4 Dec 2026.
 
-widdows95 is a house and techno artist based in Canada, with 11 gigs on soundcheck across New York City, Rio de Janeiro, Toronto and Vancouver. Often billed alongside DJ Deseo, Kai (TO) and R-ODERICK. Next up: Macel Studios, Toronto on Sun 3 Jan.
+widdows95 is a house and techno artist based in Canada, with 12 gigs on soundcheck across New York City, Quebec City, Rio de Janeiro and Toronto and 1 more. Often billed alongside DJ Deseo, Kai (TO) and R-ODERICK. Next up: TBA, Quebec City on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | TBA | Quebec City |
 | Sun, 3 Jan 2027 | Macel Studios | Toronto |
 
 ## Recently played
@@ -25,4 +26,4 @@ widdows95 is a house and techno artist based in Canada, with 11 gigs on soundche
 
 DJ Deseo, Kai (TO), R-ODERICK
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/widdows95/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/widdows95/)*

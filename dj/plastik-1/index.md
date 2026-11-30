@@ -1,14 +1,15 @@
 # Plastik (1)
 
-Plastik (1) is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Mastak, Warsaw on Fri, 18 Dec 2026.
+Plastik (1) is a Minimal and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mastak, Warsaw on Fri, 18 Dec 2026.
 
-Plastik is a minimal and house artist based in Belarus, with 51 gigs on soundcheck across Hamburg, Krakow, Prague and Tbilisi and 1 more. Often billed alongside Shjva, Samogulov and WhoTestDJ. Next up: Mastak, Warsaw on Fri 18 Dec.
+Plastik is a minimal and house artist based in Belarus, with 52 gigs on soundcheck across Hamburg, Krakow, Perth and Prague and 2 more. Often billed alongside Shjva, Samogulov and WhoTestDJ. Next up: Mastak, Warsaw on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Mastak | Warsaw |
+| Sat, 30 Jan 2027 | Metropolis Fremantle | Perth |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Plastik is a minimal and house artist based in Belarus, with 51 gigs on soundche
 
 Shjva, Samogulov, WhoTestDJ
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/plastik-1/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/plastik-1/)*

@@ -1,6 +1,6 @@
 # Robag Wruhme
 
-Robag Wruhme is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Kalif Storch, Erfurt on Sat, 5 Dec 2026.
+Robag Wruhme is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kalif Storch, Erfurt on Sat, 5 Dec 2026.
 
 Robag Wruhme is a house and techno artist based in Germany, with 131 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 43 more. Often billed alongside Michael Mayer, Denis Stockhausen and Jonathan Kaspar. Next up: Kalif Storch, Erfurt on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Robag Wruhme is a house and techno artist based in Germany, with 131 gigs on sou
 
 Michael Mayer, Denis Stockhausen, Jonathan Kaspar
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/robagwruhme/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/robagwruhme/)*

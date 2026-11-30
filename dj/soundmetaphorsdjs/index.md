@@ -1,6 +1,6 @@
 # Sound Metaphors Djs
 
-Sound Metaphors Djs is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hoppetosse, Berlin on Sun, 13 Dec 2026.
+Sound Metaphors Djs is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hoppetosse, Berlin on Sun, 13 Dec 2026.
 
 Sound Metaphors Djs is a house and disco artist based in Germany, with 149 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 54 more. Often billed alongside Castro Moore, David Fogarty and Tornado Wallace. Next up: Hoppetosse, Berlin on Sun 13 Dec.
 
@@ -26,4 +26,4 @@ Sound Metaphors Djs is a house and disco artist based in Germany, with 149 gigs 
 
 Castro Moore, David Fogarty, Tornado Wallace
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/soundmetaphorsdjs/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/soundmetaphorsdjs/)*

@@ -1,6 +1,6 @@
 # Volodymyr Gnatenko
 
-Volodymyr Gnatenko is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Brithdir Hall, West-wales on Fri, 2 Jul 2027.
+Volodymyr Gnatenko is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Brithdir Hall, West-wales on Fri, 2 Jul 2027.
 
 Volodymyr Gnatenko is a techno and trance artist based in Ukraine, with 32 gigs on soundcheck across Berlin, Frankfurt, Krakow and Lisbon and 12 more. Often billed alongside Shjva, stereometrix and Allius. Next up: Brithdir Hall, West Wales on Fri 2 Jul.
 
@@ -25,4 +25,4 @@ Volodymyr Gnatenko is a techno and trance artist based in Ukraine, with 32 gigs 
 
 Shjva, stereometrix, Allius
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/volodymyrgnatenko/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/volodymyrgnatenko/)*

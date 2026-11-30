@@ -1,19 +1,19 @@
 # Forest
 
-Forest is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at La Cité Fertile, Paris on Sun, 29 Nov 2026.
+Forest is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - 75013, Paris on Sat, 26 Dec 2026.
 
-Forest is a techno and trance artist based in France, with 54 gigs on soundcheck across Amsterdam, Barcelona, Bordeaux and Brussels and 8 more. Often billed alongside Jolly (FR), Lastvuska and Domi (FR). Next up: La Cité Fertile, Paris on Sun 29 Nov.
+Forest is a techno and trance artist based in France, with 54 gigs on soundcheck across Amsterdam, Barcelona, Bordeaux and Brussels and 8 more. Often billed alongside Jolly (FR), Lastvuska and Domi (FR). Next up: TBA - 75013, Paris on Sat 26 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | La Cité Fertile | Paris |
 | Sat, 26 Dec 2026 | TBA - 75013 | Paris |
 | Thu, 31 Dec 2026 | La Fabriek | Brussels |
 
 ## Recently played
 
+- La Cité Fertile, Paris · Sun, 29 Nov 2026
 - Unité.22, Marseille · Fri, 6 Nov 2026
 - Hasta La Vista, Baby, Amsterdam · Sun, 25 Oct 2026
 - MS Club, Marseille · Sat, 17 Oct 2026
@@ -21,10 +21,9 @@ Forest is a techno and trance artist based in France, with 54 gigs on soundcheck
 - Club Cheek, London · Sun, 27 Sept 2026
 - Le Trabendo, Paris · Sat, 12 Sept 2026
 - La Prairie du Canal, Paris · Sat, 29 Aug 2026
-- TBA - Secret Place, Marseille · Fri, 7 Aug 2026
 
 ## Shares bills with
 
 Jolly (FR), Lastvuska, Domi (FR)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/forest/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/forest/)*

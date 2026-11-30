@@ -1,6 +1,6 @@
 # Andre Buljat
 
-Andre Buljat is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at BORIS CLUB, Barcelona on Sat, 5 Dec 2026.
+Andre Buljat is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at BORIS CLUB, Barcelona on Sat, 5 Dec 2026.
 
 Andre Buljat is a house and minimal artist based in Germany, with 32 gigs on soundcheck across Barcelona, Berlin, Ibiza and Lisbon and 4 more. Often billed alongside Pau Guilera, Abdon and Cesare vs Disorder. Next up: BORIS CLUB, Barcelona on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Andre Buljat is a house and minimal artist based in Germany, with 32 gigs on sou
 
 Pau Guilera, Abdon, Cesare vs Disorder
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/andrebuljat/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/andrebuljat/)*

@@ -1,6 +1,6 @@
 # Nene H
 
-Nene H is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Parallel, Amsterdam on Fri, 11 Dec 2026.
+Nene H is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Parallel, Amsterdam on Fri, 11 Dec 2026.
 
 Nene H is a techno and house artist based in Germany, with 233 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 64 more. Often billed alongside Mama Snake, Hyperaktivist and Yazzus. Next up: Parallel, Amsterdam on Fri 11 Dec.
 
@@ -30,4 +30,4 @@ Nene H is a techno and house artist based in Germany, with 233 gigs on soundchec
 
 Mama Snake, Hyperaktivist, Yazzus
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/neneh/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/neneh/)*

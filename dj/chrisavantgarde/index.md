@@ -1,6 +1,6 @@
 # Chris Avantgarde
 
-Chris Avantgarde is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Klein Phönix, Istanbul on Sat, 5 Dec 2026.
+Chris Avantgarde is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Klein Phönix, Istanbul on Sat, 5 Dec 2026.
 
 Chris Avantgarde is a techno and house artist based in United Kingdom, with 137 gigs on soundcheck across Amsterdam, Austin, Barcelona and Basel and 40 more. Often billed alongside Kevin de Vries, Adam Beyer and Massano. Next up: Klein Phönix, Istanbul on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Chris Avantgarde is a techno and house artist based in United Kingdom, with 137 
 
 Kevin de Vries, Adam Beyer, Massano
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisavantgarde/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisavantgarde/)*

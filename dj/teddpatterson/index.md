@@ -1,14 +1,15 @@
 # Tedd Patterson
 
-Tedd Patterson is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Rumi, New York City on Sun, 13 Dec 2026.
+Tedd Patterson is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Rumi, New York City on Sun, 13 Dec 2026.
 
-Tedd Patterson is a house and disco artist based in United States of America, with 77 gigs on soundcheck across Berlin, Chicago, Detroit and Ibiza and 8 more. Often billed alongside Eli Escobar, The Carry Nation and David Harness. Next up: Rumi, New York City on Sun 13 Dec.
+Tedd Patterson is a house and disco artist based in United States of America, with 78 gigs on soundcheck across Berlin, Chicago, Detroit and Ibiza and 8 more. Often billed alongside Eli Escobar, The Carry Nation and David Harness. Next up: Rumi, New York City on Sun 13 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 13 Dec 2026 | Rumi | New York City |
+| Fri, 18 Dec 2026 | TBA | Los Angeles |
 | Thu, 11 Mar 2027 | Mantamar Beach Club | Puerto-vallarta |
 
 ## Recently played
@@ -26,4 +27,4 @@ Tedd Patterson is a house and disco artist based in United States of America, wi
 
 Eli Escobar, The Carry Nation, David Harness
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/teddpatterson/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/teddpatterson/)*

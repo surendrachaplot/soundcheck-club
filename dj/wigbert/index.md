@@ -1,14 +1,13 @@
 # Wigbert
 
-Wigbert is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tokonoma Club, Frankfurt on Fri, 27 Nov 2026.
+Wigbert is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Tokonoma Club, Frankfurt on Fri, 11 Dec 2026.
 
-Wigbert is a techno and house artist based in Germany, with 17 gigs on soundcheck across Frankfurt, Hamburg and London. Often billed alongside Anna Hjalmarsson, Dussmann and Bliss Inc.. Next up: Tokonoma Club, Frankfurt on Fri 27 Nov.
+Wigbert is a techno and house artist based in Germany, with 17 gigs on soundcheck across Frankfurt, Hamburg and London. Often billed alongside Anna Hjalmarsson, Dussmann and Bliss Inc.. Next up: Tokonoma Club, Frankfurt on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Tokonoma Club | Frankfurt |
 | Fri, 11 Dec 2026 | Tokonoma Club | Frankfurt |
 
 ## Recently played
@@ -26,4 +25,4 @@ Wigbert is a techno and house artist based in Germany, with 17 gigs on soundchec
 
 Anna Hjalmarsson, Dussmann, Bliss Inc.
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wigbert/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wigbert/)*

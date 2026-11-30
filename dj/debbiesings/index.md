@@ -1,6 +1,6 @@
 # Debbie Sings
 
-Debbie Sings is a Pop and Experimental artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at 8MM, Berlin on Thu, 3 Dec 2026.
+Debbie Sings is a Pop and Experimental artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at 8MM, Berlin on Thu, 3 Dec 2026.
 
 Debbie Sings is a pop and experimental artist based in Denmark, with 24 gigs on soundcheck across Aarhus, Berlin and Copenhagen. Often billed alongside Deb Foam, Zoumer and HEX ELECTRONIX. Next up: 8MM, Berlin on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Debbie Sings is a pop and experimental artist based in Denmark, with 24 gigs on 
 
 Deb Foam, Zoumer, HEX ELECTRONIX
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/debbiesings/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/debbiesings/)*

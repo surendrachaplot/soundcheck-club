@@ -1,6 +1,6 @@
 # Sina (AU)
 
-Sina (AU) is a Ambient and Experimental artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Mitsuki, Tokyo on Fri, 4 Dec 2026.
+Sina (AU) is a Ambient and Experimental artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mitsuki, Tokyo on Fri, 4 Dec 2026.
 
 Sina (AU) is an ambient and experimental artist based in Australia, with 44 gigs on soundcheck across Amsterdam, Berlin, Detroit and Lisbon and 10 more. Often billed alongside Vlada, Kavil and Harold. Next up: Mitsuki, Tokyo on Fri 4 Dec.
 
@@ -13,6 +13,7 @@ Sina (AU) is an ambient and experimental artist based in Australia, with 44 gigs
 
 ## Recently played
 
+- Thila Ground, Seoul · Sun, 29 Nov 2026
 - Mudaeruk, Seoul · Fri, 27 Nov 2026
 - TBA, Sydney · Sat, 31 Oct 2026
 - Abbotsford Convent, Melbourne · Sat, 10 Oct 2026
@@ -20,10 +21,9 @@ Sina (AU) is an ambient and experimental artist based in Australia, with 44 gigs
 - Soffio Fregene, Rome · Sat, 18 Jul 2026
 - THE MAGICK BAR, Rome · Fri, 17 Jul 2026
 - Made In Cloister, Naples · Thu, 16 Jul 2026
-- TBA, Berlin · Sun, 12 Jul 2026
 
 ## Shares bills with
 
 Vlada, Kavil, Harold
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sina-au/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sina-au/)*

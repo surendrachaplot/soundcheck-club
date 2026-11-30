@@ -1,6 +1,6 @@
 # AiMii
 
-AiMii is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at UTOPIA / DYSTOPIA, Tokyo on Wed, 2 Dec 2026.
+AiMii is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at UTOPIA / DYSTOPIA, Tokyo on Wed, 2 Dec 2026.
 
 AiMii is a techno and house artist based in Japan, with 77 gigs on soundcheck across Amsterdam, London and Tokyo. Often billed alongside YOSHI KANOU, DJason and WAKA XINXI. Next up: UTOPIA / DYSTOPIA, Tokyo on Wed 2 Dec.
 
@@ -25,4 +25,4 @@ AiMii is a techno and house artist based in Japan, with 77 gigs on soundcheck ac
 
 YOSHI KANOU, DJason, WAKA XINXI
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aimii/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aimii/)*

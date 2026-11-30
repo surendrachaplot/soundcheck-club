@@ -1,6 +1,6 @@
 # Beach House San Diego
 
-Beach House San Diego is a music venue in San Diego with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "FNGRS CRSSD presents Palms Beach Club with MK" on Sat, 5 Dec 2026.
+Beach House San Diego is a music venue in San Diego with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "FNGRS CRSSD presents Palms Beach Club with MK" on Sat, 5 Dec 2026.
 
 Beach House San Diego is a music venue in San Diego listed on soundcheck. 3 upcoming gigs, with line-ups including Marc Kinchen, Rossi and WhoMadeWho. See dates, start times and who's playing. 3125 Ocean Front Walk.
 
@@ -16,4 +16,4 @@ Beach House San Diego is a music venue in San Diego listed on soundcheck. 3 upco
 
 3125 Ocean Front Walk, San Diego
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/sandiego/club/beach-house-san-diego/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/sandiego/club/beach-house-san-diego/)*

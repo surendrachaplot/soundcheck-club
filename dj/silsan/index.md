@@ -1,6 +1,6 @@
 # SILSAN
 
-SILSAN is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Beate Uwe, Berlin on Fri, 4 Dec 2026.
+SILSAN is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Beate Uwe, Berlin on Fri, 4 Dec 2026.
 
 SILSAN is a techno and tech house artist based in Germany, with 100 gigs on soundcheck across Berlin, Cologne, Dortmund / Essen and Frankfurt and 8 more. Often billed alongside Lazykid, Moritz Butschek and Jan Minnerup. Next up: Beate Uwe, Berlin on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ SILSAN is a techno and tech house artist based in Germany, with 100 gigs on soun
 
 Lazykid, Moritz Butschek, Jan Minnerup
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/silsan/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/silsan/)*

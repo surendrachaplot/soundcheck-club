@@ -1,14 +1,13 @@
 # Samuel Deep
 
-Samuel Deep is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at NOWHERE, Manchester on Sat, 28 Nov 2026.
+Samuel Deep is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Jacobs Basement, Cardiff on Fri, 4 Dec 2026.
 
-Samuel Deep is a house and tech house artist based in Netherlands, with 201 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 34 more. Often billed alongside Doudou MD, DJ Senc and Laidlaw. Next up: NOWHERE, Manchester on Sat 28 Nov.
+Samuel Deep is a house and tech house artist based in Netherlands, with 201 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 34 more. Often billed alongside Doudou MD, DJ Senc and Laidlaw. Next up: Jacobs Basement, Cardiff on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | NOWHERE | Manchester |
 | Fri, 4 Dec 2026 | Jacobs Basement | Cardiff |
 | Sat, 12 Dec 2026 | Gaswrx Birmingham | Birmingham |
 | Sat, 12 Dec 2026 | Cabaret Sauvage | Paris |
@@ -29,4 +28,4 @@ Samuel Deep is a house and tech house artist based in Netherlands, with 201 gigs
 
 Doudou MD, DJ Senc, Laidlaw
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/samueldeep/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/samueldeep/)*

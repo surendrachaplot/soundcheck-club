@@ -1,14 +1,13 @@
 # DJ Fuckoff
 
-DJ Fuckoff is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at ASIAT Park, Brussels on Sat, 28 Nov 2026.
+DJ Fuckoff is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hangaren, Copenhagen on Sat, 5 Dec 2026.
 
-DJ Fuckoff is a techno and house artist based in Germany, with 204 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 68 more. Often billed alongside DJ AYA, Anetha and DJ Gigola. Next up: ASIAT Park, Brussels on Sat 28 Nov.
+DJ Fuckoff is a techno and house artist based in Germany, with 204 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 68 more. Often billed alongside DJ AYA, Anetha and DJ Gigola. Next up: Hangaren, Copenhagen on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | ASIAT Park | Brussels |
 | Sat, 5 Dec 2026 | Hangaren | Copenhagen |
 | Fri, 11 Dec 2026 | RADION | Amsterdam |
 | Sat, 12 Dec 2026 | Wibar | Netherlands |
@@ -32,4 +31,4 @@ DJ Fuckoff is a techno and house artist based in Germany, with 204 gigs on sound
 
 DJ AYA, Anetha, DJ Gigola
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djfuckoff/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djfuckoff/)*

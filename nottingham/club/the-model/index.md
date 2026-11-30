@@ -1,6 +1,6 @@
 # The Model
 
-The Model is a music venue in Nottingham with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Duty Free #6" on Fri, 4 Dec 2026.
+The Model is a music venue in Nottingham with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Duty Free #6" on Fri, 4 Dec 2026.
 
 The Model is a music venue in Nottingham listed on soundcheck. 5 upcoming gigs, with line-ups including CONFLICT BUREAU, Dylan Whicher, Markos and No Caller ID and 2 more. See dates, start times and who's playing. 23 Goose Gate, Nottingham, NG1 3FE.
 
@@ -18,4 +18,4 @@ The Model is a music venue in Nottingham listed on soundcheck. 5 upcoming gigs, 
 
 23 Goose Gate, Nottingham, NG1 3FE, Nottingham
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/nottingham/club/the-model/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/nottingham/club/the-model/)*

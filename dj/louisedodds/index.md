@@ -1,6 +1,6 @@
 # Louise Dodds
 
-Louise Dodds is a Electro and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Leith Depot, Edinburgh on Mon, 18 Jan 2027.
+Louise Dodds is a Electro and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Leith Depot, Edinburgh on Mon, 18 Jan 2027.
 
 Louise Dodds is an electro and techno artist based in United Kingdom, with 2 gigs on soundcheck across Edinburgh. Often billed alongside Iona.Violet, ROXAN (UK) and TiLA. Next up: The Leith Depot, Edinburgh on Mon 18 Jan.
 
@@ -15,4 +15,4 @@ Louise Dodds is an electro and techno artist based in United Kingdom, with 2 gig
 
 Iona.Violet, ROXAN (UK), TiLA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/louisedodds/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/louisedodds/)*

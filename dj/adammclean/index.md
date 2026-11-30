@@ -1,6 +1,6 @@
 # Adam Mclean
 
-Adam Mclean is a Minimal and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at komunal, Birmingham on Sat, 5 Dec 2026.
+Adam Mclean is a Minimal and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at komunal, Birmingham on Sat, 5 Dec 2026.
 
 Adam Mclean is a minimal and tech house artist based in United Kingdom, with 13 gigs on soundcheck across Amsterdam and Birmingham. Often billed alongside Alexandria, Elliott Boyd and ADAPT (DK). Next up: komunal, Birmingham on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Adam Mclean is a minimal and tech house artist based in United Kingdom, with 13 
 
 Alexandria, Elliott Boyd, ADAPT (DK)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adammclean/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adammclean/)*

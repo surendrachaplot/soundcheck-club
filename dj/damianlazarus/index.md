@@ -1,6 +1,6 @@
 # Damian Lazarus
 
-Damian Lazarus is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Kater, Berlin on Sat, 28 Nov 2026.
+Damian Lazarus is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Kater, Berlin on Sat, 28 Nov 2026.
 
 Damian Lazarus is a house and techno artist based in United Kingdom, with 230 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 42 more. Often billed alongside Black Coffee, Paul Reynolds and Airrica. Next up: Kater, Berlin on Sat 28 Nov.
 
@@ -29,4 +29,4 @@ Damian Lazarus is a house and techno artist based in United Kingdom, with 230 gi
 
 Black Coffee, Paul Reynolds, Airrica
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/damianlazarus/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/damianlazarus/)*

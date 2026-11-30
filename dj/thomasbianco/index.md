@@ -1,6 +1,6 @@
 # Thomas Bianco
 
-Thomas Bianco is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at EXIL, Zurich on Sat, 9 Jan 2027.
+Thomas Bianco is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at EXIL, Zurich on Sat, 9 Jan 2027.
 
 Thomas Bianco is a techno and house artist based in Switzerland, with 42 gigs on soundcheck across Basel, Dresden, Geneva and Lausanne and 2 more. Often billed alongside kso12, Mishael Müller and MARCISM. Next up: EXIL, Zurich on Sat 9 Jan.
 
@@ -25,4 +25,4 @@ Thomas Bianco is a techno and house artist based in Switzerland, with 42 gigs on
 
 kso12, Mishael Müller, MARCISM
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thomasbianco/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thomasbianco/)*

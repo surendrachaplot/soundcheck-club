@@ -1,6 +1,6 @@
 # PAPS (KE)
 
-PAPS (KE) is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Beneath the Baobabs, Kenya on Wed, 30 Dec 2026.
+PAPS (KE) is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Beneath the Baobabs, Kenya on Wed, 30 Dec 2026.
 
 PAPS (KE) is an electronic artist based in Kenya, with 1 gig on soundcheck across Kenya. Often billed alongside !Sooks, BBYY and Balter Sensei. Next up: Beneath the Baobabs, Kenya on Wed 30 Dec.
 
@@ -14,4 +14,4 @@ PAPS (KE) is an electronic artist based in Kenya, with 1 gig on soundcheck acros
 
 !Sooks, BBYY, Balter Sensei
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/papske/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/papske/)*

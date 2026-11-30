@@ -1,6 +1,6 @@
 # Rivo
 
-Rivo is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at De Plas, Belgium on Fri, 14 May 2027.
+Rivo is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at De Plas, Belgium on Fri, 14 May 2027.
 
 Rivo is a house and afro house artist based in France, with 70 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 30 more. Often billed alongside Eric Prydz, Bender and Miss Monique. Next up: De Plas, Belgium on Fri 14 May.
 
@@ -25,4 +25,4 @@ Rivo is a house and afro house artist based in France, with 70 gigs on soundchec
 
 Eric Prydz, Bender, Miss Monique
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rivo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rivo/)*

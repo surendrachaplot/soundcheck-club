@@ -1,14 +1,13 @@
 # Ciro Vitiello
 
-Ciro Vitiello is a Experimental and Electronica artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Botanique, Brussels on Sat, 28 Nov 2026.
+Ciro Vitiello is a Experimental and Electronica artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Glad Cafe, Glasgow on Mon, 30 Nov 2026.
 
-Ciro Vitiello is an experimental and electronica artist based in Italy, with 19 gigs on soundcheck across Barcelona, Berlin, Bologna and Brussels and 6 more. Often billed alongside Heith, Nocturnerror and Nosedrip. Next up: Botanique, Brussels on Sat 28 Nov.
+Ciro Vitiello is an experimental and electronica artist based in Italy, with 19 gigs on soundcheck across Barcelona, Berlin, Bologna and Brussels and 6 more. Often billed alongside Heith, Nocturnerror and Nosedrip. Next up: The Glad Cafe, Glasgow on Mon 30 Nov.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Botanique | Brussels |
 | Mon, 30 Nov 2026 | The Glad Cafe | Glasgow |
 | Wed, 2 Dec 2026 | Autorimessa (7th Floor), Via Agnello 11, 20121 Milan | Milan |
 | Wed, 2 Dec 2026 | Autorimessa (7th Floor), Via Agnello 11, 20121 Milan | Milan |
@@ -28,4 +27,4 @@ Ciro Vitiello is an experimental and electronica artist based in Italy, with 19 
 
 Heith, Nocturnerror, Nosedrip
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cirovitiello/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cirovitiello/)*

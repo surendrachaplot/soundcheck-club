@@ -1,6 +1,6 @@
 # PILIGN
 
-PILIGN is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Wax Club, Buenos Aires on Sat, 19 Dec 2026.
+PILIGN is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Wax Club, Buenos Aires on Sat, 19 Dec 2026.
 
 PILIGN is a techno and acid artist based in Argentina, with 5 gigs on soundcheck across Barcelona and Buenos Aires. Often billed alongside Kala Ros, Giusseppi and H-R-Z. Next up: TBA - Wax Club, Buenos Aires on Sat 19 Dec.
 
@@ -21,4 +21,4 @@ PILIGN is a techno and acid artist based in Argentina, with 5 gigs on soundcheck
 
 Kala Ros, Giusseppi, H-R-Z
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pilign/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pilign/)*

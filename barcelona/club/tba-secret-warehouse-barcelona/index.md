@@ -1,6 +1,6 @@
 # TBA - Secret Warehouse (Barcelona)
 
-TBA - Secret Warehouse (Barcelona) is a music venue in Barcelona with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "NEW YEAR'S EVE" on Thu, 31 Dec 2026.
+TBA - Secret Warehouse (Barcelona) is a music venue in Barcelona with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "NEW YEAR'S EVE" on Thu, 31 Dec 2026.
 
 TBA - Secret Warehouse (Barcelona) is a music venue in Barcelona listed on soundcheck. 2 upcoming gigs, with line-ups including Squaric. See dates, start times and who's playing.
 
@@ -11,4 +11,4 @@ TBA - Secret Warehouse (Barcelona) is a music venue in Barcelona listed on sound
 | Thu, 31 Dec 2026 | NEW YEAR'S EVE | Squaric |
 | Sat, 20 Feb 2027 | DIFFUSE REALITY [Community Gathering] - Free Tickets |  |
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/tba-secret-warehouse-barcelona/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/tba-secret-warehouse-barcelona/)*

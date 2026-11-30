@@ -1,6 +1,6 @@
 # Puxo
 
-Puxo is a Latin Bass and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Nitsa Club, Barcelona on Sat, 5 Dec 2026.
+Puxo is a Latin Bass and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Nitsa Club, Barcelona on Sat, 5 Dec 2026.
 
 Puxo is a latin bass and house artist, with 22 gigs on soundcheck across Barcelona and Buenos Aires. Often billed alongside AMANTRA, M8NSE and fks. Next up: Nitsa Club, Barcelona on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Puxo is a latin bass and house artist, with 22 gigs on soundcheck across Barcelo
 
 AMANTRA, M8NSE, fks
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/puxo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/puxo/)*

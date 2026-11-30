@@ -1,6 +1,6 @@
 # Holtz (2)
 
-Holtz (2) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Den Anden Side, Copenhagen on Sat, 19 Dec 2026.
+Holtz (2) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Den Anden Side, Copenhagen on Sat, 19 Dec 2026.
 
 Holtz is a techno and trance artist based in Denmark, with 19 gigs on soundcheck across Copenhagen. Often billed alongside Kallax, Dico Nemus and EI.VN. Next up: Den Anden Side, Copenhagen on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Holtz is a techno and trance artist based in Denmark, with 19 gigs on soundcheck
 
 Kallax, Dico Nemus, EI.VN
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/holtz-2/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/holtz-2/)*

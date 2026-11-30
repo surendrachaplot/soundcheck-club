@@ -1,6 +1,6 @@
 # Hajj
 
-Hajj is a Experimental and Hardcore artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Le Zeralda, Paris on Sat, 19 Dec 2026.
+Hajj is a Experimental and Hardcore artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Le Zeralda, Paris on Sat, 19 Dec 2026.
 
 Hajj is an experimental and hardcore artist based in France, with 15 gigs on soundcheck across Bristol, Central, Dublin and London and 4 more. Often billed alongside Ronce, gboi and Julia Louise KnifeFist. Next up: Le Zeralda, Paris on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Hajj is an experimental and hardcore artist based in France, with 15 gigs on sou
 
 Ronce, gboi, Julia Louise KnifeFist
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hajj/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hajj/)*

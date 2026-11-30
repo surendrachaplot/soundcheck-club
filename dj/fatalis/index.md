@@ -1,6 +1,6 @@
 # Fatalis
 
-Fatalis is a Techno and Club artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at OIL Club, Shenzhen on Sat, 5 Dec 2026.
+Fatalis is a Techno and Club artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at OIL Club, Shenzhen on Sat, 5 Dec 2026.
 
 Fatalis is a techno and club artist based in China, with 50 gigs on soundcheck across Berlin and Shenzhen. Often billed alongside Warmchainss, DJ 86 and Jascer. Next up: OIL Club, Shenzhen on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Fatalis is a techno and club artist based in China, with 50 gigs on soundcheck a
 
 Warmchainss, DJ 86, Jascer
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fatalis/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fatalis/)*

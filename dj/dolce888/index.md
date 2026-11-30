@@ -1,6 +1,6 @@
 # Dolce888
 
-Dolce888 is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at ://about blank, Berlin on Sat, 9 Jan 2027.
+Dolce888 is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ://about blank, Berlin on Sat, 9 Jan 2027.
 
 Dolce888 is an electronic artist, with 4 gigs on soundcheck across Berlin. Often billed alongside Ravejezuz, SSXXCH and sterni (DE). Next up: ://about blank, Berlin on Sat 9 Jan.
 
@@ -20,4 +20,4 @@ Dolce888 is an electronic artist, with 4 gigs on soundcheck across Berlin. Often
 
 Ravejezuz, SSXXCH, sterni (DE)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dolce888/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dolce888/)*

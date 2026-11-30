@@ -1,6 +1,6 @@
 # Arkane
 
-Arkane is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Honey Street Studio, Manchester on Sat, 12 Dec 2026.
+Arkane is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Honey Street Studio, Manchester on Sat, 12 Dec 2026.
 
 Arkane is a techno and electro artist based in United Kingdom, with 30 gigs on soundcheck across Cardiff, Glasgow, Leeds and Liverpool and 6 more. Often billed alongside INLIMEN, Mold Boutique and Danny Roach. Next up: Honey Street Studio, Manchester on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Arkane is a techno and electro artist based in United Kingdom, with 30 gigs on s
 
 INLIMEN, Mold Boutique, Danny Roach
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/arkane/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/arkane/)*

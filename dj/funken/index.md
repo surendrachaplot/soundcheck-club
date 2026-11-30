@@ -1,6 +1,6 @@
 # Funken
 
-Funken is a Downtempo and Dub artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Berlin on Sat, 12 Dec 2026.
+Funken is a Downtempo and Dub artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Berlin on Sat, 12 Dec 2026.
 
 Funken is a downtempo and dub artist, with 34 gigs on soundcheck across Berlin. Often billed alongside Al_Massimo, Overthink 71 and Paoler. Next up: TBA, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Funken is a downtempo and dub artist, with 34 gigs on soundcheck across Berlin. 
 
 Al_Massimo, Overthink 71, Paoler
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/funken/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/funken/)*

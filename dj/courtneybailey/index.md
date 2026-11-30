@@ -1,6 +1,6 @@
 # Courtney Bailey
 
-Courtney Bailey is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Yulli's Brews, Sydney on Sat, 12 Dec 2026.
+Courtney Bailey is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Yulli's Brews, Sydney on Sat, 12 Dec 2026.
 
 Courtney Bailey is a house and techno artist based in Japan, with 87 gigs on soundcheck across Amsterdam, Bali, Berlin and Boston and 20 more. Often billed alongside Tornado Wallace, FFAN and Sound Metaphors Djs. Next up: Yulli's Brews, Sydney on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Courtney Bailey is a house and techno artist based in Japan, with 87 gigs on sou
 
 Tornado Wallace, FFAN, Sound Metaphors Djs
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/courtneybailey/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/courtneybailey/)*

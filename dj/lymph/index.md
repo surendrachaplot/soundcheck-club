@@ -1,8 +1,8 @@
 # Lymph
 
-Lymph is a Hip-Hop and Electronica artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Forestlimit, Tokyo on Wed, 2 Dec 2026.
+Lymph is a Hip-Hop and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Forestlimit, Tokyo on Wed, 2 Dec 2026.
 
-Lymph is a hip-hop and electronica artist based in Italy, with 7 gigs on soundcheck across Berlin, Milan and Tokyo. Often billed alongside Avikal, Ferro_5 and Kun (CH). Next up: Forestlimit, Tokyo on Wed 2 Dec.
+Lymph is a hip-hop and electronica artist based in Italy, with 7 gigs on soundcheck across Berlin, Milan and Tokyo. Often billed alongside Avikal, Ferro_5 and MK woop. Next up: Forestlimit, Tokyo on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Lymph is a hip-hop and electronica artist based in Italy, with 7 gigs on soundch
 
 ## Shares bills with
 
-Avikal, Ferro_5, Kun (CH)
+Avikal, Ferro_5, MK woop
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lymph/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lymph/)*

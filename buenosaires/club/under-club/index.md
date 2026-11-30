@@ -1,6 +1,6 @@
 # Under Club
 
-Under Club is a music venue in Buenos Aires with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "BUENOS AIRES GARAGE VOL. 2 - RGB x Under Club" on Fri, 4 Dec 2026.
+Under Club is a music venue in Buenos Aires with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "BUENOS AIRES GARAGE VOL. 2 - RGB x Under Club" on Fri, 4 Dec 2026.
 
 Under Club is a music venue in Buenos Aires listed on soundcheck. 6 upcoming gigs, with line-ups including Abstract Division, Alejandria, Andrés Zacco and Ben Sims and 2 more. See dates, start times and who's playing. Niceto Vega 5699, 1425, Ciudad de Buenos Aires.
 
@@ -19,4 +19,4 @@ Under Club is a music venue in Buenos Aires listed on soundcheck. 6 upcoming gig
 
 Niceto Vega 5699, 1425, Ciudad de Buenos Aires, Buenos Aires
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/buenosaires/club/under-club/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/buenosaires/club/under-club/)*

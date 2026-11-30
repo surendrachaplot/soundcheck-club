@@ -1,6 +1,6 @@
 # Gattonero
 
-Gattonero is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Cieloterra, Rome on Fri, 25 Dec 2026.
+Gattonero is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Cieloterra, Rome on Fri, 25 Dec 2026.
 
 Gattonero is a techno and house artist based in Italy, with 54 gigs on soundcheck across Milan and Rome. Often billed alongside LPLPLP, Cosimo Damiano and Bluemarina. Next up: Cieloterra, Rome on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ Gattonero is a techno and house artist based in Italy, with 54 gigs on soundchec
 
 LPLPLP, Cosimo Damiano, Bluemarina
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gattonero-it/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gattonero-it/)*

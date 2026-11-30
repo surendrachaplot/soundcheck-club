@@ -1,6 +1,6 @@
 # The Limelight
 
-The Limelight is a music venue in Belfast with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "SHINE -- Dusky [VENUE UPGRADE]" on Fri, 4 Dec 2026.
+The Limelight is a music venue in Belfast with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "SHINE -- Dusky [VENUE UPGRADE]" on Fri, 4 Dec 2026.
 
 The Limelight is a music venue in Belfast listed on soundcheck. 7 upcoming gigs, with line-ups including CADZOW, CAOIMHE, Conor Schmtz and DART and 2 more. See dates, start times and who's playing. 17 Ormeau Avenue; Belfast BT2 8HD; United Kingdom.
 
@@ -20,4 +20,4 @@ The Limelight is a music venue in Belfast listed on soundcheck. 7 upcoming gigs,
 
 17 Ormeau Avenue; Belfast BT2 8HD; United Kingdom, Belfast
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/belfast/club/the-limelight/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/belfast/club/the-limelight/)*

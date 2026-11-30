@@ -1,6 +1,6 @@
 # Marco Yanes
 
-Marco Yanes is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Casa Italia, Hanoi on Sat, 5 Dec 2026.
+Marco Yanes is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Casa Italia, Hanoi on Sat, 5 Dec 2026.
 
 Marco Yanes is a techno and house artist based in Italy, with 50 gigs on soundcheck across Berlin, Hanoi, Ho Chi Minh City and Hong Kong and 4 more. Often billed alongside AiLien, Canicule and Dusan Nikolic. Next up: Casa Italia, Hanoi on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Marco Yanes is a techno and house artist based in Italy, with 50 gigs on soundch
 
 AiLien, Canicule, Dusan Nikolic
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marcoyanes/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marcoyanes/)*

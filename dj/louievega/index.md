@@ -1,6 +1,6 @@
 # Louie Vega
 
-Louie Vega is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Audio Club, Geneva on Fri, 4 Dec 2026.
+Louie Vega is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Audio Club, Geneva on Fri, 4 Dec 2026.
 
 Louie Vega is a house and disco artist based in United States of America, with 223 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 40 more. Often billed alongside Anane, Melvo Baptiste and Christian Mantini. Next up: Audio Club, Geneva on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Louie Vega is a house and disco artist based in United States of America, with 2
 
 Anane, Melvo Baptiste, Christian Mantini
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/louievega/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/louievega/)*

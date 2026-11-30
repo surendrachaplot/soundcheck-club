@@ -1,6 +1,6 @@
 # Anthea
 
-Anthea is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
+Anthea is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
 
 Anthea is a house and techno artist based in United Kingdom, with 202 gigs on soundcheck across Adelaide, Amsterdam, Athens and Austin and 56 more. Often billed alongside Oshana, tINI and Astral Travel. Next up: The Pickle, Miami on Thu 3 Dec.
 
@@ -29,4 +29,4 @@ Anthea is a house and techno artist based in United Kingdom, with 202 gigs on so
 
 Oshana, tINI, Astral Travel
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anthea/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anthea/)*

@@ -1,6 +1,6 @@
 # WAXX OFF
 
-WAXX OFF is a Garage and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Bonython Park, Adelaide on Sat, 26 Dec 2026.
+WAXX OFF is a Garage and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bonython Park, Adelaide on Sat, 26 Dec 2026.
 
 WAXX OFF is a garage and house artist based in Australia, with 31 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Australian Capital Territory and 10 more. Often billed alongside Prizefight, IsGwan and Osmosis Jones. Next up: Bonython Park, Adelaide on Sat 26 Dec.
 
@@ -27,4 +27,4 @@ WAXX OFF is a garage and house artist based in Australia, with 31 gigs on soundc
 
 Prizefight, IsGwan, Osmosis Jones
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/waxxoff/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/waxxoff/)*

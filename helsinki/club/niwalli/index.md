@@ -1,6 +1,6 @@
 # Ääniwalli
 
-Ääniwalli is a music venue in Helsinki with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Club Fury: Samuel Moriero & Skryption + more" on Fri, 11 Dec 2026.
+Ääniwalli is a music venue in Helsinki with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Club Fury: Samuel Moriero & Skryption + more" on Fri, 11 Dec 2026.
 
 Ääniwalli is a music venue in Helsinki listed on soundcheck. 4 upcoming gigs, with line-ups including ANNDRA, cuntykuma, Kahil El'Zabar and Oikam Orim and 2 more. See dates, start times and who's playing. Pälkäneentie 13, 00510 Helsinki, Finland.
 
@@ -17,4 +17,4 @@
 
 Pälkäneentie 13, 00510 Helsinki, Finland, Helsinki
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/helsinki/club/niwalli/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/helsinki/club/niwalli/)*

@@ -1,6 +1,6 @@
 # Lola Cerise
 
-Lola Cerise is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lokschuppen Berlin, Berlin on Sat, 19 Dec 2026.
+Lola Cerise is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Lokschuppen Berlin, Berlin on Sat, 19 Dec 2026.
 
 Lola Cerise is a techno and trance artist based in France, with 68 gigs on soundcheck across Amsterdam, Basel, Berlin and Bristol and 24 more. Often billed alongside dasstudach, Kander and SAIKA. Next up: Lokschuppen Berlin, Berlin on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Lola Cerise is a techno and trance artist based in France, with 68 gigs on sound
 
 dasstudach, Kander, SAIKA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lolacerise/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lolacerise/)*

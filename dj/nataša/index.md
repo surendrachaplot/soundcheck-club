@@ -1,6 +1,6 @@
 # nataša
 
-nataša is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at And Club, Johannesburg on Fri, 11 Dec 2026.
+nataša is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at And Club, Johannesburg on Fri, 11 Dec 2026.
 
 nataša is a techno and house artist based in South Africa, with 11 gigs on soundcheck across Amsterdam, Cape Town, Ibiza and Johannesburg. Often billed alongside Felix E, Kyle Russouw and Michael Ritter. Next up: And Club, Johannesburg on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ nataša is a techno and house artist based in South Africa, with 11 gigs on soun
 
 Felix E, Kyle Russouw, Michael Ritter
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nataša/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nataša/)*

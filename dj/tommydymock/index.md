@@ -1,6 +1,6 @@
 # Tommy Dymock
 
-Tommy Dymock is a House and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Starlane Pizza Bar, London on Sat, 26 Dec 2026.
+Tommy Dymock is a House and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Starlane Pizza Bar, London on Sat, 26 Dec 2026.
 
 Tommy Dymock is a house and progressive house artist based in United Kingdom, with 28 gigs on soundcheck across Bristol, London and Newcastle. Often billed alongside Woody, Betsy Mae and Eksish. Next up: Starlane Pizza Bar, London on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ Tommy Dymock is a house and progressive house artist based in United Kingdom, wi
 
 Woody (3), Betsy Mae, Eksish
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tommydymock/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tommydymock/)*

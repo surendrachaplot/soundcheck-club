@@ -1,6 +1,6 @@
 # 3.14
 
-3.14 is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Astron Club, Athens on Thu, 24 Dec 2026.
+3.14 is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Astron Club, Athens on Thu, 24 Dec 2026.
 
 3.14 is a techno and industrial artist based in Greece, with 61 gigs on soundcheck across Athens, Barcelona, Beijing and Berlin and 15 more. Often billed alongside ANFS, Zorz and Hurtado. Next up: Astron Club, Athens on Thu 24 Dec.
 
@@ -25,4 +25,4 @@
 
 ANFS, Zorz, Hurtado
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/314/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/314/)*

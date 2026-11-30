@@ -1,13 +1,14 @@
 # Kiyoshi
 
-Kiyoshi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, New York City on Sat, 19 Dec 2026.
+Kiyoshi is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at PBOX STND, Tokyo on Fri, 4 Dec 2026.
 
-Kiyoshi is a house and techno artist based in United States of America, with 121 gigs on soundcheck across Los Angeles, New York City, Osaka and Tbilisi and 2 more. Often billed alongside Armii1n, Chuwee and Gui Machado. Next up: TBA, New York City on Sat 19 Dec.
+Kiyoshi is a house and techno artist based in United States of America, with 122 gigs on soundcheck across Los Angeles, New York City, Osaka and Tbilisi and 2 more. Often billed alongside Armii1n, Chuwee and Gui Machado. Next up: PBOX STND, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | PBOX STND | Tokyo |
 | Sat, 19 Dec 2026 | TBA | New York City |
 | Thu, 31 Dec 2026 | Brooklyn Pacha | New York City |
 
@@ -26,4 +27,4 @@ Kiyoshi is a house and techno artist based in United States of America, with 121
 
 Armii1n, Chuwee, Gui Machado
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kiyoshi/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kiyoshi/)*

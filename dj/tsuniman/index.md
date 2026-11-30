@@ -1,6 +1,6 @@
 # TSUNIMAN
 
-TSUNIMAN is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Sneaky Pete's, Edinburgh on Fri, 11 Dec 2026.
+TSUNIMAN is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Sneaky Pete's, Edinburgh on Fri, 11 Dec 2026.
 
 TSUNIMAN is a techno and trance artist based in Switzerland, with 113 gigs on soundcheck across Amsterdam, Basel, Berlin and Bristol and 15 more. Often billed alongside Tash LC, Avsluta and Formant Value. Next up: Sneaky Pete's, Edinburgh on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ TSUNIMAN is a techno and trance artist based in Switzerland, with 113 gigs on so
 
 Tash LC, Avsluta, Formant Value
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tsuniman/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tsuniman/)*

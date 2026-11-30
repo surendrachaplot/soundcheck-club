@@ -1,6 +1,6 @@
 # Gab Oliver
 
-Gab Oliver is a Progressive House and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Killing Time, Melbourne on Sat, 12 Dec 2026.
+Gab Oliver is a Progressive House and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Killing Time, Melbourne on Sat, 12 Dec 2026.
 
 Gab Oliver is a progressive house and italo disco artist based in Australia, with 2 gigs on soundcheck across Melbourne. Often billed alongside Dean Millson, Darius Bassiray and NavAmbo. Next up: Killing Time, Melbourne on Sat 12 Dec.
 
@@ -18,4 +18,4 @@ Gab Oliver is a progressive house and italo disco artist based in Australia, wit
 
 Dean Millson, Darius Bassiray, NavAmbo
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gabolivier/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gabolivier/)*

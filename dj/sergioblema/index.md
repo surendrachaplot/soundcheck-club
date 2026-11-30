@@ -1,6 +1,6 @@
 # Sergio Blema
 
-Sergio Blema is a Tech House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at City Hall, Barcelona on Thu, 17 Dec 2026.
+Sergio Blema is a Tech House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at City Hall, Barcelona on Thu, 17 Dec 2026.
 
 Sergio Blema is a tech house and afro house artist based in Spain, with 22 gigs on soundcheck across Barcelona. Often billed alongside LawFish, Marc Monton and Seba Ruiz. Next up: City Hall, Barcelona on Thu 17 Dec.
 
@@ -26,4 +26,4 @@ Sergio Blema is a tech house and afro house artist based in Spain, with 22 gigs 
 
 LawFish, Marc Monton, Seba Ruiz
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sergioblema/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sergioblema/)*

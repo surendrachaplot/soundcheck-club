@@ -1,6 +1,6 @@
 # Drinknowhine
 
-Drinknowhine is a Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Kassa Boat, Budapest on Fri, 4 Dec 2026.
+Drinknowhine is a Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kassa Boat, Budapest on Fri, 4 Dec 2026.
 
 Drinknowhine is a techno artist based in Hungary, with 1 gig on soundcheck across Budapest. Often billed alongside Cvrdwell and LAU. Next up: Kassa Boat, Budapest on Fri 4 Dec.
 
@@ -14,4 +14,4 @@ Drinknowhine is a techno artist based in Hungary, with 1 gig on soundcheck acros
 
 Cvrdwell, LAU (6)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/drinknowhine/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/drinknowhine/)*

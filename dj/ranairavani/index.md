@@ -1,6 +1,6 @@
 # Rana Iravani
 
-Rana Iravani is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Paraiso Estereo, Miami on Sat, 5 Dec 2026.
+Rana Iravani is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Paraiso Estereo, Miami on Sat, 5 Dec 2026.
 
 Rana Iravani is a house and techno artist based in United States of America, with 55 gigs on soundcheck across Dubai, Miami and New York City. Often billed alongside Auphoria, Armii1n and Choukroun. Next up: Paraiso Estereo, Miami on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Rana Iravani is a house and techno artist based in United States of America, wit
 
 Auphoria, Armii1n, Choukroun
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ranairavani/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ranairavani/)*

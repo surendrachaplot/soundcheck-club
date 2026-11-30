@@ -1,6 +1,6 @@
 # Linapary
 
-Linapary is a Guaracha and Reggaeton artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Razzmatazz, Barcelona on Fri, 4 Dec 2026.
+Linapary is a Guaracha and Reggaeton artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Razzmatazz, Barcelona on Fri, 4 Dec 2026.
 
 Linapary is a guaracha and reggaeton artist based in Colombia, with 144 gigs on soundcheck across Atlanta, Barcelona, Belgrade and Berlin and 29 more. Often billed alongside BZZHOUND, Don Amor and DJ2D2. Next up: Razzmatazz, Barcelona on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Linapary is a guaracha and reggaeton artist based in Colombia, with 144 gigs on 
 
 BZZHOUND, Don Amor, DJ2D2
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/linapary/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/linapary/)*

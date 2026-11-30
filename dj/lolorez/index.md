@@ -1,6 +1,6 @@
 # LoloRez
 
-LoloRez is a Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sala Siroco, Madrid on Sat, 5 Dec 2026.
+LoloRez is a Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sala Siroco, Madrid on Sat, 5 Dec 2026.
 
 LoloRez is a techno artist based in Venezuela, with 1 gig on soundcheck across Madrid. Often billed alongside Belkan, Djen and Maga Knaup. Next up: Sala Siroco, Madrid on Sat 5 Dec.
 
@@ -14,4 +14,4 @@ LoloRez is a techno artist based in Venezuela, with 1 gig on soundcheck across M
 
 Belkan, Djen, Maga Knaup
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lolorez/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lolorez/)*

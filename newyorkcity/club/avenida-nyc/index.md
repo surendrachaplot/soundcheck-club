@@ -1,6 +1,6 @@
 # Avenida NYC
 
-Avenida NYC is a music venue in New York City with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "#1 AVENIDA DE PERREO - Latin Reggaeton Rooftop Party" on Fri, 4 Dec 2026.
+Avenida NYC is a music venue in New York City with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "#1 AVENIDA DE PERREO - Latin Reggaeton Rooftop Party" on Fri, 4 Dec 2026.
 
 Avenida NYC is a music venue in New York City listed on soundcheck. 4 upcoming gigs. See dates, start times and who's playing. 1 Pennsylvania Plaza, New York, NY 10119, USA.
 
@@ -17,4 +17,4 @@ Avenida NYC is a music venue in New York City listed on soundcheck. 4 upcoming g
 
 1 Pennsylvania Plaza, New York, NY 10119, USA, New York City
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/avenida-nyc/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/avenida-nyc/)*

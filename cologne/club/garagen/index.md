@@ -1,6 +1,6 @@
 # Garagen
 
-Garagen is a music venue in Cologne with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "BEATS x BASS x WEEKENDER" on Fri, 4 Dec 2026.
+Garagen is a music venue in Cologne with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "BEATS x BASS x WEEKENDER" on Fri, 4 Dec 2026.
 
 Garagen is a music venue in Cologne listed on soundcheck. 4 upcoming gigs, with line-ups including Atzendent, Aura, Dose and Elyante and 2 more. See dates, start times and who's playing. Oskar-Jäger-Straße 179, 50825 Köln.
 
@@ -17,4 +17,4 @@ Garagen is a music venue in Cologne listed on soundcheck. 4 upcoming gigs, with 
 
 Oskar-Jäger-Straße 179, 50825 Köln, Cologne
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/garagen/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/garagen/)*

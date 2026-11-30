@@ -1,6 +1,6 @@
 # FISHER
 
-FISHER is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Echostage, Washington DC on Sun, 27 Dec 2026.
+FISHER is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Echostage, Washington DC on Sun, 27 Dec 2026.
 
 FISHER is a house and tech house artist based in Australia, with 175 gigs on soundcheck across Adelaide, Amsterdam, Atlanta and Austin and 52 more. Often billed alongside Vintage Culture, Jason Bye and Little Fritter. Next up: Echostage, Washington DC on Sun 27 Dec.
 
@@ -27,4 +27,4 @@ FISHER is a house and tech house artist based in Australia, with 175 gigs on sou
 
 Vintage Culture, Jason Bye, Little Fritter
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fisheroz/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fisheroz/)*

@@ -1,6 +1,6 @@
 # Lizzle
 
-Lizzle is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Disco Zwei, Mannheim on Sat, 5 Dec 2026.
+Lizzle is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Disco Zwei, Mannheim on Sat, 5 Dec 2026.
 
 Lizzle is a house and techno artist based in Germany, with 15 gigs on soundcheck across Berlin, Cologne, Düsseldorf and Karlsruhe and 1 more. Often billed alongside Sneaky Pete, HiHat and Ken Brause. Next up: Disco Zwei, Mannheim on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Lizzle is a house and techno artist based in Germany, with 15 gigs on soundcheck
 
 Sneaky Pete, HiHat, Ken Brause
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lizzle/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lizzle/)*

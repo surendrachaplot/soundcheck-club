@@ -1,6 +1,6 @@
 # Manda Moor
 
-Manda Moor is a Tech House and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at IDRA, Manchester on Mon, 28 Dec 2026.
+Manda Moor is a Tech House and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at IDRA, Manchester on Mon, 28 Dec 2026.
 
 Manda Moor is a tech house and house artist based in France, with 192 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 41 more. Often billed alongside Sirus Hood, Jamie Jones and Loco Dice. Next up: IDRA, Manchester on Mon 28 Dec.
 
@@ -28,4 +28,4 @@ Manda Moor is a tech house and house artist based in France, with 192 gigs on so
 
 Sirus Hood, Jamie Jones, Loco Dice
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mandamoor/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mandamoor/)*

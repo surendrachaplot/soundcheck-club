@@ -1,6 +1,6 @@
 # Dasha Rush
 
-Dasha Rush is a Techno and Experimental artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
+Dasha Rush is a Techno and Experimental artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
 
 Dasha Rush is a techno and experimental artist, with 192 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 50 more. Often billed alongside DVS1, Adriana Lopez and Oscar Mulero. Next up: MFCC Arena, Malta on Fri 4 Dec.
 
@@ -32,4 +32,4 @@ Dasha Rush is a techno and experimental artist, with 192 gigs on soundcheck acro
 
 DVS1, Adriana Lopez, Oscar Mulero
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dasharush/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dasharush/)*

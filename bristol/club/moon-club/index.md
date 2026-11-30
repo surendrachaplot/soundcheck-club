@@ -1,6 +1,6 @@
 # Moon Club
 
-Moon Club is a music venue in Bristol with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "High Canopy w/Carl Finlow aka Silicon Scally LIVE, EKATA b2b Kodah, Arkist and Second Storey" on Fri, 4 Dec 2026.
+Moon Club is a music venue in Bristol with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "High Canopy w/Carl Finlow aka Silicon Scally LIVE, EKATA b2b Kodah, Arkist and Second Storey" on Fri, 4 Dec 2026.
 
 Moon Club is a music venue in Bristol listed on soundcheck. 8 upcoming gigs, with line-ups including Ant TC1, Arkist, Carl Finlow and DJelley and 2 more. See dates, start times and who's playing. 6 Upper York St, St Paul's, Bristol, BS2 8QN.
 
@@ -21,4 +21,4 @@ Moon Club is a music venue in Bristol listed on soundcheck. 8 upcoming gigs, wit
 
 6 Upper York St, St Paul's, Bristol, BS2 8QN, Bristol
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/moon-club/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/moon-club/)*

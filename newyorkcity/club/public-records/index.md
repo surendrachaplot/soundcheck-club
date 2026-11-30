@@ -1,14 +1,13 @@
 # public records
 
-public records is a music venue in New York City with 16 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "The Atrium: Eli Escobar, Jen Cardini" on Sun, 29 Nov 2026.
+public records is a music venue in New York City with 15 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "FACETIME: Victor Calderone [Techno Set], Eric Umble" on Thu, 3 Dec 2026.
 
-public records is a music venue in New York City listed on soundcheck. 16 upcoming gigs, with line-ups including A lana, Analog Soul, Andy Martin and Byron The Aquarius and 2 more. See dates, start times and who's playing. 233 Butler St, Brooklyn, NY 11217, USA.
+public records is a music venue in New York City listed on soundcheck. 15 upcoming gigs, with line-ups including A lana, Analog Soul, Andy Martin and Byron The Aquarius and 2 more. See dates, start times and who's playing. 233 Butler St, Brooklyn, NY 11217, USA.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | The Atrium: Eli Escobar, Jen Cardini | Eli Escobar, Jen Cardini |
 | Thu, 3 Dec 2026 | FACETIME: Victor Calderone [Techno Set], Eric Umble | Eric Umble, Victor Calderone |
 | Fri, 4 Dec 2026 | GiGi FM, Mui Mui / Markus Suckut, Julia Govor / e-Lite | GiGi FM, Julia Govor, Markus Suckut, Mui Mui, e-Lite |
 | Fri, 4 Dec 2026 | John Beltran [Live] | John Beltran |
@@ -18,9 +17,10 @@ public records is a music venue in New York City listed on soundcheck. 16 upcomi
 | Sat, 12 Dec 2026 | Moxie, Shanti Celeste / Frank & Tony / A lana | A lana, Frank & Tony, Moxie, Shanti Celeste |
 | Thu, 17 Dec 2026 | Echo Chamber S1.E05: Sam Binga | Sam Binga |
 | Sat, 19 Dec 2026 | Andy Martin, Iggy Nuclear / Insolate / Mr. Murray | Andy Martin, Iggy Nuclear, Insolate, Mr. Murray |
+| Sat, 19 Dec 2026 | Simone de Kunovich / CARISTA, Rose Kourts / Justin Strauss | CARISTA, Justin Strauss, Rose Kourts, Simone de Kunovich |
 
 ## Address
 
 233 Butler St, Brooklyn, NY 11217, USA, New York City
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/public-records/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/public-records/)*

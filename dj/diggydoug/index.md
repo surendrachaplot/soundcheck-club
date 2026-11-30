@@ -1,6 +1,6 @@
 # Diggy Doug
 
-Diggy Doug is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Radio Radio, Amsterdam on Thu, 10 Dec 2026.
+Diggy Doug is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Radio Radio, Amsterdam on Thu, 10 Dec 2026.
 
 Diggy Doug is a house and deep house artist based in Netherlands, with 17 gigs on soundcheck across Amsterdam and Berlin. Often billed alongside Kléo, Daiki Fukami and Dam Swindle. Next up: Radio Radio, Amsterdam on Thu 10 Dec.
 
@@ -26,4 +26,4 @@ Diggy Doug is a house and deep house artist based in Netherlands, with 17 gigs o
 
 Kléo, Daiki Fukami, Dam Swindle
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/diggydoug/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/diggydoug/)*

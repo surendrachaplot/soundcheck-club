@@ -1,6 +1,6 @@
 # jude
 
-jude is a Garage and Dubstep artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Dalston Den, London on Fri, 11 Dec 2026.
+jude is a Garage and Dubstep artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Dalston Den, London on Fri, 11 Dec 2026.
 
 jude is a garage and dubstep artist, with 1 gig on soundcheck across London. Often billed alongside Donnie on a Bike, Nou (UK) and Telex. Next up: Dalston Den, London on Fri 11 Dec.
 
@@ -14,4 +14,4 @@ jude is a garage and dubstep artist, with 1 gig on soundcheck across London. Oft
 
 Donnie on a Bike, Nou (UK), Telex
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jude/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jude/)*

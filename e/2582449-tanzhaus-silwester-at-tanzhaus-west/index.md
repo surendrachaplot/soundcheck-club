@@ -1,6 +1,6 @@
 # TANZHAUS silWESTer at Tanzhaus West
 
-TANZHAUS silWESTer at Tanzhaus West on Thu 31 Dec, Frankfurt. 15 artists: felix, Frau Laura, Hyperaktivist and Kakuzi and 11 more. See the line-up on soundcheck.
+TANZHAUS silWESTer at Tanzhaus West on Thu 31 Dec, Frankfurt. 14 artists: felix, Frau Laura, Hyperaktivist and Kakuzi and 10 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -17,7 +17,6 @@ TANZHAUS silWESTer at Tanzhaus West on Thu 31 Dec, Frankfurt. 15 artists: felix,
 - KFM
 - KIMMO
 - Klaps
-- Laurine
 - Lola Palmer
 - Marcey99
 - NIKUSH

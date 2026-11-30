@@ -14,7 +14,7 @@ NYE 2026: Night till Noon at Bukanyr Boat on Thu 31 Dec, Prague. 6 artists: Biod
 - Blackloud
 - Identic
 - Manntracs
+- Ondrej Husak
 - Roman Rai
-- Täino
 
 *Source: [soundcheck](https://soundcheck.club/e/2586656-nye-2026-night-till-noon-at-bukanyr-boat/)*

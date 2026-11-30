@@ -1,6 +1,6 @@
 # Golce
 
-Golce is a Club and Experimental artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Bal Chavaux, Paris on Sat, 12 Dec 2026.
+Golce is a Club and Experimental artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Bal Chavaux, Paris on Sat, 12 Dec 2026.
 
 Golce is a club and experimental artist based in Belgium, with 25 gigs on soundcheck across Brussels, Paris and Zurich. Often billed alongside fetva, DJ Music and Lisa More. Next up: Bal Chavaux, Paris on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Golce is a club and experimental artist based in Belgium, with 25 gigs on soundc
 
 fetva, DJ Music, Lisa More
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/golce/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/golce/)*

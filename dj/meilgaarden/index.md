@@ -1,14 +1,13 @@
 # Meilgaarden
 
-Meilgaarden is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tokonoma Club, Frankfurt on Fri, 27 Nov 2026.
+Meilgaarden is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Under Bron, Stockholm on Sat, 12 Dec 2026.
 
-Meilgaarden is a house and techno artist based in Sweden, with 102 gigs on soundcheck across Amsterdam, Berlin, Bogotá and Boston and 12 more. Often billed alongside Ian Crane, x3butterfly and Byron Yeates. Next up: Tokonoma Club, Frankfurt on Fri 27 Nov.
+Meilgaarden is a house and techno artist based in Sweden, with 102 gigs on soundcheck across Amsterdam, Berlin, Bogotá and Boston and 12 more. Often billed alongside Ian Crane, x3butterfly and Byron Yeates. Next up: Under Bron, Stockholm on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Tokonoma Club | Frankfurt |
 | Sat, 12 Dec 2026 | Under Bron | Stockholm |
 
 ## Recently played
@@ -26,4 +25,4 @@ Meilgaarden is a house and techno artist based in Sweden, with 102 gigs on sound
 
 Ian Crane, x3butterfly, Byron Yeates
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/meilgaarden/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/meilgaarden/)*

@@ -1,6 +1,6 @@
 # Venus in Foil
 
-Venus in Foil is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at St Anne's Parish Hall, Toronto on Sat, 5 Dec 2026.
+Venus in Foil is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at St Anne's Parish Hall, Toronto on Sat, 5 Dec 2026.
 
 Venus in Foil is a techno and house artist based in Canada, with 113 gigs on soundcheck across Montreal, Pittsburgh and Toronto. Often billed alongside City Dance Corporation, Milch and MIASALAV. Next up: St Anne's Parish Hall, Toronto on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Venus in Foil is a techno and house artist based in Canada, with 113 gigs on sou
 
 City Dance Corporation, Milch (1), MIASALAV
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/venusinfoil/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/venusinfoil/)*

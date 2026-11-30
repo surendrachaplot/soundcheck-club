@@ -1,14 +1,13 @@
 # Ed Kent
 
-Ed Kent is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
+Ed Kent is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Solace, Melbourne on Thu, 10 Dec 2026.
 
-Ed Kent is a house and techno artist based in Australia, with 86 gigs on soundcheck across Berlin, Ho Chi Minh City, Melbourne and Sydney and 1 more. Often billed alongside Hannah D, Mabel and Moopie. Next up: Lardner Park, Melbourne on Fri 27 Nov.
+Ed Kent is a house and techno artist based in Australia, with 86 gigs on soundcheck across Berlin, Ho Chi Minh City, Melbourne and Sydney and 1 more. Often billed alongside Hannah D, Mabel and Moopie. Next up: Solace, Melbourne on Thu 10 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Lardner Park | Melbourne |
 | Thu, 10 Dec 2026 | Solace | Melbourne |
 | Sat, 19 Dec 2026 | ark (Melb) | Melbourne |
 | Sun, 20 Dec 2026 | Miscellania | Melbourne |
@@ -28,4 +27,4 @@ Ed Kent is a house and techno artist based in Australia, with 86 gigs on soundch
 
 Hannah D, Mabel, Moopie
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/edkent/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/edkent/)*

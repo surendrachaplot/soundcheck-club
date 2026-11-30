@@ -1,6 +1,6 @@
 # P.Simons
 
-P.Simons is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Tempio del Futuro Perduto, Milan on Fri, 4 Dec 2026.
+P.Simons is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Tempio del Futuro Perduto, Milan on Fri, 4 Dec 2026.
 
 P.Simons is an electro and techno artist based in China, with 5 gigs on soundcheck across Milan, Nanjing and Shanghai. Often billed alongside Fischmonger, Mariio and 77Mushrooms. Next up: Tempio del Futuro Perduto, Milan on Fri 4 Dec.
 
@@ -21,4 +21,4 @@ P.Simons is an electro and techno artist based in China, with 5 gigs on soundche
 
 Fischmonger, Mariio, 77Mushrooms
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/p.simons/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/p.simons/)*

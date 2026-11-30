@@ -1,17 +1,17 @@
 # B72
 
-B72 is a music venue in Vienna with 1 upcoming gig listed on soundcheck as of Sat, 21 Nov 2026. The next is "Latin Bootleg - Edición Bichota" on Sat, 21 Nov 2026.
+B72 is a music venue in Vienna with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "Shuttle Service by Non Funxion" on Fri, 11 Dec 2026.
 
-B72 is a music venue in Vienna listed on soundcheck. 1 upcoming gig, with line-ups including ephemer and Novioxx. See dates, start times and who's playing. Hernalser Gürtel 72-73, 1080 Wien, Austria.
+B72 is a music venue in Vienna listed on soundcheck. 1 upcoming gig, with line-ups including Yanther. See dates, start times and who's playing. Hernalser Gürtel 72-73, 1080 Wien, Austria.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 21 Nov 2026 | Latin Bootleg - Edición Bichota | Novioxx, ephemer (4) |
+| Fri, 11 Dec 2026 | Shuttle Service by Non Funxion | Yanther |
 
 ## Address
 
 Hernalser Gürtel 72-73, 1080 Wien, Austria, Vienna
 
-*Updated Sat, 21 Nov 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/b72/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/b72/)*

@@ -1,6 +1,6 @@
 # FLUCC
 
-FLUCC is a music venue in Vienna with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "BOOSTER CLUB F+CK DIE WELT FUNDRAISER" on Fri, 4 Dec 2026.
+FLUCC is a music venue in Vienna with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "BOOSTER CLUB F+CK DIE WELT FUNDRAISER" on Fri, 4 Dec 2026.
 
 FLUCC is a music venue in Vienna listed on soundcheck. 10 upcoming gigs, with line-ups including BLUDHOUND, Bobbery, DJ Keshi and DJ Lucy Bakanal and 2 more. See dates, start times and who's playing. Praterstern 5; Vienna 1020; Austria.
 
@@ -23,4 +23,4 @@ FLUCC is a music venue in Vienna listed on soundcheck. 10 upcoming gigs, with li
 
 Praterstern 5; Vienna 1020; Austria, Vienna
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/flucc/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/flucc/)*

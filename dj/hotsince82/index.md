@@ -1,6 +1,6 @@
 # Hot Since 82
 
-Hot Since 82 is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Arzenal, Budapest on Fri, 4 Dec 2026.
+Hot Since 82 is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Arzenal, Budapest on Fri, 4 Dec 2026.
 
 Hot Since 82 is a house and tech house artist based in United Kingdom, with 228 gigs on soundcheck across Amsterdam, Athens, Austin and Barcelona and 54 more. Often billed alongside Jamie Jones, Prunk and Fleur Shore. Next up: Arzenal, Budapest on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Hot Since 82 is a house and tech house artist based in United Kingdom, with 228 
 
 Jamie Jones, Prunk, Fleur Shore
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hotsince82/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hotsince82/)*

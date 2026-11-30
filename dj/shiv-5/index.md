@@ -1,17 +1,18 @@
 # shiv (5)
 
-shiv (5) is a Bass and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 18 Nov 2026. Next at control, Bucharest on Thu, 19 Nov 2026.
+shiv (5) is a Bass and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at control, Bucharest on Sat, 5 Dec 2026.
 
-shiv is a bass and electronica artist, with 5 gigs on soundcheck across Barcelona and Bucharest. Often billed alongside Drao, K A I and noidzsh. Next up: control, Bucharest on Thu 19 Nov.
+shiv is a bass and electronica artist based in Romania, with 6 gigs on soundcheck across Barcelona and Bucharest. Often billed alongside Drao, K A I and noidzsh. Next up: control, Bucharest on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Thu, 19 Nov 2026 | control | Bucharest |
+| Sat, 5 Dec 2026 | control | Bucharest |
 
 ## Recently played
 
+- control, Bucharest · Thu, 19 Nov 2026
 - control, Bucharest · Fri, 11 Apr 2025
 - control, Bucharest · Thu, 27 Feb 2025
 - TBA, Barcelona · Fri, 15 Nov 2024
@@ -21,4 +22,4 @@ shiv is a bass and electronica artist, with 5 gigs on soundcheck across Barcelon
 
 Drao, K A I, noidzsh
 
-*Updated Wed, 18 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shiv-5/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shiv-5/)*

@@ -1,6 +1,6 @@
 # IZA (6)
 
-IZA (6) is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Void Club, Berlin on Sat, 19 Dec 2026.
+IZA (6) is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Void Club, Berlin on Sat, 19 Dec 2026.
 
 IZA is a drum & bass and techno artist based in Germany, with 10 gigs on soundcheck across Berlin, Copenhagen and Osaka. Often billed alongside Upzet, Crashkitt and K.EULE. Next up: Void Club, Berlin on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ IZA is a drum & bass and techno artist based in Germany, with 10 gigs on soundch
 
 Upzet, Crashkitt, K.EULE
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/iza-6/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/iza-6/)*

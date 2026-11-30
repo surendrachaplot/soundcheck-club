@@ -1,6 +1,6 @@
 # ATEQ
 
-ATEQ is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Gewölbe, Cologne on Sat, 5 Dec 2026.
+ATEQ is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Gewölbe, Cologne on Sat, 5 Dec 2026.
 
 ATEQ is a techno and house artist based in Germany, with 61 gigs on soundcheck across Amsterdam, Athens, Berlin and Cologne and 16 more. Often billed alongside skyra, ORION (IT) and Hamatsuki. Next up: Gewölbe, Cologne on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ ATEQ is a techno and house artist based in Germany, with 61 gigs on soundcheck a
 
 skyra, ORION (IT), Hamatsuki
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ateq/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ateq/)*

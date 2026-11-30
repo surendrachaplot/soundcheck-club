@@ -1,6 +1,6 @@
 # Tommy Holohan
 
-Tommy Holohan is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
+Tommy Holohan is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
 
 Tommy Holohan is a techno and house artist based in Ireland, with 124 gigs on soundcheck across Aberdeen, Amsterdam, Barcelona and Belfast and 44 more. Often billed alongside KETTAMA, Clouds and X CLUB.. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
 
@@ -28,4 +28,4 @@ Tommy Holohan is a techno and house artist based in Ireland, with 124 gigs on so
 
 KETTAMA, Clouds, X CLUB.
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tommyholohan/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tommyholohan/)*

@@ -1,6 +1,6 @@
 # Felix Lücke
 
-Felix Lücke is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Golden Gate, Berlin on Fri, 18 Dec 2026.
+Felix Lücke is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Golden Gate, Berlin on Fri, 18 Dec 2026.
 
 Felix Lücke is a house and techno artist based in Germany, with 22 gigs on soundcheck across Berlin, Frankfurt, Greece and Hamburg and 4 more. Often billed alongside Klix, Monti1one and OLIV. Next up: Golden Gate, Berlin on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Felix Lücke is a house and techno artist based in Germany, with 22 gigs on soun
 
 Klix (3), Monti1one, OLIV
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/felixlucke/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/felixlucke/)*

@@ -1,6 +1,6 @@
 # Sonja Moonear
 
-Sonja Moonear is a House and Techno artist with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at FOLD, London on Fri, 4 Dec 2026.
+Sonja Moonear is a House and Techno artist with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at FOLD, London on Fri, 4 Dec 2026.
 
 Sonja Moonear is a house and techno artist based in Switzerland, with 218 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 67 more. Often billed alongside Raresh, Ricardo Villalobos and Tomas Station. Next up: FOLD, London on Fri 4 Dec.
 
@@ -35,4 +35,4 @@ Sonja Moonear is a house and techno artist based in Switzerland, with 218 gigs o
 
 Raresh, Ricardo Villalobos, Tomas Station
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sonjamoonear/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sonjamoonear/)*

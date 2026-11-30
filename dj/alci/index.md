@@ -1,6 +1,6 @@
 # Alci
 
-Alci is a House and Minimal artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Sable Miami, Miami on Thu, 3 Dec 2026.
+Alci is a House and Minimal artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Sable Miami, Miami on Thu, 3 Dec 2026.
 
 Alci is a house and minimal artist based in Switzerland, with 129 gigs on soundcheck across Amsterdam, Atlanta, Bahrain and Barcelona and 31 more. Often billed alongside Flavio (CH), Mateo Dufour and Toman. Next up: Sable Miami, Miami on Thu 3 Dec.
 
@@ -28,4 +28,4 @@ Alci is a house and minimal artist based in Switzerland, with 129 gigs on soundc
 
 Flavio (CH), Mateo Dufour, Toman
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alci/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alci/)*

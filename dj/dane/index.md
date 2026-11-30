@@ -1,6 +1,6 @@
 # Dane
 
-Dane is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Biltmore Cabaret, Vancouver on Fri, 18 Dec 2026.
+Dane is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Biltmore Cabaret, Vancouver on Fri, 18 Dec 2026.
 
 Dane is a house and disco artist based in Canada, with 68 gigs on soundcheck across Calgary, Chicago, Los Angeles and Montreal and 4 more. Often billed alongside DJ D.Dee, Max Ulis and Kozue. Next up: Biltmore Cabaret, Vancouver on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Dane is a house and disco artist based in Canada, with 68 gigs on soundcheck acr
 
 DJ D.Dee, Max Ulis, Kozue
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dane/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dane/)*

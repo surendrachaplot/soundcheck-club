@@ -1,6 +1,6 @@
 # Fullhouse
 
-Fullhouse is a Minimal and Electronica artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Saloon, Tokyo on Thu, 31 Dec 2026.
+Fullhouse is a Minimal and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Saloon, Tokyo on Thu, 31 Dec 2026.
 
 Fullhouse is a minimal and electronica artist based in Russia, with 3 gigs on soundcheck across Osaka and Tokyo. Often billed alongside MC Yallah, Skin On Skin and Actress. Next up: Saloon, Tokyo on Thu 31 Dec.
 
@@ -19,4 +19,4 @@ Fullhouse is a minimal and electronica artist based in Russia, with 3 gigs on so
 
 MC Yallah, Skin On Skin, Actress
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fullhouse/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fullhouse/)*

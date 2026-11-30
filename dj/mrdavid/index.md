@@ -1,6 +1,6 @@
 # Mr dAvID
 
-Mr dAvID is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Berlin on Fri, 4 Dec 2026.
+Mr dAvID is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Berlin on Fri, 4 Dec 2026.
 
 Mr dAvID is a tech house and house artist based in Italy, with 2 gigs on soundcheck across Berlin. Next up: TBA, Berlin on Fri 4 Dec.
 
@@ -14,4 +14,4 @@ Mr dAvID is a tech house and house artist based in Italy, with 2 gigs on soundch
 
 - TBA -  Berlin Fever , Berlin · Sat, 21 Nov 2026
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mrdavid/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mrdavid/)*

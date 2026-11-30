@@ -1,6 +1,6 @@
 # Bellarosa
 
-Bellarosa is a Club and Pop artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Poetry Club, Glasgow on Sat, 5 Dec 2026.
+Bellarosa is a Club and Pop artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Poetry Club, Glasgow on Sat, 5 Dec 2026.
 
 Bellarosa is a club and pop artist based in United Kingdom, with 44 gigs on soundcheck across Edinburgh, Glasgow and London. Often billed alongside Rahul.mp3, leahgte and Salam Kitty. Next up: The Poetry Club, Glasgow on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Bellarosa is a club and pop artist based in United Kingdom, with 44 gigs on soun
 
 Rahul.mp3, leahgte, Salam Kitty
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bellarosa/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bellarosa/)*

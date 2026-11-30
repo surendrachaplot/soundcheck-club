@@ -1,6 +1,6 @@
 # Samogulov
 
-Samogulov is a Minimal and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Mastak, Warsaw on Fri, 11 Dec 2026.
+Samogulov is a Minimal and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mastak, Warsaw on Fri, 11 Dec 2026.
 
 Samogulov is a minimal and techno artist based in Belarus, with 57 gigs on soundcheck across Berlin, Krakow, Poznan and Prague and 2 more. Often billed alongside Shjva, Plastik and Puha. Next up: Mastak, Warsaw on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Samogulov is a minimal and techno artist based in Belarus, with 57 gigs on sound
 
 Shjva, Plastik (1), Puha
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/samogulov/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/samogulov/)*

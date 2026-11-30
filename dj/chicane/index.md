@@ -1,6 +1,6 @@
 # Chicane
 
-Chicane is a Trance and House artist with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hotel Brunswick, Byron-bay on Fri, 22 Jan 2027.
+Chicane is a Trance and House artist with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hotel Brunswick, Byron-bay on Fri, 22 Jan 2027.
 
 Chicane is a trance and house artist based in United Kingdom, with 35 gigs on soundcheck across Belfast, Brighton, Brisbane and Bristol and 16 more. Often billed alongside Leena Punks, Seb Fontaine and Amy Wiles. Next up: Hotel Brunswick, Byron Bay on Fri 22 Jan.
 
@@ -35,4 +35,4 @@ Chicane is a trance and house artist based in United Kingdom, with 35 gigs on so
 
 Leena Punks, Seb Fontaine, Amy Wiles
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chicane/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chicane/)*

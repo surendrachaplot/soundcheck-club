@@ -1,6 +1,6 @@
 # Means&3rd
 
-Means&3rd is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Eastern Bloc Records, Manchester on Fri, 18 Dec 2026.
+Means&3rd is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Eastern Bloc Records, Manchester on Fri, 18 Dec 2026.
 
 Means&3rd is a techno and house artist based in United Kingdom, with 53 gigs on soundcheck across Leeds, London and Manchester. Often billed alongside Will A, Jim Bane and Kerrie. Next up: Eastern Bloc Records, Manchester on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Means&3rd is a techno and house artist based in United Kingdom, with 53 gigs on 
 
 Will A, Jim Bane, Kerrie
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/means3rd/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/means3rd/)*

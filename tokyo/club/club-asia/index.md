@@ -1,6 +1,6 @@
 # club asia
 
-club asia is a music venue in Tokyo with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "『Williams』*Every fifth Monday, williams will take you to new heights" on Mon, 30 Nov 2026.
+club asia is a music venue in Tokyo with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "『Williams』*Every fifth Monday, williams will take you to new heights" on Mon, 30 Nov 2026.
 
 club asia is a music venue in Tokyo listed on soundcheck. 10 upcoming gigs, with line-ups including AKKI (DE), Andrew (TREKKIE TRAX), BANGA RALLY and bungo and 2 more. See dates, start times and who's playing. 1-8 Maruyamacho, Shibuya-ku, Tokyo, 150-0044 Japan.
 
@@ -23,4 +23,4 @@ club asia is a music venue in Tokyo listed on soundcheck. 10 upcoming gigs, with
 
 1-8 Maruyamacho, Shibuya-ku, Tokyo, 150-0044 Japan, Tokyo
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/club-asia/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/club-asia/)*

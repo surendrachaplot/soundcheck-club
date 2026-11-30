@@ -1,6 +1,6 @@
 # Wyser
 
-Wyser is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Masada, Chicago on Sat, 19 Dec 2026.
+Wyser is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Masada, Chicago on Sat, 19 Dec 2026.
 
 Wyser is a house and deep house artist based in United States of America, with 34 gigs on soundcheck across Chicago, New Orleans and San Francisco/Oakland. Often billed alongside Shmoo, Ilana Ariella and DJ Heather. Next up: Masada, Chicago on Sat 19 Dec.
 
@@ -28,4 +28,4 @@ Wyser is a house and deep house artist based in United States of America, with 3
 
 Shmoo, Ilana Ariella, DJ Heather
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wyser/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wyser/)*

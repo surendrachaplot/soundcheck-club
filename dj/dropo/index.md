@@ -1,6 +1,6 @@
 # DROPO
 
-DROPO is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at District Eagle DC, Washington DC on Fri, 11 Dec 2026.
+DROPO is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at District Eagle DC, Washington DC on Fri, 11 Dec 2026.
 
 DROPO is a house and disco artist based in United States of America, with 47 gigs on soundcheck across Mexico City, New York City and Washington DC. Often billed alongside DJ Dawson, Mitch Ferrino and Boomer Banks. Next up: District Eagle DC, Washington DC on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ DROPO is a house and disco artist based in United States of America, with 47 gig
 
 DJ Dawson, Mitch Ferrino, Boomer Banks
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dropo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dropo/)*

@@ -1,0 +1,28 @@
+# Sam Warren
+
+Sam Warren is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ernest, Newcastle on Fri, 4 Dec 2026.
+
+Sam Warren is a house and garage artist based in United Kingdom, with 21 gigs on soundcheck across London and Newcastle. Often billed alongside James Worker, Molly Sinnott and PHJ.WAV. Next up: Ernest, Newcastle on Fri 4 Dec.
+
+## Upcoming shows
+
+| Date | Venue | City |
+| --- | --- | --- |
+| Fri, 4 Dec 2026 | Ernest | Newcastle |
+
+## Recently played
+
+- Ouseburn Garden, Newcastle · Sat, 24 Oct 2026
+- Ouseburn Garden, Newcastle · Fri, 11 Sept 2026
+- Peckham Arches, London · Sun, 30 Aug 2026
+- Ernest, Newcastle · Sat, 22 Aug 2026
+- Ouseburn Garden, Newcastle · Sat, 30 May 2026
+- Cobalt Studios, Newcastle · Sat, 21 Mar 2026
+- Tokyo Bar, Newcastle · Fri, 6 Feb 2026
+- World Headquarters, Newcastle · Fri, 3 Oct 2025
+
+## Shares bills with
+
+James Worker, Molly Sinnott, PHJ.WAV
+
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/samwarren/)*

@@ -1,6 +1,6 @@
 # Nick Ustinov
 
-Nick Ustinov is a House and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Dailes Theatre, Latvia on Thu, 31 Dec 2026.
+Nick Ustinov is a House and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Dailes Theatre, Latvia on Thu, 31 Dec 2026.
 
 Nick Ustinov is a house and minimal techno artist based in Latvia, with 20 gigs on soundcheck across Latvia and Riga. Often billed alongside Jazzy Marky, Judzhen and Rolling Dynamite. Next up: TBA - Dailes Theatre, Latvia on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Nick Ustinov is a house and minimal techno artist based in Latvia, with 20 gigs 
 
 Jazzy Marky, Judzhen, Rolling Dynamite
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nickustinov/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nickustinov/)*

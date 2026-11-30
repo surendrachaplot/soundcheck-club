@@ -1,8 +1,8 @@
 # Cakeshop
 
-Cakeshop is a music venue in Seoul with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Cakeshop PRESENTS: Cult Member" on Fri, 4 Dec 2026.
+Cakeshop is a music venue in Seoul with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Cakeshop PRESENTS: Cult Member" on Fri, 4 Dec 2026.
 
-Cakeshop is a music venue in Seoul listed on soundcheck. 5 upcoming gigs, with line-ups including August, bojvck, Cult Member and DDD and 2 more. See dates, start times and who's playing. 34-16 Itaewon-dong (134 Itaewon-ro), Yongsan-gu, Seoul, South Korea ‎.
+Cakeshop is a music venue in Seoul listed on soundcheck. 7 upcoming gigs, with line-ups including 1OO1O, August, bojvck and Cult Member and 2 more. See dates, start times and who's playing. 34-16 Itaewon-dong (134 Itaewon-ro), Yongsan-gu, Seoul, South Korea ‎.
 
 ## What's on
 
@@ -12,10 +12,12 @@ Cakeshop is a music venue in Seoul listed on soundcheck. 5 upcoming gigs, with l
 | Sat, 5 Dec 2026 | Tuna presents: Pace & Space | DJ Strawberry, MOAH, TUNA (2), Yetsuby, green digger |
 | Fri, 11 Dec 2026 | Raw Hearts presents: PETERBLUE | August (3), KISEWA, KoiKoi, MAZE (KR), MOHO (1), PETERBLUE, bojvck |
 | Sat, 12 Dec 2026 | dhj presents: Dodo, HOME ALL NIGHT |  |
-| Sat, 26 Dec 2026 | Darklight Drum and Bass Xmas Party: Two huge int'l guests |  |
+| Fri, 18 Dec 2026 | MOSQUITO BITES RELEASE PARTY with GALACTIQUE |  |
+| Sat, 19 Dec 2026 | Kimchi Cult! with 1OO1O (MX) | 1OO1O |
+| Sat, 26 Dec 2026 | Darklight X DnBSeoul Xmas Party: London Elektricity and Dynamite MC | Dynamite MC, London Elektricity |
 
 ## Address
 
 34-16 Itaewon-dong (134 Itaewon-ro), Yongsan-gu, Seoul, South Korea ‎, Seoul
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/cakeshop/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/cakeshop/)*

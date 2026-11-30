@@ -1,14 +1,15 @@
 # cmic.akk
 
-cmic.akk is a Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Drugstore Beograd, Belgrade on Fri, 4 Dec 2026.
+cmic.akk is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Drugstore Beograd, Belgrade on Fri, 4 Dec 2026.
 
-cmic.akk is a techno artist based in Serbia, with 11 gigs on soundcheck across Belgrade. Often billed alongside Aneri, Mamavitae and SRNA. Next up: Drugstore Beograd, Belgrade on Fri 4 Dec.
+cmic.akk is a techno and house artist based in Serbia, with 12 gigs on soundcheck across Belgrade. Often billed alongside Aneri, Mamavitae and SRNA. Next up: Drugstore Beograd, Belgrade on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Drugstore Beograd | Belgrade |
+| Wed, 23 Dec 2026 | Kult | Belgrade |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ cmic.akk is a techno artist based in Serbia, with 11 gigs on soundcheck across B
 
 Aneri, Mamavitae, SRNA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cmic.akk/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cmic.akk/)*

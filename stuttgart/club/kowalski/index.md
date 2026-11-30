@@ -1,6 +1,6 @@
 # Kowalski
 
-Kowalski is a music venue in Stuttgart with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Playgrnd 28 presents AKANN (Eden Thessaloniki)" on Fri, 4 Dec 2026.
+Kowalski is a music venue in Stuttgart with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Playgrnd 28 presents AKANN (Eden Thessaloniki)" on Fri, 4 Dec 2026.
 
 Kowalski is a music venue in Stuttgart listed on soundcheck. 7 upcoming gigs, with line-ups including Dilby, DJ Soulstar, Einmusik and Jochen Pash and 2 more. See dates, start times and who's playing. Kriegsbergstr. 28, 70174 Stuttgart, Germany.
 
@@ -20,4 +20,4 @@ Kowalski is a music venue in Stuttgart listed on soundcheck. 7 upcoming gigs, wi
 
 Kriegsbergstr. 28, 70174 Stuttgart, Germany, Stuttgart
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/stuttgart/club/kowalski/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/stuttgart/club/kowalski/)*

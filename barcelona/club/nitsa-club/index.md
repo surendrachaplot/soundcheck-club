@@ -1,6 +1,6 @@
 # Nitsa Club
 
-Nitsa Club is a music venue in Barcelona with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Partiboi69 b2b Juicy Romance / Ombra: Tamburi Neri Hybrid Set · Melina Serser · Oriana" on Fri, 4 Dec 2026.
+Nitsa Club is a music venue in Barcelona with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Partiboi69 b2b Juicy Romance / Ombra: Tamburi Neri Hybrid Set · Melina Serser · Oriana" on Fri, 4 Dec 2026.
 
 Nitsa Club is a music venue in Barcelona listed on soundcheck. 10 upcoming gigs, with line-ups including Alex Kassian, Andrea Castells, Ben Sterling and Cem (DE) and 2 more. See dates, start times and who's playing. Carrer Nou de la Rambla, 113; 08004 Barcelona; Spain.
 
@@ -23,4 +23,4 @@ Nitsa Club is a music venue in Barcelona listed on soundcheck. 10 upcoming gigs,
 
 Carrer Nou de la Rambla, 113; 08004 Barcelona; Spain, Barcelona
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/nitsa-club/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/nitsa-club/)*

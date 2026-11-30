@@ -1,6 +1,6 @@
 # Jus-Ed
 
-Jus-Ed is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at El Rio Hostel, Colombia on Sat, 12 Dec 2026.
+Jus-Ed is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at El Rio Hostel, Colombia on Sat, 12 Dec 2026.
 
 Jus-Ed is a house and techno artist based in United States of America, with 62 gigs on soundcheck across Amsterdam, Berlin, Bogotá and Boston and 21 more. Often billed alongside Move D, Doreen and Austen van der Bleek. Next up: El Rio Hostel, Colombia on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Jus-Ed is a house and techno artist based in United States of America, with 62 g
 
 Move D, Doreen, Austen van der Bleek
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jused/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jused/)*

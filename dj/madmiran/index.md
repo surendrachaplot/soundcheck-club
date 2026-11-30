@@ -1,6 +1,6 @@
 # mad miran
 
-mad miran is a Techno and Bass artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The White Hotel, Manchester on Sat, 12 Dec 2026.
+mad miran is a Techno and Bass artist with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The White Hotel, Manchester on Sat, 12 Dec 2026.
 
 mad miran is a techno and bass artist based in Netherlands, with 235 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 61 more. Often billed alongside Identified Patient, Pariah and Skee Mask. Next up: The White Hotel, Manchester on Sat 12 Dec.
 
@@ -34,4 +34,4 @@ mad miran is a techno and bass artist based in Netherlands, with 235 gigs on sou
 
 Identified Patient, Pariah, Skee Mask
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/madmiran/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/madmiran/)*

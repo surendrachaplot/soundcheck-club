@@ -1,6 +1,6 @@
 # Najeh
 
-Najeh is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Kater, Berlin on Thu, 31 Dec 2026.
+Najeh is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kater, Berlin on Thu, 31 Dec 2026.
 
 Najeh is a house and techno artist based in Germany, with 103 gigs on soundcheck across Amsterdam, Bali, Berlin and Cape Town and 8 more. Often billed alongside Shimmy Robin, Lenard Klein and EliaHaze. Next up: Kater, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Najeh is a house and techno artist based in Germany, with 103 gigs on soundcheck
 
 Shimmy Robin, Lenard Klein, EliaHaze
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/najeh/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/najeh/)*

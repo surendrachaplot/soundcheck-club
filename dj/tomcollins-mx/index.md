@@ -1,6 +1,6 @@
 # Tom & Collins
 
-Tom & Collins is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Q Nightclub, Seattle on Fri, 12 Feb 2027.
+Tom & Collins is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Q Nightclub, Seattle on Fri, 12 Feb 2027.
 
 Tom & Collins are a house and tech house duo based in Mexico, with 72 gigs on soundcheck across Austin, Baja California Sur, Bogotá and Boston and 27 more. Often billed alongside Claptone, Hugel and Yamagucci. Next up: Q Nightclub, Seattle on Fri 12 Feb.
 
@@ -26,4 +26,4 @@ Tom & Collins are a house and tech house duo based in Mexico, with 72 gigs on so
 
 Claptone, Hugel, Yamagucci
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tomcollins-mx/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tomcollins-mx/)*

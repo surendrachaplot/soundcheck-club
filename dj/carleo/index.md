@@ -1,6 +1,6 @@
 # Carleo
 
-Carleo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Sanctuary, Milan on Fri, 4 Dec 2026.
+Carleo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Sanctuary, Milan on Fri, 4 Dec 2026.
 
 Carleo is a techno and house artist, with 6 gigs on soundcheck across Amsterdam, Copenhagen, Milan and Naples. Often billed alongside CARLEO, Sasha Carassi and ALADAG. Next up: The Sanctuary, Milan on Fri 4 Dec.
 
@@ -22,4 +22,4 @@ Carleo is a techno and house artist, with 6 gigs on soundcheck across Amsterdam,
 
 CARLEO, Sasha Carassi, ALADAG
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carleo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carleo/)*

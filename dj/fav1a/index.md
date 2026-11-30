@@ -1,6 +1,6 @@
 # FAV1A
 
-FAV1A is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Harbour Event Centre, Vancouver on Sat, 19 Dec 2026.
+FAV1A is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Harbour Event Centre, Vancouver on Sat, 19 Dec 2026.
 
 FAV1A is a techno and hardcore artist, with 1 gig on soundcheck across Vancouver. Often billed alongside ALOKIN, Rekkt and The Nu Po. Next up: Harbour Event Centre, Vancouver on Sat 19 Dec.
 
@@ -14,4 +14,4 @@ FAV1A is a techno and hardcore artist, with 1 gig on soundcheck across Vancouver
 
 ALOKIN, Rekkt, The Nu Po
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fav1a/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fav1a/)*

@@ -1,6 +1,6 @@
 # Pau Roca
 
-Pau Roca is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Nitsa Club, Barcelona on Sat, 5 Dec 2026.
+Pau Roca is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Nitsa Club, Barcelona on Sat, 5 Dec 2026.
 
 Pau Roca is a house and techno artist based in Spain, with 38 gigs on soundcheck across Barcelona, Berlin, Lisbon and Madrid. Often billed alongside Breixo Martinez, Dadame and Marc Gimeno. Next up: Nitsa Club, Barcelona on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Pau Roca is a house and techno artist based in Spain, with 38 gigs on soundcheck
 
 Breixo Martinez, Dadame, Marc Gimeno
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pauroca/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pauroca/)*

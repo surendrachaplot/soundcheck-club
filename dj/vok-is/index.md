@@ -1,6 +1,6 @@
 # Vök (IS)
 
-Vök (IS) is a Electro and Pop artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Hellissandur, Iceland, Iceland on Thu, 12 Aug 2027.
+Vök (IS) is a Electro and Pop artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Hellissandur, Iceland, Iceland on Thu, 12 Aug 2027.
 
 Vök (IS) is an electro and pop artist based in Iceland, with 2 gigs on soundcheck across Hamburg and Iceland. Often billed alongside Agzilla, Ali Love and Ash Lauryn. Next up: Hellissandur, Iceland, Iceland on Thu 12 Aug.
 
@@ -18,4 +18,4 @@ Vök (IS) is an electro and pop artist based in Iceland, with 2 gigs on soundche
 
 Agzilla, Ali Love, Ash Lauryn
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vok-is/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vok-is/)*

@@ -1,6 +1,6 @@
-# Parable & Louder: Worakls [SOLD OUT] at UNLOCKED
+# Parable & Louder: Worakls - [SOLD OUT] at UNLOCKED
 
-Parable & Louder: Worakls [SOLD OUT] at UNLOCKED on Fri 4 Dec, London. 2 artists: REYUS and Worakls. Techno and Classical. See the line-up on soundcheck.
+Parable & Louder: Worakls - [SOLD OUT] at UNLOCKED on Fri 4 Dec, London. 2 artists: REYUS and Worakls. Techno and Classical. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

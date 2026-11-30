@@ -1,6 +1,6 @@
 # Just Another Bitch
 
-Just Another Bitch is a Techno and Club artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Process PDX, Portland on Fri, 11 Dec 2026.
+Just Another Bitch is a Techno and Club artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Process PDX, Portland on Fri, 11 Dec 2026.
 
 Just Another Bitch is a techno and club artist based in United States of America, with 51 gigs on soundcheck across New York City, Portland, San Francisco/Oakland and Seattle. Often billed alongside nonsuit, Papa Xanny and likeholywine. Next up: Process PDX, Portland on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Just Another Bitch is a techno and club artist based in United States of America
 
 nonsuit, Papa Xanny, likeholywine
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/justanotherbitch/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/justanotherbitch/)*

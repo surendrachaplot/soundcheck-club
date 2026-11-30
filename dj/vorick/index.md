@@ -1,6 +1,6 @@
 # Vorick
 
-Vorick is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Inter Expo Centre, Sofia on Fri, 18 Dec 2026.
+Vorick is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Inter Expo Centre, Sofia on Fri, 18 Dec 2026.
 
 Vorick is a techno and tech house artist based in Bulgaria, with 38 gigs on soundcheck across Belgrade, London, North Rhine Westphalia and Paris and 1 more. Often billed alongside Egor Sintsoff, HUMAN  ERROR and NEGITIV. Next up: Inter Expo Centre, Sofia on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Vorick is a techno and tech house artist based in Bulgaria, with 38 gigs on soun
 
 Egor Sintsoff, HUMAN  ERROR, NEGITIV
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vorick/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vorick/)*

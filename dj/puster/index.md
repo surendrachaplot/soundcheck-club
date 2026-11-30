@@ -1,17 +1,21 @@
 # PUSTER
 
-PUSTER is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 25 Nov 2026. Next at SEL OCTAGON TOKYO, Tokyo on Wed, 25 Nov 2026.
+PUSTER is a Techno and Psytrance artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at SEL OCTAGON TOKYO, Tokyo on Wed, 2 Dec 2026.
 
-PUSTER is a techno and psytrance artist based in Japan, with 66 gigs on soundcheck across Tokyo. Often billed alongside Kojiro, DANDAN and RYOOKY. Next up: SEL OCTAGON TOKYO, Tokyo on Wed 25 Nov.
+PUSTER is a techno and psytrance artist based in Japan, with 70 gigs on soundcheck across Tokyo. Often billed alongside Kojiro, DANDAN and RYOOKY. Next up: SEL OCTAGON TOKYO, Tokyo on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 25 Nov 2026 | SEL OCTAGON TOKYO | Tokyo |
+| Wed, 2 Dec 2026 | SEL OCTAGON TOKYO | Tokyo |
+| Wed, 9 Dec 2026 | SEL OCTAGON TOKYO | Tokyo |
+| Wed, 16 Dec 2026 | SEL OCTAGON TOKYO | Tokyo |
+| Wed, 23 Dec 2026 | SEL OCTAGON TOKYO | Tokyo |
 
 ## Recently played
 
+- SEL OCTAGON TOKYO, Tokyo · Wed, 25 Nov 2026
 - SEL OCTAGON TOKYO, Tokyo · Wed, 18 Nov 2026
 - SEL OCTAGON TOKYO, Tokyo · Wed, 11 Nov 2026
 - WOMB, Tokyo · Sun, 11 Oct 2026
@@ -19,10 +23,9 @@ PUSTER is a techno and psytrance artist based in Japan, with 66 gigs on soundche
 - WOMB, Tokyo · Fri, 18 Sept 2026
 - TBA -    Kodamanomori Camp Ground, Nagano, Tokyo · Fri, 11 Sept 2026
 - ZEROTOKYO, Tokyo · Sat, 25 Jul 2026
-- Zouk Tokyo, Tokyo · Sun, 19 Jul 2026
 
 ## Shares bills with
 
 Kojiro, DANDAN, RYOOKY
 
-*Updated Wed, 25 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/puster/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/puster/)*

@@ -1,6 +1,6 @@
 # Esther Summer
 
-Esther Summer is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Specka, Madrid on Sat, 26 Dec 2026.
+Esther Summer is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Specka, Madrid on Sat, 26 Dec 2026.
 
 Esther Summer is a techno and electronica artist based in Spain, with 14 gigs on soundcheck across Madrid. Often billed alongside KRSDJ, Pulpix and 3polar. Next up: Specka, Madrid on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Esther Summer is a techno and electronica artist based in Spain, with 14 gigs on
 
 KRSDJ, Pulpix, 3polar
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/esthersummer/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/esthersummer/)*

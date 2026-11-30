@@ -1,6 +1,6 @@
 # Not A Headliner
 
-Not A Headliner is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Secret Location, Madrid on Sat, 5 Dec 2026.
+Not A Headliner is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Secret Location, Madrid on Sat, 5 Dec 2026.
 
 Not A Headliner is a techno and house artist, with 60 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 14 more. Often billed alongside Héctor Oaks, P.E.A.R.L. and Laia. Next up: TBA - Secret Location, Madrid on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Not A Headliner is a techno and house artist, with 60 gigs on soundcheck across 
 
 Héctor Oaks, P.E.A.R.L., Laia
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/notaheadliner/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/notaheadliner/)*

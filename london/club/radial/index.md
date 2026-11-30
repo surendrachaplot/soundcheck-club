@@ -1,14 +1,13 @@
 # radial
 
-radial is a music venue in London with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "family affair presents: a sunday for Palestine" on Sun, 29 Nov 2026.
+radial is a music venue in London with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Tom VR b2b Hodge + Caroune + Black Prius" on Fri, 4 Dec 2026.
 
-radial is a music venue in London listed on soundcheck. 10 upcoming gigs, with line-ups including Alien Communications, Amy Cutter, Baby Rollén and batgirl and 2 more. See dates, start times and who's playing. 39b Markfield Rd, N154QA, London, United Kingdom.
+radial is a music venue in London listed on soundcheck. 9 upcoming gigs, with line-ups including Alien Communications, Amy Cutter, Baby Rollén and Blue Method and 2 more. See dates, start times and who's playing. 39b Markfield Rd, N154QA, London, United Kingdom.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | family affair presents: a sunday for Palestine | Cem Ozden, Redshift (2), Sam Bangura, Sheriff Boo, Sleepy Jean, batgirl |
 | Fri, 4 Dec 2026 | Tom VR b2b Hodge + Caroune + Black Prius | Caroune, Hodge, Tom VR |
 | Sat, 5 Dec 2026 | ToadLick | Amy Cutter, Baby Rollén, Georgia Girl, Kenny Blacksmith, Louis Polturak, just bill. |
 | Sat, 12 Dec 2026 | theoracle with Melody & Theo Kottis | Melody RA+RE, Theo Kottis |
@@ -23,4 +22,4 @@ radial is a music venue in London listed on soundcheck. 10 upcoming gigs, with l
 
 39b Markfield Rd, N154QA, London, United Kingdom, London
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/radial/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/radial/)*

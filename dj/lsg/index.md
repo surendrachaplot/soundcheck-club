@@ -1,6 +1,6 @@
 # LSG
 
-LSG is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Bootshaus, Cologne on Fri, 11 Dec 2026.
+LSG is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bootshaus, Cologne on Fri, 11 Dec 2026.
 
 LSG is a techno and trance artist based in United Kingdom, with 45 gigs on soundcheck across Aberdeen, Berlin, Cologne and Frankfurt and 6 more. Often billed alongside nordcorreia.mp3, MAURO and OSKAMAXX. Next up: Bootshaus, Cologne on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ LSG is a techno and trance artist based in United Kingdom, with 45 gigs on sound
 
 nordcorreia.mp3, MAURO, OSKAMAXX
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lsg/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lsg/)*

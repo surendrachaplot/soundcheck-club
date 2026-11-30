@@ -1,6 +1,6 @@
 # Lisa Korver
 
-Lisa Korver is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Den Anden Side, Copenhagen on Fri, 4 Dec 2026.
+Lisa Korver is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Den Anden Side, Copenhagen on Fri, 4 Dec 2026.
 
 Lisa Korver is a techno and house artist based in Netherlands, with 78 gigs on soundcheck across Amsterdam, Antwerp, Belgium and Copenhagen and 12 more. Often billed alongside LAMMER, OLIVIA LENSEN and Freddi. Next up: Den Anden Side, Copenhagen on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Lisa Korver is a techno and house artist based in Netherlands, with 78 gigs on s
 
 LAMMER, OLIVIA LENSEN, Freddi
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lisakorver/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lisakorver/)*

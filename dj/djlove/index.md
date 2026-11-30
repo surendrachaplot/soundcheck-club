@@ -1,6 +1,6 @@
 # DJ Love
 
-DJ Love is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Bastet, Philadelphia on Sat, 5 Dec 2026.
+DJ Love is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Bastet, Philadelphia on Sat, 5 Dec 2026.
 
 DJ Love is a club and techno artist based in United States of America, with 25 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 9 more. Often billed alongside Aletha, Emerald and BLUMITSU. Next up: Bastet, Philadelphia on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ DJ Love is a club and techno artist based in United States of America, with 25 g
 
 Aletha, Emerald, BLUMITSU
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djlove/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djlove/)*

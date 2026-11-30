@@ -1,6 +1,6 @@
 # Yodo Groove (Yodobashi Ikebukuro)
 
-Yodo Groove (Yodobashi Ikebukuro) is a music venue in Tokyo with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "HOUSESURVIVER – DJ Emma × Ko Kimura - Tokyo Rooftop House Session" on Sun, 6 Dec 2026.
+Yodo Groove (Yodobashi Ikebukuro) is a music venue in Tokyo with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "HOUSESURVIVER – DJ Emma × Ko Kimura - Tokyo Rooftop House Session" on Sun, 6 Dec 2026.
 
 Yodo Groove (Yodobashi Ikebukuro) is a music venue in Tokyo listed on soundcheck. 2 upcoming gigs, with line-ups including ATT, Conures (DJ Tokunaga), DJ Emma and DJ SAWA and 2 more. See dates, start times and who's playing. Yodobashi HD Bldg., 1-28-1 Minamiikebukuro, Toshima-ku, Tokyo 171-8569, Japan.
 
@@ -15,4 +15,4 @@ Yodo Groove (Yodobashi Ikebukuro) is a music venue in Tokyo listed on soundcheck
 
 Yodobashi HD Bldg., 1-28-1 Minamiikebukuro, Toshima-ku, Tokyo 171-8569, Japan, Tokyo
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/yodo-groove-yodobashi-ikebukuro/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/yodo-groove-yodobashi-ikebukuro/)*

@@ -1,13 +1,14 @@
 # NSLZ
 
-NSLZ is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Lokschuppen Berlin, Berlin on Fri, 29 Jan 2027.
+NSLZ is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at PKH Warehouse, Berlin on Fri, 18 Dec 2026.
 
-NSLZ is a trance and techno artist based in Germany, with 29 gigs on soundcheck across Berlin, Cologne, Copenhagen and Hamburg and 3 more. Often billed alongside Herr Muller, nordcorreia.mp3 and DJ GARGA. Next up: Lokschuppen Berlin, Berlin on Fri 29 Jan.
+NSLZ is a trance and techno artist based in Germany, with 30 gigs on soundcheck across Berlin, Cologne, Copenhagen and Hamburg and 3 more. Often billed alongside Herr Muller, nordcorreia.mp3 and DJ GARGA. Next up: PKH Warehouse, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 18 Dec 2026 | PKH Warehouse | Berlin |
 | Fri, 29 Jan 2027 | Lokschuppen Berlin | Berlin |
 
 ## Recently played
@@ -25,4 +26,4 @@ NSLZ is a trance and techno artist based in Germany, with 29 gigs on soundcheck 
 
 Herr Muller, nordcorreia.mp3, DJ GARGA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nslz/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nslz/)*

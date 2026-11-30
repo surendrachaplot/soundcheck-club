@@ -1,6 +1,6 @@
 # Alphabae
 
-Alphabae is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Tranzit, Hamburg on Sat, 12 Dec 2026.
+Alphabae is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Tranzit, Hamburg on Sat, 12 Dec 2026.
 
 Alphabae is a techno and trance artist, with 10 gigs on soundcheck across Hamburg. Often billed alongside Schott, Bernd and WAYRA. Next up: Tranzit, Hamburg on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Alphabae is a techno and trance artist, with 10 gigs on soundcheck across Hambur
 
 Schott (2), Bernd, WAYRA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alphabae/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alphabae/)*

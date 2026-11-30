@@ -1,6 +1,6 @@
 # Dusky
 
-Dusky is a House and Techno artist with 12 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Limelight, Belfast on Fri, 4 Dec 2026.
+Dusky is a House and Techno artist with 12 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Limelight, Belfast on Fri, 4 Dec 2026.
 
 Dusky is a house and techno artist based in United Kingdom, with 117 gigs on soundcheck across Amsterdam, Barcelona, Belfast and Berlin and 42 more. Often billed alongside Dan Shake, Denham Audio and Ella Knight. Next up: The Limelight, Belfast on Fri 4 Dec.
 
@@ -36,4 +36,4 @@ Dusky is a house and techno artist based in United Kingdom, with 117 gigs on sou
 
 Dan Shake, Denham Audio, Ella Knight
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dusky/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dusky/)*

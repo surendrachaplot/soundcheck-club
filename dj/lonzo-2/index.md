@@ -1,6 +1,6 @@
 # LONZO (2)
 
-LONZO (2) is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at EQ San Diego, San Diego on Thu, 10 Dec 2026.
+LONZO (2) is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at EQ San Diego, San Diego on Thu, 10 Dec 2026.
 
 LONZO is a techno and acid artist based in United States of America, with 3 gigs on soundcheck across Los Angeles and San Diego. Often billed alongside AKONA, Bastion (US) and Buchecha. Next up: EQ San Diego, San Diego on Thu 10 Dec.
 
@@ -19,4 +19,4 @@ LONZO is a techno and acid artist based in United States of America, with 3 gigs
 
 AKONA, Bastion (US), Buchecha
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lonzo-2/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lonzo-2/)*

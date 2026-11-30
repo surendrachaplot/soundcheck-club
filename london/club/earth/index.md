@@ -1,6 +1,6 @@
 # EartH
 
-EartH is a music venue in London with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Hunee - Hunchin' All Night [In The Round]" on Fri, 4 Dec 2026.
+EartH is a music venue in London with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Hunee - Hunchin' All Night (In The Round) [SOLD OUT]" on Fri, 4 Dec 2026.
 
 EartH is a music venue in London listed on soundcheck. 7 upcoming gigs, with line-ups including Buttechno, DJ Brockie, DjRUM and Eksman and 2 more. See dates, start times and who's playing. 13 Stoke Newington Rd, Stoke Newington, London N16 8BH, UK.
 
@@ -8,7 +8,7 @@ EartH is a music venue in London listed on soundcheck. 7 upcoming gigs, with lin
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Fri, 4 Dec 2026 | Hunee - Hunchin' All Night [In The Round] | Hunee |
+| Fri, 4 Dec 2026 | Hunee - Hunchin' All Night (In The Round) [SOLD OUT] | Hunee |
 | Sat, 5 Dec 2026 | Holy Tongue, Shackleton, James Massiah, and Regina Collage | James Massiah, Shackleton |
 | Mon, 7 Dec 2026 | Yawning Portal + merely & Niko Demus | Niko Demus, Yawning Portal, merely |
 | Sat, 12 Dec 2026 | Origins: DjRUM (All Night Long) | DjRUM |
@@ -20,4 +20,4 @@ EartH is a music venue in London listed on soundcheck. 7 upcoming gigs, with lin
 
 13 Stoke Newington Rd, Stoke Newington, London N16 8BH, UK, London
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/earth/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/earth/)*

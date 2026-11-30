@@ -1,6 +1,6 @@
 # RY X
 
-RY X is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at ORIGIN, Los Angeles on Sat, 2 Jan 2027.
+RY X is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at ORIGIN, Los Angeles on Sat, 2 Jan 2027.
 
 RY X is a house and electronica artist based in Australia, with 50 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 19 more. Often billed alongside Dixon, Jimi Jules and Carlita. Next up: ORIGIN, Los Angeles on Sat 2 Jan.
 
@@ -26,4 +26,4 @@ RY X is a house and electronica artist based in Australia, with 50 gigs on sound
 
 Dixon, Jimi Jules, Carlita
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ryx/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ryx/)*

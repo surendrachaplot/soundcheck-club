@@ -1,6 +1,6 @@
 # dragongirl
 
-dragongirl is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Hangaren, Copenhagen on Sat, 5 Dec 2026.
+dragongirl is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Hangaren, Copenhagen on Sat, 5 Dec 2026.
 
 dragongirl is a techno and trance artist based in Norway, with 47 gigs on soundcheck across Bergen, Berlin, Copenhagen and Oslo and 1 more. Often billed alongside HEX ELECTRONIX, Elias Gozal and Gavnlig. Next up: Hangaren, Copenhagen on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ dragongirl is a techno and trance artist based in Norway, with 47 gigs on soundc
 
 HEX ELECTRONIX, Elias Gozal, Gavnlig
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dragongirl/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dragongirl/)*

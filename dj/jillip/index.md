@@ -1,6 +1,6 @@
 # Jilli P
 
-Jilli P is a Hip-Hop and Afrobeat artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Revo Rooftop, Mexico City on Sat, 2 Jan 2027.
+Jilli P is a Hip-Hop and Afrobeat artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Revo Rooftop, Mexico City on Sat, 2 Jan 2027.
 
 Jilli P is a hip-hop and afrobeat artist based in Mexico, with 2 gigs on soundcheck across Mexico City. Often billed alongside Dj Dizam, The Bradley Way and Black Daria. Next up: Revo Rooftop, Mexico City on Sat 2 Jan.
 
@@ -18,4 +18,4 @@ Jilli P is a hip-hop and afrobeat artist based in Mexico, with 2 gigs on soundch
 
 Dj Dizam, The Bradley Way, Black Daria
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jillip/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jillip/)*

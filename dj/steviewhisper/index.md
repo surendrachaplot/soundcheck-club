@@ -1,6 +1,6 @@
 # Stevie Whisper
 
-Stevie Whisper is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Karmakoma, Belgrade on Sat, 19 Dec 2026.
+Stevie Whisper is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Karmakoma, Belgrade on Sat, 19 Dec 2026.
 
 Stevie Whisper is a techno and bass artist, with 32 gigs on soundcheck across Amsterdam, Bangkok, Belgrade and Hong Kong and 3 more. Often billed alongside Phillie P, J-Lost and Kӣr. Next up: Karmakoma, Belgrade on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Stevie Whisper is a techno and bass artist, with 32 gigs on soundcheck across Am
 
 Phillie P, J-Lost, Kӣr
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/steviewhisper/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/steviewhisper/)*

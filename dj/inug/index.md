@@ -1,6 +1,6 @@
 # Inu G
 
-Inu G is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Kunst Block Balve, Munich on Thu, 31 Dec 2026.
+Inu G is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kunst Block Balve, Munich on Thu, 31 Dec 2026.
 
 Inu G is an electro and house artist based in Germany, with 36 gigs on soundcheck across Barcelona, Berlin and Munich. Often billed alongside Elpawel, DJLolo and Dolan. Next up: Kunst Block Balve, Munich on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Inu G is an electro and house artist based in Germany, with 36 gigs on soundchec
 
 Elpawel, DJLolo, Dolan
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/inug/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/inug/)*

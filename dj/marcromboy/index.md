@@ -1,6 +1,6 @@
 # Marc Romboy
 
-Marc Romboy is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Muziekgieterij, Netherlands on Fri, 11 Dec 2026.
+Marc Romboy is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Muziekgieterij, Netherlands on Fri, 11 Dec 2026.
 
 Marc Romboy is a techno and tech house artist based in Germany, with 33 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 14 more. Often billed alongside Robert Babicz, Frank Sonic and AMSL. Next up: Muziekgieterij, Netherlands on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Marc Romboy is a techno and tech house artist based in Germany, with 33 gigs on 
 
 Robert Babicz, Frank Sonic, AMSL
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marcromboy/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marcromboy/)*

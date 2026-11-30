@@ -1,6 +1,6 @@
 # Dubmask (RO)
 
-Dubmask (RO) is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Black Sea Coast Beach, Romania on Fri, 18 Jun 2027.
+Dubmask (RO) is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Black Sea Coast Beach, Romania on Fri, 18 Jun 2027.
 
 Dubmask (RO) is an electronic artist based in Romania, with 1 gig on soundcheck across Romania. Often billed alongside Alex Iovita, Desyfer and KARINSMATIC. Next up: Black Sea Coast Beach, Romania on Fri 18 Jun.
 
@@ -14,4 +14,4 @@ Dubmask (RO) is an electronic artist based in Romania, with 1 gig on soundcheck 
 
 Alex Iovita, Desyfer, KARINSMATIC
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dubmaskro/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dubmaskro/)*

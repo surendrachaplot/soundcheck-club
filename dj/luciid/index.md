@@ -1,8 +1,8 @@
 # Luciid
 
-Luciid is a Techno and Industrial artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
+Luciid is a Techno and Industrial artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
 
-Luciid is a techno and industrial artist based in Ireland, with 127 gigs on soundcheck across Amsterdam, Ankara, Antwerp and Barcelona and 46 more. Often billed alongside Vendex, Dexphase and Raxeller. Next up: Zenith - Die Kulturhalle, Munich on Sat 5 Dec.
+Luciid is a techno and industrial artist based in Ireland, with 128 gigs on soundcheck across Amsterdam, Ankara, Antwerp and Barcelona and 46 more. Often billed alongside Vendex, Dexphase and Raxeller. Next up: Zenith - Die Kulturhalle, Munich on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Luciid is a techno and industrial artist based in Ireland, with 127 gigs on soun
 | Mon, 7 Dec 2026 | Son Fusteret | Mallorca |
 | Sat, 12 Dec 2026 | Kite | Ankara |
 | Thu, 31 Dec 2026 | Klokgebouw | Eindhoven |
+| Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 
 ## Recently played
 
@@ -28,4 +29,4 @@ Luciid is a techno and industrial artist based in Ireland, with 127 gigs on soun
 
 Vendex, Dexphase, Raxeller
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/luciid/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/luciid/)*

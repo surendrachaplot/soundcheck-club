@@ -1,14 +1,13 @@
 # CHRIS STASSY
 
-CHRIS STASSY is a House and Techno artist with 12 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at GASHOUDER, Amsterdam on Sat, 28 Nov 2026.
+CHRIS STASSY is a House and Techno artist with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Phonox, London on Sat, 5 Dec 2026.
 
-CHRIS STASSY is a house and techno artist based in Netherlands, with 306 gigs on soundcheck across Amsterdam, Antwerp, Argentina and Austin and 71 more. Often billed alongside Jamie Jones, Seth Troxler and Joseph Capriati. Next up: GASHOUDER, Amsterdam on Sat 28 Nov.
+CHRIS STASSY is a house and techno artist based in Netherlands, with 306 gigs on soundcheck across Amsterdam, Antwerp, Argentina and Austin and 71 more. Often billed alongside Jamie Jones, Seth Troxler and Joseph Capriati. Next up: Phonox, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | GASHOUDER | Amsterdam |
 | Sat, 5 Dec 2026 | Phonox | London |
 | Sat, 5 Dec 2026 | fabric | London |
 | Sun, 6 Dec 2026 | The Cause | London |
@@ -36,4 +35,4 @@ CHRIS STASSY is a house and techno artist based in Netherlands, with 306 gigs on
 
 Jamie Jones, Seth Troxler, Joseph Capriati
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisstussy/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisstussy/)*

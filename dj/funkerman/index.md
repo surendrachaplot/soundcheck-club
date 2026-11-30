@@ -1,6 +1,6 @@
 # Funkerman
 
-Funkerman is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hal 4 aan de Maas, Rotterdam on Fri, 4 Dec 2026.
+Funkerman is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hal 4 aan de Maas, Rotterdam on Fri, 4 Dec 2026.
 
 Funkerman is a house and techno artist based in Netherlands, with 29 gigs on soundcheck across Amsterdam, Netherlands, Rotterdam and Utrecht. Often billed alongside Erick E, ROOG and Alexander Koning. Next up: Hal 4 aan de Maas, Rotterdam on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Funkerman is a house and techno artist based in Netherlands, with 29 gigs on sou
 
 Erick E, ROOG, Alexander Koning
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/funkerman/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/funkerman/)*

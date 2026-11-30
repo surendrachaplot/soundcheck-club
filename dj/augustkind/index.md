@@ -1,8 +1,8 @@
 # August Kind
 
-August Kind is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
+August Kind is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
 
-August Kind is a techno and trance artist based in Germany, with 76 gigs on soundcheck across Berlin, Budapest, Munich and Taipei. Often billed alongside Deltapeak, bbymeister and jeanska. Next up: ÆDEN, Berlin on Fri 11 Dec.
+August Kind is a techno and trance artist based in Germany, with 77 gigs on soundcheck across Berlin, Budapest, Munich and Taipei. Often billed alongside Deltapeak, bbymeister and jeanska. Next up: ÆDEN, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ August Kind is a techno and trance artist based in Germany, with 76 gigs on soun
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | ÆDEN | Berlin |
 | Fri, 11 Dec 2026 | ÆDEN | Berlin |
+| Fri, 18 Dec 2026 | PKH Warehouse | Berlin |
 | Tue, 29 Dec 2026 | Der Weiße Hase | Berlin |
 
 ## Recently played
@@ -27,4 +28,4 @@ August Kind is a techno and trance artist based in Germany, with 76 gigs on soun
 
 Deltapeak, bbymeister, jeanska
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/augustkind/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/augustkind/)*

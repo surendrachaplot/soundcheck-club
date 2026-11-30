@@ -1,6 +1,6 @@
 # Rhythmo
 
-Rhythmo is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Standard Time, Toronto on Sat, 19 Dec 2026.
+Rhythmo is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Standard Time, Toronto on Sat, 19 Dec 2026.
 
 Rhythmo is a drum & bass and jungle artist based in Canada, with 16 gigs on soundcheck across Barcelona, Rotterdam and Toronto. Often billed alongside Gremlinz, Infinite Pleasure and select motion. Next up: Standard Time, Toronto on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Rhythmo is a drum & bass and jungle artist based in Canada, with 16 gigs on soun
 
 Gremlinz, Infinite Pleasure, select motion
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rhythmo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rhythmo/)*

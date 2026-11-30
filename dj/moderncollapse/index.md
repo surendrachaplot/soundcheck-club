@@ -1,6 +1,6 @@
 # Modern Collapse
 
-Modern Collapse is a Dancehall and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at La Station - Gare des Mines, Paris on Wed, 2 Dec 2026.
+Modern Collapse is a Dancehall and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at La Station - Gare des Mines, Paris on Wed, 2 Dec 2026.
 
 Modern Collapse is a dancehall and dubstep artist based in France, with 7 gigs on soundcheck across Krakow, Nantes and Paris. Often billed alongside Hajj, Ronce and Toma Kami. Next up: La Station - Gare des Mines, Paris on Wed 2 Dec.
 
@@ -23,4 +23,4 @@ Modern Collapse is a dancehall and dubstep artist based in France, with 7 gigs o
 
 Hajj, Ronce, Toma Kami
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/moderncollapse/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/moderncollapse/)*

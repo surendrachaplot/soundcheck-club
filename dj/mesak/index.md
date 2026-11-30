@@ -1,6 +1,6 @@
 # Mesak
 
-Mesak is a Electro and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA, Chicago on Fri, 25 Dec 2026.
+Mesak is a Electro and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Chicago on Fri, 25 Dec 2026.
 
 Mesak is an electro and house artist based in Finland, with 16 gigs on soundcheck across Bergen, Berlin, Chicago and Copenhagen and 8 more. Often billed alongside Juhani Oivo, Conoley Ospovat and Jürgen Vonbank. Next up: TBA, Chicago on Fri 25 Dec.
 
@@ -26,4 +26,4 @@ Mesak is an electro and house artist based in Finland, with 16 gigs on soundchec
 
 Juhani Oivo, Conoley Ospovat, Jürgen Vonbank
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mesak/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mesak/)*

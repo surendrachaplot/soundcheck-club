@@ -1,6 +1,6 @@
 # Future Draft
 
-Future Draft is a Electro and Acid artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Ilion Plus, Athens on Fri, 11 Dec 2026.
+Future Draft is a Electro and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ilion Plus, Athens on Fri, 11 Dec 2026.
 
 Future Draft is an electro and acid artist, with 4 gigs on soundcheck across Athens and Thessaloniki. Often billed alongside Athens Computer Underground, Echo Canyon and Fasme. Next up: Ilion Plus, Athens on Fri 11 Dec.
 
@@ -20,4 +20,4 @@ Future Draft is an electro and acid artist, with 4 gigs on soundcheck across Ath
 
 Athens Computer Underground, Echo Canyon, Fasme
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/futuredraft/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/futuredraft/)*

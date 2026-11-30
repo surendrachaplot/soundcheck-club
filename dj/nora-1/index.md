@@ -1,6 +1,6 @@
 # NORA (BR)
 
-NORA (BR) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Quadrado da Urca, Rio de Janeiro on Sat, 2 Jan 2027.
+NORA (BR) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Quadrado da Urca, Rio de Janeiro on Sat, 2 Jan 2027.
 
 NORA (BR) is a techno and house artist based in Brazil, with 65 gigs on soundcheck across Amsterdam, Berlin, Brussels and Frankfurt and 7 more. Often billed alongside Cuca, KBRAL and Glau. Next up: TBA - Quadrado da Urca, Rio de Janeiro on Sat 2 Jan.
 
@@ -25,4 +25,4 @@ NORA (BR) is a techno and house artist based in Brazil, with 65 gigs on soundche
 
 Cuca, KBRAL, Glau
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nora-1/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nora-1/)*

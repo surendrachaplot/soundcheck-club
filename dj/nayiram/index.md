@@ -1,8 +1,8 @@
 # Nayiram
 
-Nayiram is a House and Amapiano artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Monkey Loft, Seattle on Fri, 1 Jan 2027.
+Nayiram is a House and Amapiano artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Monkey Loft, Seattle on Fri, 1 Jan 2027.
 
-Nayiram is a house and amapiano artist, with 12 gigs on soundcheck across Los Angeles, Miami and Seattle. Often billed alongside Nazo, DJ Nazo and Aivilo. Next up: The Monkey Loft, Seattle on Fri 1 Jan.
+Nayiram is a house and amapiano artist based in United States of America, with 12 gigs on soundcheck across Los Angeles, Miami and Seattle. Often billed alongside Nazo, DJ Nazo and Aivilo. Next up: The Monkey Loft, Seattle on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Nayiram is a house and amapiano artist, with 12 gigs on soundcheck across Los An
 
 Nazo, DJ Nazo, Aivilo
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nayiram/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nayiram/)*

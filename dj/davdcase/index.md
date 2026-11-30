@@ -1,6 +1,6 @@
 # DAVDCASE
 
-DAVDCASE is a Breakbeat and Club artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Design District*, Dallas/Fort Worth on Fri, 4 Dec 2026.
+DAVDCASE is a Breakbeat and Club artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Design District*, Dallas/Fort Worth on Fri, 4 Dec 2026.
 
 DAVDCASE is a breakbeat and club artist, with 4 gigs on soundcheck across Austin, Dallas/Fort Worth and Denver. Often billed alongside JBarr, Left/Right and Alex DL. Next up: TBA - Design District*, Dallas/Fort Worth on Fri 4 Dec.
 
@@ -20,4 +20,4 @@ DAVDCASE is a breakbeat and club artist, with 4 gigs on soundcheck across Austin
 
 JBarr, Left/Right, Alex DL
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davdcase/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davdcase/)*

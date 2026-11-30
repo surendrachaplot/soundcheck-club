@@ -1,13 +1,14 @@
 # Louiv
 
-Louiv is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Public Works, San Francisco/Oakland on Fri, 11 Dec 2026.
+Louiv is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Apotheke, Los Angeles on Sun, 6 Dec 2026.
 
-Louiv is a house and tech house artist based in United States of America, with 76 gigs on soundcheck across Atlanta, Austin, Boston and Chicago and 5 more. Often billed alongside Combover, Philco and zacky. Next up: Public Works, San Francisco/Oakland on Fri 11 Dec.
+Louiv is a house and tech house artist based in United States of America, with 77 gigs on soundcheck across Atlanta, Austin, Boston and Chicago and 5 more. Often billed alongside Combover, Philco and zacky. Next up: Apotheke, Los Angeles on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sun, 6 Dec 2026 | Apotheke | Los Angeles |
 | Fri, 11 Dec 2026 | Public Works | San Francisco/Oakland |
 | Thu, 31 Dec 2026 | Signal | New York City |
 
@@ -26,4 +27,4 @@ Louiv is a house and tech house artist based in United States of America, with 7
 
 Combover, Philco, zacky
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/louiv/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/louiv/)*

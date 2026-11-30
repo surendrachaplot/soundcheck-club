@@ -1,8 +1,8 @@
 # Nikolina
 
-Nikolina is a Techno and Trance artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Music Station, Lisbon on Mon, 30 Nov 2026.
+Nikolina is a Techno and Trance artist with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Music Station, Lisbon on Mon, 30 Nov 2026.
 
-Nikolina is a techno and trance artist based in United Kingdom, with 132 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 61 more. Often billed alongside Restricted, Onlynumbers and Azyr. Next up: Music Station, Lisbon on Mon 30 Nov.
+Nikolina is a techno and trance artist based in United Kingdom, with 133 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 62 more. Often billed alongside Restricted, Onlynumbers and Vendex. Next up: Music Station, Lisbon on Mon 30 Nov.
 
 ## Upcoming shows
 
@@ -17,6 +17,7 @@ Nikolina is a techno and trance artist based in United Kingdom, with 132 gigs on
 | Sat, 19 Dec 2026 | Hallenstadion | Zurich |
 | Wed, 30 Dec 2026 | Brussels Expo | Brussels |
 | Fri, 4 Jun 2027 | Clydeside Live | Glasgow |
+| Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 
 ## Recently played
 
@@ -31,6 +32,6 @@ Nikolina is a techno and trance artist based in United Kingdom, with 132 gigs on
 
 ## Shares bills with
 
-Restricted, Onlynumbers, Azyr
+Restricted, Onlynumbers, Vendex
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nikolina/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nikolina/)*

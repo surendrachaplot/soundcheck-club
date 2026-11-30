@@ -1,13 +1,14 @@
 # Chris Cruse
 
-Chris Cruse is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Belasco Theater, Los Angeles on Thu, 31 Dec 2026.
+Chris Cruse is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Qncc, New York City on Sat, 19 Dec 2026.
 
-Chris Cruse is a house and techno artist based in United States of America, with 123 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 38 more. Often billed alongside Luigi Di Venere, Massimiliano Pagliara and Cormac. Next up: Belasco Theater, Los Angeles on Thu 31 Dec.
+Chris Cruse is a house and techno artist based in United States of America, with 124 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 38 more. Often billed alongside Luigi Di Venere, Massimiliano Pagliara and Cormac. Next up: Qncc, New York City on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Qncc | New York City |
 | Thu, 31 Dec 2026 | Belasco Theater | Los Angeles |
 
 ## Recently played
@@ -25,4 +26,4 @@ Chris Cruse is a house and techno artist based in United States of America, with
 
 Luigi Di Venere, Massimiliano Pagliara, Cormac
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chriscruse/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chriscruse/)*

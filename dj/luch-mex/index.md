@@ -1,6 +1,6 @@
 # LUCH (MEX)
 
-LUCH (MEX) is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Factory Town, Miami on Fri, 4 Dec 2026.
+LUCH (MEX) is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Factory Town, Miami on Fri, 4 Dec 2026.
 
 LUCH (MEX) is an afro house and house artist based in Mexico, with 32 gigs on soundcheck across Bali, Barcelona, Chicago and Guadalajara and 16 more. Often billed alongside Maxi Meraki, Jamie Jones and BLOND:ISH. Next up: Factory Town, Miami on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ LUCH (MEX) is an afro house and house artist based in Mexico, with 32 gigs on so
 
 Maxi Meraki, Jamie Jones, BLOND:ISH
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/luch-mex/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/luch-mex/)*

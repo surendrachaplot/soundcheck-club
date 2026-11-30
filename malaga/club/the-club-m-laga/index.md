@@ -1,6 +1,6 @@
 # The Club (Málaga)
 
-The Club (Málaga) is a music venue in Malaga with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "HELLO WEEKEND: HOUSE & UK GARAGE" on Thu, 3 Dec 2026.
+The Club (Málaga) is a music venue in Malaga with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "HELLO WEEKEND: HOUSE & UK GARAGE" on Thu, 3 Dec 2026.
 
 The Club (Málaga) is a music venue in Malaga listed on soundcheck. 5 upcoming gigs, with line-ups including KLAU, Neeiv, Nukki and Sofy Suars. See dates, start times and who's playing. Plaza San Francisco 8 29008 Malaga España.
 
@@ -18,4 +18,4 @@ The Club (Málaga) is a music venue in Malaga listed on soundcheck. 5 upcoming g
 
 Plaza San Francisco 8 29008 Malaga España, Malaga
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/malaga/club/the-club-m-laga/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/malaga/club/the-club-m-laga/)*

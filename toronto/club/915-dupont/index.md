@@ -1,6 +1,6 @@
 # 915 Dupont
 
-915 Dupont is a music venue in Toronto with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Nice & Decent with DJs Winny & Choppa Chop" on Fri, 4 Dec 2026.
+915 Dupont is a music venue in Toronto with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Nice & Decent with DJs Winny & Choppa Chop" on Fri, 4 Dec 2026.
 
 915 Dupont is a music venue in Toronto listed on soundcheck. 3 upcoming gigs, with line-ups including Jodie D and Sakiko Nagai. See dates, start times and who's playing. 915 Dupont Street, Toronto, ON M6H 1Z1, Canada.
 
@@ -16,4 +16,4 @@
 
 915 Dupont Street, Toronto, ON M6H 1Z1, Canada, Toronto
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/915-dupont/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/915-dupont/)*

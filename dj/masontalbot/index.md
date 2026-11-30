@@ -1,6 +1,6 @@
 # Mason Talbot
 
-Mason Talbot is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Meraki, Liverpool on Fri, 26 Feb 2027.
+Mason Talbot is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Meraki, Liverpool on Fri, 26 Feb 2027.
 
 Mason Talbot is a house and tech house artist based in United Kingdom, with 44 gigs on soundcheck across Birmingham, Calgary, Leeds and Liverpool and 2 more. Often billed alongside Nausy, Finn Eden and Locky. Next up: Meraki, Liverpool on Fri 26 Feb.
 
@@ -25,4 +25,4 @@ Mason Talbot is a house and tech house artist based in United Kingdom, with 44 g
 
 Nausy, Finn Eden, Locky
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/masontalbot/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/masontalbot/)*

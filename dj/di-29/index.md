@@ -1,6 +1,6 @@
 # DI (29)
 
-DI (29) is a Dubstep artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Funke, Ghent on Sat, 5 Dec 2026.
+DI (29) is a Dubstep artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Funke, Ghent on Sat, 5 Dec 2026.
 
 DI is a dubstep artist, with 3 gigs on soundcheck across Beijing and Ghent. Often billed alongside Aemone, Carré and MAUVE. Next up: Funke, Ghent on Sat 5 Dec.
 
@@ -19,4 +19,4 @@ DI is a dubstep artist, with 3 gigs on soundcheck across Beijing and Ghent. Ofte
 
 Aemone, Carré, MAUVE
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/di-29/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/di-29/)*

@@ -1,6 +1,6 @@
 # Asli
 
-Asli is a Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Comfort Zone, Toronto on Thu, 31 Dec 2026.
+Asli is a Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Comfort Zone, Toronto on Thu, 31 Dec 2026.
 
 Asli is a techno artist, with 2 gigs on soundcheck across Tbilisi and Toronto. Often billed alongside Farouki, Flipside and Freaks. Next up: The Comfort Zone, Toronto on Thu 31 Dec.
 
@@ -18,4 +18,4 @@ Asli is a techno artist, with 2 gigs on soundcheck across Tbilisi and Toronto. O
 
 Farouki, Flipside, Freaks
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/asli/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/asli/)*

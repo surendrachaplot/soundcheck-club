@@ -1,8 +1,8 @@
 # Melkweg
 
-Melkweg is a music venue in Amsterdam with 20 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Cheeky Monday: Loco" on Mon, 30 Nov 2026.
+Melkweg is a music venue in Amsterdam with 24 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Cheeky Monday: Loco" on Mon, 30 Nov 2026.
 
-Melkweg is a music venue in Amsterdam listed on soundcheck. 20 upcoming gigs, with line-ups including A.R.T., Badlokk, Devereaux 85 and Dexon and 2 more. See dates, start times and who's playing. Lijnbaansgracht 234/a, 1017 Binnenstad, Amsterdam.
+Melkweg is a music venue in Amsterdam listed on soundcheck. 24 upcoming gigs, with line-ups including A.R.T., Badlokk, Devereaux 85 and Dexon and 2 more. See dates, start times and who's playing. Lijnbaansgracht 234/a, 1017 Binnenstad, Amsterdam.
 
 ## What's on
 
@@ -15,7 +15,7 @@ Melkweg is a music venue in Amsterdam listed on soundcheck. 20 upcoming gigs, wi
 | Fri, 4 Dec 2026 | Tiffany Day |  |
 | Mon, 7 Dec 2026 | Cheeky Monday: Killer Hertz | Insom |
 | Tue, 8 Dec 2026 | Techno Tuesday Amsterdam, Dexon, Rossa, L.I.K | Dexon, Rossa |
-| Sat, 12 Dec 2026 | EAST Collective Amsterdam | Diel Apollo, Jayzo, Steven Shade, nerya |
+| Sat, 12 Dec 2026 | EAST Techno Collective w/ Steven Shade [DE] | Diel Apollo, Jayzo, Steven Shade, nerya |
 | Sat, 12 Dec 2026 | 1984 Night at the Arcade | Devereaux 85, Droom, I-F |
 | Mon, 14 Dec 2026 | Cheeky Monday: Badlokk | Badlokk, Gibbo |
 
@@ -23,4 +23,4 @@ Melkweg is a music venue in Amsterdam listed on soundcheck. 20 upcoming gigs, wi
 
 Lijnbaansgracht 234/a, 1017 Binnenstad, Amsterdam, Amsterdam
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/melkweg/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/melkweg/)*

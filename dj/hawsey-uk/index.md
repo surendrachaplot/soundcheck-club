@@ -1,6 +1,6 @@
 # Hawsey
 
-Hawsey is a Electronica and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Underdog, Cardiff on Sat, 30 Jan 2027.
+Hawsey is a Electronica and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Underdog, Cardiff on Sat, 30 Jan 2027.
 
 Hawsey is an electronica and house artist based in United Kingdom, with 6 gigs on soundcheck across Cardiff and Manchester. Often billed alongside Paul Cahill, Sister Sesh and Lubi J. Next up: The Underdog, Cardiff on Sat 30 Jan.
 
@@ -22,4 +22,4 @@ Hawsey is an electronica and house artist based in United Kingdom, with 6 gigs o
 
 Paul Cahill, Sister Sesh, Lubi J
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hawsey-uk/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hawsey-uk/)*

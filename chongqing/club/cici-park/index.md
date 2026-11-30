@@ -1,6 +1,6 @@
 # Cici Park
 
-Cici Park is a music venue in Chongqing with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "赤色闪电 RED LIGHTNING" on Fri, 4 Dec 2026.
+Cici Park is a music venue in Chongqing with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "赤色闪电 RED LIGHTNING" on Fri, 4 Dec 2026.
 
 Cici Park is a music venue in Chongqing listed on soundcheck. 5 upcoming gigs, with line-ups including Kongsent, Paul Lution, Sunyoung and Yang Bing. See dates, start times and who's playing. Youth Cultural Space, 2nd Floor, Opening Port Park Gate2, Long Men Hao Street, Ma An Shan No.56, NanAn District, Chongqing, China / 重庆市南岸区开埠遗址公园2号门（观光电梯下二楼 青年文化空间）.
 
@@ -18,4 +18,4 @@ Cici Park is a music venue in Chongqing listed on soundcheck. 5 upcoming gigs, w
 
 Youth Cultural Space, 2nd Floor, Opening Port Park Gate2, Long Men Hao Street, Ma An Shan No.56, NanAn District, Chongqing, China / 重庆市南岸区开埠遗址公园2号门（观光电梯下二楼 青年文化空间）, Chongqing
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/chongqing/club/cici-park/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/chongqing/club/cici-park/)*

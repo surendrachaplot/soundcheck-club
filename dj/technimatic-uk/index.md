@@ -1,6 +1,6 @@
 # Technimatic
 
-Technimatic is a Drum & Bass and Bass artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Flash, Washington DC on Thu, 10 Dec 2026.
+Technimatic is a Drum & Bass and Bass artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Flash, Washington DC on Thu, 10 Dec 2026.
 
 Technimatic is a drum & bass and bass artist based in United Kingdom, with 48 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Bali and 21 more. Often billed alongside LowQui, S.P.Y and Camo & Krooked. Next up: Flash, Washington DC on Thu 10 Dec.
 
@@ -28,4 +28,4 @@ Technimatic is a drum & bass and bass artist based in United Kingdom, with 48 gi
 
 LowQui, S.P.Y, Camo & Krooked
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/technimatic-uk/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/technimatic-uk/)*

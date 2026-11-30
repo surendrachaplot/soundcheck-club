@@ -1,14 +1,13 @@
 # Kasra V
 
-Kasra V is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at ASIAT Park, Brussels on Sat, 28 Nov 2026.
+Kasra V is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at FOLD, London on Sat, 12 Dec 2026.
 
-Kasra V is a techno and house artist, with 79 gigs on soundcheck across Amsterdam, Antwerp, Beijing and Berlin and 26 more. Often billed alongside Angel D'lite, Marie Malarie and 131bpm. Next up: ASIAT Park, Brussels on Sat 28 Nov.
+Kasra V is a techno and house artist, with 79 gigs on soundcheck across Amsterdam, Antwerp, Beijing and Berlin and 26 more. Often billed alongside Angel D'lite, Marie Malarie and 131bpm. Next up: FOLD, London on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | ASIAT Park | Brussels |
 | Sat, 12 Dec 2026 | FOLD | London |
 | Thu, 31 Dec 2026 | The Loco Klub | Bristol |
 
@@ -27,4 +26,4 @@ Kasra V is a techno and house artist, with 79 gigs on soundcheck across Amsterda
 
 Angel D'lite, Marie Malarie, 131bpm
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kasrav/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kasrav/)*

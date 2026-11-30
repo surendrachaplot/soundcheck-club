@@ -1,14 +1,13 @@
 # IAMBP
 
-IAMBP is a House and Electro artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at ASIAT Park, Brussels on Sat, 28 Nov 2026.
+IAMBP is a House and Electro artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at La Marbrerie, Paris on Fri, 18 Dec 2026.
 
-IAMBP is a house and electro artist based in France, with 104 gigs on soundcheck across Barcelona, Beijing, Berlin and Bordeaux and 22 more. Often billed alongside HearThug, Occibel and Alyhas. Next up: ASIAT Park, Brussels on Sat 28 Nov.
+IAMBP is a house and electro artist based in France, with 104 gigs on soundcheck across Barcelona, Beijing, Berlin and Bordeaux and 22 more. Often billed alongside HearThug, Occibel and Alyhas. Next up: La Marbrerie, Paris on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | ASIAT Park | Brussels |
 | Fri, 18 Dec 2026 | La Marbrerie | Paris |
 | Thu, 31 Dec 2026 | The Cause | London |
 | Fri, 1 Jan 2027 | All My Friends | London |
@@ -30,4 +29,4 @@ IAMBP is a house and electro artist based in France, with 104 gigs on soundcheck
 
 HearThug, Occibel, Alyhas
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/iambp/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/iambp/)*

@@ -1,6 +1,6 @@
 # TANZBAER
 
-TANZBAER is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Humboldthain Club, Berlin on Fri, 4 Dec 2026.
+TANZBAER is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Humboldthain Club, Berlin on Fri, 4 Dec 2026.
 
 TANZBAER is a trance and techno artist based in Germany, with 5 gigs on soundcheck across Berlin. Often billed alongside DJ Hotcue, DJ Jetset and DJ Spaßgetränk. Next up: Humboldthain Club, Berlin on Fri 4 Dec.
 
@@ -21,4 +21,4 @@ TANZBAER is a trance and techno artist based in Germany, with 5 gigs on soundche
 
 DJ Hotcue, DJ Jetset, DJ Spaßgetränk
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tanzbaer/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tanzbaer/)*

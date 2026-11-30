@@ -1,6 +1,6 @@
 # East End Dubs
 
-East End Dubs is a House and Tech House artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hemkade 48, Amsterdam on Sat, 12 Dec 2026.
+East End Dubs is a House and Tech House artist with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hemkade 48, Amsterdam on Sat, 12 Dec 2026.
 
 East End Dubs is a house and tech house artist based in United Kingdom, with 298 gigs on soundcheck across Amsterdam, Antwerp, Austin and Austria and 56 more. Often billed alongside ALISHA, Jamback and Max Dean. Next up: Hemkade 48, Amsterdam on Sat 12 Dec.
 
@@ -34,4 +34,4 @@ East End Dubs is a house and tech house artist based in United Kingdom, with 298
 
 ALISHA, Jamback, Max Dean
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eastenddubs/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eastenddubs/)*

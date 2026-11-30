@@ -1,18 +1,18 @@
 # 3MR.
 
-3MR. is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Algha's Plantroom, London on Sun, 29 Nov 2026.
+3MR. is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Colour Factory, London on Fri, 4 Dec 2026.
 
-3MR. is a techno and electronica artist based in Syria, with 26 gigs on soundcheck across Edinburgh, Glasgow, London and Manchester. Often billed alongside Spinefluid, Salam Kitty and ISO YSO. Next up: Algha's Plantroom, London on Sun 29 Nov.
+3MR. is a techno and electronica artist based in Syria, with 26 gigs on soundcheck across Edinburgh, Glasgow, London and Manchester. Often billed alongside Spinefluid, Salam Kitty and ISO YSO. Next up: Colour Factory, London on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Algha's Plantroom | London |
 | Fri, 4 Dec 2026 | Colour Factory | London |
 
 ## Recently played
 
+- Algha's Plantroom, London · Sun, 29 Nov 2026
 - The DBA, Manchester · Fri, 6 Nov 2026
 - Sneaky Pete's, Edinburgh · Mon, 2 Nov 2026
 - 1990, Glasgow · Sat, 31 Oct 2026
@@ -20,10 +20,9 @@
 - People's Leisure Club, Edinburgh · Fri, 19 Jun 2026
 - Sneaky Pete's, Edinburgh · Sat, 6 Jun 2026
 - Sneaky Pete's, Edinburgh · Mon, 11 May 2026
-- EXIT Glasgow, Glasgow · Fri, 1 May 2026
 
 ## Shares bills with
 
 Spinefluid, Salam Kitty, ISO YSO
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/3mr./)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/3mr./)*

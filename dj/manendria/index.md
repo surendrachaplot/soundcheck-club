@@ -1,6 +1,6 @@
 # Manendria
 
-Manendria is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Kastel, Istanbul on Fri, 4 Dec 2026.
+Manendria is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Kastel, Istanbul on Fri, 4 Dec 2026.
 
 Manendria is a house and techno artist based in Turkey, with 22 gigs on soundcheck across Istanbul and Seoul. Often billed alongside Volkan Gunduz, FAITH and Alican. Next up: Kastel, Istanbul on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Manendria is a house and techno artist based in Turkey, with 22 gigs on soundche
 
 Volkan Gunduz, FAITH, Alican
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/manendria/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/manendria/)*

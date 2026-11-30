@@ -1,13 +1,14 @@
 # Audiodrome
 
-Audiodrome is a music venue in Turin with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "NATTE VISSTICK 'Round 2' for OVER PARTY" on Mon, 7 Dec 2026.
+Audiodrome is a music venue in Turin with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "CALLUSH for OVER PARTY" on Sat, 5 Dec 2026.
 
-Audiodrome is a music venue in Turin listed on soundcheck. 6 upcoming gigs, with line-ups including A.N.I., Luca Agnelli and Vieze Asbak. See dates, start times and who's playing. Strada Mongina 9, 10024 Moncalieri (TO), Italy.
+Audiodrome is a music venue in Turin listed on soundcheck. 7 upcoming gigs, with line-ups including A.N.I., CALLUSH, Luca Agnelli and sizing and 1 more. See dates, start times and who's playing. Strada Mongina 9, 10024 Moncalieri (TO), Italy.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | CALLUSH for OVER PARTY | CALLUSH, sizing |
 | Mon, 7 Dec 2026 | NATTE VISSTICK 'Round 2' for OVER PARTY |  |
 | Fri, 18 Dec 2026 | JOWI for OVER PARTY |  |
 | Sat, 19 Dec 2026 | A.N.I. for OVER PARTY | A.N.I. |
@@ -19,4 +20,4 @@ Audiodrome is a music venue in Turin listed on soundcheck. 6 upcoming gigs, with
 
 Strada Mongina 9, 10024 Moncalieri (TO), Italy, Turin
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/turin/club/audiodrome/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/turin/club/audiodrome/)*

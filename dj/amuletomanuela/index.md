@@ -1,6 +1,6 @@
 # Amuleto Manuela
 
-Amuleto Manuela is a Disco and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sameheads, Berlin on Thu, 10 Dec 2026.
+Amuleto Manuela is a Disco and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sameheads, Berlin on Thu, 10 Dec 2026.
 
 Amuleto Manuela is a disco and funk / soul artist based in Colombia, with 28 gigs on soundcheck across Berlin, Bogotá and Leipzig. Often billed alongside Calamidades Lola, Coco Maria and El Vago. Next up: Sameheads, Berlin on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Amuleto Manuela is a disco and funk / soul artist based in Colombia, with 28 gig
 
 Calamidades Lola, Coco Maria, El Vago
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amuletomanuela/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amuletomanuela/)*

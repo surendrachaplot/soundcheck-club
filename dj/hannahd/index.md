@@ -1,14 +1,13 @@
 # Hannah D
 
-Hannah D is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
+Hannah D is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at ark (Melb), Melbourne on Sat, 26 Dec 2026.
 
-Hannah D is a house and techno artist based in Australia, with 166 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Berlin and 15 more. Often billed alongside DJ Luv You, suki and Bex. Next up: Lardner Park, Melbourne on Fri 27 Nov.
+Hannah D is a house and techno artist based in Australia, with 166 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Berlin and 15 more. Often billed alongside DJ Luv You, suki and Bex. Next up: ark (Melb), Melbourne on Sat 26 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Lardner Park | Melbourne |
 | Sat, 26 Dec 2026 | ark (Melb) | Melbourne |
 | Sat, 30 Jan 2027 | Collingwood Children's Farm | Melbourne |
 
@@ -27,4 +26,4 @@ Hannah D is a house and techno artist based in Australia, with 166 gigs on sound
 
 DJ Luv You, suki, Bex
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hannahd/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hannahd/)*

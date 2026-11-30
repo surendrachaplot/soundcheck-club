@@ -1,6 +1,6 @@
 # Cellar
 
-Cellar is a music venue in London with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Intr Glctic 1st Birthday" on Fri, 4 Dec 2026.
+Cellar is a music venue in London with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Intr Glctic 1st Birthday" on Fri, 4 Dec 2026.
 
 Cellar is a music venue in London listed on soundcheck. 6 upcoming gigs, with line-ups including Alex Osifo, Birrell, Collin Tusk and De La Reef and 2 more. See dates, start times and who's playing.
 
@@ -15,4 +15,4 @@ Cellar is a music venue in London listed on soundcheck. 6 upcoming gigs, with li
 | Fri, 18 Dec 2026 | Room13sessions invites : De La Reef, Collin Tusk & Mike Bugg | Collin Tusk, De La Reef, Elysium Waves |
 | Sat, 19 Dec 2026 | Roundabout Christmas Party |  |
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/cellar/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/cellar/)*

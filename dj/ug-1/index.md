@@ -1,6 +1,6 @@
 # UG (1)
 
-UG (1) is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Enter Shibuya, Tokyo on Mon, 7 Dec 2026.
+UG (1) is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Enter Shibuya, Tokyo on Mon, 7 Dec 2026.
 
 UG is a techno and experimental artist based in Japan, with 17 gigs on soundcheck across Seoul and Tokyo. Often billed alongside Sakuma, age and Mustache X. Next up: Enter Shibuya, Tokyo on Mon 7 Dec.
 
@@ -26,4 +26,4 @@ UG is a techno and experimental artist based in Japan, with 17 gigs on soundchec
 
 Sakuma, age (1), Mustache X
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ug-1/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ug-1/)*

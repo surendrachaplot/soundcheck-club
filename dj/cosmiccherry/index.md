@@ -1,14 +1,13 @@
 # Cosmic Cherry
 
-Cosmic Cherry is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tokonoma Club, Frankfurt on Fri, 27 Nov 2026.
+Cosmic Cherry is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at OXI, Berlin on Sat, 5 Dec 2026.
 
-Cosmic Cherry is a house and techno artist based in Germany, with 49 gigs on soundcheck across Barcelona, Berlin, Frankfurt and Hamburg and 3 more. Often billed alongside Eva Crystaltips, Luca Olivotto and Nephews. Next up: Tokonoma Club, Frankfurt on Fri 27 Nov.
+Cosmic Cherry is a house and techno artist based in Germany, with 49 gigs on soundcheck across Barcelona, Berlin, Frankfurt and Hamburg and 3 more. Often billed alongside Eva Crystaltips, Luca Olivotto and Nephews. Next up: OXI, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Tokonoma Club | Frankfurt |
 | Sat, 5 Dec 2026 | OXI | Berlin |
 
 ## Recently played
@@ -26,4 +25,4 @@ Cosmic Cherry is a house and techno artist based in Germany, with 49 gigs on sou
 
 Eva Crystaltips, Luca Olivotto, Nephews
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cosmiccherry/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cosmiccherry/)*

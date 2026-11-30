@@ -1,6 +1,6 @@
 # YOXIKI
 
-YOXIKI is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at WOMB, Tokyo on Mon, 21 Dec 2026.
+YOXIKI is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at WOMB, Tokyo on Mon, 21 Dec 2026.
 
 YOXIKI is a techno and industrial artist based in Japan, with 80 gigs on soundcheck across Seoul and Tokyo. Often billed alongside CHIKA, YURI VALEN and DALJAE. Next up: WOMB, Tokyo on Mon 21 Dec.
 
@@ -25,4 +25,4 @@ YOXIKI is a techno and industrial artist based in Japan, with 80 gigs on soundch
 
 CHIKA, YURI VALEN, DALJAE
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yoxiki/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yoxiki/)*

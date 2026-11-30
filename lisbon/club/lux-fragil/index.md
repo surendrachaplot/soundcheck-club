@@ -1,6 +1,6 @@
 # Lux Fragil
 
-Lux Fragil is a music venue in Lisbon with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Ilektronik Sangeet 3rd Anniversay" on Thu, 3 Dec 2026.
+Lux Fragil is a music venue in Lisbon with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Ilektronik Sangeet 3rd Anniversay" on Thu, 3 Dec 2026.
 
 Lux Fragil is a music venue in Lisbon listed on soundcheck. 11 upcoming gigs, with line-ups including Adana Twins, Afonso Peixoto, BIIA and Cut Hands and 2 more. See dates, start times and who's playing. Av. Infante D. Henrique, armazém A, Cais da Pedra a Sta. Apolónia, 1950-376 Lisboa, Portugal.
 
@@ -23,4 +23,4 @@ Lux Fragil is a music venue in Lisbon listed on soundcheck. 11 upcoming gigs, wi
 
 Av. Infante D. Henrique, armazém A, Cais da Pedra a Sta. Apolónia, 1950-376 Lisboa, Portugal, Lisbon
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/lux-fragil/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/lux-fragil/)*

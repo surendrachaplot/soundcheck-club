@@ -1,6 +1,6 @@
 # Cylon
 
-Cylon is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Triangle, Osaka on Wed, 30 Dec 2026.
+Cylon is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Triangle, Osaka on Wed, 30 Dec 2026.
 
 Cylon is a psytrance and techno artist based in Romania, with 4 gigs on soundcheck across Bucharest, Osaka and Tokyo. Often billed alongside Dalek, Meiremax and ALPHA (NL). Next up: Triangle, Osaka on Wed 30 Dec.
 
@@ -20,4 +20,4 @@ Cylon is a psytrance and techno artist based in Romania, with 4 gigs on soundche
 
 Dalek, Meiremax, ALPHA (NL)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cylon/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cylon/)*

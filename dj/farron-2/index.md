@@ -1,6 +1,6 @@
 # FARRON (2)
 
-FARRON (2) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Whammy Bar, Auckland on Sat, 19 Dec 2026.
+FARRON (2) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Whammy Bar, Auckland on Sat, 19 Dec 2026.
 
 FARRON is a house and techno artist based in New Zealand, with 3 gigs on soundcheck across Auckland. Often billed alongside Cellphii and Concussion. Next up: Whammy Bar, Auckland on Sat 19 Dec.
 
@@ -19,4 +19,4 @@ FARRON is a house and techno artist based in New Zealand, with 3 gigs on soundch
 
 Cellphii, Concussion
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/farron-2/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/farron-2/)*

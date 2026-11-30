@@ -1,6 +1,6 @@
 # Masaki Morii
 
-Masaki Morii is a Afro House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Namba Hatch, Osaka on Thu, 24 Dec 2026.
+Masaki Morii is a Afro House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Namba Hatch, Osaka on Thu, 24 Dec 2026.
 
 Masaki Morii is an afro house and deep house artist based in Japan, with 30 gigs on soundcheck across Detroit, Kyoto, London and New York City and 5 more. Often billed alongside Jamesey, Kapela and Matt L-S. Next up: Namba Hatch, Osaka on Thu 24 Dec.
 
@@ -26,4 +26,4 @@ Masaki Morii is an afro house and deep house artist based in Japan, with 30 gigs
 
 Jamesey, Kapela, Matt L-S
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/masakimorii/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/masakimorii/)*

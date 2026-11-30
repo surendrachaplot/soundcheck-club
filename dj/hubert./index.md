@@ -1,6 +1,6 @@
 # Hubert.
 
-Hubert. is a Hip-Hop artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Klub Progresja, Warsaw on Mon, 7 Dec 2026.
+Hubert. is a Hip-Hop artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Klub Progresja, Warsaw on Mon, 7 Dec 2026.
 
 Hubert. is a hip-hop artist based in Poland, with 9 gigs on soundcheck across Gdansk, Krakow, Lodz and Poland and 1 more. Next up: Klub Progresja, Warsaw on Mon 7 Dec.
 
@@ -21,4 +21,4 @@ Hubert. is a hip-hop artist based in Poland, with 9 gigs on soundcheck across Gd
 - Klub Studio, Krakow · Wed, 18 Nov 2026
 - B90, Gdansk · Sun, 15 Nov 2026
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hubert./)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hubert./)*

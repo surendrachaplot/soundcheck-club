@@ -1,6 +1,6 @@
 # Mambi Dexter
 
-Mambi Dexter is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tama, Poznan on Fri, 4 Dec 2026.
+Mambi Dexter is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tama, Poznan on Fri, 4 Dec 2026.
 
 Mambi Dexter is a house and techno artist based in Poland, with 44 gigs on soundcheck across Berlin, Byron Bay, Hanoi and Poznan and 3 more. Often billed alongside Piotr Ho, Hyperbole and BEXA. Next up: Tama, Poznan on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Mambi Dexter is a house and techno artist based in Poland, with 44 gigs on sound
 
 Piotr Ho, Hyperbole, BEXA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mambidexter/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mambidexter/)*

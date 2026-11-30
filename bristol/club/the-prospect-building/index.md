@@ -1,6 +1,6 @@
 # The Prospect Building
 
-The Prospect Building is a music venue in Bristol with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "25 Years of Valve Sound System x Drum & Bass Classics - Bristol" on Fri, 4 Dec 2026.
+The Prospect Building is a music venue in Bristol with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "25 Years of Valve Sound System x Drum & Bass Classics - Bristol" on Fri, 4 Dec 2026.
 
 The Prospect Building is a music venue in Bristol listed on soundcheck. 4 upcoming gigs, with line-ups including Aries, Carasel, Channel One Sound and Danny Byrd and 2 more. See dates, start times and who's playing. 45 Feeder Rd Bristol, BS2 0SE.
 
@@ -17,4 +17,4 @@ The Prospect Building is a music venue in Bristol listed on soundcheck. 4 upcomi
 
 45 Feeder Rd Bristol, BS2 0SE, Bristol
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/the-prospect-building/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/the-prospect-building/)*

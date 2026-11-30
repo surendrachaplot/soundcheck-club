@@ -1,14 +1,13 @@
 # Captain Wallop
 
-Captain Wallop is a House and Garage artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at NOWHERE, Manchester on Sat, 28 Nov 2026.
+Captain Wallop is a House and Garage artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hazy Club, Sheffield on Sat, 5 Dec 2026.
 
-Captain Wallop is a house and garage artist based in United Kingdom, with 64 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Birmingham and 16 more. Often billed alongside RTK Tarantino, DAISY and MADVILLA. Next up: NOWHERE, Manchester on Sat 28 Nov.
+Captain Wallop is a house and garage artist based in United Kingdom, with 64 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Birmingham and 16 more. Often billed alongside RTK Tarantino, DAISY and MADVILLA. Next up: Hazy Club, Sheffield on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | NOWHERE | Manchester |
 | Sat, 5 Dec 2026 | Hazy Club | Sheffield |
 | Thu, 17 Dec 2026 | The Steel Yard | London |
 | Thu, 31 Dec 2026 | Mint XL | Leeds |
@@ -33,4 +32,4 @@ Captain Wallop is a house and garage artist based in United Kingdom, with 64 gig
 
 RTK Tarantino, DAISY, MADVILLA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/captainwallop/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/captainwallop/)*

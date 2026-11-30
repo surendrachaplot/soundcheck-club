@@ -1,6 +1,6 @@
 # Silva Bumpa
 
-Silva Bumpa is a Garage and House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tunnel, Milan on Fri, 4 Dec 2026.
+Silva Bumpa is a Garage and House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tunnel, Milan on Fri, 4 Dec 2026.
 
 Silva Bumpa is a garage and house artist based in United Kingdom, with 232 gigs on soundcheck across Aberdeen, Adelaide, Amsterdam and Antwerp and 59 more. Often billed alongside Soul Mass Transit System, Prozak (IRL) and Main Phase. Next up: Tunnel, Milan on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Silva Bumpa is a garage and house artist based in United Kingdom, with 232 gigs 
 
 Soul Mass Transit System, Prozak (IRL), Main Phase
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/silvabumpa/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/silvabumpa/)*

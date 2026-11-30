@@ -1,8 +1,8 @@
 # JOKESONYOU
 
-JOKESONYOU is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lokschuppen Berlin, Berlin on Fri, 4 Dec 2026.
+JOKESONYOU is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Lokschuppen Berlin, Berlin on Fri, 4 Dec 2026.
 
-JOKESONYOU is a techno and trance artist based in Australia, with 80 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 35 more. Often billed alongside 3LEEZA, Mika Heggemann and The Muffin Man. Next up: Lokschuppen Berlin, Berlin on Fri 4 Dec.
+JOKESONYOU is a techno and trance artist based in Australia, with 81 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 36 more. Often billed alongside 3LEEZA, DJ DRECKISCH and Mika Heggemann. Next up: Lokschuppen Berlin, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ JOKESONYOU is a techno and trance artist based in Australia, with 80 gigs on sou
 | Wed, 30 Dec 2026 | RAW- Lokschuppen + Astra Kulturhaus | Berlin |
 | Fri, 29 Jan 2027 | Lokschuppen Berlin | Berlin |
 | Sat, 10 Apr 2027 | Lokschuppen Berlin | Berlin |
+| Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 
 ## Recently played
 
@@ -27,6 +28,6 @@ JOKESONYOU is a techno and trance artist based in Australia, with 80 gigs on sou
 
 ## Shares bills with
 
-3LEEZA, Mika Heggemann, The Muffin Man
+3LEEZA, DJ DRECKISCH, Mika Heggemann
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jokesonyou/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jokesonyou/)*

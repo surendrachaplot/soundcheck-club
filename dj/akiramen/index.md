@@ -1,6 +1,6 @@
 # AKIRAM EN
 
-AKIRAM EN is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at VENT, Tokyo on Sat, 12 Dec 2026.
+AKIRAM EN is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at VENT, Tokyo on Sat, 12 Dec 2026.
 
 AKIRAM EN is a techno and experimental artist based in Japan, with 174 gigs on soundcheck across Amsterdam, Berlin, Hanoi and Kyoto and 4 more. Often billed alongside Ginji, KIMURA and SAITO. Next up: VENT, Tokyo on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ AKIRAM EN is a techno and experimental artist based in Japan, with 174 gigs on s
 
 Ginji, KIMURA, SAITO
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/akiramen/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/akiramen/)*

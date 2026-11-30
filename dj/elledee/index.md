@@ -1,6 +1,6 @@
 # Elle Dee
 
-Elle Dee is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Good Room, New York City on Sat, 19 Dec 2026.
+Elle Dee is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Good Room, New York City on Sat, 19 Dec 2026.
 
 Elle Dee is a techno and house artist based in Brazil, with 79 gigs on soundcheck across Berlin, Boston, Chicago and Detroit and 2 more. Often billed alongside Lauren Flax, Kellam Matthews and Mike Servito. Next up: Good Room, New York City on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Elle Dee is a techno and house artist based in Brazil, with 79 gigs on soundchec
 
 Lauren Flax, Kellam Matthews, Mike Servito
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/elledee/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/elledee/)*

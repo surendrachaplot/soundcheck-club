@@ -1,6 +1,6 @@
 # Kiko
 
-Kiko is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Audio Club, Geneva on Sat, 5 Dec 2026.
+Kiko is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Audio Club, Geneva on Sat, 5 Dec 2026.
 
 Kiko is a house and techno artist based in France, with 34 gigs on soundcheck across Amsterdam, Athens, Berlin and Frankfurt and 12 more. Often billed alongside La Forêt, Berthom and Darin Epsilon. Next up: Audio Club, Geneva on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Kiko is a house and techno artist based in France, with 34 gigs on soundcheck ac
 
 La Forêt, Berthom, Darin Epsilon
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kiko/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kiko/)*

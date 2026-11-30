@@ -1,6 +1,6 @@
 # SYEYL
 
-SYEYL is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Foothills of Nandi, Karahalli, Bangalore on Sat, 5 Dec 2026.
+SYEYL is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Foothills of Nandi, Karahalli, Bangalore on Sat, 5 Dec 2026.
 
 SYEYL is an electronic artist based in India, with 1 gig on soundcheck across Bangalore. Often billed alongside ANSWER (IN), Anyasa and Arjun Vagale. Next up: TBA - Foothills of Nandi, Karahalli, Bangalore on Sat 5 Dec.
 
@@ -14,4 +14,4 @@ SYEYL is an electronic artist based in India, with 1 gig on soundcheck across Ba
 
 ANSWER (IN), Anyasa, Arjun Vagale
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/syeyl/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/syeyl/)*

@@ -1,14 +1,15 @@
 # LAU (6)
 
-LAU (6) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Kassa Boat, Budapest on Fri, 4 Dec 2026.
+LAU (6) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Kassa Boat, Budapest on Fri, 4 Dec 2026.
 
-LAU is a techno and house artist, with 66 gigs on soundcheck across Bratislava, Budapest and Ibiza. Often billed alongside Vatsanah, Switch Nollie and dtnb. Next up: Kassa Boat, Budapest on Fri 4 Dec.
+LAU is a techno and house artist, with 67 gigs on soundcheck across Bratislava, Budapest and Ibiza. Often billed alongside Vatsanah, Switch Nollie and dtnb. Next up: Kassa Boat, Budapest on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Kassa Boat | Budapest |
+| Sat, 5 Dec 2026 | Sárqány | Budapest |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ LAU is a techno and house artist, with 66 gigs on soundcheck across Bratislava, 
 
 Vatsanah, Switch Nollie, dtnb
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lau-6/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lau-6/)*

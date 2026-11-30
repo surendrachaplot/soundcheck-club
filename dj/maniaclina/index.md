@@ -1,6 +1,6 @@
 # maniaclina
 
-maniaclina is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Elysia, Basel on Sat, 12 Dec 2026.
+maniaclina is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Elysia, Basel on Sat, 12 Dec 2026.
 
 maniaclina is a techno and trance artist based in Germany, with 131 gigs on soundcheck across Barcelona, Basel, Berlin and Cologne and 16 more. Often billed alongside Charlotte Lion, DJ Jordan and Sika Akis. Next up: Elysia, Basel on Sat 12 Dec.
 
@@ -28,4 +28,4 @@ maniaclina is a techno and trance artist based in Germany, with 131 gigs on soun
 
 Charlotte Lion, DJ Jordan, Sika Akis
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maniaclina/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maniaclina/)*

@@ -1,6 +1,6 @@
 # Northern Lighthouse
 
-Northern Lighthouse is a Experimental and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Forestlimit, Tokyo on Mon, 4 Jan 2027.
+Northern Lighthouse is a Experimental and Electronica artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Forestlimit, Tokyo on Mon, 4 Jan 2027.
 
 Northern Lighthouse is an experimental and electronica artist, with 4 gigs on soundcheck across Osaka and Tokyo. Often billed alongside Dana Ollestad and Menou/iwamaki. Next up: Forestlimit, Tokyo on Mon 4 Jan.
 
@@ -20,4 +20,4 @@ Northern Lighthouse is an experimental and electronica artist, with 4 gigs on so
 
 Dana Ollestad, Menou/iwamaki
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/northernlighthouse/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/northernlighthouse/)*

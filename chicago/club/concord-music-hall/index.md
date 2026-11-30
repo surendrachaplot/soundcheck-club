@@ -1,6 +1,6 @@
 # Concord Music Hall
 
-Concord Music Hall is a music venue in Chicago with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "MC4D" on Fri, 4 Dec 2026.
+Concord Music Hall is a music venue in Chicago with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "MC4D" on Fri, 4 Dec 2026.
 
 Concord Music Hall is a music venue in Chicago listed on soundcheck. 9 upcoming gigs, with line-ups including Conrad Taylor, DJ Thank You, HerShe and Jersey and 2 more. See dates, start times and who's playing. 2047 N Milwaukee Ave,  Chicago, IL 60647.
 
@@ -22,4 +22,4 @@ Concord Music Hall is a music venue in Chicago listed on soundcheck. 9 upcoming 
 
 2047 N Milwaukee Ave,  Chicago, IL 60647, Chicago
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/chicago/club/concord-music-hall/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/chicago/club/concord-music-hall/)*

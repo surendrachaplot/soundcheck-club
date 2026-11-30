@@ -1,6 +1,6 @@
 # Big Night Live
 
-Big Night Live is a music venue in Boston with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Eric Prydz, Christoph" on Fri, 4 Dec 2026.
+Big Night Live is a music venue in Boston with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Eric Prydz, Christoph" on Fri, 4 Dec 2026.
 
 Big Night Live is a music venue in Boston listed on soundcheck. 8 upcoming gigs, with line-ups including Chris Lake, Eric Prydz, Kastra and KREAM and 1 more. See dates, start times and who's playing. 110 Causeway St, Boston, MA 02114, USA.
 
@@ -21,4 +21,4 @@ Big Night Live is a music venue in Boston listed on soundcheck. 8 upcoming gigs,
 
 110 Causeway St, Boston, MA 02114, USA, Boston
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/boston/club/big-night-live/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/boston/club/big-night-live/)*

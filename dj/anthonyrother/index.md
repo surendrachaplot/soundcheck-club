@@ -1,6 +1,6 @@
 # Anthony Rother
 
-Anthony Rother is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at RSO.BERLIN, Berlin on Sat, 5 Dec 2026.
+Anthony Rother is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at RSO.BERLIN, Berlin on Sat, 5 Dec 2026.
 
 Anthony Rother is a techno and electro artist based in Germany, with 99 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 44 more. Often billed alongside Helena Hauff, Asymptote and DJ MELL G. Next up: RSO.BERLIN, Berlin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Anthony Rother is a techno and electro artist based in Germany, with 99 gigs on 
 
 Helena Hauff, Asymptote, DJ MELL G
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anthonyrother/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anthonyrother/)*

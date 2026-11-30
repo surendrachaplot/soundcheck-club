@@ -1,6 +1,6 @@
 # Hakim.
 
-Hakim. is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Nyapi, Seoul on Thu, 17 Dec 2026.
+Hakim. is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Nyapi, Seoul on Thu, 17 Dec 2026.
 
 Hakim. is a techno and electro artist based in South Korea, with 39 gigs on soundcheck across Bangkok, Hong Kong, New York City and Seoul and 1 more. Often billed alongside Kyuchan, .2ndfloor and Minkyu. Next up: Nyapi, Seoul on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ Hakim. is a techno and electro artist based in South Korea, with 39 gigs on soun
 
 Kyuchan, .2ndfloor, Minkyu
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hakim./)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hakim./)*

@@ -1,6 +1,6 @@
 # Celeste
 
-Celeste is a music venue in Vienna with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "sama recordings pres. s c h w e b e n" on Sat, 19 Dec 2026.
+Celeste is a music venue in Vienna with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "sama recordings pres. s c h w e b e n" on Sat, 19 Dec 2026.
 
 Celeste is a music venue in Vienna listed on soundcheck. 2 upcoming gigs, with line-ups including Alexandra Marr, Ambient Animal, Boogaloo Steve and Flying Horstman and 1 more. See dates, start times and who's playing. Hamburgerstrasse 18, 1050 Vienna; Austria.
 
@@ -15,4 +15,4 @@ Celeste is a music venue in Vienna listed on soundcheck. 2 upcoming gigs, with l
 
 Hamburgerstrasse 18, 1050 Vienna; Austria, Vienna
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/celeste/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/celeste/)*

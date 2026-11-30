@@ -1,6 +1,6 @@
 # Joe Claussell
 
-Joe Claussell is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Salon Daomé, Montreal on Sat, 12 Dec 2026.
+Joe Claussell is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Salon Daomé, Montreal on Sat, 12 Dec 2026.
 
 Joe Claussell is a house and deep house artist based in United States of America, with 101 gigs on soundcheck across Adelaide, Amsterdam, Athens and Atlanta and 29 more. Often billed alongside Danny Krivit, Francois K and Ron Trent. Next up: Salon Daomé, Montreal on Sat 12 Dec.
 
@@ -28,4 +28,4 @@ Joe Claussell is a house and deep house artist based in United States of America
 
 Danny Krivit, Francois K, Ron Trent
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joeclaussell/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joeclaussell/)*

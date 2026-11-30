@@ -1,6 +1,6 @@
 # Toldi Klub
 
-Toldi Klub is a music venue in Budapest with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "INTECH STUDIO - ZONA Release" on Tue, 1 Dec 2026.
+Toldi Klub is a music venue in Budapest with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "INTECH STUDIO - ZONA Release" on Tue, 1 Dec 2026.
 
 Toldi Klub is a music venue in Budapest listed on soundcheck. 8 upcoming gigs, with line-ups including AIRKEY, Chrom, Cvrdwell and Daniel Santiago and 2 more. See dates, start times and who's playing. Bajcsy-Zsilinszky út 36-38, 1054 Budapest.
 
@@ -21,4 +21,4 @@ Toldi Klub is a music venue in Budapest listed on soundcheck. 8 upcoming gigs, w
 
 Bajcsy-Zsilinszky út 36-38, 1054 Budapest, Budapest
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/toldi-klub/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/toldi-klub/)*

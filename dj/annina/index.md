@@ -1,6 +1,6 @@
 # Annina
 
-Annina is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Doggy Klœb, Malaga on Sun, 6 Dec 2026.
+Annina is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Doggy Klœb, Malaga on Sun, 6 Dec 2026.
 
 Annina is a house and techno artist based in Germany, with 115 gigs on soundcheck across Barcelona, Berlin, Brussels and Copenhagen and 9 more. Often billed alongside Scoopsi, Papa K and Jonaku (DE). Next up: Doggy Klœb, Malaga on Sun 6 Dec.
 
@@ -27,4 +27,4 @@ Annina is a house and techno artist based in Germany, with 115 gigs on soundchec
 
 Scoopsi, Papa K, Jonaku (DE)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/annina/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/annina/)*

@@ -1,6 +1,6 @@
 # Idriss D
 
-Idriss D is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Macarena Club, Barcelona on Mon, 30 Nov 2026.
+Idriss D is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Macarena Club, Barcelona on Mon, 30 Nov 2026.
 
 Idriss D is a house and techno artist based in Italy, with 117 gigs on soundcheck across Amsterdam, Baltimore, Barcelona and Berlin and 24 more. Often billed alongside Carl Craig, Jo-Sie and Moodymann. Next up: Macarena Club, Barcelona on Mon 30 Nov.
 
@@ -27,4 +27,4 @@ Idriss D is a house and techno artist based in Italy, with 117 gigs on soundchec
 
 Carl Craig, Jo-Sie, Moodymann
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/idrissd/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/idrissd/)*

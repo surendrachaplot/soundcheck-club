@@ -1,6 +1,6 @@
 # Krijka
 
-Krijka is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at teller, Seoul on Sat, 19 Dec 2026.
+Krijka is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at teller, Seoul on Sat, 19 Dec 2026.
 
 Krijka is a techno and house artist based in France, with 158 gigs on soundcheck across Bangkok, Barcelona, Berlin and Brussels and 10 more. Often billed alongside Mihak, Lyumin and Oho.. Next up: teller, Seoul on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Krijka is a techno and house artist based in France, with 158 gigs on soundcheck
 
 Mihak, Lyumin, Oho.
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/krijka-fr/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/krijka-fr/)*

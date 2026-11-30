@@ -1,6 +1,6 @@
 # Lustwell
 
-Lustwell is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Loom Lounge, Sydney on Thu, 3 Dec 2026.
+Lustwell is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Loom Lounge, Sydney on Thu, 3 Dec 2026.
 
 Lustwell is a house and techno artist based in Australia, with 7 gigs on soundcheck across Sydney. Often billed alongside TIISHA, DAUG and DAYZZI. Next up: Loom Lounge, Sydney on Thu 3 Dec.
 
@@ -23,4 +23,4 @@ Lustwell is a house and techno artist based in Australia, with 7 gigs on soundch
 
 TIISHA, DAUG, DAYZZI
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lustwell/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lustwell/)*

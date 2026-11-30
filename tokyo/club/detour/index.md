@@ -1,18 +1,22 @@
 # DeTour
 
-DeTour is a music venue in Tokyo with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "DT TUESDAY" on Tue, 1 Dec 2026.
+DeTour is a music venue in Tokyo with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "DT TUESDAY" on Tue, 1 Dec 2026.
 
-DeTour is a music venue in Tokyo listed on soundcheck. 2 upcoming gigs, with line-ups including ASIN, BEPPU, bloodymarii and Kousei Muraki. See dates, start times and who's playing. B1 8-8 Uguisudani-Chu, Shibuya-Ku, Tokyo, 150-0032.
+DeTour is a music venue in Tokyo listed on soundcheck. 6 upcoming gigs, with line-ups including ASIN, BEPPU, bloodymarii and FILM and 2 more. See dates, start times and who's playing. B1 8-8 Uguisudani-Chu, Shibuya-Ku, Tokyo, 150-0032.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
 | Tue, 1 Dec 2026 | DT TUESDAY | BEPPU |
+| Fri, 4 Dec 2026 | DT Four-on-the-floor SESSION | BEPPU, FILM, SEIichiro Mitsuma |
+| Sat, 5 Dec 2026 | DT MIX SESSION | BEPPU |
+| Sun, 6 Dec 2026 | TECHNOTES | BEPPU |
 | Tue, 15 Dec 2026 | SLXZZA / HARDTECHNO & HARDCORE / 160+ BPM | ASIN, Kousei Muraki, bloodymarii |
+| Fri, 18 Dec 2026 | Psychedelic Stream |  |
 
 ## Address
 
 B1 8-8 Uguisudani-Chu, Shibuya-Ku, Tokyo, 150-0032, Tokyo
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/detour/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/detour/)*

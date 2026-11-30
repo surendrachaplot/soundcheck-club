@@ -1,6 +1,6 @@
 # RYOHEI
 
-RYOHEI is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Mafali Cafe, Okinawa on Fri, 8 Jan 2027.
+RYOHEI is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mafali Cafe, Okinawa on Fri, 8 Jan 2027.
 
 RYOHEI is a techno and house artist based in Japan, with 333 gigs on soundcheck across Okinawa and Tokyo. Often billed alongside Osamu M, RINALUCKY and SUETSUGU. Next up: Mafali Cafe, Okinawa on Fri 8 Jan.
 
@@ -25,4 +25,4 @@ RYOHEI is a techno and house artist based in Japan, with 333 gigs on soundcheck 
 
 Osamu M, RINALUCKY, SUETSUGU
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ryohei/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ryohei/)*

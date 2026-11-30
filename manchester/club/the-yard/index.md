@@ -1,6 +1,6 @@
 # The Yard
 
-The Yard is a music venue in Manchester with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Litronix live + Shunt Volta & Girls Who Play Records" on Sat, 23 Jan 2027.
+The Yard is a music venue in Manchester with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Litronix live + Shunt Volta & Girls Who Play Records" on Sat, 23 Jan 2027.
 
 The Yard is a music venue in Manchester listed on soundcheck. 2 upcoming gigs, with line-ups including Shunt Voltage, Unai Trotti and Z@p. See dates, start times and who's playing. 11 Bent Street, Manchester M8 8NF.
 
@@ -15,4 +15,4 @@ The Yard is a music venue in Manchester listed on soundcheck. 2 upcoming gigs, w
 
 11 Bent Street, Manchester M8 8NF, Manchester
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/the-yard/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/the-yard/)*

@@ -1,14 +1,13 @@
 # Love Language
 
-Love Language is a House and Ballroom artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Departamento, Mexico City on Wed, 25 Nov 2026.
+Love Language is a House and Ballroom artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Double Whammy, Auckland on Sun, 10 Jan 2027.
 
-Love Language is a house and ballroom artist based in New Zealand, with 28 gigs on soundcheck across Auckland, Boston, Mexico City and Montreal and 2 more. Often billed alongside Pablo Miya, Ritmonzón and DECO (MX). Next up: Departamento, Mexico City on Wed 25 Nov.
+Love Language is a house and ballroom artist based in New Zealand, with 28 gigs on soundcheck across Auckland, Boston, Mexico City and Montreal and 2 more. Often billed alongside Pablo Miya, Ritmonzón and DECO (MX). Next up: Double Whammy, Auckland on Sun 10 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 25 Nov 2026 | Departamento | Mexico City |
 | Sun, 10 Jan 2027 | Double Whammy | Auckland |
 
 ## Recently played
@@ -26,4 +25,4 @@ Love Language is a house and ballroom artist based in New Zealand, with 28 gigs 
 
 Pablo Miya, Ritmonzón, DECO (MX)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lovelanguage/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lovelanguage/)*

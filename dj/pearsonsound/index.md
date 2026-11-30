@@ -1,6 +1,6 @@
 # Pearson Sound
 
-Pearson Sound is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Palais, London on Sat, 19 Dec 2026.
+Pearson Sound is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Palais, London on Sat, 19 Dec 2026.
 
 Pearson Sound is a techno and bass artist based in United Kingdom, with 107 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Barcelona and 47 more. Often billed alongside Ben UFO, Pangaea and Peach. Next up: Palais, London on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Pearson Sound is a techno and bass artist based in United Kingdom, with 107 gigs
 
 Ben UFO, Pangaea, Peach
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pearsonsound/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pearsonsound/)*

@@ -1,6 +1,6 @@
 # Electric Studios
 
-Electric Studios is a music venue in Sheffield with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "L.P. Rhythm" on Sat, 6 Feb 2027.
+Electric Studios is a music venue in Sheffield with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "L.P. Rhythm" on Sat, 6 Feb 2027.
 
 Electric Studios is a music venue in Sheffield listed on soundcheck. 1 upcoming gig, with line-ups including L.P. Rhythm. See dates, start times and who's playing. 6 Leadmill Road, Sheffield, S1 4SE.
 
@@ -14,4 +14,4 @@ Electric Studios is a music venue in Sheffield listed on soundcheck. 1 upcoming 
 
 6 Leadmill Road, Sheffield, S1 4SE, Sheffield
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/sheffield/club/electric-studios/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/sheffield/club/electric-studios/)*

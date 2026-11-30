@@ -1,6 +1,6 @@
 # Baby Rollén
 
-Baby Rollén is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at radial, London on Sat, 5 Dec 2026.
+Baby Rollén is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at radial, London on Sat, 5 Dec 2026.
 
 Baby Rollén is a house and tech house artist based in United Kingdom, with 43 gigs on soundcheck across Aberdeen, Amsterdam, Berlin and Brighton and 7 more. Often billed alongside Jive Talk, Make A Dance and A For Alpha. Next up: radial, London on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Baby Rollén is a house and tech house artist based in United Kingdom, with 43 g
 
 Jive Talk, Make A Dance, A For Alpha
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/babyrollen/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/babyrollen/)*

@@ -1,6 +1,6 @@
 # Ejdm
 
-Ejdm is a Drum & Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Cross Club, Prague on Fri, 4 Dec 2026.
+Ejdm is a Drum & Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Cross Club, Prague on Fri, 4 Dec 2026.
 
 Ejdm is a drum & bass and techno artist based in Czech Republic, with 48 gigs on soundcheck across Prague. Often billed alongside Plus One, Patricio Strix and NFKS. Next up: Cross Club, Prague on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Ejdm is a drum & bass and techno artist based in Czech Republic, with 48 gigs on
 
 Plus One (1), Patricio Strix, NFKS
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ejdm/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ejdm/)*

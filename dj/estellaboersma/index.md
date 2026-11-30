@@ -1,6 +1,6 @@
 # Estella Boersma
 
-Estella Boersma is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Bassement, Madrid on Fri, 4 Dec 2026.
+Estella Boersma is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Bassement, Madrid on Fri, 4 Dec 2026.
 
 Estella Boersma is a techno and house artist based in Germany, with 211 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 79 more. Often billed alongside Patrick Mason, Cera Khin and Daria Kolosova. Next up: The Bassement, Madrid on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Estella Boersma is a techno and house artist based in Germany, with 211 gigs on 
 
 Patrick Mason, Cera Khin, Daria Kolosova
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/estellaboersma/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/estellaboersma/)*

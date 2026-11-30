@@ -1,14 +1,13 @@
 # Basing House
 
-Basing House is a music venue in London with 18 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Lady Gaga Tribute by Carrie Fern Live" on Sun, 29 Nov 2026.
+Basing House is a music venue in London with 17 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "YOUR MUM'S HOUSE" on Thu, 3 Dec 2026.
 
-Basing House is a music venue in London listed on soundcheck. 18 upcoming gigs, with line-ups including Alexandra (UK), Anti Unreal, B3 and Danny Owen and 2 more. See dates, start times and who's playing. 25 Kingsland Road; Shoreditch; London E2 8AA; United Kingdom.
+Basing House is a music venue in London listed on soundcheck. 17 upcoming gigs, with line-ups including Alexandra (UK), Anti Unreal, B3 and Danny Owen and 2 more. See dates, start times and who's playing. 25 Kingsland Road; Shoreditch; London E2 8AA; United Kingdom.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Lady Gaga Tribute by Carrie Fern Live |  |
 | Thu, 3 Dec 2026 | YOUR MUM'S HOUSE |  |
 | Fri, 4 Dec 2026 | NON STOP NOSTALGIA | Jon E Cash |
 | Sat, 5 Dec 2026 | dnb family: winter session | Anti Unreal, Fatale, Jirani (2), Pinks, Wilman |
@@ -18,9 +17,10 @@ Basing House is a music venue in London listed on soundcheck. 18 upcoming gigs, 
 | Sat, 12 Dec 2026 | Sam Supplier 'FREE XMAS PAYBACK PARTY' | Sam Supplier |
 | Sun, 13 Dec 2026 | [CANCELLED] Oasish – The Uk's No.1 & Multi-Award-Winning Oasis Tribute |  |
 | Thu, 17 Dec 2026 | YOUR MUM'S HOUSE |  |
+| Fri, 18 Dec 2026 | Rise Free Christmas Special | Danny Owen, Jerome Six, Kye Refix, Shenin Amara |
 
 ## Address
 
 25 Kingsland Road; Shoreditch; London E2 8AA; United Kingdom, London
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/basing-house/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/basing-house/)*

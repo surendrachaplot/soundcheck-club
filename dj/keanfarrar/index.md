@@ -1,6 +1,6 @@
 # Kean Farrar
 
-Kean Farrar is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Studio 1111, Berlin on Sat, 5 Dec 2026.
+Kean Farrar is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Studio 1111, Berlin on Sat, 5 Dec 2026.
 
 Kean Farrar is a house and techno artist based in Germany, with 21 gigs on soundcheck across Berlin, Hannover, Madrid and Milan. Often billed alongside bluete2k, RIP Swirl and Yung Prado. Next up: Studio 1111, Berlin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Kean Farrar is a house and techno artist based in Germany, with 21 gigs on sound
 
 bluete2k, RIP Swirl, Yung Prado
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/keanfarrar/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/keanfarrar/)*

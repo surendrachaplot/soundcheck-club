@@ -1,6 +1,6 @@
 # Miss Pia
 
-Miss Pia is a Ghetto Tech and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Garage Noord, Amsterdam on Thu, 3 Dec 2026.
+Miss Pia is a Ghetto Tech and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Garage Noord, Amsterdam on Thu, 3 Dec 2026.
 
 Miss Pia is a ghetto tech and techno artist, with 3 gigs on soundcheck across Amsterdam. Often billed alongside Jacques Senang, djka leva and ALEC. Next up: Garage Noord, Amsterdam on Thu 3 Dec.
 
@@ -19,4 +19,4 @@ Miss Pia is a ghetto tech and techno artist, with 3 gigs on soundcheck across Am
 
 Jacques Senang, djka leva, ALEC (2)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/misspia/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/misspia/)*

@@ -1,6 +1,6 @@
 # Suze Ijó
 
-Suze Ijó is a House and Disco artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Palais, London on Sat, 5 Dec 2026.
+Suze Ijó is a House and Disco artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Palais, London on Sat, 5 Dec 2026.
 
 Suze Ijó is a house and disco artist based in Netherlands, with 233 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Auckland and 59 more. Often billed alongside Gabrielle Kwarteng, Fafi Abdel Nour and CARISTA. Next up: Palais, London on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Suze Ijó is a house and disco artist based in Netherlands, with 233 gigs on sou
 
 Gabrielle Kwarteng, Fafi Abdel Nour, CARISTA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/suzeijo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/suzeijo/)*

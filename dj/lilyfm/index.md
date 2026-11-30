@@ -1,6 +1,6 @@
 # Lily FM
 
-Lily FM is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Loom Lounge, Sydney on Thu, 3 Dec 2026.
+Lily FM is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Loom Lounge, Sydney on Thu, 3 Dec 2026.
 
 Lily FM is a house and techno artist based in Australia, with 42 gigs on soundcheck across Sydney. Often billed alongside Jane Decks, DAUG and Bouki. Next up: Loom Lounge, Sydney on Thu 3 Dec.
 
@@ -27,4 +27,4 @@ Lily FM is a house and techno artist based in Australia, with 42 gigs on soundch
 
 Jane Decks, DAUG, Bouki
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lilyfm/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lilyfm/)*

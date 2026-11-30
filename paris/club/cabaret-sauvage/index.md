@@ -1,6 +1,6 @@
 # Cabaret Sauvage
 
-Cabaret Sauvage is a music venue in Paris with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "¡AMOUR COSMIQUE - Hors Serie 5e element" on Fri, 4 Dec 2026.
+Cabaret Sauvage is a music venue in Paris with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "¡AMOUR COSMIQUE - Hors Serie 5e element" on Fri, 4 Dec 2026.
 
 Cabaret Sauvage is a music venue in Paris listed on soundcheck. 4 upcoming gigs, with line-ups including Automatic Writing, Domi (FR), El Hey and Laurence Guy and 2 more. See dates, start times and who's playing. 211 Avenue Jean Jaurès; 75019; Paris; France.
 
@@ -17,4 +17,4 @@ Cabaret Sauvage is a music venue in Paris listed on soundcheck. 4 upcoming gigs,
 
 211 Avenue Jean Jaurès; 75019; Paris; France, Paris
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/paris/club/cabaret-sauvage/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/paris/club/cabaret-sauvage/)*

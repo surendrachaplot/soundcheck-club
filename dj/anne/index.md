@@ -1,14 +1,13 @@
 # ANNĒ
 
-ANNĒ is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
+ANNĒ is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
-ANNĒ is a techno and house artist based in Greece, with 225 gigs on soundcheck across Alicante, Amsterdam, Antwerp and Athens and 75 more. Often billed alongside SHDW, Sera J and Alarico. Next up: Lardner Park, Melbourne on Fri 27 Nov.
+ANNĒ is a techno and house artist based in Greece, with 225 gigs on soundcheck across Alicante, Amsterdam, Antwerp and Athens and 75 more. Often billed alongside SHDW, Sera J and Alarico. Next up: Factory Town, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Lardner Park | Melbourne |
 | Wed, 2 Dec 2026 | Factory Town | Miami |
 | Wed, 2 Dec 2026 | Factory Town | Miami |
 | Sat, 5 Dec 2026 | Telekom Center Athens | Athens |
@@ -34,4 +33,4 @@ ANNĒ is a techno and house artist based in Greece, with 225 gigs on soundcheck 
 
 SHDW, Sera J, Alarico
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anne/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anne/)*

@@ -1,6 +1,6 @@
 # Dismantle
 
-Dismantle is a Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Razzmatazz, Barcelona on Sat, 5 Dec 2026.
+Dismantle is a Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Razzmatazz, Barcelona on Sat, 5 Dec 2026.
 
 Dismantle is a drum & bass artist based in United Kingdom, with 3 gigs on soundcheck across Barcelona, Brighton and Melbourne. Often billed alongside Ana Alves, Aura Nox and Big Ang. Next up: Razzmatazz, Barcelona on Sat 5 Dec.
 
@@ -19,4 +19,4 @@ Dismantle is a drum & bass artist based in United Kingdom, with 3 gigs on soundc
 
 Ana Alves, Aura Nox, Big Ang
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dismantle/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dismantle/)*

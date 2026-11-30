@@ -1,13 +1,14 @@
 # Cousin
 
-Cousin is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Eagle Ridge Event Park, Tallarook, Victoria on Fri, 26 Mar 2027.
+Cousin is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Modeci, Seoul on Sat, 5 Dec 2026.
 
-Cousin is a techno and house artist based in Australia, with 106 gigs on soundcheck across Adelaide, Amsterdam, Athens and Auckland and 28 more. Often billed alongside DJ Fart in the Club, Kia (AU) and D-Grade. Next up: TBA - Eagle Ridge Event Park, Tallarook, Victoria on Fri 26 Mar.
+Cousin is a techno and house artist based in Australia, with 107 gigs on soundcheck across Adelaide, Amsterdam, Athens and Auckland and 29 more. Often billed alongside DJ Fart in the Club, Kia (AU) and D-Grade. Next up: Modeci, Seoul on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Modeci | Seoul |
 | Fri, 26 Mar 2027 | TBA - Eagle Ridge Event Park, Tallarook | Victoria |
 
 ## Recently played
@@ -25,4 +26,4 @@ Cousin is a techno and house artist based in Australia, with 106 gigs on soundch
 
 DJ Fart in the Club, Kia (AU), D-Grade
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cousin/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cousin/)*

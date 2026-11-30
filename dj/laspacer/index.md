@@ -1,6 +1,6 @@
 # La Spacer
 
-La Spacer is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Cellblock Chicago, Chicago on Sat, 19 Dec 2026.
+La Spacer is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Cellblock Chicago, Chicago on Sat, 19 Dec 2026.
 
 La Spacer is a techno and house artist based in United States of America, with 48 gigs on soundcheck across Baltimore, Chicago, Detroit and Miami. Often billed alongside CQQCHiFRUIT, Chachi Guerrero and Flores Negras. Next up: Cellblock Chicago, Chicago on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ La Spacer is a techno and house artist based in United States of America, with 4
 
 CQQCHiFRUIT, Chachi Guerrero, Flores Negras
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/laspacer/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/laspacer/)*

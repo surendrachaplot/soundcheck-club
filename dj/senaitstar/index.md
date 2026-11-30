@@ -1,14 +1,15 @@
 # senaitstar
 
-senaitstar is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Void Club, Berlin on Sat, 12 Dec 2026.
+senaitstar is a Trance and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Void Club, Berlin on Sat, 12 Dec 2026.
 
-senaitstar is a trance and techno artist based in Germany, with 18 gigs on soundcheck across Berlin. Often billed alongside MILANCHOLIE, Zukunftsfritze and DJ Jetset. Next up: Void Club, Berlin on Sat 12 Dec.
+senaitstar is a trance and techno artist based in Germany, with 19 gigs on soundcheck across Berlin. Often billed alongside MILANCHOLIE, Zukunftsfritze and DJ Jetset. Next up: Void Club, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Void Club | Berlin |
+| Fri, 18 Dec 2026 | PKH Warehouse | Berlin |
 | Fri, 29 Jan 2027 | Lokschuppen Berlin | Berlin |
 
 ## Recently played
@@ -26,4 +27,4 @@ senaitstar is a trance and techno artist based in Germany, with 18 gigs on sound
 
 MILANCHOLIE, Zukunftsfritze, DJ Jetset
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/senaitstar/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/senaitstar/)*

@@ -1,6 +1,6 @@
 # Kaiku
 
-Kaiku is a music venue in Helsinki with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "pearl: Quelza (FR)" on Fri, 4 Dec 2026.
+Kaiku is a music venue in Helsinki with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "pearl: Quelza (FR)" on Fri, 4 Dec 2026.
 
 Kaiku is a music venue in Helsinki listed on soundcheck. 3 upcoming gigs, with line-ups including babybel, Katerina, Lil Tony and Mary Young and 2 more. See dates, start times and who's playing. Kaikukatu 4; 00530 Helsinki; Finland.
 
@@ -16,4 +16,4 @@ Kaiku is a music venue in Helsinki listed on soundcheck. 3 upcoming gigs, with l
 
 Kaikukatu 4; 00530 Helsinki; Finland, Helsinki
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/helsinki/club/kaiku/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/helsinki/club/kaiku/)*

@@ -1,6 +1,6 @@
 # Berunth
 
-Berunth is a House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Golden Gate, Berlin on Fri, 11 Dec 2026.
+Berunth is a House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Golden Gate, Berlin on Fri, 11 Dec 2026.
 
 Berunth is a house artist based in Germany, with 13 gigs on soundcheck across Berlin. Often billed alongside HAMZA, Dyslexi and Ciao 3lla. Next up: Golden Gate, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Berunth is a house artist based in Germany, with 13 gigs on soundcheck across Be
 
 HAMZA, Dyslexi, Ciao 3lla
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/berunth/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/berunth/)*

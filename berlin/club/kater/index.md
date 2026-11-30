@@ -1,6 +1,6 @@
 # Kater
 
-Kater is a music venue in Berlin with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "49 Katzen... tanzen auf'm Tisch" on Sat, 28 Nov 2026.
+Kater is a music venue in Berlin with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "49 Katzen... tanzen auf'm Tisch" on Sat, 28 Nov 2026.
 
 Kater is a music venue in Berlin listed on soundcheck. 11 upcoming gigs, with line-ups including Nadine Hennig, Acid Pauli, Aimé You and Aio and 2 more. See dates, start times and who's playing. Holzmarktstrasse 25, 10243 Berlin.
 
@@ -23,4 +23,4 @@ Kater is a music venue in Berlin listed on soundcheck. 11 upcoming gigs, with li
 
 Holzmarktstrasse 25, 10243 Berlin, Berlin
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/kater/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/kater/)*

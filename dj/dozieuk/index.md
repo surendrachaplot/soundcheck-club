@@ -1,14 +1,13 @@
 # dozie
 
-dozie is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
+dozie is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Second Story Studios, Melbourne on Sat, 26 Dec 2026.
 
-dozie is a house and electronica artist based in United Kingdom, with 27 gigs on soundcheck across Melbourne. Often billed alongside Slumdog, DJ Optimism and Kailyn Crabbe. Next up: Lardner Park, Melbourne on Fri 27 Nov.
+dozie is a house and electronica artist based in United Kingdom, with 27 gigs on soundcheck across Melbourne. Often billed alongside Slumdog, DJ Optimism and Kailyn Crabbe. Next up: Second Story Studios, Melbourne on Sat 26 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Lardner Park | Melbourne |
 | Sat, 26 Dec 2026 | Second Story Studios | Melbourne |
 
 ## Recently played
@@ -26,4 +25,4 @@ dozie is a house and electronica artist based in United Kingdom, with 27 gigs on
 
 Slumdog, DJ Optimism, Kailyn Crabbe
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dozieuk/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dozieuk/)*

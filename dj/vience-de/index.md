@@ -1,6 +1,6 @@
 # Viénce
 
-Viénce is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Secret location Neuköln, Berlin on Thu, 31 Dec 2026.
+Viénce is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Secret location Neuköln, Berlin on Thu, 31 Dec 2026.
 
 Viénce is a house and techno artist based in Netherlands, with 22 gigs on soundcheck across Amsterdam, Berlin, Lisbon and Netherlands. Often billed alongside Otal, SELESSA T. and CBR (Berlin). Next up: TBA - Secret location Neuköln, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Viénce is a house and techno artist based in Netherlands, with 22 gigs on sound
 
 Otal, SELESSA T., CBR (Berlin)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vience-de/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vience-de/)*

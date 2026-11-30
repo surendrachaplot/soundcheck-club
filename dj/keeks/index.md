@@ -1,6 +1,6 @@
 # Keeks
 
-Keeks is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Village Underground, London on Thu, 3 Dec 2026.
+Keeks is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Village Underground, London on Thu, 3 Dec 2026.
 
 Keeks is a techno and house artist based in United Kingdom, with 11 gigs on soundcheck across London, Nottingham and Portland. Often billed alongside Evil Woman, Mush Love (UK) and soapy. Next up: Village Underground, London on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Keeks is a techno and house artist based in United Kingdom, with 11 gigs on soun
 
 Evil Woman, Mush Love (UK), soapy
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/keeks/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/keeks/)*

@@ -1,6 +1,6 @@
 # Maceo Plex
 
-Maceo Plex is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Concourse Project, Austin on Fri, 4 Dec 2026.
+Maceo Plex is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Concourse Project, Austin on Fri, 4 Dec 2026.
 
 Maceo Plex is a techno and house artist based in United States of America, with 213 gigs on soundcheck across Amsterdam, Andorra, Athens and Austin and 62 more. Often billed alongside Seth Troxler, Adam Beyer and Raxon. Next up: The Concourse Project, Austin on Fri 4 Dec.
 
@@ -32,4 +32,4 @@ Maceo Plex is a techno and house artist based in United States of America, with 
 
 Seth Troxler, Adam Beyer, Raxon
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maceoplex/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maceoplex/)*

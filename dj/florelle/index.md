@@ -1,6 +1,6 @@
 # Florelle
 
-Florelle is a Trance and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at ://about blank, Berlin on Fri, 4 Dec 2026.
+Florelle is a Trance and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at ://about blank, Berlin on Fri, 4 Dec 2026.
 
 Florelle is a trance and techno artist based in Germany, with 29 gigs on soundcheck across Berlin, Frankfurt and Paris. Often billed alongside DJ Henk, subga and bbymeister. Next up: ://about blank, Berlin on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Florelle is a trance and techno artist based in Germany, with 29 gigs on soundch
 
 DJ Henk, subga, bbymeister
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/florelle/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/florelle/)*

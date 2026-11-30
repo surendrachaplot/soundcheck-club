@@ -1,6 +1,6 @@
 # The Broadcaster
 
-The Broadcaster is a music venue in London with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Harrison" on Fri, 4 Dec 2026.
+The Broadcaster is a music venue in London with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Harrison" on Fri, 4 Dec 2026.
 
 The Broadcaster is a music venue in London listed on soundcheck. 4 upcoming gigs, with line-ups including Jason Bye and Tristan Ingram. See dates, start times and who's playing. 89 Wood Ln, London W12 7FX.
 
@@ -17,4 +17,4 @@ The Broadcaster is a music venue in London listed on soundcheck. 4 upcoming gigs
 
 89 Wood Ln, London W12 7FX, London
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-broadcaster/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-broadcaster/)*

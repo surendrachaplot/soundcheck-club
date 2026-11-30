@@ -1,6 +1,6 @@
 # Marsman
 
-Marsman is a Italo Disco and Electro artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Ankali & Planeta Za, Prague on Fri, 11 Dec 2026.
+Marsman is a Italo Disco and Electro artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Ankali & Planeta Za, Prague on Fri, 11 Dec 2026.
 
 Marsman is an italo disco and electro artist based in Netherlands, with 121 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 31 more. Often billed alongside I-F, David Vunk and Esther Dune. Next up: Ankali & Planeta Za, Prague on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Marsman is an italo disco and electro artist based in Netherlands, with 121 gigs
 
 I-F, David Vunk, Esther Dune
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marsman/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marsman/)*

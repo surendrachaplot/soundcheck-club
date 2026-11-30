@@ -1,6 +1,6 @@
 # Trancestrudel
 
-Trancestrudel is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at OST, Berlin on Sat, 19 Dec 2026.
+Trancestrudel is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at OST, Berlin on Sat, 19 Dec 2026.
 
 Trancestrudel is a techno and trance artist based in Germany, with 86 gigs on soundcheck across Berlin, Cologne, Düsseldorf and Freiburg and 3 more. Often billed alongside Filialleiter, DTEXX and SIKXTO. Next up: OST, Berlin on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Trancestrudel is a techno and trance artist based in Germany, with 86 gigs on so
 
 Filialleiter, DTEXX, SIKXTO
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/trancestrudel/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/trancestrudel/)*

@@ -1,6 +1,6 @@
 # Leefia
 
-Leefia is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Disco Eddie's, Tokyo on Wed, 23 Dec 2026.
+Leefia is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Disco Eddie's, Tokyo on Wed, 23 Dec 2026.
 
 Leefia is a techno and house artist based in Japan, with 67 gigs on soundcheck across Tokyo. Often billed alongside SIGNAL (JP), Kengo Yuasa and Mamazu. Next up: Disco Eddie's, Tokyo on Wed 23 Dec.
 
@@ -25,4 +25,4 @@ Leefia is a techno and house artist based in Japan, with 67 gigs on soundcheck a
 
 SIGNAL (JP), Kengo Yuasa, Mamazu
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/leefia/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/leefia/)*

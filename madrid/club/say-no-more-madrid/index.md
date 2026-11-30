@@ -1,6 +1,6 @@
 # Say No More Madrid
 
-Say No More Madrid is a music venue in Madrid with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Lulú Showcase - Club Night" on Thu, 3 Dec 2026.
+Say No More Madrid is a music venue in Madrid with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Lulú Showcase - Club Night" on Thu, 3 Dec 2026.
 
 Say No More Madrid is a music venue in Madrid listed on soundcheck. 4 upcoming gigs, with line-ups including Arnau Obiols, John Heaven, Nile Fee and Tom Trago. See dates, start times and who's playing. Gran Vía, 11, Centro, 28013 Madrid.
 
@@ -17,4 +17,4 @@ Say No More Madrid is a music venue in Madrid listed on soundcheck. 4 upcoming g
 
 Gran Vía, 11, Centro, 28013 Madrid, Madrid
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/say-no-more-madrid/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/say-no-more-madrid/)*

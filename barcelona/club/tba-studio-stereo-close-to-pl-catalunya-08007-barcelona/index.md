@@ -1,8 +1,8 @@
 # TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona
 
-TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona is a music venue in Barcelona with 39 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Studio Stereo Sounds Of Barcy pres. PAULA GM" on Thu, 3 Dec 2026.
+TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona is a music venue in Barcelona with 40 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Studio Stereo Sounds Of Barcy pres. PAULA GM" on Thu, 3 Dec 2026.
 
-TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona is a music venue in Barcelona listed on soundcheck. 39 upcoming gigs, with line-ups including Adria (ES), Alexey Orlov, Alex Pott and Aman Umber and 2 more. See dates, start times and who's playing.
+TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona is a music venue in Barcelona listed on soundcheck. 40 upcoming gigs, with line-ups including Adria (ES), Alexey Orlov, Alex Pott and Aman Umber and 2 more. See dates, start times and who's playing.
 
 ## What's on
 
@@ -19,4 +19,4 @@ TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona is a music venue i
 | Sat, 19 Dec 2026 | Studio Stereo pres. Orbital showcase | Niak, Plash, Regi |
 | Thu, 24 Dec 2026 | Studio Stereo TBA |  |
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/tba-studio-stereo-close-to-pl-catalunya-08007-barcelona/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/tba-studio-stereo-close-to-pl-catalunya-08007-barcelona/)*

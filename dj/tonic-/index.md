@@ -1,14 +1,15 @@
 # TONIC
 
-TONIC is a House and Footwork artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Bossa Nova Civic Club, New York City on Sun, 6 Dec 2026.
+TONIC is a Club and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bossa Nova Civic Club, New York City on Sun, 6 Dec 2026.
 
-TONIC is a house and footwork artist based in United States of America, with 3 gigs on soundcheck across Detroit and New York City. Often billed alongside we1sman, DJ THADZ and Disc Jockey George. Next up: Bossa Nova Civic Club, New York City on Sun 6 Dec.
+TONIC is a club and house artist based in United States of America, with 4 gigs on soundcheck across Detroit and New York City. Often billed alongside we1sman, jamea. and DJ THADZ. Next up: Bossa Nova Civic Club, New York City on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 6 Dec 2026 | Bossa Nova Civic Club | New York City |
+| Sat, 30 Jan 2027 | Paris Bar | Detroit |
 
 ## Recently played
 
@@ -17,6 +18,6 @@ TONIC is a house and footwork artist based in United States of America, with 3 g
 
 ## Shares bills with
 
-we1sman, DJ THADZ, Disc Jockey George
+we1sman, jamea., DJ THADZ
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tonic-/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tonic-/)*

@@ -1,6 +1,6 @@
 # Mosaic
 
-Mosaic is a music venue in Baltimore with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "PRISM 002: GABSS" on Sat, 5 Dec 2026.
+Mosaic is a music venue in Baltimore with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "PRISM 002: GABSS" on Sat, 5 Dec 2026.
 
 Mosaic is a music venue in Baltimore listed on soundcheck. 1 upcoming gig, with line-ups including j:drive. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Mosaic is a music venue in Baltimore listed on soundcheck. 1 upcoming gig, with 
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | PRISM 002: GABSS | j:drive |
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/baltimore/club/mosaic/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/baltimore/club/mosaic/)*

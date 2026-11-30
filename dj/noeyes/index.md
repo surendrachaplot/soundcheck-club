@@ -1,6 +1,6 @@
 # NO EYES
 
-NO EYES is a Breakcore and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at club asia, Tokyo on Thu, 10 Dec 2026.
+NO EYES is a Breakcore and Electronica artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at club asia, Tokyo on Thu, 10 Dec 2026.
 
 NO EYES is a breakcore and electronica artist based in United States of America, with 8 gigs on soundcheck across Atlanta, Kyoto, New York City and Tokyo. Often billed alongside Thien Dragon, AYLAK and Aanandi. Next up: club asia, Tokyo on Thu 10 Dec.
 
@@ -24,4 +24,4 @@ NO EYES is a breakcore and electronica artist based in United States of America,
 
 Thien Dragon, AYLAK, Aanandi
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/noeyes/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/noeyes/)*

@@ -1,6 +1,6 @@
 # Hype Discoteca
 
-Hype Discoteca is a music venue in Naples with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "BACK FOR MORE, HYPE presents Angelo Ferreri, MASSIMINO LIPPOLI, CAVEGLIA" on Sat, 5 Dec 2026.
+Hype Discoteca is a music venue in Naples with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "BACK FOR MORE, HYPE presents Angelo Ferreri, MASSIMINO LIPPOLI, CAVEGLIA" on Sat, 5 Dec 2026.
 
 Hype Discoteca is a music venue in Naples listed on soundcheck. 3 upcoming gigs, with line-ups including Angelo Ferreri and David Morales. See dates, start times and who's playing.
 
@@ -12,4 +12,4 @@ Hype Discoteca is a music venue in Naples listed on soundcheck. 3 upcoming gigs,
 | Fri, 25 Dec 2026 | Mutate • XMAS Special |  |
 | Sat, 27 Feb 2027 | David Morales | David Morales |
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/naples/club/hype-discoteca/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/naples/club/hype-discoteca/)*

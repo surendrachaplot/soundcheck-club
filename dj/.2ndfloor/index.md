@@ -1,6 +1,6 @@
 # .2ndfloor
 
-.2ndfloor is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Nyapi, Seoul on Fri, 4 Dec 2026.
+.2ndfloor is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Nyapi, Seoul on Fri, 4 Dec 2026.
 
 .2ndfloor is a house and tech house artist based in South Korea, with 135 gigs on soundcheck across Seoul. Often billed alongside Lyumin, Young Sun and Mihak. Next up: Nyapi, Seoul on Fri 4 Dec.
 
@@ -26,4 +26,4 @@
 
 Lyumin, Young Sun, Mihak
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/.2ndfloor/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/.2ndfloor/)*

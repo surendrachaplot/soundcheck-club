@@ -1,6 +1,6 @@
 # XDB
 
-XDB is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at FOLD, London on Fri, 4 Dec 2026.
+XDB is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at FOLD, London on Fri, 4 Dec 2026.
 
 XDB is a techno and house artist based in Germany, with 151 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 42 more. Often billed alongside dj sweet6teen, Edward and Vera. Next up: FOLD, London on Fri 4 Dec.
 
@@ -33,4 +33,4 @@ XDB is a techno and house artist based in Germany, with 151 gigs on soundcheck a
 
 dj sweet6teen, Edward, Vera
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/xdb/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/xdb/)*

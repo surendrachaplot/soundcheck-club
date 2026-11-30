@@ -1,18 +1,19 @@
 # DJ SO
 
-DJ SO is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Budawangs, New-south-wales on Fri, 27 Nov 2026.
+DJ SO is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at WOMB, Tokyo on Fri, 4 Dec 2026.
 
-DJ SO is a techno and house artist based in Japan, with 90 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Kyoto and 16 more. Often billed alongside Yo Nishijima, LØST and Peter Van Hoesen. Next up: TBA - Budawangs, New South Wales on Fri 27 Nov.
+DJ SO is a techno and house artist based in Japan, with 91 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Kyoto and 16 more. Often billed alongside Yo Nishijima, LØST and Peter Van Hoesen. Next up: WOMB, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | TBA - Budawangs | New-south-wales |
 | Fri, 4 Dec 2026 | WOMB | Tokyo |
+| Sat, 19 Dec 2026 | Synthasia Chamber | Seoul |
 
 ## Recently played
 
+- Coil, Melbourne · Sun, 29 Nov 2026
 - TBA - Budawangs, New-south-wales · Fri, 27 Nov 2026
 - Faber, Timisoara · Fri, 20 Nov 2026
 - PBOX STND, Tokyo · Sat, 14 Nov 2026
@@ -20,10 +21,9 @@ DJ SO is a techno and house artist based in Japan, with 90 gigs on soundcheck ac
 - WOMB, Tokyo · Fri, 16 Oct 2026
 - WOMB, Tokyo · Fri, 16 Oct 2026
 - INN The Park Fukuoka, Kyushu · Fri, 2 Oct 2026
-- Traffic, Tokyo · Tue, 22 Sept 2026
 
 ## Shares bills with
 
 Yo Nishijima, LØST, Peter Van Hoesen
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djso/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djso/)*

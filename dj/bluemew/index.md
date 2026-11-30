@@ -1,6 +1,6 @@
 # BLUEMEW
 
-BLUEMEW is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Live Haus, Tokyo on Fri, 4 Dec 2026.
+BLUEMEW is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Live Haus, Tokyo on Fri, 4 Dec 2026.
 
 BLUEMEW is a bass and techno artist based in Japan, with 28 gigs on soundcheck across Seoul and Tokyo. Often billed alongside SOGI, Acrocanthosaurus and M.I.O. Next up: Live Haus, Tokyo on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ BLUEMEW is a bass and techno artist based in Japan, with 28 gigs on soundcheck a
 
 SOGI, Acrocanthosaurus, M.I.O
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bluemew/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bluemew/)*

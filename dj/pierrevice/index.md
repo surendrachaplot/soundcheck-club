@@ -1,6 +1,6 @@
 # Pierre Vice
 
-Pierre Vice is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Kater, Berlin on Thu, 31 Dec 2026.
+Pierre Vice is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kater, Berlin on Thu, 31 Dec 2026.
 
 Pierre Vice is a house and tech house artist based in Germany, with 28 gigs on soundcheck across Berlin and Budapest. Often billed alongside lievar, DJ Zurückbleiben Bitte and DJ ZBB. Next up: Kater, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Pierre Vice is a house and tech house artist based in Germany, with 28 gigs on s
 
 lievar, DJ Zurückbleiben Bitte, DJ ZBB
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pierrevice/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pierrevice/)*

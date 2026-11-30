@@ -1,6 +1,6 @@
 # TRIVEAT
 
-TRIVEAT is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at nueve cero nueve, Mexico City on Thu, 10 Dec 2026.
+TRIVEAT is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at nueve cero nueve, Mexico City on Thu, 10 Dec 2026.
 
 TRIVEAT is a house and tech house artist based in Mexico, with 10 gigs on soundcheck across Mexico City. Often billed alongside Andrreas, Dani Barbosa and Value of Time. Next up: nueve cero nueve, Mexico City on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ TRIVEAT is a house and tech house artist based in Mexico, with 10 gigs on soundc
 
 Andrreas, Dani Barbosa, Value of Time
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/triveat/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/triveat/)*

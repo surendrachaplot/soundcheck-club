@@ -1,6 +1,6 @@
 # SASHE (2)
 
-SASHE (2) is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at John Doe, Amsterdam on Sat, 12 Dec 2026.
+SASHE (2) is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at John Doe, Amsterdam on Sat, 12 Dec 2026.
 
 SASHE is a techno and industrial artist based in Netherlands, with 9 gigs on soundcheck across Amsterdam. Often billed alongside Gaya Carmeli, BVNNII and LEX LEDU. Next up: John Doe, Amsterdam on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ SASHE is a techno and industrial artist based in Netherlands, with 9 gigs on sou
 
 Gaya Carmeli, BVNNII, LEX LEDU
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sashe-2/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sashe-2/)*

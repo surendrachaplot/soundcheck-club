@@ -1,6 +1,6 @@
 # Darude
 
-Darude is a Trance and Techno artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Post Bar, Helsinki on Sat, 5 Dec 2026.
+Darude is a Trance and Techno artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Post Bar, Helsinki on Sat, 5 Dec 2026.
 
 Darude is a trance and techno artist based in Finland, with 43 gigs on soundcheck across Amsterdam, Auckland, Austin and Baltimore and 27 more. Often billed alongside ASLO, Adam Bartas and Boris Brejcha. Next up: Post Bar, Helsinki on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ Darude is a trance and techno artist based in Finland, with 43 gigs on soundchec
 
 ASLO, Adam Bartas, Boris Brejcha
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/darude/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/darude/)*

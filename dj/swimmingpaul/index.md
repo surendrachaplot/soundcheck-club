@@ -1,6 +1,6 @@
 # Swimming Paul
 
-Swimming Paul is a House and Garage artist with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Rechabite, Perth on Sat, 9 Jan 2027.
+Swimming Paul is a House and Garage artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Rechabite, Perth on Sat, 9 Jan 2027.
 
 Swimming Paul is a house and garage artist based in France, with 82 gigs on soundcheck across Amsterdam, Austin, Barcelona and Berlin and 39 more. Often billed alongside OGUZ, Alex Wann and Beltran. Next up: The Rechabite, Perth on Sat 9 Jan.
 
@@ -33,4 +33,4 @@ Swimming Paul is a house and garage artist based in France, with 82 gigs on soun
 
 OGUZ, Alex Wann, Beltran
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/swimmingpaul/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/swimmingpaul/)*

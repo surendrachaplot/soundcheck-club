@@ -1,6 +1,6 @@
 # Grant Nelson
 
-Grant Nelson is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Sankeys, Manchester on Sat, 12 Dec 2026.
+Grant Nelson is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Sankeys, Manchester on Sat, 12 Dec 2026.
 
 Grant Nelson is a house and garage artist based in United Kingdom, with 39 gigs on soundcheck across Amsterdam, Barcelona, Brighton and Dublin and 12 more. Often billed alongside Matt Jam Lamont, Steve Taylor and Trimtone. Next up: Sankeys, Manchester on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Grant Nelson is a house and garage artist based in United Kingdom, with 39 gigs 
 
 Matt Jam Lamont, Steve Taylor, Trimtone
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/grantnelson/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/grantnelson/)*

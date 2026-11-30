@@ -1,6 +1,6 @@
 # Sofia Kourtesis
 
-Sofia Kourtesis is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Baalsaal, Hamburg on Fri, 4 Dec 2026.
+Sofia Kourtesis is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Baalsaal, Hamburg on Fri, 4 Dec 2026.
 
 Sofia Kourtesis is a house and techno artist based in Peru, with 150 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 50 more. Often billed alongside Bonobo, DJ Tennis and Paula Tape. Next up: Baalsaal, Hamburg on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Sofia Kourtesis is a house and techno artist based in Peru, with 150 gigs on sou
 
 Bonobo, DJ Tennis, Paula Tape
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sofiakourtesis/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sofiakourtesis/)*

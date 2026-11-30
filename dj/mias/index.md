@@ -1,6 +1,6 @@
 # miAs
 
-miAs is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Kater, Berlin on Fri, 4 Dec 2026.
+miAs is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Kater, Berlin on Fri, 4 Dec 2026.
 
 miAs is a house and tech house artist based in Germany, with 43 gigs on soundcheck across Amsterdam, Basel, Berlin and Hamburg. Often billed alongside Peter Schumann, Sascha Cawa and Sven Dohse. Next up: Kater, Berlin on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ miAs is a house and tech house artist based in Germany, with 43 gigs on soundche
 
 Peter Schumann, Sascha Cawa, Sven Dohse
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mias/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mias/)*

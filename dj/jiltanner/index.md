@@ -1,6 +1,6 @@
 # Jil Tanner
 
-Jil Tanner is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Saalbach-Hinterglemm, Austria on Thu, 10 Dec 2026.
+Jil Tanner is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Saalbach-Hinterglemm, Austria on Thu, 10 Dec 2026.
 
 Jil Tanner is a techno and house artist based in Germany, with 43 gigs on soundcheck across Austria, Berlin, Dresden and Frankfurt and 4 more. Often billed alongside LOVRA, Felix Kröcher and Karla Blum. Next up: Saalbach-Hinterglemm, Austria on Thu 10 Dec.
 
@@ -26,4 +26,4 @@ Jil Tanner is a techno and house artist based in Germany, with 43 gigs on soundc
 
 LOVRA, Felix Kröcher, Karla Blum
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jiltanner/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jiltanner/)*

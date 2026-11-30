@@ -1,6 +1,6 @@
 # GT7
 
-GT7 is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Eventhuset, Stockholm on Thu, 31 Dec 2026.
+GT7 is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Eventhuset, Stockholm on Thu, 31 Dec 2026.
 
 GT7 is a techno and house artist based in Georgia, with 23 gigs on soundcheck across Stockholm. Often billed alongside vajiko, Billie Jo and MERILIN. Next up: Eventhuset, Stockholm on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ GT7 is a techno and house artist based in Georgia, with 23 gigs on soundcheck ac
 
 vajiko, Billie Jo, MERILIN
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gt7/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gt7/)*

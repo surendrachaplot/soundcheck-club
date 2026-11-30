@@ -1,6 +1,6 @@
 # Strategy
 
-Strategy is a Drum & Bass and Bass artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Depot Mayfield, Manchester on Thu, 10 Dec 2026.
+Strategy is a Drum & Bass and Bass artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Depot Mayfield, Manchester on Thu, 10 Dec 2026.
 
 Strategy is a drum & bass and bass artist based in United States of America, with 57 gigs on soundcheck across Auckland, Bristol, Chicago and Christchurch and 12 more. Often billed alongside Rich Reason, Chimpo and T-Man (UK). Next up: Depot Mayfield, Manchester on Thu 10 Dec.
 
@@ -27,4 +27,4 @@ Strategy is a drum & bass and bass artist based in United States of America, wit
 
 Rich Reason, Chimpo, T-Man (UK)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/strategy/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/strategy/)*

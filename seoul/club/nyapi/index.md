@@ -1,6 +1,6 @@
 # Nyapi
 
-Nyapi is a music venue in Seoul with 11 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Tool Records present Nizar Sarakbi (UA)" on Fri, 4 Dec 2026.
+Nyapi is a music venue in Seoul with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Tool Records present Nizar Sarakbi (UA)" on Fri, 4 Dec 2026.
 
 Nyapi is a music venue in Seoul listed on soundcheck. 11 upcoming gigs, with line-ups including .2ndfloor, Juncheol, Acidwork and An-i and 2 more. See dates, start times and who's playing. 187 Itaewon-ro Yongsan-gu, Seoul South Korea.
 
@@ -23,4 +23,4 @@ Nyapi is a music venue in Seoul listed on soundcheck. 11 upcoming gigs, with lin
 
 187 Itaewon-ro Yongsan-gu, Seoul South Korea, Seoul
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/nyapi/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/nyapi/)*

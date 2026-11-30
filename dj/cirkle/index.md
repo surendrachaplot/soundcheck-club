@@ -1,6 +1,6 @@
 # Cirkle
 
-Cirkle is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Astron Club, Athens on Fri, 4 Dec 2026.
+Cirkle is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Astron Club, Athens on Fri, 4 Dec 2026.
 
 Cirkle is a techno and house artist based in Greece, with 138 gigs on soundcheck across Amsterdam, Athens, Berlin and Brussels and 15 more. Often billed alongside a.metz, Até. and SALIN. Next up: Astron Club, Athens on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Cirkle is a techno and house artist based in Greece, with 138 gigs on soundcheck
 
 a.metz, Até., SALIN
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cirkle/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cirkle/)*

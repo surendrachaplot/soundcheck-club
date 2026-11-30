@@ -1,6 +1,6 @@
 # Gala (ES)
 
-Gala (ES) is a Techno and Electronica artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lasociaciøn, Madrid on Fri, 11 Dec 2026.
+Gala (ES) is a Techno and Electronica artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Lasociaciøn, Madrid on Fri, 11 Dec 2026.
 
 Gala (ES) is a techno and electronica artist based in Spain, with 25 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Madrid. Often billed alongside SYSTEMA, Baldman and Certain People. Next up: Lasociaciøn, Madrid on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Gala (ES) is a techno and electronica artist based in Spain, with 25 gigs on sou
 
 SYSTEMA, Baldman, Certain People
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gala-es/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gala-es/)*

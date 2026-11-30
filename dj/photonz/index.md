@@ -1,6 +1,6 @@
 # Photonz
 
-Photonz is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Desterro, Lisbon on Mon, 30 Nov 2026.
+Photonz is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Desterro, Lisbon on Mon, 30 Nov 2026.
 
 Photonz is a house and techno artist, with 39 gigs on soundcheck across Amsterdam, Lisbon, Paris and Porto. Often billed alongside Sibson, Yen Sung and Van Der (PT). Next up: Desterro, Lisbon on Mon 30 Nov.
 
@@ -25,4 +25,4 @@ Photonz is a house and techno artist, with 39 gigs on soundcheck across Amsterda
 
 Sibson, Yen Sung, Van Der (PT)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/photonz/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/photonz/)*

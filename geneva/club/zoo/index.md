@@ -1,6 +1,6 @@
 # Zoo
 
-Zoo is a music venue in Geneva with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "CURATED: Stef Mendesidis (live) • Alex Nantaya • Azul" on Fri, 4 Dec 2026.
+Zoo is a music venue in Geneva with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "CURATED: Stef Mendesidis (live) • Alex Nantaya • Azul" on Fri, 4 Dec 2026.
 
 Zoo is a music venue in Geneva listed on soundcheck. 9 upcoming gigs, with line-ups including AIEAIEAIE, Alex Nantaya, Antigone and Ecar and 2 more. See dates, start times and who's playing. Place des Volontaires 4; 1204, Genève; Switzerland.
 
@@ -22,4 +22,4 @@ Zoo is a music venue in Geneva listed on soundcheck. 9 upcoming gigs, with line-
 
 Place des Volontaires 4; 1204, Genève; Switzerland, Geneva
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/geneva/club/zoo/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/geneva/club/zoo/)*

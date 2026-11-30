@@ -1,6 +1,6 @@
 # babyschön
 
-babyschön is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Woodland Glade, Horseheath Racecourse, South-east on Fri, 18 Jun 2027.
+babyschön is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Woodland Glade, Horseheath Racecourse, South-east on Fri, 18 Jun 2027.
 
 babyschön is a house and acid artist based in United Kingdom, with 95 gigs on soundcheck across Amsterdam, Belgrade, Berlin and Bristol and 16 more. Often billed alongside DJ Subaru, Tia Cousins and Harry James. Next up: The Woodland Glade, Horseheath Racecourse, South East on Fri 18 Jun.
 
@@ -26,4 +26,4 @@ babyschön is a house and acid artist based in United Kingdom, with 95 gigs on s
 
 DJ Subaru, Tia Cousins, Harry James
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/babyschon/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/babyschon/)*

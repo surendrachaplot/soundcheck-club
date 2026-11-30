@@ -1,6 +1,6 @@
 # Ilario Alicante
 
-Ilario Alicante is a Tech House and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Factory Town, Miami on Fri, 4 Dec 2026.
+Ilario Alicante is a Tech House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Factory Town, Miami on Fri, 4 Dec 2026.
 
 Ilario Alicante is a tech house and techno artist based in Italy, with 215 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 39 more. Often billed alongside Marco Carola, Paco Osuna and Franky Rizardo. Next up: Factory Town, Miami on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Ilario Alicante is a tech house and techno artist based in Italy, with 215 gigs 
 
 Marco Carola, Paco Osuna, Franky Rizardo
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ilarioalicante/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ilarioalicante/)*

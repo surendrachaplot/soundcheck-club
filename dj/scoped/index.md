@@ -1,6 +1,6 @@
 # Scoped
 
-Scoped is a IDM and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sunny High, Stuttgart on Fri, 11 Dec 2026.
+Scoped is a IDM and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sunny High, Stuttgart on Fri, 11 Dec 2026.
 
 Scoped is an idm and trance artist based in Germany, with 1 gig on soundcheck across Stuttgart. Often billed alongside cola2k. Next up: Sunny High, Stuttgart on Fri 11 Dec.
 
@@ -14,4 +14,4 @@ Scoped is an idm and trance artist based in Germany, with 1 gig on soundcheck ac
 
 cola2k
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/scoped/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/scoped/)*

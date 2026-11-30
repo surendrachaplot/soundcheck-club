@@ -1,6 +1,6 @@
 # MONIXON
 
-MONIXON is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Ulotnie BAR & Street ART, Poznan on Fri, 11 Dec 2026.
+MONIXON is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ulotnie BAR & Street ART, Poznan on Fri, 11 Dec 2026.
 
 MONIXON is a house and disco artist based in Poland, with 8 gigs on soundcheck across Berlin, Poznan and Warsaw. Often billed alongside Kapote, Stump Valley and Arpy Brown. Next up: Ulotnie BAR & Street ART, Poznan on Fri 11 Dec.
 
@@ -24,4 +24,4 @@ MONIXON is a house and disco artist based in Poland, with 8 gigs on soundcheck a
 
 Kapote, Stump Valley, Arpy Brown
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/monixon/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/monixon/)*

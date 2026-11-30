@@ -1,6 +1,6 @@
 # Luuk van Dijk
 
-Luuk van Dijk is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Zumana Bali, Bali on Wed, 9 Dec 2026.
+Luuk van Dijk is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Zumana Bali, Bali on Wed, 9 Dec 2026.
 
 Luuk van Dijk is a house and tech house artist based in Netherlands, with 253 gigs on soundcheck across Amsterdam, Antwerp, Austin and Bali and 57 more. Often billed alongside Prunk, L.P. Rhythm and Max Dean. Next up: Zumana Bali, Bali on Wed 9 Dec.
 
@@ -30,4 +30,4 @@ Luuk van Dijk is a house and tech house artist based in Netherlands, with 253 gi
 
 Prunk, L.P. Rhythm, Max Dean
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/luukvandijk-nl/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/luukvandijk-nl/)*

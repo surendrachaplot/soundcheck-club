@@ -1,6 +1,6 @@
 # JUNGLE BELLS CHARITY FUNDRAISER at 1990
 
-JUNGLE BELLS CHARITY FUNDRAISER at 1990 on Sat 19 Dec, Glasgow. 1 artist: Fidget Spinner. Drum & Bass and Jungle. See the line-up on soundcheck.
+JUNGLE BELLS CHARITY FUNDRAISER at 1990 on Sat 19 Dec, Glasgow. 2 artists: Fidget Spinner and NIHASA. Drum & Bass and Jungle. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,5 +11,6 @@ JUNGLE BELLS CHARITY FUNDRAISER at 1990 on Sat 19 Dec, Glasgow. 1 artist: Fidget
 ## Line-up
 
 - Fidget Spinner
+- NIHASA (2)
 
 *Source: [soundcheck](https://soundcheck.club/e/2586381-jungle-bells-charity-fundraiser-at-1990/)*

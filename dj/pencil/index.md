@@ -1,6 +1,6 @@
 # PENCIL
 
-PENCIL is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Atlantic Sound, Barcelona on Sat, 19 Dec 2026.
+PENCIL is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Atlantic Sound, Barcelona on Sat, 19 Dec 2026.
 
 PENCIL is a techno and industrial artist based in Switzerland, with 6 gigs on soundcheck across Barcelona, Basel and Zurich. Often billed alongside 1luu, A.N.I. and BINA. Next up: Atlantic Sound, Barcelona on Sat 19 Dec.
 
@@ -22,4 +22,4 @@ PENCIL is a techno and industrial artist based in Switzerland, with 6 gigs on so
 
 1luu, A.N.I., BINA
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pencil/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pencil/)*

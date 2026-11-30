@@ -1,6 +1,6 @@
 # C.I.S.C.O
 
-C.I.S.C.O is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Mad Radio, Barcelona on Fri, 4 Dec 2026.
+C.I.S.C.O is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mad Radio, Barcelona on Fri, 4 Dec 2026.
 
 C.I.S.C.O is a house and minimal artist based in Dominican Republic, with 37 gigs on soundcheck across Barcelona, Ibiza and Lisbon. Often billed alongside Kid Moss, Lancaster and MURI. Next up: Mad Radio, Barcelona on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ C.I.S.C.O is a house and minimal artist based in Dominican Republic, with 37 gig
 
 Kid Moss, Lancaster, MURI
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/c-i-s-c-o/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/c-i-s-c-o/)*

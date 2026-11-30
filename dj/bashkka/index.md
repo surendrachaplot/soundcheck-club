@@ -1,6 +1,6 @@
 # BASHKKA
 
-BASHKKA is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at La Paloma, Barcelona on Fri, 4 Dec 2026.
+BASHKKA is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at La Paloma, Barcelona on Fri, 4 Dec 2026.
 
 BASHKKA is a techno and house artist based in Germany, with 335 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Athens and 72 more. Often billed alongside Sedef Adasï, Gabrielle Kwarteng and Ogazón. Next up: La Paloma, Barcelona on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ BASHKKA is a techno and house artist based in Germany, with 335 gigs on soundche
 
 Sedef Adasï, Gabrielle Kwarteng, Ogazón
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bashkka/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bashkka/)*

@@ -1,6 +1,6 @@
 # Branco
 
-Branco is a House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Uhu Bar, Stuttgart on Sat, 12 Dec 2026.
+Branco is a House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Uhu Bar, Stuttgart on Sat, 12 Dec 2026.
 
 Branco is a house artist based in Germany, with 1 gig on soundcheck across Stuttgart. Next up: Uhu Bar, Stuttgart on Sat 12 Dec.
 
@@ -10,4 +10,4 @@ Branco is a house artist based in Germany, with 1 gig on soundcheck across Stutt
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Uhu Bar | Stuttgart |
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/branco/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/branco/)*

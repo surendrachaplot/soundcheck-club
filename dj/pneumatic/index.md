@@ -1,6 +1,6 @@
 # Pneumatic
 
-Pneumatic is a Techno and Ghetto Tech artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Garage Noord, Amsterdam on Thu, 3 Dec 2026.
+Pneumatic is a Techno and Ghetto Tech artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Garage Noord, Amsterdam on Thu, 3 Dec 2026.
 
 Pneumatic is a techno and ghetto tech artist based in Netherlands, with 2 gigs on soundcheck across Amsterdam. Often billed alongside Caelestis, Delguero and HOTBOX COLLECTIVE. Next up: Garage Noord, Amsterdam on Thu 3 Dec.
 
@@ -15,4 +15,4 @@ Pneumatic is a techno and ghetto tech artist based in Netherlands, with 2 gigs o
 
 Caelestis, Delguero, HOTBOX COLLECTIVE
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pneumatic/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pneumatic/)*

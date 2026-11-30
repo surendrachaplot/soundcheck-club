@@ -1,6 +1,6 @@
 # MIMA
 
-MIMA is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Gabriel Loci, Prague on Thu, 31 Dec 2026.
+MIMA is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Gabriel Loci, Prague on Thu, 31 Dec 2026.
 
 MIMA is a house and tech house artist based in Serbia, with 24 gigs on soundcheck across Barcelona and Prague. Often billed alongside Sam Gittis, KAWA and Sebastian Paiza. Next up: Gabriel Loci, Prague on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ MIMA is a house and tech house artist based in Serbia, with 24 gigs on soundchec
 
 Sam Gittis, KAWA, Sebastian Paiza
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mima/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mima/)*

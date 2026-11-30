@@ -1,6 +1,6 @@
 # Anop
 
-Anop is a Trance and Club artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at renae, Manchester on Thu, 3 Dec 2026.
+Anop is a Trance and Club artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at renae, Manchester on Thu, 3 Dec 2026.
 
 Anop is a trance and club artist based in United Kingdom, with 48 gigs on soundcheck across Barcelona, Edinburgh, Leeds and London and 1 more. Often billed alongside Princess Elf Bar, ASHTYLR and Akamwave. Next up: renae, Manchester on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Anop is a trance and club artist based in United Kingdom, with 48 gigs on soundc
 
 Princess Elf Bar, ASHTYLR, Akamwave
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anop/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anop/)*

@@ -1,6 +1,6 @@
 # NOVA (5)
 
-NOVA (5) is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Los Angeles, Los Angeles on Sat, 2 Jan 2027.
+NOVA (5) is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Los Angeles, Los Angeles on Sat, 2 Jan 2027.
 
 NOVA is a techno and psytrance artist, with 3 gigs on soundcheck across Los Angeles, San Diego and Tokyo. Often billed alongside Aiden (DE), CHIKA and Dustvoxx. Next up: TBA - Los Angeles, Los Angeles on Sat 2 Jan.
 
@@ -19,4 +19,4 @@ NOVA is a techno and psytrance artist, with 3 gigs on soundcheck across Los Ange
 
 Aiden (DE), CHIKA, Dustvoxx
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nova-5/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nova-5/)*

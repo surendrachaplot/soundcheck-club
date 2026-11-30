@@ -1,6 +1,6 @@
 # Jiale
 
-Jiale is a Techno and Downtempo artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - 4211 Todd Ln Suite A, Austin on Thu, 31 Dec 2026.
+Jiale is a Techno and Downtempo artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - 4211 Todd Ln Suite A, Austin on Thu, 31 Dec 2026.
 
 Jiale is a techno and downtempo artist based in United States of America, with 2 gigs on soundcheck across Austin and New York City. Often billed alongside Anthorp, Constructible and Jorge Sanders. Next up: TBA - 4211 Todd Ln Suite A, Austin on Thu 31 Dec.
 
@@ -18,4 +18,4 @@ Jiale is a techno and downtempo artist based in United States of America, with 2
 
 Anthorp, Constructible, Jorge Sanders
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jiale/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jiale/)*

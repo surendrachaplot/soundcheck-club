@@ -1,6 +1,6 @@
 # Fat Tony
 
-Fat Tony is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at SWG3, Glasgow on Sat, 5 Dec 2026.
+Fat Tony is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at SWG3, Glasgow on Sat, 5 Dec 2026.
 
 Fat Tony is a house and disco artist based in United Kingdom, with 75 gigs on soundcheck across Adelaide, Amsterdam, Birmingham and Brighton and 15 more. Often billed alongside Princess Julia, Pj Gardner and Melvo Baptiste. Next up: SWG3, Glasgow on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Fat Tony is a house and disco artist based in United Kingdom, with 75 gigs on so
 
 Princess Julia, Pj Gardner, Melvo Baptiste
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fattony-uk/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fattony-uk/)*

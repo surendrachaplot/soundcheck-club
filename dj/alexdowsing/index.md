@@ -1,6 +1,6 @@
 # Alex Dowsing
 
-Alex Dowsing is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Spice Cellar, Sydney on Sat, 19 Dec 2026.
+Alex Dowsing is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Spice Cellar, Sydney on Sat, 19 Dec 2026.
 
 Alex Dowsing is a house and techno artist based in Australia, with 4 gigs on soundcheck across Sydney. Often billed alongside Cassette, GABBY and Adarah. Next up: Spice Cellar, Sydney on Sat 19 Dec.
 
@@ -20,4 +20,4 @@ Alex Dowsing is a house and techno artist based in Australia, with 4 gigs on sou
 
 Cassette, GABBY, Adarah
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alexdowsing/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alexdowsing/)*

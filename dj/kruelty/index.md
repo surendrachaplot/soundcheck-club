@@ -1,8 +1,8 @@
 # KRUELTY
 
-KRUELTY is a Techno and Hardcore artist with 13 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
+KRUELTY is a Techno and Hardcore artist with 15 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
 
-KRUELTY is a techno and hardcore artist based in Netherlands, with 99 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 40 more. Often billed alongside KLOFAMA, SLVL and KARAH. Next up: Zenith - Die Kulturhalle, Munich on Fri 4 Dec.
+KRUELTY is a techno and hardcore artist based in Netherlands, with 101 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 41 more. Often billed alongside KLOFAMA, SLVL and KARAH. Next up: Zenith - Die Kulturhalle, Munich on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -18,8 +18,8 @@ KRUELTY is a techno and hardcore artist based in Netherlands, with 99 gigs on so
 | Thu, 31 Dec 2026 | Afas Live | Amsterdam |
 | Fri, 1 Jan 2027 | La Cubierta de Leganés | Madrid |
 | Sat, 2 Jan 2027 | Pier 80 Warehouse | San Francisco/Oakland |
+| Fri, 8 Jan 2027 | Entrepôts Dominion | Montreal |
 | Sat, 9 Jan 2027 | 821 Runnymede Rd | Toronto |
-| Sat, 13 Feb 2027 | 02 Victoria Warehouse | Manchester |
 
 ## Recently played
 
@@ -36,4 +36,4 @@ KRUELTY is a techno and hardcore artist based in Netherlands, with 99 gigs on so
 
 KLOFAMA, SLVL, KARAH
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kruelty/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kruelty/)*

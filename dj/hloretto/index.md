@@ -1,6 +1,6 @@
 # HLoretto
 
-HLoretto is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Lomas de Santa Anita, Guadalajara on Fri, 4 Dec 2026.
+HLoretto is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Lomas de Santa Anita, Guadalajara on Fri, 4 Dec 2026.
 
 HLoretto is a minimal and house artist based in Mexico, with 1 gig on soundcheck across Guadalajara. Often billed alongside Black Echoes, Franc Mamba and Paloums. Next up: TBA - Lomas de Santa Anita, Guadalajara on Fri 4 Dec.
 
@@ -14,4 +14,4 @@ HLoretto is a minimal and house artist based in Mexico, with 1 gig on soundcheck
 
 Black Echoes, Franc Mamba, Paloums
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hloretto/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hloretto/)*

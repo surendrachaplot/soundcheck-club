@@ -1,6 +1,6 @@
 # Palais
 
-Palais is a music venue in London with 30 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Palais: Ignez (All Night Long)" on Fri, 4 Dec 2026.
+Palais is a music venue in London with 30 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Palais: Ignez (All Night Long)" on Fri, 4 Dec 2026.
 
 Palais is a music venue in London listed on soundcheck. 30 upcoming gigs, with line-ups including Adi (CO), Alicia (UK), ANNX and Asphodèle and 2 more. See dates, start times and who's playing. 1a Rye Ln, London SE15 5EW.
 
@@ -23,4 +23,4 @@ Palais is a music venue in London listed on soundcheck. 30 upcoming gigs, with l
 
 1a Rye Ln, London SE15 5EW, London
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/palais/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/palais/)*

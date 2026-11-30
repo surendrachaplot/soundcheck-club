@@ -1,6 +1,6 @@
 # Dj Freshh!
 
-Dj Freshh! is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Umoya, Naples on Fri, 1 Jan 2027.
+Dj Freshh! is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Umoya, Naples on Fri, 1 Jan 2027.
 
 Dj Freshh! is an electronic artist based in Mexico, with 1 gig on soundcheck across Naples. Often billed alongside Bawrut, Domenico Rosa and Francesco Farfa. Next up: Umoya, Naples on Fri 1 Jan.
 
@@ -14,4 +14,4 @@ Dj Freshh! is an electronic artist based in Mexico, with 1 gig on soundcheck acr
 
 Bawrut, Domenico Rosa, Francesco Farfa
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djfreshh!/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djfreshh!/)*

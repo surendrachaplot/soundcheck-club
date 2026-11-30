@@ -1,14 +1,13 @@
 # Deejay Energy
 
-Deejay Energy is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Drama Radio Bar, Mexico City on Tue, 24 Nov 2026.
+Deejay Energy is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Mexico City on Fri, 4 Dec 2026.
 
-Deejay Energy is a techno and house artist based in Mexico, with 91 gigs on soundcheck across Amsterdam, Athens, Berlin and Bogotá and 10 more. Often billed alongside Enya Botello, Bluecommand and Fig (DYN). Next up: Drama Radio Bar, Mexico City on Tue 24 Nov.
+Deejay Energy is a techno and house artist based in Mexico, with 91 gigs on soundcheck across Amsterdam, Athens, Berlin and Bogotá and 10 more. Often billed alongside Enya Botello, Bluecommand and Fig (DYN). Next up: TBA, Mexico City on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Tue, 24 Nov 2026 | Drama Radio Bar | Mexico City |
 | Fri, 4 Dec 2026 | TBA | Mexico City |
 
 ## Recently played
@@ -26,4 +25,4 @@ Deejay Energy is a techno and house artist based in Mexico, with 91 gigs on soun
 
 Enya Botello, Bluecommand, Fig (DYN)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/deejayenergy/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/deejayenergy/)*

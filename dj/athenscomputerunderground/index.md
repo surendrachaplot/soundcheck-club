@@ -1,6 +1,6 @@
 # Athens Computer Underground
 
-Athens Computer Underground is a Electro and Acid artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Ilion Plus, Athens on Fri, 11 Dec 2026.
+Athens Computer Underground is a Electro and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ilion Plus, Athens on Fri, 11 Dec 2026.
 
 Athens Computer Underground is an electro and acid artist based in Greece, with 8 gigs on soundcheck across Athens and Thessaloniki. Often billed alongside DJ Problems, Future Draft and METAMAN. Next up: Ilion Plus, Athens on Fri 11 Dec.
 
@@ -24,4 +24,4 @@ Athens Computer Underground is an electro and acid artist based in Greece, with 
 
 DJ Problems, Future Draft, METAMAN
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/athenscomputerunderground/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/athenscomputerunderground/)*

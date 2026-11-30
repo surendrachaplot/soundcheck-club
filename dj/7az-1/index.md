@@ -1,13 +1,15 @@
 # 7AZ (1)
 
-7AZ (1) is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at 821 Runnymede Rd, Toronto on Sat, 9 Jan 2027.
+7AZ (1) is a Hardcore and Industrial artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at NWHR, Montreal on Thu, 31 Dec 2026.
 
-7AZ is a techno and hardcore artist based in Canada, with 7 gigs on soundcheck across Amsterdam, Montreal and Toronto. Often billed alongside 333CXT, Aegis and FennX. Next up: 821 Runnymede Rd, Toronto on Sat 9 Jan.
+7AZ is a hardcore and industrial artist based in Canada, with 9 gigs on soundcheck across Amsterdam, Montreal and Toronto. Often billed alongside KRUELTY, 333CXT and Aegis. Next up: NWHR, Montreal on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 31 Dec 2026 | NWHR | Montreal |
+| Fri, 8 Jan 2027 | Entrepôts Dominion | Montreal |
 | Sat, 9 Jan 2027 | 821 Runnymede Rd | Toronto |
 
 ## Recently played
@@ -21,6 +23,6 @@
 
 ## Shares bills with
 
-333CXT, Aegis, FennX
+KRUELTY, 333CXT, Aegis
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/7az-1/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/7az-1/)*

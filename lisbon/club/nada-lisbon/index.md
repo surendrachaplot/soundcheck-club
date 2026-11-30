@@ -1,6 +1,6 @@
 # NADA Lisbon
 
-NADA Lisbon is a music venue in Lisbon with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Cosmic Assembly presents AJJA" on Sat, 5 Dec 2026.
+NADA Lisbon is a music venue in Lisbon with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Cosmic Assembly presents AJJA" on Sat, 5 Dec 2026.
 
 NADA Lisbon is a music venue in Lisbon listed on soundcheck. 3 upcoming gigs, with line-ups including Ajja. See dates, start times and who's playing. R. Ary dos Santos 3, Armazém 6, 2685-312 Prior Velho - lisbon portugal.
 
@@ -16,4 +16,4 @@ NADA Lisbon is a music venue in Lisbon listed on soundcheck. 3 upcoming gigs, wi
 
 R. Ary dos Santos 3, Armazém 6, 2685-312 Prior Velho - lisbon portugal, Lisbon
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/nada-lisbon/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/nada-lisbon/)*

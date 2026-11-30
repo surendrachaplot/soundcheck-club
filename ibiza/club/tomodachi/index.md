@@ -1,6 +1,6 @@
 # Tomodachi
 
-Tomodachi is a music venue in Ibiza with 9 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Tomodachi" on Thu, 3 Dec 2026.
+Tomodachi is a music venue in Ibiza with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Tomodachi" on Thu, 3 Dec 2026.
 
 Tomodachi is a music venue in Ibiza listed on soundcheck. 9 upcoming gigs. See dates, start times and who's playing. Carrer de Pere FrancÃ¨s, 07800 Eivissa, Illes Balears, Spain.
 
@@ -22,4 +22,4 @@ Tomodachi is a music venue in Ibiza listed on soundcheck. 9 upcoming gigs. See d
 
 Carrer de Pere FrancÃ¨s, 07800 Eivissa, Illes Balears, Spain, Ibiza
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/ibiza/club/tomodachi/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/ibiza/club/tomodachi/)*

@@ -1,6 +1,6 @@
 # Tyler Hill
 
-Tyler Hill is a Tech House and House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Wiggle Room, Toronto on Fri, 4 Dec 2026.
+Tyler Hill is a Tech House and House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Wiggle Room, Toronto on Fri, 4 Dec 2026.
 
 Tyler Hill is a tech house and house artist based in Canada, with 142 gigs on soundcheck across Montreal and Toronto. Often billed alongside Barroness, TAKiN and Manzone & Strong. Next up: Wiggle Room, Toronto on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Tyler Hill is a tech house and house artist based in Canada, with 142 gigs on so
 
 Barroness, TAKiN, Manzone & Strong
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tylerhill/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tylerhill/)*

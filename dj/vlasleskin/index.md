@@ -1,6 +1,6 @@
 # Vlas Leskin
 
-Vlas Leskin is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Retro Mountain Koh Phangan, Thailand on Thu, 14 Jan 2027.
+Vlas Leskin is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Retro Mountain Koh Phangan, Thailand on Thu, 14 Jan 2027.
 
 Vlas Leskin is an electronic artist based in Russia, with 1 gig on soundcheck across Thailand. Often billed alongside Amal, Dawn Razor and Geju. Next up: Retro Mountain Koh Phangan, Thailand on Thu 14 Jan.
 
@@ -14,4 +14,4 @@ Vlas Leskin is an electronic artist based in Russia, with 1 gig on soundcheck ac
 
 Amal, Dawn Razor, Geju
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vlasleskin/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vlasleskin/)*

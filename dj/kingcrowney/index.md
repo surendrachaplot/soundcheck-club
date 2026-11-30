@@ -1,6 +1,6 @@
 # KingCrowney
 
-KingCrowney is a Deep House and Afrobeat artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Jazz Cafe, London on Fri, 4 Dec 2026.
+KingCrowney is a Deep House and Afrobeat artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Jazz Cafe, London on Fri, 4 Dec 2026.
 
 KingCrowney is a deep house and afrobeat artist based in United Kingdom, with 10 gigs on soundcheck across London. Often billed alongside Chris Wheatley, Faro and Handson Family. Next up: The Jazz Cafe, London on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ KingCrowney is a deep house and afrobeat artist based in United Kingdom, with 10
 
 Chris Wheatley, Faro, Handson Family
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kingcrowney/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kingcrowney/)*

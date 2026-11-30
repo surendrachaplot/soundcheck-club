@@ -1,6 +1,6 @@
 # Marvin (4)
 
-Marvin (4) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Bollwerk Cologne, Cologne on Sat, 19 Dec 2026.
+Marvin (4) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Bollwerk Cologne, Cologne on Sat, 19 Dec 2026.
 
 Marvin is a techno and house artist based in Germany, with 6 gigs on soundcheck across Berlin, Cologne and Munich. Often billed alongside KEN (DE), Tobias Sommer and Chris Bekker. Next up: Bollwerk Cologne, Cologne on Sat 19 Dec.
 
@@ -22,4 +22,4 @@ Marvin is a techno and house artist based in Germany, with 6 gigs on soundcheck 
 
 KEN (DE), Tobias Sommer, Chris Bekker
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marvin-4/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marvin-4/)*

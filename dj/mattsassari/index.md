@@ -1,6 +1,6 @@
 # Matt Sassari
 
-Matt Sassari is a Tech House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Radius, Chicago on Fri, 11 Dec 2026.
+Matt Sassari is a Tech House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Radius, Chicago on Fri, 11 Dec 2026.
 
 Matt Sassari is a tech house and techno artist based in France, with 84 gigs on soundcheck across Amsterdam, Auckland, Bangkok and Barcelona and 41 more. Often billed alongside Kygo, Will Clarke and David Guetta. Next up: Radius, Chicago on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Matt Sassari is a tech house and techno artist based in France, with 84 gigs on 
 
 Kygo, Will Clarke, David Guetta
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mattsassari/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mattsassari/)*

@@ -1,6 +1,6 @@
 # Jeans (NL)
 
-Jeans (NL) is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Laak, The Hague on Fri, 18 Dec 2026.
+Jeans (NL) is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Laak, The Hague on Fri, 18 Dec 2026.
 
 Jeans (NL) is a techno and trance artist based in Netherlands, with 107 gigs on soundcheck across Amsterdam, Belgrade, Berlin and Bordeaux and 13 more. Often billed alongside Woody92, HyperLili and Jetti. Next up: Laak, The Hague on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Jeans (NL) is a techno and trance artist based in Netherlands, with 107 gigs on 
 
 Woody92, HyperLili, Jetti
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jeans-nl/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jeans-nl/)*

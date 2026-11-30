@@ -1,6 +1,6 @@
 # Seem Samuel
 
-Seem Samuel is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TAC (Tottenham Arts Collective), London on Fri, 4 Dec 2026.
+Seem Samuel is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TAC (Tottenham Arts Collective), London on Fri, 4 Dec 2026.
 
 Seem Samuel is a techno and minimal techno artist based in United Kingdom, with 1 gig on soundcheck across London. Often billed alongside Kalila, Lola (UK) and Noisy Neighbour. Next up: TAC (Tottenham Arts Collective), London on Fri 4 Dec.
 
@@ -14,4 +14,4 @@ Seem Samuel is a techno and minimal techno artist based in United Kingdom, with 
 
 Kalila, Lola (UK), Noisy Neighbour
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/seemsamuel/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/seemsamuel/)*

@@ -1,6 +1,6 @@
 # DJ Tortuga
 
-DJ Tortuga is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at La Gata del Born, Barcelona on Fri, 11 Dec 2026.
+DJ Tortuga is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at La Gata del Born, Barcelona on Fri, 11 Dec 2026.
 
 DJ Tortuga is a house and deep house artist based in Spain, with 9 gigs on soundcheck across Barcelona. Often billed alongside Charlins, DJ Mats and Atari Stacey. Next up: La Gata del Born, Barcelona on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ DJ Tortuga is a house and deep house artist based in Spain, with 9 gigs on sound
 
 Charlins, DJ Mats, Atari Stacey
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djtortuga/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djtortuga/)*

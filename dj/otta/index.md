@@ -1,6 +1,6 @@
 # ØTTA
 
-ØTTA is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
+ØTTA is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
 
 ØTTA is a techno and house artist based in Portugal, with 202 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 71 more. Often billed alongside Nico Moreno, 999999999 and Charlie Sparks. Next up: MFCC Arena, Malta on Fri 4 Dec.
 
@@ -26,10 +26,10 @@
 - Studio1111, Berlin · Thu, 19 Nov 2026
 - The Concourse Project, Austin · Fri, 13 Nov 2026
 - Concord Music Hall, Chicago · Fri, 13 Nov 2026
-- The Chocolate Factory, New York City · Sat, 7 Nov 2026
+- Oddity Club, Athens · Sat, 31 Oct 2026
 
 ## Shares bills with
 
 Nico Moreno, 999999999, Charlie Sparks
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/otta/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/otta/)*

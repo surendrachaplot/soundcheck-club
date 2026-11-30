@@ -1,10 +1,10 @@
 # Innen x AVG pres. Manu Oubiña, Ladant at Avant Garten
 
-Innen x AVG pres. Manu Oubiña, Ladant at Avant Garten on Fri 18 Dec, Buenos Aires. 2 artists: Ladant and Manu Oubiña. House. See the line-up on soundcheck.
+Innen x AVG pres. Manu Oubiña, Ladant at Avant Garten on Fri 11 Dec, Buenos Aires. 2 artists: Ladant and Manu Oubiña. House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
-| Date | Fri, 18 Dec 2026 |
+| Date | Fri, 11 Dec 2026 |
 | Venue | Avant Garten |
 | City | Buenos Aires |
 

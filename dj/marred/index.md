@@ -1,6 +1,6 @@
 # MARRED
 
-MARRED is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Helios37, Cologne on Sat, 26 Dec 2026.
+MARRED is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Helios37, Cologne on Sat, 26 Dec 2026.
 
 MARRED is a techno and trance artist based in Germany, with 13 gigs on soundcheck across Berlin and Cologne. Often billed alongside Bouncy Bitch, HENNESY and MAURO. Next up: Helios37, Cologne on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ MARRED is a techno and trance artist based in Germany, with 13 gigs on soundchec
 
 Bouncy Bitch, HENNESY, MAURO
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marred/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marred/)*

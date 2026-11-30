@@ -1,6 +1,6 @@
 # SALCHIKILLER
 
-SALCHIKILLER is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at ://about blank, Berlin on Fri, 11 Dec 2026.
+SALCHIKILLER is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ://about blank, Berlin on Fri, 11 Dec 2026.
 
 SALCHIKILLER is a techno and trance artist based in Ecuador, with 32 gigs on soundcheck across Berlin. Often billed alongside mølly (on molly), DJ AYEN and L X S. Next up: ://about blank, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ SALCHIKILLER is a techno and trance artist based in Ecuador, with 32 gigs on sou
 
 mølly (on molly), DJ AYEN, L X S
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/salchikiller/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/salchikiller/)*

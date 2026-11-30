@@ -1,6 +1,6 @@
 # Yamariki
 
-Yamariki is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - XXI, Tokyo on Sat, 5 Dec 2026.
+Yamariki is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - XXI, Tokyo on Sat, 5 Dec 2026.
 
 Yamariki is a house and tech house artist based in Japan, with 186 gigs on soundcheck across Amsterdam, Osaka, Seoul and Sydney and 2 more. Often billed alongside PUNK N MATRIX, Chika Luna and ANZU. Next up: TBA - XXI, Tokyo on Sat 5 Dec.
 
@@ -17,6 +17,7 @@ Yamariki is a house and tech house artist based in Japan, with 186 gigs on sound
 
 ## Recently played
 
+- or, Tokyo · Sun, 29 Nov 2026
 - Yodo Groove (Yodobashi Ikebukuro), Tokyo · Sat, 28 Nov 2026
 - WOMB, Tokyo · Sat, 21 Nov 2026
 - WOMB, Tokyo · Wed, 28 Oct 2026
@@ -24,10 +25,9 @@ Yamariki is a house and tech house artist based in Japan, with 186 gigs on sound
 - or, Tokyo · Sun, 18 Oct 2026
 - or, Tokyo · Sat, 17 Oct 2026
 - ZEROTOKYO, Tokyo · Sun, 11 Oct 2026
-- Oath, Tokyo · Sat, 3 Oct 2026
 
 ## Shares bills with
 
 PUNK N MATRIX, Chika Luna, ANZU
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yamariki/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yamariki/)*

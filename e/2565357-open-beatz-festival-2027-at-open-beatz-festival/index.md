@@ -1,6 +1,6 @@
 # Open Beatz Festival 2027 at Open Beatz Festival
 
-Open Beatz Festival 2027 on Fri 23 Jul, Bavaria. 12 artists: BENNETT, Blasterjaxx, Caro van Ee and Cera Khin and 8 more. See the line-up on soundcheck.
+Open Beatz Festival 2027 on Fri 23 Jul, Bavaria. 13 artists: BENNETT, Blasterjaxx, Caro van Ee and Cera Khin and 9 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -14,6 +14,7 @@ Open Beatz Festival 2027 on Fri 23 Jul, Bavaria. 12 artists: BENNETT, Blasterjax
 - Blasterjaxx
 - Caro van Ee
 - Cera Khin
+- Headhunterz
 - Louis Bekk
 - Nakadia
 - Noel Holler

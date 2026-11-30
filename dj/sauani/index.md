@@ -1,14 +1,13 @@
 # SAUANI
 
-SAUANI is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Departamento, Mexico City on Wed, 25 Nov 2026.
+SAUANI is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Salas Roma, Mexico City on Sat, 5 Dec 2026.
 
-SAUANI is a house and deep house artist based in Mexico, with 49 gigs on soundcheck across Barcelona, Mexico City, Munich and Paris. Often billed alongside papa jazz, EM2K and JAWAR. Next up: Departamento, Mexico City on Wed 25 Nov.
+SAUANI is a house and deep house artist based in Mexico, with 49 gigs on soundcheck across Barcelona, Mexico City, Munich and Paris. Often billed alongside papa jazz, EM2K and JAWAR. Next up: Salas Roma, Mexico City on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 25 Nov 2026 | Departamento | Mexico City |
 | Sat, 5 Dec 2026 | Salas Roma | Mexico City |
 
 ## Recently played
@@ -26,4 +25,4 @@ SAUANI is a house and deep house artist based in Mexico, with 49 gigs on soundch
 
 papa jazz, EM2K, JAWAR (3)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sauani/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sauani/)*

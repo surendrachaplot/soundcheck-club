@@ -1,6 +1,6 @@
 # Keltoi
 
-Keltoi is a Baile Funk and Disco artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Soup, Manchester on Fri, 11 Dec 2026.
+Keltoi is a Baile Funk and Disco artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Soup, Manchester on Fri, 11 Dec 2026.
 
 Keltoi is a baile funk and disco artist based in United Kingdom, with 41 gigs on soundcheck across Manchester. Often billed alongside Hannah O'Gorman, Atiké and Fastlove. Next up: Soup, Manchester on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Keltoi is a baile funk and disco artist based in United Kingdom, with 41 gigs on
 
 Hannah O'Gorman, Atiké, Fastlove
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/keltoi/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/keltoi/)*

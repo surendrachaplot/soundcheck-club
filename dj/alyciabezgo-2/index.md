@@ -1,6 +1,6 @@
 # Alycia Bezgo
 
-Alycia Bezgo is a Techno and Trance artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Flanders Expo Centre, Ghent on Sat, 5 Dec 2026.
+Alycia Bezgo is a Techno and Trance artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Flanders Expo Centre, Ghent on Sat, 5 Dec 2026.
 
 Alycia Bezgo is a techno and trance artist based in Belgium, with 84 gigs on soundcheck across Amsterdam, Antwerp, Athens and Australian Capital Territory and 33 more. Often billed alongside Cloudy, Patrick Mason and BIIANCO. Next up: Flanders Expo Centre, Ghent on Sat 5 Dec.
 
@@ -32,4 +32,4 @@ Alycia Bezgo is a techno and trance artist based in Belgium, with 84 gigs on sou
 
 Cloudy, Patrick Mason, BIIANCO
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alyciabezgo-2/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alyciabezgo-2/)*

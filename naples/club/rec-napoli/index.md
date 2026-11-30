@@ -1,6 +1,6 @@
 # REC Napoli
 
-REC Napoli is a music venue in Naples with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Ignez, Deetron, Emmef" on Sat, 5 Dec 2026.
+REC Napoli is a music venue in Naples with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Ignez, Deetron, Emmef" on Sat, 5 Dec 2026.
 
 REC Napoli is a music venue in Naples listed on soundcheck. 7 upcoming gigs, with line-ups including Bobby., busexy, Cosmo (KR) and Deetron and 2 more. See dates, start times and who's playing. Via Campana 233, Pozzuoli, 80078, Napoli.
 
@@ -20,4 +20,4 @@ REC Napoli is a music venue in Naples listed on soundcheck. 7 upcoming gigs, wit
 
 Via Campana 233, Pozzuoli, 80078, Napoli, Naples
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/naples/club/rec-napoli/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/naples/club/rec-napoli/)*

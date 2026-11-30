@@ -1,6 +1,6 @@
 # inner quiet
 
-inner quiet is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Switch Bar, Barcelona on Wed, 3 Mar 2027.
+inner quiet is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Switch Bar, Barcelona on Wed, 3 Mar 2027.
 
 inner quiet is a house and disco artist based in Philippines, with 4 gigs on soundcheck across Barcelona and Manila. Often billed alongside Baldo, Brennan and Ferg. Next up: Switch Bar, Barcelona on Wed 3 Mar.
 
@@ -20,4 +20,4 @@ inner quiet is a house and disco artist based in Philippines, with 4 gigs on sou
 
 Baldo, Brennan, Ferg
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/innerquiet/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/innerquiet/)*

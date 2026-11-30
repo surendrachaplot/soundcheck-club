@@ -1,6 +1,6 @@
 # Telephones
 
-Telephones is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Studio Zürich, Zurich on Sat, 5 Dec 2026.
+Telephones is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Studio Zürich, Zurich on Sat, 5 Dec 2026.
 
 Telephones is a house and techno artist based in Norway, with 100 gigs on soundcheck across Adelaide, Amsterdam, Bali and Bangkok and 33 more. Often billed alongside DJ Fett Burger, Tornado Wallace and DJ Aficionado. Next up: Studio Zürich, Zurich on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Telephones is a house and techno artist based in Norway, with 100 gigs on soundc
 
 DJ Fett Burger, Tornado Wallace, DJ Aficionado
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/telephones/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/telephones/)*

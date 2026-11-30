@@ -1,14 +1,13 @@
 # Lolina
 
-Lolina is a Experimental and Electronica artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at A4 - Space for Contemporary Culture, Bratislava on Tue, 24 Nov 2026.
+Lolina is a Experimental and Electronica artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The White Hotel, Manchester on Thu, 10 Dec 2026.
 
-Lolina is an experimental and electronica artist based in Estonia, with 46 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bratislava and 22 more. Often billed alongside Inga Copeland, John T. Gast and 7038634357. Next up: A4 - Space for Contemporary Culture, Bratislava on Tue 24 Nov.
+Lolina is an experimental and electronica artist based in Estonia, with 46 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bratislava and 22 more. Often billed alongside Inga Copeland, John T. Gast and 7038634357. Next up: The White Hotel, Manchester on Thu 10 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Tue, 24 Nov 2026 | A4 - Space for Contemporary Culture | Bratislava |
 | Thu, 10 Dec 2026 | The White Hotel | Manchester |
 | Thu, 21 Jan 2027 | Ormside Projects | London |
 
@@ -27,4 +26,4 @@ Lolina is an experimental and electronica artist based in Estonia, with 46 gigs 
 
 Inga Copeland, John T. Gast, 7038634357
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lolina/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lolina/)*

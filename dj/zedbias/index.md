@@ -1,6 +1,6 @@
 # Zed Bias
 
-Zed Bias is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Sidney & Matilda, Sheffield on Fri, 11 Dec 2026.
+Zed Bias is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sidney & Matilda, Sheffield on Fri, 11 Dec 2026.
 
 Zed Bias is a garage and house artist based in United Kingdom, with 62 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Birmingham and 13 more. Often billed alongside Chunky, Bakey and Chimpo. Next up: Sidney & Matilda, Sheffield on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Zed Bias is a garage and house artist based in United Kingdom, with 62 gigs on s
 
 Chunky, Bakey, Chimpo
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zedbias/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zedbias/)*

@@ -1,6 +1,6 @@
 # vinylDJ Eiji Takehana
 
-vinylDJ Eiji Takehana is a Drum & Bass and Jungle artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Dogenzaka Church, Tokyo on Fri, 4 Dec 2026.
+vinylDJ Eiji Takehana is a Drum & Bass and Jungle artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Dogenzaka Church, Tokyo on Fri, 4 Dec 2026.
 
 vinylDJ Eiji Takehana is a drum & bass and jungle artist based in Japan, with 156 gigs on soundcheck across Tokyo. Often billed alongside Kenta Tominaga, Hironobu Jyounai and Yuta Takahashi. Next up: Dogenzaka Church, Tokyo on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ vinylDJ Eiji Takehana is a drum & bass and jungle artist based in Japan, with 15
 
 Kenta Tominaga, Hironobu Jyounai, Yuta Takahashi
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vinyldjeijitakehana/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vinyldjeijitakehana/)*

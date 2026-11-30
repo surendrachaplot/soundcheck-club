@@ -1,6 +1,6 @@
 # Duskee
 
-Duskee is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at fabric, London on Sat, 30 Jan 2027.
+Duskee is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Sat, 30 Jan 2027.
 
 Duskee is a drum & bass and jungle artist based in United Kingdom, with 54 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Bali and 22 more. Often billed alongside Monrroe, GLXY and Emily Makis. Next up: fabric, London on Sat 30 Jan.
 
@@ -26,4 +26,4 @@ Duskee is a drum & bass and jungle artist based in United Kingdom, with 54 gigs 
 
 Monrroe, GLXY, Emily Makis
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/duskee/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/duskee/)*

@@ -1,6 +1,6 @@
 # RTRP
 
-RTRP is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Atdge Seoul, Seoul on Sat, 19 Dec 2026.
+RTRP is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Atdge Seoul, Seoul on Sat, 19 Dec 2026.
 
 RTRP is a house and disco artist based in South Korea, with 274 gigs on soundcheck across Bangkok, Ho Chi Minh City, Osaka and Seoul and 1 more. Often billed alongside Cityboy from Seoul, grid (KR) and Conan. Next up: Atdge Seoul, Seoul on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ RTRP is a house and disco artist based in South Korea, with 274 gigs on soundche
 
 Cityboy from Seoul, grid (KR), Conan
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rtrp/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rtrp/)*

@@ -1,6 +1,6 @@
 # Taylor Shockley
 
-Taylor Shockley is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Secret Location, Madrid on Fri, 4 Dec 2026.
+Taylor Shockley is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Secret Location, Madrid on Fri, 4 Dec 2026.
 
 Taylor Shockley is a techno and house artist based in United States of America, with 43 gigs on soundcheck across Amsterdam, Atlanta, Austin and Boston and 12 more. Often billed alongside 98dots, Aurora Halal and Carl H. Next up: TBA - Secret Location, Madrid on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Taylor Shockley is a techno and house artist based in United States of America, 
 
 98dots, Aurora Halal, Carl H
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/taylorshockley/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/taylorshockley/)*

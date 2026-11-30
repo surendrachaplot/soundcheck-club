@@ -1,14 +1,13 @@
 # Ngly
 
-Ngly is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Drama Radio Bar, Mexico City on Tue, 24 Nov 2026.
+Ngly is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Mexico City on Fri, 4 Dec 2026.
 
-Ngly is a techno and electro artist based in Germany, with 18 gigs on soundcheck across Athens, Bali, Beijing and Belgrade and 8 more. Often billed alongside Deejay Energy, Burago and VOMFLIEGEL. Next up: Drama Radio Bar, Mexico City on Tue 24 Nov.
+Ngly is a techno and electro artist based in Germany, with 18 gigs on soundcheck across Athens, Bali, Beijing and Belgrade and 8 more. Often billed alongside Deejay Energy, Burago and VOMFLIEGEL. Next up: TBA, Mexico City on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Tue, 24 Nov 2026 | Drama Radio Bar | Mexico City |
 | Fri, 4 Dec 2026 | TBA | Mexico City |
 | Sat, 12 Dec 2026 | Kongresai | Vilnius |
 
@@ -27,4 +26,4 @@ Ngly is a techno and electro artist based in Germany, with 18 gigs on soundcheck
 
 Deejay Energy, Burago, VOMFLIEGEL
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ngly/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ngly/)*

@@ -1,6 +1,6 @@
 # The Buff Club
 
-The Buff Club is a music venue in Glasgow with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Red Light Disco // Buff 22nd Birthday with Simon Cordiner (Melting Pot)" on Fri, 4 Dec 2026.
+The Buff Club is a music venue in Glasgow with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Red Light Disco // Buff 22nd Birthday with Simon Cordiner (Melting Pot)" on Fri, 4 Dec 2026.
 
 The Buff Club is a music venue in Glasgow listed on soundcheck. 4 upcoming gigs, with line-ups including djsmuz, Shaka Loves You and Simon Cordiner. See dates, start times and who's playing. 142 Bath Lane; Glasgow, G2 4SQ; Scotland.
 
@@ -17,4 +17,4 @@ The Buff Club is a music venue in Glasgow listed on soundcheck. 4 upcoming gigs,
 
 142 Bath Lane; Glasgow, G2 4SQ; Scotland, Glasgow
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/the-buff-club/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/the-buff-club/)*

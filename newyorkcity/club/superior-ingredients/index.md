@@ -1,14 +1,13 @@
 # Superior Ingredients
 
-Superior Ingredients is a music venue in New York City with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Chus & Ceballos: Back In Brooklyn" on Sun, 29 Nov 2026.
+Superior Ingredients is a music venue in New York City with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Superior Ingredients" on Sun, 6 Dec 2026.
 
-Superior Ingredients is a music venue in New York City listed on soundcheck. 8 upcoming gigs, with line-ups including Adrian Sherwood, Cam Stockman, Chus & Ceballos and Cristian Arango and 2 more. See dates, start times and who's playing. 74 Wythe Avenue, Brooklyn, NY 11249.
+Superior Ingredients is a music venue in New York City listed on soundcheck. 7 upcoming gigs, with line-ups including Adrian Sherwood, Cam Stockman and Tommy Phillips. See dates, start times and who's playing. 74 Wythe Avenue, Brooklyn, NY 11249.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Chus & Ceballos: Back In Brooklyn | Chus & Ceballos, Cristian Arango, DJ Chus, Pablo Ceballos |
 | Sun, 6 Dec 2026 | Superior Ingredients |  |
 | Sun, 13 Dec 2026 | DOUBLEHEADER: Cam Stockman x Tommy Phillips | Cam Stockman, Tommy Phillips |
 | Thu, 31 Dec 2026 | Superior Ingredients NYE 27 |  |
@@ -21,4 +20,4 @@ Superior Ingredients is a music venue in New York City listed on soundcheck. 8 u
 
 74 Wythe Avenue, Brooklyn, NY 11249, New York City
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/superior-ingredients/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/superior-ingredients/)*

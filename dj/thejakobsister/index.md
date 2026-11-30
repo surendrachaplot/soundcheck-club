@@ -1,6 +1,6 @@
 # The Jakob Sister
 
-The Jakob Sister is a Trance and Techno artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at FLUCC, Vienna on Sat, 5 Dec 2026.
+The Jakob Sister is a Trance and Techno artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at FLUCC, Vienna on Sat, 5 Dec 2026.
 
 The Jakob Sister is a trance and techno artist based in Germany, with 131 gigs on soundcheck across Amsterdam, Antwerp, Austria and Berlin and 26 more. Often billed alongside Sabu!, RaverPik and Blame the Booker. Next up: FLUCC, Vienna on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ The Jakob Sister is a trance and techno artist based in Germany, with 131 gigs o
 
 Sabu!, RaverPik, Blame the Booker
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thejakobsister/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thejakobsister/)*

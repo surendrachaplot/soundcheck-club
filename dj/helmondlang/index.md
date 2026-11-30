@@ -1,14 +1,13 @@
 # Helmond Lang
 
-Helmond Lang is a Techno and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Shunter, Rotterdam on Fri, 27 Nov 2026.
+Helmond Lang is a Techno and Dubstep artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Garden Tisno, Croatia on Thu, 19 Aug 2027.
 
-Helmond Lang is a techno and dubstep artist based in Netherlands, with 43 gigs on soundcheck across Amsterdam, Croatia, London and Rotterdam and 2 more. Often billed alongside dirtydms, Kessler and Jasmín. Next up: Shunter, Rotterdam on Fri 27 Nov.
+Helmond Lang is a techno and dubstep artist based in Netherlands, with 43 gigs on soundcheck across Amsterdam, Croatia, London and Rotterdam and 2 more. Often billed alongside dirtydms, Kessler and Jasmín. Next up: The Garden Tisno, Croatia on Thu 19 Aug.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Shunter | Rotterdam |
 | Thu, 19 Aug 2027 | The Garden Tisno | Croatia |
 
 ## Recently played
@@ -26,4 +25,4 @@ Helmond Lang is a techno and dubstep artist based in Netherlands, with 43 gigs o
 
 dirtydms, Kessler, Jasmín
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/helmondlang/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/helmondlang/)*

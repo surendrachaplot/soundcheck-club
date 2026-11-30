@@ -1,6 +1,6 @@
 # moe.
 
-moe. is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
+moe. is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
 
 moe. is a house and disco artist based in Sudan, with 72 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Berlin and 14 more. Often billed alongside DJ Westfa, Ken Okuda and Organza. Next up: Renate, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ moe. is a house and disco artist based in Sudan, with 72 gigs on soundcheck acro
 
 DJ Westfa, Ken Okuda, Organza
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/moe./)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/moe./)*

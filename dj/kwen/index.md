@@ -1,6 +1,6 @@
 # KWEN
 
-KWEN is a House and Club artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Kastel, Istanbul on Sat, 5 Dec 2026.
+KWEN is a House and Club artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kastel, Istanbul on Sat, 5 Dec 2026.
 
 KWEN is a house and club artist based in France, with 3 gigs on soundcheck across Amsterdam and Istanbul. Often billed alongside Birds of Mind, Collé and AMÉMÉ. Next up: Kastel, Istanbul on Sat 5 Dec.
 
@@ -19,4 +19,4 @@ KWEN is a house and club artist based in France, with 3 gigs on soundcheck acros
 
 Birds of Mind, Collé, AMÉMÉ
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kwen/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kwen/)*

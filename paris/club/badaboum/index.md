@@ -1,6 +1,6 @@
 # Badaboum
 
-Badaboum is a music venue in Paris with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "YOUR LOCAL HOUSE CLUB" on Fri, 4 Dec 2026.
+Badaboum is a music venue in Paris with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "YOUR LOCAL HOUSE CLUB" on Fri, 4 Dec 2026.
 
 Badaboum is a music venue in Paris listed on soundcheck. 7 upcoming gigs. See dates, start times and who's playing. 2 bis rue des Taillandiers; 75011; Paris; France.
 
@@ -20,4 +20,4 @@ Badaboum is a music venue in Paris listed on soundcheck. 7 upcoming gigs. See da
 
 2 bis rue des Taillandiers; 75011; Paris; France, Paris
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/paris/club/badaboum/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/paris/club/badaboum/)*

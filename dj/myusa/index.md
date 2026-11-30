@@ -1,8 +1,8 @@
 # myu:sa
 
-myu:sa is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Club Vaag, Antwerp on Fri, 11 Dec 2026.
+myu:sa is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Club Vaag, Antwerp on Fri, 11 Dec 2026.
 
-myu:sa is a techno and trance artist based in Belgium, with 83 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Barcelona and 18 more. Often billed alongside Lolalita, waltur and Bollmann. Next up: Club Vaag, Antwerp on Fri 11 Dec.
+myu:sa is a techno and trance artist based in Belgium, with 84 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Barcelona and 19 more. Often billed alongside Lolalita, waltur and Bollmann. Next up: Club Vaag, Antwerp on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ myu:sa is a techno and trance artist based in Belgium, with 83 gigs on soundchec
 | Sat, 12 Dec 2026 | Ciało | Wroclaw |
 | Thu, 31 Dec 2026 | Garage Klub | Antwerp |
 | Thu, 31 Dec 2026 | Afas Live | Amsterdam |
+| Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 
 ## Recently played
 
@@ -28,4 +29,4 @@ myu:sa is a techno and trance artist based in Belgium, with 83 gigs on soundchec
 
 Lolalita, waltur, Bollmann
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/myusa/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/myusa/)*

@@ -1,6 +1,6 @@
 # Vektor - The Klub
 
-Vektor - The Klub is a music venue in Budapest with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "DEAD END - Laure Croft (DE), Paralich, 96zen, Solange" on Fri, 4 Dec 2026.
+Vektor - The Klub is a music venue in Budapest with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "DEAD END - Laure Croft (DE), Paralich, 96zen, Solange" on Fri, 4 Dec 2026.
 
 Vektor - The Klub is a music venue in Budapest listed on soundcheck. 4 upcoming gigs, with line-ups including 96zen, AGA2L, Balazs_ and BLZS and 2 more. See dates, start times and who's playing. Budapest, 1075, Gozsdu Court hotel, Király u. 13,.
 
@@ -17,4 +17,4 @@ Vektor - The Klub is a music venue in Budapest listed on soundcheck. 4 upcoming 
 
 Budapest, 1075, Gozsdu Court hotel, Király u. 13,, Budapest
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/vektor-the-klub/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/vektor-the-klub/)*

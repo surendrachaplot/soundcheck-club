@@ -1,6 +1,6 @@
 # Hot Dub Time Machine
 
-Hot Dub Time Machine is a Club and Electronica artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
+Hot Dub Time Machine is a Club and Electronica artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
 
 Hot Dub Time Machine is a club and electronica artist based in Australia, with 12 gigs on soundcheck across Adelaide, Auckland, Brisbane and Canberra and 4 more. Often billed alongside Bella Backe, Caleb Jackson and Casual P. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
 
@@ -26,4 +26,4 @@ Hot Dub Time Machine is a club and electronica artist based in Australia, with 1
 
 Bella Backe, Caleb Jackson, Casual P
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hotdubtimemachine/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hotdubtimemachine/)*

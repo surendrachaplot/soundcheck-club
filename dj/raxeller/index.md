@@ -1,8 +1,8 @@
 # Raxeller
 
-Raxeller is a Techno and Industrial artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Classic Grand, Glasgow on Sat, 12 Dec 2026.
+Raxeller is a Techno and Industrial artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Classic Grand, Glasgow on Sat, 12 Dec 2026.
 
-Raxeller is a techno and industrial artist based in Netherlands, with 132 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 41 more. Often billed alongside 6EJOU, KARAH and CARV. Next up: The Classic Grand, Glasgow on Sat 12 Dec.
+Raxeller is a techno and industrial artist based in Netherlands, with 133 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 41 more. Often billed alongside 6EJOU, KARAH and Alignment. Next up: The Classic Grand, Glasgow on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Raxeller is a techno and industrial artist based in Netherlands, with 132 gigs o
 | Thu, 31 Dec 2026 | Klokgebouw | Eindhoven |
 | Fri, 29 Jan 2027 | BASIS | Utrecht |
 | Fri, 5 Mar 2027 | Ziggo Dome | Amsterdam |
+| Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 
 ## Recently played
 
@@ -27,6 +28,6 @@ Raxeller is a techno and industrial artist based in Netherlands, with 132 gigs o
 
 ## Shares bills with
 
-6EJOU, KARAH, CARV
+6EJOU, KARAH, Alignment
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/raxeller/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/raxeller/)*

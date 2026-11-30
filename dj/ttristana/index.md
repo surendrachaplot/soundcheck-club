@@ -1,6 +1,6 @@
 # TTristana
 
-TTristana is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Le Makeda, Marseille on Fri, 4 Dec 2026.
+TTristana is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Le Makeda, Marseille on Fri, 4 Dec 2026.
 
 TTristana is a techno and club artist based in France, with 69 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bordeaux and 9 more. Often billed alongside Lisa More, Golce and Miss Jay (RO). Next up: Le Makeda, Marseille on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ TTristana is a techno and club artist based in France, with 69 gigs on soundchec
 
 Lisa More, Golce, Miss Jay (RO)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ttristana/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ttristana/)*

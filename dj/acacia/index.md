@@ -1,6 +1,6 @@
 # Acacia
 
-Acacia is a Progressive House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Loom Lounge, Sydney on Thu, 3 Dec 2026.
+Acacia is a Progressive House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Loom Lounge, Sydney on Thu, 3 Dec 2026.
 
 Acacia is a progressive house artist based in Australia, with 2 gigs on soundcheck across Sydney. Often billed alongside Lily FM, TIISHA and mi.key. Next up: Loom Lounge, Sydney on Thu 3 Dec.
 
@@ -15,4 +15,4 @@ Acacia is a progressive house artist based in Australia, with 2 gigs on soundche
 
 Lily FM, TIISHA, mi.key
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/acacia/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/acacia/)*

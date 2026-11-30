@@ -1,6 +1,6 @@
 # Carré
 
-Carré is a Bass and Techno artist with 4 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Funke, Ghent on Sat, 5 Dec 2026.
+Carré is a Bass and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Funke, Ghent on Sat, 5 Dec 2026.
 
 Carré is a bass and techno artist based in United States of America, with 87 gigs on soundcheck across Amsterdam, Berlin, Bratislava and Brighton and 26 more. Often billed alongside Samwise (US), Darwin and Seyer (UK). Next up: Funke, Ghent on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Carré is a bass and techno artist based in United States of America, with 87 gi
 
 Samwise (US), Darwin, Seyer (UK)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carre/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carre/)*

@@ -1,6 +1,6 @@
 # The Kiss
 
-The Kiss is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Chausseestrasse 131, Berlin on Fri, 4 Dec 2026.
+The Kiss is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Chausseestrasse 131, Berlin on Fri, 4 Dec 2026.
 
 The Kiss is a techno and house artist based in Germany, with 30 gigs on soundcheck across Berlin and Chicago. Often billed alongside Benua, Blck-Swan and H7. Next up: Chausseestrasse 131, Berlin on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ The Kiss is a techno and house artist based in Germany, with 30 gigs on soundche
 
 Benua, Blck-Swan, H7 (3)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thekiss/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thekiss/)*

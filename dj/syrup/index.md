@@ -1,6 +1,6 @@
 # Syrup
 
-Syrup is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Revolver Upstairs, Melbourne on Fri, 4 Dec 2026.
+Syrup is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Revolver Upstairs, Melbourne on Fri, 4 Dec 2026.
 
 Syrup is a garage and house artist based in Australia, with 5 gigs on soundcheck across Melbourne. Often billed alongside Mike Callander, Acid Safari and Bby Cass. Next up: Revolver Upstairs, Melbourne on Fri 4 Dec.
 
@@ -21,4 +21,4 @@ Syrup is a garage and house artist based in Australia, with 5 gigs on soundcheck
 
 Mike Callander, Acid Safari, Bby Cass
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/syrup/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/syrup/)*

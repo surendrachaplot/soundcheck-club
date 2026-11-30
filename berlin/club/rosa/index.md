@@ -1,6 +1,6 @@
 # ROSA
 
-ROSA is a music venue in Berlin with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "Klub Verboten x BERLIN" on Sat, 5 Dec 2026.
+ROSA is a music venue in Berlin with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Klub Verboten x BERLIN" on Sat, 5 Dec 2026.
 
 ROSA is a music venue in Berlin listed on soundcheck. 7 upcoming gigs, with line-ups including An Chen, Choronzon, Erebos and GLASSBASS and 2 more. See dates, start times and who's playing. Storkower Str. 121, 10407 Berlin.
 
@@ -20,4 +20,4 @@ ROSA is a music venue in Berlin listed on soundcheck. 7 upcoming gigs, with line
 
 Storkower Str. 121, 10407 Berlin, Berlin
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/rosa/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/rosa/)*

@@ -1,6 +1,6 @@
 # Alejandro Veneno
 
-Alejandro Veneno is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at M.N.Roy, Mexico City on Sat, 5 Dec 2026.
+Alejandro Veneno is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at M.N.Roy, Mexico City on Sat, 5 Dec 2026.
 
 Alejandro Veneno is a house and deep house artist based in Argentina, with 52 gigs on soundcheck across Buenos Aires, Madrid and Mexico City. Often billed alongside Barreto, JNGLEJ and Don Alex Albert. Next up: M.N.Roy, Mexico City on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Alejandro Veneno is a house and deep house artist based in Argentina, with 52 gi
 
 Barreto, JNGLEJ, Don Alex Albert
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alejandroveneno/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alejandroveneno/)*

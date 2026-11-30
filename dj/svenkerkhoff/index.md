@@ -1,6 +1,6 @@
 # Sven Kerkhoff
 
-Sven Kerkhoff is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Fusion Club, Münster on Sat, 26 Dec 2026.
+Sven Kerkhoff is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Fusion Club, Münster on Sat, 26 Dec 2026.
 
 Sven Kerkhoff is a house and techno artist based in Germany, with 3 gigs on soundcheck across Frankfurt and Münster. Often billed alongside CASSIMM, Chris Liebing and Drumcomplex. Next up: Fusion Club, Münster on Sat 26 Dec.
 
@@ -19,4 +19,4 @@ Sven Kerkhoff is a house and techno artist based in Germany, with 3 gigs on soun
 
 CASSIMM, Chris Liebing, Drumcomplex
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/svenkerkhoff/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/svenkerkhoff/)*

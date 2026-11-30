@@ -1,14 +1,15 @@
 # Corios
 
-Corios is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at fi, Cologne on Sat, 5 Dec 2026.
+Corios is a Techno and Downtempo artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at fi, Cologne on Sat, 5 Dec 2026.
 
-Corios is a techno and house artist based in Germany, with 61 gigs on soundcheck across Berlin, Cologne, Copenhagen and Frankfurt and 5 more. Often billed alongside Maria Theresia von Eberg, Elias Goldmund and Naicet. Next up: fi, Cologne on Sat 5 Dec.
+Corios is a techno and downtempo artist based in Germany, with 62 gigs on soundcheck across Berlin, Cologne, Copenhagen and Frankfurt and 5 more. Often billed alongside Maria Theresia von Eberg, Elias Goldmund and Naicet. Next up: fi, Cologne on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | fi | Cologne |
+| Fri, 11 Dec 2026 | Beate Uwe | Berlin |
 | Sat, 6 Feb 2027 | Ritter Butzke | Berlin |
 
 ## Recently played
@@ -26,4 +27,4 @@ Corios is a techno and house artist based in Germany, with 61 gigs on soundcheck
 
 Maria Theresia von Eberg, Elias Goldmund, Naicet
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/corios/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/corios/)*

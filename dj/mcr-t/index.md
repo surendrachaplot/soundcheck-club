@@ -1,6 +1,6 @@
 # MCR-T
 
-MCR-T is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Re:mise, Berlin on Sun, 29 Nov 2026.
+MCR-T is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Re:mise, Berlin on Sun, 29 Nov 2026.
 
 MCR-T is a techno and house artist based in Germany, with 310 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Atlanta and 76 more. Often billed alongside DJ Gigola, Clara Cuvé and Bauernfeind. Next up: Re:mise, Berlin on Sun 29 Nov.
 
@@ -21,6 +21,7 @@ MCR-T is a techno and house artist based in Germany, with 310 gigs on soundcheck
 
 ## Recently played
 
+- Re:mise, Berlin · Sun, 29 Nov 2026
 - Depot Mayfield, Manchester · Sat, 28 Nov 2026
 - Roxy, Prague · Fri, 27 Nov 2026
 - TBA - Brussels, Brussels · Sat, 21 Nov 2026
@@ -28,10 +29,9 @@ MCR-T is a techno and house artist based in Germany, with 310 gigs on soundcheck
 - Hangaren, Copenhagen · Fri, 20 Nov 2026
 - WWW X, Tokyo · Sat, 7 Nov 2026
 - Blank Site, Seoul · Fri, 6 Nov 2026
-- Tokonoma Club, Frankfurt · Fri, 30 Oct 2026
 
 ## Shares bills with
 
 DJ Gigola, Clara Cuvé, Bauernfeind
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mcr-t/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mcr-t/)*

@@ -1,6 +1,6 @@
 # Spraoi Mór
 
-Spraoi Mór is a Disco and Acid artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Carpet Shop, London on Sat, 5 Dec 2026.
+Spraoi Mór is a Disco and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Carpet Shop, London on Sat, 5 Dec 2026.
 
 Spraoi Mór is a disco and acid artist based in Ireland, with 21 gigs on soundcheck across Belfast, Berlin, Dublin and Ibiza and 1 more. Often billed alongside Holten, Dar Molloy and Bella Festa. Next up: The Carpet Shop, London on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Spraoi Mór is a disco and acid artist based in Ireland, with 21 gigs on soundch
 
 Holten, Dar Molloy (2), Bella Festa
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/spraoimor/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/spraoimor/)*

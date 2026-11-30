@@ -1,14 +1,13 @@
 # Shonky
 
-Shonky is a House and Minimal artist with 12 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Hoppetosse, Berlin on Sun, 29 Nov 2026.
+Shonky is a House and Minimal artist with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
 
-Shonky is a house and minimal artist based in France, with 262 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 77 more. Often billed alongside Dyed Soundorom, Dan Ghenacia and Apollonia. Next up: Hoppetosse, Berlin on Sun 29 Nov.
+Shonky is a house and minimal artist based in France, with 262 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 77 more. Often billed alongside Dyed Soundorom, Dan Ghenacia and Apollonia. Next up: The Pickle, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Hoppetosse | Berlin |
 | Thu, 3 Dec 2026 | The Pickle | Miami |
 | Fri, 4 Dec 2026 | Fünk | Mexico City |
 | Fri, 18 Dec 2026 | Kassa Boat | Budapest |
@@ -23,6 +22,7 @@ Shonky is a house and minimal artist based in France, with 262 gigs on soundchec
 
 ## Recently played
 
+- Hoppetosse, Berlin · Sun, 29 Nov 2026
 - DRUMSHEDS, London · Sat, 28 Nov 2026
 - INPUT High Fidelity Dance Club, Barcelona · Fri, 27 Nov 2026
 - Kapsule, Liverpool · Sat, 21 Nov 2026
@@ -30,10 +30,9 @@ Shonky is a house and minimal artist based in France, with 262 gigs on soundchec
 - FVTVR, Paris · Tue, 10 Nov 2026
 - fabric, London · Sat, 7 Nov 2026
 - Balboa Salzburg Nightclub, Austria · Sat, 24 Oct 2026
-- Blast Galaxy, Amsterdam · Fri, 23 Oct 2026
 
 ## Shares bills with
 
 Dyed Soundorom, Dan Ghenacia, Apollonia
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shonky/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shonky/)*

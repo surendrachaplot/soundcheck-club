@@ -1,6 +1,6 @@
 # AUTOFLOWER
 
-AUTOFLOWER is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Het Sieraad, Amsterdam on Sat, 12 Dec 2026.
+AUTOFLOWER is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Het Sieraad, Amsterdam on Sat, 12 Dec 2026.
 
 AUTOFLOWER is a house and techno artist based in Netherlands, with 49 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 12 more. Often billed alongside Fiene, Freddi and Moody Mehran. Next up: Het Sieraad, Amsterdam on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ AUTOFLOWER is a house and techno artist based in Netherlands, with 49 gigs on so
 
 Fiene, Freddi, Moody Mehran
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/autoflower/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/autoflower/)*

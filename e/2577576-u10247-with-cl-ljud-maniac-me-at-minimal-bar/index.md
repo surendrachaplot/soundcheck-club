@@ -1,6 +1,6 @@
 # U10247 with CL-ljud & maniac&me at Minimal Bar
 
-U10247 with CL-ljud & maniac&me at Minimal Bar on Sat 27 Feb, Berlin. 2 artists: CL-ljud and maniac&me. See the line-up on soundcheck.
+U10247 with CL-ljud & maniac&me at Minimal Bar on Sat 27 Feb, Berlin. 2 artists: CL-ljud and maniac&me. Minimal and Minimal Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

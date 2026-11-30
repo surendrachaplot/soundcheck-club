@@ -1,6 +1,6 @@
 # AiLien
 
-AiLien is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Casa Italia, Hanoi on Sat, 5 Dec 2026.
+AiLien is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Casa Italia, Hanoi on Sat, 5 Dec 2026.
 
 AiLien is a techno and house artist based in Vietnam, with 51 gigs on soundcheck across Hanoi, Ho Chi Minh City, Hong Kong and Munich. Often billed alongside Marco Yanes, TaoFu and Di Linh. Next up: Casa Italia, Hanoi on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ AiLien is a techno and house artist based in Vietnam, with 51 gigs on soundcheck
 
 Marco Yanes, TaoFu, Di Linh
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ailien/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ailien/)*

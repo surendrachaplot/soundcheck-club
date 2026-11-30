@@ -1,6 +1,6 @@
 # Faster Horses
 
-Faster Horses is a Techno and Trance artist with 15 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Amber's, Manchester on Wed, 2 Dec 2026.
+Faster Horses is a Techno and Trance artist with 15 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Amber's, Manchester on Wed, 2 Dec 2026.
 
 Faster Horses is a techno and trance artist based in United Kingdom, with 271 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Austin and 67 more. Often billed alongside Azyr, Leaha and Kander. Next up: Amber's, Manchester on Wed 2 Dec.
 
@@ -36,4 +36,4 @@ Faster Horses is a techno and trance artist based in United Kingdom, with 271 gi
 
 Azyr, Leaha, Kander
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fasterhorses/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fasterhorses/)*

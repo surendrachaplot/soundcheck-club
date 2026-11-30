@@ -1,6 +1,6 @@
 # Cinthie
 
-Cinthie is a House and Techno artist with 14 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at fabric, London on Fri, 11 Dec 2026.
+Cinthie is a House and Techno artist with 14 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Fri, 11 Dec 2026.
 
 Cinthie is a house and techno artist based in Germany, with 327 gigs on soundcheck across Amsterdam, Athens, Austin and Bangkok and 68 more. Often billed alongside Meat, Gabrielle Kwarteng and Ogazón. Next up: fabric, London on Fri 11 Dec.
 
@@ -36,4 +36,4 @@ Cinthie is a house and techno artist based in Germany, with 327 gigs on soundche
 
 Meat, Gabrielle Kwarteng, Ogazón
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cinthie/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cinthie/)*

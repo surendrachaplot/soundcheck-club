@@ -1,6 +1,6 @@
 # VOICEX
 
-VOICEX is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
+VOICEX is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
 
 VOICEX is a techno and trance artist based in Spain, with 26 gigs on soundcheck across Barcelona, Berlin, Hamburg and Madrid. Often billed alongside MAURER, PØVE and Cobb Douglas. Next up: ÆDEN, Berlin on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ VOICEX is a techno and trance artist based in Spain, with 26 gigs on soundcheck 
 
 MAURER, PØVE, Cobb Douglas
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/voicex/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/voicex/)*

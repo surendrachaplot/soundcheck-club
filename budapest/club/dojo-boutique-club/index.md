@@ -1,6 +1,6 @@
 # Dojo Boutique Club
 
-Dojo Boutique Club is a music venue in Budapest with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. The next is "GROOVE GENERATION & FRIENDS I 12.04. I DOJO" on Fri, 4 Dec 2026.
+Dojo Boutique Club is a music venue in Budapest with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "GROOVE GENERATION & FRIENDS I 12.04. I DOJO" on Fri, 4 Dec 2026.
 
 Dojo Boutique Club is a music venue in Budapest listed on soundcheck. 5 upcoming gigs, with line-ups including Budai House Clique, Freespirit, KENZA KAYATI and Maxi Meraki and 1 more. See dates, start times and who's playing. Budapest, Zrínyi u. 4/a, 1051, Hungary.
 
@@ -18,4 +18,4 @@ Dojo Boutique Club is a music venue in Budapest listed on soundcheck. 5 upcoming
 
 Budapest, Zrínyi u. 4/a, 1051, Hungary, Budapest
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/dojo-boutique-club/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/dojo-boutique-club/)*

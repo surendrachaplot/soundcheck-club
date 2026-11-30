@@ -1,6 +1,6 @@
 # Baby Botox
 
-Baby Botox is a Reggaeton and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Japan CDMX, Mexico City on Fri, 11 Dec 2026.
+Baby Botox is a Reggaeton and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Japan CDMX, Mexico City on Fri, 11 Dec 2026.
 
 Baby Botox is a reggaeton and techno artist based in Mexico, with 1 gig on soundcheck across Mexico City. Often billed alongside EM2K and Julia Toporek. Next up: Japan CDMX, Mexico City on Fri 11 Dec.
 
@@ -14,4 +14,4 @@ Baby Botox is a reggaeton and techno artist based in Mexico, with 1 gig on sound
 
 EM2K, Julia Toporek
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/babybotox/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/babybotox/)*

@@ -1,6 +1,6 @@
 # CEEE
 
-CEEE is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at ://about blank, Berlin on Fri, 4 Dec 2026.
+CEEE is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at ://about blank, Berlin on Fri, 4 Dec 2026.
 
 CEEE is a techno and house artist based in Germany, with 25 gigs on soundcheck across Berlin. Often billed alongside Kijara, Anne-Sophie Selig and Danny Subsonic. Next up: ://about blank, Berlin on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ CEEE is a techno and house artist based in Germany, with 25 gigs on soundcheck a
 
 Kijara, Anne-Sophie Selig, Danny Subsonic
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ceee/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ceee/)*

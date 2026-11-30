@@ -1,6 +1,6 @@
 # Kusasa
 
-Kusasa is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Soup, Manchester on Thu, 31 Dec 2026.
+Kusasa is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Soup, Manchester on Thu, 31 Dec 2026.
 
 Kusasa is a house and bass artist based in United Kingdom, with 63 gigs on soundcheck across Bristol, Leeds, Liverpool and London and 1 more. Often billed alongside Moova, Oriki and Obeka. Next up: Soup, Manchester on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Kusasa is a house and bass artist based in United Kingdom, with 63 gigs on sound
 
 Moova, Oriki, Obeka
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kusasa/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kusasa/)*

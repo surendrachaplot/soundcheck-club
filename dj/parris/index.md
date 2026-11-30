@@ -1,6 +1,6 @@
 # Parris
 
-Parris is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at The Pitt Market, Edinburgh on Sat, 29 May 2027.
+Parris is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Pitt Market, Edinburgh on Sat, 29 May 2027.
 
 Parris is a techno and house artist based in United Kingdom, with 90 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 22 more. Often billed alongside Call Super, DJ Voices and Danielle (UK). Next up: The Pitt Market, Edinburgh on Sat 29 May.
 
@@ -25,4 +25,4 @@ Parris is a techno and house artist based in United Kingdom, with 90 gigs on sou
 
 Call Super, DJ Voices, Danielle (UK)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/parris/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/parris/)*

@@ -1,6 +1,6 @@
 # session 4000
 
-session 4000 is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Mena Berlin, Berlin on Fri, 4 Dec 2026.
+session 4000 is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mena Berlin, Berlin on Fri, 4 Dec 2026.
 
 session 4000 is a techno and house artist based in Belgium, with 47 gigs on soundcheck across Beijing, Berlin, Bogotá and Brussels and 13 more. Often billed alongside A. Brehme, DRAMA SOURCE ARTIFACTS and Astral Travel. Next up: Mena Berlin, Berlin on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ session 4000 is a techno and house artist based in Belgium, with 47 gigs on soun
 
 A. Brehme, DRAMA SOURCE ARTIFACTS, Astral Travel
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/session4000/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/session4000/)*

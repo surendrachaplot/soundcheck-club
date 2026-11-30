@@ -1,14 +1,13 @@
 # JSPRV35
 
-JSPRV35 is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Tokonoma Club, Frankfurt on Fri, 27 Nov 2026.
+JSPRV35 is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Südpol, Hamburg on Fri, 4 Dec 2026.
 
-JSPRV35 is a techno and house artist based in Netherlands, with 58 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 15 more. Often billed alongside Beau Didier, Beste Hira and Grace Dahl. Next up: Tokonoma Club, Frankfurt on Fri 27 Nov.
+JSPRV35 is a techno and house artist based in Netherlands, with 58 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 15 more. Often billed alongside Beau Didier, Beste Hira and Grace Dahl. Next up: Südpol, Hamburg on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Tokonoma Club | Frankfurt |
 | Fri, 4 Dec 2026 | Südpol | Hamburg |
 | Fri, 18 Dec 2026 | De Fik Garden | Amsterdam |
 | Sat, 9 Jan 2027 | RADION | Amsterdam |
@@ -29,4 +28,4 @@ JSPRV35 is a techno and house artist based in Netherlands, with 58 gigs on sound
 
 Beau Didier, Beste Hira, Grace Dahl
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jsprv35/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jsprv35/)*

@@ -1,6 +1,6 @@
 # Yubu
 
-Yubu is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at RADION, Amsterdam on Fri, 1 Jan 2027.
+Yubu is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at RADION, Amsterdam on Fri, 1 Jan 2027.
 
 Yubu is a house and techno artist based in Netherlands, with 28 gigs on soundcheck across Amsterdam, Barcelona, Basel and Brussels and 4 more. Often billed alongside Mattie, Mia Cecille and Caim. Next up: RADION, Amsterdam on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Yubu is a house and techno artist based in Netherlands, with 28 gigs on soundche
 
 Mattie, Mia Cecille, Caim
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yubu/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yubu/)*

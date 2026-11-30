@@ -1,6 +1,6 @@
 # Kenzura
 
-Kenzura is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at YAAM Berlin, Berlin on Sat, 12 Dec 2026.
+Kenzura is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at YAAM Berlin, Berlin on Sat, 12 Dec 2026.
 
 Kenzura is a drum & bass and dubstep artist based in Germany, with 29 gigs on soundcheck across Berlin, London and Mannheim. Often billed alongside IHOPEIEXIST, Aynaet and Hovercat. Next up: YAAM Berlin, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Kenzura is a drum & bass and dubstep artist based in Germany, with 29 gigs on so
 
 IHOPEIEXIST, Aynaet, Hovercat
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kenzura/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kenzura/)*

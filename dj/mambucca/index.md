@@ -1,6 +1,6 @@
 # MAMBUCCA
 
-MAMBUCCA is a Minimal and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Benelux BAR, Amsterdam on Sat, 12 Dec 2026.
+MAMBUCCA is a Minimal and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Benelux BAR, Amsterdam on Sat, 12 Dec 2026.
 
 MAMBUCCA is a minimal and techno artist based in Brazil, with 1 gig on soundcheck across Amsterdam. Often billed alongside Andrés Soria, Djen (NL) and Jona Sorger. Next up: Benelux BAR, Amsterdam on Sat 12 Dec.
 
@@ -14,4 +14,4 @@ MAMBUCCA is a minimal and techno artist based in Brazil, with 1 gig on soundchec
 
 Andrés Soria, Djen (NL), Jona Sorger
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mambucca/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mambucca/)*

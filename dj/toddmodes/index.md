@@ -1,14 +1,14 @@
 # Todd Modes
 
-Todd Modes is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 26 Nov 2026. Next at Tigris, Detroit on Wed, 25 Nov 2026.
+Todd Modes is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kiesling, Detroit on Sun, 6 Dec 2026.
 
-Todd Modes is a house and disco artist based in United States of America, with 42 gigs on soundcheck across Detroit and Toronto. Often billed alongside Ryan Spencer, Blair French and Eastside Jon. Next up: Tigris, Detroit on Wed 25 Nov.
+Todd Modes is a house and disco artist based in United States of America, with 43 gigs on soundcheck across Detroit and Toronto. Often billed alongside Ryan Spencer, Blair French and Eastside Jon. Next up: Kiesling, Detroit on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 25 Nov 2026 | Tigris | Detroit |
+| Sun, 6 Dec 2026 | Kiesling | Detroit |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Todd Modes is a house and disco artist based in United States of America, with 4
 
 Ryan Spencer, Blair French, Eastside Jon
 
-*Updated Thu, 26 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/toddmodes/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/toddmodes/)*

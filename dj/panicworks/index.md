@@ -1,14 +1,15 @@
 # PANICWORKS
 
-PANICWORKS is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Circus Tokyo, Tokyo on Fri, 4 Dec 2026.
+PANICWORKS is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Circus Tokyo, Tokyo on Fri, 4 Dec 2026.
 
-PANICWORKS is a techno and bass artist based in Japan, with 46 gigs on soundcheck across Osaka and Tokyo. Often billed alongside Seimei, VOX and M.I.O. Next up: Circus Tokyo, Tokyo on Fri 4 Dec.
+PANICWORKS is a techno and bass artist based in Japan, with 47 gigs on soundcheck across Osaka and Tokyo. Often billed alongside VOX, Seimei and M.I.O. Next up: Circus Tokyo, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Circus Tokyo | Tokyo |
+| Fri, 11 Dec 2026 | Club Daphnia | Osaka |
 | Sat, 12 Dec 2026 | Heavy Sick Zero | Tokyo |
 
 ## Recently played
@@ -24,6 +25,6 @@ PANICWORKS is a techno and bass artist based in Japan, with 46 gigs on soundchec
 
 ## Shares bills with
 
-Seimei, VOX (1), M.I.O
+VOX (1), Seimei, M.I.O
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/panicworks/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/panicworks/)*

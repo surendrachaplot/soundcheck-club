@@ -1,6 +1,6 @@
 # OLING
 
-OLING is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at NEU, Stockholm on Sat, 5 Dec 2026.
+OLING is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at NEU, Stockholm on Sat, 5 Dec 2026.
 
 OLING is a techno and house artist based in Sweden, with 49 gigs on soundcheck across Copenhagen, Glasgow, Gothenburg and London and 5 more. Often billed alongside Layer J, Molø and Jeremy Olander. Next up: NEU, Stockholm on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ OLING is a techno and house artist based in Sweden, with 49 gigs on soundcheck a
 
 Layer J, Molø, Jeremy Olander
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/oling/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/oling/)*

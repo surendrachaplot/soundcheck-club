@@ -1,14 +1,13 @@
 # Shanti
 
-Shanti is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Lardner Park, Melbourne on Fri, 27 Nov 2026.
+Shanti is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Brooklyn, New-york-city on Sat, 5 Dec 2026.
 
-Shanti is a techno and acid artist based in United States of America, with 78 gigs on soundcheck across Amsterdam, Berlin, Chicago and Detroit and 6 more. Often billed alongside Josh Tong, Scum.ee and JS Alvarez. Next up: Lardner Park, Melbourne on Fri 27 Nov.
+Shanti is a techno and acid artist based in United States of America, with 78 gigs on soundcheck across Amsterdam, Berlin, Chicago and Detroit and 6 more. Often billed alongside Josh Tong, Scum.ee and JS Alvarez. Next up: TBA - Brooklyn, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Lardner Park | Melbourne |
 | Sat, 5 Dec 2026 | TBA - Brooklyn | New-york-city |
 | Fri, 1 Jan 2027 | The Nursery At Flemington | Melbourne |
 
@@ -27,4 +26,4 @@ Shanti is a techno and acid artist based in United States of America, with 78 gi
 
 Josh Tong, Scum.ee, JS Alvarez
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shanti/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shanti/)*

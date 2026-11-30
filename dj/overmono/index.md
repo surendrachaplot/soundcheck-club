@@ -1,6 +1,6 @@
 # Overmono
 
-Overmono is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
+Overmono is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
 
 Overmono is a techno and house artist based in United Kingdom, with 112 gigs on soundcheck across Aberdeen, Amsterdam, Athens and Austin and 48 more. Often billed alongside KI/KI, Nia Archives and Ewan McVicar. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
 
@@ -30,4 +30,4 @@ Overmono is a techno and house artist based in United Kingdom, with 112 gigs on 
 
 KI/KI, Nia Archives, Ewan McVicar
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/overmono/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/overmono/)*

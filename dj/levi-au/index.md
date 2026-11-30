@@ -1,6 +1,6 @@
 # Levi (AU)
 
-Levi (AU) is a Afro House and Deep House artist with 12 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Desa Kitsune, Bali on Tue, 1 Dec 2026.
+Levi (AU) is a Afro House and Deep House artist with 12 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Desa Kitsune, Bali on Tue, 1 Dec 2026.
 
 Levi (AU) is an afro house and deep house artist based in Australia, with 130 gigs on soundcheck across Amsterdam, Athens, Austria and Bali and 52 more. Often billed alongside AJ Christou, Freddy Bello and SARA AFSHAR. Next up: Desa Kitsune, Bali on Tue 1 Dec.
 
@@ -36,4 +36,4 @@ Levi (AU) is an afro house and deep house artist based in Australia, with 130 gi
 
 AJ Christou, Freddy Bello, SARA AFSHAR
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/levi-au/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/levi-au/)*

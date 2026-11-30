@@ -1,6 +1,6 @@
 # Murphy
 
-Murphy is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Golden Gate, Berlin on Fri, 4 Dec 2026.
+Murphy is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Golden Gate, Berlin on Fri, 4 Dec 2026.
 
 Murphy is a house and techno artist based in United Kingdom, with 68 gigs on soundcheck across Berlin, Glasgow, Hamburg and Leipzig and 7 more. Often billed alongside Ferrie, Jay Celino and Najeh. Next up: Golden Gate, Berlin on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Murphy is a house and techno artist based in United Kingdom, with 68 gigs on sou
 
 Ferrie, Jay Celino, Najeh
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/murphy/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/murphy/)*

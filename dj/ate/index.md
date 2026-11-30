@@ -1,6 +1,6 @@
 # Até.
 
-Até. is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Castle Club, Cyprus on Fri, 4 Dec 2026.
+Até. is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Castle Club, Cyprus on Fri, 4 Dec 2026.
 
 Até. is a techno and house artist, with 65 gigs on soundcheck across Athens, Berlin, Buenos Aires and Cyprus and 1 more. Often billed alongside SALIN, Cirkle and VSSLS. Next up: Castle Club, Cyprus on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Até. is a techno and house artist, with 65 gigs on soundcheck across Athens, Be
 
 SALIN, Cirkle, VSSLS
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ate/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ate/)*

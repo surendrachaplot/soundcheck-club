@@ -1,6 +1,6 @@
 # POOCH
 
-POOCH is a House and UK Funky artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Piccadilly Central, Manchester on Fri, 11 Dec 2026.
+POOCH is a House and UK Funky artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Piccadilly Central, Manchester on Fri, 11 Dec 2026.
 
 POOCH is a house and uk funky artist based in United Kingdom, with 4 gigs on soundcheck across Liverpool and Manchester. Often billed alongside BANSHII, Dan Chan and F3rg13. Next up: Piccadilly Central, Manchester on Fri 11 Dec.
 
@@ -20,4 +20,4 @@ POOCH is a house and uk funky artist based in United Kingdom, with 4 gigs on sou
 
 BANSHII, Dan Chan, F3rg13
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pooch/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pooch/)*

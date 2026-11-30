@@ -1,6 +1,6 @@
 # Nico Moon
 
-Nico Moon is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA -  Private Location, Houston, Houston on Sat, 12 Dec 2026.
+Nico Moon is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA -  Private Location, Houston, Houston on Sat, 12 Dec 2026.
 
 Nico Moon is a house and deep house artist based in Argentina, with 69 gigs on soundcheck across Dallas/Fort Worth, Florida, Houston and Ibiza and 5 more. Often billed alongside Kike Roldan, DIFFER and Mariano Mellino. Next up: TBA -  Private Location, Houston, Houston on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Nico Moon is a house and deep house artist based in Argentina, with 69 gigs on s
 
 Kike Roldan, DIFFER, Mariano Mellino
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nicomoon/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nicomoon/)*

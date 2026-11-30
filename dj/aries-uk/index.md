@@ -1,6 +1,6 @@
 # Aries
 
-Aries is a Drum & Bass and Jungle artist with 5 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at The Prospect Building, Bristol on Fri, 4 Dec 2026.
+Aries is a Drum & Bass and Jungle artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Prospect Building, Bristol on Fri, 4 Dec 2026.
 
 Aries is a drum & bass and jungle artist based in United Kingdom, with 19 gigs on soundcheck across Amsterdam, Atlanta, Brighton and Bristol and 10 more. Often billed alongside Kelvin 373, Navigator and 4am Kru. Next up: The Prospect Building, Bristol on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Aries is a drum & bass and jungle artist based in United Kingdom, with 19 gigs o
 
 Kelvin 373, Navigator, 4am Kru
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aries-uk/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aries-uk/)*

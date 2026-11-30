@@ -1,6 +1,6 @@
 # Schrotthagen
 
-Schrotthagen is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Nordstern, Basel on Fri, 4 Dec 2026.
+Schrotthagen is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Nordstern, Basel on Fri, 4 Dec 2026.
 
 Schrotthagen is a techno and trance artist based in Germany, with 68 gigs on soundcheck across Amsterdam, Barcelona, Basel and Bavaria and 25 more. Often billed alongside A.N.I., PRADA2000 and Paraçek. Next up: Nordstern, Basel on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Schrotthagen is a techno and trance artist based in Germany, with 68 gigs on sou
 
 A.N.I., PRADA2000, Paraçek
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/schrotthagen/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/schrotthagen/)*

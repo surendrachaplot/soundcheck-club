@@ -1,6 +1,6 @@
 # Vidza
 
-Vidza is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Koda, Nairobi on Fri, 4 Dec 2026.
+Vidza is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Koda, Nairobi on Fri, 4 Dec 2026.
 
 Vidza is an electronic artist based in Kenya, with 1 gig on soundcheck across Nairobi. Often billed alongside AfroKillerz, Argento Dust and CLEIDO. Next up: Koda, Nairobi on Fri 4 Dec.
 
@@ -14,4 +14,4 @@ Vidza is an electronic artist based in Kenya, with 1 gig on soundcheck across Na
 
 AfroKillerz, Argento Dust, CLEIDO
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vidza/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vidza/)*

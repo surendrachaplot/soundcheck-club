@@ -1,6 +1,6 @@
 # Hayley Zalassi
 
-Hayley Zalassi is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Electric Pizza Shop, Manchester on Sat, 5 Dec 2026.
+Hayley Zalassi is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Electric Pizza Shop, Manchester on Sat, 5 Dec 2026.
 
 Hayley Zalassi is a house and techno artist based in United Kingdom, with 101 gigs on soundcheck across Aberdeen, Amsterdam, Barcelona and Brighton and 16 more. Often billed alongside KILIMANJARO, Big Miz and LF SYSTEM. Next up: Electric Pizza Shop, Manchester on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Hayley Zalassi is a house and techno artist based in United Kingdom, with 101 gi
 
 KILIMANJARO, Big Miz, LF SYSTEM
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hayleyzalassi/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hayleyzalassi/)*

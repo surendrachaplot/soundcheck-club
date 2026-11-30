@@ -1,6 +1,6 @@
 # TommyTommyBerlin
 
-TommyTommyBerlin is a Techno artist with 8 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Berlin.Meets, Cyprus on Fri, 18 Dec 2026.
+TommyTommyBerlin is a Techno artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Berlin.Meets, Cyprus on Fri, 18 Dec 2026.
 
 TommyTommyBerlin is a techno artist based in Germany, with 15 gigs on soundcheck across Berlin and Cyprus. Often billed alongside Nakadia, ZweiE and 92Groovz. Next up: Berlin.Meets, Cyprus on Fri 18 Dec.
 
@@ -31,4 +31,4 @@ TommyTommyBerlin is a techno artist based in Germany, with 15 gigs on soundcheck
 
 Nakadia, ZweiE, 92Groovz
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tommytommyberlin/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tommytommyberlin/)*

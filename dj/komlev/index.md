@@ -1,6 +1,6 @@
 # KOMLEV
 
-KOMLEV is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Sun, 29 Nov 2026. Next at Apotheke, Los Angeles on Sun, 29 Nov 2026.
+KOMLEV is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Apotheke, Los Angeles on Sun, 29 Nov 2026.
 
 KOMLEV is a house and deep house artist based in Ukraine, with 8 gigs on soundcheck across Los Angeles. Often billed alongside Stepushin, nanaceba and Aaron Paar. Next up: Apotheke, Los Angeles on Sun 29 Nov.
 
@@ -13,6 +13,7 @@ KOMLEV is a house and deep house artist based in Ukraine, with 8 gigs on soundch
 
 ## Recently played
 
+- Apotheke, Los Angeles · Sun, 29 Nov 2026
 - The Bridge, Los Angeles · Sun, 14 Dec 2025
 - Agora Records, Los Angeles · Sat, 10 May 2025
 - Apotheke, Los Angeles · Sun, 23 Mar 2025
@@ -24,4 +25,4 @@ KOMLEV is a house and deep house artist based in Ukraine, with 8 gigs on soundch
 
 Stepushin, nanaceba, Aaron Paar
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/komlev/)*
+*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/komlev/)*
