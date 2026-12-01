@@ -1,14 +1,15 @@
 # DJ IP
 
-DJ IP is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Flanders Expo Centre, Ghent on Sat, 5 Dec 2026.
+DJ IP is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Flanders Expo Centre, Ghent on Sat, 5 Dec 2026.
 
-DJ IP is a techno and trance artist based in Netherlands, with 17 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 5 more. Often billed alongside Hurts, KLOFAMA and 6EJOU. Next up: Flanders Expo Centre, Ghent on Sat 5 Dec.
+DJ IP is a techno and trance artist based in Netherlands, with 18 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 5 more. Often billed alongside Hurts, KLOFAMA and 6EJOU. Next up: Flanders Expo Centre, Ghent on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Flanders Expo Centre | Ghent |
+| Thu, 31 Dec 2026 | La Fabriek | Brussels |
 | Sat, 23 Jan 2027 | BASIS | Utrecht |
 | Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 | Sat, 7 Aug 2027 | Lokschuppen Berlin | Berlin |

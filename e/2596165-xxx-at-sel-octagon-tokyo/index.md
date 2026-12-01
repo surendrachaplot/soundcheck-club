@@ -1,6 +1,6 @@
 # XXX at SEL OCTAGON TOKYO
 
-XXX at SEL OCTAGON TOKYO on Wed 2 Dec, Tokyo. 3 artists: Miki, PUSTER and WATARU. Electro and Club. See the line-up on soundcheck.
+XXX at SEL OCTAGON TOKYO on Wed 2 Dec, Tokyo. 2 artists: PUSTER and WATARU. Electro and Club. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,7 +10,6 @@ XXX at SEL OCTAGON TOKYO on Wed 2 Dec, Tokyo. 3 artists: Miki, PUSTER and WATARU
 
 ## Line-up
 
-- Miki
 - PUSTER
 - WATARU
 

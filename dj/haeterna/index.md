@@ -1,14 +1,15 @@
 # Haeterna
 
-Haeterna is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Faust, Seoul on Fri, 11 Dec 2026.
+Haeterna is a Techno and Minimal artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Faust, Seoul on Fri, 11 Dec 2026.
 
-Haeterna is a techno and minimal artist based in South Korea, with 12 gigs on soundcheck across Seoul. Often billed alongside mizae lim, Deekay and E3. Next up: Faust, Seoul on Fri 11 Dec.
+Haeterna is a techno and minimal artist based in South Korea, with 13 gigs on soundcheck across Seoul. Often billed alongside mizae lim, Deekay and E3. Next up: Faust, Seoul on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Faust | Seoul |
+| Sat, 19 Dec 2026 | Volnost | Seoul |
 
 ## Recently played
 

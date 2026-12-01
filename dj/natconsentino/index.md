@@ -1,14 +1,14 @@
 # nat consentino
 
-nat consentino is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at A.Tela, Sao-paulo on Thu, 4 Nov 2027.
+nat consentino is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at A.Tela, Sao-paulo on Fri, 4 Dec 2026.
 
-nat consentino is a house and balearic artist based in Brazil, with 28 gigs on soundcheck across Sao Paulo. Often billed alongside Swam, Romina (BR) and Bida Sarô. Next up: A.Tela, Sao Paulo on Thu 4 Nov.
+nat consentino is a house and balearic artist based in Brazil, with 28 gigs on soundcheck across Sao Paulo. Often billed alongside Swam, Romina (BR) and Bida Sarô. Next up: A.Tela, Sao Paulo on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Thu, 4 Nov 2027 | A.Tela | Sao-paulo |
+| Fri, 4 Dec 2026 | A.Tela | Sao-paulo |
 
 ## Recently played
 

@@ -1,8 +1,8 @@
 # The Ulster Sports Club
 
-The Ulster Sports Club is a music venue in Belfast with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "SHINE -- Julian Anthony" on Fri, 4 Dec 2026.
+The Ulster Sports Club is a music venue in Belfast with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "SHINE -- Julian Anthony" on Fri, 4 Dec 2026.
 
-The Ulster Sports Club is a music venue in Belfast listed on soundcheck. 9 upcoming gigs, with line-ups including Conor Schmtz, Cromby, DJ BORING and Emma O and 2 more. See dates, start times and who's playing. The Ulster Sports Club 98 High St, Belfast BT1 2BE, Northern Ireland, United Kingdom.
+The Ulster Sports Club is a music venue in Belfast listed on soundcheck. 10 upcoming gigs, with line-ups including Conor Schmtz, Cromby, DJ BORING and Emma O and 2 more. See dates, start times and who's playing. The Ulster Sports Club 98 High St, Belfast BT1 2BE, Northern Ireland, United Kingdom.
 
 ## What's on
 
@@ -16,6 +16,7 @@ The Ulster Sports Club is a music venue in Belfast listed on soundcheck. 9 upcom
 | Fri, 18 Dec 2026 | Glacier X Glutek: The Polar Series |  |
 | Sat, 26 Dec 2026 | Cromby b2b Swoose All Night Long | Cromby, Swoose |
 | Thu, 31 Dec 2026 | Twitch NYE - Logan Fisher & Jack Tiraquon | Jack Tiraquon, Logan Fisher |
+| Sat, 6 Feb 2027 | Twitch - Luke Vibert (Warp, I Love Acid) | Luke Vibert |
 | Fri, 19 Feb 2027 | SHINE -- DJ BORING | DJ BORING |
 
 ## Address

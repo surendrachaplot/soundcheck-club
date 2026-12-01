@@ -1,8 +1,8 @@
 # FELINE (JP)
 
-FELINE (JP) is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Enter Shibuya, Tokyo on Fri, 11 Dec 2026.
+FELINE (JP) is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Enter Shibuya, Tokyo on Fri, 11 Dec 2026.
 
-FELINE (JP) is a house and techno artist based in Japan, with 241 gigs on soundcheck across Kyoto, Okinawa, Osaka and San Francisco/Oakland and 2 more. Often billed alongside okadada, kengotaki and Sekitova. Next up: Enter Shibuya, Tokyo on Fri 11 Dec.
+FELINE (JP) is a house and techno artist based in Japan, with 242 gigs on soundcheck across Kyoto, Okinawa, Osaka and San Francisco/Oakland and 2 more. Often billed alongside okadada, kengotaki and Sekitova. Next up: Enter Shibuya, Tokyo on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ FELINE (JP) is a house and techno artist based in Japan, with 241 gigs on soundc
 | Fri, 11 Dec 2026 | Enter Shibuya | Tokyo |
 | Sat, 12 Dec 2026 | WOMB | Tokyo |
 | Wed, 16 Dec 2026 | DJ Bar Bridge | Tokyo |
+| Sat, 19 Dec 2026 | VENT | Tokyo |
 
 ## Recently played
 

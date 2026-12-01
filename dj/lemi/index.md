@@ -2,7 +2,7 @@
 
 Lemi is a Club and Electro artist with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at SEL OCTAGON TOKYO, Tokyo on Tue, 1 Dec 2026.
 
-Lemi is a club and electro artist based in Kenya, with 34 gigs on soundcheck across Kenya, Osaka and Tokyo. Often billed alongside Miki, WATARU and Flex (Italy). Next up: SEL OCTAGON TOKYO, Tokyo on Tue 1 Dec.
+Lemi is a club and electro artist based in Kenya, with 34 gigs on soundcheck across Kenya, Osaka and Tokyo. Often billed alongside WATARU, Flex (Italy) and Zukky. Next up: SEL OCTAGON TOKYO, Tokyo on Tue 1 Dec.
 
 ## Upcoming shows
 
@@ -32,6 +32,6 @@ Lemi is a club and electro artist based in Kenya, with 34 gigs on soundcheck acr
 
 ## Shares bills with
 
-Miki, WATARU, Flex (Italy)
+WATARU, Flex (Italy), Zukky
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lemi/)*

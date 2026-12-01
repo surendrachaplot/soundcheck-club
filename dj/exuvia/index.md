@@ -1,8 +1,8 @@
 # exuvia
 
-exuvia is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location, Madrid on Sat, 5 Dec 2026.
+exuvia is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location, Madrid on Sat, 5 Dec 2026.
 
-exuvia is a techno and house artist based in Spain, with 14 gigs on soundcheck across Amsterdam, Berlin, Madrid and Medellin and 3 more. Often billed alongside NDSTPS, Yeiks and BENZA. Next up: TBA - Secret Location, Madrid on Sat 5 Dec.
+exuvia is a techno and house artist based in Spain, with 15 gigs on soundcheck across Amsterdam, Berlin, Madrid and Medellin and 3 more. Often billed alongside NDSTPS, Yeiks and BENZA. Next up: TBA - Secret Location, Madrid on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ exuvia is a techno and house artist based in Spain, with 14 gigs on soundcheck a
 | Sat, 5 Dec 2026 | TBA - Secret Location | Madrid |
 | Thu, 17 Dec 2026 | EL SÓTANO | Madrid |
 | Thu, 24 Dec 2026 | Lasociaciøn | Madrid |
+| Wed, 27 Jan 2027 | Tresor / Globus | Berlin |
 
 ## Recently played
 

@@ -1,17 +1,19 @@
 # BERNOUT
 
-BERNOUT is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 12 Nov 2026. Next at TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona on Thu, 12 Nov 2026.
+BERNOUT is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Azul Rooftop Barceloneta, Barcelona on Sun, 6 Dec 2026.
 
-BERNOUT is a house and electro artist based in Spain, with 8 gigs on soundcheck across Barcelona. Often billed alongside Dimarziio, Crisalide and Djoan. Next up: TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona on Thu 12 Nov.
+BERNOUT is a house and electro artist based in Spain, with 10 gigs on soundcheck across Barcelona. Often billed alongside Dimarziio, Crisalide and Djoan. Next up: Azul Rooftop Barceloneta, Barcelona on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Thu, 12 Nov 2026 | TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona | Barcelona |
+| Sun, 6 Dec 2026 | Azul Rooftop Barceloneta | Barcelona |
+| Mon, 7 Dec 2026 | TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona | Barcelona |
 
 ## Recently played
 
+- TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona · Thu, 12 Nov 2026
 - Azul Rooftop Barceloneta, Barcelona · Sun, 20 Sept 2026
 - TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona · Thu, 27 Aug 2026
 - TBA - Azul Rooftop, Barcelona · Sun, 12 Jul 2026
@@ -24,4 +26,4 @@ BERNOUT is a house and electro artist based in Spain, with 8 gigs on soundcheck 
 
 Dimarziio, Crisalide, Djoan
 
-*Updated Thu, 12 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bernout/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bernout/)*

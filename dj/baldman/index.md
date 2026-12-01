@@ -1,8 +1,8 @@
 # Baldman
 
-Baldman is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 12 Dec 2026.
+Baldman is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 12 Dec 2026.
 
-Baldman is a techno and house artist based in Spain, with 62 gigs on soundcheck across Barcelona, Berlin, Madrid and Osaka and 3 more. Often billed alongside Lucient, Pépe and Axis Mundi. Next up: Razzmatazz, Barcelona on Sat 12 Dec.
+Baldman is a techno and house artist based in Spain, with 63 gigs on soundcheck across Barcelona, Berlin, Madrid and Osaka and 3 more. Often billed alongside Lucient, Pépe and Axis Mundi. Next up: Razzmatazz, Barcelona on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Baldman is a techno and house artist based in Spain, with 62 gigs on soundcheck 
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Razzmatazz | Barcelona |
 | Fri, 18 Dec 2026 | TBA | Madrid |
+| Sat, 16 Jan 2027 | Sala Villanos | Madrid |
 
 ## Recently played
 

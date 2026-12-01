@@ -1,8 +1,8 @@
 # Hashashin
 
-Hashashin is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at RADION, Amsterdam on Sat, 5 Dec 2026.
+Hashashin is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at RADION, Amsterdam on Sat, 5 Dec 2026.
 
-Hashashin is a techno and house artist based in Netherlands, with 53 gigs on soundcheck across Amsterdam, Berlin, Ghent and Milan and 7 more. Often billed alongside François X, BIANKA and Beste Hira. Next up: RADION, Amsterdam on Sat 5 Dec.
+Hashashin is a techno and house artist based in Netherlands, with 54 gigs on soundcheck across Amsterdam, Berlin, Ghent and Milan and 7 more. Often billed alongside François X, BIANKA and Delano Legito. Next up: RADION, Amsterdam on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Hashashin is a techno and house artist based in Netherlands, with 53 gigs on sou
 | Sat, 5 Dec 2026 | RADION | Amsterdam |
 | Fri, 11 Dec 2026 | CLUB RAUM | Amsterdam |
 | Sat, 2 Jan 2027 | RADION | Amsterdam |
+| Fri, 15 Jan 2027 | Tresor / Globus | Berlin |
 
 ## Recently played
 
@@ -25,6 +26,6 @@ Hashashin is a techno and house artist based in Netherlands, with 53 gigs on sou
 
 ## Shares bills with
 
-François X, BIANKA, Beste Hira
+François X, BIANKA, Delano Legito
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hashashin/)*

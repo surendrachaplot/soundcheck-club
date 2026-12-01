@@ -1,6 +1,6 @@
 # XXX at SEL OCTAGON TOKYO
 
-XXX at SEL OCTAGON TOKYO on Wed 9 Dec, Tokyo. 3 artists: ayaka, Miki and PUSTER. Psytrance. See the line-up on soundcheck.
+XXX at SEL OCTAGON TOKYO on Wed 9 Dec, Tokyo. 2 artists: ayaka and PUSTER. Psytrance. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,7 +11,6 @@ XXX at SEL OCTAGON TOKYO on Wed 9 Dec, Tokyo. 3 artists: ayaka, Miki and PUSTER.
 ## Line-up
 
 - ayaka
-- Miki
 - PUSTER
 
 *Source: [soundcheck](https://soundcheck.club/e/2596173-xxx-at-sel-octagon-tokyo/)*

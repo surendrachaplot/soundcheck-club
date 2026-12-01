@@ -14,7 +14,7 @@ Halcyon is a music venue in San Francisco/Oakland listed on soundcheck. 16 upcom
 | Fri, 11 Dec 2026 | Malone MOREZ | Malone |
 | Sat, 12 Dec 2026 | T78 | T78 |
 | Fri, 18 Dec 2026 | Locky | Locky |
-| Sat, 19 Dec 2026 | Sorley | Jordy |
+| Sat, 19 Dec 2026 | Sorley | Jørdy |
 | Thu, 31 Dec 2026 | Sarah De Warren NYE |  |
 | Fri, 1 Jan 2027 | Paolo Ferrara NYD | Paolo Ferrara |
 | Sat, 2 Jan 2027 | Oliver Smith | Oliver Smith |

@@ -1,8 +1,8 @@
 # Jaeger
 
-Jaeger is a music venue in Oslo with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Frædag x Hubbas Klubb: Leon Vynehall" on Fri, 4 Dec 2026.
+Jaeger is a music venue in Oslo with 13 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Frædag x Hubbas Klubb: Leon Vynehall" on Fri, 4 Dec 2026.
 
-Jaeger is a music venue in Oslo listed on soundcheck. 12 upcoming gigs, with line-ups including A:G, Alex Jangle, Ant TC1 and blichfeldt and 2 more. See dates, start times and who's playing. Grensen 9; 0159 Oslo; Norway,.
+Jaeger is a music venue in Oslo listed on soundcheck. 13 upcoming gigs, with line-ups including A:G, Alex Jangle, Anfisa Letyago and Ant TC1 and 2 more. See dates, start times and who's playing. Grensen 9; 0159 Oslo; Norway,.
 
 ## What's on
 
@@ -17,7 +17,7 @@ Jaeger is a music venue in Oslo listed on soundcheck. 12 upcoming gigs, with lin
 | Sat, 26 Dec 2026 | Romjulsfestivalen x JuleURO: Don Quan + Fabian Berg + Fredda  |  |
 | Sun, 27 Dec 2026 | Romjulsfestivalen x Fanterier x Basement | Simon Field, Skatebård, Tâmitan, blichfeldt |
 | Mon, 28 Dec 2026 | Romjulsfestivalen: Funk For Forest (Live) + Storken + Aksel FU + Erald + Neontastic | Erald, Storken |
-| Wed, 30 Dec 2026 | Romjulsfestivalen x Bigup x Skankin Oslo |  |
+| Tue, 29 Dec 2026 | Romjulsfestivalen: Anfisa Letyago + Olanskii (tekno set) | Anfisa Letyago, Olanskii |
 
 ## Address
 

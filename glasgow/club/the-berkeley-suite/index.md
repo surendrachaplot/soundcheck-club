@@ -2,7 +2,7 @@
 
 The Berkeley Suite is a music venue in Glasgow with 27 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is a gig on Thu, 3 Dec 2026.
 
-The Berkeley Suite is a music venue in Glasgow listed on soundcheck. 27 upcoming gigs, with line-ups including Al Kent, Austin Ato, BEMZ and BETH and 2 more. See dates, start times and who's playing. 237 North Street; Glasgow, G3 7DL, Scotland, United Kingdom.
+The Berkeley Suite is a music venue in Glasgow listed on soundcheck. 27 upcoming gigs, with line-ups including ADR (UK), Al Kent, Austin Ato and BEMZ and 2 more. See dates, start times and who's playing. 237 North Street; Glasgow, G3 7DL, Scotland, United Kingdom.
 
 ## What's on
 

@@ -1,8 +1,8 @@
 # TBA
 
-TBA is a music venue in London with 250 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "RITUAL" on Wed, 2 Dec 2026.
+TBA is a music venue in London with 251 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "RITUAL" on Wed, 2 Dec 2026.
 
-TBA is a music venue in London listed on soundcheck. 250 upcoming gigs, with line-ups including 747, 96 Back, Artbat and MORENXXX and 2 more. See dates, start times and who's playing.
+TBA is a music venue in London listed on soundcheck. 251 upcoming gigs, with line-ups including 747, 96 Back, Artbat and MORENXXX and 2 more. See dates, start times and who's playing.
 
 ## What's on
 

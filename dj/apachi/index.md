@@ -1,17 +1,18 @@
 # Apachi
 
-Apachi is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Shelter, Seoul on Sat, 28 Nov 2026.
+Apachi is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Shelter, Seoul on Sat, 5 Dec 2026.
 
-Apachi is a techno and electro artist based in South Korea, with 129 gigs on soundcheck across Bangkok, Chengdu, Seoul and Shanghai. Often billed alongside Honn, KINGMCK and X2C. Next up: Shelter, Seoul on Sat 28 Nov.
+Apachi is a techno and electro artist based in South Korea, with 130 gigs on soundcheck across Bangkok, Chengdu, Seoul and Shanghai. Often billed alongside Honn, KINGMCK and X2C. Next up: Shelter, Seoul on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Shelter | Seoul |
+| Sat, 5 Dec 2026 | Shelter | Seoul |
 
 ## Recently played
 
+- Shelter, Seoul · Sat, 28 Nov 2026
 - Bolero, Seoul · Thu, 12 Nov 2026
 - Bolero, Seoul · Fri, 6 Nov 2026
 - Seoul Community Radio, Seoul · Sat, 31 Oct 2026
@@ -19,10 +20,9 @@ Apachi is a techno and electro artist based in South Korea, with 129 gigs on sou
 - Shelter, Seoul · Fri, 2 Oct 2026
 - Shelter, Seoul · Sat, 26 Sept 2026
 - Shelter, Seoul · Sat, 15 Aug 2026
-- Lion Super Club, Seoul · Sat, 8 Aug 2026
 
 ## Shares bills with
 
 Honn, KINGMCK, X2C (1)
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/apachi/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/apachi/)*

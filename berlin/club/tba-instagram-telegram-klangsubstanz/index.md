@@ -8,6 +8,6 @@ TBA - instagram | telegram: @klangsubstanz is a music venue in Berlin listed on 
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 12 Dec 2026 | ParkhausRave - KlangSubsTanz | Ali Rajat, Aslan Venom, Einfach Taffo, FYZIØ, Jabuka, LANA:YEN, Laigonen Kanonen, Lizzy LoOp, MIRALEO, Maltesar, Marc Eisenberg, OPSOAS, VITØ VITE, Zallix, agls, halfwayz, selo |
+| Sat, 12 Dec 2026 | ParkhausRave - KlangSubsTanz | Ali Rajat, Aslan Venom, Einfach Taffo, FYZIØ, Jabuka, LANA:YEN, Laigonen Kanonen, Lizzy LoOp, MIRALEO, Maltesar, Marc Eisenberg, OPSOAS, VITØ VITE, Zallix, agls, ephemer (4), halfwayz, selo |
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/tba-instagram-telegram-klangsubstanz/)*

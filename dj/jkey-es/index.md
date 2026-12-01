@@ -1,8 +1,8 @@
-# J KEY (ES)
+# J Key (ES)
 
-J KEY (ES) is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at DETROIT CLUB, Barcelona on Thu, 31 Dec 2026.
+J Key (ES) is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at DETROIT CLUB, Barcelona on Thu, 31 Dec 2026.
 
-J KEY (ES) is a techno and minimal techno artist based in Spain, with 5 gigs on soundcheck across Barcelona. Often billed alongside Arcfilter, Casteh and Comarca. Next up: DETROIT CLUB, Barcelona on Thu 31 Dec.
+J Key (ES) is a techno and minimal techno artist based in Spain, with 5 gigs on soundcheck across Barcelona. Often billed alongside Arcfilter, Casteh and Comarca. Next up: DETROIT CLUB, Barcelona on Thu 31 Dec.
 
 ## Upcoming shows
 

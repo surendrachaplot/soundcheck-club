@@ -1,13 +1,14 @@
 # Chopstick (3)
 
-Chopstick (3) is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Blvck Water, Osaka on Sat, 5 Dec 2026.
+Chopstick (3) is a Techno and Psytrance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at rake?raka?, Osaka on Thu, 3 Dec 2026.
 
-Chopstick is a techno and psytrance artist based in Japan, with 9 gigs on soundcheck across Osaka. Often billed alongside WOLT, YUKI.T and CHISE. Next up: Blvck Water, Osaka on Sat 5 Dec.
+Chopstick is a techno and psytrance artist based in Japan, with 10 gigs on soundcheck across Osaka. Often billed alongside WOLT, YUKI.T and CHISE. Next up: rake?raka?, Osaka on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | rake?raka? | Osaka |
 | Sat, 5 Dec 2026 | Blvck Water | Osaka |
 
 ## Recently played

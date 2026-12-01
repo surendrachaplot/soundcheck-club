@@ -1,14 +1,15 @@
 # Tempestfeather
 
-Tempestfeather is a House and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at YSY, Berlin on Fri, 4 Dec 2026.
+Tempestfeather is a House and Bass artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at YSY, Berlin on Fri, 4 Dec 2026.
 
-Tempestfeather is a house and breakbeat artist based in Italy, with 43 gigs on soundcheck across Berlin. Often billed alongside schulze, FISK and Frank and Geoff. Next up: YSY, Berlin on Fri 4 Dec.
+Tempestfeather is a house and bass artist based in Italy, with 44 gigs on soundcheck across Berlin. Often billed alongside schulze, FISK and DJ Durbin. Next up: YSY, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | YSY | Berlin |
+| Sat, 5 Dec 2026 | C115 | Berlin |
 | Fri, 11 Dec 2026 | Crack Bellmer | Berlin |
 
 ## Recently played
@@ -24,6 +25,6 @@ Tempestfeather is a house and breakbeat artist based in Italy, with 43 gigs on s
 
 ## Shares bills with
 
-schulze, FISK, Frank and Geoff
+schulze, FISK, DJ Durbin
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tempestfeather/)*

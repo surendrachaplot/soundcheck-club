@@ -1,8 +1,8 @@
 # Fitzroy
 
-Fitzroy is a music venue in Berlin with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Last Resort x Radical Sounds Latin America: Siete Catorce/Viiaan/lloydfears/Orieta Chrem/Popon" on Thu, 3 Dec 2026.
+Fitzroy is a music venue in Berlin with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Last Resort x Radical Sounds Latin America: Siete Catorce/Viiaan/lloydfears/Orieta Chrem/Popon" on Thu, 3 Dec 2026.
 
-Fitzroy is a music venue in Berlin listed on soundcheck. 10 upcoming gigs, with line-ups including ADNS, Ahni, Amowia and angelboy and 2 more. See dates, start times and who's playing. Holzmarktstraße 15, 10179 Berlin, Germany.
+Fitzroy is a music venue in Berlin listed on soundcheck. 11 upcoming gigs, with line-ups including ADNS, Ahni, Amowia and angelboy and 2 more. See dates, start times and who's playing. Holzmarktstraße 15, 10179 Berlin, Germany.
 
 ## What's on
 
@@ -17,7 +17,7 @@ Fitzroy is a music venue in Berlin listed on soundcheck. 10 upcoming gigs, with 
 | Sat, 12 Dec 2026 | tm8.club x Dissident ★ Mama Snake, Jan Loup, Cryptofauna + residents | Carly Zeng, Cryptofauna, Jan Loup, Mama Snake, Mohajer, Simrana, olesia, source:link |
 | Sun, 13 Dec 2026 | BabeCore Launch Party Showcase | Butch2Bitch, CLEO, Kiar Oscuro, Mafille, Miss T Delight, Or_ion |
 | Sat, 19 Dec 2026 | FILLAN | ADNS, Helia Kiani, Malingula, Matthieu P, Parisha, sinkaaf |
-| Sat, 6 Feb 2027 | FREITUM:XXX |  |
+| Fri, 22 Jan 2027 | All My Friends im neuen Jahr |  |
 
 ## Address
 

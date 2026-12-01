@@ -1,13 +1,14 @@
 # Rubato
 
-Rubato is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lion Super Club, Seoul on Fri, 4 Dec 2026.
+Rubato is a House and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Casa Corona Seoul, Seoul on Thu, 3 Dec 2026.
 
-Rubato is a house and trance artist based in South Korea, with 23 gigs on soundcheck across Seoul and South Korea. Often billed alongside Kataploks, Bagagee Viphex13 and Casepeat. Next up: Lion Super Club, Seoul on Fri 4 Dec.
+Rubato is a house and trance artist based in South Korea, with 24 gigs on soundcheck across Seoul and South Korea. Often billed alongside Kataploks, Bagagee Viphex13 and Casepeat. Next up: Casa Corona Seoul, Seoul on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | Casa Corona Seoul | Seoul |
 | Fri, 4 Dec 2026 | Lion Super Club | Seoul |
 
 ## Recently played

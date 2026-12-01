@@ -1,14 +1,13 @@
 # Mira
 
-Mira is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kater, Berlin on Sat, 28 Nov 2026.
+Mira is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at WOMB, Tokyo on Sat, 19 Dec 2026.
 
-Mira is a house and techno artist based in Germany, with 215 gigs on soundcheck across Amsterdam, Athens, Austin and Bangkok and 45 more. Often billed alongside Chris Schwarzwälder, Britta Arnold and Caleesi. Next up: Kater, Berlin on Sat 28 Nov.
+Mira is a house and techno artist based in Germany, with 215 gigs on soundcheck across Amsterdam, Athens, Austin and Bangkok and 45 more. Often billed alongside Chris Schwarzwälder, Britta Arnold and Caleesi. Next up: WOMB, Tokyo on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Kater | Berlin |
 | Sat, 19 Dec 2026 | WOMB | Tokyo |
 | Thu, 31 Dec 2026 | Fonderie Darling | Montreal |
 | Fri, 1 Jan 2027 | The Great Northern | San Francisco/Oakland |

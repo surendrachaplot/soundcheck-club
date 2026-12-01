@@ -1,8 +1,8 @@
 # Downside
 
-Downside is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kultura, Belgium on Fri, 11 Dec 2026.
+Downside is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kultura, Belgium on Fri, 11 Dec 2026.
 
-Downside is a techno and house artist based in Belgium, with 43 gigs on soundcheck across Amsterdam, Belgium, Berlin and Brussels and 3 more. Often billed alongside Phara, Marie-Julie and Altinbas. Next up: Kultura, Belgium on Fri 11 Dec.
+Downside is a techno and house artist based in Belgium, with 44 gigs on soundcheck across Amsterdam, Belgium, Berlin and Brussels and 3 more. Often billed alongside Phara, Marie-Julie and Altinbas. Next up: Kultura, Belgium on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Downside is a techno and house artist based in Belgium, with 43 gigs on soundche
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Kultura | Belgium |
 | Sat, 26 Dec 2026 | Fuse | Brussels |
+| Thu, 31 Dec 2026 | La Fabriek | Brussels |
 
 ## Recently played
 

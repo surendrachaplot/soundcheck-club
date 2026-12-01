@@ -1,14 +1,14 @@
 # Bida Sarô
 
-Bida Sarô is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at A.Tela, Sao-paulo on Thu, 4 Nov 2027.
+Bida Sarô is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at A.Tela, Sao-paulo on Fri, 4 Dec 2026.
 
-Bida Sarô is a house and techno artist based in Brazil, with 43 gigs on soundcheck across Rio de Janeiro and Sao Paulo. Often billed alongside Kabulom, EVEHIVE and Paulete Lindacelva. Next up: A.Tela, Sao Paulo on Thu 4 Nov.
+Bida Sarô is a house and techno artist based in Brazil, with 43 gigs on soundcheck across Rio de Janeiro and Sao Paulo. Often billed alongside Kabulom, EVEHIVE and Paulete Lindacelva. Next up: A.Tela, Sao Paulo on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Thu, 4 Nov 2027 | A.Tela | Sao-paulo |
+| Fri, 4 Dec 2026 | A.Tela | Sao-paulo |
 
 ## Recently played
 

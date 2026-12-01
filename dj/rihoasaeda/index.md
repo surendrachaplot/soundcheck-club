@@ -1,13 +1,14 @@
 # RIHO ASAEDA
 
-RIHO ASAEDA is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at or, Tokyo on Sun, 27 Dec 2026.
+RIHO ASAEDA is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at or, Tokyo on Sat, 19 Dec 2026.
 
-RIHO ASAEDA is a house and techno artist based in Japan, with 158 gigs on soundcheck across Amsterdam, Taipei and Tokyo. Often billed alongside Leo Gabriel, Yamariki and Hayato Iwaki. Next up: or, Tokyo on Sun 27 Dec.
+RIHO ASAEDA is a house and techno artist based in Japan, with 159 gigs on soundcheck across Amsterdam, Taipei and Tokyo. Often billed alongside Leo Gabriel, Yamariki and Hayato Iwaki. Next up: or, Tokyo on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | or | Tokyo |
 | Sun, 27 Dec 2026 | or | Tokyo |
 
 ## Recently played

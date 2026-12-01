@@ -1,13 +1,14 @@
 # KŌMA
 
-KŌMA is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at C12, Brussels on Fri, 1 Jan 2027.
+KŌMA is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Fabriek, Brussels on Thu, 31 Dec 2026.
 
-KŌMA is a techno and bass artist based in Belgium, with 47 gigs on soundcheck across Antwerp, Berlin, Bristol and Brussels and 6 more. Often billed alongside Shoplifter, VCR and Erykah. Next up: C12, Brussels on Fri 1 Jan.
+KŌMA is a techno and bass artist based in Belgium, with 48 gigs on soundcheck across Antwerp, Berlin, Bristol and Brussels and 6 more. Often billed alongside Shoplifter, VCR and Erykah. Next up: La Fabriek, Brussels on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 31 Dec 2026 | La Fabriek | Brussels |
 | Fri, 1 Jan 2027 | C12 | Brussels |
 
 ## Recently played

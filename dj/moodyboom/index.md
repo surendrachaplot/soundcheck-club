@@ -1,13 +1,14 @@
 # MOODYBOOM
 
-MOODYBOOM is a Techno and Minimal artist with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Culture Cafe, Bangkok on Tue, 8 Dec 2026.
+MOODYBOOM is a Techno and Minimal artist with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Culture Cafe, Bangkok on Tue, 1 Dec 2026.
 
-MOODYBOOM is a techno and minimal artist based in Thailand, with 156 gigs on soundcheck across Bali, Bangkok and Hanoi. Often billed alongside Kunanon, DMT Disco and Jayja. Next up: Culture Cafe, Bangkok on Tue 8 Dec.
+MOODYBOOM is a techno and minimal artist based in Thailand, with 157 gigs on soundcheck across Bali, Bangkok and Hanoi. Often billed alongside Kunanon, DMT Disco and Jayja. Next up: Culture Cafe, Bangkok on Tue 1 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Tue, 1 Dec 2026 | Culture Cafe | Bangkok |
 | Tue, 8 Dec 2026 | Culture Cafe | Bangkok |
 | Tue, 15 Dec 2026 | Culture Cafe | Bangkok |
 | Sat, 19 Dec 2026 | Dual | Bangkok |

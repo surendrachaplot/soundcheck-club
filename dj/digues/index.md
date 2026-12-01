@@ -1,13 +1,14 @@
 # DIGUES
 
-DIGUES is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Subcero Club, Madrid on Sat, 19 Dec 2026.
+DIGUES is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Malasaña, Madrid on Thu, 17 Dec 2026.
 
-DIGUES is a house and electronica artist based in Spain, with 49 gigs on soundcheck across Barcelona, Madrid and Mexico City. Often billed alongside Yahaira, DHERMIDA and Le Nomad. Next up: Subcero Club, Madrid on Sat 19 Dec.
+DIGUES is a house and electronica artist based in Spain, with 50 gigs on soundcheck across Barcelona, Madrid and Mexico City. Often billed alongside Yahaira, DHERMIDA and Le Nomad. Next up: Club Malasaña, Madrid on Thu 17 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 17 Dec 2026 | Club Malasaña | Madrid |
 | Sat, 19 Dec 2026 | Subcero Club | Madrid |
 
 ## Recently played

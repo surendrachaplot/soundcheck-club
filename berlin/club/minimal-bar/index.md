@@ -1,8 +1,8 @@
 # Minimal Bar
 
-Minimal Bar is a music venue in Berlin with 74 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Go.Play.Garderöbe with Moksalesi & Levandream" on Tue, 1 Dec 2026.
+Minimal Bar is a music venue in Berlin with 75 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Go.Play.Garderöbe with Moksalesi & Levandream" on Tue, 1 Dec 2026.
 
-Minimal Bar is a music venue in Berlin listed on soundcheck. 74 upcoming gigs, with line-ups including Beshy, CEEE, CL-ljud and Daniel Jaramillo and 2 more. See dates, start times and who's playing. Rigaer Strasse 31; Friedrichshain; 10247 Berlin; Germany.
+Minimal Bar is a music venue in Berlin listed on soundcheck. 75 upcoming gigs, with line-ups including Beshy, CEEE, CL-ljud and Daniel Jaramillo and 2 more. See dates, start times and who's playing. Rigaer Strasse 31; Friedrichshain; 10247 Berlin; Germany.
 
 ## What's on
 

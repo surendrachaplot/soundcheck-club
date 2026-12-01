@@ -1,8 +1,8 @@
 # Tsepo
 
-Tsepo is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TivoliVredenburg, Utrecht on Sat, 12 Dec 2026.
+Tsepo is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TivoliVredenburg, Utrecht on Sat, 12 Dec 2026.
 
-Tsepo is a house and techno artist based in Netherlands, with 132 gigs on soundcheck across Amsterdam, Berlin, Budapest and Cologne and 8 more. Often billed alongside Lucky Done Gone, Eversines and dj sweet6teen. Next up: TivoliVredenburg, Utrecht on Sat 12 Dec.
+Tsepo is a house and techno artist based in Netherlands, with 133 gigs on soundcheck across Amsterdam, Berlin, Budapest and Cologne and 8 more. Often billed alongside Lucky Done Gone, Eversines and dj sweet6teen. Next up: TivoliVredenburg, Utrecht on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Tsepo is a house and techno artist based in Netherlands, with 132 gigs on soundc
 | Sun, 20 Dec 2026 | Thuishaven | Amsterdam |
 | Thu, 31 Dec 2026 | Shelter Amsterdam | Amsterdam |
 | Fri, 1 Jan 2027 | RADION | Amsterdam |
+| Sun, 31 Jan 2027 | Lofi | Amsterdam |
 
 ## Recently played
 

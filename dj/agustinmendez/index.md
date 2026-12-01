@@ -1,13 +1,14 @@
 # Agustin Mendez
 
-Agustin Mendez is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Prisma, Berlin on Tue, 22 Dec 2026.
+Agustin Mendez is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Aedes Bar, Berlin on Fri, 4 Dec 2026.
 
-Agustin Mendez is a techno and house artist based in Argentina, with 7 gigs on soundcheck across Berlin. Often billed alongside 10961, ChéRebel and Club Suave. Next up: Prisma, Berlin on Tue 22 Dec.
+Agustin Mendez is a techno and house artist based in Argentina, with 8 gigs on soundcheck across Berlin. Often billed alongside KÜRÜF, 10961 and ChéRebel. Next up: Aedes Bar, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Aedes Bar | Berlin |
 | Tue, 22 Dec 2026 | Prisma | Berlin |
 | Thu, 24 Dec 2026 | Prisma | Berlin |
 
@@ -21,6 +22,6 @@ Agustin Mendez is a techno and house artist based in Argentina, with 7 gigs on s
 
 ## Shares bills with
 
-10961, ChéRebel, Club Suave
+KÜRÜF, 10961, ChéRebel
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/agustinmendez/)*

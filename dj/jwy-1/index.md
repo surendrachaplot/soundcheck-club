@@ -1,8 +1,8 @@
 # JWY (1)
 
-JWY (1) is a Techno and Baile Funk artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Colour Factory, London on Sat, 5 Dec 2026.
+JWY (1) is a Techno and Baile Funk artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Colour Factory, London on Sat, 5 Dec 2026.
 
-JWY is a techno and baile funk artist based in Netherlands, with 104 gigs on soundcheck across Belfast, Cork, Dublin and Galway and 2 more. Often billed alongside Roo Honeychild, Lúnasa and Puzzy Wrangler. Next up: Colour Factory, London on Sat 5 Dec.
+JWY is a techno and baile funk artist based in Netherlands, with 105 gigs on soundcheck across Belfast, Cork, Dublin and Galway and 2 more. Often billed alongside Roo Honeychild, Lúnasa and Puzzy Wrangler. Next up: Colour Factory, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ JWY is a techno and baile funk artist based in Netherlands, with 104 gigs on sou
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Colour Factory | London |
 | Sat, 19 Dec 2026 | block. | Dublin |
+| Sat, 19 Dec 2026 | The Sugar Club | Dublin |
 
 ## Recently played
 

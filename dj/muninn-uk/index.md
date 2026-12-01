@@ -2,7 +2,7 @@
 
 Muninn is a IDM and Psytrance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Sydney on Wed, 30 Dec 2026.
 
-Muninn is an idm and psytrance artist based in United Kingdom, with 2 gigs on soundcheck across Sydney. Often billed alongside $CRAIC, Ditzy and Ebony Willis. Next up: TBA, Sydney on Wed 30 Dec.
+Muninn is an idm and psytrance artist based in United Kingdom, with 2 gigs on soundcheck across Sydney. Often billed alongside $CRAIC, Dit Zy and Ebony Willis. Next up: TBA, Sydney on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -16,6 +16,6 @@ Muninn is an idm and psytrance artist based in United Kingdom, with 2 gigs on so
 
 ## Shares bills with
 
-$CRAIC, Ditzy, Ebony Willis
+$CRAIC, Dit Zy, Ebony Willis
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/muninn-uk/)*

@@ -13,7 +13,7 @@ DETROIT CLUB is a music venue in Barcelona listed on soundcheck. 7 upcoming gigs
 | Sun, 13 Dec 2026 | FLESH - SUNDAYS AFTER CHILL | DSNGDMANN, Daryl Kaplan, FDZ (ES), Freeka |
 | Sun, 20 Dec 2026 | FLESH - SUNDAYS AFTER CHILL | Daryl Kaplan |
 | Sun, 27 Dec 2026 | FLESH - SUNDAYS AFTER CHILL | Daryl Kaplan, VILLANELLE |
-| Thu, 31 Dec 2026 | Detroit Club: Eklipse New Year | J KEY (ES), JSTIN, Pergo, VOICEX |
+| Thu, 31 Dec 2026 | Detroit Club: Eklipse New Year | J Key (ES), JSTIN, Pergo, VOICEX |
 | Sat, 9 Jan 2027 | DETROIT CLUB PRESENTS: DISCO 8 |  |
 
 ## Address

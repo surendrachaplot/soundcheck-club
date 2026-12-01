@@ -1,14 +1,15 @@
 # DHERMIDA
 
-DHERMIDA is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at berlinClub, Madrid on Sat, 5 Dec 2026.
+DHERMIDA is a House and Electronica artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at berlinClub, Madrid on Sat, 5 Dec 2026.
 
-DHERMIDA is a house and electronica artist based in Brazil, with 82 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Raisa, Tucu (Tucu) and Fer Xplosion. Next up: berlinClub, Madrid on Sat 5 Dec.
+DHERMIDA is a house and electronica artist based in Brazil, with 83 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Raisa, Tucu (Tucu) and Fer Xplosion. Next up: berlinClub, Madrid on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | berlinClub | Madrid |
+| Sun, 6 Dec 2026 | Club Malasaña | Madrid |
 | Thu, 31 Dec 2026 | Subcero Club | Madrid |
 
 ## Recently played

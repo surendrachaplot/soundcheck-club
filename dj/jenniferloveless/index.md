@@ -1,8 +1,8 @@
 # Jennifer Loveless
 
-Jennifer Loveless is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bonython Park, Adelaide on Sat, 26 Dec 2026.
+Jennifer Loveless is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bonython Park, Adelaide on Sat, 26 Dec 2026.
 
-Jennifer Loveless is a house and techno artist based in Australia, with 266 gigs on soundcheck across Adelaide, Amsterdam, Atlanta and Austin and 64 more. Often billed alongside Fafi Abdel Nour, BASHKKA and ISAbella. Next up: Bonython Park, Adelaide on Sat 26 Dec.
+Jennifer Loveless is a house and techno artist based in Australia, with 267 gigs on soundcheck across Adelaide, Amsterdam, Atlanta and Austin and 64 more. Often billed alongside Fafi Abdel Nour, BASHKKA and ISAbella. Next up: Bonython Park, Adelaide on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Jennifer Loveless is a house and techno artist based in Australia, with 266 gigs
 | --- | --- | --- |
 | Sat, 26 Dec 2026 | Bonython Park | Adelaide |
 | Fri, 1 Jan 2027 | The Nursery At Flemington | Melbourne |
+| Fri, 5 Feb 2027 | The Carpet Shop | London |
 | Fri, 26 Feb 2027 | F8 1192 Folsom | San Francisco/Oakland |
 | Thu, 26 Aug 2027 | The Garden Tisno | Croatia |
 | Thu, 26 Aug 2027 | Norton Disney | Midlands |

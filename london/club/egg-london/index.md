@@ -1,8 +1,8 @@
 # Egg London
 
-Egg London is a music venue in London with 31 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Wednesday Club: House, Tech House, Electro & Hip Hop" on Wed, 2 Dec 2026.
+Egg London is a music venue in London with 32 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Wednesday Club: House, Tech House, Electro & Hip Hop" on Wed, 2 Dec 2026.
 
-Egg London is a music venue in London listed on soundcheck. 31 upcoming gigs, with line-ups including ACA (YU), Ahotna, Aidyscape and Andrew Sharpe and 2 more. See dates, start times and who's playing. 5-13 Vale Royal, London, N7 9AP.
+Egg London is a music venue in London listed on soundcheck. 32 upcoming gigs, with line-ups including ACA (YU), Ahotna, Aidyscape and Andrew Sharpe and 2 more. See dates, start times and who's playing. 5-13 Vale Royal, London, N7 9AP.
 
 ## What's on
 

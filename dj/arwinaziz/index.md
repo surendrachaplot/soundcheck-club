@@ -1,8 +1,8 @@
 # ARWIN AZIZ
 
-ARWIN AZIZ is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Supermarket, Zurich on Sat, 5 Dec 2026.
+ARWIN AZIZ is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Supermarket, Zurich on Sat, 5 Dec 2026.
 
-ARWIN AZIZ is a tech house and house artist based in Switzerland, with 20 gigs on soundcheck across Zurich. Often billed alongside And Hazel, De La Maso and Alessio da Silva. Next up: Supermarket, Zurich on Sat 5 Dec.
+ARWIN AZIZ is a tech house and house artist based in Switzerland, with 21 gigs on soundcheck across Zurich. Often billed alongside And Hazel, De La Maso and Alessio da Silva. Next up: Supermarket, Zurich on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ ARWIN AZIZ is a tech house and house artist based in Switzerland, with 20 gigs o
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Supermarket | Zurich |
 | Sat, 26 Dec 2026 | Supermarket | Zurich |
+| Sat, 9 Jan 2027 | Supermarket | Zurich |
 
 ## Recently played
 

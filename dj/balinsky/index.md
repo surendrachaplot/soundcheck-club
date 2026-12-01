@@ -1,13 +1,14 @@
 # Balinsky
 
-Balinsky is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Dual, Bangkok on Sat, 5 Dec 2026.
+Balinsky is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Paper, Seoul on Fri, 4 Dec 2026.
 
-Balinsky is a techno and house artist based in Spain, with 4 gigs on soundcheck across Bangkok and Barcelona. Often billed alongside .g (TH), DOTT and Julia Karma. Next up: Dual, Bangkok on Sat 5 Dec.
+Balinsky is a techno and house artist based in Spain, with 5 gigs on soundcheck across Bangkok, Barcelona and Seoul. Often billed alongside .g (TH), DOTT and Julia Karma. Next up: Paper, Seoul on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Paper | Seoul |
 | Sat, 5 Dec 2026 | Dual | Bangkok |
 
 ## Recently played

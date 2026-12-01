@@ -8,7 +8,7 @@ MUENZE is a music venue in Berlin listed on soundcheck. 1 upcoming gig, with lin
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Wed, 30 Dec 2026 | BCCO x 240KMH | AEREA, Alycia Bezgo, BIIA, Brtinzz, CHAPTO_LINES, Caniche, DJ Cringey, DJ Hyperdrive, DJ SKIN, FANK, FILTRACK, GIØ (1), HALF LIFE, HUMAN ERROR, JKS, Josh Heywood, Klaps, Luxi Villar, MAURER, Maris Shilton, Mislaw, Nuke, OUST, Per Pleks, SAIKA, SOLE DOSI, Sept, Sicion, Simone Zino, Viktoria Spielmann, WILDERÍCH, future.666, ines isla, zwilling., ÜBERKIKZ |
+| Wed, 30 Dec 2026 | BCCO x 240KMH | AEREA, Alycia Bezgo, BIIA, Brtinzz, CHAPTO_LINES, Caniche, DJ Cringey, DJ Hyperdrive, DJ SKIN, FANK, FILTRACK, GIØ (1), HALF LIFE, HUMAN  ERROR, JKS, Josh Heywood, Klaps, Luxi Villar, MAURER, Maris Shilton, Mislaw, Nuke, OUST, Per Pleks, SAIKA, SOLE DOSI, Sept, Sicion, Simone Zino, Viktoria Spielmann, WILDERÍCH, future.666, ines isla, zwilling., ÜBERKIKZ |
 
 ## Address
 

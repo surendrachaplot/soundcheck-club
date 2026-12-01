@@ -1,13 +1,14 @@
 # DJ Soulscape
 
-DJ Soulscape is a Club and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Modeci, Seoul on Fri, 18 Dec 2026.
+DJ Soulscape is a Club and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Soap Seoul., Seoul on Fri, 11 Dec 2026.
 
-DJ Soulscape is a club and house artist based in South Korea, with 125 gigs on soundcheck across Seoul and Tokyo. Often billed alongside ANDOW, JADA MORAES and DJ Jeyon. Next up: Modeci, Seoul on Fri 18 Dec.
+DJ Soulscape is a club and house artist based in South Korea, with 126 gigs on soundcheck across Seoul and Tokyo. Often billed alongside ANDOW, JADA MORAES and DJ Jeyon. Next up: Soap Seoul., Seoul on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Soap Seoul. | Seoul |
 | Fri, 18 Dec 2026 | Modeci | Seoul |
 
 ## Recently played

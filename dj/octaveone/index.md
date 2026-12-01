@@ -1,8 +1,8 @@
 # Octave One
 
-Octave One is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bajes Amsterdam, Amsterdam on Fri, 4 Dec 2026.
+Octave One is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bajes Amsterdam, Amsterdam on Fri, 4 Dec 2026.
 
-Octave One is a techno and house artist based in United States of America, with 115 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Belgrade and 42 more. Often billed alongside Carl Craig, Kevin Saunderson and FJAAK. Next up: Bajes Amsterdam, Amsterdam on Fri 4 Dec.
+Octave One is a techno and house artist based in United States of America, with 116 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Belgrade and 42 more. Often billed alongside Carl Craig, Kevin Saunderson and FJAAK. Next up: Bajes Amsterdam, Amsterdam on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Octave One is a techno and house artist based in United States of America, with 
 | Fri, 4 Dec 2026 | Bajes Amsterdam | Amsterdam |
 | Mon, 7 Dec 2026 | Basic Club | Naples |
 | Fri, 18 Dec 2026 | Mia Mao | Paris |
+| Sat, 20 Feb 2027 | Plaza Monumental de Barcelona | Barcelona |
 
 ## Recently played
 

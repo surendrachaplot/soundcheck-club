@@ -1,14 +1,13 @@
 # Kassian
 
-Kassian is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kater, Berlin on Sat, 28 Nov 2026.
+Kassian is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Phonox, London on Thu, 10 Dec 2026.
 
-Kassian is a house and techno artist based in United Kingdom, with 54 gigs on soundcheck across Amsterdam, Auckland, Barcelona and Belfast and 16 more. Often billed alongside Joe Milli, Jay Carder and Breaka. Next up: Kater, Berlin on Sat 28 Nov.
+Kassian is a house and techno artist based in United Kingdom, with 54 gigs on soundcheck across Amsterdam, Auckland, Barcelona and Belfast and 16 more. Often billed alongside Joe Milli, Jay Carder and Breaka. Next up: Phonox, London on Thu 10 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Kater | Berlin |
 | Thu, 10 Dec 2026 | Phonox | London |
 
 ## Recently played

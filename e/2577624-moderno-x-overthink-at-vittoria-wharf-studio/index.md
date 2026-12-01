@@ -1,6 +1,6 @@
 # Moderno X Overthink at Vittoria Wharf Studio
 
-Moderno X Overthink at Vittoria Wharf Studio on Sun 13 Dec, London. 4 artists: CRL, Damiano, Nico Etorena and Vass. Trance and Techno. See the line-up on soundcheck.
+Moderno X Overthink at Vittoria Wharf Studio on Sun 13 Dec, London. 4 artists: CRL, Damiano, Nicolas Etorena and Vass. Trance and Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,7 +12,7 @@ Moderno X Overthink at Vittoria Wharf Studio on Sun 13 Dec, London. 4 artists: C
 
 - CRL (1)
 - Damiano (2)
-- Nico Etorena
+- Nicolas Etorena
 - Vass
 
 *Source: [soundcheck](https://soundcheck.club/e/2577624-moderno-x-overthink-at-vittoria-wharf-studio/)*

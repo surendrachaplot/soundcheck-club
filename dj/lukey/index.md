@@ -1,14 +1,15 @@
 # Lukey
 
-Lukey is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mad Radio, Barcelona on Fri, 4 Dec 2026.
+Lukey is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mad Radio, Barcelona on Fri, 4 Dec 2026.
 
-Lukey is a house and minimal artist based in Ireland, with 24 gigs on soundcheck across Barcelona, Dublin, Hong Kong and Lisbon and 2 more. Often billed alongside PAZ WAZ HERE, PILAR MOLINERO and Alessa (ES). Next up: Mad Radio, Barcelona on Fri 4 Dec.
+Lukey is a house and electro artist based in Ireland, with 25 gigs on soundcheck across Barcelona, Dublin, Hong Kong and Lisbon and 2 more. Often billed alongside PAZ WAZ HERE, PILAR MOLINERO and Alessa (ES). Next up: Mad Radio, Barcelona on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Mad Radio | Barcelona |
+| Mon, 7 Dec 2026 | TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona | Barcelona |
 
 ## Recently played
 

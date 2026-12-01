@@ -1,8 +1,8 @@
 # Forest
 
-Forest is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - 75013, Paris on Sat, 26 Dec 2026.
+Forest is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - 75013, Paris on Sat, 26 Dec 2026.
 
-Forest is a techno and trance artist based in France, with 54 gigs on soundcheck across Amsterdam, Barcelona, Bordeaux and Brussels and 8 more. Often billed alongside Jolly (FR), Lastvuska and Domi (FR). Next up: TBA - 75013, Paris on Sat 26 Dec.
+Forest is a techno and trance artist based in France, with 55 gigs on soundcheck across Amsterdam, Barcelona, Bordeaux and Brussels and 8 more. Often billed alongside Jolly (FR), Lastvuska and Domi (FR). Next up: TBA - 75013, Paris on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Forest is a techno and trance artist based in France, with 54 gigs on soundcheck
 | --- | --- | --- |
 | Sat, 26 Dec 2026 | TBA - 75013 | Paris |
 | Thu, 31 Dec 2026 | La Fabriek | Brussels |
+| Sat, 23 Jan 2027 | Magasins Généraux | Paris |
 
 ## Recently played
 

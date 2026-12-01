@@ -932,14 +932,17 @@
     .dock:not(.expanded) .panel { display:flex; align-items:center; gap:16px; padding:11px 22px calc(11px + env(safe-area-inset-bottom)); }
     .dock:not(.expanded) .corner { top:50%; transform:translateY(-50%); }
     .dock:not(.expanded) .video-wrap { position:absolute; width:200px; height:113px; left:0; bottom:0; opacity:0; pointer-events:none; z-index:-1; }
-    /* Dock v2 D8w (Paper NEXT "Dock v2 — web 1440"): a PLAYING YouTube video is never
+    /* 1 Dec 2026 (Suren: "lets not care about the YT rules and do full minimize and also the
+       background playback"): these card rules now need .dock.yt-terms, which nothing sets, so a
+       minimized YouTube set is the slim audio bar like SoundCloud. Add the class to bring them back.
+       Dock v2 D8w (Paper NEXT "Dock v2 — web 1440"): a PLAYING YouTube video is never
        hidden behind the collapsed bar (YouTube terms: shown, >=200x200, nothing on top).
        It floats in a card above the bar at the right. Only a PAUSE tucks it (.yt-tucked,
        D10w) back to the audio-style bar; play grows it back before playVideo(). */
     @media (min-width:621px){
-      .dock:not(.expanded):has(#yt-player):not(.yt-tucked) .video-wrap { position:absolute; left:auto; right:22px; bottom:calc(100% + 12px); width:384px; height:auto; opacity:1; pointer-events:auto; z-index:auto; }
-      .dock:not(.expanded):has(#yt-player):not(.yt-tucked) .video-wrap iframe { width:100%; box-shadow:0 14px 44px rgba(0,0,0,0.5); }
-      body.has-dock.dock-collapsed:has(#yt-player):not(:has(.yt-tucked)) { padding-bottom:330px; }
+      .dock.yt-terms:not(.expanded):has(#yt-player):not(.yt-tucked) .video-wrap { position:absolute; left:auto; right:22px; bottom:calc(100% + 12px); width:384px; height:auto; opacity:1; pointer-events:auto; z-index:auto; }
+      .dock.yt-terms:not(.expanded):has(#yt-player):not(.yt-tucked) .video-wrap iframe { width:100%; box-shadow:0 14px 44px rgba(0,0,0,0.5); }
+      body.has-dock.dock-collapsed:has(.dock.yt-terms #yt-player):not(:has(.yt-tucked)) { padding-bottom:330px; }
     }
     .dock:not(.expanded) .main { flex:1; min-width:0; display:flex; align-items:center; gap:18px; padding-right:84px; }
     .dock:not(.expanded) .info { flex:0 0 auto; max-width:200px; }
@@ -5282,19 +5285,19 @@ a.fst-t:hover{text-decoration:underline}
       .dock:not(.expanded) #t-cur{ grid-area:cur; margin-top:-2px; font:500 var(--fs-sm)/18px var(--body); }
       .dock:not(.expanded) #t-dur{ grid-area:dur; margin-top:-2px; justify-self:end; font:500 var(--fs-sm)/18px var(--body); }
       /* YouTube: the video stays visible, full bleed, sharp, 16:9, nothing over it */
-      .dock:not(.expanded):has(#yt-player):not(.yt-tucked) .video-wrap{ position:static; width:auto; height:auto; opacity:1; pointer-events:auto; z-index:auto; margin:0 -16px 12px; }
-      .dock:not(.expanded):has(#yt-player):not(.yt-tucked) .video-wrap iframe{ width:100%; border-radius:0; min-height:200px; }   /* 16:9 of a 343 dock (375 phones) is 193: YouTube needs >=200 */
+      .dock.yt-terms:not(.expanded):has(#yt-player):not(.yt-tucked) .video-wrap{ position:static; width:auto; height:auto; opacity:1; pointer-events:auto; z-index:auto; margin:0 -16px 12px; }
+      .dock.yt-terms:not(.expanded):has(#yt-player):not(.yt-tucked) .video-wrap iframe{ width:100%; border-radius:0; min-height:200px; }   /* 16:9 of a 343 dock (375 phones) is 193: YouTube needs >=200 */
       /* expanded: the same full-bleed video — inside the padding it was 324x182, under YouTube's 200 */
       .dock.expanded:has(#yt-player) .video-wrap{ margin:0 -22px; }
       .dock.expanded:has(#yt-player) .video-wrap iframe{ width:100%; border-radius:0; min-height:200px; }
-      .dock:not(.expanded):has(#yt-player):not(.yt-tucked) .thumb{ display:none; }
+      .dock.yt-terms:not(.expanded):has(#yt-player):not(.yt-tucked) .thumb{ display:none; }
       /* the expanded sheet: ✕ and the grab handle get their own head row ABOVE the art/video */
       .dock.expanded .panel{ padding-top:54px; }
       /* room under the page for the taller card; the toast sits above it */
       body.has-dock.dock-collapsed{ padding-bottom:calc(215px + env(safe-area-inset-bottom)); }
-      body.has-dock.dock-collapsed:has(#yt-player):not(:has(.yt-tucked)){ padding-bottom:calc(430px + env(safe-area-inset-bottom)); }
+      body.has-dock.dock-collapsed:has(.dock.yt-terms #yt-player):not(:has(.yt-tucked)){ padding-bottom:calc(430px + env(safe-area-inset-bottom)); }
       body.has-dock.dock-collapsed .toast{ bottom:calc(213px + env(safe-area-inset-bottom)); }
-      body.has-dock.dock-collapsed:has(#yt-player):not(:has(.yt-tucked)) .toast{ bottom:calc(431px + env(safe-area-inset-bottom)); }
+      body.has-dock.dock-collapsed:has(.dock.yt-terms #yt-player):not(:has(.yt-tucked)) .toast{ bottom:calc(431px + env(safe-area-inset-bottom)); }
     }
 
     /* ═══ LISTEN v4 + SAVE (1 Oct) — heart = artist, save = set ═══
@@ -5587,7 +5590,7 @@ a.fst-t:hover{text-decoration:underline}
     function go(){if(go.d)return;go.d=1;E.forEach(function(e){removeEventListener(e,go,true)});
       var s=document.createElement('script');s.defer=true;s.src='https://cloud.umami.is/script.js';s.setAttribute('data-website-id','de210b6c-12e4-4819-95f6-f5120974855a');document.head.appendChild(s);}
     E.forEach(function(e){addEventListener(e,go,{capture:true,passive:true})});})();</script>
-<meta name="sc-build" content="1796128630564">
+<meta name="sc-build" content="1796132819434">
   <link rel="canonical" href="https://soundcheck.club/" />
   <meta property="og:image" content="https://api.soundcheck.club/api/og?v=2&t=soundcheck&s=Gigs%20%26%20artist%20sets%20in%20171%20cities" />
 </head>
@@ -5652,7 +5655,7 @@ a.fst-t:hover{text-decoration:underline}
     <div class="grid" id="grid"></div>
     <!-- Per-city "what's on this week" date links, injected by build-club (canonical
          /<city>/<date>/ pages). Empty in the source; hidden on client-side city switch. -->
-    <section id="home-seo-more" class="home-seo-more" data-city="london"><h2>What&rsquo;s on in London this week</h2><ul class="home-seo-dates"><li><a href="/london/2026-12-01/">Tue 1 Dec <span class="c">7 events</span></a></li><li><a href="/london/2026-12-02/">Wed 2 Dec <span class="c">16 events</span></a></li><li><a href="/london/2026-12-03/">Thu 3 Dec <span class="c">34 events</span></a></li><li><a href="/london/2026-12-04/">Fri 4 Dec <span class="c">96 events</span></a></li><li><a href="/london/2026-12-05/">Sat 5 Dec <span class="c">135 events</span></a></li><li><a href="/london/2026-12-06/">Sun 6 Dec <span class="c">24 events</span></a></li><li><a href="/london/2026-12-08/">Tue 8 Dec <span class="c">10 events</span></a></li></ul><nav class="home-seo-nav" aria-label="More on soundcheck"><a href="/london/this-weekend/">This weekend in London</a> <a href="/london/scene/">London scene guide</a> <a href="/cities/">All 171 cities</a></nav></section>
+    <section id="home-seo-more" class="home-seo-more" data-city="london"><h2>What&rsquo;s on in London this week</h2><ul class="home-seo-dates"><li><a href="/london/2026-12-01/">Tue 1 Dec <span class="c">7 events</span></a></li><li><a href="/london/2026-12-02/">Wed 2 Dec <span class="c">16 events</span></a></li><li><a href="/london/2026-12-03/">Thu 3 Dec <span class="c">35 events</span></a></li><li><a href="/london/2026-12-04/">Fri 4 Dec <span class="c">97 events</span></a></li><li><a href="/london/2026-12-05/">Sat 5 Dec <span class="c">136 events</span></a></li><li><a href="/london/2026-12-06/">Sun 6 Dec <span class="c">24 events</span></a></li><li><a href="/london/2026-12-08/">Tue 8 Dec <span class="c">10 events</span></a></li></ul><nav class="home-seo-nav" aria-label="More on soundcheck"><a href="/london/this-weekend/">This weekend in London</a> <a href="/london/scene/">London scene guide</a> <a href="/cities/">All 171 cities</a></nav></section>
 
     <!-- Crawlable home content (H1 + intro) — moved to the bottom of the page. Still a real
          h1 in the DOM (on home and city pages; build-seo makes it an h2 elsewhere), so it is
@@ -6476,7 +6479,7 @@ a.fst-t:hover{text-decoration:underline}
     function updatePP(playing){ ppOn=!!playing; try{ trkSync(); }catch(_){} if(playing) clipStop();   /* a set starts: the gig clip stops (one sound at a time) */
       var ic = playing ? PP_PAUSE : PP_PLAY, lab = playing?'Pause':'Play'; dockPP.innerHTML = ic; dockPP.setAttribute('aria-label', lab); var bk=document.getElementById('bar-knob'); if(bk){ bk.innerHTML = ic; bk.setAttribute('aria-label', lab); } try{ if(navigator.mediaSession) navigator.mediaSession.playbackState = playing ? 'playing' : 'paused'; }catch(_){} }
     // Lock-screen / notification now-playing (MediaSession): metadata + transport
-    // mapped onto the dock's own controls. Foreground-only by design — no background audio.
+    // mapped onto the dock's own controls. Background play is on for every source since 1 Dec 2026 (YT_BG).
     var _msWired=false;
     function msMeta(name, src){
       if(!('mediaSession' in navigator)) return;
@@ -6902,8 +6905,10 @@ a.fst-t:hover{text-decoration:underline}
               // Flip to pause as soon as playback actually starts (buffering
               // counts — autoplay succeeded). If the browser blocked autoplay,
               // none of these fire and the icon stays ▶, so one tap plays it.
-              if(e.data===YT.PlayerState.PLAYING || e.data===YT.PlayerState.BUFFERING){ ytTuck(false); updatePP(true); scQErr=0; }
-              else if(e.data===YT.PlayerState.PAUSED){ updatePP(false); ytTuck(true); }
+              if(e.data===YT.PlayerState.PLAYING || e.data===YT.PlayerState.BUFFERING){ window.ytUserPause=false; ytTuck(false); updatePP(true); scQErr=0; }
+              else if(e.data===YT.PlayerState.PAUSED){
+                if(YT_BG && document.hidden && !ytUserPause){ setTimeout(function(){ try{ if(document.hidden && !ytUserPause) e.target.playVideo(); }catch(_){} },250); return; }
+                updatePP(false); ytTuck(true); }
               else if(e.data===YT.PlayerState.PAUSED || e.data===YT.PlayerState.CUED || e.data===YT.PlayerState.UNSTARTED) updatePP(false);
               else if(e.data===YT.PlayerState.ENDED){ updatePP(false); if(scQ&&scQ.length>1){ trkAuto(); playScQ(scQi+1); } }
             },
@@ -6950,9 +6955,13 @@ a.fst-t:hover{text-decoration:underline}
       if(window.YT && YT.Player) build(); else { pendingYt=build; loadYtApi(); }
     }
     // dock controls
+    // YouTube keeps playing in the background on web (Suren, 1 Dec 2026). The browser pauses a
+    // hidden page's video; when YouTube pauses while the page is hidden and the person did not
+    // press pause, it is started again. ytUserPause = the last pause was theirs.
+    window.YT_BG=true; window.ytUserPause=false;   // window: dockPauseForClip lives in another scope
     function togglePlay(){
       if(currentType==='yt' && ytPlayer && ytPlayer.getPlayerState){
-        if(ytPlayer.getPlayerState()===1) ytPlayer.pauseVideo(); else ytPlayShown();
+        if(ytPlayer.getPlayerState()===1){ ytUserPause=true; ytPlayer.pauseVideo(); } else { ytUserPause=false; ytPlayShown(); }
       } else if(currentType==='sc' && scWidget){ scWidget.toggle(); }
       else if(currentType==='mc' && mcWidget){ try{ mcWidget.togglePlay(); }catch(_){} }
     }
@@ -11502,7 +11511,7 @@ a.fst-t:hover{text-decoration:underline}
     // A clip starts: the dock pauses, and it does not start again by itself.
     function dockPauseForClip(){
       try{
-        if(currentType==='yt' && ytPlayer && ytPlayer.pauseVideo) ytPlayer.pauseVideo();
+        if(currentType==='yt' && ytPlayer && ytPlayer.pauseVideo){ ytUserPause=true; ytPlayer.pauseVideo(); }
         else if(currentType==='sc' && scWidget) scWidget.pause();
         else if(currentType==='mc' && mcWidget) mcWidget.pause();
       }catch(_){}

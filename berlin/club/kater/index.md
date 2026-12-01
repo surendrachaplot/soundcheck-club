@@ -1,14 +1,13 @@
 # Kater
 
-Kater is a music venue in Berlin with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "49 Katzen... tanzen auf'm Tisch" on Sat, 28 Nov 2026.
+Kater is a music venue in Berlin with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Hot Mess with Andreas Gessner" on Thu, 3 Dec 2026.
 
-Kater is a music venue in Berlin listed on soundcheck. 11 upcoming gigs, with line-ups including Nadine Hennig, Acid Pauli, Aimé You and Aio and 2 more. See dates, start times and who's playing. Holzmarktstrasse 25, 10243 Berlin.
+Kater is a music venue in Berlin listed on soundcheck. 10 upcoming gigs, with line-ups including Nadine Hennig, Aimé You, Aio and Alex Neri and 2 more. See dates, start times and who's playing. Holzmarktstrasse 25, 10243 Berlin.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | 49 Katzen... tanzen auf'm Tisch | AVEM, Acid Pauli, Argia, Bandulera, Borella, Britta Arnold, Caleesi, Chris Schwarzwälder, Christine Benz, Damian Lazarus, ELIF, Erna (FR), Franca, Frankey & Sandrino, GONGULL, Geju, Gespona, Gina Sabatini, Hardt Antoine, Jake the Rapper, Jonathan Kaspar, Joséphine de Retour, Julie Saint Germain, Justin Shaffer, Kassian, Kotoe, LENI (DE), Landikhan, Last Men On Earth, MANTi, Maglia, Martin Cozar, Meltem Yazar, Mila Stern, Mimi Love, Mira, MĪMĪ x FY, Rakäthe, Remcord, Robin Dey, Sarah Kreis, Steve Challier, Sutsche, Sven Dohse, Toto Chiavetta, Upercent, UrbnMowgli, Viken Arman, ZE:NA, alko, lisa tba, meera |
 | Thu, 3 Dec 2026 | Hot Mess with Andreas Gessner |  |
 | Fri, 4 Dec 2026 | Kater x 30 Years of Moodmusic | Amine K, Filippo Moscatello, Jepe, Kristin Velvet, Sasse, Stella Stellar, Wewerka, babxi, miAs |
 | Sat, 5 Dec 2026 | Katernacht with Lea Lisa, Monty Luke, Mike Shannon, Sabine Hoffmann + more | Balthazar Martinez, Karl Kobs, Lea Lisa, Manolo. (DE), Mike Shannon, Monty Luke, Sabine Hoffmann, Simml, Sinamin, Vanaenae |
@@ -18,6 +17,7 @@ Kater is a music venue in Berlin listed on soundcheck. 11 upcoming gigs, with li
 | Thu, 17 Dec 2026 | Hot Mess with Album Release Party from Sarah Wild | Late Night Jockel Session, Sarah Wild, Sinamin |
 | Fri, 18 Dec 2026 | Kater x Multinotes | Kanykei, Lehar, Lis Sarroca, Michael Mayer, Peter Schumann, Sascha Cawa |
 | Sat, 19 Dec 2026 | Kater x Feel Festival | ALKARLINE, ATTA (GER), Almost Famous, Annyrock, Carluschka, Catz 'N Dogz, Discopapi, Dj Norma, ENNIO, Esther Silex, Greta Spark, Hannie Phi, KONZ, KVLR, MATHILDA (2), Maruwa, Sabu!, The Jakob Sister, Tino Machauer, costaphilly, fbi (1) |
+| Thu, 31 Dec 2026 | Kater: SHINING IN THE DARK | Alex Neri, An On Bast, André Dancekowski, Britta Arnold, Casbah, Chris Schwarzwälder, Cici, David Dorad, Electrosexual, Eluzid, Esther Silex, Falke, Foolik, Kid Simius, Lara Fein, Los Cabra, M.o.E, Madalba, Martin Noise, Maya Evers, Melbo, Mona Moore, Moni von Pisani, Multifun, Nadine Hennig, Najeh, Pierre Vice, Roe Deers, Rosa Red, Schnurrsen, Steve Challier, Sven Dohse, Tal Fussman, The Brvtalist, Toni Pfad, Zarling, plattenpunani, schönfeld |
 
 ## Address
 

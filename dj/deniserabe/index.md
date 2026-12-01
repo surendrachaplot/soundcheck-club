@@ -1,14 +1,14 @@
 # Denise Rabe
 
-Denise Rabe is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 28 Nov 2026.
+Denise Rabe is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 8 Jan 2027.
 
-Denise Rabe is a techno and house artist based in Germany, with 79 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Detroit and 20 more. Often billed alongside Justine Perry, 30drop and Alejandro Franco. Next up: Berghain | Panorama Bar | Säule, Berlin on Sat 28 Nov.
+Denise Rabe is a techno and house artist based in Germany, with 80 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Detroit and 20 more. Often billed alongside Justine Perry, 30drop and Alejandro Franco. Next up: Tresor / Globus, Berlin on Fri 8 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Berghain / Panorama Bar / Säule | Berlin |
+| Fri, 8 Jan 2027 | Tresor / Globus | Berlin |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Denise Rabe is a techno and house artist based in Germany, with 79 gigs on sound
 
 Justine Perry, 30drop, Alejandro Franco
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/deniserabe/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deniserabe/)*

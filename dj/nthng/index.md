@@ -1,8 +1,8 @@
 # nthng
 
-nthng is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ankali & Planeta Za, Prague on Fri, 4 Dec 2026.
+nthng is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ankali & Planeta Za, Prague on Fri, 4 Dec 2026.
 
-nthng is a techno and trance artist based in Netherlands, with 53 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Basel and 19 more. Often billed alongside DJ TOOL, Hame and .VRIL. Next up: Ankali & Planeta Za, Prague on Fri 4 Dec.
+nthng is a techno and trance artist based in Netherlands, with 54 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Basel and 19 more. Often billed alongside DJ TOOL, Hame and .VRIL. Next up: Ankali & Planeta Za, Prague on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ nthng is a techno and trance artist based in Netherlands, with 53 gigs on soundc
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Ankali & Planeta Za | Prague |
 | Fri, 1 Jan 2027 | CLUB RAUM | Amsterdam |
+| Fri, 29 Jan 2027 | Tresor / Globus | Berlin |
 
 ## Recently played
 

@@ -1,13 +1,14 @@
 # DJ TURBO
 
-DJ TURBO is a electronic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at KitKatClub, Berlin on Fri, 22 Jan 2027.
+DJ TURBO is a electronic artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Skin Club, Madrid on Fri, 4 Dec 2026.
 
-DJ TURBO is an electronic artist based in Spain, with 42 gigs on soundcheck across Berlin and Madrid. Often billed alongside Theia Daja, NETN and RMXR. Next up: KitKatClub, Berlin on Fri 22 Jan.
+DJ TURBO is an electronic artist based in Spain, with 43 gigs on soundcheck across Berlin and Madrid. Often billed alongside Theia Daja, NETN and RMXR. Next up: Skin Club, Madrid on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Skin Club | Madrid |
 | Fri, 22 Jan 2027 | KitKatClub | Berlin |
 
 ## Recently played

@@ -9,7 +9,7 @@ Larry Cadge is a house and minimal artist based in United Kingdom, with 62 gigs 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Colour Factory | London |
-| Thu, 31 Dec 2026 | TBA - Hackney Wick Secret Location | London |
+| Thu, 31 Dec 2026 | Fabwick | London |
 | Sat, 16 Jan 2027 | Colour Factory | London |
 | Sat, 13 Feb 2027 | Colour Factory | London |
 | Sat, 13 Mar 2027 | Colour Factory | London |

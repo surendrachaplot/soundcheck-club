@@ -15,7 +15,7 @@ RADION is a music venue in Amsterdam listed on soundcheck. 13 upcoming gigs, wit
 | Fri, 18 Dec 2026 | PAX-ROMANA: SATURNALIA III | Decoder, Elisa Batti, Mystral, Unai Trotti, Valody, Varuna Agosti, Virginia |
 | Sat, 19 Dec 2026 | RADION Invites SPANDAU20 |  |
 | Sat, 26 Dec 2026 | RADION Invites Vulged | Beau Didier, Isaiah (NL), Marie-Julie, Paula Koski, Phara |
-| Thu, 31 Dec 2026 | DJ Bone presents: FURTHER NYE 2026 | 1morning, Azucy, DAIYAH, DJ Bone, Je Buurvrouw, Mr Andy, Nuno dos Santos, Remy Unger, Serge Jansen, Seven (2), Waajeed, Yeti Mind Tricks, jamea., softchaos, we1sman |
+| Thu, 31 Dec 2026 | DJ Bone presents: FURTHER NYE 2026 | 1morning, Azucy, DAIYAH, DJ Bone, Ellis A, Je Buurvrouw, Mr Andy, Nuno dos Santos, Remy Unger, Serge Jansen, Seven (2), Waajeed, Yeti Mind Tricks, jamea., softchaos, we1sman |
 | Fri, 1 Jan 2027 | Breakfast Club: The (Final) First Dance | Andy (NL), Charmaine, DTM Funk, Dave Huismans, Delano Legito, DjRUM, Eversines, Leesmion, Lil Lawaw, Marie K (1), Pieter Jansen, Polygonia, Sandrien, Silverlining, Tsepo, Vasco, Yubu, Yumi |
 | Sat, 2 Jan 2027 | RADION Invites: Labyrinth x Vault Sessions x AURA | Alexia Glensy, Anabel Arroyo, Client, Connor Wall, Hashashin, Lobster, MARRØN, PHIA, Reka Zalan, Ø [Phase] |
 

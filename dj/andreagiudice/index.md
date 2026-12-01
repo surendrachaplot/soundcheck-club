@@ -10,7 +10,7 @@ Andrea Giudice is a house and tech house artist based in Italy, with 115 gigs on
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Colour Factory | London |
 | Sat, 26 Dec 2026 | Starlane Pizza Bar | London |
-| Thu, 31 Dec 2026 | TBA - Hackney Wick Secret Location | London |
+| Thu, 31 Dec 2026 | Fabwick | London |
 | Sat, 16 Jan 2027 | Colour Factory | London |
 | Sat, 13 Feb 2027 | Colour Factory | London |
 | Sat, 13 Mar 2027 | Colour Factory | London |

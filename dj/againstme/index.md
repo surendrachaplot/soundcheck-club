@@ -1,13 +1,14 @@
 # AgainstMe
 
-AgainstMe is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Blindspot*, Bucharest on Sat, 20 Feb 2027.
+AgainstMe is a Techno and Minimal Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at VENT, Tokyo on Thu, 31 Dec 2026.
 
-AgainstMe is a techno and minimal techno artist based in Greece, with 61 gigs on soundcheck across Amsterdam, Athens, Berlin and Brussels and 15 more. Often billed alongside Red Rooms, Tommy Four Seven and Icarus in love. Next up: Blindspot*, Bucharest on Sat 20 Feb.
+AgainstMe is a techno and minimal techno artist based in Greece, with 62 gigs on soundcheck across Amsterdam, Athens, Berlin and Brussels and 16 more. Often billed alongside Red Rooms, Tommy Four Seven and Icarus in love. Next up: VENT, Tokyo on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 31 Dec 2026 | VENT | Tokyo |
 | Sat, 20 Feb 2027 | Blindspot* | Bucharest |
 
 ## Recently played

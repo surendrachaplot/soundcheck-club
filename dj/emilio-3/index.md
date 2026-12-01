@@ -1,8 +1,8 @@
 # EMILIO (3)
 
-EMILIO (3) is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Secret Venue in Minatoku-Nishiazabu, Tokyo on Sat, 5 Dec 2026.
+EMILIO (3) is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Secret Venue in Minatoku-Nishiazabu, Tokyo on Sat, 5 Dec 2026.
 
-EMILIO is a techno and trance artist based in Japan, with 67 gigs on soundcheck across Osaka, Seoul and Tokyo. Often billed alongside uuu7, STRATAH and EVE. Next up: Secret Venue in Minatoku-Nishiazabu, Tokyo on Sat 5 Dec.
+EMILIO is a techno and trance artist based in Japan, with 68 gigs on soundcheck across Osaka, Seoul and Tokyo. Often billed alongside uuu7, STRATAH and EVE. Next up: Secret Venue in Minatoku-Nishiazabu, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ EMILIO is a techno and trance artist based in Japan, with 67 gigs on soundcheck 
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Secret Venue in Minatoku-Nishiazabu | Tokyo |
 | Fri, 11 Dec 2026 | TBA - Secret Location  | Tokyo |
+| Fri, 18 Dec 2026 | HVEN | Tokyo |
 
 ## Recently played
 

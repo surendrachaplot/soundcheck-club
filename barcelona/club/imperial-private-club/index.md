@@ -12,7 +12,7 @@ Imperial Private Club is a music venue in Barcelona listed on soundcheck. 5 upco
 | Wed, 9 Dec 2026 | Jingle & Mingle — Christmas Social |  |
 | Fri, 18 Dec 2026 | House of Fetish -  | Kleyver Reyes, Kymmy |
 | Fri, 25 Dec 2026 | KNKY XMAS PARTY -  | Kleyver Reyes, TOCABEN |
-| Fri, 8 Jan 2027 | UNHOLY - A KNKY PARTY |  |
+| Fri, 8 Jan 2027 | UNHOLY – A LIBERAL EXPERIENCE |  |
 
 ## Address
 

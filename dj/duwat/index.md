@@ -1,17 +1,20 @@
 # Duwat?
 
-Duwat? is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 26 Nov 2026. Next at Union Club, Vauxhall, London on Thu, 26 Nov 2026.
+Duwat? is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Union Club, Vauxhall, London on Thu, 3 Dec 2026.
 
-Duwat? is a tech house and house artist based in Portugal, with 232 gigs on soundcheck across Brighton and London. Often billed alongside Simone Sim, Diana Loredana and Jefferson Souza. Next up: Union Club, Vauxhall, London on Thu 26 Nov.
+Duwat? is a tech house and house artist based in Portugal, with 235 gigs on soundcheck across Brighton and London. Often billed alongside Simone Sim, Diana Loredana and Jefferson Souza. Next up: Union Club, Vauxhall, London on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Thu, 26 Nov 2026 | Union Club, Vauxhall | London |
+| Thu, 3 Dec 2026 | Union Club, Vauxhall | London |
+| Thu, 10 Dec 2026 | Union Club, Vauxhall | London |
+| Thu, 17 Dec 2026 | Union Club, Vauxhall | London |
 
 ## Recently played
 
+- Union Club, Vauxhall, London · Thu, 26 Nov 2026
 - Union Club, Vauxhall, London · Thu, 19 Nov 2026
 - Union Club, Vauxhall, London · Thu, 12 Nov 2026
 - Union Club, Vauxhall, London · Thu, 5 Nov 2026
@@ -19,10 +22,9 @@ Duwat? is a tech house and house artist based in Portugal, with 232 gigs on soun
 - Union Club, Vauxhall, London · Thu, 22 Oct 2026
 - Ministry Of Sound, London · Fri, 16 Oct 2026
 - Union Club, Vauxhall, London · Thu, 15 Oct 2026
-- Union Club, Vauxhall, London · Thu, 8 Oct 2026
 
 ## Shares bills with
 
 Simone Sim, Diana Loredana, Jefferson Souza
 
-*Updated Thu, 26 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/duwat/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/duwat/)*

@@ -1,13 +1,14 @@
 # Funk Cartel
 
-Funk Cartel is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at XOYO, London on Thu, 31 Dec 2026.
+Funk Cartel is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Quarters, Brighton on Thu, 31 Dec 2026.
 
-Funk Cartel is a tech house and house artist based in United Kingdom, with 36 gigs on soundcheck across Brighton, Edinburgh, Ibiza and Leeds and 7 more. Often billed alongside Darius Syrossian, HARRIE SUMMERS and James Cooper (UK). Next up: XOYO, London on Thu 31 Dec.
+Funk Cartel is a tech house and house artist based in United Kingdom, with 37 gigs on soundcheck across Brighton, Edinburgh, Ibiza and Leeds and 7 more. Often billed alongside Darius Syrossian, HARRIE SUMMERS and James Cooper (UK). Next up: Quarters, Brighton on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 31 Dec 2026 | Quarters | Brighton |
 | Thu, 31 Dec 2026 | XOYO | London |
 
 ## Recently played

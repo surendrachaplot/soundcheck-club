@@ -1,6 +1,6 @@
 # UKG Brunch - Xmas Party at Ministry Of Sound
 
-UKG Brunch - Xmas Party at Ministry Of Sound on Sat 12 Dec, London. Garage. See the line-up on soundcheck.
+UKG Brunch - Xmas Party at Ministry Of Sound on Sat 12 Dec, London. Garage and UK Funky. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

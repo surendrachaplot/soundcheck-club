@@ -1,13 +1,14 @@
 # The Sugar Club
 
-The Sugar Club is a music venue in Dublin with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Papa Romeo" on Tue, 22 Dec 2026.
+The Sugar Club is a music venue in Dublin with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "LEON STAX EQUATION, CHIEF KEEGAN, DAVID EAMON, YABI pres BO$$ LADIES " on Sat, 19 Dec 2026.
 
-The Sugar Club is a music venue in Dublin listed on soundcheck. 1 upcoming gig, with line-ups including Drua, Jimmy Rouge and Papa Romeo. See dates, start times and who's playing. 8 Lower Leeson Street; Dublin 2; Ireland.
+The Sugar Club is a music venue in Dublin listed on soundcheck. 2 upcoming gigs, with line-ups including Conor L, Drua, Jimmy Rouge and JWY and 2 more. See dates, start times and who's playing. 8 Lower Leeson Street; Dublin 2; Ireland.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | LEON STAX EQUATION, CHIEF KEEGAN, DAVID EAMON, YABI pres BO$$ LADIES  | Conor L, JWY (1), Pablo Santo, YABI (1) |
 | Tue, 22 Dec 2026 | Papa Romeo | Drua, Jimmy Rouge, Papa Romeo |
 
 ## Address

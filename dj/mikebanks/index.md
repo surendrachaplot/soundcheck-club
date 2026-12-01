@@ -1,14 +1,14 @@
 # Mike Banks
 
-Mike Banks is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Fri, 27 Nov 2026. Next at Verbier, Switzerland on Fri, 20 Nov 2026.
+Mike Banks is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Plaza Monumental de Barcelona, Barcelona on Sat, 20 Feb 2027.
 
-Mike Banks is a techno and house artist based in United States of America, with 18 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Buenos Aires and 10 more. Often billed alongside Carl Craig, Moodymann and Charlotte de Witte. Next up: Verbier, Switzerland on Fri 20 Nov.
+Mike Banks is a techno and house artist based in United States of America, with 19 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Buenos Aires and 10 more. Often billed alongside Carl Craig, Moodymann and Charlotte de Witte. Next up: Plaza Monumental de Barcelona, Barcelona on Sat 20 Feb.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 20 Nov 2026 | Verbier | Switzerland |
+| Sat, 20 Feb 2027 | Plaza Monumental de Barcelona | Barcelona |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Mike Banks is a techno and house artist based in United States of America, with 
 
 Carl Craig, Moodymann, Charlotte de Witte
 
-*Updated Fri, 27 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mikebanks/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikebanks/)*

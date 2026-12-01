@@ -1,14 +1,13 @@
 # Justin Shaffer
 
-Justin Shaffer is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kater, Berlin on Sat, 28 Nov 2026.
+Justin Shaffer is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fünk, Mexico City on Fri, 4 Dec 2026.
 
-Justin Shaffer is a house and techno artist based in United States of America, with 47 gigs on soundcheck across Berlin, Detroit, Lisbon and Los Angeles and 5 more. Often billed alongside Dragana, Maayan Nidam and Dana Ruh. Next up: Kater, Berlin on Sat 28 Nov.
+Justin Shaffer is a house and techno artist based in United States of America, with 47 gigs on soundcheck across Berlin, Detroit, Lisbon and Los Angeles and 5 more. Often billed alongside Dragana, Maayan Nidam and Dana Ruh. Next up: Fünk, Mexico City on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Kater | Berlin |
 | Fri, 4 Dec 2026 | Fünk | Mexico City |
 | Fri, 11 Dec 2026 | TBA - East Williamsburg | New York City |
 

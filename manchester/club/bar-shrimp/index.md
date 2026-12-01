@@ -9,7 +9,7 @@ Bar Shrimp is a music venue in Manchester listed on soundcheck. 2 upcoming gigs,
 | Date | Gig | Line-up |
 | --- | --- | --- |
 | Sun, 20 Dec 2026 | Persona x Bar Shrimp - Xmas party with KRN | Elleinad, KRN, Louie G, Ryan Ingleby |
-| Thu, 31 Dec 2026 | DIG MY BOX ON NEW YEARS EVE | Allius, Cersy, Jovak, ngoma |
+| Thu, 31 Dec 2026 | DIG MY BOX ON NEW YEARS EVE | Allius, Cersy, Jovak, Ngoma |
 
 ## Address
 

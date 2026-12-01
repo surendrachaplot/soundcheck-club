@@ -1,8 +1,8 @@
 # Deborah De Luca
 
-Deborah De Luca is a Techno and Tech House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Eden Thessaloniki, Thessaloniki on Sat, 5 Dec 2026.
+Deborah De Luca is a Techno and Tech House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Eden Thessaloniki, Thessaloniki on Sat, 5 Dec 2026.
 
-Deborah De Luca is a techno and tech house artist based in Italy, with 180 gigs on soundcheck across Antwerp, Athens, Augsburg and Austin and 58 more. Often billed alongside Luca Donzelli, I Hate Models and 999999999. Next up: Eden Thessaloniki, Thessaloniki on Sat 5 Dec.
+Deborah De Luca is a techno and tech house artist based in Italy, with 181 gigs on soundcheck across Antwerp, Athens, Augsburg and Austin and 58 more. Often billed alongside Luca Donzelli, I Hate Models and 999999999. Next up: Eden Thessaloniki, Thessaloniki on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Deborah De Luca is a techno and tech house artist based in Italy, with 180 gigs 
 | Sat, 5 Dec 2026 | Eden Thessaloniki | Thessaloniki |
 | Fri, 18 Dec 2026 | Ritter Butzke | Berlin |
 | Sat, 19 Dec 2026 | Nordstern | Basel |
+| Fri, 15 Jan 2027 | KOKO | London |
 | Sat, 23 Jan 2027 | Bootshaus | Cologne |
 | Fri, 14 May 2027 | De Plas | Belgium |
 

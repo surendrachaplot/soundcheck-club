@@ -1,13 +1,14 @@
 # Moodymann
 
-Moodymann is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at MIDNIGHT EAST, Tokyo on Sat, 12 Dec 2026.
+Moodymann is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Soap Seoul., Seoul on Fri, 11 Dec 2026.
 
-Moodymann is a house and techno artist based in United States of America, with 177 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 46 more. Often billed alongside Carl Craig, Flo Real and DJ Holographic. Next up: MIDNIGHT EAST, Tokyo on Sat 12 Dec.
+Moodymann is a house and techno artist based in United States of America, with 178 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 46 more. Often billed alongside Carl Craig, Flo Real and DJ Holographic. Next up: Soap Seoul., Seoul on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Soap Seoul. | Seoul |
 | Sat, 12 Dec 2026 | MIDNIGHT EAST | Tokyo |
 | Sun, 13 Dec 2026 | World Kyoto | Kyoto |
 | Sun, 27 Dec 2026 | Lofi | Amsterdam |

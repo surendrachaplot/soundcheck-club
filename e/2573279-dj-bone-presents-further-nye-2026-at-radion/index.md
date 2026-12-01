@@ -1,6 +1,6 @@
 # DJ Bone presents: FURTHER NYE 2026 at RADION
 
-DJ Bone presents: FURTHER NYE 2026 at RADION on Thu 31 Dec, Amsterdam. 15 artists: 1morning, Azucy, DAIYAH and DJ Bone and 11 more. Techno and House. See the line-up on soundcheck.
+DJ Bone presents: FURTHER NYE 2026 at RADION on Thu 31 Dec, Amsterdam. 16 artists: 1morning, Azucy, DAIYAH and DJ Bone and 12 more. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -14,6 +14,7 @@ DJ Bone presents: FURTHER NYE 2026 at RADION on Thu 31 Dec, Amsterdam. 15 artist
 - Azucy
 - DAIYAH
 - DJ Bone
+- Ellis A
 - jamea.
 - Je Buurvrouw
 - Mr Andy

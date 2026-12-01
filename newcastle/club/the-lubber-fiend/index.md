@@ -1,8 +1,8 @@
 # The Lubber Fiend
 
-The Lubber Fiend is a music venue in Newcastle with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Patrol Records x Keep Moovin' presents... Berwick (Live)" on Sat, 5 Dec 2026.
+The Lubber Fiend is a music venue in Newcastle with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Patrol Records x Keep Moovin' presents... Berwick (Live)" on Sat, 5 Dec 2026.
 
-The Lubber Fiend is a music venue in Newcastle listed on soundcheck. 6 upcoming gigs, with line-ups including Adzmandala, Berwick (Live), blo rida and Bushbby and 2 more. See dates, start times and who's playing. 81 Blandford St., Newcastle upon Tyne NE1 3PZ.
+The Lubber Fiend is a music venue in Newcastle listed on soundcheck. 7 upcoming gigs, with line-ups including Adzmandala, Andy Stott, Berwick (Live) and blo rida and 2 more. See dates, start times and who's playing. 81 Blandford St., Newcastle upon Tyne NE1 3PZ.
 
 ## What's on
 
@@ -14,6 +14,7 @@ The Lubber Fiend is a music venue in Newcastle listed on soundcheck. 6 upcoming 
 | Fri, 18 Dec 2026 | TRADE - FULL BLOWN QUEER MAXIMALISM | MintJuulPod, blo rida, ⓧⓢ𝕗𝕒૮ ྀི𝕨 ܫ 𝕟 ྀིაⓧⓢ |
 | Thu, 31 Dec 2026 | LUBBER FIEND NYE | Jon Cornbill |
 | Sat, 6 Feb 2027 | HARD CORE - Distortion 001 |  |
+| Sat, 20 Feb 2027 | Andy Stott + support | Andy Stott |
 
 ## Address
 

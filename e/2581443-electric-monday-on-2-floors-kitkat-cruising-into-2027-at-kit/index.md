@@ -1,6 +1,6 @@
 # Electric Monday on 2 Floors @KitKat Cruising into 2027 at KitKatClub
 
-Electric Monday on 2 Floors @KitKat Cruising into 2027 at KitKatClub on Mon 28 Dec, Berlin. 5 artists: Diana May, Frankie Flowerz, HARRIS (DE) and Norman Weber and 1 more. Techno and House. See the line-up on soundcheck.
+Electric Monday on 2 Floors @KitKat Cruising into 2027 at KitKatClub on Mon 28 Dec, Berlin. 6 artists: Blosvenn, Diana May, Frankie Flowerz and HARRIS (DE) and 2 more. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ Electric Monday on 2 Floors @KitKat Cruising into 2027 at KitKatClub on Mon 28 D
 
 ## Line-up
 
+- Blosvenn
 - Diana May
 - Frankie Flowerz
 - HARRIS (DE)

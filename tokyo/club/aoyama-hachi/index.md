@@ -13,7 +13,7 @@ Aoyama Hachi is a music venue in Tokyo listed on soundcheck. 12 upcoming gigs, w
 | Sat, 5 Dec 2026 | accepted. 18 hours anniversary daytime marathon | C-Motion, DJ SPOT, DROI, Jellyf!sh, Sinqmin, Tomoya Furukawa, agap, kentaraw, yoshiken, yyshuu |
 | Sun, 6 Dec 2026 | Motion | Hitoshi Takamatsu, KAIKAI, MAHO, MZKN, SAKI, SIGNAL (JP), TAJI, Yate |
 | Sun, 6 Dec 2026 | Asa-Hachi |  |
-| Sat, 12 Dec 2026 | 酔祭-YOMATURI- vol.12 | Yuta Yamada, edge, sabu (JP) |
+| Sat, 12 Dec 2026 | 酔祭-YOMATSURI- vol.12 | Yuta Yamada, edge, sabu (JP) |
 | Thu, 17 Dec 2026 | DOTS | Naoki Iwata, TKS1T, Yoshiki Aoyama |
 | Sun, 20 Dec 2026 | Motion | DJ Yogurt, Fox (US), SIGNAL (JP), TAIYO (2), cosmolady |
 | Fri, 25 Dec 2026 | Jazz'N'Bass -Drum'n'Bass174/87 & Jazzy Jungle | Kenta Tominaga, vinylDJ Eiji Takehana |

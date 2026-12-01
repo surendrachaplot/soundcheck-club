@@ -1,8 +1,8 @@
 # Radio Radio
 
-Radio Radio is a music venue in Amsterdam with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "PARDON 10 Years" on Fri, 4 Dec 2026.
+Radio Radio is a music venue in Amsterdam with 13 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "PARDON 10 Years" on Fri, 4 Dec 2026.
 
-Radio Radio is a music venue in Amsterdam listed on soundcheck. 12 upcoming gigs, with line-ups including Alex Coly, Benny2, Berkan V8 and Bevan and 2 more. See dates, start times and who's playing. Pazzanistraat 3.
+Radio Radio is a music venue in Amsterdam listed on soundcheck. 13 upcoming gigs, with line-ups including Alex Coly, Benny2, Berkan V8 and Bevan and 2 more. See dates, start times and who's playing. Pazzanistraat 3.
 
 ## What's on
 
@@ -16,8 +16,8 @@ Radio Radio is a music venue in Amsterdam listed on soundcheck. 12 upcoming gigs
 | Thu, 17 Dec 2026 | KIN: Alex Coly • LORI • Raven Kajiro • Travis Allen | Alex Coly, LORI (NL), Raven Karijo, Travis Allen |
 | Fri, 18 Dec 2026 | Tom Trago All Night | Tom Trago |
 | Sat, 19 Dec 2026 | D Stone invites DJ Tennis | D Stone, DJ Tennis |
+| Sat, 19 Dec 2026 | New Order Radio EP release / FIRM, ESTRELLA, Remmert, Stan Smeets, Kanalu, MAGIS, Julian Onder | ESTRELLA, MAGIS, Remmert |
 | Sun, 20 Dec 2026 | DOTS | Julian Wijn |
-| Tue, 22 Dec 2026 | LIMACE | Moody Mehran |
 
 ## Address
 

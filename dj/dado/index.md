@@ -1,14 +1,15 @@
 # DADO
 
-DADO is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ZEROTOKYO, Tokyo on Thu, 17 Dec 2026.
+DADO is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ZEROTOKYO, Tokyo on Thu, 17 Dec 2026.
 
-DADO is a house and techno artist based in Japan, with 88 gigs on soundcheck across Atlanta, Bali, Kuala Lumpur and Ljubljana and 4 more. Often billed alongside AY, TAKUTO and ALEXANDER M. Next up: ZEROTOKYO, Tokyo on Thu 17 Dec.
+DADO is a house and techno artist based in Japan, with 89 gigs on soundcheck across Atlanta, Bali, Kuala Lumpur and Ljubljana and 4 more. Often billed alongside AY, TAKUTO and ALEXANDER M. Next up: ZEROTOKYO, Tokyo on Thu 17 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 17 Dec 2026 | ZEROTOKYO | Tokyo |
+| Thu, 31 Dec 2026 | ZEROTOKYO | Tokyo |
 
 ## Recently played
 

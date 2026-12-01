@@ -1,8 +1,8 @@
 # Bar v Krymský
 
-Bar v Krymský is a music venue in Prague with 17 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Ondrej Husak" on Thu, 3 Dec 2026.
+Bar v Krymský is a music venue in Prague with 18 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Ondrej Husak" on Thu, 3 Dec 2026.
 
-Bar v Krymský is a music venue in Prague listed on soundcheck. 17 upcoming gigs, with line-ups including André Allin, Bazooka Joe, Chris Rosewarne and Cubik and 2 more. See dates, start times and who's playing. Krymská 21, Praha.
+Bar v Krymský is a music venue in Prague listed on soundcheck. 18 upcoming gigs, with line-ups including André Allin, Bazooka Joe, Chris Rosewarne and Cubik and 2 more. See dates, start times and who's playing. Krymská 21, Praha.
 
 ## What's on
 

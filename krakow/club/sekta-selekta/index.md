@@ -1,14 +1,16 @@
 # Sekta Selekta
 
-Sekta Selekta is a music venue in Krakow with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "SMOG: 𝕊𝕟𝕒𝕜𝕖 𝕠𝕚𝕝 𝕧𝕒𝕡𝕠𝕦𝕣" on Fri, 4 Dec 2026.
+Sekta Selekta is a music venue in Krakow with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Sekta Selekta: trip, Fonix" on Thu, 3 Dec 2026.
 
-Sekta Selekta is a music venue in Krakow listed on soundcheck. 2 upcoming gigs, with line-ups including Alien Fugitiv, Badalian, Boreichuk and Hubsond and 2 more. See dates, start times and who's playing. Nowa, 31-056 Kraków, Poland.
+Sekta Selekta is a music venue in Krakow listed on soundcheck. 4 upcoming gigs, with line-ups including Alien Fugitiv, Badalian, Batozsky and Boreichuk and 2 more. See dates, start times and who's playing. Nowa, 31-056 Kraków, Poland.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | Sekta Selekta: trip, Fonix |  |
 | Fri, 4 Dec 2026 | SMOG: 𝕊𝕟𝕒𝕜𝕖 𝕠𝕚𝕝 𝕧𝕒𝕡𝕠𝕦𝕣 | Alien Fugitiv, Hubsond, Meke, Nadezh No, Wills Witbooi |
+| Sat, 5 Dec 2026 | Sekta Selekta: Meke, Wagary, vladpion, Batozsky, Kondrat | Batozsky, Kondrat, Meke, Wagary |
 | Fri, 11 Dec 2026 | Sekta Selekta's 7th Birthday Party | Badalian, Boreichuk, Kondrat, Lil'Dave, Meke, Nadezh No, Prosto Dre, Sweetyspot, Wagary, Wills Witbooi, Zharkov, jjvisionn, user228322 |
 
 ## Address

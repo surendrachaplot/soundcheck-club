@@ -1,13 +1,14 @@
 # u.r.trax
 
-u.r.trax is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Wigwam, Dublin on Sat, 19 Dec 2026.
+u.r.trax is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Malasaña, Madrid on Fri, 11 Dec 2026.
 
-u.r.trax is a techno and house artist based in France, with 168 gigs on soundcheck across Adelaide, Amsterdam, Bangkok and Barcelona and 63 more. Often billed alongside Nina Kraviz, Héctor Oaks and SALOME. Next up: Wigwam, Dublin on Sat 19 Dec.
+u.r.trax is a techno and house artist based in France, with 169 gigs on soundcheck across Adelaide, Amsterdam, Bangkok and Barcelona and 63 more. Often billed alongside Nina Kraviz, Héctor Oaks and SALOME. Next up: Club Malasaña, Madrid on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Club Malasaña | Madrid |
 | Sat, 19 Dec 2026 | Wigwam | Dublin |
 
 ## Recently played

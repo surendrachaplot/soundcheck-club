@@ -1,14 +1,15 @@
 # Steve Bicknell
 
-Steve Bicknell is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Under Club, Buenos Aires on Sat, 12 Dec 2026.
+Steve Bicknell is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Under Club, Buenos Aires on Sat, 12 Dec 2026.
 
-Steve Bicknell is a techno and electronica artist based in United Kingdom, with 62 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 15 more. Often billed alongside Kerrie, Mareena and Bloody Mary. Next up: Under Club, Buenos Aires on Sat 12 Dec.
+Steve Bicknell is a techno and house artist based in United Kingdom, with 63 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 15 more. Often billed alongside Kerrie, Mareena and Bloody Mary. Next up: Under Club, Buenos Aires on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Under Club | Buenos Aires |
+| Sat, 23 Jan 2027 | Tresor / Globus | Berlin |
 
 ## Recently played
 

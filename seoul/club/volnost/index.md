@@ -15,7 +15,7 @@ Volnost is a music venue in Seoul listed on soundcheck. 9 upcoming gigs, with li
 | Fri, 11 Dec 2026 | Volnost Night | E3, Ininin, odkis |
 | Sat, 12 Dec 2026 | 歡樂: 환락 with OCCA | ComaRobot, Deekay, OCCA, chukimaandal |
 | Fri, 18 Dec 2026 | Volnost Night | Sunghoon, Yeji, Zorba |
-| Sat, 19 Dec 2026 | Most presents |  |
+| Sat, 19 Dec 2026 | Most presents 'MAI-KAH' | Haeterna, mizae lim |
 | Fri, 25 Dec 2026 | Volnost Night | ComaRobot, Hogun, hcy. |
 
 ## Address

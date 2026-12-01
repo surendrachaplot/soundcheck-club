@@ -1,14 +1,15 @@
 # DJ Jinwook
 
-DJ Jinwook is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+DJ Jinwook is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
-DJ Jinwook is a house and disco artist based in South Korea, with 100 gigs on soundcheck across Hanoi, Munich, Seoul and South Korea and 2 more. Often billed alongside Cityboy from Seoul, Radio Revolution and RTRP. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
+DJ Jinwook is a house and disco artist based in South Korea, with 101 gigs on soundcheck across Hanoi, Munich, Seoul and South Korea and 2 more. Often billed alongside Cityboy from Seoul, Radio Revolution and RTRP. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | The Fields at Siam Country Club | Thailand |
+| Fri, 11 Dec 2026 | Soap Seoul. | Seoul |
 
 ## Recently played
 

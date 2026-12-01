@@ -1,14 +1,13 @@
 # Geju
 
-Geju is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kater, Berlin on Sat, 28 Nov 2026.
+Geju is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Retro Mountain Koh Phangan, Thailand on Thu, 14 Jan 2027.
 
-Geju is a house and techno artist based in Russia, with 26 gigs on soundcheck across Bali, Berlin, Hamburg and Istanbul and 7 more. Often billed alongside Mira, Sven Dohse and Chris Schwarzwälder. Next up: Kater, Berlin on Sat 28 Nov.
+Geju is a house and techno artist based in Russia, with 26 gigs on soundcheck across Bali, Berlin, Hamburg and Istanbul and 7 more. Often billed alongside Mira, Sven Dohse and Chris Schwarzwälder. Next up: Retro Mountain Koh Phangan, Thailand on Thu 14 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Kater | Berlin |
 | Thu, 14 Jan 2027 | Retro Mountain Koh Phangan | Thailand |
 
 ## Recently played

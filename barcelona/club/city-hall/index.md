@@ -9,7 +9,7 @@ City Hall is a music venue in Barcelona listed on soundcheck. 28 upcoming gigs, 
 | Date | Gig | Line-up |
 | --- | --- | --- |
 | Tue, 1 Dec 2026 | TINY RAVE l City Hall BARCELONA l MAIN ROOM | Nekrohard, SLPZ |
-| Tue, 1 Dec 2026 | VALENTINA - SECRET ROOM - HOUSE / TECH HOUSE ALL NIGHT LONG | Valentina (US) |
+| Tue, 1 Dec 2026 | VALENTINA - SECRET ROOM - HOUSE ALL NIGHT LONG | Valentina (US) |
 | Wed, 2 Dec 2026 | Inside86 - MAIN ROOM - HOUSE |  |
 | Wed, 2 Dec 2026 | Echoes of Karma - SECRET ROOM - MELODIC TECHNO |  |
 | Thu, 3 Dec 2026 | ON AIR l City Hall BARCELONA l MAIN ROOM | Alessa (ES), Devicious |

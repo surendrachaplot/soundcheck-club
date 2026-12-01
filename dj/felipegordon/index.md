@@ -1,14 +1,15 @@
 # Felipe Gordon
 
-Felipe Gordon is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ephigenia, Sao Paulo on Fri, 11 Dec 2026.
+Felipe Gordon is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ephigenia, Sao Paulo on Fri, 11 Dec 2026.
 
-Felipe Gordon is a house and disco artist based in Colombia, with 58 gigs on soundcheck across Barcelona, Belgrade, Berlin and Bogotá and 27 more. Often billed alongside Confidential Recipe, Dagga and Julio Victoria. Next up: Ephigenia, Sao Paulo on Fri 11 Dec.
+Felipe Gordon is a house and disco artist based in Colombia, with 59 gigs on soundcheck across Barcelona, Belgrade, Berlin and Bogotá and 27 more. Often billed alongside Confidential Recipe, Dagga and Julio Victoria. Next up: Ephigenia, Sao Paulo on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Ephigenia | Sao Paulo |
+| Fri, 5 Feb 2027 | VENT | Tokyo |
 
 ## Recently played
 

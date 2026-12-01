@@ -1,14 +1,15 @@
 # Silencio
 
-Silencio is a music venue in Paris with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "WOH: BONNIE & CLYDE W/ KOBOYO & Life is Hard" on Wed, 2 Dec 2026.
+Silencio is a music venue in Paris with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "WOH: BONNIE & CLYDE W/ KOBOYO & Life is Hard" on Wed, 2 Dec 2026.
 
-Silencio is a music venue in Paris listed on soundcheck. 9 upcoming gigs, with line-ups including Agathe Mougin, Andera, Badknife and Belaria and 2 more. See dates, start times and who's playing. 142 rue Montmartre Paris.
+Silencio is a music venue in Paris listed on soundcheck. 10 upcoming gigs, with line-ups including Agathe Mougin, Andera, Badknife and Belaria and 2 more. See dates, start times and who's playing. 142 rue Montmartre Paris.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
 | Wed, 2 Dec 2026 | WOH: BONNIE & CLYDE W/ KOBOYO & Life is Hard | Life is Hard |
+| Thu, 3 Dec 2026 | CASA ATA: MOOD DIRECTOR & FRIENDS |  |
 | Fri, 4 Dec 2026 | BELLE ÉPOQUE!: JAALEX, Edouard!, Badknife, Andera | Andera, Badknife, Edouard! |
 | Sat, 5 Dec 2026 | JAZZY, Miura, CAPTNNN | JAZZY (2), Miura |
 | Wed, 9 Dec 2026 | WOH: DVDE & Maison Blanche | DVDE, Maison Blanche |

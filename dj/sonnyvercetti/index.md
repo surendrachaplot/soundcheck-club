@@ -1,14 +1,15 @@
 # Sonny Vercetti
 
-Sonny Vercetti is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at rake?raka?, Osaka on Fri, 11 Dec 2026.
+Sonny Vercetti is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at rake?raka?, Osaka on Fri, 11 Dec 2026.
 
-Sonny Vercetti is a techno and house artist based in Japan, with 60 gigs on soundcheck across Osaka. Often billed alongside Phekam, SIROH and MMORITA. Next up: rake?raka?, Osaka on Fri 11 Dec.
+Sonny Vercetti is a techno and house artist based in Japan, with 61 gigs on soundcheck across Osaka. Often billed alongside Phekam, SIROH and MMORITA. Next up: rake?raka?, Osaka on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | rake?raka? | Osaka |
+| Fri, 25 Dec 2026 | W Osaka | Osaka |
 
 ## Recently played
 

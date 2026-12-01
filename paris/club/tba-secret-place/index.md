@@ -1,8 +1,8 @@
-# TBA - SECRET PLACE
+# TBA - Secret Place
 
-TBA - SECRET PLACE is a music venue in Paris with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "GRÜV NYE • Elli Acula, RUIZ OSC1, Antigone, KALTBLUME, Alex Nantaya" on Thu, 31 Dec 2026.
+TBA - Secret Place is a music venue in Paris with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "GRÜV NYE • Elli Acula, RUIZ OSC1, Antigone, KALTBLUME, Alex Nantaya" on Thu, 31 Dec 2026.
 
-TBA - SECRET PLACE is a music venue in Paris listed on soundcheck. 2 upcoming gigs, with line-ups including Alex Nantaya, Antigone, CallBackSami and Elli Acula and 2 more. See dates, start times and who's playing.
+TBA - Secret Place is a music venue in Paris listed on soundcheck. 2 upcoming gigs, with line-ups including Alex Nantaya, Antigone, CallBackSami and Elli Acula and 2 more. See dates, start times and who's playing.
 
 ## What's on
 

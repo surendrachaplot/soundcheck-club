@@ -1,14 +1,14 @@
 # DJ Split
 
-DJ Split is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 22 Nov 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 21 Nov 2026.
+DJ Split is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 23 Jan 2027.
 
-DJ Split is a house and techno artist based in Germany, with 25 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 14 more. Often billed alongside A For Alpha, Archie Hamilton and Benji King. Next up: Berghain | Panorama Bar | Säule, Berlin on Sat 21 Nov.
+DJ Split is a house and techno artist based in Germany, with 26 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 14 more. Often billed alongside A For Alpha, Archie Hamilton and Benji King. Next up: Tresor / Globus, Berlin on Sat 23 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 21 Nov 2026 | Berghain / Panorama Bar / Säule | Berlin |
+| Sat, 23 Jan 2027 | Tresor / Globus | Berlin |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ DJ Split is a house and techno artist based in Germany, with 25 gigs on soundche
 
 A For Alpha, Archie Hamilton, Benji King
 
-*Updated Sun, 22 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djsplit/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsplit/)*

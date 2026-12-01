@@ -1,8 +1,8 @@
-# Jordy
+# Jørdy
 
-Jordy is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Halcyon, San Francisco/Oakland on Sat, 19 Dec 2026.
+Jørdy is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Halcyon, San Francisco/Oakland on Sat, 19 Dec 2026.
 
-Jordy is a techno and house artist based in Germany, with 25 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dresden and 4 more. Often billed alongside Josiane, Di² and Guliver. Next up: Halcyon, San Francisco/Oakland on Sat 19 Dec.
+Jørdy is a techno and house artist based in Germany, with 25 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dresden and 4 more. Often billed alongside Josiane, Di² and Guliver. Next up: Halcyon, San Francisco/Oakland on Sat 19 Dec.
 
 ## Upcoming shows
 

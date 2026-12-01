@@ -1,8 +1,8 @@
 # Delano Legito
 
-Delano Legito is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Thuishaven, Amsterdam on Sat, 5 Dec 2026.
+Delano Legito is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Thuishaven, Amsterdam on Sat, 5 Dec 2026.
 
-Delano Legito is a techno and house artist based in Netherlands, with 112 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 17 more. Often billed alongside Julie, Amotik and Serti. Next up: Thuishaven, Amsterdam on Sat 5 Dec.
+Delano Legito is a techno and house artist based in Netherlands, with 113 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 17 more. Often billed alongside Julie, Amotik and Hashashin. Next up: Thuishaven, Amsterdam on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Delano Legito is a techno and house artist based in Netherlands, with 112 gigs o
 | Sat, 5 Dec 2026 | Thuishaven | Amsterdam |
 | Fri, 1 Jan 2027 | CLUB RAUM | Amsterdam |
 | Fri, 1 Jan 2027 | RADION | Amsterdam |
+| Fri, 15 Jan 2027 | Tresor / Globus | Berlin |
 
 ## Recently played
 
@@ -25,6 +26,6 @@ Delano Legito is a techno and house artist based in Netherlands, with 112 gigs o
 
 ## Shares bills with
 
-Julie, Amotik, Serti
+Julie, Amotik, Hashashin
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/delanolegito/)*

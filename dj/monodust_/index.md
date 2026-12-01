@@ -9,7 +9,7 @@ Mono Dust_ is a house and minimal artist based in United Kingdom, with 7 gigs on
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Colour Factory | London |
-| Thu, 31 Dec 2026 | TBA - Hackney Wick Secret Location | London |
+| Thu, 31 Dec 2026 | Fabwick | London |
 
 ## Recently played
 

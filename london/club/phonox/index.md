@@ -14,7 +14,7 @@ Phonox is a music venue in London listed on soundcheck. 37 upcoming gigs, with l
 | Fri, 4 Dec 2026 | Denis Sulta December Residency | Denis Sulta |
 | Sat, 5 Dec 2026 | [SOLD OUT] CHRIS STASSY – LONDON WEEKENDER - Phonox | CHRIS STASSY, LILI, Pancratio |
 | Sat, 5 Dec 2026 | Until The Music Stops >>> Optimo (Espacio) [All Day Long] | Optimo (Espacio) |
-| Thu, 10 Dec 2026 | Twinspinsz ↠ Kassian, Sam Girling & Dual Monitor   | Danté, Dual Monitor, FITS ME FUNNY, Kassian, LUCIIE, Milo (6), Sam Girling, TENFOLD |
+| Thu, 10 Dec 2026 | Twinspinsz ↠ Kassian, Sam Girling & Dual Monitor   | Danté, Dual Monitor, FITS ME FUNNY, Kassian, LUCIIE, Sam Girling, TENFOLD |
 | Fri, 11 Dec 2026 | Denis Sulta B2B Robbie Doherty, SHEE | Denis Sulta, Robbie Doherty, SHEE |
 | Sat, 12 Dec 2026 | Phonox: Christian AB & Willow | Christian AB, Willow |
 | Sat, 12 Dec 2026 | A LOVE FROM OUTER SPACE (All Day Long) | A LOVE FROM OUTER SPACE, Sean Johnston |

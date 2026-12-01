@@ -1,15 +1,14 @@
 # VSC (1)
 
-VSC (1) is a Bass and Dub artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Rome on Sat, 5 Dec 2026.
+VSC (1) is a Bass and Dub artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Rome on Sat, 5 Dec 2026.
 
-VSC is a bass and dub artist based in Italy, with 19 gigs on soundcheck across Amsterdam, Berlin and Rome. Often billed alongside Mantis (IT), Her Nice Too and Prest. Next up: TBA, Rome on Sat 5 Dec.
+VSC is a bass and dub artist based in Italy, with 18 gigs on soundcheck across Amsterdam, Berlin and Rome. Often billed alongside Mantis (IT), Her Nice Too and Prest. Next up: TBA, Rome on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | TBA | Rome |
-| Sat, 26 Dec 2026 | KREUZWERK | Berlin |
 
 ## Recently played
 

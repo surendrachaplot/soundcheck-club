@@ -11,7 +11,7 @@ KREUZWERK is a music venue in Berlin listed on soundcheck. 10 upcoming gigs, wit
 | Fri, 4 Dec 2026 | M.Á.S | Jana Falcon, KUSS, Mohajer, Rachel Noon, Rachel de Moncuit, Volpe |
 | Sat, 5 Dec 2026 | Miss Dreamz presents: FERAL with BØX, Rawmantique and Tanga | ALP (DE), Aunty Nora, CLEO, Huamaniser, KVKN, Lixi, Mama Yha Yha, Nycky Estrella, Ojos de miel, Sub Sahara, VRTL |
 | Sat, 19 Dec 2026 | OVERLOAD #5 | AS90, BOYCA, Barbad, Buday, David Asko, Mar/us, Metaraph |
-| Sat, 26 Dec 2026 | Vault Sessions x Primal Instinct - 32 HR WKNDR | Amphia, Ana Rs, BENZA, BUTZ, Chlär, Danya, FENIM0RE, GLIA, Glaskin, HAMY, Kameliia, Katia Curie, Kim She, Lobster (NL), Mac Declos, Maōh, NEUX, Naomi (1), NeO, The Chronics, Toobris, VSC (1), Yanamaste, evin |
+| Sat, 26 Dec 2026 | Vault Sessions x Primal Instinct - 33 HR WKNDR | Amphia, Ana Rs, BENZA, BUTZ, Chlär, Danya (DE), FENIM0RE, GLIA, Glaskin, HAMY, Kameliia, Katia Curie, Kim She, Lobster (NL), Mac Declos, Maōh, NEUX, Naomi (Berlin), Stef Mendesidis, The Chronics, Toobris, VSC (Vault Sessions Collective), Yanamaste, evin |
 | Fri, 1 Jan 2027 | Power Dance Club NYD 2027 | 131bpm, ADAM MUNNINGS, Aaron Blau, Aldonna, Andre Zimmer, Byron Yeates, CEM, Carly Zeng, Chico Blanco, Cromby, DJ NORTHERN, DJ TOOL, Dirty Daddy Don, Eoin DJ, Jen Cardini, Lea Occhi, Liad Krispin, Luigi Di Venere, Majdolen, Massimiliano Pagliara, Richii, Skankstasy, Stathis (GR), Tam Tam, Yazzus |
 | Fri, 15 Jan 2027 | NO BORDERS |  |
 | Fri, 29 Jan 2027 | In Balance |  |

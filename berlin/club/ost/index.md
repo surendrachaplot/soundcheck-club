@@ -12,7 +12,7 @@ OST is a music venue in Berlin listed on soundcheck. 18 upcoming gigs, with line
 | Fri, 4 Dec 2026 | ULTRA SOZIAL w. Tham, RIKHTER, KTK, SAIKA | KTK (DE), MKHXR, RIKHTER, SAIKA, Tham, Treibende Kraft |
 | Sat, 5 Dec 2026 | Polyamor | Antonym, Bitschu Batschu, Cleopard2000, Diffrent, Elotrance, Plattenlieferant, SATYS FYRE, Talia Dorr, VIVI909 |
 | Thu, 10 Dec 2026 | [FREE ENTRY TILL 00:30] SAVORY | Khyodo, TMS (Dj) |
-| Fri, 11 Dec 2026 | OST Klubnacht w. SPEEDBOYS, Levt, Mika Hohlbaum | Levt, SPEEDBOYS |
+| Fri, 11 Dec 2026 | OST Klubnacht w. SPEEDBOYS (Live), Levt, Mika Hohlbaum | Carotin, Levt, Megaira, SPEEDBOYS |
 | Sat, 12 Dec 2026 | Slave To The Rave 42 | Beau Didier, CJ Bolland, DJ Chromz, Fish56Octagon, Huamaniser, Napes, Soultrain MC, Tigerhead, Wittes, mixtress |
 | Thu, 17 Dec 2026 | [FREE ENTRY TILL 00:30] SAVORY | Katnada, Lisatrix, WAN.1 |
 | Fri, 18 Dec 2026 | Blasphemy w. Vendex, Rebekah, BØĘRY, GWELD (Live) | Bollmann, BØĘRY, GWELD, Laviena, Rebekah, Vendex |

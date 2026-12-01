@@ -1,17 +1,18 @@
 # vq (1)
 
-vq (1) is a Ambient and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at WWW / WWW X / WWW β, Tokyo on Thu, 31 Dec 2026.
+vq (1) is a Techno and Ambient artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at acs,kr, Seoul on Sat, 12 Dec 2026.
 
-vq is an ambient and techno artist based in Japan, with 1 gig on soundcheck across Tokyo. Often billed alongside Foodman, Laraaji and Minna-no-Kimochi. Next up: WWW / WWW X / WWW β, Tokyo on Thu 31 Dec.
+vq is a techno and ambient artist based in Japan, with 2 gigs on soundcheck across Seoul and Tokyo. Often billed alongside Foodman, Guinneissik and JACKSON kaki. Next up: acs,kr, Seoul on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | acs,kr | Seoul |
 | Thu, 31 Dec 2026 | WWW / WWW X / WWW β | Tokyo |
 
 ## Shares bills with
 
-Foodman, Laraaji, Minna-no-Kimochi
+Foodman, Guinneissik, JACKSON kaki
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vq-1/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vq-1/)*

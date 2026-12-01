@@ -1,8 +1,8 @@
 # dreamloader
 
-dreamloader is a Gabber and Breakcore artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Brixton Jamm, London on Thu, 17 Dec 2026.
+dreamloader is a Gabber and Breakcore artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Brixton Jamm, London on Thu, 17 Dec 2026.
 
-dreamloader is a gabber and breakcore artist based in Sweden, with 10 gigs on soundcheck across Birmingham, London, Manchester and Stockholm and 2 more. Often billed alongside beansclub, LUNAx3 and AC (dot robot). Next up: Brixton Jamm, London on Thu 17 Dec.
+dreamloader is a gabber and breakcore artist based in Sweden, with 11 gigs on soundcheck across Birmingham, London, Manchester and Stockholm and 2 more. Often billed alongside beansclub, LUNAx3 and AC (dot robot). Next up: Brixton Jamm, London on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ dreamloader is a gabber and breakcore artist based in Sweden, with 10 gigs on so
 | --- | --- | --- |
 | Thu, 17 Dec 2026 | Brixton Jamm | London |
 | Fri, 18 Dec 2026 | Piehouse Coop | London |
+| Tue, 22 Dec 2026 | Yes | Manchester |
 
 ## Recently played
 

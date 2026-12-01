@@ -1,13 +1,14 @@
 # tamanaramen
 
-tamanaramen is a Experimental and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ZEROTOKYO, Tokyo on Tue, 29 Dec 2026.
+tamanaramen is a Experimental and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Umeda Club Quattro, Osaka on Fri, 4 Dec 2026.
 
-tamanaramen is an experimental and electronica artist based in Japan, with 46 gigs on soundcheck across Beijing, Berlin, Brussels and Hong Kong and 8 more. Often billed alongside DJ Quietstorm, HIMAWARI and Daito Manabe. Next up: ZEROTOKYO, Tokyo on Tue 29 Dec.
+tamanaramen is an experimental and electronica artist based in Japan, with 47 gigs on soundcheck across Beijing, Berlin, Brussels and Hong Kong and 9 more. Often billed alongside DJ Quietstorm, HIMAWARI and Daito Manabe. Next up: Umeda Club Quattro, Osaka on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Umeda Club Quattro | Osaka |
 | Tue, 29 Dec 2026 | ZEROTOKYO | Tokyo |
 
 ## Recently played

@@ -1,8 +1,8 @@
 # Denham Audio
 
-Denham Audio is a Breakbeat and Garage artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Thu, 3 Dec 2026.
+Denham Audio is a Breakbeat and Garage artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Thu, 3 Dec 2026.
 
-Denham Audio is a breakbeat and garage artist based in United Kingdom, with 165 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Auckland and 52 more. Often billed alongside Mani Festo, Rebekah Abdeen and Borai. Next up: Berghain | Panorama Bar | Säule, Berlin on Thu 3 Dec.
+Denham Audio is a breakbeat and garage artist based in United Kingdom, with 166 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Auckland and 52 more. Often billed alongside Mani Festo, Rebekah Abdeen and Borai. Next up: Berghain | Panorama Bar | Säule, Berlin on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Denham Audio is a breakbeat and garage artist based in United Kingdom, with 165 
 | Fri, 11 Dec 2026 | Smoke & Mirrors | Chicago |
 | Sat, 12 Dec 2026 | SOS | Detroit |
 | Sun, 27 Dec 2026 | Shelbourne Park Stadium | Ireland |
+| Sun, 27 Dec 2026 | Brewdog Dublin | Dublin |
 
 ## Recently played
 

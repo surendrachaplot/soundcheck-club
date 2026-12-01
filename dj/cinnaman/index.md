@@ -1,13 +1,14 @@
 # Cinnaman
 
-Cinnaman is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Radio Radio, Amsterdam on Thu, 31 Dec 2026.
+Cinnaman is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Sat, 26 Dec 2026.
 
-Cinnaman is a house and techno artist based in Netherlands, with 104 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Paris and 4 more. Often billed alongside Monty DJ, Passion DEEZ and Nèna. Next up: Radio Radio, Amsterdam on Thu 31 Dec.
+Cinnaman is a house and techno artist based in Netherlands, with 105 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Paris and 4 more. Often billed alongside Passion DEEZ, Monty DJ and Nèna. Next up: SISSI'S Amsterdam, Amsterdam on Sat 26 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 26 Dec 2026 | SISSI'S Amsterdam | Amsterdam |
 | Thu, 31 Dec 2026 | Radio Radio | Amsterdam |
 | Mon, 15 Mar 2027 | Leysin Ski Resort | Switzerland |
 | Sat, 15 May 2027 | Het Twiske | Amsterdam |
@@ -25,6 +26,6 @@ Cinnaman is a house and techno artist based in Netherlands, with 104 gigs on sou
 
 ## Shares bills with
 
-Monty DJ, Passion DEEZ, Nèna
+Passion DEEZ, Monty DJ, Nèna
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cinnaman/)*

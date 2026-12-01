@@ -1,8 +1,8 @@
-# TBA - secret location
+# TBA - Secret Location 
 
-TBA - secret location is a music venue in London with 32 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "MALUGI b2b Diffrent: 'Bring It' Release Party - Beatport Live London - Free RSVP" on Thu, 3 Dec 2026.
+TBA - Secret Location  is a music venue in London with 32 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "MALUGI b2b Diffrent: 'Bring It' Release Party - Beatport Live London - Free RSVP" on Thu, 3 Dec 2026.
 
-TBA - secret location is a music venue in London listed on soundcheck. 32 upcoming gigs, with line-ups including Alessio Landini, Amanda Mussi, ANAMORPH_ and ANASI and 2 more. See dates, start times and who's playing.
+TBA - Secret Location  is a music venue in London listed on soundcheck. 32 upcoming gigs, with line-ups including Alessio Landini, Amanda Mussi, ANAMORPH_ and ANASI and 2 more. See dates, start times and who's playing.
 
 ## What's on
 

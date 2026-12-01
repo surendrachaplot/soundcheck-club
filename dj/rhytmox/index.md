@@ -1,14 +1,14 @@
 # RHYTMOX
 
-RHYTMOX is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 10 Nov 2026. Next at PKH Warehouse, Berlin on Sat, 21 Nov 2026.
+RHYTMOX is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at M-BIA, Berlin on Sat, 19 Dec 2026.
 
-RHYTMOX is a psytrance and techno artist based in Germany, with 61 gigs on soundcheck across Berlin and Cologne. Often billed alongside Texo, monervo and Momentune. Next up: PKH Warehouse, Berlin on Sat 21 Nov.
+RHYTMOX is a psytrance and techno artist based in Germany, with 61 gigs on soundcheck across Berlin and Cologne. Often billed alongside Texo, monervo and Momentune. Next up: M-BIA, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 21 Nov 2026 | PKH Warehouse | Berlin |
+| Sat, 19 Dec 2026 | M-BIA | Berlin |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ RHYTMOX is a psytrance and techno artist based in Germany, with 61 gigs on sound
 
 Texo, monervo, Momentune
 
-*Updated Tue, 10 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rhytmox/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rhytmox/)*

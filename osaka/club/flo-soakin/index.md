@@ -1,14 +1,15 @@
 # flo Soakin
 
-flo Soakin is a music venue in Osaka with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "City Boy Lounge" on Fri, 4 Dec 2026.
+flo Soakin is a music venue in Osaka with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "City Boy Lounge" on Fri, 4 Dec 2026.
 
-flo Soakin is a music venue in Osaka listed on soundcheck. 1 upcoming gig, with line-ups including CityBoyLounge, Ko Yang (JP) and Nick Cobby. See dates, start times and who's playing. Japan, 〒541-0057 Osaka, Chuo Ward, Kitakyuhojimachi, 2 Chome−2−13 B1.
+flo Soakin is a music venue in Osaka listed on soundcheck. 2 upcoming gigs, with line-ups including CityBoyLounge, Curumayoi, Ko Yang (JP) and Nick Cobby and 1 more. See dates, start times and who's playing. Japan, 〒541-0057 Osaka, Chuo Ward, Kitakyuhojimachi, 2 Chome−2−13 B1.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | City Boy Lounge | CityBoyLounge, Ko Yang (JP), Nick Cobby |
+| Sat, 12 Dec 2026 | Chirpy Disco - Balearic/Disco/House | Curumayoi, Ryu (JP) |
 
 ## Address
 

@@ -1,8 +1,8 @@
 # STRATAH
 
-STRATAH is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ZEROTOKYO, Tokyo on Fri, 4 Dec 2026.
+STRATAH is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ZEROTOKYO, Tokyo on Fri, 4 Dec 2026.
 
-STRATAH is a techno and trance artist based in Japan, with 47 gigs on soundcheck across Osaka, Sydney and Tokyo. Often billed alongside EMILIO, YURI VALEN and uuu7. Next up: ZEROTOKYO, Tokyo on Fri 4 Dec.
+STRATAH is a techno and trance artist based in Japan, with 48 gigs on soundcheck across Osaka, Sydney and Tokyo. Often billed alongside EMILIO, YURI VALEN and uuu7. Next up: ZEROTOKYO, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ STRATAH is a techno and trance artist based in Japan, with 47 gigs on soundcheck
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | ZEROTOKYO | Tokyo |
 | Fri, 11 Dec 2026 | TBA - Secret Location  | Tokyo |
+| Fri, 18 Dec 2026 | HVEN | Tokyo |
 
 ## Recently played
 

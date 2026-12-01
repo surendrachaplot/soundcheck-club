@@ -1,14 +1,15 @@
 # NordOst
 
-NordOst is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Circus Tokyo, Tokyo on Thu, 3 Dec 2026.
+NordOst is a Hardcore and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Circus Tokyo, Tokyo on Thu, 3 Dec 2026.
 
-NordOst is a hardcore and techno artist based in Japan, with 113 gigs on soundcheck across Seoul and Tokyo. Often billed alongside migeru, illequal and arow. Next up: Circus Tokyo, Tokyo on Thu 3 Dec.
+NordOst is a hardcore and techno artist based in Japan, with 114 gigs on soundcheck across Seoul and Tokyo. Often billed alongside migeru, illequal and Telematic Visions. Next up: Circus Tokyo, Tokyo on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | Circus Tokyo | Tokyo |
+| Sat, 12 Dec 2026 | acs,kr | Seoul |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ NordOst is a hardcore and techno artist based in Japan, with 113 gigs on soundch
 
 ## Shares bills with
 
-migeru, illequal, arow
+migeru, illequal, Telematic Visions
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nordost/)*

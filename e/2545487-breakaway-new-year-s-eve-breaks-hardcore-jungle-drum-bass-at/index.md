@@ -1,6 +1,6 @@
 # Breakaway: New Year's Eve - Breaks / Hardcore / Jungle / Drum & Bass at Dalston Den
 
-Breakaway: New Year's Eve - Breaks / Hardcore / Jungle / Drum & Bass at Dalston Den on Thu 31 Dec, London. 8 artists: Agility, Blake (UK), Bryn Brax and Dave Zhu and 4 more. Drum & Bass and Jungle. See the line-up on soundcheck.
+Breakaway: New Year's Eve - Breaks / Hardcore / Jungle / Drum & Bass at Dalston Den on Thu 31 Dec, London. 9 artists: Agility, Blake (UK), Bryn Brax and Dave Zhu and 5 more. Drum & Bass and Jungle. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -15,6 +15,7 @@ Breakaway: New Year's Eve - Breaks / Hardcore / Jungle / Drum & Bass at Dalston 
 - Bryn Brax
 - Dave Zhu
 - INSECT CRUSHA
+- karishma
 - OS:MAN
 - Whatsname
 - zoneSL

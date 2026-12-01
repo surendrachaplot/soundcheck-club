@@ -1,8 +1,8 @@
 # Qemist
 
-Qemist is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Indigo Mrkto, Chicago on Fri, 4 Dec 2026.
+Qemist is a Club and Footwork artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Indigo Mrkto, Chicago on Fri, 4 Dec 2026.
 
-Qemist is a club and techno artist based in United States of America, with 39 gigs on soundcheck across Baltimore, Charlotte, Chicago and London and 10 more. Often billed alongside Dj Nico, bastiengoat and Lastword. Next up: Indigo Mrkto, Chicago on Fri 4 Dec.
+Qemist is a club and footwork artist based in United States of America, with 40 gigs on soundcheck across Baltimore, Charlotte, Chicago and London and 11 more. Often billed alongside Dj Nico, bastiengoat and Lastword. Next up: Indigo Mrkto, Chicago on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Qemist is a club and techno artist based in United States of America, with 39 gi
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Indigo Mrkto | Chicago |
 | Sat, 5 Dec 2026 | Kremwerk-Timbre Room-Cherry Complex | Seattle |
+| Thu, 17 Dec 2026 | Seoul Community Radio | Seoul |
 
 ## Recently played
 

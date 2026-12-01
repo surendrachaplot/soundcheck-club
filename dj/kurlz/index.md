@@ -1,13 +1,14 @@
 # KURLZ
 
-KURLZ is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Honey Street Studio, Manchester on Fri, 18 Dec 2026.
+KURLZ is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Underbank, Manchester on Fri, 11 Dec 2026.
 
-KURLZ is a house and tech house artist based in United Kingdom, with 44 gigs on soundcheck across Dubai, Liverpool and Manchester. Often billed alongside Alex Moore, Kuriboh and sebastieN. Next up: Honey Street Studio, Manchester on Fri 18 Dec.
+KURLZ is a house and tech house artist based in United Kingdom, with 45 gigs on soundcheck across Dubai, Liverpool and Manchester. Often billed alongside Alex Moore, Kuriboh and sebastieN. Next up: The Underbank, Manchester on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | The Underbank | Manchester |
 | Fri, 18 Dec 2026 | Honey Street Studio | Manchester |
 | Thu, 31 Dec 2026 | New Century Locker | Manchester |
 

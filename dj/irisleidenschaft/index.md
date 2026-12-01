@@ -1,13 +1,14 @@
 # Iris Leidenschaft
 
-Iris Leidenschaft is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at El Rio Hostel, Colombia on Wed, 3 Mar 2027.
+Iris Leidenschaft is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 13 Jan 2027.
 
-Iris Leidenschaft is a techno and house artist based in Colombia, with 44 gigs on soundcheck across Berlin, Bogot, Bogotá and Brussels and 5 more. Often billed alongside Laurel, Surfer Rosa and QV. Next up: El Rio Hostel, Colombia on Wed 3 Mar.
+Iris Leidenschaft is a techno and house artist based in Colombia, with 45 gigs on soundcheck across Berlin, Bogot, Bogotá and Brussels and 5 more. Often billed alongside Laurel, Surfer Rosa and QV. Next up: Tresor / Globus, Berlin on Wed 13 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 13 Jan 2027 | Tresor / Globus | Berlin |
 | Wed, 3 Mar 2027 | El Rio Hostel | Colombia |
 
 ## Recently played

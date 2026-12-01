@@ -1,14 +1,15 @@
 # basic chanel
 
-basic chanel is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Eiger Studios, Leeds on Fri, 4 Dec 2026.
+basic chanel is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Eiger Studios, Leeds on Fri, 4 Dec 2026.
 
-basic chanel is a techno and bass artist based in United Kingdom, with 46 gigs on soundcheck across Amsterdam, Berlin, Brussels and Leeds and 7 more. Often billed alongside Paquita Gordon, Allecto and Cam Joon. Next up: Eiger Studios, Leeds on Fri 4 Dec.
+basic chanel is a techno and bass artist based in United Kingdom, with 47 gigs on soundcheck across Amsterdam, Berlin, Brussels and Leeds and 7 more. Often billed alongside Paquita Gordon, Allecto and Cam Joon. Next up: Eiger Studios, Leeds on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Eiger Studios | Leeds |
+| Sat, 23 Jan 2027 | Magasins Généraux | Paris |
 
 ## Recently played
 

@@ -2,7 +2,7 @@
 
 Flex (Italy) is a Club and Electro artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at SEL OCTAGON TOKYO, Tokyo on Sun, 6 Dec 2026.
 
-Flex (Italy) is a club and electro artist based in Italy, with 7 gigs on soundcheck across Tokyo. Often billed alongside Lemi, Ken and Miki. Next up: SEL OCTAGON TOKYO, Tokyo on Sun 6 Dec.
+Flex (Italy) is a club and electro artist based in Italy, with 7 gigs on soundcheck across Tokyo. Often billed alongside Lemi and Ken. Next up: SEL OCTAGON TOKYO, Tokyo on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Flex (Italy) is a club and electro artist based in Italy, with 7 gigs on soundch
 
 ## Shares bills with
 
-Lemi, Ken (2), Miki
+Lemi, Ken (2)
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flexitaly/)*

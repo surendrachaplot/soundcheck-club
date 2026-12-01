@@ -1,8 +1,8 @@
 # Marco Shuttle
 
-Marco Shuttle is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at vurt., Seoul on Sat, 5 Dec 2026.
+Marco Shuttle is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at vurt., Seoul on Sat, 5 Dec 2026.
 
-Marco Shuttle is a techno and house artist based in Italy, with 180 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Barcelona and 48 more. Often billed alongside Jane Fitz, Erika and Paquita Gordon. Next up: vurt., Seoul on Sat 5 Dec.
+Marco Shuttle is a techno and house artist based in Italy, with 181 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Barcelona and 48 more. Often billed alongside Jane Fitz, Erika and Paquita Gordon. Next up: vurt., Seoul on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Marco Shuttle is a techno and house artist based in Italy, with 180 gigs on soun
 | Sun, 6 Dec 2026 | vurt. | Seoul |
 | Fri, 11 Dec 2026 | OIL Club | Shenzhen |
 | Thu, 31 Dec 2026 | OXI | Berlin |
+| Fri, 15 Jan 2027 | Tresor / Globus | Berlin |
 | Thu, 28 Jan 2027 | Cadavra | Madrid |
 | Sat, 20 Feb 2027 | fabric | London |
 

@@ -1,14 +1,15 @@
 # Casual Treatment
 
-Casual Treatment is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Studionotte, Milan on Sat, 5 Dec 2026.
+Casual Treatment is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Studionotte, Milan on Sat, 5 Dec 2026.
 
-Casual Treatment is a techno and electronica artist based in France, with 40 gigs on soundcheck across Barcelona, Berlin, Denver and Detroit and 14 more. Often billed alongside Alfandi, Coquinati and Eric Oder. Next up: Studionotte, Milan on Sat 5 Dec.
+Casual Treatment is a techno and electronica artist based in France, with 41 gigs on soundcheck across Barcelona, Berlin, Denver and Detroit and 14 more. Often billed alongside Alfandi, Coquinati and Eric Oder. Next up: Studionotte, Milan on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Studionotte | Milan |
+| Sat, 9 Jan 2027 | Tresor / Globus | Berlin |
 
 ## Recently played
 

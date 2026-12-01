@@ -1,8 +1,8 @@
-# TBA - Secret Warehouse
+# TBA - SECRET WAREHOUSE
 
-TBA - Secret Warehouse is a music venue in Paris with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Just4Kicks: BORN AGAIN " on Fri, 4 Dec 2026.
+TBA - SECRET WAREHOUSE is a music venue in Paris with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Just4Kicks: BORN AGAIN " on Fri, 4 Dec 2026.
 
-TBA - Secret Warehouse is a music venue in Paris listed on soundcheck. 3 upcoming gigs, with line-ups including Backlogs, Dast, DJ Saunameister and Elyas and 2 more. See dates, start times and who's playing.
+TBA - SECRET WAREHOUSE is a music venue in Paris listed on soundcheck. 3 upcoming gigs, with line-ups including Backlogs, Dast, DJ Saunameister and Elyas and 2 more. See dates, start times and who's playing.
 
 ## What's on
 

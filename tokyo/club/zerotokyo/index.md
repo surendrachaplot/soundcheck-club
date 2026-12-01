@@ -1,8 +1,8 @@
 # ZEROTOKYO
 
-ZEROTOKYO is a music venue in Tokyo with 18 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "PAXPROJECT - TECHNO / HOUSE / HIPHOP -" on Thu, 3 Dec 2026.
+ZEROTOKYO is a music venue in Tokyo with 19 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "PAXPROJECT - TECHNO / HOUSE / HIPHOP -" on Thu, 3 Dec 2026.
 
-ZEROTOKYO is a music venue in Tokyo listed on soundcheck. 18 upcoming gigs, with line-ups including ACHIRI, AEMI, Aiobahn and Airu and 2 more. See dates, start times and who's playing. B1-B4 Tokyu Kabukicho Tower, 1-29-1 Kabukicho, Shinjuku-ku, Tokyo.
+ZEROTOKYO is a music venue in Tokyo listed on soundcheck. 19 upcoming gigs, with line-ups including ACHIRI, AEMI, Aiobahn and Airu and 2 more. See dates, start times and who's playing. B1-B4 Tokyu Kabukicho Tower, 1-29-1 Kabukicho, Shinjuku-ku, Tokyo.
 
 ## What's on
 

@@ -1,6 +1,6 @@
 # Club du Marché invites DJ Piscine & Eliott at Bar Du Marché
 
-Club du Marché invites DJ Piscine & Eliott at Bar Du Marché on Sat 12 Dec, Brussels. 1 artist: DJ Piscine. House and Tech House. See the line-up on soundcheck.
+Club du Marché invites DJ Piscine & Eliott at Bar Du Marché on Sat 12 Dec, Brussels. 1 artist: DJ Piscine. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

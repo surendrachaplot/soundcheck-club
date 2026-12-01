@@ -1,14 +1,14 @@
 # Peter Van Hoesen
 
-Peter Van Hoesen is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Sat, 21 Nov 2026. Next at The Wildlands, Melbourne on Fri, 20 Nov 2026.
+Peter Van Hoesen is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at VENT, Tokyo on Thu, 31 Dec 2026.
 
-Peter Van Hoesen is a techno and experimental artist based in Belgium, with 77 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bangkok and 26 more. Often billed alongside DJ SO, Atom™ and Cobahn. Next up: The Wildlands, Melbourne on Fri 20 Nov.
+Peter Van Hoesen is a techno and experimental artist based in Belgium, with 78 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bangkok and 26 more. Often billed alongside DJ SO, Atom™ and Cobahn. Next up: VENT, Tokyo on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 20 Nov 2026 | The Wildlands | Melbourne |
+| Thu, 31 Dec 2026 | VENT | Tokyo |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Peter Van Hoesen is a techno and experimental artist based in Belgium, with 77 g
 
 DJ SO, Atom™, Cobahn
 
-*Updated Sat, 21 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/petervanhoesen/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/petervanhoesen/)*

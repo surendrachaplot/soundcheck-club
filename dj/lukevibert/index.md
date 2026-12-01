@@ -1,14 +1,15 @@
 # Luke Vibert
 
-Luke Vibert is a Acid and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lost Horizon, Bristol on Fri, 29 Jan 2027.
+Luke Vibert is a Acid and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lost Horizon, Bristol on Fri, 29 Jan 2027.
 
-Luke Vibert is an acid and house artist based in United Kingdom, with 60 gigs on soundcheck across Amsterdam, Antwerp, Belfast and Berlin and 25 more. Often billed alongside Posthuman, DJ Warp and Nightwave. Next up: Lost Horizon, Bristol on Fri 29 Jan.
+Luke Vibert is an acid and house artist based in United Kingdom, with 61 gigs on soundcheck across Amsterdam, Antwerp, Belfast and Berlin and 25 more. Often billed alongside Posthuman, DJ Warp and Nightwave. Next up: Lost Horizon, Bristol on Fri 29 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 29 Jan 2027 | Lost Horizon | Bristol |
+| Sat, 6 Feb 2027 | The Ulster Sports Club | Belfast |
 
 ## Recently played
 

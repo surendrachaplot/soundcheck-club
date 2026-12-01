@@ -1,8 +1,8 @@
 # Sneaky Pete's
 
-Sneaky Pete's is a music venue in Edinburgh with 31 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "RARE Club // DJ BORING" on Tue, 1 Dec 2026.
+Sneaky Pete's is a music venue in Edinburgh with 32 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "RARE Club // DJ BORING" on Tue, 1 Dec 2026.
 
-Sneaky Pete's is a music venue in Edinburgh listed on soundcheck. 31 upcoming gigs, with line-ups including Ant TC1, Asa Tate, Bartek and billybawbags and 2 more. See dates, start times and who's playing. 73 Cowgate; Edinburgh, EH1 1JW; Scotland; United Kingdom.
+Sneaky Pete's is a music venue in Edinburgh listed on soundcheck. 32 upcoming gigs, with line-ups including Ant TC1, Asa Tate, Bartek and billybawbags and 2 more. See dates, start times and who's playing. 73 Cowgate; Edinburgh, EH1 1JW; Scotland; United Kingdom.
 
 ## What's on
 

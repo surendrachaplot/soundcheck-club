@@ -1,21 +1,23 @@
 # renae
 
-renae is a music venue in Manchester with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "renae x Saturama presents Room To: Immerse" on Wed, 2 Dec 2026.
+renae is a music venue in Manchester with 14 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "renae: Hazelle" on Tue, 1 Dec 2026.
 
-renae is a music venue in Manchester listed on soundcheck. 8 upcoming gigs, with line-ups including Anop, atalaya, Ayy Den and Baba Sketch and 2 more. See dates, start times and who's playing. 45-47 Thomas St, Manchester M4 1NA.
+renae is a music venue in Manchester listed on soundcheck. 14 upcoming gigs, with line-ups including Anop, atalaya, Atiké and Ayy Den and 2 more. See dates, start times and who's playing. 45-47 Thomas St, Manchester M4 1NA.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
+| Tue, 1 Dec 2026 | renae: Hazelle |  |
 | Wed, 2 Dec 2026 | renae x Saturama presents Room To: Immerse | Werkha |
+| Wed, 2 Dec 2026 | renae: Joel Coltan |  |
 | Thu, 3 Dec 2026 | DREAMLAND Club Penguin PARTY | Anop, Baba Sketch, Club Penguin, Hollyamorous, chlo333e |
+| Thu, 3 Dec 2026 | renae: Atiké | Atiké |
 | Fri, 4 Dec 2026 | renae labs: Neffa-T Masterclass | Neffa-T |
+| Fri, 4 Dec 2026 | renae: Yohan |  |
 | Sat, 5 Dec 2026 | Culina x renae | Babs (3), CARALUS |
-| Fri, 11 Dec 2026 | Expansions with Nick Kagame, Contours & Yadava at T.O.P.P | Contours, Nick Kagame, Yadava |
-| Sun, 13 Dec 2026 | Harmonise: Yoga Practice & Social Dance | Camilla Reghenzi, Talking Drums |
-| Fri, 18 Dec 2026 | Migrant Melodics | Ayy Den, DANCING WITH STANLEY, DR MYSTERY, atalaya |
-| Sat, 19 Dec 2026 | 01366 ̸a festive gathering | Concierge, Habgud, HØLEIGH, Joey Stella, Jude Race, Tomi From Brockley, Twelve Seven, cuci cuci coo |
+| Sat, 5 Dec 2026 | renae: James Sims | James Sims |
+| Sun, 6 Dec 2026 | renae: Bobby Thorpe | Bobby Thorpe |
 
 ## Address
 

@@ -1,14 +1,15 @@
 # H7 (3)
 
-H7 (3) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Chausseestrasse 131, Berlin on Fri, 4 Dec 2026.
+H7 (3) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Chausseestrasse 131, Berlin on Fri, 4 Dec 2026.
 
-H7 is a techno and house artist based in France, with 35 gigs on soundcheck across Berlin. Often billed alongside Blck-Swan, The Kiss and Benua. Next up: Chausseestrasse 131, Berlin on Fri 4 Dec.
+H7 is a techno and house artist based in France, with 36 gigs on soundcheck across Berlin. Often billed alongside Blck-Swan, The Kiss and Benua. Next up: Chausseestrasse 131, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Chausseestrasse 131 | Berlin |
+| Thu, 10 Dec 2026 | Crack Bellmer | Berlin |
 
 ## Recently played
 

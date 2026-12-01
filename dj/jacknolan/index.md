@@ -1,14 +1,15 @@
 # Jack Nolan
 
-Jack Nolan is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mesmeric Sofia, Sofia on Fri, 18 Dec 2026.
+Jack Nolan is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mesmeric Sofia, Sofia on Fri, 18 Dec 2026.
 
-Jack Nolan is a techno and house artist based in Ireland, with 13 gigs on soundcheck across Berlin, Dublin, Krakow and Sofia. Often billed alongside Billy Spike Iland, Offtrack and Ayolxi. Next up: Mesmeric Sofia, Sofia on Fri 18 Dec.
+Jack Nolan is a techno and house artist based in Ireland, with 14 gigs on soundcheck across Berlin, Dublin, Krakow and Sofia. Often billed alongside Billy Spike Iland, Offtrack and Ayolxi. Next up: Mesmeric Sofia, Sofia on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Mesmeric Sofia | Sofia |
+| Wed, 27 Jan 2027 | Tresor / Globus | Berlin |
 
 ## Recently played
 

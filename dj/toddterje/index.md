@@ -1,14 +1,15 @@
 # Todd Terje
 
-Todd Terje is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Phonox, London on Sat, 19 Dec 2026.
+Todd Terje is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Phonox, London on Sat, 19 Dec 2026.
 
-Todd Terje is a house and disco artist based in Norway, with 92 gigs on soundcheck across Amsterdam, Bali, Barcelona and Belfast and 36 more. Often billed alongside CC:DISCO!, Jayda G and Skatebård. Next up: Phonox, London on Sat 19 Dec.
+Todd Terje is a house and disco artist based in Norway, with 93 gigs on soundcheck across Amsterdam, Bali, Barcelona and Belfast and 36 more. Often billed alongside CC:DISCO!, DJ Seinfeld and Jayda G. Next up: Phonox, London on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Phonox | London |
+| Thu, 31 Dec 2026 | Sidney Myer Music Bowl | Melbourne |
 | Thu, 31 Dec 2026 | Sidney Myer Music Bowl | Melbourne |
 | Fri, 9 Apr 2027 | Mercado Livre Arena Pacaembu | Sao-paulo |
 
@@ -25,6 +26,6 @@ Todd Terje is a house and disco artist based in Norway, with 92 gigs on soundche
 
 ## Shares bills with
 
-CC:DISCO!, Jayda G, Skatebård
+CC:DISCO!, DJ Seinfeld, Jayda G
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toddterje/)*

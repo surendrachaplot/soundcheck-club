@@ -1,14 +1,15 @@
 # Ly Sas
 
-Ly Sas is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at OHM, Berlin on Sat, 12 Dec 2026.
+Ly Sas is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OHM, Berlin on Sat, 12 Dec 2026.
 
-Ly Sas is a techno and house artist based in Georgia, with 52 gigs on soundcheck across Bergen, Berlin, Cologne and Hamburg and 3 more. Often billed alongside Pink Concrete, Generali Minerali and Irakli. Next up: OHM, Berlin on Sat 12 Dec.
+Ly Sas is a techno and house artist based in Georgia, with 53 gigs on soundcheck across Bergen, Berlin, Cologne and Hamburg and 3 more. Often billed alongside Pink Concrete, Generali Minerali and Irakli. Next up: OHM, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | OHM | Berlin |
+| Sat, 16 Jan 2027 | Tresor / Globus | Berlin |
 
 ## Recently played
 

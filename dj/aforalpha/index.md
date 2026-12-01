@@ -1,8 +1,8 @@
 # A For Alpha
 
-A For Alpha is a House and Garage artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at SWG3, Glasgow on Fri, 18 Dec 2026.
+A For Alpha is a House and Garage artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at SWG3, Glasgow on Fri, 18 Dec 2026.
 
-A For Alpha is a house and garage artist based in United Kingdom, with 135 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Birmingham and 17 more. Often billed alongside Papa Nugs, Dr Dubplate and Ellie Stokes. Next up: SWG3, Glasgow on Fri 18 Dec.
+A For Alpha is a house and garage artist based in United Kingdom, with 136 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Birmingham and 17 more. Often billed alongside Papa Nugs, Dr Dubplate and Ellie Stokes. Next up: SWG3, Glasgow on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ A For Alpha is a house and garage artist based in United Kingdom, with 135 gigs 
 | Fri, 18 Dec 2026 | SWG3 | Glasgow |
 | Thu, 31 Dec 2026 | The Cause | London |
 | Fri, 15 Jan 2027 | Shelter Amsterdam | Amsterdam |
+| Sun, 31 Jan 2027 | Lofi | Amsterdam |
 | Sat, 29 May 2027 | Ashton Court Estate | Bristol |
 
 ## Recently played

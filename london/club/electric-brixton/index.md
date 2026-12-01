@@ -8,7 +8,7 @@ Electric Brixton is a music venue in London listed on soundcheck. 6 upcoming gig
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 5 Dec 2026 | Miss Bashful (Live): The Glamour Snobby Tour | Miss Bashful |
+| Sat, 5 Dec 2026 | Miss Bashful (Live): The Glamour Snobby Tour | Miss Bashful, Rachel de Moncuit |
 | Sat, 5 Dec 2026 | 35 Years of The Ragga Twins - London | Aries, Billy Daniel Bunter, DJ SS, Eksman, Funsta, Grima & Azza, Harry Shotta, IC3, Kenny Ken, Logan D, Majistrate, Mampi Swift, Moose, Navigator, Nicky Blackmarket, RON [Ron Steiner], Remarc, The Ragga Twins, Top Cat, Uncle Dugs |
 | Fri, 22 Jan 2027 | Jersey | Jersey |
 | Fri, 12 Feb 2027 | Bexblu & Paul Stephan World Tour - London |  |

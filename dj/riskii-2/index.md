@@ -1,14 +1,14 @@
 # Riskii (2)
 
-Riskii (2) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 15 Nov 2026. Next at Stoked&stoned, Seoul on Mon, 9 Nov 2026.
+Riskii (2) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Paper, Seoul on Fri, 4 Dec 2026.
 
-Riskii is a house and techno artist based in South Korea, with 148 gigs on soundcheck across Seoul and Vietnam. Often billed alongside givogi, JNS and Lyumin. Next up: Stoked&stoned, Seoul on Mon 9 Nov.
+Riskii is a house and techno artist based in South Korea, with 149 gigs on soundcheck across Seoul and Vietnam. Often billed alongside givogi, JNS and Lyumin. Next up: Paper, Seoul on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Mon, 9 Nov 2026 | Stoked&stoned | Seoul |
+| Fri, 4 Dec 2026 | Paper | Seoul |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Riskii is a house and techno artist based in South Korea, with 148 gigs on sound
 
 givogi, JNS, Lyumin
 
-*Updated Sun, 15 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/riskii-2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/riskii-2/)*

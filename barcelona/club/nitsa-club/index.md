@@ -1,8 +1,8 @@
 # Nitsa Club
 
-Nitsa Club is a music venue in Barcelona with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Partiboi69 b2b Juicy Romance / Ombra: Tamburi Neri Hybrid Set · Melina Serser · Oriana" on Fri, 4 Dec 2026.
+Nitsa Club is a music venue in Barcelona with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Partiboi69 b2b Juicy Romance / Ombra: Tamburi Neri Hybrid Set · Melina Serser · Oriana" on Fri, 4 Dec 2026.
 
-Nitsa Club is a music venue in Barcelona listed on soundcheck. 10 upcoming gigs, with line-ups including Alex Kassian, Andrea Castells, Ben Sterling and Cem (DE) and 2 more. See dates, start times and who's playing. Carrer Nou de la Rambla, 113; 08004 Barcelona; Spain.
+Nitsa Club is a music venue in Barcelona listed on soundcheck. 11 upcoming gigs, with line-ups including Alex Kassian, Andrea Castells, Ben Sterling and Cem (DE) and 2 more. See dates, start times and who's playing. Carrer Nou de la Rambla, 113; 08004 Barcelona; Spain.
 
 ## What's on
 
@@ -17,7 +17,7 @@ Nitsa Club is a music venue in Barcelona listed on soundcheck. 10 upcoming gigs,
 | Sat, 19 Dec 2026 | Hotties: ØTTA | ØTTA |
 | Fri, 25 Dec 2026 | Hedonika pres: relajadita [Open To Close] at Nitsa  | relajadita |
 | Sat, 26 Dec 2026 | KINYXX Fet!sh - 4th Anniversary at Nitsa | DIDIXX, Rowsi, TvMnstr |
-| Fri, 1 Jan 2027 | Nitsa Club New Year's Eve | Andrea Castells, Dj Kosmos, Ferdiyei, Isa Rojas, Marian Ariss, NUUP, Nahoomie, oddzero |
+| Sat, 26 Dec 2026 | Jackies w/ Marco Faraone - House Set (All Night Long) | Marco Faraone |
 
 ## Address
 

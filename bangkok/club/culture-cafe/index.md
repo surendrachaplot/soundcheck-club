@@ -8,7 +8,7 @@ Culture Cafe is a music venue in Bangkok listed on soundcheck. 61 upcoming gigs,
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Tue, 1 Dec 2026 | FIRST DAZE BEATS by Krit Su presents Bangkok Vinyl Junkies All Star | Krit Su |
+| Tue, 1 Dec 2026 | FIRST DAZE BEATS by Krit Su presents Bangkok Vinyl Junkies All Star | Krit Su, MOODYBOOM |
 | Wed, 2 Dec 2026 | WEDNESDAY MINIMAL HOUSE'n'TECHNO 'VINYL SESSIONS' presents; plazdj (Strictly Vi‬‬‬‬‬‬‬‬‬nyl) | plazdj |
 | Thu, 3 Dec 2026 | THURSDAY TECH on Wax Mayhem' Pres; Numlabs & Co | Numlabs |
 | Fri, 4 Dec 2026 | HARD EDGE: Dark&Industrial Hard Techno | Damon Rider, Gunya, The3RD |

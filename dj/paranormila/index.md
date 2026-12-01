@@ -1,14 +1,15 @@
 # Paranormila
 
-Paranormila is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Airport Würzburg, Nürnberg on Fri, 4 Dec 2026.
+Paranormila is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Airport Würzburg, Nürnberg on Fri, 4 Dec 2026.
 
-Paranormila is a techno and trance artist based in Germany, with 81 gigs on soundcheck across Belgrade, Berlin, Cologne and Düsseldorf and 6 more. Often billed alongside DeGuzman, The Belgian Stallion and SANDRA ROMINA. Next up: Airport Würzburg, Nürnberg on Fri 4 Dec.
+Paranormila is a techno and trance artist based in Germany, with 82 gigs on soundcheck across Belgrade, Berlin, Cologne and Düsseldorf and 6 more. Often billed alongside DeGuzman, The Belgian Stallion and SANDRA ROMINA. Next up: Airport Würzburg, Nürnberg on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Airport Würzburg | Nürnberg |
+| Sat, 12 Dec 2026 | Schrotty | Cologne |
 | Sat, 26 Dec 2026 | Roof 175 | Frankfurt |
 
 ## Recently played

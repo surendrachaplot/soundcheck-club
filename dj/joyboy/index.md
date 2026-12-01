@@ -1,8 +1,8 @@
-# Joy Boy
+# JoyBoy
 
-Joy Boy is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Flat HiFi Bar, Madrid on Sat, 12 Dec 2026.
+JoyBoy is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Flat HiFi Bar, Madrid on Sat, 12 Dec 2026.
 
-Joy Boy is a techno and house artist based in Germany, with 33 gigs on soundcheck across Basel, Helsinki, Madrid and Seoul and 3 more. Often billed alongside DJ BREXIT, CHIEF QUEEF and Needs. Next up: Flat HiFi Bar, Madrid on Sat 12 Dec.
+JoyBoy is a techno and house artist based in Germany, with 33 gigs on soundcheck across Basel, Helsinki, Madrid and Seoul and 3 more. Often billed alongside DJ BREXIT, CHIEF QUEEF and Needs. Next up: Flat HiFi Bar, Madrid on Sat 12 Dec.
 
 ## Upcoming shows
 

@@ -1,13 +1,14 @@
 # Mery
 
-Mery is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Shelter Amsterdam, Amsterdam on Sat, 9 Jan 2027.
+Mery is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Malasaña, Madrid on Sat, 12 Dec 2026.
 
-Mery is a house and techno artist based in France, with 2 gigs on soundcheck across Amsterdam. Often billed alongside BELLA (NL), Danielle (UK) and Labouts. Next up: Shelter Amsterdam, Amsterdam on Sat 9 Jan.
+Mery is a house and electronica artist based in France, with 3 gigs on soundcheck across Amsterdam and Madrid. Often billed alongside BELLA (NL), Danielle (UK) and Labouts. Next up: Club Malasaña, Madrid on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | Club Malasaña | Madrid |
 | Sat, 9 Jan 2027 | Shelter Amsterdam | Amsterdam |
 
 ## Recently played

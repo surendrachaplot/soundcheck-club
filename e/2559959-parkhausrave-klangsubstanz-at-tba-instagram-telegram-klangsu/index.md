@@ -1,6 +1,6 @@
 # ParkhausRave - KlangSubsTanz at TBA - instagram | telegram: @klangsubstanz
 
-ParkhausRave - KlangSubsTanz at TBA - instagram | telegram: @klangsubstanz on Sat 12 Dec, Berlin. 17 artists: agls, Ali Rajat, Aslan Venom and Einfach Taffo and 13 more. Techno and House. See the line-up on soundcheck.
+ParkhausRave - KlangSubsTanz at TBA - instagram | telegram: @klangsubstanz on Sat 12 Dec, Berlin. 18 artists: agls, Ali Rajat, Aslan Venom and Einfach Taffo and 14 more. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -14,6 +14,7 @@ ParkhausRave - KlangSubsTanz at TBA - instagram | telegram: @klangsubstanz on Sa
 - Ali Rajat
 - Aslan Venom
 - Einfach Taffo
+- ephemer (4)
 - FYZIØ
 - halfwayz
 - Jabuka

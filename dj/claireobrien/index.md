@@ -1,13 +1,14 @@
 # Claire O'Brien
 
-Claire O'Brien is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sidney Myer Music Bowl, Melbourne on Thu, 31 Dec 2026.
+Claire O'Brien is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sidney Myer Music Bowl, Melbourne on Thu, 31 Dec 2026.
 
-Claire O'Brien is a techno and house artist based in Australia, with 43 gigs on soundcheck across Amsterdam, Bristol, Byron Bay and Galway and 6 more. Often billed alongside Prizefight, ATARANGI and Effy. Next up: Sidney Myer Music Bowl, Melbourne on Thu 31 Dec.
+Claire O'Brien is a techno and house artist based in Australia, with 44 gigs on soundcheck across Amsterdam, Bristol, Byron Bay and Galway and 6 more. Often billed alongside Prizefight, ATARANGI and Effy. Next up: Sidney Myer Music Bowl, Melbourne on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 31 Dec 2026 | Sidney Myer Music Bowl | Melbourne |
 | Thu, 31 Dec 2026 | Sidney Myer Music Bowl | Melbourne |
 
 ## Recently played

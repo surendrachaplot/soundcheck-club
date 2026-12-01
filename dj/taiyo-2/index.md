@@ -1,8 +1,8 @@
 # TAIYO (2)
 
-TAIYO (2) is a Techno and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Spread, Tokyo on Sat, 5 Dec 2026.
+TAIYO (2) is a Techno and Hardcore artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Spread, Tokyo on Sat, 5 Dec 2026.
 
-TAIYO is a techno and hardcore artist based in Japan, with 22 gigs on soundcheck across Osaka and Tokyo. Often billed alongside KYLE MIKASA, EVE and RICKY. Next up: Spread, Tokyo on Sat 5 Dec.
+TAIYO is a techno and hardcore artist based in Japan, with 23 gigs on soundcheck across Osaka and Tokyo. Often billed alongside KYLE MIKASA, EVE and RICKY. Next up: Spread, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ TAIYO is a techno and hardcore artist based in Japan, with 22 gigs on soundcheck
 | Sat, 5 Dec 2026 | Spread | Tokyo |
 | Fri, 11 Dec 2026 | WWW | Tokyo |
 | Sat, 12 Dec 2026 | Blvck Water | Osaka |
+| Sat, 19 Dec 2026 | or | Tokyo |
 | Sun, 20 Dec 2026 | Aoyama Hachi | Tokyo |
 
 ## Recently played

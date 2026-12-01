@@ -1,13 +1,14 @@
 # Milo Eastwood
 
-Milo Eastwood is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sidney Myer Music Bowl, Melbourne on Thu, 31 Dec 2026.
+Milo Eastwood is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sidney Myer Music Bowl, Melbourne on Thu, 31 Dec 2026.
 
-Milo Eastwood is a house and disco artist based in Australia, with 27 gigs on soundcheck across Melbourne, Perth and Sydney. Often billed alongside Adriana, Frizzy and DJ JNETT. Next up: Sidney Myer Music Bowl, Melbourne on Thu 31 Dec.
+Milo Eastwood is a house and disco artist based in Australia, with 28 gigs on soundcheck across Melbourne, Perth and Sydney. Often billed alongside Adriana, Frizzy and CC:DISCO!. Next up: Sidney Myer Music Bowl, Melbourne on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 31 Dec 2026 | Sidney Myer Music Bowl | Melbourne |
 | Thu, 31 Dec 2026 | Sidney Myer Music Bowl | Melbourne |
 
 ## Recently played
@@ -23,6 +24,6 @@ Milo Eastwood is a house and disco artist based in Australia, with 27 gigs on so
 
 ## Shares bills with
 
-Adriana (1), Frizzy, DJ JNETT
+Adriana (1), Frizzy, CC:DISCO!
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miloeastwood/)*

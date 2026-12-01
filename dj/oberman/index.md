@@ -1,14 +1,14 @@
 # Oberman
 
-Oberman is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at export, Rotterdam on Fri, 27 Nov 2026.
+Oberman is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 22 Jan 2027.
 
-Oberman is a techno and house artist based in Netherlands, with 52 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Glasgow and 10 more. Often billed alongside Oceanic, Konduku and Lenxi. Next up: export, Rotterdam on Fri 27 Nov.
+Oberman is a techno and house artist based in Netherlands, with 53 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Glasgow and 10 more. Often billed alongside Oceanic, Konduku and Lenxi. Next up: Tresor / Globus, Berlin on Fri 22 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | export | Rotterdam |
+| Fri, 22 Jan 2027 | Tresor / Globus | Berlin |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Oberman is a techno and house artist based in Netherlands, with 52 gigs on sound
 
 Oceanic, Konduku, Lenxi
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/oberman/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oberman/)*

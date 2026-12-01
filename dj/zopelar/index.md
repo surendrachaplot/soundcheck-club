@@ -1,15 +1,15 @@
 # Zopelar
 
-Zopelar is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Canoa Quebrada Beach, Brazil on Sat, 26 Dec 2026.
+Zopelar is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at A.Tela, Sao-paulo on Fri, 4 Dec 2026.
 
-Zopelar is a house and techno artist based in Brazil, with 68 gigs on soundcheck across Amsterdam, Brazil, Lisbon and Lyon and 5 more. Often billed alongside Vermelho, From House to Disco and Paulete Lindacelva. Next up: Canoa Quebrada Beach, Brazil on Sat 26 Dec.
+Zopelar is a house and techno artist based in Brazil, with 68 gigs on soundcheck across Amsterdam, Brazil, Lisbon and Lyon and 5 more. Often billed alongside Vermelho, From House to Disco and Paulete Lindacelva. Next up: A.Tela, Sao Paulo on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | A.Tela | Sao-paulo |
 | Sat, 26 Dec 2026 | Canoa Quebrada Beach | Brazil |
-| Thu, 4 Nov 2027 | A.Tela | Sao-paulo |
 
 ## Recently played
 

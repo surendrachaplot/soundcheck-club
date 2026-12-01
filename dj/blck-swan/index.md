@@ -1,8 +1,8 @@
 # Blck-Swan
 
-Blck-Swan is a Techno and Tech House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Chausseestrasse 131, Berlin on Fri, 4 Dec 2026.
+Blck-Swan is a Techno and Tech House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Chausseestrasse 131, Berlin on Fri, 4 Dec 2026.
 
-Blck-Swan is a techno and tech house artist based in Mauritius, with 69 gigs on soundcheck across Berlin, Hamburg and Milan. Often billed alongside H7, Benua and The Kiss. Next up: Chausseestrasse 131, Berlin on Fri 4 Dec.
+Blck-Swan is a techno and tech house artist based in Mauritius, with 70 gigs on soundcheck across Berlin, Hamburg and Milan. Often billed alongside H7, Benua and The Kiss. Next up: Chausseestrasse 131, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Blck-Swan is a techno and tech house artist based in Mauritius, with 69 gigs on 
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Chausseestrasse 131 | Berlin |
 | Sat, 5 Dec 2026 | Rote Flora | Hamburg |
+| Thu, 10 Dec 2026 | Crack Bellmer | Berlin |
 | Wed, 23 Dec 2026 | Sensorium | Berlin |
 | Mon, 28 Dec 2026 | Sensorium | Berlin |
 

@@ -9,14 +9,14 @@ SEL OCTAGON TOKYO is a music venue in Tokyo listed on soundcheck. 13 upcoming gi
 | Date | Gig | Line-up |
 | --- | --- | --- |
 | Tue, 1 Dec 2026 | OCTAGON TUESDAY | Lemi |
-| Wed, 2 Dec 2026 | XXX | Miki, PUSTER, WATARU |
-| Sun, 6 Dec 2026 | OCTAGON SUNDAY | Flex (Italy), Lemi, Miki |
-| Mon, 7 Dec 2026 | OCTAGON MONDAY | Lemi, Miki |
-| Wed, 9 Dec 2026 | XXX | Miki, PUSTER, ayaka |
-| Sun, 13 Dec 2026 | OCTAGON SUNDAY | Flex (Italy), Ken (2), Lemi, Miki |
-| Mon, 14 Dec 2026 | OCTAGON MONDAY | Lemi, Miki |
+| Wed, 2 Dec 2026 | XXX | PUSTER, WATARU |
+| Sun, 6 Dec 2026 | OCTAGON SUNDAY | Flex (Italy), Lemi |
+| Mon, 7 Dec 2026 | OCTAGON MONDAY | Lemi |
+| Wed, 9 Dec 2026 | XXX | PUSTER, ayaka |
+| Sun, 13 Dec 2026 | OCTAGON SUNDAY | Flex (Italy), Ken (2), Lemi |
+| Mon, 14 Dec 2026 | OCTAGON MONDAY | Lemi |
 | Wed, 16 Dec 2026 | XXX | PUSTER |
-| Sun, 20 Dec 2026 | OCTAGON SUNDAY | Flex (Italy), Lemi, Miki |
+| Sun, 20 Dec 2026 | OCTAGON SUNDAY | Flex (Italy), Lemi |
 | Tue, 22 Dec 2026 | OCTAGON TUESDAY | Lemi, rii (1) |
 
 ## Address

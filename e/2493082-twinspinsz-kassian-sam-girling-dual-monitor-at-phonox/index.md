@@ -1,6 +1,6 @@
 # Twinspinsz ↠ Kassian, Sam Girling & Dual Monitor at Phonox
 
-Twinspinsz ↠ Kassian, Sam Girling & Dual Monitor at Phonox on Thu 10 Dec, London. 8 artists: Danté, Dual Monitor, FITS ME FUNNY and Kassian and 4 more. House and Bass. See the line-up on soundcheck.
+Twinspinsz ↠ Kassian, Sam Girling & Dual Monitor at Phonox on Thu 10 Dec, London. 7 artists: Danté, Dual Monitor, FITS ME FUNNY and Kassian and 3 more. House and Bass. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -15,7 +15,6 @@ Twinspinsz ↠ Kassian, Sam Girling & Dual Monitor at Phonox on Thu 10 Dec, Lond
 - FITS ME FUNNY
 - Kassian
 - LUCIIE
-- Milo (6)
 - Sam Girling
 - TENFOLD
 

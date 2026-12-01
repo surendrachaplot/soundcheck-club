@@ -9,7 +9,7 @@ KOAN Sound is a bass and drum & bass artist based in United Kingdom, with 15 gig
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Petit Bain | Paris |
-| Sat, 19 Dec 2026 | Document | Bristol |
+| Sat, 19 Dec 2026 | The Clock Factory | Bristol |
 
 ## Recently played
 

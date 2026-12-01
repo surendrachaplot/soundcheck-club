@@ -1,8 +1,8 @@
 # DJ Seinfeld
 
-DJ Seinfeld is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Meredith Supernatural Ampitheatre, Melbourne on Fri, 11 Dec 2026.
+DJ Seinfeld is a House and Techno artist with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Meredith Supernatural Ampitheatre, Melbourne on Fri, 11 Dec 2026.
 
-DJ Seinfeld is a house and techno artist based in Sweden, with 208 gigs on soundcheck across Aberdeen, Adelaide, Amsterdam and Atlanta and 59 more. Often billed alongside DJ BORING, Dom Dolla and Sossa. Next up: Meredith Supernatural Ampitheatre, Melbourne on Fri 11 Dec.
+DJ Seinfeld is a house and techno artist based in Sweden, with 209 gigs on soundcheck across Aberdeen, Adelaide, Amsterdam and Atlanta and 59 more. Often billed alongside DJ BORING, Dom Dolla and Sossa. Next up: Meredith Supernatural Ampitheatre, Melbourne on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -14,6 +14,7 @@ DJ Seinfeld is a house and techno artist based in Sweden, with 208 gigs on sound
 | Sat, 26 Dec 2026 | Bonython Park | Adelaide |
 | Mon, 28 Dec 2026 | Glenworth Valley | Sydney |
 | Mon, 28 Dec 2026 | Langley Park | Perth |
+| Thu, 31 Dec 2026 | Sidney Myer Music Bowl | Melbourne |
 | Thu, 31 Dec 2026 | Sidney Myer Music Bowl | Melbourne |
 | Sat, 2 Jan 2027 | Superordinary | Brisbane |
 | Sat, 13 Feb 2027 | fabric | London |

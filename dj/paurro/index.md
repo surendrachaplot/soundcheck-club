@@ -1,8 +1,8 @@
 # PAURRO
 
-PAURRO is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Good Room, New York City on Fri, 4 Dec 2026.
+PAURRO is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Good Room, New York City on Fri, 4 Dec 2026.
 
-PAURRO is a house and techno artist based in Mexico, with 204 gigs on soundcheck across Amsterdam, Atlanta, Austin and Barcelona and 41 more. Often billed alongside Ranma Entero, Kodemul and Valeriana. Next up: Good Room, New York City on Fri 4 Dec.
+PAURRO is a house and techno artist based in Mexico, with 205 gigs on soundcheck across Amsterdam, Atlanta, Austin and Barcelona and 41 more. Often billed alongside Ranma Entero, Kodemul and Valeriana. Next up: Good Room, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ PAURRO is a house and techno artist based in Mexico, with 204 gigs on soundcheck
 | Fri, 11 Dec 2026 | Razzmatazz | Barcelona |
 | Thu, 31 Dec 2026 | Ankali & Planeta Za | Prague |
 | Fri, 1 Jan 2027 | CLUB RAUM | Amsterdam |
+| Sat, 23 Jan 2027 | Tresor / Globus | Berlin |
 
 ## Recently played
 

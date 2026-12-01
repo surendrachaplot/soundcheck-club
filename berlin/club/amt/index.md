@@ -1,8 +1,8 @@
 # AMT
 
-AMT is a music venue in Berlin with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Rx presents: ALIS. / Razzle Dazzler / The Brvtalist" on Tue, 1 Dec 2026.
+AMT is a music venue in Berlin with 13 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Rx presents: ALIS. / Razzle Dazzler / The Brvtalist" on Tue, 1 Dec 2026.
 
-AMT is a music venue in Berlin listed on soundcheck. 12 upcoming gigs, with line-ups including ALAN JOE, ALIS., ANAMORPH_ and BAHAA AL DEEN and 2 more. See dates, start times and who's playing.
+AMT is a music venue in Berlin listed on soundcheck. 13 upcoming gigs, with line-ups including ALAN JOE, ALIS., ANAMORPH_ and BAHAA AL DEEN and 2 more. See dates, start times and who's playing.
 
 ## What's on
 
@@ -15,8 +15,8 @@ AMT is a music venue in Berlin listed on soundcheck. 12 upcoming gigs, with line
 | Fri, 11 Dec 2026 | CLASH | ALAN JOE, Danny Roach, Lucas Abadi |
 | Sat, 12 Dec 2026 | SIN VERGÜENZA | Bamela Paywatch, FORTUNATA, HARRIS (DE), Iguana (2), MYSS KETA, Ojos de miel, SHOKI287, sellycious |
 | Tue, 15 Dec 2026 | Rx presents PUTAS VAMPIRAS / CSILLA / RÄK | CSILLA, PUTAS VAMPIRAS, RÄK |
+| Fri, 18 Dec 2026 | InRa Rec. Label Night | MARIA FM |
 | Sat, 19 Dec 2026 | LIMAX - Naked Electronic Dance |  |
 | Tue, 22 Dec 2026 | Rx 009 |  |
-| Tue, 29 Dec 2026 | Rx 010 |  |
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/amt/)*

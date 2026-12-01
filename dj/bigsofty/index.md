@@ -1,14 +1,14 @@
 # Big Softy
 
-Big Softy is a electronic artist with 1 upcoming gig listed on soundcheck as of Sun, 15 Nov 2026. Next at 1756 Naud St., Los Angeles on Sat, 14 Nov 2026.
+Big Softy is a Electro and UK Funky artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Seven Dials Market, London on Thu, 31 Dec 2026.
 
-Big Softy is an electronic artist based in United Kingdom, with 7 gigs on soundcheck across Berlin, Bristol, London and Los Angeles. Often billed alongside Areola Grande Latte, Jaguar and KDA. Next up: 1756 Naud St., Los Angeles on Sat 14 Nov.
+Big Softy is an electro and uk funky artist based in United Kingdom, with 8 gigs on soundcheck across Berlin, Bristol, London and Los Angeles. Often billed alongside ABSOLUTE., Areola Grande Latte and Bimini. Next up: Seven Dials Market, London on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 14 Nov 2026 | 1756 Naud St. | Los Angeles |
+| Thu, 31 Dec 2026 | Seven Dials Market | London |
 
 ## Recently played
 
@@ -22,6 +22,6 @@ Big Softy is an electronic artist based in United Kingdom, with 7 gigs on soundc
 
 ## Shares bills with
 
-Areola Grande Latte, Jaguar, KDA
+ABSOLUTE., Areola Grande Latte, Bimini
 
-*Updated Sun, 15 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bigsofty/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bigsofty/)*

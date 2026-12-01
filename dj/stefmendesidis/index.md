@@ -1,8 +1,8 @@
 # Stef Mendesidis
 
-Stef Mendesidis is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Zoo, Geneva on Fri, 4 Dec 2026.
+Stef Mendesidis is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Zoo, Geneva on Fri, 4 Dec 2026.
 
-Stef Mendesidis is a techno and house artist based in Netherlands, with 168 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belgrade and 54 more. Often billed alongside Nastia, SHDW and DAX J. Next up: Zoo, Geneva on Fri 4 Dec.
+Stef Mendesidis is a techno and house artist based in Netherlands, with 169 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belgrade and 54 more. Often billed alongside Nastia, SHDW and Yanamaste. Next up: Zoo, Geneva on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Stef Mendesidis is a techno and house artist based in Netherlands, with 168 gigs
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Zoo | Geneva |
 | Sat, 12 Dec 2026 | The Bassement | Madrid |
+| Sat, 26 Dec 2026 | KREUZWERK | Berlin |
 | Thu, 31 Dec 2026 | Universe Athens | Athens |
 
 ## Recently played
@@ -25,6 +26,6 @@ Stef Mendesidis is a techno and house artist based in Netherlands, with 168 gigs
 
 ## Shares bills with
 
-Nastia, SHDW, DAX J
+Nastia, SHDW, Yanamaste
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stefmendesidis/)*

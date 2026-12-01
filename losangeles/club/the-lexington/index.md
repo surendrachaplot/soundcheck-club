@@ -1,14 +1,13 @@
 # The Lexington
 
-The Lexington is a music venue in Los Angeles with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "NIGHTSHIFT AFTER HOURS" on Mon, 30 Nov 2026.
+The Lexington is a music venue in Los Angeles with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "NIGHTSHIFT AFTER HOURS" on Tue, 1 Dec 2026.
 
-The Lexington is a music venue in Los Angeles listed on soundcheck. 7 upcoming gigs. See dates, start times and who's playing. 129 E. 3rd St, Los Angeles, Ca, 90013.
+The Lexington is a music venue in Los Angeles listed on soundcheck. 6 upcoming gigs. See dates, start times and who's playing. 129 E. 3rd St, Los Angeles, Ca, 90013.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Mon, 30 Nov 2026 | NIGHTSHIFT AFTER HOURS |  |
 | Tue, 1 Dec 2026 | NIGHTSHIFT AFTER HOURS |  |
 | Wed, 2 Dec 2026 | NIGHTSHIFT AFTER HOURS |  |
 | Thu, 3 Dec 2026 | NIGHTSHIFT AFTER HOURS |  |

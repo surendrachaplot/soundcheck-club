@@ -1,14 +1,15 @@
 # Kashpitzky
 
-Kashpitzky is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cafe-Gallery, Tbilisi on Sat, 5 Dec 2026.
+Kashpitzky is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Cafe-Gallery, Tbilisi on Sat, 5 Dec 2026.
 
-Kashpitzky is a techno and acid artist, with 33 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Budapest and 8 more. Often billed alongside Shlomi Aber, Linkan Ray and Alexandra (GE). Next up: Cafe-Gallery, Tbilisi on Sat 5 Dec.
+Kashpitzky is a techno and house artist, with 34 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Budapest and 8 more. Often billed alongside Shlomi Aber, Linkan Ray and Alexandra (GE). Next up: Cafe-Gallery, Tbilisi on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Cafe-Gallery | Tbilisi |
+| Sat, 16 Jan 2027 | Tresor / Globus | Berlin |
 
 ## Recently played
 

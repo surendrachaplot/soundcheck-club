@@ -1,17 +1,22 @@
 # New Wave Ramen
 
-New Wave Ramen is a music venue in Manchester with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. The next is "NWR: Balearic Cabana" on Sat, 28 Nov 2026.
+New Wave Ramen is a music venue in Manchester with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "NWR: Kacper Pieta" on Fri, 4 Dec 2026.
 
-New Wave Ramen is a music venue in Manchester listed on soundcheck. 1 upcoming gig, with line-ups including Keltoi. See dates, start times and who's playing. 16 Tib Ln, M2 4JB.
+New Wave Ramen is a music venue in Manchester listed on soundcheck. 6 upcoming gigs, with line-ups including Kacper Pieta, Nony B and Psychederek. See dates, start times and who's playing. 16 Tib Ln, M2 4JB.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | NWR: Balearic Cabana | Keltoi |
+| Fri, 4 Dec 2026 | NWR: Kacper Pieta | Kacper Pieta |
+| Sat, 5 Dec 2026 | NWR: Richie B |  |
+| Fri, 11 Dec 2026 | NWR: Psychederek | Psychederek |
+| Sat, 12 Dec 2026 | NWR: Dan Fielding |  |
+| Fri, 18 Dec 2026 | NWR: Adam Mumble |  |
+| Sat, 19 Dec 2026 | NWR: Lena C b2b Nony B | Nony B |
 
 ## Address
 
 16 Tib Ln, M2 4JB, Manchester
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/new-wave-ramen/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/new-wave-ramen/)*

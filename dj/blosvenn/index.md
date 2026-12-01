@@ -1,14 +1,15 @@
 # Blosvenn
 
-Blosvenn is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - S Westhafen, Berlin on Fri, 18 Dec 2026.
+Blosvenn is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - S Westhafen, Berlin on Fri, 18 Dec 2026.
 
-Blosvenn is a techno and house artist based in Germany, with 14 gigs on soundcheck across Berlin and Brandenburg. Often billed alongside BAHAA AL DEEN, NYCTO and SURCO. Next up: TBA - S Westhafen, Berlin on Fri 18 Dec.
+Blosvenn is a techno and house artist based in Germany, with 15 gigs on soundcheck across Berlin and Brandenburg. Often billed alongside BAHAA AL DEEN, Frankie Flowerz and NYCTO. Next up: TBA - S Westhafen, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | TBA - S Westhafen | Berlin |
+| Mon, 28 Dec 2026 | KitKatClub | Berlin |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Blosvenn is a techno and house artist based in Germany, with 14 gigs on soundche
 
 ## Shares bills with
 
-BAHAA AL DEEN, NYCTO, SURCO
+BAHAA AL DEEN, Frankie Flowerz, NYCTO
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blosvenn/)*

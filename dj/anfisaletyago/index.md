@@ -1,8 +1,8 @@
 # Anfisa Letyago
 
-Anfisa Letyago is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Saalbach-Hinterglemm, Austria on Thu, 10 Dec 2026.
+Anfisa Letyago is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Saalbach-Hinterglemm, Austria on Thu, 10 Dec 2026.
 
-Anfisa Letyago is a techno and house artist based in Italy, with 197 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 71 more. Often billed alongside Adam Beyer, Enrico Sangiuliano and Pan-Pot. Next up: Saalbach-Hinterglemm, Austria on Thu 10 Dec.
+Anfisa Letyago is a techno and house artist based in Italy, with 198 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 72 more. Often billed alongside Adam Beyer, Enrico Sangiuliano and Pan-Pot. Next up: Saalbach-Hinterglemm, Austria on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Anfisa Letyago is a techno and house artist based in Italy, with 197 gigs on sou
 | --- | --- | --- |
 | Thu, 10 Dec 2026 | Saalbach-Hinterglemm | Austria |
 | Sat, 19 Dec 2026 | ZEROTOKYO | Tokyo |
+| Tue, 29 Dec 2026 | Jaeger | Oslo |
 | Fri, 22 Jan 2027 | Lofi | Amsterdam |
 
 ## Recently played

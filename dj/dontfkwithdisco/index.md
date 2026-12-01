@@ -1,8 +1,8 @@
 # Don't F**k with Disco
 
-Don't F**k with Disco is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at SWG3, Glasgow on Fri, 11 Dec 2026.
+Don't F**k with Disco is a House and Disco artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at SWG3, Glasgow on Fri, 11 Dec 2026.
 
-Don't F**k with Disco is a house and disco artist based in United Kingdom, with 24 gigs on soundcheck across Auckland, Birmingham, Bristol and Glasgow and 5 more. Often billed alongside Cj Cooper, Daisybelle and Eats Everything. Next up: SWG3, Glasgow on Fri 11 Dec.
+Don't F**k with Disco is a house and disco artist based in United Kingdom, with 25 gigs on soundcheck across Auckland, Birmingham, Bristol and Glasgow and 5 more. Often billed alongside Cj Cooper, Daisybelle and Eats Everything. Next up: SWG3, Glasgow on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Don't F**k with Disco is a house and disco artist based in United Kingdom, with 
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | SWG3 | Glasgow |
 | Thu, 31 Dec 2026 | Depot Mayfield | Manchester |
+| Sat, 16 Jan 2027 | Itsgood | London |
 | Fri, 5 Feb 2027 | The Timber Yard | Melbourne |
 | Sat, 13 Feb 2027 | Studio the Venue | Auckland |
 

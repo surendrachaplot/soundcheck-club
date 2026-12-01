@@ -9,7 +9,7 @@ Modeci is a music venue in Seoul listed on soundcheck. 4 upcoming gigs, with lin
 | Date | Gig | Line-up |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | S.O.N.S, Seongsoo, Mogwaa, Chae | Chae, Mogwaa, S.O.N.S, Seongsoo |
-| Sat, 5 Dec 2026 | Cousin (Moonshoe Records) | Cousin |
+| Sat, 5 Dec 2026 | Cousin (Moonshoe, AU) | Cousin, Inger, Keemyo |
 | Sat, 12 Dec 2026 | SEOUL NACHT : NEOKIDSVILLA × KEYI MAGAZINE | Berlin Bunny, Eyesdice, HASLA, MASIN, VOID (KR), keikee |
 | Fri, 18 Dec 2026 | DJ Krush | .2ndfloor, DJ Krush, DJ Soulscape, SEOD |
 

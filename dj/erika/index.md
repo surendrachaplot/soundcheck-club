@@ -1,13 +1,14 @@
 # Erika
 
-Erika is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Brooklyn, New York City on Wed, 27 Jan 2027.
+Erika is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 22 Jan 2027.
 
-Erika is a techno and acid artist, with 128 gigs on soundcheck across Amsterdam, Baltimore, Beijing and Berlin and 29 more. Often billed alongside BMG, Mike Servito and Derek Plaslaiko. Next up: TBA - Brooklyn, New York City on Wed 27 Jan.
+Erika is a techno and acid artist, with 129 gigs on soundcheck across Amsterdam, Baltimore, Beijing and Berlin and 29 more. Often billed alongside BMG, Mike Servito and Derek Plaslaiko. Next up: Tresor / Globus, Berlin on Fri 22 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 22 Jan 2027 | Tresor / Globus | Berlin |
 | Wed, 27 Jan 2027 | TBA - Brooklyn | New York City |
 | Wed, 3 Mar 2027 | El Rio Hostel | Colombia |
 

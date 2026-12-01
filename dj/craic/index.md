@@ -2,7 +2,7 @@
 
 $CRAIC is a IDM and Psytrance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Sydney on Wed, 30 Dec 2026.
 
-$CRAIC is an idm and psytrance artist based in Ireland, with 2 gigs on soundcheck across Sydney. Often billed alongside Ditzy, Ebony Willis and Jungist. Next up: TBA, Sydney on Wed 30 Dec.
+$CRAIC is an idm and psytrance artist based in Ireland, with 2 gigs on soundcheck across Sydney. Often billed alongside Dit Zy, Ebony Willis and Jungist. Next up: TBA, Sydney on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -16,6 +16,6 @@ $CRAIC is an idm and psytrance artist based in Ireland, with 2 gigs on soundchec
 
 ## Shares bills with
 
-Ditzy, Ebony Willis, Jungist
+Dit Zy, Ebony Willis, Jungist
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/craic/)*

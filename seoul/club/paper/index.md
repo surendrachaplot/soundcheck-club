@@ -1,17 +1,19 @@
 # Paper
 
-Paper is a music venue in Seoul with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "Paper Seoul" on Sun, 29 Nov 2026.
+Paper is a music venue in Seoul with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Balinsky(ES)_Paper Seoul" on Fri, 4 Dec 2026.
 
-Paper is a music venue in Seoul listed on soundcheck. 1 upcoming gig, with line-ups including JAEHAN and JNS. See dates, start times and who's playing. Seoul, Itaewon-dong 119-8, Rooftop, Post Code : 04350.
+Paper is a music venue in Seoul listed on soundcheck. 3 upcoming gigs, with line-ups including Balinsky, givogi, JNS and Kimgundi and 2 more. See dates, start times and who's playing. Seoul, Itaewon-dong 119-8, Rooftop, Post Code : 04350.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Paper Seoul | JAEHAN (2), JNS |
+| Fri, 4 Dec 2026 | Balinsky(ES)_Paper Seoul | Balinsky, Riskii (2) |
+| Sat, 5 Dec 2026 | Paper Seoul | Kimmingi, givogi |
+| Sun, 6 Dec 2026 | Paper Seoul | JNS, Kimgundi, LEEKUNHEE |
 
 ## Address
 
 Seoul, Itaewon-dong 119-8, Rooftop, Post Code : 04350, Seoul
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/paper/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/paper/)*

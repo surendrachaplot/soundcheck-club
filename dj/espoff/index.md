@@ -1,13 +1,14 @@
 # espoff
 
-espoff is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at MONKEY LOVE, Warsaw on Thu, 31 Dec 2026.
+espoff is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at MONKEY LOVE, Warsaw on Sat, 5 Dec 2026.
 
-espoff is a house and disco artist based in Poland, with 28 gigs on soundcheck across Warsaw. Often billed alongside Easy Audio, bart ender and MT-V. Next up: MONKEY LOVE, Warsaw on Thu 31 Dec.
+espoff is a house and tech house artist based in Poland, with 29 gigs on soundcheck across Warsaw. Often billed alongside Easy Audio, bart ender and MT-V. Next up: MONKEY LOVE, Warsaw on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | MONKEY LOVE | Warsaw |
 | Thu, 31 Dec 2026 | MONKEY LOVE | Warsaw |
 
 ## Recently played

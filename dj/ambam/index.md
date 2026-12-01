@@ -1,14 +1,15 @@
 # AMBAM
 
-AMBAM is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Airport Würzburg, Nürnberg on Fri, 4 Dec 2026.
+AMBAM is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Airport Würzburg, Nürnberg on Fri, 4 Dec 2026.
 
-AMBAM is a techno and trance artist based in Germany, with 85 gigs on soundcheck across Augsburg, Barcelona, Berlin and Bielefeld and 19 more. Often billed alongside DeGuzman, Kacy and PENELOPE (DE). Next up: Airport Würzburg, Nürnberg on Fri 4 Dec.
+AMBAM is a techno and trance artist based in Germany, with 86 gigs on soundcheck across Augsburg, Barcelona, Berlin and Bielefeld and 19 more. Often billed alongside DeGuzman, Kacy and PENELOPE (DE). Next up: Airport Würzburg, Nürnberg on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Airport Würzburg | Nürnberg |
+| Sat, 12 Dec 2026 | Schrotty | Cologne |
 | Sat, 19 Dec 2026 | Hans Bunte Areal | Freiburg |
 
 ## Recently played

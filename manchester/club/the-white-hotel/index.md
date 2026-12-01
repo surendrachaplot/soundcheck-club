@@ -10,7 +10,7 @@ The White Hotel is a music venue in Manchester listed on soundcheck. 28 upcoming
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | Jawnino / Chamber 45 / Rosabella Allen | Jawnino |
 | Fri, 4 Dec 2026 | EXO: Nkisi / Mark Fell / Quiet Husband/ Tamus / Raphaèl Hadjílàskaris / Conor Thomas | Conor Thomas, Mark Fell, Nkisi, Tamus |
-| Sat, 5 Dec 2026 | Grey Lantern presents: Evanora Unlimited | Evanora Unlimited |
+| Sat, 5 Dec 2026 | Grey Lantern presents: Evanora Unlimited / Ushko / San Cha | Evanora Unlimited, Ushko |
 | Sat, 5 Dec 2026 | Red Laser with Franz Scala | Ellie Anderson, Flash Mitra, Franz Scala, Il Bosco, Pharaoh Brunson, Royal Male |
 | Sun, 6 Dec 2026 | PAYROLL: The Leaving Do | Chilly, Hanz |
 | Tue, 8 Dec 2026 | Self: Soft Machinery For Rain [Alliyah Enyo, Jem Shearer & Viktoria Szaboova] | Alliyah Enyo, Jem Shearer |

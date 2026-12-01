@@ -16,7 +16,7 @@ Ormside Projects is a music venue in London listed on soundcheck. 13 upcoming gi
 | Fri, 11 Dec 2026 | Warmth presents: Bitter Babe, Jawnino, MJK, Prof. Stranger + more | Ab.Diablo, Bitter Babe, Jawnino, MJK, Prof. Stranger, VIRI$$ |
 | Sat, 12 Dec 2026 | All Centre with Mun Sing, Anina, Endless Mow (Live), DJ Pitch, Simkin, Coe | Anina, Coe (1), DJ Pitch, Mun Sing, Simkin |
 | Wed, 16 Dec 2026 | Representing Peace | Mohammad Adam |
-| Sat, 19 Dec 2026 | ORMSIDE presents: TBA |  |
+| Sat, 19 Dec 2026 | ORMSIDE x life is beautiful |  |
 | Thu, 31 Dec 2026 | n Y e |  |
 
 ## Address

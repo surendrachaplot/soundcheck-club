@@ -2,7 +2,7 @@
 
 Andrea Zucca is a Italo Disco and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sameheads, Berlin on Fri, 4 Dec 2026.
 
-Andrea Zucca is an italo disco and disco artist based in Germany, with 27 gigs on soundcheck across Berlin, Dresden, Leipzig and Prague. Often billed alongside Zucca, Hank Clap and Rena Volvo. Next up: Sameheads, Berlin on Fri 4 Dec.
+Andrea Zucca is an italo disco and disco artist based in Germany, with 27 gigs on soundcheck across Berlin, Dresden, Leipzig and Prague. Often billed alongside Zucca, Cmd Tulch and Hank Clap. Next up: Sameheads, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Andrea Zucca is an italo disco and disco artist based in Germany, with 27 gigs o
 
 ## Shares bills with
 
-Zucca, Hank Clap, Rena Volvo
+Zucca, Cmd Tulch, Hank Clap
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andreazucca/)*

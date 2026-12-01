@@ -1,14 +1,15 @@
 # DJ Bone
 
-DJ Bone is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at RADION, Amsterdam on Thu, 31 Dec 2026.
+DJ Bone is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at RADION, Amsterdam on Thu, 31 Dec 2026.
 
-DJ Bone is a techno and house artist based in United States of America, with 142 gigs on soundcheck across Amsterdam, Antwerp, Austin and Bali and 43 more. Often billed alongside Azucy, Yeti Mind Tricks and Jack Fresia. Next up: RADION, Amsterdam on Thu 31 Dec.
+DJ Bone is a techno and house artist based in United States of America, with 143 gigs on soundcheck across Amsterdam, Antwerp, Austin and Bali and 43 more. Often billed alongside Azucy, Yeti Mind Tricks and Jack Fresia. Next up: RADION, Amsterdam on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 31 Dec 2026 | RADION | Amsterdam |
+| Sat, 9 Jan 2027 | Tresor / Globus | Berlin |
 
 ## Recently played
 

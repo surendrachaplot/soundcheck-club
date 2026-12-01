@@ -1,13 +1,14 @@
 # Amor Satyr
 
-Amor Satyr is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Karmakoma, Belgrade on Sat, 6 Feb 2027.
+Amor Satyr is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Fabriek, Brussels on Thu, 31 Dec 2026.
 
-Amor Satyr is a techno and bass artist based in France, with 163 gigs on soundcheck across Amsterdam, Athens, Atlanta and Barcelona and 56 more. Often billed alongside Siu Mata, Bitter Babe and BADSISTA. Next up: Karmakoma, Belgrade on Sat 6 Feb.
+Amor Satyr is a techno and bass artist based in France, with 164 gigs on soundcheck across Amsterdam, Athens, Atlanta and Barcelona and 56 more. Often billed alongside Siu Mata, Bitter Babe and ojoo. Next up: La Fabriek, Brussels on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 31 Dec 2026 | La Fabriek | Brussels |
 | Sat, 6 Feb 2027 | Karmakoma | Belgrade |
 
 ## Recently played
@@ -23,6 +24,6 @@ Amor Satyr is a techno and bass artist based in France, with 163 gigs on soundch
 
 ## Shares bills with
 
-Siu Mata (2), Bitter Babe, BADSISTA
+Siu Mata (2), Bitter Babe, ojoo
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amorsatyr/)*

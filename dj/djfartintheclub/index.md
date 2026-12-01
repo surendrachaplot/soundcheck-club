@@ -1,8 +1,8 @@
 # DJ Fart in the Club
 
-DJ Fart in the Club is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at CLUB RAUM, Amsterdam on Fri, 11 Dec 2026.
+DJ Fart in the Club is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at CLUB RAUM, Amsterdam on Fri, 11 Dec 2026.
 
-DJ Fart in the Club is a techno and house artist based in South Korea, with 136 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 47 more. Often billed alongside Kia (AU), deep creep and livwutang. Next up: CLUB RAUM, Amsterdam on Fri 11 Dec.
+DJ Fart in the Club is a techno and house artist based in South Korea, with 137 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 47 more. Often billed alongside Kia (AU), deep creep and livwutang. Next up: CLUB RAUM, Amsterdam on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ DJ Fart in the Club is a techno and house artist based in South Korea, with 136 
 | Fri, 11 Dec 2026 | CLUB RAUM | Amsterdam |
 | Sun, 13 Dec 2026 | Hoppetosse | Berlin |
 | Thu, 31 Dec 2026 | M.O.T | London |
+| Sat, 23 Jan 2027 | Magasins Généraux | Paris |
 | Wed, 3 Mar 2027 | El Rio Hostel | Colombia |
 | Fri, 26 Mar 2027 | TBA - Djargurd Wurrong Country (Bookaar, Victoria, Australia) | Melbourne |
 | Thu, 17 Jun 2027 | Medane Beach | Croatia |

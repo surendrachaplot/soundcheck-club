@@ -1,8 +1,8 @@
-# TBA - BUNKER
+# TBA - Bunker
 
-TBA - BUNKER is a music venue in Cologne with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Control. adobeprincess, Aaron Dynamic & Wow & Flutter" on Sat, 5 Dec 2026.
+TBA - Bunker is a music venue in Cologne with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Control. adobeprincess, Aaron Dynamic & Wow & Flutter" on Sat, 5 Dec 2026.
 
-TBA - BUNKER is a music venue in Cologne listed on soundcheck. 1 upcoming gig, with line-ups including Aaron Dynamic, adobeprincess and Wow & Flutter. See dates, start times and who's playing.
+TBA - Bunker is a music venue in Cologne listed on soundcheck. 1 upcoming gig, with line-ups including Aaron Dynamic, adobeprincess and Wow & Flutter. See dates, start times and who's playing.
 
 ## What's on
 

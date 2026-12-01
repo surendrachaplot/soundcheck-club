@@ -1,8 +1,8 @@
 # 303 Audiophile Bar
 
-303 Audiophile Bar is a music venue in Barcelona with 16 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Just Modular at 303" on Thu, 3 Dec 2026.
+303 Audiophile Bar is a music venue in Barcelona with 17 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Just Modular at 303" on Thu, 3 Dec 2026.
 
-303 Audiophile Bar is a music venue in Barcelona listed on soundcheck. 16 upcoming gigs, with line-ups including Alex Garcia, Alice Caroline, Andrea Love and Andre Buljat and 2 more. See dates, start times and who's playing. C/ de Casp, 33B, L'Eixample, 08010 Barcelona.
+303 Audiophile Bar is a music venue in Barcelona listed on soundcheck. 17 upcoming gigs, with line-ups including Alex Garcia, Alice Caroline, Andrea Love and Andre Buljat and 2 more. See dates, start times and who's playing. C/ de Casp, 33B, L'Eixample, 08010 Barcelona.
 
 ## What's on
 

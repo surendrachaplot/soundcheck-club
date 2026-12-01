@@ -1,8 +1,8 @@
 # Tresor / Globus
 
-Tresor / Globus is a music venue in Berlin with 20 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Tresor New Faces hosted by Grab The Groove" on Wed, 2 Dec 2026.
+Tresor / Globus is a music venue in Berlin with 31 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Tresor New Faces hosted by Grab The Groove" on Wed, 2 Dec 2026.
 
-Tresor / Globus is a music venue in Berlin listed on soundcheck. 20 upcoming gigs, with line-ups including 3RDV, Justine Perry, Morgenstern and Ackermann and 2 more. See dates, start times and who's playing. Köpenickerstrasse 70; Mitte; 10179 Berlin; Germany.
+Tresor / Globus is a music venue in Berlin listed on soundcheck. 31 upcoming gigs, with line-ups including 3RDV, HGR, Justine Perry and Morgenstern and 2 more. See dates, start times and who's playing. Köpenickerstrasse 70; Mitte; 10179 Berlin; Germany.
 
 ## What's on
 

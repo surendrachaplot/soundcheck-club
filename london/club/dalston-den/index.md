@@ -15,7 +15,7 @@ Dalston Den is a music venue in London listed on soundcheck. 8 upcoming gigs, wi
 | Thu, 17 Dec 2026 | PULSE |  |
 | Fri, 18 Dec 2026 | Work It |  |
 | Tue, 22 Dec 2026 | Bess' B day Bash |  |
-| Thu, 31 Dec 2026 | Breakaway: New Year's Eve - Breaks / Hardcore / Jungle / Drum & Bass | Agility, Blake (UK), Bryn Brax, Dave Zhu, INSECT CRUSHA, OS:MAN, Whatsname, zoneSL |
+| Thu, 31 Dec 2026 | Breakaway: New Year's Eve - Breaks / Hardcore / Jungle / Drum & Bass | Agility, Blake (UK), Bryn Brax, Dave Zhu, INSECT CRUSHA, OS:MAN, Whatsname, karishma, zoneSL |
 
 ## Address
 

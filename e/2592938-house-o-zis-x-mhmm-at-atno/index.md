@@ -10,6 +10,6 @@ House Oázis x mhmm at Atno on Sat 5 Dec, Budapest. 1 artist: Rolo. House and Cl
 
 ## Line-up
 
-- Rolo (2)
+- Rolo (3)
 
 *Source: [soundcheck](https://soundcheck.club/e/2592938-house-o-zis-x-mhmm-at-atno/)*

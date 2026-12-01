@@ -1,6 +1,6 @@
 # Automaticamore x Studio X at Sameheads
 
-Automaticamore x Studio X at Sameheads on Sat 2 Jan, Berlin. 5 artists: Andrea Zucca, Franz Scala, Hank Clap and Raphael Kosmos and 1 more. See the line-up on soundcheck.
+Automaticamore x Studio X at Sameheads on Sat 2 Jan, Berlin. 6 artists: Andrea Zucca, Cmd Tulch, Franz Scala and Hank Clap and 2 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,6 +11,7 @@ Automaticamore x Studio X at Sameheads on Sat 2 Jan, Berlin. 5 artists: Andrea Z
 ## Line-up
 
 - Andrea Zucca
+- Cmd Tulch
 - Franz Scala
 - Hank Clap
 - Raphael Kosmos

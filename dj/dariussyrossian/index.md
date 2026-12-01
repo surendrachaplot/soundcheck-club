@@ -1,8 +1,8 @@
 # Darius Syrossian
 
-Darius Syrossian is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kran Beograd, Belgrade on Fri, 4 Dec 2026.
+Darius Syrossian is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kran Beograd, Belgrade on Fri, 4 Dec 2026.
 
-Darius Syrossian is a house and tech house artist based in United Kingdom, with 205 gigs on soundcheck across Amsterdam, Barcelona, Belfast and Belgrade and 31 more. Often billed alongside Olive F, Prunk and GW Harrison. Next up: Kran Beograd, Belgrade on Fri 4 Dec.
+Darius Syrossian is a house and tech house artist based in United Kingdom, with 206 gigs on soundcheck across Amsterdam, Barcelona, Belfast and Belgrade and 31 more. Often billed alongside Olive F, Prunk and GW Harrison. Next up: Kran Beograd, Belgrade on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Darius Syrossian is a house and tech house artist based in United Kingdom, with 
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Kran Beograd | Belgrade |
 | Sat, 19 Dec 2026 | Pygmalion | Dublin |
+| Thu, 31 Dec 2026 | Quarters | Brighton |
 
 ## Recently played
 

@@ -1,13 +1,14 @@
 # Boys' Shorts
 
-Boys' Shorts is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 1 Jan 2027.
+Boys' Shorts is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Maison 3, Paris on Fri, 11 Dec 2026.
 
-Boys' Shorts is a house and techno artist based in Greece, with 51 gigs on soundcheck across Athens, Barcelona, Berlin and Brussels and 13 more. Often billed alongside Philippa Pacho, Budino and Cormac. Next up: Berghain | Panorama Bar | Säule, Berlin on Fri 1 Jan.
+Boys' Shorts is a house and techno artist based in Greece, with 52 gigs on soundcheck across Athens, Barcelona, Berlin and Brussels and 13 more. Often billed alongside Philippa Pacho, Budino and Cormac. Next up: Maison 3, Paris on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Maison 3 | Paris |
 | Fri, 1 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 
 ## Recently played

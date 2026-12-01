@@ -1,13 +1,14 @@
 # Rian Mahandru
 
-Rian Mahandru is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at XOYO, London on Thu, 31 Dec 2026.
+Rian Mahandru is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Quarters, Brighton on Thu, 31 Dec 2026.
 
-Rian Mahandru is a house and deep house artist based in United Kingdom, with 10 gigs on soundcheck across Amsterdam, Brighton and London. Often billed alongside Ashkaan, Sway-B and Odela Sound. Next up: XOYO, London on Thu 31 Dec.
+Rian Mahandru is a house and deep house artist based in United Kingdom, with 11 gigs on soundcheck across Amsterdam, Brighton and London. Often billed alongside Ashkaan, Sway-B and Funk Cartel. Next up: Quarters, Brighton on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 31 Dec 2026 | Quarters | Brighton |
 | Thu, 31 Dec 2026 | XOYO | London |
 
 ## Recently played
@@ -23,6 +24,6 @@ Rian Mahandru is a house and deep house artist based in United Kingdom, with 10 
 
 ## Shares bills with
 
-Ashkaan, Sway-B, Odela Sound
+Ashkaan, Sway-B, Funk Cartel
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rianmahandru/)*

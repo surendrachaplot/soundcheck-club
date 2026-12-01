@@ -1,13 +1,14 @@
 # John '00' Fleming
 
-John '00' Fleming is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Quarters, Brighton on Sat, 12 Dec 2026.
+John '00' Fleming is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Le 211, Paris on Sat, 5 Dec 2026.
 
-John '00' Fleming is a trance and techno artist based in United Kingdom, with 43 gigs on soundcheck across Auckland, Birmingham, Brighton and Bristol and 19 more. Often billed alongside Paul Van Dyk, Aly & Fila and Alex M.O.R.P.H.. Next up: Quarters, Brighton on Sat 12 Dec.
+John '00' Fleming is a trance and techno artist based in United Kingdom, with 44 gigs on soundcheck across Auckland, Birmingham, Brighton and Bristol and 20 more. Often billed alongside Paul Van Dyk, Aly & Fila and Alex M.O.R.P.H.. Next up: Le 211, Paris on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Le 211 | Paris |
 | Sat, 12 Dec 2026 | Quarters | Brighton |
 
 ## Recently played

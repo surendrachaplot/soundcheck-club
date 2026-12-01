@@ -1,15 +1,15 @@
 # John Doe
 
-John Doe is a music venue in Amsterdam with 27 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "[PHANTOM GROUP] KLUBNACHT w KLEØ B2B DANALISA / 4NGELDEV1L / SINNEMA / MØRD / ROCCO MURRO" on Tue, 1 Dec 2026.
+John Doe is a music venue in Amsterdam with 28 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "[PHANTOM GROUP] KLUBNACHT w KLEØ B2B DANALISA / 4NGELDEV1L / SINNEMA / MØRD / ROCCO MURRO" on Tue, 1 Dec 2026.
 
-John Doe is a music venue in Amsterdam listed on soundcheck. 27 upcoming gigs, with line-ups including DRTY, Jøel, Kleø and Lando Riské and 2 more. See dates, start times and who's playing. Rembrandtplein 31, 1017 CT Amsterdam, Netherlands.
+John Doe is a music venue in Amsterdam listed on soundcheck. 28 upcoming gigs, with line-ups including ADRIELY, DRTY, Jøel and Kleø and 2 more. See dates, start times and who's playing. Rembrandtplein 31, 1017 CT Amsterdam, Netherlands.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
 | Tue, 1 Dec 2026 | [PHANTOM GROUP] KLUBNACHT w KLEØ B2B DANALISA / 4NGELDEV1L / SINNEMA / MØRD / ROCCO MURRO | Kleø, ROCCO MURRO |
-| Wed, 2 Dec 2026 | RAVELAND: Hard Techno & Hard Bounce |  |
+| Wed, 2 Dec 2026 | RAVELAND: Hard Techno Rave with ADRIELY [Bra], Shredder & RAKKATACK | ADRIELY, RAKKATACK, Shredder (2) |
 | Thu, 3 Dec 2026 | Amsterdam Techno Sessions | Marco Ramos |
 | Sat, 5 Dec 2026 | Stuck in a Loop with POLAR (HU) & Subgate (CZ) - from (hard)house to techno | Subgate |
 | Mon, 7 Dec 2026 | Hard Mondays Amsterdam - HARD TECHNO NIGHT | NO1ELSE |

@@ -1,14 +1,15 @@
 # Chinonegro
 
-Chinonegro is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Thu, 3 Dec 2026.
+Chinonegro is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Thu, 3 Dec 2026.
 
-Chinonegro is a tech house and house artist based in Peru, with 36 gigs on soundcheck across Amsterdam, Austin, Barcelona and Buenos Aires and 16 more. Often billed alongside BLOND:ISH, Ammo Avenue and Luuk van Dijk. Next up: Factory Town, Miami on Thu 3 Dec.
+Chinonegro is a tech house and house artist based in Peru, with 37 gigs on soundcheck across Amsterdam, Austin, Barcelona and Buenos Aires and 16 more. Often billed alongside Ammo Avenue, BLOND:ISH and Luuk van Dijk. Next up: Factory Town, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | Factory Town | Miami |
+| Sat, 12 Dec 2026 | TBA - Lurín live / Lima, Perú. | Peru |
 | Fri, 18 Dec 2026 | INPUT High Fidelity Dance Club | Barcelona |
 
 ## Recently played
@@ -24,6 +25,6 @@ Chinonegro is a tech house and house artist based in Peru, with 36 gigs on sound
 
 ## Shares bills with
 
-BLOND:ISH, Ammo Avenue, Luuk van Dijk
+Ammo Avenue, BLOND:ISH, Luuk van Dijk
 
 *Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chinonegro/)*
