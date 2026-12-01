@@ -1,6 +1,6 @@
 # D-Grade
 
-D-Grade is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Djargurd Wurrong Country (Bookaar, Victoria, Australia), Melbourne on Fri, 26 Mar 2027.
+D-Grade is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Djargurd Wurrong Country (Bookaar, Victoria, Australia), Melbourne on Fri, 26 Mar 2027.
 
 D-Grade is a techno and club artist based in Australia, with 63 gigs on soundcheck across Adelaide, Athens, Beijing and Canberra and 5 more. Often billed alongside Paramat, Paper-Cuts and Kia (AU). Next up: TBA - Djargurd Wurrong Country (Bookaar, Victoria, Australia), Melbourne on Fri 26 Mar.
 
@@ -25,4 +25,4 @@ D-Grade is a techno and club artist based in Australia, with 63 gigs on soundche
 
 Paramat, Paper-Cuts, Kia (AU)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/d-grade/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/d-grade/)*

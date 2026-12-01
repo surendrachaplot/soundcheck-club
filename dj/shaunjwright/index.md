@@ -1,6 +1,6 @@
 # Shaun J. Wright
 
-Shaun J. Wright is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Process PDX, Portland on Fri, 4 Dec 2026.
+Shaun J. Wright is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Process PDX, Portland on Fri, 4 Dec 2026.
 
 Shaun J. Wright is a house and techno artist based in United States of America, with 218 gigs on soundcheck across Berlin, Boston, Chicago and Detroit and 11 more. Often billed alongside Michael Serafini, Derrick Carter and Mike Servito. Next up: Process PDX, Portland on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Shaun J. Wright is a house and techno artist based in United States of America, 
 
 Michael Serafini, Derrick Carter, Mike Servito
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shaunjwright/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shaunjwright/)*

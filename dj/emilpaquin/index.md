@@ -1,6 +1,6 @@
 # Emil Paquin
 
-Emil Paquin is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sans Soleil, Montreal on Sun, 6 Dec 2026.
+Emil Paquin is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sans Soleil, Montreal on Sun, 6 Dec 2026.
 
 Emil Paquin is a house and bass artist based in Canada, with 42 gigs on soundcheck across Montreal and Toronto. Often billed alongside somebody3lse, CMD and Laurence Nadeau. Next up: Sans Soleil, Montreal on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Emil Paquin is a house and bass artist based in Canada, with 42 gigs on soundche
 
 somebody3lse, CMD, Laurence Nadeau
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/emilpaquin/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emilpaquin/)*

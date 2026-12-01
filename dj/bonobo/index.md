@@ -1,6 +1,6 @@
 # Bonobo
 
-Bonobo is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Union Transfer, Philadelphia on Fri, 4 Dec 2026.
+Bonobo is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Union Transfer, Philadelphia on Fri, 4 Dec 2026.
 
 Bonobo is a house and techno artist based in United States of America, with 103 gigs on soundcheck across Amsterdam, Austin, Bali and Barcelona and 46 more. Often billed alongside DJ Tennis, Honey Dijon and Paula Tape. Next up: Union Transfer, Philadelphia on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Bonobo is a house and techno artist based in United States of America, with 103 
 
 DJ Tennis, Honey Dijon, Paula Tape
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bonobo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonobo/)*

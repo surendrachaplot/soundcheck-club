@@ -1,6 +1,6 @@
 # LF SYSTEM
 
-LF SYSTEM is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at One22, Canberra on Fri, 4 Dec 2026.
+LF SYSTEM is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at One22, Canberra on Fri, 4 Dec 2026.
 
 LF SYSTEM is a house and disco artist based in United Kingdom, with 147 gigs on soundcheck across Aberdeen, Adelaide, Auckland and Austin and 45 more. Often billed alongside Eats Everything, Sonny Fodera and Solardo. Next up: One22, Canberra on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ LF SYSTEM is a house and disco artist based in United Kingdom, with 147 gigs on 
 
 Eats Everything, Sonny Fodera, Solardo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lfsystem/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lfsystem/)*

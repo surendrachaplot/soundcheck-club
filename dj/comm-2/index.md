@@ -1,6 +1,6 @@
 # comm
 
-comm is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mitsuki, Tokyo on Sat, 19 Dec 2026.
+comm is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mitsuki, Tokyo on Sat, 19 Dec 2026.
 
 comm is a techno and bass artist based in Japan, with 56 gigs on soundcheck across Barcelona, Hong Kong, Madrid and Osaka and 1 more. Often billed alongside Herbalistek, LØST and AMG SAIMURA (TECHVANE). Next up: Mitsuki, Tokyo on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ comm is a techno and bass artist based in Japan, with 56 gigs on soundcheck acro
 
 Herbalistek, LØST, AMG SAIMURA (TECHVANE)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/comm-2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/comm-2/)*

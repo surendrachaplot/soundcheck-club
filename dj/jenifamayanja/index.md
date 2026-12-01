@@ -1,6 +1,6 @@
 # Jenifa Mayanja
 
-Jenifa Mayanja is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Great Fulford, West-wales on Thu, 22 Jul 2027.
+Jenifa Mayanja is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Great Fulford, West-wales on Thu, 22 Jul 2027.
 
 Jenifa Mayanja is a house and deep house artist based in United States of America, with 33 gigs on soundcheck across Chicago, London, Montreal and Munich and 3 more. Often billed alongside Lovie, Francis Harris and Scott Grooves. Next up: Great Fulford, West Wales on Thu 22 Jul.
 
@@ -25,4 +25,4 @@ Jenifa Mayanja is a house and deep house artist based in United States of Americ
 
 Lovie, Francis Harris, Scott Grooves
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jenifamayanja/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jenifamayanja/)*

@@ -1,8 +1,8 @@
 # IGDA
 
-IGDA is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at DSTRKT Club Berlin, Berlin on Sat, 5 Dec 2026.
+IGDA is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at DSTRKT Club Berlin, Berlin on Sat, 5 Dec 2026.
 
-IGDA is a techno and trance artist based in Germany, with 105 gigs on soundcheck across Amsterdam, Barcelona, Basel and Belgrade and 23 more. Often billed alongside NOTMYTYPE, A.N.I. and Nicolas Julian. Next up: DSTRKT Club Berlin, Berlin on Sat 5 Dec.
+IGDA is a techno and trance artist based in Germany, with 106 gigs on soundcheck across Amsterdam, Barcelona, Basel and Belgrade and 23 more. Often billed alongside NOTMYTYPE, A.N.I. and Nicolas Julian. Next up: DSTRKT Club Berlin, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -16,16 +16,16 @@ IGDA is a techno and trance artist based in Germany, with 105 gigs on soundcheck
 ## Recently played
 
 - Turbinenhalle, Oberhausen · Sat, 14 Nov 2026
+- Tama, Poznan · Fri, 13 Nov 2026
 - Edelfettwerk, Hamburg · Fri, 16 Oct 2026
 - Ciało, Wroclaw · Sat, 10 Oct 2026
 - MÄX, Zurich · Fri, 2 Oct 2026
 - Mystic Skatepark, Prague · Sat, 26 Sept 2026
 - Kilomètre25, Paris · Sat, 19 Sept 2026
 - Lehmann Club, Stuttgart · Fri, 18 Sept 2026
-- TBA - New Secret Location - 5 min Walk from S Buckower Chaussee , Berlin · Sat, 12 Sept 2026
 
 ## Shares bills with
 
 NOTMYTYPE (2), A.N.I., Nicolas Julian
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/igda/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/igda/)*

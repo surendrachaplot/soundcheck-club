@@ -1,6 +1,6 @@
 # Connor Wall
 
-Connor Wall is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Eventhuset, Stockholm on Sat, 5 Dec 2026.
+Connor Wall is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Eventhuset, Stockholm on Sat, 5 Dec 2026.
 
 Connor Wall is a techno and house artist based in Australia, with 55 gigs on soundcheck across Amsterdam, Athens, Belgrade and Berlin and 28 more. Often billed alongside Anthony Linell, Olivia Mendez and Tauceti (FR). Next up: Eventhuset, Stockholm on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Connor Wall is a techno and house artist based in Australia, with 55 gigs on sou
 
 Anthony Linell, Olivia Mendez, Tauceti (FR)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/connorwall/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/connorwall/)*

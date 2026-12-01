@@ -1,6 +1,6 @@
 # AceMo
 
-AceMo is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bossa Nova Civic Club, New York City on Fri, 4 Dec 2026.
+AceMo is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bossa Nova Civic Club, New York City on Fri, 4 Dec 2026.
 
 AceMo is a techno and house artist based in United States of America, with 151 gigs on soundcheck across Amsterdam, Atlanta, Austin and Baltimore and 33 more. Often billed alongside DJ SWISHA, Swami Sound and MoMA Ready. Next up: Bossa Nova Civic Club, New York City on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ AceMo is a techno and house artist based in United States of America, with 151 g
 
 DJ SWISHA, Swami Sound, MoMA Ready
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/acemo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/acemo/)*

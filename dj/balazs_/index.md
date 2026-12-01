@@ -1,6 +1,6 @@
 # Balazs_
 
-Balazs_ is a Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Vektor - The Klub, Budapest on Fri, 11 Dec 2026.
+Balazs_ is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Vektor - The Klub, Budapest on Fri, 11 Dec 2026.
 
 Balazs_ is a techno artist based in Hungary, with 2 gigs on soundcheck across Budapest. Often billed alongside Daniel Moritz, Detective Kelly and Johanna Bozai. Next up: Vektor - The Klub, Budapest on Fri 11 Dec.
 
@@ -18,4 +18,4 @@ Balazs_ is a techno artist based in Hungary, with 2 gigs on soundcheck across Bu
 
 Daniel Moritz, Detective Kelly, Johanna Bozai
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/balazs_/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/balazs_/)*

@@ -1,6 +1,6 @@
 # PhonoVision X LNDW (mit Kleptos, Butschi, S.3000 und vielen mehr) at Artheater
 
-PhonoVision X LNDW (mit Kleptos, Butschi, S.3000 und vielen mehr) at Artheater on Fri 15 Jan, Cologne. 9 artists: alleira, HiHat, juno.j and Lizzle and 5 more. Trance and Hip-Hop. See the line-up on soundcheck.
+PhonoVision X LNDW (mit Kleptos, Butschi, S.3000 und vielen mehr) at Artheater on Fri 15 Jan, Cologne. 10 artists: alleira, Butschi, HiHat and juno.j and 6 more. Trance and Hip-Hop. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,6 +11,7 @@ PhonoVision X LNDW (mit Kleptos, Butschi, S.3000 und vielen mehr) at Artheater o
 ## Line-up
 
 - alleira
+- Butschi
 - HiHat
 - juno.j
 - Lizzle

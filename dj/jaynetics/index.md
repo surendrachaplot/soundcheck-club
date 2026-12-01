@@ -1,8 +1,8 @@
 # jaynetics
 
-jaynetics is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sensorium, Berlin on Wed, 16 Dec 2026.
+jaynetics is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sensorium, Berlin on Wed, 16 Dec 2026.
 
-jaynetics is a tech house and techno artist based in Germany, with 8 gigs on soundcheck across Berlin. Often billed alongside EVYA, VEGANICECREAM and April the pink. Next up: Sensorium, Berlin on Wed 16 Dec.
+jaynetics is a tech house and techno artist based in Germany, with 8 gigs on soundcheck across Berlin. Often billed alongside EVYA, VEGANICECREAM and BROMAN-C. Next up: Sensorium, Berlin on Wed 16 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ jaynetics is a tech house and techno artist based in Germany, with 8 gigs on sou
 
 ## Shares bills with
 
-EVYA, VEGANICECREAM, April the pink
+EVYA, VEGANICECREAM, BROMAN-C
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jaynetics/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaynetics/)*

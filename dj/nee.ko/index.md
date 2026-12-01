@@ -1,6 +1,6 @@
 # nee.ko
 
-nee.ko is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Bar Franca, Los Angeles on Fri, 11 Dec 2026.
+nee.ko is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bar Franca, Los Angeles on Fri, 11 Dec 2026.
 
 nee.ko is a house and minimal artist based in Brazil, with 51 gigs on soundcheck across Chicago, Detroit, Los Angeles and Washington DC. Often billed alongside Enzo Muro, Borbi and Gee.nu. Next up: Bar Franca, Los Angeles on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ nee.ko is a house and minimal artist based in Brazil, with 51 gigs on soundcheck
 
 Enzo Muro, Borbi, Gee.nu
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nee.ko/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nee.ko/)*

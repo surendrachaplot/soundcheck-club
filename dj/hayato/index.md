@@ -1,6 +1,6 @@
 # Hayato
 
-Hayato is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Club (o)Utopos, Chubu on Sat, 5 Dec 2026.
+Hayato is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club (o)Utopos, Chubu on Sat, 5 Dec 2026.
 
 Hayato is a house and techno artist based in Japan, with 164 gigs on soundcheck across Chubu, London, Okinawa and Osaka and 2 more. Often billed alongside Sota Shimada, Hayato Iwaki and AMANE. Next up: Club (o)Utopos, Chubu on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Hayato is a house and techno artist based in Japan, with 164 gigs on soundcheck 
 
 Sota Shimada, Hayato Iwaki, AMANE
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hayato/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hayato/)*

@@ -1,8 +1,8 @@
 # DJ Miss Parker
 
-DJ Miss Parker is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at smartbar, Chicago on Sun, 13 Dec 2026.
+DJ Miss Parker is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at smartbar, Chicago on Sun, 13 Dec 2026.
 
-DJ Miss Parker is a house and techno artist based in United States of America, with 5 gigs on soundcheck across Chicago and New York City. Often billed alongside Amotik, Auspex and Beste Hira. Next up: smartbar, Chicago on Sun 13 Dec.
+DJ Miss Parker is a techno and house artist based in United States of America, with 7 gigs on soundcheck across Berlin, Chicago, London and New York City. Often billed alongside ābnamā, 131bpm and Amotik. Next up: smartbar, Chicago on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -14,8 +14,13 @@ DJ Miss Parker is a house and techno artist based in United States of America, w
 | Wed, 23 Dec 2026 | Bossa Nova Civic Club | New York City |
 | Thu, 31 Dec 2026 | TBA - Brooklyn | New York City |
 
+## Recently played
+
+- FOLD, London · Sat, 14 Nov 2026
+- KREUZWERK, Berlin · Fri, 6 Nov 2026
+
 ## Shares bills with
 
-Amotik, Auspex, Beste Hira
+ābnamā, 131bpm, Amotik
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djmissparker/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmissparker/)*

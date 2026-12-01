@@ -1,6 +1,6 @@
 # KÜRÜF
 
-KÜRÜF is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Acud Macht NEU, Berlin on Fri, 11 Dec 2026.
+KÜRÜF is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Acud Macht NEU, Berlin on Fri, 11 Dec 2026.
 
 KÜRÜF is a techno and house artist based in Germany, with 21 gigs on soundcheck across Berlin. Often billed alongside Domovnika, Emilion Dollar Baby and Kalimanda. Next up: Acud Macht NEU, Berlin on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ KÜRÜF is a techno and house artist based in Germany, with 21 gigs on soundchec
 
 Domovnika, Emilion Dollar Baby, Kalimanda
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kuruf/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kuruf/)*

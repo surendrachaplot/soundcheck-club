@@ -1,6 +1,6 @@
 # Mia Mao
 
-Mia Mao is a music venue in Paris with 15 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Grand Theft Auto VI: A Night With Justice" on Thu, 3 Dec 2026.
+Mia Mao is a music venue in Paris with 15 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Grand Theft Auto VI: A Night With Justice" on Thu, 3 Dec 2026.
 
 Mia Mao is a music venue in Paris listed on soundcheck. 15 upcoming gigs, with line-ups including 999999999, ADB (FR), AEREA and Alex Nantaya and 2 more. See dates, start times and who's playing. 12a rue Ella Fitzgerald, 75019, Paris, FRANCE.
 
@@ -23,4 +23,4 @@ Mia Mao is a music venue in Paris listed on soundcheck. 15 upcoming gigs, with l
 
 12a rue Ella Fitzgerald, 75019, Paris, FRANCE, Paris
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/paris/club/mia-mao/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/mia-mao/)*

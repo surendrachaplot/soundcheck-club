@@ -1,6 +1,6 @@
 # Sarah Farina
 
-Sarah Farina is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
+Sarah Farina is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
 
 Sarah Farina is a house and techno artist based in Germany, with 66 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Berlin and 11 more. Often billed alongside African Head Charge, Marta De Pascalis and PRAED. Next up: Renate, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Sarah Farina is a house and techno artist based in Germany, with 66 gigs on soun
 
 African Head Charge, Marta De Pascalis, PRAED
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sarahfarina/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sarahfarina/)*

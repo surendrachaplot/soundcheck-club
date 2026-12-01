@@ -1,13 +1,14 @@
 # Stacy Christine
 
-Stacy Christine is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Downtown Los Angeles, Los Angeles on Fri, 4 Dec 2026.
+Stacy Christine is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Tee Gee, Los Angeles on Thu, 3 Dec 2026.
 
-Stacy Christine is a house and disco artist based in United States of America, with 130 gigs on soundcheck across Atlanta, Barcelona, Detroit and London and 6 more. Often billed alongside Bears In Space, Perfect Lovers and Heidi Lawden. Next up: TBA - Downtown Los Angeles, Los Angeles on Fri 4 Dec.
+Stacy Christine is a house and disco artist based in United States of America, with 131 gigs on soundcheck across Atlanta, Barcelona, Detroit and London and 6 more. Often billed alongside Bears In Space, Perfect Lovers and Annika Wolfe. Next up: Club Tee Gee, Los Angeles on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | Club Tee Gee | Los Angeles |
 | Fri, 4 Dec 2026 | TBA - Downtown Los Angeles | Los Angeles |
 | Sat, 5 Dec 2026 | TBA - Compound | Los Angeles |
 | Thu, 31 Dec 2026 | Belasco Theater | Los Angeles |
@@ -25,6 +26,6 @@ Stacy Christine is a house and disco artist based in United States of America, w
 
 ## Shares bills with
 
-Bears In Space, Perfect Lovers, Heidi Lawden
+Bears In Space, Perfect Lovers, Annika Wolfe
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/stacychristine/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stacychristine/)*

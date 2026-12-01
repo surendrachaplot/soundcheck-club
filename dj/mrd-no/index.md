@@ -1,6 +1,6 @@
 # MRD (NO)
 
-MRD (NO) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Villa, Oslo on Fri, 11 Dec 2026.
+MRD (NO) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Villa, Oslo on Fri, 11 Dec 2026.
 
 MRD (NO) is a techno and trance artist based in Norway, with 145 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Barcelona and 57 more. Often billed alongside MrD, MCR-T and DJ Gigola. Next up: The Villa, Oslo on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ MRD (NO) is a techno and trance artist based in Norway, with 145 gigs on soundch
 
 MrD, MCR-T, DJ Gigola
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mrd-no/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrd-no/)*

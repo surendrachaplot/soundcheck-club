@@ -1,6 +1,6 @@
 # Marea
 
-Marea is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Ibiza on Fri, 5 Jan 2029.
+Marea is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Ibiza on Fri, 5 Jan 2029.
 
 Marea is a techno and ebm artist based in Colombia, with 15 gigs on soundcheck across Barcelona, Bogotá, Ibiza and Medellin and 1 more. Often billed alongside Alonzo, Amel Amaru and Biometric Systems. Next up: TBA, Ibiza on Fri 5 Jan.
 
@@ -25,4 +25,4 @@ Marea is a techno and ebm artist based in Colombia, with 15 gigs on soundcheck a
 
 Alonzo, Amel Amaru, Biometric Systems
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marea/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marea/)*

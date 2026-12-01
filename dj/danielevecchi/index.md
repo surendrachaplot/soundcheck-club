@@ -1,6 +1,6 @@
 # Daniele Vecchi
 
-Daniele Vecchi is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Aahhh Rooftop, Munich on Sat, 12 Dec 2026.
+Daniele Vecchi is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Aahhh Rooftop, Munich on Sat, 12 Dec 2026.
 
 Daniele Vecchi is a tech house and house artist based in Germany, with 1 gig on soundcheck across Munich. Often billed alongside Artur Bredo, Don Andres and KØRY. Next up: Aahhh Rooftop, Munich on Sat 12 Dec.
 
@@ -14,4 +14,4 @@ Daniele Vecchi is a tech house and house artist based in Germany, with 1 gig on 
 
 Artur Bredo, Don Andres, KØRY
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/danielevecchi/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danielevecchi/)*

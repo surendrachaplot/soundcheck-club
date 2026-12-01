@@ -1,6 +1,6 @@
 # Massive
 
-Massive is a music venue in Seattle with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Biome" on Sat, 12 Dec 2026.
+Massive is a music venue in Seattle with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Biome" on Sat, 12 Dec 2026.
 
 Massive is a music venue in Seattle listed on soundcheck. 2 upcoming gigs, with line-ups including Bimbo Hypnosis and Headphones Girl. See dates, start times and who's playing. 619 E Pine Street, Seattle, WA 98122.
 
@@ -15,4 +15,4 @@ Massive is a music venue in Seattle listed on soundcheck. 2 upcoming gigs, with 
 
 619 E Pine Street, Seattle, WA 98122, Seattle
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/seattle/club/massive/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/seattle/club/massive/)*

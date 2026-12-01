@@ -1,13 +1,13 @@
 # Mijito Rooftop
 
-Mijito Rooftop is a music venue in Medellin with 1 upcoming gig listed on soundcheck as of Sat, 14 Nov 2026. The next is "Road to Amoral" on Sat, 14 Nov 2026.
+Mijito Rooftop is a music venue in Medellin with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "T.A.M" on Fri, 4 Dec 2026.
 
-Mijito Rooftop is a music venue in Medellin listed on soundcheck. 1 upcoming gig, with line-ups including LINNA. See dates, start times and who's playing.
+Mijito Rooftop is a music venue in Medellin listed on soundcheck. 1 upcoming gig, with line-ups including J.E.D, Skayzer and T.A.M. See dates, start times and who's playing.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 14 Nov 2026 | Road to Amoral | LINNA |
+| Fri, 4 Dec 2026 | T.A.M | J.E.D, Skayzer, T.A.M |
 
-*Updated Sat, 14 Nov 2026 · source: [soundcheck](https://soundcheck.club/medellin/club/mijito-rooftop/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/medellin/club/mijito-rooftop/)*

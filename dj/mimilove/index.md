@@ -1,6 +1,6 @@
 # Mimi Love
 
-Mimi Love is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kater, Berlin on Sat, 28 Nov 2026.
+Mimi Love is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kater, Berlin on Sat, 28 Nov 2026.
 
 Mimi Love is a house and techno artist based in Germany, with 107 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cape Town and 21 more. Often billed alongside Franca, Britta Arnold and Sven Dohse. Next up: Kater, Berlin on Sat 28 Nov.
 
@@ -25,4 +25,4 @@ Mimi Love is a house and techno artist based in Germany, with 107 gigs on soundc
 
 Franca, Britta Arnold, Sven Dohse
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mimilove/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mimilove/)*

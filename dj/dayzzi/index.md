@@ -1,6 +1,6 @@
 # DAYZZI
 
-DAYZZI is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Loom Lounge, Sydney on Thu, 3 Dec 2026.
+DAYZZI is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Loom Lounge, Sydney on Thu, 3 Dec 2026.
 
 DAYZZI is a techno and house artist based in Australia, with 41 gigs on soundcheck across Melbourne and Sydney. Often billed alongside DAUG, Silly Lily and Caleb Jackson. Next up: Loom Lounge, Sydney on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ DAYZZI is a techno and house artist based in Australia, with 41 gigs on soundche
 
 DAUG, Silly Lily, Caleb Jackson
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dayzzi/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dayzzi/)*

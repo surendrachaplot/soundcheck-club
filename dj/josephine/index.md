@@ -1,6 +1,6 @@
 # Josephine (ES)
 
-Josephine (ES) is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Holgura, Madrid on Fri, 11 Dec 2026.
+Josephine (ES) is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Holgura, Madrid on Fri, 11 Dec 2026.
 
 Josephine (ES) is a techno and electronica artist based in Spain, with 22 gigs on soundcheck across Barcelona, Buenos Aires, Chicago and London and 2 more. Often billed alongside Diskoan, -nico- and 99jakes. Next up: Holgura, Madrid on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Josephine (ES) is a techno and electronica artist based in Spain, with 22 gigs o
 
 Diskoan, -nico-, 99jakes
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/josephine/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/josephine/)*

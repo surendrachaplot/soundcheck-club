@@ -1,8 +1,8 @@
 # Zeynep
 
-Zeynep is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Thuishaven, Amsterdam on Sat, 5 Dec 2026.
+Zeynep is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Thuishaven, Amsterdam on Sat, 5 Dec 2026.
 
-Zeynep is a techno and house artist based in Germany, with 103 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 30 more. Often billed alongside Alfred Czital, Yan (CZ) and Raleigh. Next up: Thuishaven, Amsterdam on Sat 5 Dec.
+Zeynep is a techno and house artist based in Germany, with 104 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 31 more. Often billed alongside Alfred Czital, Yan (CZ) and Raleigh. Next up: Thuishaven, Amsterdam on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Zeynep is a techno and house artist based in Germany, with 103 gigs on soundchec
 | Sat, 5 Dec 2026 | Thuishaven | Amsterdam |
 | Fri, 1 Jan 2027 | CLUB RAUM | Amsterdam |
 | Sat, 15 May 2027 | Het Twiske | Amsterdam |
+| Thu, 10 Jun 2027 | Kasteel De Berckt | Netherlands |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Zeynep is a techno and house artist based in Germany, with 103 gigs on soundchec
 
 Alfred Czital, Yan (CZ), Raleigh
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zeynep-de/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zeynep-de/)*

@@ -1,6 +1,6 @@
 # Joss Dean
 
-Joss Dean is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Thuishaven, Amsterdam on Sun, 13 Dec 2026.
+Joss Dean is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Thuishaven, Amsterdam on Sun, 13 Dec 2026.
 
 Joss Dean is a house and tech house artist based in United Kingdom, with 99 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Austin and 33 more. Often billed alongside Tommy Phillips, Max Dean and Ozzie Guven. Next up: Thuishaven, Amsterdam on Sun 13 Dec.
 
@@ -30,4 +30,4 @@ Joss Dean is a house and tech house artist based in United Kingdom, with 99 gigs
 
 Tommy Phillips, Max Dean, Ozzie Guven
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jossdean/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jossdean/)*

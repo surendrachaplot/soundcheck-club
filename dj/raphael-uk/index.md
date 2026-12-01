@@ -1,6 +1,6 @@
 # Raphael Carrau
 
-Raphael Carrau is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mad Radio Miami, Miami on Wed, 2 Dec 2026.
+Raphael Carrau is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mad Radio Miami, Miami on Wed, 2 Dec 2026.
 
 Raphael Carrau is a house and techno artist based in United Kingdom, with 155 gigs on soundcheck across Amsterdam, Austin, Bali and Bangkok and 45 more. Often billed alongside Unai Trotti, Vass and Colin Chiddle. Next up: Mad Radio Miami, Miami on Wed 2 Dec.
 
@@ -30,4 +30,4 @@ Raphael Carrau is a house and techno artist based in United Kingdom, with 155 gi
 
 Unai Trotti, Vass, Colin Chiddle
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/raphael-uk/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raphael-uk/)*

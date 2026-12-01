@@ -1,6 +1,6 @@
 # Dokta Ooz
 
-Dokta Ooz is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at And Club, Johannesburg on Fri, 11 Dec 2026.
+Dokta Ooz is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at And Club, Johannesburg on Fri, 11 Dec 2026.
 
 Dokta Ooz is a house and techno artist based in South Africa, with 9 gigs on soundcheck across Cape Town and Johannesburg. Often billed alongside Baby Whitz, Deano and Mobbtech. Next up: And Club, Johannesburg on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Dokta Ooz is a house and techno artist based in South Africa, with 9 gigs on sou
 
 Baby Whitz, Deano, Mobbtech
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/doktaooz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/doktaooz/)*

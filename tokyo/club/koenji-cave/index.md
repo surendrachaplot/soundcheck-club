@@ -1,6 +1,6 @@
 # Koenji Cave
 
-Koenji Cave is a music venue in Tokyo with 12 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Koenji Cave presents - Psychedelic Friday Vol.32 -" on Fri, 4 Dec 2026.
+Koenji Cave is a music venue in Tokyo with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Koenji Cave presents - Psychedelic Friday Vol.32 -" on Fri, 4 Dec 2026.
 
 Koenji Cave is a music venue in Tokyo listed on soundcheck. 12 upcoming gigs, with line-ups including ALBA, amachaaan, BERLINER KINDL and Bones and 2 more. See dates, start times and who's playing. 4-23-5 Koenjiminami, Suginami-ku, Tokyo, 166-0003 Japan.
 
@@ -23,4 +23,4 @@ Koenji Cave is a music venue in Tokyo listed on soundcheck. 12 upcoming gigs, wi
 
 4-23-5 Koenjiminami, Suginami-ku, Tokyo, 166-0003 Japan, Tokyo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/koenji-cave/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/koenji-cave/)*

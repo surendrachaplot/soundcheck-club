@@ -1,6 +1,6 @@
 # JUICY (DE)
 
-JUICY (DE) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at RAW- Lokschuppen + Astra Kulturhaus, Berlin on Wed, 30 Dec 2026.
+JUICY (DE) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at RAW- Lokschuppen + Astra Kulturhaus, Berlin on Wed, 30 Dec 2026.
 
 JUICY (DE) is a techno and trance artist based in Germany, with 18 gigs on soundcheck across Berlin. Often billed alongside SATYS FYRE, FEUCHT & FURIOUS and DETOXX. Next up: RAW- Lokschuppen + Astra Kulturhaus, Berlin on Wed 30 Dec.
 
@@ -25,4 +25,4 @@ JUICY (DE) is a techno and trance artist based in Germany, with 18 gigs on sound
 
 SATYS FYRE, FEUCHT & FURIOUS, DETOXX
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/juice-de/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juice-de/)*

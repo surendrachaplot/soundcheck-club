@@ -1,15 +1,17 @@
 # SUNA
 
-SUNA is a Techno and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at vurt., Seoul on Sun, 6 Dec 2026.
+SUNA is a Techno and Downtempo artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at vurt., Seoul on Sun, 6 Dec 2026.
 
-SUNA is a techno and downtempo artist based in South Korea, with 34 gigs on soundcheck across Kyushu and Seoul. Often billed alongside GOBI, ANSOL and SJK. Next up: vurt., Seoul on Sun 6 Dec.
+SUNA is a techno and downtempo artist based in South Korea, with 36 gigs on soundcheck across Kyushu and Seoul. Often billed alongside GOBI, ANSOL and SJK. Next up: vurt., Seoul on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 6 Dec 2026 | vurt. | Seoul |
+| Fri, 11 Dec 2026 | vurt. | Seoul |
 | Sat, 19 Dec 2026 | vurt. | Seoul |
+| Thu, 31 Dec 2026 | vurt. | Seoul |
 
 ## Recently played
 
@@ -26,4 +28,4 @@ SUNA is a techno and downtempo artist based in South Korea, with 34 gigs on soun
 
 GOBI, ANSOL, SJK (1)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/suna-kr/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/suna-kr/)*

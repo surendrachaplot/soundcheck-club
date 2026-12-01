@@ -1,8 +1,8 @@
 # Marie-Julie
 
-Marie-Julie is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Off-Club, Belgium on Sat, 5 Dec 2026.
+Marie-Julie is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Off-Club, Belgium on Sat, 5 Dec 2026.
 
-Marie-Julie is a techno and house artist based in Belgium, with 94 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgium and 13 more. Often billed alongside Phara, Altinbas and Border One. Next up: Off-Club, Belgium on Sat 5 Dec.
+Marie-Julie is a techno and house artist based in Belgium, with 95 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgium and 13 more. Often billed alongside Phara, Altinbas and Border One. Next up: Off-Club, Belgium on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Marie-Julie is a techno and house artist based in Belgium, with 94 gigs on sound
 | Sat, 5 Dec 2026 | Off-Club | Belgium |
 | Sat, 26 Dec 2026 | RADION | Amsterdam |
 | Thu, 31 Dec 2026 | Fuse | Brussels |
+| Fri, 1 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Marie-Julie is a techno and house artist based in Belgium, with 94 gigs on sound
 
 Phara, Altinbas, Border One
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marie-julie/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marie-julie/)*

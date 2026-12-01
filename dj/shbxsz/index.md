@@ -1,6 +1,6 @@
 # shbxsz
 
-shbxsz is a UK Funky artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Uus Laine, Tallinn on Fri, 12 Feb 2027.
+shbxsz is a UK Funky artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Uus Laine, Tallinn on Fri, 12 Feb 2027.
 
 shbxsz is an uk funky artist based in India, with 5 gigs on soundcheck across Tallinn. Often billed alongside Ahadadream, Baalti and DJ Plead. Next up: Uus Laine, Tallinn on Fri 12 Feb.
 
@@ -21,4 +21,4 @@ shbxsz is an uk funky artist based in India, with 5 gigs on soundcheck across Ta
 
 Ahadadream, Baalti, DJ Plead
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shbxsz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shbxsz/)*

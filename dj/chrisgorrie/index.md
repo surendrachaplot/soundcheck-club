@@ -1,14 +1,15 @@
 # Chris Gorrie
 
-Chris Gorrie is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Subcero Club, Madrid on Thu, 17 Dec 2026.
+Chris Gorrie is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Subcero Club, Madrid on Thu, 17 Dec 2026.
 
-Chris Gorrie is a house and electro artist based in Spain, with 50 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Buenos Aires and 7 more. Often billed alongside Jua'Rez, Solar Punk and Manu Oubiña. Next up: Subcero Club, Madrid on Thu 17 Dec.
+Chris Gorrie is a house and electro artist based in Spain, with 51 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Buenos Aires and 7 more. Often billed alongside Jua'Rez, Solar Punk and Manu Oubiña. Next up: Subcero Club, Madrid on Thu 17 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 17 Dec 2026 | Subcero Club | Madrid |
+| Thu, 31 Dec 2026 | Subcero Club | Madrid |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Chris Gorrie is a house and electro artist based in Spain, with 50 gigs on sound
 
 Jua'Rez, Solar Punk, Manu Oubiña
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisgorrie/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisgorrie/)*

@@ -1,6 +1,6 @@
 # Rhizome Rome
 
-Rhizome Rome is a music venue in Rome with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "Rhizome 4 Years Anniversary" on Mon, 7 Dec 2026.
+Rhizome Rome is a music venue in Rome with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Rhizome 4 Years Anniversary" on Mon, 7 Dec 2026.
 
 Rhizome Rome is a music venue in Rome listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. Via Nuoro, 10, 00182 Roma RM.
 
@@ -14,4 +14,4 @@ Rhizome Rome is a music venue in Rome listed on soundcheck. 1 upcoming gig. See 
 
 Via Nuoro, 10, 00182 Roma RM, Rome
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/rome/club/rhizome-rome/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/rome/club/rhizome-rome/)*

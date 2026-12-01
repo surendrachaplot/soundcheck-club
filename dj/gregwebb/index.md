@@ -1,6 +1,6 @@
 # Greg Webb
 
-Greg Webb is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Decibel, Chicago on Sat, 5 Dec 2026.
+Greg Webb is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Decibel, Chicago on Sat, 5 Dec 2026.
 
 Greg Webb is a house and deep house artist, with 12 gigs on soundcheck across Chicago. Often billed alongside Gino (DET), Aléjandro and Anderson (US). Next up: Decibel, Chicago on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Greg Webb is a house and deep house artist, with 12 gigs on soundcheck across Ch
 
 Gino (DET), Aléjandro, Anderson (US)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gregwebb/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gregwebb/)*

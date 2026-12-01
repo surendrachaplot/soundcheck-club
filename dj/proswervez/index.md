@@ -1,14 +1,14 @@
 # proswervez
 
-proswervez is a Club and House artist with 1 upcoming gig listed on soundcheck as of Thu, 26 Nov 2026. Next at Bijou Nightclub, Boston on Wed, 25 Nov 2026.
+proswervez is a Club and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Le Bain, New York City on Thu, 10 Dec 2026.
 
-proswervez is a club and house artist based in United States of America, with 17 gigs on soundcheck across Boston. Often billed alongside DJ Rayvino, Adelaide and Alexandr. Next up: Bijou Nightclub, Boston on Wed 25 Nov.
+proswervez is a club and house artist based in United States of America, with 18 gigs on soundcheck across Boston and New York City. Often billed alongside DJ Rayvino, Elysian and Adelaide. Next up: Le Bain, New York City on Thu 10 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 25 Nov 2026 | Bijou Nightclub | Boston |
+| Thu, 10 Dec 2026 | Le Bain | New York City |
 
 ## Recently played
 
@@ -23,6 +23,6 @@ proswervez is a club and house artist based in United States of America, with 17
 
 ## Shares bills with
 
-DJ Rayvino, Adelaide (1), Alexandr
+DJ Rayvino, Elysian (1), Adelaide (1)
 
-*Updated Thu, 26 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/proswervez/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/proswervez/)*

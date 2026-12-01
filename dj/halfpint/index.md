@@ -1,6 +1,6 @@
 # HALFPINT
 
-HALFPINT is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+HALFPINT is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 HALFPINT is a house and techno artist based in United Kingdom, with 52 gigs on soundcheck across Aberdeen, Amsterdam, Belfast and Brighton and 7 more. Often billed alongside Jamback, Prospa and Seth Troxler. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -26,4 +26,4 @@ HALFPINT is a house and techno artist based in United Kingdom, with 52 gigs on s
 
 Jamback, Prospa, Seth Troxler
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/halfpint/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/halfpint/)*

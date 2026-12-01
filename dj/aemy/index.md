@@ -1,6 +1,6 @@
 # aemy
 
-aemy is a House and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Legal, Munich on Fri, 4 Dec 2026.
+aemy is a House and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Legal, Munich on Fri, 4 Dec 2026.
 
 aemy is a house and minimal techno artist based in Germany, with 3 gigs on soundcheck across Munich and Tirana. Often billed alongside Ausilio Jó, Children of Valis and Giovanni Geltino. Next up: Legal, Munich on Fri 4 Dec.
 
@@ -19,4 +19,4 @@ aemy is a house and minimal techno artist based in Germany, with 3 gigs on sound
 
 Ausilio Jó, Children of Valis, Giovanni Geltino
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aemy/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aemy/)*

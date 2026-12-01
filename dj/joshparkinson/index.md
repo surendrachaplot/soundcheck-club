@@ -1,6 +1,6 @@
 # Josh Parkinson
 
-Josh Parkinson is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Purple Owl, London on Fri, 1 Jan 2027.
+Josh Parkinson is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Purple Owl, London on Fri, 1 Jan 2027.
 
 Josh Parkinson is a house and tech house artist based in United Kingdom, with 27 gigs on soundcheck across London. Often billed alongside Mas Que Nada Brothers, Onncor and Luke Wolfman. Next up: The Purple Owl, London on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Josh Parkinson is a house and tech house artist based in United Kingdom, with 27
 
 Mas Que Nada Brothers, Onncor, Luke Wolfman
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joshparkinson/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joshparkinson/)*

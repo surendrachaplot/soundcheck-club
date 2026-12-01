@@ -1,6 +1,6 @@
 # Luca Agnelli
 
-Luca Agnelli is a Techno and Hardcore artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at BASIS, Utrecht on Fri, 4 Dec 2026.
+Luca Agnelli is a Techno and Hardcore artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at BASIS, Utrecht on Fri, 4 Dec 2026.
 
 Luca Agnelli is a techno and hardcore artist based in Italy, with 125 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 51 more. Often billed alongside Gianni Di Bernardo, Holy Priest and OMAKS. Next up: BASIS, Utrecht on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Luca Agnelli is a techno and hardcore artist based in Italy, with 125 gigs on so
 
 Gianni Di Bernardo, Holy Priest, OMAKS
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lucaagnelli/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucaagnelli/)*

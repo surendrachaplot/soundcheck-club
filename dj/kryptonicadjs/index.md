@@ -1,6 +1,6 @@
 # Kryptonicadjs
 
-Kryptonicadjs is a Minimal and Minimal Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bridge 48, Barcelona on Sat, 5 Dec 2026.
+Kryptonicadjs is a Minimal and Minimal Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bridge 48, Barcelona on Sat, 5 Dec 2026.
 
 Kryptonicadjs is a minimal and minimal techno artist based in Italy, with 12 gigs on soundcheck across Barcelona, Berlin and Milan. Often billed alongside Andrefabbrikk DJ and Rakel. Next up: Bridge 48, Barcelona on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Kryptonicadjs is a minimal and minimal techno artist based in Italy, with 12 gig
 
 Andrefabbrikk DJ, Rakel
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kryptonicadjs/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kryptonicadjs/)*

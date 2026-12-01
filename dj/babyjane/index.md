@@ -1,6 +1,6 @@
 # Baby Jane
 
-Baby Jane is a Electro and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fairmount Theatre, Montreal on Wed, 2 Dec 2026.
+Baby Jane is a Electro and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fairmount Theatre, Montreal on Wed, 2 Dec 2026.
 
 Baby Jane is an electro and hardcore artist based in United States of America, with 7 gigs on soundcheck across Los Angeles, Miami, Montreal and North Carolina and 3 more. Often billed alongside Flapjack and Flleur. Next up: Fairmount Theatre, Montreal on Wed 2 Dec.
 
@@ -23,4 +23,4 @@ Baby Jane is an electro and hardcore artist based in United States of America, w
 
 Flapjack, Flleur
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/babyjane/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/babyjane/)*

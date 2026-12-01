@@ -1,8 +1,8 @@
 # DJ JNETT
 
-DJ JNETT is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at New Guernica, Melbourne on Fri, 11 Dec 2026.
+DJ JNETT is a House and Deep House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at New Guernica, Melbourne on Fri, 11 Dec 2026.
 
-DJ JNETT is a house and deep house artist based in Australia, with 141 gigs on soundcheck across Auckland, Brisbane, Byron Bay and Canberra and 2 more. Often billed alongside Colette, Zjoso and Moopie. Next up: New Guernica, Melbourne on Fri 11 Dec.
+DJ JNETT is a house and deep house artist based in Australia, with 142 gigs on soundcheck across Auckland, Brisbane, Byron Bay and Canberra and 2 more. Often billed alongside Colette, Zjoso and Moopie. Next up: New Guernica, Melbourne on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ DJ JNETT is a house and deep house artist based in Australia, with 141 gigs on s
 | Sat, 12 Dec 2026 | Miscellania | Melbourne |
 | Sun, 20 Dec 2026 | Poor Toms Oltra | Sydney |
 | Thu, 31 Dec 2026 | Paradiso Music Room | Byron Bay |
+| Fri, 5 Feb 2027 | The Imperial Hotel | Sydney |
 
 ## Recently played
 
@@ -28,4 +29,4 @@ DJ JNETT is a house and deep house artist based in Australia, with 141 gigs on s
 
 Colette, Zjoso, Moopie
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djjnett/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djjnett/)*

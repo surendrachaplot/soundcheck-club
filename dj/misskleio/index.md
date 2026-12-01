@@ -1,14 +1,15 @@
 # Miss Kleio
 
-Miss Kleio is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bsmt 254, Toronto on Sat, 2 Jan 2027.
+Miss Kleio is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Piston, Toronto on Thu, 3 Dec 2026.
 
-Miss Kleio is a techno and house artist based in Canada, with 82 gigs on soundcheck across Toronto. Often billed alongside Zola (TRM), Jackie Spade and Kika. Next up: Bsmt 254, Toronto on Sat 2 Jan.
+Miss Kleio is a techno and house artist based in Canada, with 83 gigs on soundcheck across Toronto. Often billed alongside Zola (TRM), Jackie Spade and Kika. Next up: The Piston, Toronto on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 2 Jan 2027 | Bsmt 254 | Toronto |
+| Thu, 3 Dec 2026 | The Piston | Toronto |
+| Thu, 10 Dec 2026 | The Piston | Toronto |
 | Sat, 16 Jan 2027 | TBA - Birdhaus | Toronto |
 
 ## Recently played
@@ -26,4 +27,4 @@ Miss Kleio is a techno and house artist based in Canada, with 82 gigs on soundch
 
 Zola (TRM), Jackie Spade, Kika (4)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/misskleio/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/misskleio/)*

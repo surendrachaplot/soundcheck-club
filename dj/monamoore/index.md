@@ -1,13 +1,14 @@
 # Mona Moore
 
-Mona Moore is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Kater, Berlin on Thu, 31 Dec 2026.
+Mona Moore is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Zur Klappe, Berlin on Fri, 18 Dec 2026.
 
-Mona Moore is a techno and house artist based in Germany, with 71 gigs on soundcheck across Berlin, Cologne, Hamburg and Montreal and 4 more. Often billed alongside Stan Starry, justUS and Foolik. Next up: Kater, Berlin on Thu 31 Dec.
+Mona Moore is a techno and house artist based in Germany, with 72 gigs on soundcheck across Berlin, Cologne, Hamburg and Montreal and 4 more. Often billed alongside Stan Starry, justUS and Foolik. Next up: Zur Klappe, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 18 Dec 2026 | Zur Klappe | Berlin |
 | Thu, 31 Dec 2026 | Kater | Berlin |
 | Sat, 9 Jan 2027 | Ritter Butzke | Berlin |
 
@@ -26,4 +27,4 @@ Mona Moore is a techno and house artist based in Germany, with 71 gigs on soundc
 
 Stan Starry, justUS, Foolik
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/monamoore/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/monamoore/)*

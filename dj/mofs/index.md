@@ -1,6 +1,6 @@
 # MOFS
 
-MOFS is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Prisma, Berlin on Thu, 24 Dec 2026.
+MOFS is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Prisma, Berlin on Thu, 24 Dec 2026.
 
 MOFS is a techno and industrial artist based in Costa Rica, with 16 gigs on soundcheck across Amsterdam, Berlin, Bratislava and Leipzig and 2 more. Often billed alongside Hypnosta, NACHTIGALL and Eve Schwarz. Next up: Prisma, Berlin on Thu 24 Dec.
 
@@ -26,4 +26,4 @@ MOFS is a techno and industrial artist based in Costa Rica, with 16 gigs on soun
 
 Hypnosta, NACHTIGALL, Eve Schwarz
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mofs/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mofs/)*

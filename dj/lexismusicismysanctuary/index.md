@@ -1,6 +1,6 @@
 # Lexis (Music Is My Sanctuary)
 
-Lexis (Music Is My Sanctuary) is a House and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Système, Montreal on Thu, 3 Dec 2026.
+Lexis (Music Is My Sanctuary) is a House and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Système, Montreal on Thu, 3 Dec 2026.
 
 Lexis (Music Is My Sanctuary) is a house and funk / soul artist based in Canada, with 39 gigs on soundcheck across Montreal. Often billed alongside Guthrie, Juju le Moko and Alina (MTL). Next up: Système, Montreal on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Lexis (Music Is My Sanctuary) is a house and funk / soul artist based in Canada,
 
 Guthrie, Juju le Moko, Alina (MTL)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lexismusicismysanctuary/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lexismusicismysanctuary/)*

@@ -1,6 +1,6 @@
 # Frankie G
 
-Frankie G is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Slow Club, Barcelona on Sat, 5 Dec 2026.
+Frankie G is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Slow Club, Barcelona on Sat, 5 Dec 2026.
 
 Frankie G is a house and techno artist, with 82 gigs on soundcheck across Barcelona. Often billed alongside Toni The Boss, Navider and Hermes Disco Eterno. Next up: Slow Club, Barcelona on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Frankie G is a house and techno artist, with 82 gigs on soundcheck across Barcel
 
 Toni The Boss, Navider, Hermes Disco Eterno
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/frankie-g/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frankie-g/)*

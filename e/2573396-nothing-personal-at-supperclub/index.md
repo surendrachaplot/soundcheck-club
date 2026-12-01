@@ -1,6 +1,6 @@
 # Nothing Personal at Supperclub
 
-Nothing Personal at Supperclub on Fri 4 Dec, Amsterdam. See the line-up on soundcheck.
+Nothing Personal at Supperclub on Fri 4 Dec, Amsterdam. House and Deep House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Âme
 
-Âme is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at E1, London on Sat, 12 Dec 2026.
+Âme is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at E1, London on Sat, 12 Dec 2026.
 
 Âme is a techno and house artist based in Germany, with 407 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 81 more. Often billed alongside Trikk, Jimi Jules and Dixon. Next up: E1, London on Sat 12 Dec.
 
@@ -22,10 +22,10 @@
 - TBA - Parque de la Ciudad, CABA, Buenos Aires · Sat, 14 Nov 2026
 - Club Hípico de Santiago, Santiago · Sat, 14 Nov 2026
 - D-EDGE, Sao Paulo · Fri, 13 Nov 2026
-- Tama, Poznan · Sat, 7 Nov 2026
+- Slow Club- Other Side of Tama, Poznan · Sat, 7 Nov 2026
 
 ## Shares bills with
 
 Trikk, Jimi Jules, Dixon
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ame/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ame/)*

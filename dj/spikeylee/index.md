@@ -1,6 +1,6 @@
 # Spikey Lee
 
-Spikey Lee is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Toekomstmuziek, Amsterdam on Fri, 11 Dec 2026.
+Spikey Lee is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Toekomstmuziek, Amsterdam on Fri, 11 Dec 2026.
 
 Spikey Lee is a techno and house artist based in Netherlands, with 116 gigs on soundcheck across Amsterdam, Athens, Berlin and Bogotá and 20 more. Often billed alongside Lenard Klein, Laure Croft and DJ Petite. Next up: Toekomstmuziek, Amsterdam on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Spikey Lee is a techno and house artist based in Netherlands, with 116 gigs on s
 
 Lenard Klein, Laure Croft, DJ Petite
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/spikeylee/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spikeylee/)*

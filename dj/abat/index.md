@@ -1,6 +1,6 @@
 # ABAT
 
-ABAT is a Industrial and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Machines Venue, Cluj-napoca on Fri, 11 Dec 2026.
+ABAT is a Industrial and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Machines Venue, Cluj-napoca on Fri, 11 Dec 2026.
 
 ABAT is an industrial and techno artist, with 3 gigs on soundcheck across Cluj Napoca, London and Sofia. Often billed alongside Labåzuy, A2XBY and ALICE VR. Next up: Machines Venue, Cluj Napoca on Fri 11 Dec.
 
@@ -19,4 +19,4 @@ ABAT is an industrial and techno artist, with 3 gigs on soundcheck across Cluj N
 
 Labåzuy, A2XBY, ALICE VR
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/abat/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/abat/)*

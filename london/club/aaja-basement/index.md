@@ -1,6 +1,6 @@
 # Aaja Basement
 
-Aaja Basement is a music venue in London with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Corefusion X This Thing Of Ours - MERRY CORE-MAS" on Fri, 4 Dec 2026.
+Aaja Basement is a music venue in London with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Corefusion X This Thing Of Ours - MERRY CORE-MAS" on Fri, 4 Dec 2026.
 
 Aaja Basement is a music venue in London listed on soundcheck. 4 upcoming gigs, with line-ups including AMAR (UK), DELARA, Drinks On Me and fae (UK) and 2 more. See dates, start times and who's playing. 63 - 69 Deptford High Streeet, Basement of, accessed via Comet Place. SE8 4EP.
 
@@ -17,4 +17,4 @@ Aaja Basement is a music venue in London listed on soundcheck. 4 upcoming gigs, 
 
 63 - 69 Deptford High Streeet, Basement of, accessed via Comet Place. SE8 4EP, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/aaja-basement/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/aaja-basement/)*

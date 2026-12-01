@@ -1,6 +1,6 @@
 # LOU
 
-LOU is a music venue in Rotterdam with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "LOU x Kader w. Senč" on Fri, 4 Dec 2026.
+LOU is a music venue in Rotterdam with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "LOU x Kader w. Senč" on Fri, 4 Dec 2026.
 
 LOU is a music venue in Rotterdam listed on soundcheck. 6 upcoming gigs, with line-ups including Leesmion, Roy Lodder and select motion. See dates, start times and who's playing. Benthuizerstraat 94A,  3035 CR, Rotterdam, The Netherlands.
 
@@ -19,4 +19,4 @@ LOU is a music venue in Rotterdam listed on soundcheck. 6 upcoming gigs, with li
 
 Benthuizerstraat 94A,  3035 CR, Rotterdam, The Netherlands, Rotterdam
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/rotterdam/club/lou/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/rotterdam/club/lou/)*

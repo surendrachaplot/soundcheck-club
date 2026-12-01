@@ -1,6 +1,6 @@
 # Inner
 
-Inner is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Nulab Chengdu, Chengdu on Thu, 3 Dec 2026.
+Inner is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Nulab Chengdu, Chengdu on Thu, 3 Dec 2026.
 
 Inner is a techno and house artist based in Romania, with 34 gigs on soundcheck across Berlin, Bucharest, Buenos Aires and Chengdu and 2 more. Often billed alongside Clovis, Elli.on and Fanfarrosa. Next up: Nulab Chengdu, Chengdu on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Inner is a techno and house artist based in Romania, with 34 gigs on soundcheck 
 
 Clovis, Elli.on, Fanfarrosa
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/inner/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inner/)*

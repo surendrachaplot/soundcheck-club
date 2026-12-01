@@ -1,6 +1,6 @@
 # Red D
 
-Red D is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Charlatan, Ghent on Sat, 19 Dec 2026.
+Red D is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Charlatan, Ghent on Sat, 19 Dec 2026.
 
 Red D is a house and disco artist based in Belgium, with 63 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 1 more. Often billed alongside Phi Phi, WLC (BE) and His dudeness. Next up: Charlatan, Ghent on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Red D is a house and disco artist based in Belgium, with 63 gigs on soundcheck a
 
 Phi Phi, WLC (BE), His dudeness
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/redd/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/redd/)*

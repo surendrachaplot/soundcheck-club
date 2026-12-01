@@ -1,8 +1,8 @@
 # Vieze Asbak
 
-Vieze Asbak is a Techno and Hardcore artist with 16 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
+Vieze Asbak is a Techno and Hardcore artist with 17 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
 
-Vieze Asbak is a techno and hardcore artist based in Netherlands, with 130 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 54 more. Often billed alongside KRUELTY, KLOFAMA and Restricted. Next up: Zenith - Die Kulturhalle, Munich on Fri 4 Dec.
+Vieze Asbak is a techno and hardcore artist based in Netherlands, with 131 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 54 more. Often billed alongside KRUELTY, KLOFAMA and Restricted. Next up: Zenith - Die Kulturhalle, Munich on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -13,13 +13,13 @@ Vieze Asbak is a techno and hardcore artist based in Netherlands, with 130 gigs 
 | Sun, 6 Dec 2026 | París 15 | Malaga |
 | Fri, 18 Dec 2026 | Poolen | Copenhagen |
 | Sat, 19 Dec 2026 | Hallenstadion | Zurich |
+| Tue, 29 Dec 2026 | Index | Dublin |
 | Wed, 30 Dec 2026 | Brussels Expo | Brussels |
 | Thu, 31 Dec 2026 | Le Grand Dome | Paris |
 | Thu, 31 Dec 2026 | Cocoricò | North |
 | Tue, 5 Jan 2027 | Audiodrome | Turin |
 | Fri, 8 Jan 2027 | Airport Würzburg | Nürnberg |
 | Sun, 10 Jan 2027 | Razzmatazz | Barcelona |
-| Fri, 15 Jan 2027 | SEC Glasgow | Glasgow |
 
 ## Recently played
 
@@ -36,4 +36,4 @@ Vieze Asbak is a techno and hardcore artist based in Netherlands, with 130 gigs 
 
 KRUELTY, KLOFAMA, Restricted
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/viezeasbak/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viezeasbak/)*

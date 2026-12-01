@@ -1,6 +1,6 @@
 # Karlo Kurbel
 
-Karlo Kurbel is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Kater, Berlin on Sat, 12 Dec 2026.
+Karlo Kurbel is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kater, Berlin on Sat, 12 Dec 2026.
 
 Karlo Kurbel is a techno and house artist based in Germany, with 2 gigs on soundcheck across Berlin and Munich. Often billed alongside Aio, Anna Schreit and Annett Gapstream. Next up: Kater, Berlin on Sat 12 Dec.
 
@@ -15,4 +15,4 @@ Karlo Kurbel is a techno and house artist based in Germany, with 2 gigs on sound
 
 Aio, Anna Schreit, Annett Gapstream
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/karlokurbel/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karlokurbel/)*

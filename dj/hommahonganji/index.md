@@ -1,6 +1,6 @@
 # Homma Honganji
 
-Homma Honganji is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Knot, Tokyo on Thu, 3 Dec 2026.
+Homma Honganji is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Knot, Tokyo on Thu, 3 Dec 2026.
 
 Homma Honganji is a techno and electro artist based in Japan, with 17 gigs on soundcheck across Tokyo. Often billed alongside ksd6700, KASHIWAGI and DJ ¥anTo. Next up: Knot, Tokyo on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Homma Honganji is a techno and electro artist based in Japan, with 17 gigs on so
 
 ksd6700, KASHIWAGI, DJ ¥anTo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hommahonganji/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hommahonganji/)*

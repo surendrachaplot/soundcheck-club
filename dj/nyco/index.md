@@ -1,6 +1,6 @@
 # Nyco (FR)
 
-Nyco (FR) is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Aquabest, Eindhoven on Sat, 5 Jun 2027.
+Nyco (FR) is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Aquabest, Eindhoven on Sat, 5 Jun 2027.
 
 Nyco (FR) is a techno and hardcore artist based in France, with 23 gigs on soundcheck across Amsterdam, Berlin, Eindhoven and Frankfurt and 6 more. Often billed alongside KARAH, Aphøtic and Divasi. Next up: Aquabest, Eindhoven on Sat 5 Jun.
 
@@ -25,4 +25,4 @@ Nyco (FR) is a techno and hardcore artist based in France, with 23 gigs on sound
 
 KARAH, Aphøtic, Divasi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nyco/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nyco/)*

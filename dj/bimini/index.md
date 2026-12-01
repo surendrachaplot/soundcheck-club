@@ -1,6 +1,6 @@
 # Bimini
 
-Bimini is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Walthamstow Trades Hall, London on Sat, 19 Dec 2026.
+Bimini is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Walthamstow Trades Hall, London on Sat, 19 Dec 2026.
 
 Bimini is a house and techno artist based in United Kingdom, with 56 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brisbane and 21 more. Often billed alongside ABSOLUTE., Hannah Holland and Horse Meat Disco. Next up: Walthamstow Trades Hall, London on Sat 19 Dec.
 
@@ -28,4 +28,4 @@ Bimini is a house and techno artist based in United Kingdom, with 56 gigs on sou
 
 ABSOLUTE., Hannah Holland, Horse Meat Disco
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bimini/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bimini/)*

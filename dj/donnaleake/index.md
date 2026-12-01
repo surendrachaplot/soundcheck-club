@@ -1,6 +1,6 @@
 # Donna Leake
 
-Donna Leake is a Jazz and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at La Bellevilloise, Paris on Sat, 19 Dec 2026.
+Donna Leake is a Jazz and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at La Bellevilloise, Paris on Sat, 19 Dec 2026.
 
 Donna Leake is a jazz and funk / soul artist based in United Kingdom, with 90 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Barcelona and 29 more. Often billed alongside Haseeb Iqbal, Konduku and Suze Ijó. Next up: La Bellevilloise, Paris on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Donna Leake is a jazz and funk / soul artist based in United Kingdom, with 90 gi
 
 Haseeb Iqbal, Konduku, Suze Ijó
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/donnaleake/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donnaleake/)*

@@ -1,6 +1,6 @@
 # Daikanyama ORD.
 
-Daikanyama ORD. is a music venue in Tokyo with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "GEEK BAR presents 「C.S.C.S.」Vol.2" on Fri, 18 Dec 2026.
+Daikanyama ORD. is a music venue in Tokyo with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "GEEK BAR presents 「C.S.C.S.」Vol.2" on Fri, 18 Dec 2026.
 
 Daikanyama ORD. is a music venue in Tokyo listed on soundcheck. 2 upcoming gigs, with line-ups including 80KIDZ, Albino Sound, Kaori Watt and P-YAN and 2 more. See dates, start times and who's playing. za HOUSE 2F 1-34-17 ebisu-nishi shibuyaku tokyo.
 
@@ -15,4 +15,4 @@ Daikanyama ORD. is a music venue in Tokyo listed on soundcheck. 2 upcoming gigs,
 
 za HOUSE 2F 1-34-17 ebisu-nishi shibuyaku tokyo, Tokyo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/daikanyama-ord/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/daikanyama-ord/)*

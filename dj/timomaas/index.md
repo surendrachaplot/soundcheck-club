@@ -1,6 +1,6 @@
 # Timo Maas
 
-Timo Maas is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Mexico City on Fri, 11 Dec 2026.
+Timo Maas is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Mexico City on Fri, 11 Dec 2026.
 
 Timo Maas is a house and techno artist based in Germany, with 61 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brighton and 27 more. Often billed alongside Francesco Mami, Costax and Frankie Flowerz. Next up: TBA, Mexico City on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Timo Maas is a house and techno artist based in Germany, with 61 gigs on soundch
 
 Francesco Mami, Costax, Frankie Flowerz
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/timomaas/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/timomaas/)*

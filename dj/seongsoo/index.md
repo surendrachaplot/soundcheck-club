@@ -1,14 +1,15 @@
 # Seongsoo
 
-Seongsoo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Modeci, Seoul on Fri, 4 Dec 2026.
+Seongsoo is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Modeci, Seoul on Fri, 4 Dec 2026.
 
-Seongsoo is a techno and house artist based in South Korea, with 39 gigs on soundcheck across Seoul. Often billed alongside Cy Nico, Kim Jooyoung and Chae. Next up: Modeci, Seoul on Fri 4 Dec.
+Seongsoo is a techno and house artist based in South Korea, with 40 gigs on soundcheck across Seoul. Often billed alongside Cy Nico, Kim Jooyoung and Chae. Next up: Modeci, Seoul on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Modeci | Seoul |
+| Sat, 5 Dec 2026 | Department.en | Seoul |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Seongsoo is a techno and house artist based in South Korea, with 39 gigs on soun
 
 Cy Nico, Kim Jooyoung, Chae
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/seongsoo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/seongsoo/)*

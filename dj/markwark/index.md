@@ -1,6 +1,6 @@
 # Mark Wark
 
-Mark Wark is a Techno and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Malaga Sin City, Milan on Sun, 6 Dec 2026.
+Mark Wark is a Techno and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Malaga Sin City, Milan on Sun, 6 Dec 2026.
 
 Mark Wark is a techno and downtempo artist based in Italy, with 48 gigs on soundcheck across Bologna, Houston and Milan. Often billed alongside Zirko, Re Pigi and AllaDerivaLontano. Next up: Malaga Sin City, Milan on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ Mark Wark is a techno and downtempo artist based in Italy, with 48 gigs on sound
 
 Zirko, Re Pigi, AllaDerivaLontano
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/markwark/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/markwark/)*

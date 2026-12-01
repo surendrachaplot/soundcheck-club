@@ -1,6 +1,6 @@
 # Panteros666
 
-Panteros666 is a Trance and Techno artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Warehouse, Nantes on Fri, 4 Dec 2026.
+Panteros666 is a Trance and Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Warehouse, Nantes on Fri, 4 Dec 2026.
 
 Panteros666 is a trance and techno artist based in France, with 112 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 39 more. Often billed alongside Part Time Killer, Die Klar and TDJ. Next up: Warehouse, Nantes on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Panteros666 is a trance and techno artist based in France, with 112 gigs on soun
 
 Part Time Killer, Die Klar, TDJ
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/panteros666/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/panteros666/)*

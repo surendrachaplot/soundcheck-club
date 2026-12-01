@@ -1,6 +1,6 @@
 # Carla Schmitt
 
-Carla Schmitt is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hans Bunte Areal, Freiburg on Sat, 5 Dec 2026.
+Carla Schmitt is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hans Bunte Areal, Freiburg on Sat, 5 Dec 2026.
 
 Carla Schmitt is a techno and trance artist based in France, with 90 gigs on soundcheck across Barcelona, Basel, Berlin and Bordeaux and 27 more. Often billed alongside DURDENHAUER, KTK (DE) and Sam Paganini. Next up: Hans Bunte Areal, Freiburg on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Carla Schmitt is a techno and trance artist based in France, with 90 gigs on sou
 
 DURDENHAUER, KTK (DE), Sam Paganini
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carlaschmitt/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlaschmitt/)*

@@ -1,6 +1,6 @@
 # Prequel
 
-Prequel is a House and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Paradiso Music Room, Byron Bay on Thu, 31 Dec 2026.
+Prequel is a House and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Paradiso Music Room, Byron Bay on Thu, 31 Dec 2026.
 
 Prequel is a house and funk / soul artist, with 3 gigs on soundcheck across Byron Bay and Melbourne. Often billed alongside DJ Ingrid, DJ JNETT and Agent 86. Next up: Paradiso Music Room, Byron Bay on Thu 31 Dec.
 
@@ -19,4 +19,4 @@ Prequel is a house and funk / soul artist, with 3 gigs on soundcheck across Byro
 
 DJ Ingrid, DJ JNETT, Agent 86
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/prequel/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prequel/)*

@@ -1,6 +1,6 @@
 # Zulu
 
-Zulu is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at La Cova, Hamburg on Sat, 12 Dec 2026.
+Zulu is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at La Cova, Hamburg on Sat, 12 Dec 2026.
 
 Zulu is a techno and trance artist based in Colombia, with 54 gigs on soundcheck across Beijing, Berlin, Hamburg and Lyon and 5 more. Often billed alongside BNZN, Elon Bass and co:co. Next up: La Cova, Hamburg on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Zulu is a techno and trance artist based in Colombia, with 54 gigs on soundcheck
 
 BNZN, Elon Bass, co:co
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zulu/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zulu/)*

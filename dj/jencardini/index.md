@@ -1,8 +1,8 @@
 # Jen Cardini
 
-Jen Cardini is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bassiani, Tbilisi on Fri, 4 Dec 2026.
+Jen Cardini is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bassiani, Tbilisi on Fri, 4 Dec 2026.
 
-Jen Cardini is a techno and house artist based in France, with 297 gigs on soundcheck across Amsterdam, Antwerp, Athens and Auckland and 78 more. Often billed alongside Pablo Bozzi, BASHKKA and KI/KI. Next up: Bassiani, Tbilisi on Fri 4 Dec.
+Jen Cardini is a techno and house artist based in France, with 298 gigs on soundcheck across Amsterdam, Antwerp, Athens and Auckland and 78 more. Often billed alongside Pablo Bozzi, BASHKKA and KI/KI. Next up: Bassiani, Tbilisi on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Jen Cardini is a techno and house artist based in France, with 297 gigs on sound
 | Sat, 5 Dec 2026 | Arènes De Metz | East |
 | Fri, 11 Dec 2026 | Nitsa Club | Barcelona |
 | Sat, 12 Dec 2026 | Plano B | Porto |
+| Fri, 18 Dec 2026 | Silencio | Paris |
 | Sat, 19 Dec 2026 | 013 Poppodium | Netherlands |
 | Thu, 31 Dec 2026 | fabric | London |
 | Fri, 1 Jan 2027 | KREUZWERK | Berlin |
@@ -32,4 +33,4 @@ Jen Cardini is a techno and house artist based in France, with 297 gigs on sound
 
 Pablo Bozzi, BASHKKA, KI/KI
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jencardini/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jencardini/)*

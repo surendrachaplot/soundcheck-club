@@ -1,6 +1,6 @@
 # Autokinetic
 
-Autokinetic is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Red Sea Ethiopian Restaurant, Minneapolis/St Paul on Fri, 4 Dec 2026.
+Autokinetic is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Red Sea Ethiopian Restaurant, Minneapolis/St Paul on Fri, 4 Dec 2026.
 
 Autokinetic is a techno and house artist based in United States of America, with 11 gigs on soundcheck across Chicago, Minneapolis/St Paul, Minneapolis St Paul and New York City and 1 more. Often billed alongside Amy Pickett, Centrific and Paul Birken. Next up: The Red Sea Ethiopian Restaurant, Minneapolis/St Paul on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Autokinetic is a techno and house artist based in United States of America, with
 
 Amy Pickett, Centrific, Paul Birken
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/autokinetic/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/autokinetic/)*

@@ -1,13 +1,14 @@
 # Kaspiann
 
-Kaspiann is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Hall, Tallinn on Sat, 19 Dec 2026.
+Kaspiann is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 119, Berlin on Sat, 12 Dec 2026.
 
-Kaspiann is a techno and house artist based in Finland, with 43 gigs on soundcheck across Amsterdam, Basel, Helsinki and Milan and 4 more. Often billed alongside Emma Valtonen, DJ JVS and Jeku. Next up: Hall, Tallinn on Sat 19 Dec.
+Kaspiann is a techno and house artist based in Finland, with 44 gigs on soundcheck across Amsterdam, Basel, Berlin and Helsinki and 5 more. Often billed alongside Emma Valtonen, DJ JVS and Jeku. Next up: 119, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | 119 | Berlin |
 | Sat, 19 Dec 2026 | Hall | Tallinn |
 
 ## Recently played
@@ -25,4 +26,4 @@ Kaspiann is a techno and house artist based in Finland, with 43 gigs on soundche
 
 Emma Valtonen, DJ JVS, Jeku
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kaspiann/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaspiann/)*

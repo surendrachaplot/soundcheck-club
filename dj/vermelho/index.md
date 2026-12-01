@@ -1,13 +1,14 @@
 # Vermelho
 
-Vermelho is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Fortim CE, Brazil on Sat, 26 Dec 2026.
+Vermelho is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Matiz, Sao Paulo on Sat, 5 Dec 2026.
 
-Vermelho is a house and techno artist based in Brazil, with 83 gigs on soundcheck across Brazil, Buenos Aires, Mannheim and Rio de Janeiro and 1 more. Often billed alongside Paulete Lindacelva, DJ DUE and Zopelar. Next up: TBA - Fortim CE, Brazil on Sat 26 Dec.
+Vermelho is a house and techno artist based in Brazil, with 84 gigs on soundcheck across Brazil, Buenos Aires, Mannheim and Rio de Janeiro and 1 more. Often billed alongside Paulete Lindacelva, DJ DUE and Zopelar. Next up: Matiz, Sao Paulo on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Matiz | Sao Paulo |
 | Sat, 26 Dec 2026 | TBA - Fortim CE | Brazil |
 | Sat, 26 Dec 2026 | Canoa Quebrada Beach | Brazil |
 | Fri, 9 Apr 2027 | Mercado Livre Arena Pacaembu | Sao-paulo |
@@ -27,4 +28,4 @@ Vermelho is a house and techno artist based in Brazil, with 83 gigs on soundchec
 
 Paulete Lindacelva, DJ DUE, Zopelar
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vermelho/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vermelho/)*

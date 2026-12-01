@@ -1,6 +1,6 @@
 # Samirah
 
-Samirah is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at 93 Feet East, London on Fri, 11 Dec 2026.
+Samirah is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 93 Feet East, London on Fri, 11 Dec 2026.
 
 Samirah is a house and tech house artist, with 11 gigs on soundcheck across London. Often billed alongside ElectroPleasure, Adaje and BOA. Next up: 93 Feet East, London on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Samirah is a house and tech house artist, with 11 gigs on soundcheck across Lond
 
 ElectroPleasure, Adaje, BOA (1)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/samirah/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samirah/)*

@@ -1,6 +1,6 @@
 # Massi NPL
 
-Massi NPL is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Greyhound, London on Sun, 13 Dec 2026.
+Massi NPL is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Greyhound, London on Sun, 13 Dec 2026.
 
 Massi NPL is a techno and electronica artist, with 5 gigs on soundcheck across Hong Kong, London and New York City. Often billed alongside Alive Girl, Andy Garvey and Hostmigrate. Next up: The Greyhound, London on Sun 13 Dec.
 
@@ -21,4 +21,4 @@ Massi NPL is a techno and electronica artist, with 5 gigs on soundcheck across H
 
 Alive Girl, Andy Garvey, Hostmigrate
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/massinpl/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/massinpl/)*

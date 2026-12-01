@@ -1,6 +1,6 @@
 # INLIMEN
 
-INLIMEN is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The DBA, Manchester on Sat, 12 Dec 2026.
+INLIMEN is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The DBA, Manchester on Sat, 12 Dec 2026.
 
 INLIMEN is a techno and house artist based in United Kingdom, with 52 gigs on soundcheck across Amsterdam, Birmingham, Glasgow and Leeds and 8 more. Often billed alongside Arkane, Danny Roach and Mold Boutique. Next up: The DBA, Manchester on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ INLIMEN is a techno and house artist based in United Kingdom, with 52 gigs on so
 
 Arkane, Danny Roach, Mold Boutique
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/inlimen/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inlimen/)*

@@ -1,14 +1,15 @@
 # Andy C
 
-Andy C is a Drum & Bass and Jungle artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Warehouse, Leeds on Fri, 4 Dec 2026.
+Andy C is a Drum & Bass and Jungle artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Warehouse, Leeds on Fri, 4 Dec 2026.
 
-Andy C is a drum & bass and jungle artist based in United Kingdom, with 118 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Austin and 53 more. Often billed alongside Tonn Piper, Bou (UK) and Hybrid Minds. Next up: The Warehouse, Leeds on Fri 4 Dec.
+Andy C is a drum & bass and jungle artist based in United Kingdom, with 119 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Austin and 54 more. Often billed alongside Tonn Piper, Bou (UK) and Hybrid Minds. Next up: The Warehouse, Leeds on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | The Warehouse | Leeds |
+| Fri, 4 Dec 2026 | M-BIA | Berlin |
 | Sat, 5 Dec 2026 | XOYO | London |
 | Wed, 30 Dec 2026 | TBA - 433 Settlement Road , Kaiwaka, New Zealand 0573 | North-island |
 | Fri, 1 Jan 2027 | Langley Park | Perth |
@@ -32,4 +33,4 @@ Andy C is a drum & bass and jungle artist based in United Kingdom, with 118 gigs
 
 Tonn Piper, Bou (UK), Hybrid Minds
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/andyc/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andyc/)*

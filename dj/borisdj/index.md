@@ -1,8 +1,8 @@
 # Boris
 
-Boris is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Brooklyn, New York City on Fri, 4 Dec 2026.
+Boris is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Brooklyn, New York City on Fri, 4 Dec 2026.
 
-Boris is a techno and house artist based in Germany, with 262 gigs on soundcheck across Adelaide, Amsterdam, Athens and Auckland and 71 more. Often billed alongside BASHKKA, Massimiliano Pagliara and Roi Perez. Next up: TBA - Brooklyn, New York City on Fri 4 Dec.
+Boris is a techno and house artist based in Germany, with 263 gigs on soundcheck across Adelaide, Amsterdam, Athens and Auckland and 71 more. Often billed alongside BASHKKA, Massimiliano Pagliara and Roi Perez. Next up: TBA - Brooklyn, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Boris is a techno and house artist based in Germany, with 262 gigs on soundcheck
 | Sat, 12 Dec 2026 | Lofi | Amsterdam |
 | Sat, 19 Dec 2026 | Artheater | Cologne |
 | Thu, 31 Dec 2026 | TBA - Brooklyn | New York City |
+| Sat, 2 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 | Sat, 30 Jan 2027 | not/or/ius Club | Turin |
 | Sat, 30 Jan 2027 | not/or/ius Club | Turin |
 
@@ -30,4 +31,4 @@ Boris is a techno and house artist based in Germany, with 262 gigs on soundcheck
 
 BASHKKA, Massimiliano Pagliara, Roi Perez
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/borisdj/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/borisdj/)*

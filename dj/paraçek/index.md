@@ -1,8 +1,8 @@
 # Paraçek
 
-Paraçek is a Techno and Trance artist with 16 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Kalif Storch, Erfurt on Fri, 4 Dec 2026.
+Paraçek is a Techno and Trance artist with 17 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kalif Storch, Erfurt on Fri, 4 Dec 2026.
 
-Paraçek is a techno and trance artist based in Germany, with 224 gigs on soundcheck across Amsterdam, Austria, Barcelona and Bavaria and 32 more. Often billed alongside A.N.I., KLING&KLANG and Sabu!. Next up: Kalif Storch, Erfurt on Fri 4 Dec.
+Paraçek is a techno and trance artist based in Germany, with 225 gigs on soundcheck across Amsterdam, Austria, Barcelona and Bavaria and 32 more. Often billed alongside A.N.I., KLING&KLANG and Sabu!. Next up: Kalif Storch, Erfurt on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -36,4 +36,4 @@ Paraçek is a techno and trance artist based in Germany, with 224 gigs on soundc
 
 A.N.I., KLING&KLANG, Sabu!
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/paraçek/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paraçek/)*

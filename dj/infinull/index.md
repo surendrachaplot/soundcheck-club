@@ -1,6 +1,6 @@
 # INFINULL
 
-INFINULL is a Bass and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Cozmo Athens, Athens on Sat, 12 Dec 2026.
+INFINULL is a Bass and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cozmo Athens, Athens on Sat, 12 Dec 2026.
 
 INFINULL is a bass and drum & bass artist based in Greece, with 16 gigs on soundcheck across Athens. Often billed alongside Bllyz, Jetfu3l and Vrodex. Next up: Cozmo Athens, Athens on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ INFINULL is a bass and drum & bass artist based in Greece, with 16 gigs on sound
 
 Bllyz, Jetfu3l, Vrodex
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/infinull/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/infinull/)*

@@ -1,14 +1,16 @@
 # Yahaira
 
-Yahaira is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Flat HiFi Bar, Madrid on Fri, 11 Dec 2026.
+Yahaira is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Nubel, Madrid on Sun, 6 Dec 2026.
 
-Yahaira is a house and techno artist based in Spain, with 92 gigs on soundcheck across Barcelona, Berlin, Bogotá and Madrid and 4 more. Often billed alongside DIGUES, Certain People and David Ponziano. Next up: Flat HiFi Bar, Madrid on Fri 11 Dec.
+Yahaira is a house and techno artist based in Spain, with 94 gigs on soundcheck across Barcelona, Berlin, Bogotá and Madrid and 5 more. Often billed alongside DIGUES, Certain People and David Ponziano. Next up: Nubel, Madrid on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sun, 6 Dec 2026 | Nubel | Madrid |
 | Fri, 11 Dec 2026 | Flat HiFi Bar | Madrid |
+| Sat, 26 Dec 2026 | Oven Club | Valencia |
 
 ## Recently played
 
@@ -25,4 +27,4 @@ Yahaira is a house and techno artist based in Spain, with 92 gigs on soundcheck 
 
 DIGUES, Certain People, David Ponziano
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yahaira/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yahaira/)*

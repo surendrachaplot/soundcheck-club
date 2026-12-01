@@ -1,6 +1,6 @@
 # Hysope
 
-Hysope is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at C12, Brussels on Sat, 5 Dec 2026.
+Hysope is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at C12, Brussels on Sat, 5 Dec 2026.
 
 Hysope is a techno and house artist based in Belgium, with 33 gigs on soundcheck across Brussels. Often billed alongside JEKKAMAÏ, ATARAXY and Chris Youké. Next up: C12, Brussels on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Hysope is a techno and house artist based in Belgium, with 33 gigs on soundcheck
 
 JEKKAMAÏ, ATARAXY, Chris Youké
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hysope/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hysope/)*

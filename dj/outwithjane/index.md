@@ -1,6 +1,6 @@
 # OutWithJane
 
-OutWithJane is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Theresienstraße 2, Leipzig on Sun, 6 Dec 2026.
+OutWithJane is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Theresienstraße 2, Leipzig on Sun, 6 Dec 2026.
 
 OutWithJane is a house and techno artist based in Germany, with 17 gigs on soundcheck across Berlin, Dresden and Leipzig. Often billed alongside Larry Love, T.Schaui and Kalitos. Next up: TBA - Theresienstraße 2, Leipzig on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ OutWithJane is a house and techno artist based in Germany, with 17 gigs on sound
 
 Larry Love, T.Schaui, Kalitos
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/outwithjane/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/outwithjane/)*

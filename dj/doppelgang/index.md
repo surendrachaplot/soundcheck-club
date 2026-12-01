@@ -1,6 +1,6 @@
 # Doppelgang
 
-Doppelgang is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Golden Pudel Club, Hamburg on Sat, 5 Dec 2026.
+Doppelgang is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Golden Pudel Club, Hamburg on Sat, 5 Dec 2026.
 
 Doppelgang is a house and techno artist based in Netherlands, with 131 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 21 more. Often billed alongside TWIENA, Lola Edo and 36framez. Next up: Golden Pudel Club, Hamburg on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ Doppelgang is a house and techno artist based in Netherlands, with 131 gigs on s
 
 TWIENA, Lola Edo, 36framez
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/doppelgang/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/doppelgang/)*

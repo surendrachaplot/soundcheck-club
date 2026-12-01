@@ -1,6 +1,6 @@
 # Amaliah
 
-Amaliah is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Skatecafe, Amsterdam on Fri, 18 Dec 2026.
+Amaliah is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Skatecafe, Amsterdam on Fri, 18 Dec 2026.
 
 Amaliah is a house and techno artist based in United Kingdom, with 189 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 47 more. Often billed alongside Danielle (UK), NIKS and Call Super. Next up: Skatecafe, Amsterdam on Fri 18 Dec.
 
@@ -31,4 +31,4 @@ Amaliah is a house and techno artist based in United Kingdom, with 189 gigs on s
 
 Danielle (UK), NIKS, Call Super
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amaliah/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amaliah/)*

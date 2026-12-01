@@ -1,6 +1,6 @@
 # IULIATSKI
 
-IULIATSKI is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Das Viertel, Basel on Fri, 22 Jan 2027.
+IULIATSKI is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Das Viertel, Basel on Fri, 22 Jan 2027.
 
 IULIATSKI is a trance and techno artist based in Switzerland, with 7 gigs on soundcheck across Basel. Often billed alongside VXBZ, Bouncy Bongi and winneju. Next up: Das Viertel, Basel on Fri 22 Jan.
 
@@ -23,4 +23,4 @@ IULIATSKI is a trance and techno artist based in Switzerland, with 7 gigs on sou
 
 VXBZ, Bouncy Bongi, winneju
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/iuliatski/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iuliatski/)*

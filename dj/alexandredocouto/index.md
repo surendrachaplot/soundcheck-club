@@ -1,14 +1,15 @@
 # Alexandre Docouto
 
-Alexandre Docouto is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sun, 15 Nov 2026. Next at TBA - Address released to Shotgun ticket holders, Washington DC on Sat, 14 Nov 2026.
+Alexandre Docouto is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 618 DC, Washington DC on Fri, 11 Dec 2026.
 
-Alexandre Docouto is a house and deep house artist based in United States of America, with 6 gigs on soundcheck across Washington DC. Often billed alongside Chris Nitti, Hoppa and Armen Miran. Next up: TBA - Address released to Shotgun ticket holders, Washington DC on Sat 14 Nov.
+Alexandre Docouto is a house and deep house artist based in United States of America, with 8 gigs on soundcheck across Washington DC. Often billed alongside Chris Nitti, Hoppa and Andy Big. Next up: 618 DC, Washington DC on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 14 Nov 2026 | TBA - Address released to Shotgun ticket holders | Washington DC |
+| Fri, 11 Dec 2026 | 618 DC | Washington DC |
+| Sun, 13 Dec 2026 | 618 DC | Washington DC |
 
 ## Recently played
 
@@ -21,6 +22,6 @@ Alexandre Docouto is a house and deep house artist based in United States of Ame
 
 ## Shares bills with
 
-Chris Nitti, Hoppa, Armen Miran
+Chris Nitti, Hoppa, Andy Big
 
-*Updated Sun, 15 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alexandredocouto/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexandredocouto/)*

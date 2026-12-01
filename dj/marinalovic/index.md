@@ -1,13 +1,14 @@
 # Marina Lović
 
-Marina Lović is a Downtempo artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Eastway Baths, London on Sat, 5 Dec 2026.
+Marina Lović is a Club and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
 
-Marina Lović is a downtempo artist based in Australia, with 2 gigs on soundcheck across London. Often billed alongside Dolce Verde, Ben E and Char Char. Next up: Eastway Baths, London on Sat 5 Dec.
+Marina Lović is a club and downtempo artist based in Australia, with 3 gigs on soundcheck across London. Often billed alongside Dolce Verde, Harri Pepper and Neidex. Next up: The Cause, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | The Cause | London |
 | Sat, 5 Dec 2026 | Eastway Baths | London |
 
 ## Recently played
@@ -16,6 +17,6 @@ Marina Lović is a downtempo artist based in Australia, with 2 gigs on soundchec
 
 ## Shares bills with
 
-Dolce Verde, Ben E, Char Char
+Dolce Verde, Harri Pepper, Neidex
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marinalovic/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marinalovic/)*

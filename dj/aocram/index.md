@@ -1,14 +1,14 @@
 # Aöcram
 
-Aöcram is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 28 Nov 2026.
+Aöcram is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 5A, Lisbon on Sat, 5 Dec 2026.
 
-Aöcram is a techno and house artist, with 84 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Beijing and 32 more. Often billed alongside Amulador, Decoder and Hiroko Yamamura. Next up: Berghain | Panorama Bar | Säule, Berlin on Sat 28 Nov.
+Aöcram is a techno and house artist, with 85 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Beijing and 32 more. Often billed alongside Amulador, Decoder and Hiroko Yamamura. Next up: 5A, Lisbon on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Berghain / Panorama Bar / Säule | Berlin |
+| Sat, 5 Dec 2026 | 5A | Lisbon |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Aöcram is a techno and house artist, with 84 gigs on soundcheck across Amsterda
 
 Amulador, Decoder, Hiroko Yamamura
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aocram/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aocram/)*

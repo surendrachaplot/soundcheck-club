@@ -1,6 +1,6 @@
 # FLEDtokyo
 
-FLEDtokyo is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Débris, Tokyo on Wed, 2 Dec 2026.
+FLEDtokyo is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Débris, Tokyo on Wed, 2 Dec 2026.
 
 FLEDtokyo is a house and techno artist based in France, with 102 gigs on soundcheck across Tokyo. Often billed alongside kubo_ken_1_low, Incarnated Sound and Kajitsu. Next up: Débris, Tokyo on Wed 2 Dec.
 
@@ -26,4 +26,4 @@ FLEDtokyo is a house and techno artist based in France, with 102 gigs on soundch
 
 kubo_ken_1_low, Incarnated Sound, Kajitsu
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fledtokyo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fledtokyo/)*

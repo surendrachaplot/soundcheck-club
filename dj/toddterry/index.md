@@ -1,6 +1,6 @@
 # Todd Terry
 
-Todd Terry is a House and Tech House artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Armania Phuket, Thailand on Fri, 4 Dec 2026.
+Todd Terry is a House and Tech House artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Armania Phuket, Thailand on Fri, 4 Dec 2026.
 
 Todd Terry is a house and tech house artist based in United States of America, with 166 gigs on soundcheck across Amsterdam, Auckland, Bali and Barcelona and 38 more. Often billed alongside Janika Tenn, Ferreck Dawn and Melvo Baptiste. Next up: Armania Phuket, Thailand on Fri 4 Dec.
 
@@ -32,4 +32,4 @@ Todd Terry is a house and tech house artist based in United States of America, w
 
 Janika Tenn, Ferreck Dawn, Melvo Baptiste
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/toddterry/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toddterry/)*

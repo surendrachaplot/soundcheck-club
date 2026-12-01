@@ -1,6 +1,6 @@
 # Outset
 
-Outset is a music venue in Chicago with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "GorillaT" on Fri, 4 Dec 2026.
+Outset is a music venue in Chicago with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "GorillaT" on Fri, 4 Dec 2026.
 
 Outset is a music venue in Chicago listed on soundcheck. 6 upcoming gigs, with line-ups including Amtrac and UNKLE. See dates, start times and who's playing. 1675 N Elston Ave, Chicago, IL 60642.
 
@@ -19,4 +19,4 @@ Outset is a music venue in Chicago listed on soundcheck. 6 upcoming gigs, with l
 
 1675 N Elston Ave, Chicago, IL 60642, Chicago
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/chicago/club/outset/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/chicago/club/outset/)*

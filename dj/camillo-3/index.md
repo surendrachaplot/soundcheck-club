@@ -1,6 +1,6 @@
 # Camillo (3)
 
-Camillo (3) is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Masada, Milan on Sun, 6 Dec 2026.
+Camillo (3) is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Masada, Milan on Sun, 6 Dec 2026.
 
 Camillo is a techno and electronica artist based in Italy, with 7 gigs on soundcheck across Milan and Turin. Often billed alongside SIMI., ANDREA SALVAGGIO and Ace Vision. Next up: Masada, Milan on Sun 6 Dec.
 
@@ -23,4 +23,4 @@ Camillo is a techno and electronica artist based in Italy, with 7 gigs on soundc
 
 SIMI. (2), ANDREA SALVAGGIO, Ace Vision
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/camillo-3/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/camillo-3/)*

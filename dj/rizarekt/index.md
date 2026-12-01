@@ -1,6 +1,6 @@
 # RIZAREKT
 
-RIZAREKT is a Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Flinders, Sydney on Fri, 11 Dec 2026.
+RIZAREKT is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Flinders, Sydney on Fri, 11 Dec 2026.
 
 RIZAREKT is a techno artist based in Australia, with 3 gigs on soundcheck across Sydney. Often billed alongside I-SO, Bleach and Kit Kat. Next up: The Flinders, Sydney on Fri 11 Dec.
 
@@ -19,4 +19,4 @@ RIZAREKT is a techno artist based in Australia, with 3 gigs on soundcheck across
 
 I-SO, Bleach, Kit Kat
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rizarekt/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rizarekt/)*

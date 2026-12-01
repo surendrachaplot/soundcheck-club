@@ -1,6 +1,6 @@
 # tech-nas
 
-tech-nas is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Shibuya Club Ball, Tokyo on Sat, 19 Dec 2026.
+tech-nas is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Shibuya Club Ball, Tokyo on Sat, 19 Dec 2026.
 
 tech-nas is a techno and industrial artist based in Japan, with 18 gigs on soundcheck across London and Tokyo. Often billed alongside marimari, Kaori Watt and Saïra. Next up: Shibuya Club Ball, Tokyo on Sat 19 Dec.
 
@@ -27,4 +27,4 @@ tech-nas is a techno and industrial artist based in Japan, with 18 gigs on sound
 
 marimari, Kaori Watt, Saïra
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tech-nas/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tech-nas/)*

@@ -1,13 +1,15 @@
 # Steve Aoki
 
-Steve Aoki is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Panther Island Pavilion, Dallas-fort-worth on Fri, 23 Apr 2027.
+Steve Aoki is a House and Electro artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Arena Joondalup, Perth on Fri, 15 Jan 2027.
 
-Steve Aoki is a house and electro artist based in United States of America, with 74 gigs on soundcheck across Austin, Barcelona, Bogotá and Boston and 30 more. Often billed alongside Dimitri Vegas & Like Mike, Alesso and Alok. Next up: Panther Island Pavilion, Dallas Fort Worth on Fri 23 Apr.
+Steve Aoki is a house and electro artist based in United States of America, with 76 gigs on soundcheck across Adelaide, Austin, Barcelona and Bogotá and 32 more. Often billed alongside Dimitri Vegas & Like Mike, Alesso and Alok. Next up: Arena Joondalup, Perth on Fri 15 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 15 Jan 2027 | Arena Joondalup | Perth |
+| Sat, 23 Jan 2027 | Morphettville Racecourse | Adelaide |
 | Fri, 23 Apr 2027 | Panther Island Pavilion | Dallas-fort-worth |
 
 ## Recently played
@@ -25,4 +27,4 @@ Steve Aoki is a house and electro artist based in United States of America, with
 
 Dimitri Vegas & Like Mike, Alesso, Alok
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/steveaoki/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/steveaoki/)*

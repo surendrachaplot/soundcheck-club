@@ -1,6 +1,6 @@
 # Saktu
 
-Saktu is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Golden Gate, Berlin on Thu, 10 Dec 2026.
+Saktu is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Golden Gate, Berlin on Thu, 10 Dec 2026.
 
 Saktu is a house and minimal artist, with 14 gigs on soundcheck across Amsterdam, Barcelona and Berlin. Often billed alongside DJ Sandwich, Galu Bla and Just_Me. Next up: Golden Gate, Berlin on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Saktu is a house and minimal artist, with 14 gigs on soundcheck across Amsterdam
 
 DJ Sandwich, Galu Bla, Just_Me
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/saktu/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saktu/)*

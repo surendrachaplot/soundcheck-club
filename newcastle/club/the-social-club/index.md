@@ -1,14 +1,13 @@
 # The Social Club
 
-The Social Club is a music venue in Newcastle with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Tropiloco" on Mon, 30 Nov 2026.
+The Social Club is a music venue in Newcastle with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "CASA" on Fri, 4 Dec 2026.
 
-The Social Club is a music venue in Newcastle listed on soundcheck. 10 upcoming gigs. See dates, start times and who's playing. 28-32 Collingwood Street, Newcastle upon Tyne, NE1 1JF, United Kingdom.
+The Social Club is a music venue in Newcastle listed on soundcheck. 9 upcoming gigs. See dates, start times and who's playing. 28-32 Collingwood Street, Newcastle upon Tyne, NE1 1JF, United Kingdom.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Mon, 30 Nov 2026 | Tropiloco |  |
 | Fri, 4 Dec 2026 | CASA |  |
 | Sat, 5 Dec 2026 | Shake Saturdays |  |
 | Mon, 7 Dec 2026 | Tropiloco |  |
@@ -23,4 +22,4 @@ The Social Club is a music venue in Newcastle listed on soundcheck. 10 upcoming 
 
 28-32 Collingwood Street, Newcastle upon Tyne, NE1 1JF, United Kingdom, Newcastle
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newcastle/club/the-social-club/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/newcastle/club/the-social-club/)*

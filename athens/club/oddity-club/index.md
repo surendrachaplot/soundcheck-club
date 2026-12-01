@@ -1,6 +1,6 @@
 # Oddity Club
 
-Oddity Club is a music venue in Athens with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Exilium presents Pawlowski" on Fri, 11 Dec 2026.
+Oddity Club is a music venue in Athens with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Exilium presents Pawlowski" on Fri, 11 Dec 2026.
 
 Oddity Club is a music venue in Athens listed on soundcheck. 6 upcoming gigs, with line-ups including Adiel, Archangel, CHEX and Clowl and 2 more. See dates, start times and who's playing. Iraklidon 61, Athina 118 54.
 
@@ -19,4 +19,4 @@ Oddity Club is a music venue in Athens listed on soundcheck. 6 upcoming gigs, wi
 
 Iraklidon 61, Athina 118 54, Athens
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/athens/club/oddity-club/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/athens/club/oddity-club/)*

@@ -1,6 +1,6 @@
 # ROOFTOP at Rooftop Palermo,
 
-ROOFTOP at Rooftop Palermo, on Sat 19 Dec, Buenos Aires. 1 artist: Maxi Vega. Progressive House. See the line-up on soundcheck.
+ROOFTOP at Rooftop Palermo, on Sat 19 Dec, Buenos Aires. 2 artists: Maxi Vega and Tomas De Marco. Progressive House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,5 +11,6 @@ ROOFTOP at Rooftop Palermo, on Sat 19 Dec, Buenos Aires. 1 artist: Maxi Vega. Pr
 ## Line-up
 
 - Maxi Vega
+- Tomas De Marco
 
 *Source: [soundcheck](https://soundcheck.club/e/2595726-rooftop-at-rooftop-palermo/)*

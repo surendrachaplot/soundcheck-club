@@ -1,6 +1,6 @@
 # Pianeti Sintetici
 
-Pianeti Sintetici is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Arca, Milan on Fri, 4 Dec 2026.
+Pianeti Sintetici is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Arca, Milan on Fri, 4 Dec 2026.
 
 Pianeti Sintetici is a techno and experimental artist based in Italy, with 25 gigs on soundcheck across Amsterdam, Barcelona, Bologna and Florence and 7 more. Often billed alongside ojoo, Konduku and Cortex of Light. Next up: Arca, Milan on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Pianeti Sintetici is a techno and experimental artist based in Italy, with 25 gi
 
 ojoo, Konduku, Cortex of Light
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pianetisintetici/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pianetisintetici/)*

@@ -1,6 +1,6 @@
 # Nathalie Seres
 
-Nathalie Seres is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bassiani, Tbilisi on Thu, 31 Dec 2026.
+Nathalie Seres is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bassiani, Tbilisi on Thu, 31 Dec 2026.
 
 Nathalie Seres is a house and techno artist based in Germany, with 80 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgium and 18 more. Often billed alongside Steffi, DJ Senc and Adiel. Next up: Bassiani, Tbilisi on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Nathalie Seres is a house and techno artist based in Germany, with 80 gigs on so
 
 Steffi, DJ Senc, Adiel
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nathalieseres/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nathalieseres/)*

@@ -1,6 +1,6 @@
 # NIHASA (2)
 
-NIHASA (2) is a Jungle and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at 1990, Glasgow on Sat, 19 Dec 2026.
+NIHASA (2) is a Jungle and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 1990, Glasgow on Sat, 19 Dec 2026.
 
 NIHASA is a jungle and drum & bass artist, with 9 gigs on soundcheck across Glasgow. Often billed alongside Aiolos, DRUMA and Darkcore Truth. Next up: 1990, Glasgow on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ NIHASA is a jungle and drum & bass artist, with 9 gigs on soundcheck across Glas
 
 Aiolos, DRUMA, Darkcore Truth
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nihasa-2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nihasa-2/)*

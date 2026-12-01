@@ -1,6 +1,6 @@
 # AAMEE
 
-AAMEE is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Eiger Studios, Leeds on Fri, 18 Dec 2026.
+AAMEE is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Eiger Studios, Leeds on Fri, 18 Dec 2026.
 
 AAMEE is a techno and acid artist based in United Kingdom, with 2 gigs on soundcheck across Leeds. Often billed alongside BUTCHABOI, Indigo and Primal. Next up: Eiger Studios, Leeds on Fri 18 Dec.
 
@@ -18,4 +18,4 @@ AAMEE is a techno and acid artist based in United Kingdom, with 2 gigs on soundc
 
 BUTCHABOI, Indigo, Primal
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aamee/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aamee/)*

@@ -1,6 +1,6 @@
 # Sonny Kane
 
-Sonny Kane is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at 93 Feet East, London on Thu, 31 Dec 2026.
+Sonny Kane is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 93 Feet East, London on Thu, 31 Dec 2026.
 
 Sonny Kane is a house and tech house artist based in United Kingdom, with 5 gigs on soundcheck across Amsterdam and London. Often billed alongside G CHASE, HARTY and Mazos. Next up: 93 Feet East, London on Thu 31 Dec.
 
@@ -21,4 +21,4 @@ Sonny Kane is a house and tech house artist based in United Kingdom, with 5 gigs
 
 G CHASE, HARTY, Mazos
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sonnykane/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sonnykane/)*

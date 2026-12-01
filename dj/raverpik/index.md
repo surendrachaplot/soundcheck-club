@@ -1,6 +1,6 @@
 # RaverPik
 
-RaverPik is a Trance and Techno artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at objekt klein a, Dresden on Fri, 18 Dec 2026.
+RaverPik is a Trance and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at objekt klein a, Dresden on Fri, 18 Dec 2026.
 
 RaverPik is a trance and techno artist based in Germany, with 120 gigs on soundcheck across Amsterdam, Austria, Basel and Berlin and 22 more. Often billed alongside Sabu!, The Jakob Sister and Blame the Booker. Next up: objekt klein a, Dresden on Fri 18 Dec.
 
@@ -29,4 +29,4 @@ RaverPik is a trance and techno artist based in Germany, with 120 gigs on soundc
 
 Sabu!, The Jakob Sister, Blame the Booker
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/raverpik/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raverpik/)*

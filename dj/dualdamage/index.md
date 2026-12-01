@@ -1,6 +1,6 @@
 # Dual Damage
 
-Dual Damage is a Hardcore and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
+Dual Damage is a Hardcore and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
 
 Dual Damage is a hardcore and techno artist based in Netherlands, with 37 gigs on soundcheck across Antwerp, Budapest, Cologne and Düsseldorf and 18 more. Often billed alongside Angerfist, Paul Elstak and Da Tweekaz. Next up: Zenith - Die Kulturhalle, Munich on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Dual Damage is a hardcore and techno artist based in Netherlands, with 37 gigs o
 
 Angerfist, Paul Elstak, Da Tweekaz
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dualdamage/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dualdamage/)*

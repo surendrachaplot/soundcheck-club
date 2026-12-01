@@ -1,14 +1,15 @@
 # Gigi Testa
 
-Gigi Testa is a House and Balearic artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Basic Club, Naples on Sat, 5 Dec 2026.
+Gigi Testa is a House and Balearic artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Basic Club, Naples on Sat, 5 Dec 2026.
 
-Gigi Testa is a house and balearic artist based in Italy, with 46 gigs on soundcheck across Amsterdam, Athens, Belgrade and Berlin and 12 more. Often billed alongside Davide D'Amico, Antal and Fabrizio Fattore. Next up: Basic Club, Naples on Sat 5 Dec.
+Gigi Testa is a house and balearic artist based in Italy, with 47 gigs on soundcheck across Amsterdam, Athens, Belgrade and Berlin and 12 more. Often billed alongside Davide D'Amico, Antal and Fabrizio Fattore. Next up: Basic Club, Naples on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Basic Club | Naples |
+| Fri, 18 Dec 2026 | Audioteca | Naples |
 | Fri, 25 Dec 2026 | Karmakoma | Belgrade |
 
 ## Recently played
@@ -26,4 +27,4 @@ Gigi Testa is a house and balearic artist based in Italy, with 46 gigs on soundc
 
 Davide D'Amico, Antal, Fabrizio Fattore
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gigitesta/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gigitesta/)*

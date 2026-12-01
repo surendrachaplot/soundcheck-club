@@ -1,14 +1,15 @@
 # MOTA
 
-MOTA is a Techno and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Supermercat Gotico, Barcelona on Thu, 3 Dec 2026.
+MOTA is a Techno and Drum & Bass artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Supermercat Gotico, Barcelona on Thu, 3 Dec 2026.
 
-MOTA is a techno and drum & bass artist based in Spain, with 198 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 13 more. Often billed alongside Maduk, Javi gOn and BACO. Next up: The Supermercat Gotico, Barcelona on Thu 3 Dec.
+MOTA is a techno and drum & bass artist based in Spain, with 199 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 13 more. Often billed alongside Maduk, Javi gOn and BACO. Next up: The Supermercat Gotico, Barcelona on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | The Supermercat Gotico | Barcelona |
+| Sat, 26 Dec 2026 | Bridge 48 | Barcelona |
 | Sun, 27 Dec 2026 | Klokgebouw | Eindhoven |
 
 ## Recently played
@@ -26,4 +27,4 @@ MOTA is a techno and drum & bass artist based in Spain, with 198 gigs on soundch
 
 Maduk, Javi gOn, BACO
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mota/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mota/)*

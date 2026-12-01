@@ -1,6 +1,6 @@
 # Jorkes
 
-Jorkes is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at BASEMENT, New York City on Fri, 11 Dec 2026.
+Jorkes is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at BASEMENT, New York City on Fri, 11 Dec 2026.
 
 Jorkes is a house and techno artist based in Greece, with 156 gigs on soundcheck across Amsterdam, Athens, Berlin and Brussels and 15 more. Often billed alongside TiZiAN (DE), Massimiliano Pagliara and Rumi de Baires. Next up: BASEMENT, New York City on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Jorkes is a house and techno artist based in Greece, with 156 gigs on soundcheck
 
 TiZiAN (DE), Massimiliano Pagliara, Rumi de Baires
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jorkes/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jorkes/)*

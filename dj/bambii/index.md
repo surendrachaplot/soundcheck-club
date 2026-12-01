@@ -1,13 +1,14 @@
 # Bambii
 
-Bambii is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Oxford Art Factory, Sydney on Fri, 11 Dec 2026.
+Bambii is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Turbo422, Melbourne on Sat, 5 Dec 2026.
 
-Bambii is a techno and house artist based in Canada, with 115 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 29 more. Often billed alongside Young Teesh, Nino Brown and Nia Archives. Next up: Oxford Art Factory, Sydney on Fri 11 Dec.
+Bambii is a techno and house artist based in Canada, with 116 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 29 more. Often billed alongside Young Teesh, Nino Brown and Nia Archives. Next up: Turbo422, Melbourne on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Turbo422 | Melbourne |
 | Fri, 11 Dec 2026 | Oxford Art Factory | Sydney |
 | Fri, 11 Dec 2026 | The Lower Third | London |
 | Thu, 31 Dec 2026 | TBA - Il Mercato Centrale | Melbourne |
@@ -28,4 +29,4 @@ Bambii is a techno and house artist based in Canada, with 115 gigs on soundcheck
 
 Young Teesh, Nino Brown (2), Nia Archives
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bambii/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bambii/)*

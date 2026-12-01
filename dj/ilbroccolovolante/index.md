@@ -1,6 +1,6 @@
 # ilbroccolovolante
 
-ilbroccolovolante is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Renate, Berlin on Fri, 11 Dec 2026.
+ilbroccolovolante is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Renate, Berlin on Fri, 11 Dec 2026.
 
 ilbroccolovolante is a house and techno artist based in Italy, with 84 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bratislava and 7 more. Often billed alongside Kidcat, zikade and materia hache. Next up: Renate, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ ilbroccolovolante is a house and techno artist based in Italy, with 84 gigs on s
 
 Kidcat, zikade, materia hache
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ilbroccolovolante/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ilbroccolovolante/)*

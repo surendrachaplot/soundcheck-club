@@ -1,14 +1,15 @@
 # Meat
 
-Meat is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at K39, Frankfurt on Thu, 31 Dec 2026.
+Meat is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at K39, Frankfurt on Thu, 31 Dec 2026.
 
-Meat is a house and techno artist based in Germany, with 72 gigs on soundcheck across Amsterdam, Berlin, Chicago and Cologne and 4 more. Often billed alongside Cinthie, Robert Drewek and Eva Crystaltips. Next up: K39, Frankfurt on Thu 31 Dec.
+Meat is a house and techno artist based in Germany, with 73 gigs on soundcheck across Amsterdam, Berlin, Chicago and Cologne and 4 more. Often billed alongside Cinthie, Robert Drewek and Eva Crystaltips. Next up: K39, Frankfurt on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 31 Dec 2026 | K39 | Frankfurt |
+| Sat, 2 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Meat is a house and techno artist based in Germany, with 72 gigs on soundcheck a
 
 Cinthie, Robert Drewek, Eva Crystaltips
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djmeat/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmeat/)*

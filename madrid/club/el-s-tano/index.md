@@ -1,6 +1,6 @@
 # EL SÓTANO
 
-EL SÓTANO is a music venue in Madrid with 24 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "SHE BEATS: Pájaro Negro, Brisa Then, Eva Levy" on Thu, 3 Dec 2026.
+EL SÓTANO is a music venue in Madrid with 24 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "SHE BEATS: Pájaro Negro, Brisa Then, Eva Levy" on Thu, 3 Dec 2026.
 
 EL SÓTANO is a music venue in Madrid listed on soundcheck. 24 upcoming gigs, with line-ups including Aida Blanco, Allisson Nunes, Arok Shiva and Asora and 2 more. See dates, start times and who's playing. Calle de las Maldonadas, 6, 28005 Madrid, España.
 
@@ -23,4 +23,4 @@ EL SÓTANO is a music venue in Madrid listed on soundcheck. 24 upcoming gigs, wi
 
 Calle de las Maldonadas, 6, 28005 Madrid, España, Madrid
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/el-s-tano/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/el-s-tano/)*

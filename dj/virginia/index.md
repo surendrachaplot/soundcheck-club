@@ -1,14 +1,15 @@
 # Virginia
 
-Virginia is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at RADION, Amsterdam on Fri, 18 Dec 2026.
+Virginia is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at RADION, Amsterdam on Fri, 18 Dec 2026.
 
-Virginia is a house and techno artist based in Germany, with 258 gigs on soundcheck across Amsterdam, Athens, Atlanta and Bali and 64 more. Often billed alongside AMEX (UK), APP and Alaska. Next up: RADION, Amsterdam on Fri 18 Dec.
+Virginia is a house and techno artist based in Germany, with 259 gigs on soundcheck across Amsterdam, Athens, Atlanta and Bali and 64 more. Often billed alongside AMEX (UK), APP and Alaska. Next up: RADION, Amsterdam on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | RADION | Amsterdam |
+| Fri, 1 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Virginia is a house and techno artist based in Germany, with 258 gigs on soundch
 
 AMEX (UK), APP, Alaska (2)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/virginia/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/virginia/)*

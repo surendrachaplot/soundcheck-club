@@ -1,6 +1,6 @@
 # CLAVD
 
-CLAVD is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at WDM, Hannover on Sat, 5 Dec 2026.
+CLAVD is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at WDM, Hannover on Sat, 5 Dec 2026.
 
 CLAVD is a techno and house artist based in Germany, with 39 gigs on soundcheck across Berlin, Hamburg, Hannover and Paris. Often billed alongside Aztronom, J-DEK and Lenn Reich. Next up: WDM, Hannover on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ CLAVD is a techno and house artist based in Germany, with 39 gigs on soundcheck 
 
 Aztronom, J-DEK, Lenn Reich
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/clavd/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clavd/)*

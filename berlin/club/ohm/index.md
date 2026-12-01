@@ -1,6 +1,6 @@
 # OHM
 
-OHM is a music venue in Berlin with 12 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Zel at OHM" on Thu, 3 Dec 2026.
+OHM is a music venue in Berlin with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Zel at OHM" on Thu, 3 Dec 2026.
 
 OHM is a music venue in Berlin listed on soundcheck. 12 upcoming gigs, with line-ups including Alex Tomb, Andrew James Gustav, Anja Schneider and Ayū and 2 more. See dates, start times and who's playing. Köpenicker Str. 70, 10179 Berlin, Germany.
 
@@ -23,4 +23,4 @@ OHM is a music venue in Berlin listed on soundcheck. 12 upcoming gigs, with line
 
 Köpenicker Str. 70, 10179 Berlin, Germany, Berlin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/ohm/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/ohm/)*

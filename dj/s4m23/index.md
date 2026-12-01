@@ -1,8 +1,8 @@
 # S4M23
 
-S4M23 is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Paragon, New York City on Fri, 4 Dec 2026.
+S4M23 is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Paragon, New York City on Fri, 4 Dec 2026.
 
-S4M23 is a techno and house artist based in United States of America, with 89 gigs on soundcheck across Athens, Austin, Berlin and Boston and 9 more. Often billed alongside Mike Servito, Lauren Flax and Miss Parker. Next up: Paragon, New York City on Fri 4 Dec.
+S4M23 is a techno and house artist based in United States of America, with 90 gigs on soundcheck across Athens, Austin, Berlin and Boston and 9 more. Often billed alongside Mike Servito, Lauren Flax and Miss Parker. Next up: Paragon, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -17,16 +17,16 @@ S4M23 is a techno and house artist based in United States of America, with 89 gi
 ## Recently played
 
 - Signal, New York City · Thu, 5 Nov 2026
+- MotorCity Wine, Detroit · Mon, 2 Nov 2026
 - crobar, Cleveland · Sat, 31 Oct 2026
 - TBA - 1624 U St NW, Washington DC · Fri, 16 Oct 2026
 - Nowadays, New York City · Thu, 15 Oct 2026
 - Club Rawhide, New York City · Sat, 10 Oct 2026
 - BASEMENT, New York City · Sat, 3 Oct 2026
 - Green Room NYC, New York City · Fri, 2 Oct 2026
-- TBA, New York City · Fri, 25 Sept 2026
 
 ## Shares bills with
 
 Mike Servito, Lauren Flax, Miss Parker
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/s4m23/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/s4m23/)*

@@ -1,6 +1,6 @@
 # Mati Amoretti
 
-Mati Amoretti is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bulbul Berlin, Berlin on Sat, 5 Dec 2026.
+Mati Amoretti is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bulbul Berlin, Berlin on Sat, 5 Dec 2026.
 
 Mati Amoretti is a house and deep house artist based in Argentina, with 30 gigs on soundcheck across Berlin and Madrid. Often billed alongside oulcan, Nacho Carbajal and Tom Pavicich. Next up: Bulbul Berlin, Berlin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Mati Amoretti is a house and deep house artist based in Argentina, with 30 gigs 
 
 oulcan, Nacho Carbajal, Tom Pavicich
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/matiamoretti/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matiamoretti/)*

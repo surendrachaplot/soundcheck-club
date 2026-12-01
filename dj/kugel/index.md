@@ -1,8 +1,8 @@
 # Kugel
 
-Kugel is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Nyapi, Seoul on Thu, 17 Dec 2026.
+Kugel is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Nyapi, Seoul on Thu, 17 Dec 2026.
 
-Kugel is a techno and house artist based in South Korea, with 196 gigs on soundcheck across Bangkok, Chengdu, Hanoi and Ho Chi Minh City and 11 more. Often billed alongside Sunday Lee, RTRP and Gumi. Next up: Nyapi, Seoul on Thu 17 Dec.
+Kugel is a techno and house artist based in South Korea, with 198 gigs on soundcheck across Bangkok, Chengdu, Hanoi and Ho Chi Minh City and 11 more. Often billed alongside Sunday Lee, RTRP and Gumi. Next up: Nyapi, Seoul on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -17,13 +17,13 @@ Kugel is a techno and house artist based in South Korea, with 196 gigs on soundc
 - Pawnshop, Taipei · Sat, 21 Nov 2026
 - RASA, Singapore · Fri, 20 Nov 2026
 - Apotheka, Manila · Sat, 14 Nov 2026
+- Kockiri, Seoul · Wed, 11 Nov 2026
 - Nué Seoul, Seoul · Sat, 7 Nov 2026
 - Nué Seoul, Seoul · Sat, 7 Nov 2026
-- Modeci, Seoul · Sat, 31 Oct 2026
-- Nué Seoul, Seoul · Sat, 31 Oct 2026
+- Nyapi, Seoul · Fri, 6 Nov 2026
 
 ## Shares bills with
 
 Sunday Lee, RTRP, Gumi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kugel/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kugel/)*

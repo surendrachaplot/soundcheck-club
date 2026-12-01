@@ -1,6 +1,6 @@
 # Q35 WAREHOUSE
 
-Q35 WAREHOUSE is a music venue in Turin with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "DJ Hell hosted by EAR\WAX" on Mon, 7 Dec 2026.
+Q35 WAREHOUSE is a music venue in Turin with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "DJ Hell hosted by EAR\WAX" on Mon, 7 Dec 2026.
 
 Q35 WAREHOUSE is a music venue in Turin listed on soundcheck. 5 upcoming gigs, with line-ups including Adiel, Blawan, Derrick May and Ellen Allien and 2 more. See dates, start times and who's playing. Lungo Dora Firenze 131/A.
 
@@ -18,4 +18,4 @@ Q35 WAREHOUSE is a music venue in Turin listed on soundcheck. 5 upcoming gigs, w
 
 Lungo Dora Firenze 131/A, Turin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/turin/club/q35-warehouse/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/turin/club/q35-warehouse/)*

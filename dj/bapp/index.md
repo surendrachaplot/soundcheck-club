@@ -1,6 +1,6 @@
 # BAPP
 
-BAPP is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at D-EDGE, Sao Paulo on Thu, 31 Dec 2026.
+BAPP is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at D-EDGE, Sao Paulo on Thu, 31 Dec 2026.
 
 BAPP is a tech house and house artist based in Brazil, with 15 gigs on soundcheck across Rio de Janeiro and Sao Paulo. Often billed alongside Adnan Sharif, Spuri and Anderson Noise. Next up: D-EDGE, Sao Paulo on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ BAPP is a tech house and house artist based in Brazil, with 15 gigs on soundchec
 
 Adnan Sharif, Spuri, Anderson Noise
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bapp/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bapp/)*

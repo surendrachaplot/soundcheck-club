@@ -1,6 +1,6 @@
 # Dan Shake
 
-Dan Shake is a House and Disco artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Thuishaven, Amsterdam on Sun, 6 Dec 2026.
+Dan Shake is a House and Disco artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Thuishaven, Amsterdam on Sun, 6 Dec 2026.
 
 Dan Shake is a house and disco artist based in United Kingdom, with 214 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Austria and 54 more. Often billed alongside Eliza Rose, MiNNA and Eats Everything. Next up: Thuishaven, Amsterdam on Sun 6 Dec.
 
@@ -31,4 +31,4 @@ Dan Shake is a house and disco artist based in United Kingdom, with 214 gigs on 
 
 Eliza Rose, MiNNA, Eats Everything
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/danshake/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danshake/)*

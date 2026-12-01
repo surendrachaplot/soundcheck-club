@@ -1,6 +1,6 @@
 # Trypdø
 
-Trypdø is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - KING KTV, Chicago on Sat, 5 Dec 2026.
+Trypdø is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - KING KTV, Chicago on Sat, 5 Dec 2026.
 
 Trypdø is a techno and hardcore artist based in Ireland, with 29 gigs on soundcheck across Beijing, Belfast, Berlin and Chicago and 6 more. Often billed alongside GØNA, The Jakob Sister and X&trick. Next up: TBA - KING KTV, Chicago on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Trypdø is a techno and hardcore artist based in Ireland, with 29 gigs on soundc
 
 GØNA, The Jakob Sister, X&trick
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/trypdo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trypdo/)*

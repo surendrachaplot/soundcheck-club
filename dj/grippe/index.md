@@ -1,14 +1,15 @@
 # Grippe
 
-Grippe is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sensorium, Berlin on Wed, 9 Dec 2026.
+Grippe is a Tech House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sensorium, Berlin on Wed, 9 Dec 2026.
 
-Grippe is a tech house and techno artist based in Germany, with 17 gigs on soundcheck across Berlin. Often billed alongside Bee Lincoln, Viktor Kampf and C.R.MINE. Next up: Sensorium, Berlin on Wed 9 Dec.
+Grippe is a tech house and techno artist based in Germany, with 18 gigs on soundcheck across Berlin. Often billed alongside Viktor Kampf, Bee Lincoln and C.R.MINE. Next up: Sensorium, Berlin on Wed 9 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 9 Dec 2026 | Sensorium | Berlin |
+| Fri, 1 Jan 2027 | Sensorium | Berlin |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Grippe is a tech house and techno artist based in Germany, with 17 gigs on sound
 
 ## Shares bills with
 
-Bee Lincoln, Viktor Kampf, C.R.MINE
+Viktor Kampf, Bee Lincoln, C.R.MINE
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/grippe/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grippe/)*

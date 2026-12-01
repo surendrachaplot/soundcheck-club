@@ -1,6 +1,6 @@
 # DJ Ingrid
 
-DJ Ingrid is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Arts Factory Byron Bay, Byron Bay on Sat, 5 Dec 2026.
+DJ Ingrid is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Arts Factory Byron Bay, Byron Bay on Sat, 5 Dec 2026.
 
 DJ Ingrid is a house and techno artist based in Australia, with 51 gigs on soundcheck across Byron Bay, Melbourne and Sydney. Often billed alongside Ryan Berkeley, DJ JNETT and Mikekon. Next up: The Arts Factory Byron Bay, Byron Bay on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ DJ Ingrid is a house and techno artist based in Australia, with 51 gigs on sound
 
 Ryan Berkeley, DJ JNETT, Mikekon
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djingrid/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djingrid/)*

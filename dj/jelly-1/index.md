@@ -1,6 +1,6 @@
 # JELLY
 
-JELLY is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Laak, The Hague on Fri, 18 Dec 2026.
+JELLY is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Laak, The Hague on Fri, 18 Dec 2026.
 
 JELLY is a techno and house artist based in Netherlands, with 43 gigs on soundcheck across Amsterdam, Mexico City, Paris and Rotterdam and 3 more. Often billed alongside Jeans (NL), Jetti and Irena Stanisic. Next up: Laak, The Hague on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ JELLY is a techno and house artist based in Netherlands, with 43 gigs on soundch
 
 Jeans (NL), Jetti, Irena Stanisic
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jelly-1/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jelly-1/)*

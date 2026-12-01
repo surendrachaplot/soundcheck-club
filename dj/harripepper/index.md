@@ -1,13 +1,14 @@
 # Harri Pepper
 
-Harri Pepper is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Eastway Baths, London on Sat, 5 Dec 2026.
+Harri Pepper is a House and Disco artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
 
-Harri Pepper is a house and techno artist based in United Kingdom, with 76 gigs on soundcheck across Berlin, Bristol, Glasgow and Istanbul and 7 more. Often billed alongside Lukas Wigflex, Millie McKee and Rosie Ama. Next up: Eastway Baths, London on Sat 5 Dec.
+Harri Pepper is a house and disco artist based in United Kingdom, with 77 gigs on soundcheck across Berlin, Bristol, Glasgow and Istanbul and 7 more. Often billed alongside Lukas Wigflex, Michelle Manetti and Millie McKee. Next up: The Cause, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | The Cause | London |
 | Sat, 5 Dec 2026 | Eastway Baths | London |
 | Sat, 19 Dec 2026 | NDR2 Red Room | London |
 | Thu, 31 Dec 2026 | TBA - Dailes Theatre | Latvia |
@@ -26,6 +27,6 @@ Harri Pepper is a house and techno artist based in United Kingdom, with 76 gigs 
 
 ## Shares bills with
 
-Lukas Wigflex, Millie McKee, Rosie Ama
+Lukas Wigflex, Michelle Manetti, Millie McKee
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/harripepper/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/harripepper/)*

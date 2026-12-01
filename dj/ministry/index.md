@@ -1,6 +1,6 @@
 # Ministry
 
-Ministry is a New Wave and EBM artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Glass House, Los Angeles on Sun, 24 Jan 2027.
+Ministry is a New Wave and EBM artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Glass House, Los Angeles on Sun, 24 Jan 2027.
 
 Ministry is a new wave and ebm artist, with 5 gigs on soundcheck across Chicago, Detroit, Los Angeles and Sheffield and 1 more. Often billed alongside Nitzer Ebb, Damascus Knives and Depeche Mode. Next up: The Glass House, Los Angeles on Sun 24 Jan.
 
@@ -21,4 +21,4 @@ Ministry is a new wave and ebm artist, with 5 gigs on soundcheck across Chicago,
 
 Nitzer Ebb, Damascus Knives, Depeche Mode
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ministry/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ministry/)*

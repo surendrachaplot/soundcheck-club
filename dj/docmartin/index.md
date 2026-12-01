@@ -1,8 +1,8 @@
 # Doc Martin
 
-Doc Martin is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at XuXa, Austin on Sat, 12 Dec 2026.
+Doc Martin is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at XuXa, Austin on Sat, 12 Dec 2026.
 
-Doc Martin is a house and techno artist based in United States of America, with 108 gigs on soundcheck across Amsterdam, Austin, Baltimore and California and 23 more. Often billed alongside DJ M3, DJ Sneak and Mark Farina. Next up: XuXa, Austin on Sat 12 Dec.
+Doc Martin is a house and techno artist based in United States of America, with 109 gigs on soundcheck across Amsterdam, Austin, Baltimore and California and 23 more. Often billed alongside DJ M3, DJ Sneak and Mark Farina. Next up: XuXa, Austin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Doc Martin is a house and techno artist based in United States of America, with 
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | XuXa | Austin |
 | Fri, 1 Jan 2027 | The Great Northern | San Francisco/Oakland |
+| Sat, 23 Jan 2027 | Flash | Washington DC |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Doc Martin is a house and techno artist based in United States of America, with 
 
 DJ M3, DJ Sneak, Mark Farina
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/docmartin/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/docmartin/)*

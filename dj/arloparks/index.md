@@ -1,6 +1,6 @@
 # Arlo Parks
 
-Arlo Parks is a Techno and R&B artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Los Globos, Los Angeles on Sat, 12 Dec 2026.
+Arlo Parks is a Techno and R&B artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Los Globos, Los Angeles on Sat, 12 Dec 2026.
 
 Arlo Parks is a techno and r&b artist based in United Kingdom, with 10 gigs on soundcheck across Berlin, Bristol, Budapest and Copenhagen and 5 more. Often billed alongside BASHKKA, Lil Silva and Oscar Farrell. Next up: Los Globos, Los Angeles on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Arlo Parks is a techno and r&b artist based in United Kingdom, with 10 gigs on s
 
 BASHKKA, Lil Silva, Oscar Farrell
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/arloparks/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arloparks/)*

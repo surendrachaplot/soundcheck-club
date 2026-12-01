@@ -1,13 +1,14 @@
 # Aleromaze
 
-Aleromaze is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Old Market Hove/Brighton, South-east on Sat, 17 Apr 2027.
+Aleromaze is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Blue Velvet, Berlin on Fri, 1 Jan 2027.
 
-Aleromaze is a techno and trance artist based in United Kingdom, with 8 gigs on soundcheck across Brighton, London and South East. Often billed alongside Cage, Jack Jeffrey and Lola (UK). Next up: The Old Market Hove/Brighton, South East on Sat 17 Apr.
+Aleromaze is a techno and trance artist based in United Kingdom, with 9 gigs on soundcheck across Berlin, Brighton, London and South East. Often billed alongside Cage, Jack Jeffrey and Lola (UK). Next up: Blue Velvet, Berlin on Fri 1 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 1 Jan 2027 | Blue Velvet | Berlin |
 | Sat, 17 Apr 2027 | The Old Market Hove/Brighton | South-east |
 
 ## Recently played
@@ -24,4 +25,4 @@ Aleromaze is a techno and trance artist based in United Kingdom, with 8 gigs on 
 
 Cage (1), Jack Jeffrey, Lola (UK)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aleromaze/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aleromaze/)*

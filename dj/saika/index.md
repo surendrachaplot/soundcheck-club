@@ -1,8 +1,8 @@
 # SAIKA
 
-SAIKA is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at OST, Berlin on Fri, 4 Dec 2026.
+SAIKA is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OST, Berlin on Fri, 4 Dec 2026.
 
-SAIKA is a techno and trance artist based in Germany, with 45 gigs on soundcheck across Basel, Berlin, Freiburg and Hamburg and 7 more. Often billed alongside Lola Cerise, DJ Cringey and dasstudach. Next up: OST, Berlin on Fri 4 Dec.
+SAIKA is a techno and trance artist based in Germany, with 46 gigs on soundcheck across Basel, Berlin, Freiburg and Hamburg and 7 more. Often billed alongside Lola Cerise, DJ Cringey and dasstudach. Next up: OST, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ SAIKA is a techno and trance artist based in Germany, with 45 gigs on soundcheck
 | Sat, 5 Dec 2026 | Zenith - Die Kulturhalle | Munich |
 | Sat, 12 Dec 2026 | Edelfettwerk | Hamburg |
 | Wed, 30 Dec 2026 | MUENZE | Berlin |
+| Sun, 28 Feb 2027 | Zenith - Die Kulturhalle | Munich |
 | Sun, 7 Mar 2027 | KREUZWERK | Berlin |
 
 ## Recently played
@@ -29,4 +30,4 @@ SAIKA is a techno and trance artist based in Germany, with 45 gigs on soundcheck
 
 Lola Cerise, DJ Cringey, dasstudach
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/saika/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saika/)*

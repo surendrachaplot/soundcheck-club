@@ -1,6 +1,6 @@
 # Q'hey
 
-Q'hey is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at R Lounge, Tokyo on Fri, 1 Jan 2027.
+Q'hey is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at R Lounge, Tokyo on Fri, 1 Jan 2027.
 
 Q'hey is a techno and house artist based in Japan, with 53 gigs on soundcheck across Taipei and Tokyo. Often billed alongside Takami, Drunken Kong and ATT. Next up: R Lounge, Tokyo on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Q'hey is a techno and house artist based in Japan, with 53 gigs on soundcheck ac
 
 Takami, Drunken Kong, ATT
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/qhey/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/qhey/)*

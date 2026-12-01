@@ -1,6 +1,6 @@
 # DJ APU
 
-DJ APU is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Macadam, Nantes on Fri, 18 Dec 2026.
+DJ APU is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Macadam, Nantes on Fri, 18 Dec 2026.
 
 DJ APU is a house and trance artist based in France, with 2 gigs on soundcheck across Nantes and Strasbourg. Often billed alongside Badray, Canelle Doublekick and Kandelissa. Next up: Macadam, Nantes on Fri 18 Dec.
 
@@ -18,4 +18,4 @@ DJ APU is a house and trance artist based in France, with 2 gigs on soundcheck a
 
 Badray, Canelle Doublekick, Kandelissa
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djapu/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djapu/)*

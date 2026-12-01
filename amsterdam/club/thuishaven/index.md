@@ -1,6 +1,6 @@
 # Thuishaven
 
-Thuishaven is a music venue in Amsterdam with 19 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "05 DEC - Thuishaven with Bart Skils 5HRS" on Sat, 5 Dec 2026.
+Thuishaven is a music venue in Amsterdam with 19 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "05 DEC - Thuishaven with Bart Skils 5HRS" on Sat, 5 Dec 2026.
 
 Thuishaven is a music venue in Amsterdam listed on soundcheck. 19 upcoming gigs, with line-ups including FAUSTO, Alexander Koning, Alfredo and Alignment and 2 more. See dates, start times and who's playing. Contactweg 68, 1014BW, Amsterdam, Nederland.
 
@@ -23,4 +23,4 @@ Thuishaven is a music venue in Amsterdam listed on soundcheck. 19 upcoming gigs,
 
 Contactweg 68, 1014BW, Amsterdam, Nederland, Amsterdam
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/thuishaven/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/thuishaven/)*

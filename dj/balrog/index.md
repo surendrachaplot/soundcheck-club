@@ -1,6 +1,6 @@
 # Balrog
 
-Balrog is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Golden Lion, Manchester on Fri, 1 Jan 2027.
+Balrog is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Golden Lion, Manchester on Fri, 1 Jan 2027.
 
 Balrog is a techno and house artist based in United Kingdom, with 46 gigs on soundcheck across Belfast, Berlin, Copenhagen and Krakow and 6 more. Often billed alongside Aero, Habgud and INLIMEN. Next up: The Golden Lion, Manchester on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Balrog is a techno and house artist based in United Kingdom, with 46 gigs on sou
 
 Aero (1), Habgud, INLIMEN
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/balrog/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/balrog/)*

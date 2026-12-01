@@ -1,17 +1,18 @@
 # Alain Hellion
 
-Alain Hellion is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Sat, 14 Nov 2026. Next at Terraza Catedral, Mexico City on Sat, 14 Nov 2026.
+Alain Hellion is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Terraza Catedral, Mexico City on Sat, 5 Dec 2026.
 
-Alain Hellion is a house and minimal artist based in Mexico, with 66 gigs on soundcheck across Amsterdam, Berlin and Mexico City. Often billed alongside heSAWyou, Timid Boy and Enrique Góngora. Next up: Terraza Catedral, Mexico City on Sat 14 Nov.
+Alain Hellion is a house and minimal artist based in Mexico, with 67 gigs on soundcheck across Amsterdam, Berlin and Mexico City. Often billed alongside heSAWyou, Timid Boy and Enrique Góngora. Next up: Terraza Catedral, Mexico City on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 14 Nov 2026 | Terraza Catedral | Mexico City |
+| Sat, 5 Dec 2026 | Terraza Catedral | Mexico City |
 
 ## Recently played
 
+- Terraza Catedral, Mexico City · Sat, 14 Nov 2026
 - Terraza Catedral, Mexico City · Sat, 17 Oct 2026
 - Terraza Catedral, Mexico City · Sat, 3 Oct 2026
 - Terraza Catedral, Mexico City · Sat, 26 Sept 2026
@@ -19,10 +20,9 @@ Alain Hellion is a house and minimal artist based in Mexico, with 66 gigs on sou
 - Terraza Catedral, Mexico City · Sat, 5 Sept 2026
 - Terraza Catedral, Mexico City · Sat, 29 Aug 2026
 - Terraza Catedral, Mexico City · Sat, 15 Aug 2026
-- Terraza Catedral, Mexico City · Fri, 24 Jul 2026
 
 ## Shares bills with
 
 heSAWyou, Timid Boy, Enrique Góngora
 
-*Updated Sat, 14 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alainhellion/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alainhellion/)*

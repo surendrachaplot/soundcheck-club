@@ -1,6 +1,6 @@
 # Unbekannt
 
-Unbekannt is a Techno and New Wave artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Melkweg, Amsterdam on Tue, 12 Jan 2027.
+Unbekannt is a Techno and New Wave artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Melkweg, Amsterdam on Tue, 12 Jan 2027.
 
 Unbekannt is a techno and new wave artist based in Italy, with 21 gigs on soundcheck across Amsterdam, Barcelona, Bogotá and Budapest and 10 more. Often billed alongside Valentinø, GCOD and The Unborn Child. Next up: Melkweg, Amsterdam on Tue 12 Jan.
 
@@ -25,4 +25,4 @@ Unbekannt is a techno and new wave artist based in Italy, with 21 gigs on soundc
 
 Valentinø, GCOD, The Unborn Child
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/unbekannt/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unbekannt/)*

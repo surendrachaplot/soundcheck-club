@@ -1,6 +1,6 @@
 # Noise Mafia
 
-Noise Mafia is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at 8 Marvila, Lisbon on Tue, 1 Dec 2026.
+Noise Mafia is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 8 Marvila, Lisbon on Tue, 1 Dec 2026.
 
 Noise Mafia is a techno and trance artist based in Colombia, with 95 gigs on soundcheck across Amsterdam, Barcelona, Basel and Belfast and 38 more. Often billed alongside PETERBLUE, Adrian Mills and Afem Syko. Next up: 8 Marvila, Lisbon on Tue 1 Dec.
 
@@ -29,4 +29,4 @@ Noise Mafia is a techno and trance artist based in Colombia, with 95 gigs on sou
 
 PETERBLUE, Adrian Mills, Afem Syko
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/noisemafia/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noisemafia/)*

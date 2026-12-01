@@ -1,6 +1,6 @@
 # KI/KI
 
-KI/KI is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Coliseo Medplus, Bogot on Fri, 4 Dec 2026.
+KI/KI is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Coliseo Medplus, Bogot on Fri, 4 Dec 2026.
 
 KI/KI is a techno and house artist based in Netherlands, with 238 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 80 more. Often billed alongside DJ Gigola, Anetha and Funk Tribu. Next up: Coliseo Medplus, Bogot on Fri 4 Dec.
 
@@ -33,4 +33,4 @@ KI/KI is a techno and house artist based in Netherlands, with 238 gigs on soundc
 
 DJ Gigola, Anetha, Funk Tribu
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ki-ki/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ki-ki/)*

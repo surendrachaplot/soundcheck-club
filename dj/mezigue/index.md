@@ -1,6 +1,6 @@
 # Mézigue
 
-Mézigue is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Petit CAB, Marseille on Fri, 18 Dec 2026.
+Mézigue is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Petit CAB, Marseille on Fri, 18 Dec 2026.
 
 Mézigue is a house and techno artist based in France, with 66 gigs on soundcheck across Bordeaux, Brussels, Dublin and Geneva and 13 more. Often billed alongside Mad Rey, GGGG and Belaria. Next up: Petit CAB, Marseille on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Mézigue is a house and techno artist based in France, with 66 gigs on soundchec
 
 Mad Rey, GGGG, Belaria
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mezigue/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mezigue/)*

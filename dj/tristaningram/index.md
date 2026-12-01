@@ -1,6 +1,6 @@
 # Tristan Ingram
 
-Tristan Ingram is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Broadcaster, London on Thu, 31 Dec 2026.
+Tristan Ingram is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Broadcaster, London on Thu, 31 Dec 2026.
 
 Tristan Ingram is a house and tech house artist based in United Kingdom, with 37 gigs on soundcheck across Ibiza and London. Often billed alongside Bongo Ben, Alex P and Brandon Block. Next up: The Broadcaster, London on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Tristan Ingram is a house and tech house artist based in United Kingdom, with 37
 
 Bongo Ben, Alex P, Brandon Block
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tristaningram/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tristaningram/)*

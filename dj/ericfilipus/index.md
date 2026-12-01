@@ -1,6 +1,6 @@
 # Eric Filipus
 
-Eric Filipus is a Ambient and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Post Bar, Helsinki on Sun, 20 Dec 2026.
+Eric Filipus is a Ambient and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Post Bar, Helsinki on Sun, 20 Dec 2026.
 
 Eric Filipus is an ambient and techno artist based in Finland, with 21 gigs on soundcheck across Amsterdam, Barcelona and Helsinki. Often billed alongside Feral, Joshi and Kaspiann. Next up: Post Bar, Helsinki on Sun 20 Dec.
 
@@ -25,4 +25,4 @@ Eric Filipus is an ambient and techno artist based in Finland, with 21 gigs on s
 
 Feral, Joshi, Kaspiann
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ericfilipus/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ericfilipus/)*

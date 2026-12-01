@@ -1,6 +1,6 @@
 # Pure Girl
 
-Pure Girl is a Club and Hardcore artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Greyhound, London on Thu, 31 Dec 2026.
+Pure Girl is a Club and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Greyhound, London on Thu, 31 Dec 2026.
 
 Pure Girl is a club and hardcore artist based in United Kingdom, with 12 gigs on soundcheck across Barcelona, Edinburgh, Glasgow and Leeds and 2 more. Often billed alongside DV60, FKA Hardcore and HUNTRESS. Next up: The Greyhound, London on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Pure Girl is a club and hardcore artist based in United Kingdom, with 12 gigs on
 
 DV60, FKA Hardcore, HUNTRESS
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/puregirl/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/puregirl/)*

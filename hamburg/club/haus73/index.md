@@ -1,6 +1,6 @@
 # Haus73
 
-Haus73 is a music venue in Hamburg with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Hotline Bliss - Kältebus Soliparty (House)" on Fri, 4 Dec 2026.
+Haus73 is a music venue in Hamburg with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Hotline Bliss - Kältebus Soliparty (House)" on Fri, 4 Dec 2026.
 
 Haus73 is a music venue in Hamburg listed on soundcheck. 7 upcoming gigs, with line-ups including Adrian Prepaid, Bailey Brown, Ellen Trenn and Enchanted Rhythms and 2 more. See dates, start times and who's playing. Schulterblatt 73, 20357 Hamburg, Germany.
 
@@ -20,4 +20,4 @@ Haus73 is a music venue in Hamburg listed on soundcheck. 7 upcoming gigs, with l
 
 Schulterblatt 73, 20357 Hamburg, Germany, Hamburg
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/haus73/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/haus73/)*

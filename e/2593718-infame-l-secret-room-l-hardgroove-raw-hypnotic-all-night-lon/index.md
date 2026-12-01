@@ -1,6 +1,6 @@
 # INFAME l SECRET ROOM l HARDGROOVE / RAW / HYPNOTIC ALL NIGHT LONG at City Hall
 
-INFAME l SECRET ROOM l HARDGROOVE / RAW / HYPNOTIC ALL NIGHT LONG at City Hall on Tue 15 Dec, Barcelona. 2 artists: INFAME (MX) and Marcelo Demarco. Hardcore. See the line-up on soundcheck.
+INFAME l SECRET ROOM l HARDGROOVE / RAW / HYPNOTIC ALL NIGHT LONG at City Hall on Tue 15 Dec, Barcelona. 2 artists: INFAME (MX) and Marcelo Demarco. Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

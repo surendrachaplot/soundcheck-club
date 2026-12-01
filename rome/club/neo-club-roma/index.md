@@ -1,6 +1,6 @@
 # NEO CLUB ROMA
 
-NEO CLUB ROMA is a music venue in Rome with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "IMMACULATE" on Mon, 7 Dec 2026.
+NEO CLUB ROMA is a music venue in Rome with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "IMMACULATE" on Mon, 7 Dec 2026.
 
 NEO CLUB ROMA is a music venue in Rome listed on soundcheck. 3 upcoming gigs, with line-ups including Daniel Dee, Flavio Rago, Marco Rea and Max Beat and 2 more. See dates, start times and who's playing. Via degli Argonauti 18, 00154 Roma (RM), Italy.
 
@@ -16,4 +16,4 @@ NEO CLUB ROMA is a music venue in Rome listed on soundcheck. 3 upcoming gigs, wi
 
 Via degli Argonauti 18, 00154 Roma (RM), Italy, Rome
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/rome/club/neo-club-roma/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/rome/club/neo-club-roma/)*

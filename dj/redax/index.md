@@ -1,6 +1,6 @@
 # Redax
 
-Redax is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Warehouse TBA, Detroit on Sat, 12 Dec 2026.
+Redax is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Warehouse TBA, Detroit on Sat, 12 Dec 2026.
 
 Redax is a techno and house artist based in Lebanon, with 45 gigs on soundcheck across Detroit. Often billed alongside Pariz, Kassak and KICK (DET). Next up: TBA - Warehouse TBA, Detroit on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Redax is a techno and house artist based in Lebanon, with 45 gigs on soundcheck 
 
 Pariz, Kassak, KICK (DET)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/redax/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/redax/)*

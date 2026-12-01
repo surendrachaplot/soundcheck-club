@@ -1,15 +1,15 @@
 # The Berkeley Suite
 
-The Berkeley Suite is a music venue in Glasgow with 26 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is a gig on Thu, 3 Dec 2026.
+The Berkeley Suite is a music venue in Glasgow with 27 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is a gig on Thu, 3 Dec 2026.
 
-The Berkeley Suite is a music venue in Glasgow listed on soundcheck. 26 upcoming gigs, with line-ups including Al Kent, Austin Ato, BEMZ and BETH and 2 more. See dates, start times and who's playing. 237 North Street; Glasgow, G3 7DL, Scotland, United Kingdom.
+The Berkeley Suite is a music venue in Glasgow listed on soundcheck. 27 upcoming gigs, with line-ups including Al Kent, Austin Ato, BEMZ and BETH and 2 more. See dates, start times and who's playing. 237 North Street; Glasgow, G3 7DL, Scotland, United Kingdom.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | Gig |  |
-| Thu, 3 Dec 2026 | GEMS: FREE PARTY |  |
+| Thu, 3 Dec 2026 | GEMS: FREE PARTY ft Orla Halligan, Sasha Mac, Olly Pope, Rory P & Dylan Cherrault | Orla Halligan |
 | Fri, 4 Dec 2026 | Co-Accused with The Hacker | Co-Accused, The Hacker |
 | Sat, 5 Dec 2026 | A Love From Outer Space |  |
 | Wed, 9 Dec 2026 | The Berkeley Suite presents: THE GLASGOW WAY | BEMZ (2), BETH, Carmen Baía, Gourlay |
@@ -23,4 +23,4 @@ The Berkeley Suite is a music venue in Glasgow listed on soundcheck. 26 upcoming
 
 237 North Street; Glasgow, G3 7DL, Scotland, United Kingdom, Glasgow
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/the-berkeley-suite/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/the-berkeley-suite/)*

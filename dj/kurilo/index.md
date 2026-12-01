@@ -1,6 +1,6 @@
 # Kurilo
 
-Kurilo is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Signal, New-york-city on Fri, 4 Dec 2026.
+Kurilo is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Signal, New-york-city on Fri, 4 Dec 2026.
 
 Kurilo is a house and techno artist based in Ukraine, with 134 gigs on soundcheck across Atlanta, Berlin, Boston and Cleveland and 11 more. Often billed alongside J. Richards, Mazko A and CAMILLA. Next up: Signal, New York City on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Kurilo is a house and techno artist based in Ukraine, with 134 gigs on soundchec
 
 J. Richards, Mazko A, CAMILLA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kurilo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kurilo/)*

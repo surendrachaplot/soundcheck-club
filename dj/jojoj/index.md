@@ -1,6 +1,6 @@
 # jojoj
 
-jojoj is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at teller, Seoul on Sat, 12 Dec 2026.
+jojoj is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at teller, Seoul on Sat, 12 Dec 2026.
 
 jojoj is a techno and house artist based in Netherlands, with 9 gigs on soundcheck across Amsterdam, Paris, Seoul and The Hague. Often billed alongside 751, Amaliah and BASHKKA. Next up: teller, Seoul on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ jojoj is a techno and house artist based in Netherlands, with 9 gigs on soundche
 
 751, Amaliah, BASHKKA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jojoj/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jojoj/)*

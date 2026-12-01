@@ -1,6 +1,6 @@
 # Tori
 
-Tori is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Flinders, Sydney on Sat, 19 Dec 2026.
+Tori is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Flinders, Sydney on Sat, 19 Dec 2026.
 
 Tori is a techno and acid artist based in Spain, with 33 gigs on soundcheck across London, Madrid, Mexico City and Sydney. Often billed alongside Pulpix, KHAOS IN ORDER and I-SO. Next up: The Flinders, Sydney on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Tori is a techno and acid artist based in Spain, with 33 gigs on soundcheck acro
 
 Pulpix, KHAOS IN ORDER, I-SO
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tori/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tori/)*

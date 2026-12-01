@@ -1,8 +1,8 @@
 # V0RTIC
 
-V0RTIC is a Dub Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - DTLA, Los Angeles on Wed, 9 Dec 2026.
+V0RTIC is a Trance and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - DTLA, Los Angeles on Wed, 9 Dec 2026.
 
-V0RTIC is a dub techno and minimal artist based in United States of America, with 1 gig on soundcheck across Los Angeles. Often billed alongside S.I.M and YERKO. Next up: TBA - DTLA, Los Angeles on Wed 9 Dec.
+V0RTIC is a trance and dub techno artist based in United States of America, with 2 gigs on soundcheck across Los Angeles. Often billed alongside AEREA, Orly Gal and S.I.M. Next up: TBA - DTLA, Los Angeles on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -10,8 +10,12 @@ V0RTIC is a dub techno and minimal artist based in United States of America, wit
 | --- | --- | --- |
 | Wed, 9 Dec 2026 | TBA - DTLA | Los Angeles |
 
+## Recently played
+
+- TBA, Los Angeles · Fri, 13 Nov 2026
+
 ## Shares bills with
 
-S.I.M, YERKO
+AEREA, Orly Gal, S.I.M
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/v0rtic/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/v0rtic/)*

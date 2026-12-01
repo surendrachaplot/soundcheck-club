@@ -1,14 +1,15 @@
 # DJ Equipment
 
-DJ Equipment is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kauz, Zurich on Thu, 31 Dec 2026.
+DJ Equipment is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kauz, Zurich on Thu, 31 Dec 2026.
 
-DJ Equipment is a house and techno artist based in Switzerland, with 34 gigs on soundcheck across Berlin, Bristol, Hamburg and Zurich. Often billed alongside Luka (CH), Bonnie OK and Jenny Cara. Next up: Kauz, Zurich on Thu 31 Dec.
+DJ Equipment is a house and techno artist based in Switzerland, with 35 gigs on soundcheck across Berlin, Bristol, Hamburg and Zurich. Often billed alongside Luka (CH), Bonnie OK and Jenny Cara. Next up: Kauz, Zurich on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 31 Dec 2026 | Kauz | Zurich |
+| Fri, 1 Jan 2027 | Kauz | Zurich |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ DJ Equipment is a house and techno artist based in Switzerland, with 34 gigs on 
 
 Luka (CH), Bonnie OK, Jenny Cara
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djequipment/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djequipment/)*

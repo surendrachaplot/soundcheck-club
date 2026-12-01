@@ -1,6 +1,6 @@
 # 油九周年派对 OIL 9 Year Anniversary-Day 2 at OIL Club
 
-油九周年派对 OIL 9 Year Anniversary-Day 2 at OIL Club on Sat 5 Dec, Shenzhen. 14 artists: ADEAD, Ben Huang, Daniel Power and DJ 86 and 10 more. Club. See the line-up on soundcheck.
+油九周年派对 OIL 9 Year Anniversary-Day 2 at OIL Club on Sat 5 Dec, Shenzhen. 12 artists: ADEAD, Ben Huang, Daniel Power and DJ 86 and 8 more. Club. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -16,12 +16,10 @@
 - DJ 86
 - Fatalis
 - Foambb
-- Funkie
 - Jascer
 - Mohemann
 - NEBULAE
 - PUNX
-- vampoleez
 - Warmchainss
 - zzm (2)
 

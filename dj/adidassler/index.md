@@ -1,8 +1,8 @@
 # Adi Dassler
 
-Adi Dassler is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Die Halle, Stuttgart on Sat, 5 Dec 2026.
+Adi Dassler is a Techno and Tech House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Die Halle, Stuttgart on Sat, 5 Dec 2026.
 
-Adi Dassler is a techno and tech house artist based in Germany, with 105 gigs on soundcheck across Baden W Rttemberg, Cologne, Frankfurt and Freiburg and 3 more. Often billed alongside Sid_Porwal, Tonino and Magia Mafia. Next up: Die Halle, Stuttgart on Sat 5 Dec.
+Adi Dassler is a techno and tech house artist based in Germany, with 106 gigs on soundcheck across Baden W Rttemberg, Cologne, Frankfurt and Freiburg and 3 more. Often billed alongside Sid_Porwal, Tonino and Magia Mafia. Next up: Die Halle, Stuttgart on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Adi Dassler is a techno and tech house artist based in Germany, with 105 gigs on
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Die Halle | Stuttgart |
 | Fri, 11 Dec 2026 | Caverno | Zurich |
+| Sat, 12 Dec 2026 | Kowalski | Stuttgart |
 | Thu, 17 Dec 2026 | Climax-Institutes | Stuttgart |
 
 ## Recently played
@@ -27,4 +28,4 @@ Adi Dassler is a techno and tech house artist based in Germany, with 105 gigs on
 
 Sid_Porwal, Tonino, Magia Mafia
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adidassler/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adidassler/)*

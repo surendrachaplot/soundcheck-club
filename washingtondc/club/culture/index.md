@@ -1,6 +1,6 @@
 # Culture
 
-Culture is a music venue in Washington DC with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Nü Androids presents: Skream (Open To Close)" on Fri, 11 Dec 2026.
+Culture is a music venue in Washington DC with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Nü Androids presents: Skream (Open To Close)" on Fri, 11 Dec 2026.
 
 Culture is a music venue in Washington DC listed on soundcheck. 8 upcoming gigs, with line-ups including Amtrac, Chriz Javey, Damian Lazarus and Darling Cool and 2 more. See dates, start times and who's playing. 2002 Fenwick St NE, Washington, DC 20002, United States.
 
@@ -21,4 +21,4 @@ Culture is a music venue in Washington DC listed on soundcheck. 8 upcoming gigs,
 
 2002 Fenwick St NE, Washington, DC 20002, United States, Washington DC
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/washingtondc/club/culture/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/washingtondc/club/culture/)*

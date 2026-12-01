@@ -1,6 +1,6 @@
 # Balou (2)
 
-Balou (2) is a House and Ambient artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Seaseaclub Barcelona, Barcelona on Fri, 1 Jan 2027.
+Balou (2) is a House and Ambient artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Fri, 1 Jan 2027.
 
 Balou is a house and ambient artist based in Spain, with 11 gigs on soundcheck across Barcelona, Cape Town, Montreal and Vilnius. Often billed alongside Adria (ES), Dragana and Millie McKee. Next up: Seaseaclub Barcelona, Barcelona on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Balou is a house and ambient artist based in Spain, with 11 gigs on soundcheck a
 
 Adria (ES), Dragana, Millie McKee
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/balou-2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/balou-2/)*

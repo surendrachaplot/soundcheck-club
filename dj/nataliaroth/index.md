@@ -1,6 +1,6 @@
 # Natalia Roth
 
-Natalia Roth is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Floyd, Miami on Fri, 4 Dec 2026.
+Natalia Roth is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Floyd, Miami on Fri, 4 Dec 2026.
 
 Natalia Roth is a house and tech house artist based in Puerto Rico, with 153 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Bogotá and 22 more. Often billed alongside Danyelino, Ms. Mada and Jamie Jones. Next up: Floyd, Miami on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Natalia Roth is a house and tech house artist based in Puerto Rico, with 153 gig
 
 Danyelino, Ms. Mada, Jamie Jones
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nataliaroth/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nataliaroth/)*

@@ -1,6 +1,6 @@
 # Aiste Regina
 
-Aiste Regina is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at When Coffee Meets Whisky, Riga on Fri, 4 Dec 2026.
+Aiste Regina is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at When Coffee Meets Whisky, Riga on Fri, 4 Dec 2026.
 
 Aiste Regina is a house and techno artist based in Lithuania, with 58 gigs on soundcheck across Berlin, Guadalajara, London and Lyon and 5 more. Often billed alongside Donatas Chipak, Clicklounge and Roe Deers. Next up: When Coffee Meets Whisky, Riga on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Aiste Regina is a house and techno artist based in Lithuania, with 58 gigs on so
 
 Donatas Chipak, Clicklounge, Roe Deers
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aisteregina/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aisteregina/)*

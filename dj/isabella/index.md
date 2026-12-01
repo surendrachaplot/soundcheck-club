@@ -1,6 +1,6 @@
 # ISAbella
 
-ISAbella is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Platforma Wolff, Bucharest on Fri, 11 Dec 2026.
+ISAbella is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Platforma Wolff, Bucharest on Fri, 11 Dec 2026.
 
 ISAbella is a house and techno artist based in Colombia, with 281 gigs on soundcheck across Amsterdam, Antwerp, Bali and Bangkok and 56 more. Often billed alongside Roza Terenzi, BASHKKA and Gabrielle Kwarteng. Next up: Platforma Wolff, Bucharest on Fri 11 Dec.
 
@@ -31,4 +31,4 @@ ISAbella is a house and techno artist based in Colombia, with 281 gigs on soundc
 
 Roza Terenzi, BASHKKA, Gabrielle Kwarteng
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/isabella/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/isabella/)*

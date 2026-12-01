@@ -1,8 +1,8 @@
 # Technokool
 
-Technokool is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Arzenal, Budapest on Fri, 4 Dec 2026.
+Technokool is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Arzenal, Budapest on Fri, 4 Dec 2026.
 
-Technokool is a techno and trance artist based in Hungary, with 139 gigs on soundcheck across Belgrade, Berlin, Bratislava and Brussels and 16 more. Often billed alongside Akác, Kamafaka and CRIME. Next up: Arzenal, Budapest on Fri 4 Dec.
+Technokool is a techno and trance artist based in Hungary, with 140 gigs on soundcheck across Belgrade, Berlin, Bratislava and Brussels and 16 more. Often billed alongside Akác, Kamafaka and CRIME. Next up: Arzenal, Budapest on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Technokool is a techno and trance artist based in Hungary, with 139 gigs on soun
 | Fri, 4 Dec 2026 | Arzenal | Budapest |
 | Sat, 5 Dec 2026 | Palazzo Permanens | Budapest |
 | Sun, 6 Dec 2026 | Palazzo Permanens | Budapest |
+| Sat, 12 Dec 2026 | OXI | Berlin |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Technokool is a techno and trance artist based in Hungary, with 139 gigs on soun
 
 Akác, Kamafaka, CRIME
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/technokool/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/technokool/)*

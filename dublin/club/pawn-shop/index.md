@@ -1,6 +1,6 @@
 # Pawn Shop
 
-Pawn Shop is a music venue in Dublin with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Time in Body" on Fri, 4 Dec 2026.
+Pawn Shop is a music venue in Dublin with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Time in Body" on Fri, 4 Dec 2026.
 
 Pawn Shop is a music venue in Dublin listed on soundcheck. 2 upcoming gigs, with line-ups including Eliza, Lolz, Maeve O'Neill and Síoda Rua and 1 more. See dates, start times and who's playing. 15 Dame St, Dublin 2, D02 KD74.
 
@@ -15,4 +15,4 @@ Pawn Shop is a music venue in Dublin listed on soundcheck. 2 upcoming gigs, with
 
 15 Dame St, Dublin 2, D02 KD74, Dublin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/pawn-shop/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/pawn-shop/)*

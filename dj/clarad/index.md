@@ -1,6 +1,6 @@
 # Clara D
 
-Clara D is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at C12, Brussels on Fri, 11 Dec 2026.
+Clara D is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at C12, Brussels on Fri, 11 Dec 2026.
 
 Clara D is a techno and house artist based in Belgium, with 64 gigs on soundcheck across Antwerp, Berlin, Brussels and Ghent and 4 more. Often billed alongside Initial Code, Askkin and Azo. Next up: C12, Brussels on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Clara D is a techno and house artist based in Belgium, with 64 gigs on soundchec
 
 Initial Code, Askkin, Azo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/clarad/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clarad/)*

@@ -1,6 +1,6 @@
 # MPH (1)
 
-MPH (1) is a Garage and House artist with 12 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Matakana Country Park, Auckland on Sun, 27 Dec 2026.
+MPH (1) is a Garage and House artist with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Matakana Country Park, Auckland on Sun, 27 Dec 2026.
 
 MPH is a garage and house artist based in United Kingdom, with 138 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Auckland and 51 more. Often billed alongside Oppidan, Hamdi and Flava D. Next up: Matakana Country Park, Auckland on Sun 27 Dec.
 
@@ -36,4 +36,4 @@ MPH is a garage and house artist based in United Kingdom, with 138 gigs on sound
 
 Oppidan, Hamdi, Flava D
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mph-1/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mph-1/)*

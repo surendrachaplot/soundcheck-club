@@ -1,6 +1,6 @@
 # Revolution Mitchell Street
 
-Revolution Mitchell Street is a music venue in Glasgow with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "LIFE of REILLY - CHRISTMAS PARTY" on Sun, 27 Dec 2026.
+Revolution Mitchell Street is a music venue in Glasgow with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "LIFE of REILLY - CHRISTMAS PARTY" on Sun, 27 Dec 2026.
 
 Revolution Mitchell Street is a music venue in Glasgow listed on soundcheck. 2 upcoming gigs. See dates, start times and who's playing. 84 Mitchell St, Glasgow G1 3NA.
 
@@ -15,4 +15,4 @@ Revolution Mitchell Street is a music venue in Glasgow listed on soundcheck. 2 u
 
 84 Mitchell St, Glasgow G1 3NA, Glasgow
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/revolution-mitchell-street/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/revolution-mitchell-street/)*

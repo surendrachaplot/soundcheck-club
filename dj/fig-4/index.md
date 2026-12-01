@@ -1,6 +1,6 @@
 # fig (4)
 
-fig (4) is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Island, Bristol on Thu, 31 Dec 2026.
+fig (4) is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Island, Bristol on Thu, 31 Dec 2026.
 
 fig is a bass and techno artist based in United Kingdom, with 16 gigs on soundcheck across Bristol, London, Manchester and Mexico City and 1 more. Often billed alongside ALYA L, Jurango and Bruce. Next up: The Island, Bristol on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ fig is a bass and techno artist based in United Kingdom, with 16 gigs on soundch
 
 ALYA L, Jurango, Bruce
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fig-4/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fig-4/)*

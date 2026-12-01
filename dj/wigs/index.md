@@ -1,6 +1,6 @@
 # Wigs
 
-Wigs is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Sat, 6 Feb 2027.
+Wigs is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at fabric, London on Sat, 6 Feb 2027.
 
 Wigs is a house and trance artist based in United Kingdom, with 6 gigs on soundcheck across Barcelona, Berlin, London and Manchester. Often billed alongside ANNX, ANNĒ and Alarico. Next up: fabric, London on Sat 6 Feb.
 
@@ -22,4 +22,4 @@ Wigs is a house and trance artist based in United Kingdom, with 6 gigs on soundc
 
 ANNX, ANNĒ, Alarico
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wigs/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wigs/)*

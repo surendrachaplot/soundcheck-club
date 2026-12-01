@@ -1,6 +1,6 @@
 # Sub Club
 
-Sub Club is a music venue in Glasgow with 27 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Colours House Party Presents - Danny Tenaglia" on Fri, 4 Dec 2026.
+Sub Club is a music venue in Glasgow with 27 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Colours House Party Presents - Danny Tenaglia" on Fri, 4 Dec 2026.
 
 Sub Club is a music venue in Glasgow listed on soundcheck. 27 upcoming gigs, with line-ups including FLETCH, Alien Communications, Archie Hamilton and Ben Hemsley and 2 more. See dates, start times and who's playing. 22 Jamaica St; Glasgow, G1 4QD; Scotland; United Kingdom.
 
@@ -23,4 +23,4 @@ Sub Club is a music venue in Glasgow listed on soundcheck. 27 upcoming gigs, wit
 
 22 Jamaica St; Glasgow, G1 4QD; Scotland; United Kingdom, Glasgow
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/sub-club/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/sub-club/)*

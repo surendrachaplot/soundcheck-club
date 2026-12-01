@@ -1,6 +1,6 @@
 # Wh1ch House?
 
-Wh1ch House? is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Los Angeles on Wed, 2 Dec 2026.
+Wh1ch House? is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Los Angeles on Wed, 2 Dec 2026.
 
 Wh1ch House? is a techno and house artist based in United States of America, with 6 gigs on soundcheck across Los Angeles. Often billed alongside BLANC MAMBA, John Bryars and King Felix. Next up: TBA, Los Angeles on Wed 2 Dec.
 
@@ -22,4 +22,4 @@ Wh1ch House? is a techno and house artist based in United States of America, wit
 
 BLANC MAMBA, John Bryars, King Felix
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wh1chhouse/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wh1chhouse/)*

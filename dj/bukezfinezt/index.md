@@ -1,6 +1,6 @@
 # BUKEZ FINEZT
 
-BUKEZ FINEZT is a Dubstep and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Distillery, Leipzig on Tue, 29 Dec 2026.
+BUKEZ FINEZT is a Dubstep and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Distillery, Leipzig on Tue, 29 Dec 2026.
 
 BUKEZ FINEZT is a dubstep and drum & bass artist based in Germany, with 18 gigs on soundcheck across Berlin, Brisbane, Cologne and Ghent and 9 more. Often billed alongside Roklem, Sebalo and Caspa. Next up: Distillery, Leipzig on Tue 29 Dec.
 
@@ -25,4 +25,4 @@ BUKEZ FINEZT is a dubstep and drum & bass artist based in Germany, with 18 gigs 
 
 Roklem, Sebalo, Caspa
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bukezfinezt/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bukezfinezt/)*

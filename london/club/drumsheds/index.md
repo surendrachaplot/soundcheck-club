@@ -1,6 +1,6 @@
 # DRUMSHEDS
 
-DRUMSHEDS is a music venue in London with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Resistance London with Paul Kalkbrenner, Miss Monique, Kölsch, Sven Väth and many more" on Sat, 5 Dec 2026.
+DRUMSHEDS is a music venue in London with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Resistance London with Paul Kalkbrenner, Miss Monique, Kölsch, Sven Väth and many more" on Sat, 5 Dec 2026.
 
 DRUMSHEDS is a music venue in London listed on soundcheck. 6 upcoming gigs, with line-ups including Adrian Mills, Alex Farell, Anetha and Anz and 2 more. See dates, start times and who's playing. 6 Glover Drive, Edmonton, London, N18 3HF.
 
@@ -19,4 +19,4 @@ DRUMSHEDS is a music venue in London listed on soundcheck. 6 upcoming gigs, with
 
 6 Glover Drive, Edmonton, London, N18 3HF, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/drumsheds/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/drumsheds/)*

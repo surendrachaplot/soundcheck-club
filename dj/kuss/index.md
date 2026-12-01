@@ -1,6 +1,6 @@
 # KUSS
 
-KUSS is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at KREUZWERK, Berlin on Fri, 4 Dec 2026.
+KUSS is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at KREUZWERK, Berlin on Fri, 4 Dec 2026.
 
 KUSS is a techno and house artist based in France, with 145 gigs on soundcheck across Amsterdam, Athens, Berlin and Bogotá and 36 more. Often billed alongside Sicion, Koboyo and RUIZ OSC1. Next up: KREUZWERK, Berlin on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ KUSS is a techno and house artist based in France, with 145 gigs on soundcheck a
 
 Sicion, Koboyo, RUIZ OSC1
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kuss/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kuss/)*

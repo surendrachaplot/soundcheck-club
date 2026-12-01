@@ -1,6 +1,6 @@
 # Airrica
 
-Airrica is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Armature Works Riverfront, Florida on Fri, 11 Dec 2026.
+Airrica is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Armature Works Riverfront, Florida on Fri, 11 Dec 2026.
 
 Airrica is a house and techno artist based in United States of America, with 102 gigs on soundcheck across Atlanta, Austin, Barcelona and Brussels and 29 more. Often billed alongside Damian Lazarus, Black Coffee and Chloé Caillet. Next up: Armature Works Riverfront, Florida on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Airrica is a house and techno artist based in United States of America, with 102
 
 Damian Lazarus, Black Coffee, Chloé Caillet
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/airrica/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/airrica/)*

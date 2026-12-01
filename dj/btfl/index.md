@@ -1,8 +1,8 @@
 # BTFL
 
-BTFL is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Lokschuppen Berlin, Berlin on Sat, 5 Dec 2026.
+BTFL is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sat, 5 Dec 2026.
 
-BTFL is a techno and electro artist based in Ukraine, with 25 gigs on soundcheck across Berlin, Karlsruhe, Krakow and Madrid and 2 more. Often billed alongside Richie Beige, YANA ETC and Amøn. Next up: Lokschuppen Berlin, Berlin on Sat 5 Dec.
+BTFL is a techno and electro artist based in Ukraine, with 26 gigs on soundcheck across Berlin, Karlsruhe, Krakow and Madrid and 3 more. Often billed alongside Richie Beige, YANA ETC and Amøn. Next up: Lokschuppen Berlin, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ BTFL is a techno and electro artist based in Ukraine, with 25 gigs on soundcheck
 
 ## Recently played
 
+- Tama, Poznan · Fri, 13 Nov 2026
 - Gotec, Karlsruhe · Sat, 31 Oct 2026
 - Sala Cocó, Madrid · Sat, 19 Sept 2026
 - Przyjaźń, Warsaw · Sat, 8 Aug 2026
@@ -19,10 +20,9 @@ BTFL is a techno and electro artist based in Ukraine, with 25 gigs on soundcheck
 - Lokschuppen Berlin, Berlin · Fri, 15 May 2026
 - Transformator, Wroclaw · Thu, 30 Apr 2026
 - Backstreet Bar, Warsaw · Sun, 1 Jun 2025
-- Jasna 1, Warsaw · Thu, 29 May 2025
 
 ## Shares bills with
 
 Richie Beige, YANA ETC, Amøn
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/btfl/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/btfl/)*

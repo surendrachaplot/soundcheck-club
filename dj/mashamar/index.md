@@ -1,6 +1,6 @@
 # Masha Mar
 
-Masha Mar is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Belasco Theater, Los Angeles on Thu, 31 Dec 2026.
+Masha Mar is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Belasco Theater, Los Angeles on Thu, 31 Dec 2026.
 
 Masha Mar is a house and techno artist based in Serbia, with 162 gigs on soundcheck across Athens, Belgrade, Berlin and Denver and 15 more. Often billed alongside Heidi Lawden, Masha and Stacy Christine. Next up: Belasco Theater, Los Angeles on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Masha Mar is a house and techno artist based in Serbia, with 162 gigs on soundch
 
 Heidi Lawden, Masha, Stacy Christine
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mashamar/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mashamar/)*

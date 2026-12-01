@@ -1,6 +1,6 @@
 # phantom dream release party at Zur Klappe
 
-phantom dream release party at Zur Klappe on Thu 10 Dec, Berlin. 2 artists: Basic Instinct and Caroux. Deep House and Dub Techno. See the line-up on soundcheck.
+phantom dream release party at Zur Klappe on Thu 10 Dec, Berlin. 3 artists: Basic Instinct, Caroux and Thomas Melchior. Deep House and Dub Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,5 +12,6 @@ phantom dream release party at Zur Klappe on Thu 10 Dec, Berlin. 2 artists: Basi
 
 - Basic Instinct
 - Caroux
+- Thomas Melchior
 
 *Source: [soundcheck](https://soundcheck.club/e/2595914-phantom-dream-release-party-at-zur-klappe/)*

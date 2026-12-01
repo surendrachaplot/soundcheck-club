@@ -1,14 +1,14 @@
 # Fátima
 
-Fátima is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Tonal, Mexico City on Wed, 25 Nov 2026.
+Fátima is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Washington DC on Sat, 5 Dec 2026.
 
-Fátima is a house and tech house artist based in Mexico, with 35 gigs on soundcheck across Baltimore, Berlin, Mexico City and New York City and 2 more. Often billed alongside Late London, VYNX and branqueeno. Next up: Tonal, Mexico City on Wed 25 Nov.
+Fátima is a house and tech house artist based in Mexico, with 36 gigs on soundcheck across Baltimore, Berlin, Mexico City and New York City and 2 more. Often billed alongside Late London, VYNX and branqueeno. Next up: TBA, Washington DC on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 25 Nov 2026 | Tonal | Mexico City |
+| Sat, 5 Dec 2026 | TBA | Washington DC |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Fátima is a house and tech house artist based in Mexico, with 35 gigs on soundc
 
 Late London, VYNX, branqueeno
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fatima-us/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fatima-us/)*

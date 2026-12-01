@@ -1,8 +1,8 @@
 # La Station - Gare des Mines
 
-La Station - Gare des Mines is a music venue in Paris with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "J-Zbel Release Party" on Wed, 2 Dec 2026.
+La Station - Gare des Mines is a music venue in Paris with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "J-Zbel Release Party" on Wed, 2 Dec 2026.
 
-La Station - Gare des Mines is a music venue in Paris listed on soundcheck. 11 upcoming gigs, with line-ups including Angel D'lite, Blaxad, carin kelly and Claude Murder and 2 more. See dates, start times and who's playing. 29 avenue de la Porte d’Aubervilliers Paris.
+La Station - Gare des Mines is a music venue in Paris listed on soundcheck. 12 upcoming gigs, with line-ups including Angel D'lite, Blaxad, carin kelly and Claude Murder and 2 more. See dates, start times and who's playing. 29 avenue de la Porte d’Aubervilliers Paris.
 
 ## What's on
 
@@ -23,4 +23,4 @@ La Station - Gare des Mines is a music venue in Paris listed on soundcheck. 11 u
 
 29 avenue de la Porte d’Aubervilliers Paris, Paris
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/paris/club/la-station-gare-des-mines/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/la-station-gare-des-mines/)*

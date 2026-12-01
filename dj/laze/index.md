@@ -1,6 +1,6 @@
 # Laze
 
-Laze is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Le Trabendo, Paris on Fri, 4 Dec 2026.
+Laze is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Le Trabendo, Paris on Fri, 4 Dec 2026.
 
 Laze is a techno and trance artist based in France, with 101 gigs on soundcheck across Barcelona, Berlin, Bordeaux and Brussels and 21 more. Often billed alongside Faster Horses, Azyr and LB aka LABAT. Next up: Le Trabendo, Paris on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Laze is a techno and trance artist based in France, with 101 gigs on soundcheck 
 
 Faster Horses, Azyr, LB aka LABAT
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/laze/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laze/)*

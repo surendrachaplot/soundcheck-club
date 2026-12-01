@@ -1,6 +1,6 @@
 # Horse Meat Disco
 
-Horse Meat Disco is a House and Disco artist with 18 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at SWG3, Glasgow on Sat, 5 Dec 2026.
+Horse Meat Disco is a House and Disco artist with 18 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at SWG3, Glasgow on Sat, 5 Dec 2026.
 
 Horse Meat Disco is a house and disco artist based in United Kingdom, with 433 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 67 more. Often billed alongside Luke Howard, Severino and James Hillard. Next up: SWG3, Glasgow on Sat 5 Dec.
 
@@ -36,4 +36,4 @@ Horse Meat Disco is a house and disco artist based in United Kingdom, with 433 g
 
 Luke Howard, Severino, James Hillard
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/horsemeatdisco/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/horsemeatdisco/)*

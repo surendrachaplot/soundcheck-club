@@ -1,6 +1,6 @@
 # Claudia Lovisa
 
-Claudia Lovisa is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ColorBox Studios, Cape Town on Sat, 26 Dec 2026.
+Claudia Lovisa is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ColorBox Studios, Cape Town on Sat, 26 Dec 2026.
 
 Claudia Lovisa is a house and minimal artist based in Spain, with 7 gigs on soundcheck across Cape Town. Often billed alongside Michael Sutton, 2lani The Warrior and Anthea Scholtz. Next up: ColorBox Studios, Cape Town on Sat 26 Dec.
 
@@ -23,4 +23,4 @@ Claudia Lovisa is a house and minimal artist based in Spain, with 7 gigs on soun
 
 Michael Sutton, 2lani The Warrior, Anthea Scholtz
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/claudialovisa/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/claudialovisa/)*

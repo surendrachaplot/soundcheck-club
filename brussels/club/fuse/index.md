@@ -1,6 +1,6 @@
 # Fuse
 
-Fuse is a music venue in Brussels with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Fuse presents: AEREA (live), Bailey Ibbs & Papa Nugs" on Fri, 4 Dec 2026.
+Fuse is a music venue in Brussels with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Fuse presents: AEREA (live), Bailey Ibbs & Papa Nugs" on Fri, 4 Dec 2026.
 
 Fuse is a music venue in Brussels listed on soundcheck. 11 upcoming gigs, with line-ups including AEREA, Alba Franch, Altinbas and Antonym and 2 more. See dates, start times and who's playing. Blaesstraat 208, 1000 Brussel, Belgium.
 
@@ -23,4 +23,4 @@ Fuse is a music venue in Brussels listed on soundcheck. 11 upcoming gigs, with l
 
 Blaesstraat 208, 1000 Brussel, Belgium, Brussels
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/brussels/club/fuse/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/brussels/club/fuse/)*

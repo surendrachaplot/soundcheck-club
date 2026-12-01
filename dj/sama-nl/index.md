@@ -1,6 +1,6 @@
 # SAMA (NL)
 
-SAMA (NL) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at RADION, Amsterdam on Sat, 9 Jan 2027.
+SAMA (NL) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at RADION, Amsterdam on Sat, 9 Jan 2027.
 
 SAMA (NL) is a techno and house artist based in Netherlands, with 40 gigs on soundcheck across Amsterdam, Colombia, Gothenburg and Ibiza and 7 more. Often billed alongside Vera Grace, SHE/HER and VNTM. Next up: RADION, Amsterdam on Sat 9 Jan.
 
@@ -25,4 +25,4 @@ SAMA (NL) is a techno and house artist based in Netherlands, with 40 gigs on sou
 
 Vera Grace, SHE/HER, VNTM
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sama-nl/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sama-nl/)*

@@ -1,6 +1,6 @@
 # ÆDEN x MARMORBAR: Fields & Spaces
 
-ÆDEN x MARMORBAR: Fields & Spaces is a music venue in Berlin with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "NEUTRUM X SILIKON" on Fri, 5 Feb 2027.
+ÆDEN x MARMORBAR: Fields & Spaces is a music venue in Berlin with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "NEUTRUM X SILIKON" on Fri, 5 Feb 2027.
 
 ÆDEN x MARMORBAR: Fields & Spaces is a music venue in Berlin listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. Schleusenufer 3.
 
@@ -14,4 +14,4 @@
 
 Schleusenufer 3, Berlin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/den-x-marmorbar-fields-spaces/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/den-x-marmorbar-fields-spaces/)*

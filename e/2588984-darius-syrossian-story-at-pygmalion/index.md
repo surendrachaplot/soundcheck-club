@@ -1,6 +1,6 @@
-# Darius Syrossian Story* at Pygmalion
+# Darius Syrossian story* at Pygmalion
 
-Darius Syrossian Story* at Pygmalion on Sat 19 Dec, Dublin. 3 artists: Darius Syrossian, Nicole Spagnol and Soulnezz. House and Tech House. See the line-up on soundcheck.
+Darius Syrossian story* at Pygmalion on Sat 19 Dec, Dublin. 2 artists: Darius Syrossian and John Power. House and Tech House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,7 +11,6 @@ Darius Syrossian Story* at Pygmalion on Sat 19 Dec, Dublin. 3 artists: Darius Sy
 ## Line-up
 
 - Darius Syrossian
-- Nicole Spagnol
-- Soulnezz
+- John Power
 
 *Source: [soundcheck](https://soundcheck.club/e/2588984-darius-syrossian-story-at-pygmalion/)*

@@ -1,6 +1,6 @@
 # Go Dam
 
-Go Dam is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Hertz, Seoul on Fri, 4 Dec 2026.
+Go Dam is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Hertz, Seoul on Fri, 4 Dec 2026.
 
 Go Dam is a techno and house artist based in South Korea, with 35 gigs on soundcheck across Seoul. Often billed alongside Mogwaa, .2ndfloor and Acidwork. Next up: Hertz, Seoul on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Go Dam is a techno and house artist based in South Korea, with 35 gigs on soundc
 
 Mogwaa, .2ndfloor, Acidwork
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/godam/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/godam/)*

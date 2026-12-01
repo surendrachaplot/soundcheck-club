@@ -1,6 +1,6 @@
 # Askfor T
 
-Askfor T is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - downtown, Vancouver on Fri, 4 Dec 2026.
+Askfor T is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - downtown, Vancouver on Fri, 4 Dec 2026.
 
 Askfor T is a techno and tech house artist based in Canada, with 9 gigs on soundcheck across Vancouver. Often billed alongside Marist, Perspectiv and Derrick Vnuk. Next up: TBA - downtown, Vancouver on Fri 4 Dec.
 
@@ -12,7 +12,7 @@ Askfor T is a techno and tech house artist based in Canada, with 9 gigs on sound
 
 ## Recently played
 
-- TBA - 1801 POWELL, Vancouver · Sat, 14 Nov 2026
+- TBA, Vancouver · Sat, 14 Nov 2026
 - The Red Room, Vancouver · Sat, 25 Jul 2026
 - TBA, Vancouver · Sat, 23 May 2026
 - Cinemagic Lab, Vancouver · Sat, 28 Feb 2026
@@ -25,4 +25,4 @@ Askfor T is a techno and tech house artist based in Canada, with 9 gigs on sound
 
 Marist, Perspectiv, Derrick Vnuk
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/askfort/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/askfort/)*

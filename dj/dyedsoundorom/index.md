@@ -1,8 +1,8 @@
 # Dyed Soundorom
 
-Dyed Soundorom is a House and Minimal artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
+Dyed Soundorom is a House and Minimal artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
 
-Dyed Soundorom is a house and minimal artist based in France, with 251 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 63 more. Often billed alongside Shonky, Apollonia and Dan Ghenacia. Next up: The Pickle, Miami on Thu 3 Dec.
+Dyed Soundorom is a house and minimal artist based in France, with 252 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 63 more. Often billed alongside Shonky, Apollonia and Dan Ghenacia. Next up: The Pickle, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -14,6 +14,7 @@ Dyed Soundorom is a house and minimal artist based in France, with 251 gigs on s
 | Sun, 20 Dec 2026 | WOLF Barcelona | Barcelona |
 | Thu, 7 Jan 2027 | TBA | Puerto-rico |
 | Sat, 30 Jan 2027 | Mint XL | Leeds |
+| Fri, 7 May 2027 | Sequoia National Forest | Los-angeles |
 | Thu, 26 Aug 2027 | The Garden Tisno | Croatia |
 
 ## Recently played
@@ -31,4 +32,4 @@ Dyed Soundorom is a house and minimal artist based in France, with 251 gigs on s
 
 Shonky, Apollonia, Dan Ghenacia
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dyedsoundorom/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dyedsoundorom/)*

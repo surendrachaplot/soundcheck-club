@@ -1,6 +1,6 @@
 # KREUZWERK
 
-KREUZWERK is a music venue in Berlin with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "M.Á.S" on Fri, 4 Dec 2026.
+KREUZWERK is a music venue in Berlin with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "M.Á.S" on Fri, 4 Dec 2026.
 
 KREUZWERK is a music venue in Berlin listed on soundcheck. 10 upcoming gigs, with line-ups including 131bpm, Aaron Blau, acidheaven and ADAM MUNNINGS and 2 more. See dates, start times and who's playing. Lobeckstraße 30-35, 10969 Berlin, Deutschland.
 
@@ -23,4 +23,4 @@ KREUZWERK is a music venue in Berlin listed on soundcheck. 10 upcoming gigs, wit
 
 Lobeckstraße 30-35, 10969 Berlin, Deutschland, Berlin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/kreuzwerk/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/kreuzwerk/)*

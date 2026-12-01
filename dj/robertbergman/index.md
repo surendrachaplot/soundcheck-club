@@ -1,6 +1,6 @@
 # Robert Bergman
 
-Robert Bergman is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Garden Tisno, Croatia on Thu, 19 Aug 2027.
+Robert Bergman is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Garden Tisno, Croatia on Thu, 19 Aug 2027.
 
 Robert Bergman is a house and acid artist based in Netherlands, with 44 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 11 more. Often billed alongside Satoshi Yamamura, I-F and Esther Dune. Next up: The Garden Tisno, Croatia on Thu 19 Aug.
 
@@ -25,4 +25,4 @@ Robert Bergman is a house and acid artist based in Netherlands, with 44 gigs on 
 
 Satoshi Yamamura, I-F, Esther Dune
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/robertbergman/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robertbergman/)*

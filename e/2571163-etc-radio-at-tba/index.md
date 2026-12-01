@@ -1,6 +1,6 @@
 # etc radio at TBA
 
-etc radio at TBA on Fri 1 Jan, Chicago. 1 artist: m50. Ambient and Acid. See the line-up on soundcheck.
+etc radio at TBA on Fri 1 Jan, Chicago. 2 artists: K-stoge and m50. Ambient and Acid. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ etc radio at TBA on Fri 1 Jan, Chicago. 1 artist: m50. Ambient and Acid. See the
 
 ## Line-up
 
+- K-stoge
 - m50
 
 *Source: [soundcheck](https://soundcheck.club/e/2571163-etc-radio-at-tba/)*

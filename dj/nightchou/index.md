@@ -1,8 +1,8 @@
 # Nightchou
 
-Nightchou is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Pamela Club, Paris on Fri, 4 Dec 2026.
+Nightchou is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Pamela Club, Paris on Fri, 4 Dec 2026.
 
-Nightchou is a house and disco artist based in France, with 52 gigs on soundcheck across Milan, Nantes and Paris. Often billed alongside Romain Dafalgang, Jim Nights and Adri. Next up: Pamela Club, Paris on Fri 4 Dec.
+Nightchou is a house and disco artist based in France, with 53 gigs on soundcheck across Milan, Nantes and Paris. Often billed alongside Romain Dafalgang, Jim Nights and Adri. Next up: Pamela Club, Paris on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Nightchou is a house and disco artist based in France, with 52 gigs on soundchec
 
 ## Recently played
 
+- Badaboum, Paris · Fri, 20 Nov 2026
 - Djoon, Paris · Sat, 14 Nov 2026
 - Le 211, Paris · Sat, 7 Nov 2026
 - Mia Mao, Paris · Thu, 22 Oct 2026
@@ -20,10 +21,9 @@ Nightchou is a house and disco artist based in France, with 52 gigs on soundchec
 - Sacré, Paris · Sat, 26 Sept 2026
 - Pamela Club, Paris · Sat, 19 Sept 2026
 - Fvtvr, Paris · Sat, 1 Aug 2026
-- Djoon, Paris · Fri, 24 Jul 2026
 
 ## Shares bills with
 
 Romain Dafalgang, Jim Nights, Adri
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nightchou/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nightchou/)*

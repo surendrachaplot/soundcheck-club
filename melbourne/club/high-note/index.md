@@ -1,6 +1,6 @@
 # High Note
 
-High Note is a music venue in Melbourne with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Marshall presents: College of Knowledge - Live" on Thu, 3 Dec 2026.
+High Note is a music venue in Melbourne with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Marshall presents: College of Knowledge - Live" on Thu, 3 Dec 2026.
 
 High Note is a music venue in Melbourne listed on soundcheck. 3 upcoming gigs, with line-ups including Horatio Luna. See dates, start times and who's playing. 220 High St, Northcote.
 
@@ -16,4 +16,4 @@ High Note is a music venue in Melbourne listed on soundcheck. 3 upcoming gigs, w
 
 220 High St, Northcote, Melbourne
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/high-note/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/high-note/)*

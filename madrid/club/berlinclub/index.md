@@ -1,6 +1,6 @@
 # berlinClub
 
-berlinClub is a music venue in Madrid with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "La Ropa · Miguel Agnes & Sasa Yagüe" on Fri, 4 Dec 2026.
+berlinClub is a music venue in Madrid with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "La Ropa · Miguel Agnes & Sasa Yagüe" on Fri, 4 Dec 2026.
 
 berlinClub is a music venue in Madrid listed on soundcheck. 4 upcoming gigs, with line-ups including Alex Sosa, Alvaro Medina, Daya Dadlani and Demattei and 2 more. See dates, start times and who's playing. Costanilla de los Ángeles, 20, 28013 Madrid.
 
@@ -17,4 +17,4 @@ berlinClub is a music venue in Madrid listed on soundcheck. 4 upcoming gigs, wit
 
 Costanilla de los Ángeles, 20, 28013 Madrid, Madrid
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/berlinclub/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/berlinclub/)*

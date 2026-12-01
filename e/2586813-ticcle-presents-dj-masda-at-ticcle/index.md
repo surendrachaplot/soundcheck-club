@@ -1,6 +1,6 @@
-# Ticcle Presents DJ Masda at Ticcle
+# ticcle presents DJ Masda at Ticcle
 
-Ticcle Presents DJ Masda on Sat 2 Jan, Hobart. 2 artists: DJ Masda and Jamê. See the line-up on soundcheck.
+ticcle presents DJ Masda at Ticcle on Sat 2 Jan, Hobart. 2 artists: DJ Masda and Jamê. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

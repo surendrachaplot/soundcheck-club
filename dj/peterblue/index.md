@@ -1,14 +1,13 @@
 # PETERBLUE
 
-PETERBLUE is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at BASIS, Utrecht on Mon, 30 Nov 2026.
+PETERBLUE is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Cakeshop, Seoul on Fri, 11 Dec 2026.
 
-PETERBLUE is a techno and trance artist based in Colombia, with 92 gigs on soundcheck across Amsterdam, Atlanta, Austin and Barcelona and 41 more. Often billed alongside Noise Mafia, Adrian Mills and fumi (DE). Next up: BASIS, Utrecht on Mon 30 Nov.
+PETERBLUE is a techno and trance artist based in Colombia, with 92 gigs on soundcheck across Amsterdam, Atlanta, Austin and Barcelona and 41 more. Often billed alongside Noise Mafia, Adrian Mills and fumi (DE). Next up: Cakeshop, Seoul on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Mon, 30 Nov 2026 | BASIS | Utrecht |
 | Fri, 11 Dec 2026 | Cakeshop | Seoul |
 | Sat, 12 Dec 2026 | Dirtyhouse | Shanghai |
 | Sat, 30 Jan 2027 | Klokgebouw | Eindhoven |
@@ -16,6 +15,7 @@ PETERBLUE is a techno and trance artist based in Colombia, with 92 gigs on sound
 
 ## Recently played
 
+- BASIS, Utrecht · Mon, 30 Nov 2026
 - Home The Venue, Sydney · Fri, 27 Nov 2026
 - Studio Club Malaga, Malaga · Sat, 21 Nov 2026
 - FVTVR, Paris · Sat, 14 Nov 2026
@@ -23,10 +23,9 @@ PETERBLUE is a techno and trance artist based in Colombia, with 92 gigs on sound
 - Sektor 6D, Warsaw · Sat, 7 Nov 2026
 - Club Magno, Madrid · Thu, 5 Nov 2026
 - Complejo Embrujo, South · Sat, 31 Oct 2026
-- H7 Warehouse, Amsterdam · Sat, 24 Oct 2026
 
 ## Shares bills with
 
 Noise Mafia, Adrian Mills, fumi (DE)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/peterblue/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/peterblue/)*

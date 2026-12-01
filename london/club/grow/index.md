@@ -1,6 +1,6 @@
 # Grow
 
-Grow is a music venue in London with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Grow CHRISTMAS PARTY: CSGRV & DEMACQUE + SPECIAL GUEST" on Sat, 5 Dec 2026.
+Grow is a music venue in London with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Grow CHRISTMAS PARTY: CSGRV & DEMACQUE + SPECIAL GUEST" on Sat, 5 Dec 2026.
 
 Grow is a music venue in London listed on soundcheck. 4 upcoming gigs, with line-ups including Alfie Panaiotis, Charlie Dark, CSGRV and Marcia Carr and 2 more. See dates, start times and who's playing. 98C Wallis Road; Main Yard; London E9 5LN.
 
@@ -17,4 +17,4 @@ Grow is a music venue in London listed on soundcheck. 4 upcoming gigs, with line
 
 98C Wallis Road; Main Yard; London E9 5LN, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/grow/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/grow/)*

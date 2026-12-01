@@ -1,6 +1,6 @@
 # Toekomstmuziek
 
-Toekomstmuziek is a music venue in Amsterdam with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Matt Nash Live in Amsterdam" on Thu, 3 Dec 2026.
+Toekomstmuziek is a music venue in Amsterdam with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Matt Nash Live in Amsterdam" on Thu, 3 Dec 2026.
 
 Toekomstmuziek is a music venue in Amsterdam listed on soundcheck. 11 upcoming gigs, with line-ups including Audiofools, Caelestis, Children of Valis and Christoph Cham and 2 more. See dates, start times and who's playing. Danzigerbocht 29, 1013 AM Amsterdam.
 
@@ -23,4 +23,4 @@ Toekomstmuziek is a music venue in Amsterdam listed on soundcheck. 11 upcoming g
 
 Danzigerbocht 29, 1013 AM Amsterdam, Amsterdam
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/toekomstmuziek/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/toekomstmuziek/)*

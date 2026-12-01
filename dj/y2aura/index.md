@@ -1,6 +1,6 @@
 # y2aura
 
-y2aura is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Danger Danger, New-york-city on Sat, 5 Dec 2026.
+y2aura is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Danger Danger, New-york-city on Sat, 5 Dec 2026.
 
 y2aura is a techno and breakbeat artist based in United States of America, with 37 gigs on soundcheck across New York City. Often billed alongside WADDLE, NIJEII and duco. Next up: Danger Danger, New York City on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ y2aura is a techno and breakbeat artist based in United States of America, with 
 
 WADDLE, NIJEII, duco
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/y2aura/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/y2aura/)*

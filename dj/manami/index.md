@@ -1,6 +1,6 @@
 # Manami
 
-Manami is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Love Inn, Bristol on Thu, 17 Dec 2026.
+Manami is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Love Inn, Bristol on Thu, 17 Dec 2026.
 
 Manami is a house and techno artist based in Japan, with 108 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Belfast and 29 more. Often billed alongside Amaliah, Beatrice M. and KT. Next up: The Love Inn, Bristol on Thu 17 Dec.
 
@@ -27,4 +27,4 @@ Manami is a house and techno artist based in Japan, with 108 gigs on soundcheck 
 
 Amaliah, Beatrice M., KT
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/manami/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manami/)*

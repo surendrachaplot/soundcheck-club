@@ -1,6 +1,6 @@
 # EMIRA
 
-EMIRA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Renate, Berlin on Sat, 26 Dec 2026.
+EMIRA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Renate, Berlin on Sat, 26 Dec 2026.
 
 EMIRA is a techno and house artist based in Tunisia, with 45 gigs on soundcheck across Berlin, Hannover, Milan and Paris and 1 more. Often billed alongside The Camel, VNVK and Tiem. Next up: Renate, Berlin on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ EMIRA is a techno and house artist based in Tunisia, with 45 gigs on soundcheck 
 
 The Camel, VNVK, Tiem
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/emira/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emira/)*

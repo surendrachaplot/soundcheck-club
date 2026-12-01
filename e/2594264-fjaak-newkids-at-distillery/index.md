@@ -1,6 +1,6 @@
 # FJAAK × NEWKIDS at Distillery
 
-FJAAK × NEWKIDS at Distillery on Sat 12 Dec, Leipzig. 7 artists: BAUTZ, CC:NIELOS, FJAAK and Hypnosta and 3 more. Techno. See the line-up on soundcheck.
+FJAAK × NEWKIDS at Distillery on Sat 12 Dec, Leipzig. 8 artists: BAUTZ, CC:NIELOS, FJAAK and Hypnosta and 4 more. Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -15,6 +15,7 @@ FJAAK × NEWKIDS at Distillery on Sat 12 Dec, Leipzig. 7 artists: BAUTZ, CC:NIEL
 - FJAAK
 - Hypnosta
 - Lea Jessen
+- MASCHINO
 - Medha
 - vinyldependents
 

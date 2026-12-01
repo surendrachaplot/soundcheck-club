@@ -1,6 +1,6 @@
 # FIASKA
 
-FIASKA is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Malta, Malta on Sat, 5 Dec 2026.
+FIASKA is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Malta, Malta on Sat, 5 Dec 2026.
 
 FIASKA is a techno and dub techno artist based in Germany, with 19 gigs on soundcheck across Berlin and Malta. Often billed alongside Ilyas S, iNK MT and OBLX. Next up: TBA - Malta, Malta on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ FIASKA is a techno and dub techno artist based in Germany, with 19 gigs on sound
 
 Ilyas S, iNK MT, OBLX
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fiaska/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fiaska/)*

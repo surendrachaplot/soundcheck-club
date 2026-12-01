@@ -1,6 +1,6 @@
 # Joaks
 
-Joaks is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Club 1, Santiago on Thu, 31 Dec 2026.
+Joaks is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club 1, Santiago on Thu, 31 Dec 2026.
 
 Joaks is an electronica and techno artist based in Chile, with 2 gigs on soundcheck across Santiago. Often billed alongside Andrea Riffo, DUPØUY and Eurydome. Next up: Club 1, Santiago on Thu 31 Dec.
 
@@ -18,4 +18,4 @@ Joaks is an electronica and techno artist based in Chile, with 2 gigs on soundch
 
 Andrea Riffo, DUPØUY, Eurydome
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joaks/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joaks/)*

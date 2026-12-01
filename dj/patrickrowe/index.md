@@ -1,6 +1,6 @@
 # Patrick Rowe
 
-Patrick Rowe is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Greyhound, London on Sat, 12 Dec 2026.
+Patrick Rowe is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Greyhound, London on Sat, 12 Dec 2026.
 
 Patrick Rowe is a techno and minimal techno artist based in United Kingdom, with 16 gigs on soundcheck across London and North. Often billed alongside Gabriel Rai, Son of Paul and Craig Richards. Next up: The Greyhound, London on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Patrick Rowe is a techno and minimal techno artist based in United Kingdom, with
 
 Gabriel Rai, Son of Paul, Craig Richards
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/patrickrowe/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/patrickrowe/)*

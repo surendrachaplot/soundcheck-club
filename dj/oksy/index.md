@@ -1,6 +1,6 @@
 # OKSY
 
-OKSY is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
+OKSY is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
 
 OKSY is a techno and trance artist based in North Macedonia, with 4 gigs on soundcheck across Athens, Berlin and Malta. Often billed alongside Scythe, 4NOUK and Adrian Mills. Next up: MFCC Arena, Malta on Fri 4 Dec.
 
@@ -20,4 +20,4 @@ OKSY is a techno and trance artist based in North Macedonia, with 4 gigs on soun
 
 Scythe, 4NOUK, Adrian Mills
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/oksy/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oksy/)*

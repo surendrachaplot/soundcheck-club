@@ -1,17 +1,23 @@
 # Max Renn
 
-Max Renn is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Jacobs Basement, Cardiff on Fri, 4 Dec 2026.
+Max Renn is a House and Garage artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Croft, Bristol on Tue, 1 Dec 2026.
 
-Max Renn is a garage and house artist based in United Kingdom, with 1 gig on soundcheck across Cardiff. Often billed alongside Samuel Deep. Next up: Jacobs Basement, Cardiff on Fri 4 Dec.
+Max Renn is a house and garage artist based in United Kingdom, with 4 gigs on soundcheck across Bristol and Cardiff. Often billed alongside Huerta, IZP and Neev. Next up: The Croft, Bristol on Tue 1 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Tue, 1 Dec 2026 | The Croft | Bristol |
+| Wed, 2 Dec 2026 | The Croft | Bristol |
 | Fri, 4 Dec 2026 | Jacobs Basement | Cardiff |
+
+## Recently played
+
+- Paradise Garden, Cardiff · Sun, 15 Nov 2026
 
 ## Shares bills with
 
-Samuel Deep
+Huerta, IZP (1), Neev
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maxrenn/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxrenn/)*

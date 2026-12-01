@@ -1,6 +1,6 @@
 # Sides
 
-Sides is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Halo, Cape Town on Sat, 2 Jan 2027.
+Sides is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Halo, Cape Town on Sat, 2 Jan 2027.
 
 Sides is a house and techno artist based in South Africa, with 4 gigs on soundcheck across Amsterdam and Cape Town. Often billed alongside Michael Sutton, ABOUT SOFIYA and ALDAVE. Next up: Halo, Cape Town on Sat 2 Jan.
 
@@ -20,4 +20,4 @@ Sides is a house and techno artist based in South Africa, with 4 gigs on soundch
 
 Michael Sutton, ABOUT SOFIYA, ALDAVE
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sides/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sides/)*

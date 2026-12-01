@@ -1,6 +1,6 @@
 # Kithers
 
-Kithers is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at OneSixOne, Melbourne on Sun, 6 Dec 2026.
+Kithers is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OneSixOne, Melbourne on Sun, 6 Dec 2026.
 
 Kithers is a house and tech house artist based in Australia, with 31 gigs on soundcheck across Amsterdam, Berlin, Hobart and London and 1 more. Often billed alongside Bex, Andy Luff and Alex Dima. Next up: OneSixOne, Melbourne on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ Kithers is a house and tech house artist based in Australia, with 31 gigs on sou
 
 Bex, Andy Luff, Alex Dima
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kithers/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kithers/)*

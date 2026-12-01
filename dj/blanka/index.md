@@ -1,8 +1,8 @@
 # BLANKA
 
-BLANKA is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Azimut Club, Turin on Sat, 5 Dec 2026.
+BLANKA is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Azimut Club, Turin on Sat, 5 Dec 2026.
 
-BLANKA is a techno and house artist based in Spain, with 174 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 56 more. Often billed alongside Angioma, Setaoc Mass and Quelza. Next up: Azimut Club, Turin on Sat 5 Dec.
+BLANKA is a techno and house artist based in Spain, with 176 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 56 more. Often billed alongside Angioma, Setaoc Mass and Quelza. Next up: Azimut Club, Turin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,7 +11,9 @@ BLANKA is a techno and house artist based in Spain, with 174 gigs on soundcheck 
 | Sat, 5 Dec 2026 | Azimut Club | Turin |
 | Fri, 11 Dec 2026 | Kompass Klub | Ghent |
 | Sat, 12 Dec 2026 | Printhouse | Munich |
+| Fri, 18 Dec 2026 | Kaiku | Helsinki |
 | Sat, 19 Dec 2026 | fabric | London |
+| Fri, 1 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 
 ## Recently played
 
@@ -28,4 +30,4 @@ BLANKA is a techno and house artist based in Spain, with 174 gigs on soundcheck 
 
 Angioma, Setaoc Mass, Quelza
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/blanka/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blanka/)*

@@ -1,14 +1,13 @@
 # Madame Claude
 
-Madame Claude is a music venue in Berlin with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Experimontag: sic + Vittoria Assembri + Follia + Manuel Carbone (DJ-Set)" on Mon, 30 Nov 2026.
+Madame Claude is a music venue in Berlin with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "STOMP" on Thu, 3 Dec 2026.
 
-Madame Claude is a music venue in Berlin listed on soundcheck. 10 upcoming gigs, with line-ups including __iwana__, Arthus-music, Corrado Maria De Santis and doctor doms and 2 more. See dates, start times and who's playing. Lübbener Str. 19, 10997 Berlin, Germany.
+Madame Claude is a music venue in Berlin listed on soundcheck. 9 upcoming gigs, with line-ups including __iwana__, Arthus-music, Corrado Maria De Santis and doctor doms and 2 more. See dates, start times and who's playing. Lübbener Str. 19, 10997 Berlin, Germany.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Mon, 30 Nov 2026 | Experimontag: sic + Vittoria Assembri + Follia + Manuel Carbone (DJ-Set) | Manuel Carbone |
 | Thu, 3 Dec 2026 | STOMP | Paulina Panik |
 | Fri, 4 Dec 2026 | Sofia Albanese + Dream Villain + DJ Le Mueck - presented by Pity Party Collective |  |
 | Sat, 5 Dec 2026 | Rocky Peaches + Migati + Cool in the Pool (DJ-Set) | Migati |
@@ -23,4 +22,4 @@ Madame Claude is a music venue in Berlin listed on soundcheck. 10 upcoming gigs,
 
 Lübbener Str. 19, 10997 Berlin, Germany, Berlin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/madame-claude/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/madame-claude/)*

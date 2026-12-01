@@ -1,6 +1,6 @@
 # DJ Life
 
-DJ Life is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mitsuki, Tokyo on Tue, 15 Dec 2026.
+DJ Life is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mitsuki, Tokyo on Tue, 15 Dec 2026.
 
 DJ Life is a house and techno artist based in Australia, with 54 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Belfast and 18 more. Often billed alongside DJ Niamh, Hannah D and Mabel. Next up: Mitsuki, Tokyo on Tue 15 Dec.
 
@@ -25,4 +25,4 @@ DJ Life is a house and techno artist based in Australia, with 54 gigs on soundch
 
 DJ Niamh, Hannah D, Mabel
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djlife/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djlife/)*

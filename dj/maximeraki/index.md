@@ -1,6 +1,6 @@
 # Maxi Meraki
 
-Maxi Meraki is a House and Afro House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Maxi Meraki is a House and Afro House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 Maxi Meraki is a house and afro house artist based in Belgium, with 108 gigs on soundcheck across Antwerp, Athens, Austin and Bali and 41 more. Often billed alongside LUCH (MEX), Mahmut Orhan and Marten Lou. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -27,4 +27,4 @@ Maxi Meraki is a house and afro house artist based in Belgium, with 108 gigs on 
 
 LUCH (MEX), Mahmut Orhan, Marten Lou
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maximeraki/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maximeraki/)*

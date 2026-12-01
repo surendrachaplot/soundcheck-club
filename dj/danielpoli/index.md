@@ -1,6 +1,6 @@
 # Daniel Poli
 
-Daniel Poli is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Red Brick Records, Manchester on Sat, 12 Dec 2026.
+Daniel Poli is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Red Brick Records, Manchester on Sat, 12 Dec 2026.
 
 Daniel Poli is a tech house and house artist based in United Kingdom, with 3 gigs on soundcheck across London and Manchester. Often billed alongside 3 Minds, HEAVEN-LEE and Jake Hodgkinson. Next up: Red Brick Records, Manchester on Sat 12 Dec.
 
@@ -19,4 +19,4 @@ Daniel Poli is a tech house and house artist based in United Kingdom, with 3 gig
 
 3 Minds, HEAVEN-LEE, Jake Hodgkinson
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/danielpoli/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danielpoli/)*

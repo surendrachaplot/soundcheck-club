@@ -1,8 +1,8 @@
 # Sam Ruffillo
 
-Sam Ruffillo is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Prysm Nightclub, Chicago on Sat, 5 Dec 2026.
+Sam Ruffillo is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Prysm Nightclub, Chicago on Sat, 5 Dec 2026.
 
-Sam Ruffillo is a house and disco artist based in Italy, with 129 gigs on soundcheck across Amsterdam, Auckland, Bali and Barcelona and 41 more. Often billed alongside Kapote, Gee Lane and Stump Valley. Next up: Prysm Nightclub, Chicago on Sat 5 Dec.
+Sam Ruffillo is a house and disco artist based in Italy, with 130 gigs on soundcheck across Amsterdam, Auckland, Bali and Barcelona and 42 more. Often billed alongside Kapote, Gee Lane and Stump Valley. Next up: Prysm Nightclub, Chicago on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Sam Ruffillo is a house and disco artist based in Italy, with 129 gigs on soundc
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Prysm Nightclub | Chicago |
 | Thu, 10 Dec 2026 | Good Room | New York City |
+| Thu, 10 Jun 2027 | Kasteel De Berckt | Netherlands |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Sam Ruffillo is a house and disco artist based in Italy, with 129 gigs on soundc
 
 Kapote, Gee Lane, Stump Valley
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/samruffillo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samruffillo/)*

@@ -1,6 +1,6 @@
 # Frankie $
 
-Frankie $ is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Synthasia Chamber, Seoul on Sat, 19 Dec 2026.
+Frankie $ is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Synthasia Chamber, Seoul on Sat, 19 Dec 2026.
 
 Frankie $ is a house and techno artist based in Japan, with 130 gigs on soundcheck across Kyoto, Osaka, Prague and Seoul and 2 more. Often billed alongside Hayato Iwaki, Al Jones and YANNY. Next up: Synthasia Chamber, Seoul on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Frankie $ is a house and techno artist based in Japan, with 130 gigs on soundche
 
 Hayato Iwaki, Al Jones, YANNY (1)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/frankie-jp/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frankie-jp/)*

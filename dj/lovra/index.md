@@ -1,6 +1,6 @@
 # LOVRA
 
-LOVRA is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Ritter Butzke, Berlin on Sat, 5 Dec 2026.
+LOVRA is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ritter Butzke, Berlin on Sat, 5 Dec 2026.
 
 LOVRA is a house and techno artist based in Germany, with 109 gigs on soundcheck across Amsterdam, Austin, Austria and Berlin and 20 more. Often billed alongside Robin Schulz, DJ Jordan and Felix Kröcher. Next up: Ritter Butzke, Berlin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ LOVRA is a house and techno artist based in Germany, with 109 gigs on soundcheck
 
 Robin Schulz, DJ Jordan, Felix Kröcher
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lovra/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lovra/)*

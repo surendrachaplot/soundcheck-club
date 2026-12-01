@@ -1,14 +1,15 @@
 # Pridi
 
-Pridi is a Tech House and Minimal artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at B-SIDE, Warsaw on Fri, 11 Dec 2026.
+Pridi is a Tech House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at B-SIDE, Warsaw on Fri, 11 Dec 2026.
 
-Pridi is a tech house and minimal artist based in Belarus, with 32 gigs on soundcheck across Antwerp, Berlin, Brussels and Hamburg and 4 more. Often billed alongside Plastik, Ilya Semashkevich and Shjva. Next up: B-SIDE, Warsaw on Fri 11 Dec.
+Pridi is a tech house and minimal artist based in Belarus, with 33 gigs on soundcheck across Antwerp, Berlin, Brussels and Copenhagen and 5 more. Often billed alongside Plastik, Ilya Semashkevich and Shjva. Next up: B-SIDE, Warsaw on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | B-SIDE | Warsaw |
+| Wed, 28 Jul 2027 | Ungdomsøen | Copenhagen |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Pridi is a tech house and minimal artist based in Belarus, with 32 gigs on sound
 
 Plastik (1), Ilya Semashkevich, Shjva
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pridi/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pridi/)*

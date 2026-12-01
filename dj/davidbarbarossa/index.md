@@ -1,6 +1,6 @@
 # David Barbarossa
 
-David Barbarossa is a Disco and Balearic artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Rum Shack, Glasgow on Fri, 4 Dec 2026.
+David Barbarossa is a Disco and Balearic artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Rum Shack, Glasgow on Fri, 4 Dec 2026.
 
 David Barbarossa is a disco and balearic artist based in United Kingdom, with 212 gigs on soundcheck across Edinburgh, Glasgow and Sheffield. Often billed alongside OOFT, Fergus Clark and Percy Main. Next up: The Rum Shack, Glasgow on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ David Barbarossa is a disco and balearic artist based in United Kingdom, with 21
 
 OOFT, Fergus Clark, Percy Main
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davidbarbarossa/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidbarbarossa/)*

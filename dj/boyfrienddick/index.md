@@ -1,13 +1,14 @@
 # Boyfriend Dick
 
-Boyfriend Dick is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Olympus Theater, Detroit on Sat, 26 Dec 2026.
+Boyfriend Dick is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Paragon, New York City on Sat, 19 Dec 2026.
 
-Boyfriend Dick is a techno and club artist based in United States of America, with 53 gigs on soundcheck across Chicago, Detroit, Leipzig and London and 8 more. Often billed alongside Garrison XR, Amino and bounce kisses. Next up: Olympus Theater, Detroit on Sat 26 Dec.
+Boyfriend Dick is a techno and club artist based in United States of America, with 54 gigs on soundcheck across Chicago, Detroit, Leipzig and London and 8 more. Often billed alongside Garrison XR, Amino and bounce kisses. Next up: Paragon, New York City on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Paragon | New York City |
 | Sat, 26 Dec 2026 | Olympus Theater | Detroit |
 
 ## Recently played
@@ -25,4 +26,4 @@ Boyfriend Dick is a techno and club artist based in United States of America, wi
 
 Garrison XR, Amino, bounce kisses
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/boyfrienddick/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boyfrienddick/)*

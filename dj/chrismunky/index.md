@@ -1,6 +1,6 @@
 # Chris Munky
 
-Chris Munky is a Drum & Bass and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Sydney on Sat, 12 Dec 2026.
+Chris Munky is a Drum & Bass and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Sydney on Sat, 12 Dec 2026.
 
 Chris Munky is a drum & bass and hip-hop artist based in Australia, with 6 gigs on soundcheck across Adelaide and Sydney. Often billed alongside Adarah, Alex Dowsing and Ari Kiko. Next up: TBA, Sydney on Sat 12 Dec.
 
@@ -22,4 +22,4 @@ Chris Munky is a drum & bass and hip-hop artist based in Australia, with 6 gigs 
 
 Adarah, Alex Dowsing, Ari Kiko
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chrismunky/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrismunky/)*

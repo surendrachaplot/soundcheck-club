@@ -1,6 +1,6 @@
 # Natasha Diggs
 
-Natasha Diggs is a House and Funk / Soul artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Floyd, Miami on Wed, 2 Dec 2026.
+Natasha Diggs is a House and Funk / Soul artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Floyd, Miami on Wed, 2 Dec 2026.
 
 Natasha Diggs is a house and funk / soul artist based in United States of America, with 138 gigs on soundcheck across Amsterdam, Auckland, Bali and Barcelona and 25 more. Often billed alongside Melvo Baptiste, L3Ni and The Shapeshifters. Next up: Floyd, Miami on Wed 2 Dec.
 
@@ -28,4 +28,4 @@ Natasha Diggs is a house and funk / soul artist based in United States of Americ
 
 Melvo Baptiste, L3Ni, The Shapeshifters
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/natashadiggs/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/natashadiggs/)*

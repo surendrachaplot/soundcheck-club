@@ -1,8 +1,8 @@
 # Yushh
 
-Yushh is a Bass and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tresor / Globus, Berlin on Fri, 4 Dec 2026.
+Yushh is a Bass and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 4 Dec 2026.
 
-Yushh is a bass and techno artist based in United Kingdom, with 123 gigs on soundcheck across Adelaide, Amsterdam, Athens and Barcelona and 37 more. Often billed alongside Breaka, Dubrunner and Batu. Next up: Tresor / Globus, Berlin on Fri 4 Dec.
+Yushh is a bass and techno artist based in United Kingdom, with 124 gigs on soundcheck across Adelaide, Amsterdam, Athens and Barcelona and 37 more. Often billed alongside Breaka, Dubrunner and Batu. Next up: Tresor / Globus, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Yushh is a bass and techno artist based in United Kingdom, with 123 gigs on soun
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Tresor / Globus | Berlin |
 | Thu, 17 Dec 2026 | The Love Inn | Bristol |
+| Sat, 19 Dec 2026 | Garage Noord | Amsterdam |
 | Thu, 22 Jul 2027 | Great Fulford | West-wales |
 
 ## Recently played
@@ -27,4 +28,4 @@ Yushh is a bass and techno artist based in United Kingdom, with 123 gigs on soun
 
 Breaka, Dubrunner, Batu
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yushh/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yushh/)*

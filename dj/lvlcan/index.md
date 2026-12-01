@@ -1,6 +1,6 @@
 # LVL (CAN)
 
-LVL (CAN) is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Edith, Budapest on Fri, 11 Dec 2026.
+LVL (CAN) is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Edith, Budapest on Fri, 11 Dec 2026.
 
 LVL (CAN) is a bass and techno artist based in Canada, with 7 gigs on soundcheck across Budapest and Vancouver. Often billed alongside Aaron Payne, Bÿständer and C-Star. Next up: Edith, Budapest on Fri 11 Dec.
 
@@ -23,4 +23,4 @@ LVL (CAN) is a bass and techno artist based in Canada, with 7 gigs on soundcheck
 
 Aaron Payne, Bÿständer, C-Star
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lvlcan/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lvlcan/)*

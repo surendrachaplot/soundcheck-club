@@ -1,8 +1,8 @@
 # NUMBER 90 LONDON
 
-NUMBER 90 LONDON is a music venue in London with 12 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Half Baked 17th Birthday W/ Margaret Dygas, Tristan da Cunha, Silverlining & More" on Sat, 5 Dec 2026.
+NUMBER 90 LONDON is a music venue in London with 13 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Half Baked 17th Birthday W/ Margaret Dygas, Tristan da Cunha, Silverlining & More" on Sat, 5 Dec 2026.
 
-NUMBER 90 LONDON is a music venue in London listed on soundcheck. 12 upcoming gigs, with line-ups including Alba Heidari, Alexander Skancke, Alisdair and Anish Kumar and 2 more. See dates, start times and who's playing. 90 Main Yard; Wallis Road; London E9 5LN; United Kingdom.
+NUMBER 90 LONDON is a music venue in London listed on soundcheck. 13 upcoming gigs, with line-ups including Alba Heidari, Alexander Skancke, Alisdair and Anish Kumar and 2 more. See dates, start times and who's playing. 90 Main Yard; Wallis Road; London E9 5LN; United Kingdom.
 
 ## What's on
 
@@ -15,12 +15,12 @@ NUMBER 90 LONDON is a music venue in London listed on soundcheck. 12 upcoming gi
 | Fri, 18 Dec 2026 | BST CHRISTMAS  | Europa (1), Lauren Duffus |
 | Thu, 31 Dec 2026 | Slipped Disc NYE ✧ Anish Kumar, Pangaea, Storm Mollison, Yemz + more | Anish Kumar, Pangaea, Storm Mollison, Yemz |
 | Thu, 31 Dec 2026 | SHIBUI - NYE | Dub Intentions, Jive Talk, Mannequin, Smeagal Pilly |
-| Fri, 1 Jan 2027 | Half Baked x Art of Dark - NYD 2027 | Alexander Skancke, Buddy Love, Dale Mussington, Harry McCanna, NorthSouth, Oliver.r, Onur Özer, Sam Bangura, Sugar Free, Unai Trotti |
+| Fri, 1 Jan 2027 | Half Baked x Art Of Dark - NYD 2027 | Alexander Skancke, Buddy Love, Dale Mussington, Harry McCanna, NorthSouth, Oliver.r, Onur Özer, Sam Bangura, Sugar Free, Unai Trotti |
+| Sat, 23 Jan 2027 | SOLANCE | SOLANCE |
 | Sat, 30 Jan 2027 | ATRIP | ATRIP |
-| Fri, 19 Feb 2027 | Pirapus | PIRAPUS |
 
 ## Address
 
 90 Main Yard; Wallis Road; London E9 5LN; United Kingdom, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/number-90-london/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/number-90-london/)*

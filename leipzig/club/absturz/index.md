@@ -1,6 +1,6 @@
 # Absturz
 
-Absturz is a music venue in Leipzig with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Call of the Wild #07" on Fri, 4 Dec 2026.
+Absturz is a music venue in Leipzig with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Call of the Wild #07" on Fri, 4 Dec 2026.
 
 Absturz is a music venue in Leipzig listed on soundcheck. 3 upcoming gigs, with line-ups including DJ.PRO.PHET, DJ Pabloma Blanca, KETA PERRY and KunstTechnologe and 2 more. See dates, start times and who's playing. Karl-Liebknecht-Str. 36, 04107 Leipzig.
 
@@ -16,4 +16,4 @@ Absturz is a music venue in Leipzig listed on soundcheck. 3 upcoming gigs, with 
 
 Karl-Liebknecht-Str. 36, 04107 Leipzig, Leipzig
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/leipzig/club/absturz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/leipzig/club/absturz/)*

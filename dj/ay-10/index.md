@@ -1,6 +1,6 @@
 # AY (10)
 
-AY (10) is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Royal Lounge, Tokyo on Sun, 6 Dec 2026.
+AY (10) is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Royal Lounge, Tokyo on Sun, 6 Dec 2026.
 
 AY is a techno and house artist based in Japan, with 59 gigs on soundcheck across Kyoto, Paris and Tokyo. Often billed alongside TAKUTO, DADO and O.Goo. Next up: Royal Lounge, Tokyo on Sun 6 Dec.
 
@@ -27,4 +27,4 @@ AY is a techno and house artist based in Japan, with 59 gigs on soundcheck acros
 
 TAKUTO (2), DADO, O.Goo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ay-10/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ay-10/)*

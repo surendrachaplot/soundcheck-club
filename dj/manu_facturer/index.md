@@ -1,8 +1,8 @@
 # manu_facturer
 
-manu_facturer is a Techno and Breakbeat artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Berkeley Suite, Glasgow on Thu, 10 Dec 2026.
+manu_facturer is a Techno and Breakbeat artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Berkeley Suite, Glasgow on Thu, 10 Dec 2026.
 
-manu_facturer is a techno and breakbeat artist based in United Kingdom, with 44 gigs on soundcheck across Edinburgh and Glasgow. Often billed alongside Kalopsia, 3SBAT and Lockedback. Next up: The Berkeley Suite, Glasgow on Thu 10 Dec.
+manu_facturer is a techno and breakbeat artist based in United Kingdom, with 45 gigs on soundcheck across Edinburgh and Glasgow. Often billed alongside Kalopsia, 3SBAT and Lockedback. Next up: The Berkeley Suite, Glasgow on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ manu_facturer is a techno and breakbeat artist based in United Kingdom, with 44 
 | Thu, 10 Dec 2026 | The Berkeley Suite | Glasgow |
 | Thu, 10 Dec 2026 | Strange Field | Glasgow |
 | Thu, 10 Dec 2026 | Strange Field | Glasgow |
+| Thu, 31 Dec 2026 | EXIT Glasgow | Glasgow |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ manu_facturer is a techno and breakbeat artist based in United Kingdom, with 44 
 
 Kalopsia, 3SBAT, Lockedback
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/manu_facturer/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manu_facturer/)*

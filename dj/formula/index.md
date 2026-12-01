@@ -1,8 +1,8 @@
 # Formula
 
-Formula is a Reggaeton and Club artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Sawmills, Bristol on Thu, 31 Dec 2026.
+Formula is a Reggaeton and Club artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sawmills, Bristol on Thu, 31 Dec 2026.
 
-Formula is a reggaeton and club artist based in United Kingdom, with 3 gigs on soundcheck across Bristol and New York City. Often billed alongside Badger (UK), Bladerunner and Burt Cope. Next up: Sawmills, Bristol on Thu 31 Dec.
+Formula is a reggaeton and club artist based in United Kingdom, with 4 gigs on soundcheck across Bristol, London and New York City. Often billed alongside Badger (UK), Bladerunner and Burt Cope. Next up: Sawmills, Bristol on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -14,9 +14,10 @@ Formula is a reggaeton and club artist based in United Kingdom, with 3 gigs on s
 ## Recently played
 
 - The Brooklyn Monarch, New York City · Fri, 20 Nov 2026
+- The Fox and Firkin, London · Thu, 12 Nov 2026
 
 ## Shares bills with
 
 Badger (UK), Bladerunner, Burt Cope
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/formula/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/formula/)*

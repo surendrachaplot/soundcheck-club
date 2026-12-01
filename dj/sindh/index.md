@@ -1,8 +1,8 @@
 # Sindh
 
-Sindh is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Castle Mandawa, Rajasthan, Other-regions on Fri, 18 Dec 2026.
+Sindh is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Castle Mandawa, Rajasthan, Other-regions on Fri, 18 Dec 2026.
 
-Sindh is a techno and trance artist based in France, with 18 gigs on soundcheck across Brussels, Central, Hong Kong and Lyon and 8 more. Often billed alongside Emilia Grima, TSUNIMAN and A Strange Wedding. Next up: Castle Mandawa, Rajasthan, Other Regions on Fri 18 Dec.
+Sindh is a techno and trance artist based in France, with 19 gigs on soundcheck across Brussels, Central, Copenhagen and Hong Kong and 9 more. Often billed alongside Ekkel, Emilia Grima and Matriark. Next up: Castle Mandawa, Rajasthan, Other Regions on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Sindh is a techno and trance artist based in France, with 18 gigs on soundcheck 
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Castle Mandawa, Rajasthan | Other-regions |
 | Sat, 26 Dec 2026 | 宀 Club | Hong Kong |
+| Wed, 28 Jul 2027 | Ungdomsøen | Copenhagen |
 
 ## Recently played
 
@@ -24,6 +25,6 @@ Sindh is a techno and trance artist based in France, with 18 gigs on soundcheck 
 
 ## Shares bills with
 
-Emilia Grima, TSUNIMAN, A Strange Wedding
+Ekkel, Emilia Grima, Matriark
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sindh/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sindh/)*

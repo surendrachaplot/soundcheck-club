@@ -1,6 +1,6 @@
 # Tasha
 
-Tasha is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hidden, Manchester on Fri, 4 Dec 2026.
+Tasha is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hidden, Manchester on Fri, 4 Dec 2026.
 
 Tasha is a techno and house artist based in United Kingdom, with 218 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 48 more. Often billed alongside Blasha & Allatt, Steffi and Stenny. Next up: Hidden, Manchester on Fri 4 Dec.
 
@@ -34,4 +34,4 @@ Tasha is a techno and house artist based in United Kingdom, with 218 gigs on sou
 
 Blasha & Allatt, Steffi, Stenny
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tasha/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tasha/)*

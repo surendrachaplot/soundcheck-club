@@ -1,6 +1,6 @@
 # Niklas Beuscher
 
-Niklas Beuscher is a Tech House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kurhaus Baden-Baden, Baden-w-rttemberg on Tue, 5 Jan 2027.
+Niklas Beuscher is a Tech House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kurhaus Baden-Baden, Baden-w-rttemberg on Tue, 5 Jan 2027.
 
 Niklas Beuscher is a tech house and progressive house artist based in Germany, with 2 gigs on soundcheck across Baden W Rttemberg and Freiburg. Often billed alongside Jasmin Blust, AKA AKA and Alle Farben. Next up: Kurhaus Baden-Baden, Baden W Rttemberg on Tue 5 Jan.
 
@@ -18,4 +18,4 @@ Niklas Beuscher is a tech house and progressive house artist based in Germany, w
 
 Jasmin Blust, AKA AKA, Alle Farben
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/niklasbeuscher/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/niklasbeuscher/)*

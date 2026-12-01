@@ -1,6 +1,6 @@
 # Para Klub Beograd
 
-Para Klub Beograd is a music venue in Belgrade with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "ALTEREGO ON WAX w/ Pergo" on Sun, 6 Dec 2026.
+Para Klub Beograd is a music venue in Belgrade with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "ALTEREGO ON WAX w/ Pergo" on Sun, 6 Dec 2026.
 
 Para Klub Beograd is a music venue in Belgrade listed on soundcheck. 3 upcoming gigs, with line-ups including Alek S, aleksssa, Ali Guney and Asarri and 2 more. See dates, start times and who's playing. Cetinjska 15.
 
@@ -16,4 +16,4 @@ Para Klub Beograd is a music venue in Belgrade listed on soundcheck. 3 upcoming 
 
 Cetinjska 15, Belgrade
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/para-klub-beograd/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/para-klub-beograd/)*

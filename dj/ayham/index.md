@@ -1,14 +1,14 @@
 # Ayham
 
-Ayham is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 26 Nov 2026. Next at ÆDEN, Berlin on Wed, 25 Nov 2026.
+Ayham is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
 
-Ayham is a techno and house artist based in Germany, with 46 gigs on soundcheck across Berlin. Often billed alongside The Camel, Blck-Swan and H7. Next up: ÆDEN, Berlin on Wed 25 Nov.
+Ayham is a techno and house artist based in Germany, with 47 gigs on soundcheck across Berlin. Often billed alongside The Camel, Blck-Swan and H7. Next up: Lokschuppen Berlin, Berlin on Sun 13 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 25 Nov 2026 | ÆDEN | Berlin |
+| Sun, 13 Dec 2026 | Lokschuppen Berlin | Berlin |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Ayham is a techno and house artist based in Germany, with 46 gigs on soundcheck 
 
 The Camel, Blck-Swan, H7 (3)
 
-*Updated Thu, 26 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ayham/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ayham/)*

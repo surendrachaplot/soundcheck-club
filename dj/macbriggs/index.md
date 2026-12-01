@@ -1,17 +1,18 @@
 # Mac Briggs
 
-Mac Briggs is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Sat, 21 Nov 2026. Next at Outer Heaven, New York City on Sat, 21 Nov 2026.
+Mac Briggs is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sequoia National Forest, Los-angeles on Fri, 7 May 2027.
 
-Mac Briggs is a house and tech house artist based in United States of America, with 10 gigs on soundcheck across New York City. Often billed alongside Erin Page, RICCI (US) and Armii1n. Next up: Outer Heaven, New York City on Sat 21 Nov.
+Mac Briggs is a house and tech house artist based in United States of America, with 11 gigs on soundcheck across Los Angeles and New York City. Often billed alongside Armii1n, Bella Mutino and EREZ.JPG. Next up: Sequoia National Forest, Los Angeles on Fri 7 May.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 21 Nov 2026 | Outer Heaven | New York City |
+| Fri, 7 May 2027 | Sequoia National Forest | Los-angeles |
 
 ## Recently played
 
+- Outer Heaven, New York City · Sat, 21 Nov 2026
 - 303 Ten Eyck St., New York City · Fri, 6 Nov 2026
 - House of Yes, New York City · Sat, 3 Oct 2026
 - Outer Heaven, New York City · Fri, 2 Oct 2026
@@ -19,10 +20,9 @@ Mac Briggs is a house and tech house artist based in United States of America, w
 - H0L0, New York City · Sat, 13 Jun 2026
 - Dead Letter No. 9, New York City · Sat, 6 Jun 2026
 - MAD Radio NYC, New York City · Thu, 4 Jun 2026
-- Green Room NYC, New York City · Fri, 10 Apr 2026
 
 ## Shares bills with
 
-Erin Page, RICCI (US), Armii1n
+Armii1n, Bella Mutino, EREZ.JPG
 
-*Updated Sat, 21 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/macbriggs/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/macbriggs/)*

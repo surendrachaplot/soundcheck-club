@@ -1,6 +1,6 @@
 # ona:v
 
-ona:v is a Techno and Electro artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Safari Lounge, Edinburgh on Fri, 18 Dec 2026.
+ona:v is a Techno and Electro artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Safari Lounge, Edinburgh on Fri, 18 Dec 2026.
 
 ona:v is a techno and electro artist based in United Kingdom, with 114 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brighton and 6 more. Often billed alongside ENAEN, Iona.Violet and iluna. Next up: The Safari Lounge, Edinburgh on Fri 18 Dec.
 
@@ -28,4 +28,4 @@ ona:v is a techno and electro artist based in United Kingdom, with 114 gigs on s
 
 ENAEN, Iona.Violet, iluna
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/onav/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/onav/)*

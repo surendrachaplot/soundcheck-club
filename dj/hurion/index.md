@@ -1,8 +1,8 @@
 # HURIØN
 
-HURIØN is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ctrllab Art House and Gallery, Montreal on Fri, 4 Dec 2026.
+HURIØN is a Industrial and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ctrllab Art House and Gallery, Montreal on Fri, 4 Dec 2026.
 
-HURIØN is a trance and techno artist based in Ukraine, with 1 gig on soundcheck across Montreal. Often billed alongside EMN, P3CO and Ratchet. Next up: Ctrllab Art House and Gallery, Montreal on Fri 4 Dec.
+HURIØN is an industrial and trance artist based in Ukraine, with 2 gigs on soundcheck across Montreal. Often billed alongside 333CXT, 7AZ and EMN. Next up: Ctrllab Art House and Gallery, Montreal on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,8 +10,12 @@ HURIØN is a trance and techno artist based in Ukraine, with 1 gig on soundcheck
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Ctrllab Art House and Gallery | Montreal |
 
+## Recently played
+
+- Entrepôts Dominion, Montreal · Fri, 6 Nov 2026
+
 ## Shares bills with
 
-EMN (1), P3CO, Ratchet
+333CXT, 7AZ (1), EMN (1)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hurion/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hurion/)*

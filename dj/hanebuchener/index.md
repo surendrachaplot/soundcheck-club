@@ -1,6 +1,6 @@
 # Hanebüchener
 
-Hanebüchener is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Berlin on Sat, 27 Feb 2027.
+Hanebüchener is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Berlin on Sat, 27 Feb 2027.
 
 Hanebüchener is a house and techno artist based in Germany, with 23 gigs on soundcheck across Berlin. Often billed alongside Zettka, Coss and Melbeatz. Next up: TBA, Berlin on Sat 27 Feb.
 
@@ -25,4 +25,4 @@ Hanebüchener is a house and techno artist based in Germany, with 23 gigs on sou
 
 Zettka, Coss, Melbeatz
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hanebuchener/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hanebuchener/)*

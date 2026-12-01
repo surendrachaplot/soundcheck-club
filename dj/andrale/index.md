@@ -1,6 +1,6 @@
 # Andrale
 
-Andrale is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Lieberscholli, Munich on Sat, 5 Dec 2026.
+Andrale is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lieberscholli, Munich on Sat, 5 Dec 2026.
 
 Andrale is a techno and tech house artist based in Germany, with 36 gigs on soundcheck across Frankfurt, Heidelberg and Munich. Often billed alongside Bait and Switch, Frau Laura and Bo Irion. Next up: Lieberscholli, Munich on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Andrale is a techno and tech house artist based in Germany, with 36 gigs on soun
 
 Bait and Switch, Frau Laura, Bo Irion
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/andrale/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andrale/)*

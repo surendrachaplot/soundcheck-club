@@ -1,8 +1,8 @@
 # Yumi
 
-Yumi is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bossa Nova Civic Club, New York City on Fri, 4 Dec 2026.
+Yumi is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bossa Nova Civic Club, New York City on Fri, 4 Dec 2026.
 
-Yumi is a techno and house artist based in United States of America, with 96 gigs on soundcheck across Amsterdam, Berlin, Detroit and Ghent and 15 more. Often billed alongside Amelia Holt, deep creep and Hank Jackson. Next up: Bossa Nova Civic Club, New York City on Fri 4 Dec.
+Yumi is a techno and house artist based in United States of America, with 97 gigs on soundcheck across Amsterdam, Berlin, Brussels and Detroit and 16 more. Often billed alongside Amelia Holt, deep creep and Hank Jackson. Next up: Bossa Nova Civic Club, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Yumi is a techno and house artist based in United States of America, with 96 gig
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Bossa Nova Civic Club | New York City |
 | Sat, 12 Dec 2026 | TBA | San Francisco/Oakland |
+| Thu, 31 Dec 2026 | Hexagon Brussels | Brussels |
 | Fri, 1 Jan 2027 | RADION | Amsterdam |
 
 ## Recently played
@@ -27,4 +28,4 @@ Yumi is a techno and house artist based in United States of America, with 96 gig
 
 Amelia Holt, deep creep, Hank Jackson
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yumi/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yumi/)*

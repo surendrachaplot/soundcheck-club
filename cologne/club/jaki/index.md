@@ -1,8 +1,8 @@
 # JAKI
 
-JAKI is a music venue in Cologne with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Hyperlove Birthday Night with Slaymira, DJ ASS TITS, juno.j" on Fri, 4 Dec 2026.
+JAKI is a music venue in Cologne with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Hyperlove Birthday Night with Slaymira, DJ ASS TITS, juno.j" on Fri, 4 Dec 2026.
 
-JAKI is a music venue in Cologne listed on soundcheck. 6 upcoming gigs, with line-ups including 11:68PM, Ada Luvv, Bergen (DE) and Candy Jones and 2 more. See dates, start times and who's playing. Venloer Str. 40,  50672 Cologne.
+JAKI is a music venue in Cologne listed on soundcheck. 7 upcoming gigs, with line-ups including 11:68PM, Ada Luvv, Bergen (DE) and Candy Jones and 2 more. See dates, start times and who's playing. Venloer Str. 40,  50672 Cologne.
 
 ## What's on
 
@@ -12,6 +12,7 @@ JAKI is a music venue in Cologne listed on soundcheck. 6 upcoming gigs, with lin
 | Sat, 5 Dec 2026 | Acid Kebap meets Tom Tom Discotec |  |
 | Fri, 11 Dec 2026 | YAYA | Gîn Bali, no:elia |
 | Fri, 18 Dec 2026 | JAKI presents: Public Amusement | 11:68PM, Ada Luvv, Candy Jones, Sedaction, Separat |
+| Sat, 19 Dec 2026 | korsi feiert YALDA (Wintersonnenwende) |  |
 | Fri, 25 Dec 2026 | Christmas Groove by Cologne Sessions & Alaaf and Kickin' | Hugo Hoppmann |
 | Thu, 31 Dec 2026 | New Year's Eve feat. Good Call & berg2berg | Bergen (DE), Good Call |
 
@@ -19,4 +20,4 @@ JAKI is a music venue in Cologne listed on soundcheck. 6 upcoming gigs, with lin
 
 Venloer Str. 40,  50672 Cologne, Cologne
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/jaki/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/jaki/)*

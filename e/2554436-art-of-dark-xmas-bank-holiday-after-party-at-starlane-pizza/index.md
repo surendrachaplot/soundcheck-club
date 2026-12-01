@@ -1,6 +1,6 @@
-# Art of Dark - Xmas Bank Holiday After Party at Starlane Pizza Bar
+# Art Of Dark - Xmas Bank Holiday After Party at Starlane Pizza Bar
 
-Art of Dark - Xmas Bank Holiday After Party at Starlane Pizza Bar on Mon 28 Dec, London. Electro and Deep House. See the line-up on soundcheck.
+Art Of Dark - Xmas Bank Holiday After Party at Starlane Pizza Bar on Mon 28 Dec, London. Electro and Deep House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

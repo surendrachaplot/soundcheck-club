@@ -1,6 +1,6 @@
 # Mathias Kaden
 
-Mathias Kaden is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Saalbach-Hinterglemm, Austria on Thu, 10 Dec 2026.
+Mathias Kaden is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Saalbach-Hinterglemm, Austria on Thu, 10 Dec 2026.
 
 Mathias Kaden is a house and techno artist based in Germany, with 80 gigs on soundcheck across Amsterdam, Antwerp, Austria and Bali and 23 more. Often billed alongside Chris Liebing, Matthias Tanzmann and Radio Slave. Next up: Saalbach-Hinterglemm, Austria on Thu 10 Dec.
 
@@ -27,4 +27,4 @@ Mathias Kaden is a house and techno artist based in Germany, with 80 gigs on sou
 
 Chris Liebing, Matthias Tanzmann, Radio Slave
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mathiaskaden/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mathiaskaden/)*

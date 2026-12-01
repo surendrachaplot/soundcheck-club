@@ -1,6 +1,6 @@
 # GTI
 
-GTI is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Macadam, Nantes on Sun, 20 Dec 2026.
+GTI is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Macadam, Nantes on Sun, 20 Dec 2026.
 
 GTI is a techno and house artist based in France, with 67 gigs on soundcheck across Berlin, Bordeaux, Copenhagen and Lyon and 6 more. Often billed alongside Combe, Soyoon and Bambi (FR). Next up: Macadam, Nantes on Sun 20 Dec.
 
@@ -25,4 +25,4 @@ GTI is a techno and house artist based in France, with 67 gigs on soundcheck acr
 
 Combe, Soyoon, Bambi (FR)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gti/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gti/)*

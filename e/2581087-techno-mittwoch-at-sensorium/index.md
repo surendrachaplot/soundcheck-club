@@ -1,6 +1,6 @@
 # TECHNO MITTWOCH at Sensorium
 
-TECHNO MITTWOCH at Sensorium on Wed 20 Jan, Berlin. 1 artist: Viktor Kampf. Techno and Tech House. See the line-up on soundcheck.
+TECHNO MITTWOCH at Sensorium on Wed 20 Jan, Berlin. 2 artists: CUNT REMEMBER and Viktor Kampf. Techno and Tech House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ TECHNO MITTWOCH at Sensorium on Wed 20 Jan, Berlin. 1 artist: Viktor Kampf. Tech
 
 ## Line-up
 
+- CUNT REMEMBER
 - Viktor Kampf
 
 *Source: [soundcheck](https://soundcheck.club/e/2581087-techno-mittwoch-at-sensorium/)*

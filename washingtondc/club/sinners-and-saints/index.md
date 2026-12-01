@@ -1,8 +1,8 @@
 # Sinners and Saints
 
-Sinners and Saints is a music venue in Washington DC with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "HYPERDR!VE: VERSION 4.0" on Sat, 12 Dec 2026.
+Sinners and Saints is a music venue in Washington DC with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "HYPERDR!VE: VERSION 4.0" on Sat, 12 Dec 2026.
 
-Sinners and Saints is a music venue in Washington DC listed on soundcheck. 2 upcoming gigs, with line-ups including Beezer Barone, cute boys, Franxx and Girlypop Princess and 2 more. See dates, start times and who's playing. 2309 18th St NW, Washington, DC 20009, USA.
+Sinners and Saints is a music venue in Washington DC listed on soundcheck. 3 upcoming gigs, with line-ups including Beezer Barone, cute boys, Dürs and Franxx and 2 more. See dates, start times and who's playing. 2309 18th St NW, Washington, DC 20009, USA.
 
 ## What's on
 
@@ -10,9 +10,10 @@ Sinners and Saints is a music venue in Washington DC listed on soundcheck. 2 upc
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | HYPERDR!VE: VERSION 4.0 | Franxx, Girlypop Princess, IDKRYAN, Kenemy, Samuelx, cute boys |
 | Sat, 19 Dec 2026 | Sinners Nights | Beezer Barone, Surge.DJ |
+| Sat, 2 Jan 2027 | Dürs and Friends: Perdura | Dürs |
 
 ## Address
 
 2309 18th St NW, Washington, DC 20009, USA, Washington DC
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/washingtondc/club/sinners-and-saints/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/washingtondc/club/sinners-and-saints/)*

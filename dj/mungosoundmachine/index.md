@@ -1,14 +1,15 @@
 # Mungo Sound Machine
 
-Mungo Sound Machine is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 1 Jan 2027.
+Mungo Sound Machine is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 1 Jan 2027.
 
-Mungo Sound Machine is a house and deep house artist based in United States of America, with 24 gigs on soundcheck across Denver, Los Angeles, New York City and San Diego and 1 more. Often billed alongside Anthony Mansfield, Combover and DJ Holographic. Next up: The Great Northern, San Francisco/Oakland on Fri 1 Jan.
+Mungo Sound Machine is a house and deep house artist based in United States of America, with 25 gigs on soundcheck across Denver, Los Angeles, New York City and San Diego and 1 more. Often billed alongside Louiv, Anthony Mansfield and Armii1n. Next up: The Great Northern, San Francisco/Oakland on Fri 1 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 1 Jan 2027 | The Great Northern | San Francisco/Oakland |
+| Fri, 7 May 2027 | Sequoia National Forest | Los-angeles |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Mungo Sound Machine is a house and deep house artist based in United States of A
 
 ## Shares bills with
 
-Anthony Mansfield, Combover, DJ Holographic
+Louiv, Anthony Mansfield, Armii1n
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mungosoundmachine/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mungosoundmachine/)*

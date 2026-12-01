@@ -1,6 +1,6 @@
 # Le Trabendo
 
-Le Trabendo is a music venue in Paris with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "A4 & Pedro present: Olympe4000, GЯEG, Laze, Lisa More, notinbed, RONI, Pureblast & Erna" on Fri, 4 Dec 2026.
+Le Trabendo is a music venue in Paris with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "A4 & Pedro present: Olympe4000, GЯEG, Laze, Lisa More, notinbed, RONI, Pureblast & Erna" on Fri, 4 Dec 2026.
 
 Le Trabendo is a music venue in Paris listed on soundcheck. 6 upcoming gigs, with line-ups including Erna (FR), Greg, HORS-SOL and Jolly (FR) and 2 more. See dates, start times and who's playing. 211 avenue Jean Jaurès; 75019; Paris; France.
 
@@ -19,4 +19,4 @@ Le Trabendo is a music venue in Paris listed on soundcheck. 6 upcoming gigs, wit
 
 211 avenue Jean Jaurès; 75019; Paris; France, Paris
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/paris/club/le-trabendo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/le-trabendo/)*

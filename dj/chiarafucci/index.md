@@ -1,6 +1,6 @@
 # Chiara Fucci
 
-Chiara Fucci is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hans Bunte Areal, Freiburg on Sat, 5 Dec 2026.
+Chiara Fucci is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hans Bunte Areal, Freiburg on Sat, 5 Dec 2026.
 
 Chiara Fucci is a techno and trance artist based in Germany, with 23 gigs on soundcheck across Basel, Berlin, Freiburg and Mannheim and 1 more. Often billed alongside Kizu, Anina Owly and Thomas Klipps. Next up: Hans Bunte Areal, Freiburg on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Chiara Fucci is a techno and trance artist based in Germany, with 23 gigs on sou
 
 Kizu, Anina Owly, Thomas Klipps
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chiarafucci/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chiarafucci/)*

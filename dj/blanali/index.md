@@ -1,6 +1,6 @@
 # Blanali
 
-Blanali is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at 303 Audiophile Bar, Barcelona on Thu, 3 Dec 2026.
+Blanali is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 303 Audiophile Bar, Barcelona on Thu, 3 Dec 2026.
 
 Blanali is a techno and tech house artist based in Spain, with 2 gigs on soundcheck across Barcelona. Often billed alongside Bill Hates, DAFNIS and Derrick Burns. Next up: 303 Audiophile Bar, Barcelona on Thu 3 Dec.
 
@@ -18,4 +18,4 @@ Blanali is a techno and tech house artist based in Spain, with 2 gigs on soundch
 
 Bill Hates, DAFNIS, Derrick Burns
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/blanali/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blanali/)*

@@ -1,6 +1,6 @@
 # ROXAN (UK)
 
-ROXAN (UK) is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Bongo Club, Edinburgh on Sat, 23 Jan 2027.
+ROXAN (UK) is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Bongo Club, Edinburgh on Sat, 23 Jan 2027.
 
 ROXAN (UK) is a techno and electro artist, with 19 gigs on soundcheck across Edinburgh. Often billed alongside SINN3R, Iona.Violet and ona:v. Next up: The Bongo Club, Edinburgh on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ ROXAN (UK) is a techno and electro artist, with 19 gigs on soundcheck across Edi
 
 SINN3R, Iona.Violet, ona:v
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/roxan-uk/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roxan-uk/)*

@@ -1,6 +1,6 @@
 # CEM
 
-CEM is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Lofi, Amsterdam on Sat, 12 Dec 2026.
+CEM is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lofi, Amsterdam on Sat, 12 Dec 2026.
 
 CEM is a techno and house artist based in Germany, with 248 gigs on soundcheck across Amsterdam, Athens, Bangkok and Barcelona and 65 more. Often billed alongside MCMLXXXV, Dj Saliva and JASSS. Next up: Lofi, Amsterdam on Sat 12 Dec.
 
@@ -28,4 +28,4 @@ CEM is a techno and house artist based in Germany, with 248 gigs on soundcheck a
 
 MCMLXXXV, Dj Saliva, JASSS
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cem/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cem/)*

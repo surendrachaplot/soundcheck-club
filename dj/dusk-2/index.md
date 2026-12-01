@@ -1,6 +1,6 @@
 # dusk (2)
 
-dusk (2) is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - 5720 RUE St-André, Montreal on Sat, 5 Dec 2026.
+dusk (2) is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - 5720 RUE St-André, Montreal on Sat, 5 Dec 2026.
 
 dusk is a bass and breakbeat artist based in Canada, with 5 gigs on soundcheck across Montreal. Often billed alongside Jon Raja, Keo and Runa. Next up: TBA - 5720 RUE St-André, Montreal on Sat 5 Dec.
 
@@ -21,4 +21,4 @@ dusk is a bass and breakbeat artist based in Canada, with 5 gigs on soundcheck a
 
 Jon Raja, Keo (2), Runa
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dusk-2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dusk-2/)*

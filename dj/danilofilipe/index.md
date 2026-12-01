@@ -1,6 +1,6 @@
 # Danilo Filipe
 
-Danilo Filipe is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Schrotty, Cologne on Sat, 5 Dec 2026.
+Danilo Filipe is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Schrotty, Cologne on Sat, 5 Dec 2026.
 
 Danilo Filipe is a techno and trance artist based in Germany, with 28 gigs on soundcheck across Berlin, Cologne, Freiburg and Karlsruhe and 6 more. Often billed alongside Vagabund, Alex Friday and Athina. Next up: Schrotty, Cologne on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ Danilo Filipe is a techno and trance artist based in Germany, with 28 gigs on so
 
 Vagabund, Alex Friday, Athina
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/danilofilipe/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danilofilipe/)*

@@ -1,6 +1,6 @@
 # Drum & Lace
 
-Drum & Lace is a Ambient and Experimental artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Vittoria Wharf Studio, London on Mon, 14 Dec 2026.
+Drum & Lace is a Ambient and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Vittoria Wharf Studio, London on Mon, 14 Dec 2026.
 
 Drum & Lace are an ambient and experimental duo based in Italy, with 11 gigs on soundcheck across London and New York City. Often billed alongside elisa, Tommy Value and Giulia Tess. Next up: Vittoria Wharf Studio, London on Mon 14 Dec.
 
@@ -25,4 +25,4 @@ Drum & Lace are an ambient and experimental duo based in Italy, with 11 gigs on 
 
 elisa (3), Tommy Value, Giulia Tess
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/drumlace/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drumlace/)*

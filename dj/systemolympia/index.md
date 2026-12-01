@@ -1,6 +1,6 @@
 # System Olympia
 
-System Olympia is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Gretchen, Berlin on Sun, 6 Dec 2026.
+System Olympia is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Gretchen, Berlin on Sun, 6 Dec 2026.
 
 System Olympia is a house and disco artist based in United Kingdom, with 84 gigs on soundcheck across Amsterdam, Barcelona, Belfast and Berlin and 23 more. Often billed alongside Move D, Attila and Bushbby. Next up: Gretchen, Berlin on Sun 6 Dec.
 
@@ -28,4 +28,4 @@ System Olympia is a house and disco artist based in United Kingdom, with 84 gigs
 
 Move D, Attila, Bushbby
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/systemolympia/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/systemolympia/)*

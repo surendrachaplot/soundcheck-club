@@ -1,6 +1,6 @@
 # Lychee (CA)
 
-Lychee (CA) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Reverie at the Park, Toronto on Sat, 5 Dec 2026.
+Lychee (CA) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Reverie at the Park, Toronto on Sat, 5 Dec 2026.
 
 Lychee (CA) is a house and techno artist based in Canada, with 11 gigs on soundcheck across Toronto. Often billed alongside TESFAY, AKWA and Chloe J. Next up: Reverie at the Park, Toronto on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Lychee (CA) is a house and techno artist based in Canada, with 11 gigs on soundc
 
 TESFAY, AKWA, Chloe J
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lycheeca/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lycheeca/)*

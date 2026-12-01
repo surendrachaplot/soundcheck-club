@@ -1,6 +1,6 @@
 # Alexia Glensy
 
-Alexia Glensy is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Ministerium Club, Lisbon on Sat, 5 Dec 2026.
+Alexia Glensy is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ministerium Club, Lisbon on Sat, 5 Dec 2026.
 
 Alexia Glensy is a house and techno artist based in Brazil, with 183 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Berlin and 40 more. Often billed alongside Alex Dima, Gabbs and Cap. Next up: Ministerium Club, Lisbon on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Alexia Glensy is a house and techno artist based in Brazil, with 183 gigs on sou
 
 Alex Dima, Gabbs, Cap
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alexiaglensy/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexiaglensy/)*

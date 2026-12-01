@@ -1,13 +1,14 @@
 # Almedina (2)
 
-Almedina (2) is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Distillery, Leipzig on Sat, 5 Dec 2026.
+Almedina (2) is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Distillery, Leipzig on Sat, 5 Dec 2026.
 
-Almedina is a house and tech house artist based in Germany, with 36 gigs on soundcheck across Barcelona, Frankfurt, Leipzig and Munich and 2 more. Often billed alongside Olli Rubber, DJ Floppy Disk and A-DEE. Next up: Distillery, Leipzig on Sat 5 Dec.
+Almedina is a house and tech house artist based in Germany, with 37 gigs on soundcheck across Barcelona, Frankfurt, Leipzig and Munich and 2 more. Often billed alongside Olli Rubber, DJ Floppy Disk and A-DEE. Next up: Distillery, Leipzig on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Distillery | Leipzig |
 | Sat, 5 Dec 2026 | Distillery | Leipzig |
 
 ## Recently played
@@ -25,4 +26,4 @@ Almedina is a house and tech house artist based in Germany, with 36 gigs on soun
 
 Olli Rubber, DJ Floppy Disk, A-DEE
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/almedina-2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/almedina-2/)*

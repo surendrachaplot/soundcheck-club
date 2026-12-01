@@ -1,6 +1,6 @@
 # Nosedrip
 
-Nosedrip is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at FOLD, London on Sat, 12 Dec 2026.
+Nosedrip is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at FOLD, London on Sat, 12 Dec 2026.
 
 Nosedrip is a techno and house artist based in Belgium, with 141 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Beijing and 41 more. Often billed alongside OKO DJ, Amelia Holt and Vlada. Next up: FOLD, London on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Nosedrip is a techno and house artist based in Belgium, with 141 gigs on soundch
 
 OKO DJ, Amelia Holt, Vlada
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nosedrip/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nosedrip/)*

@@ -1,8 +1,8 @@
 # Dominik Eulberg
 
-Dominik Eulberg is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Club Paula, Dresden on Sat, 12 Dec 2026.
+Dominik Eulberg is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Paula, Dresden on Sat, 12 Dec 2026.
 
-Dominik Eulberg is a techno and house artist based in Germany, with 104 gigs on soundcheck across Amsterdam, Basel, Berlin and Cape Town and 20 more. Often billed alongside Prismode, Super Flu and Jonathan Kaspar. Next up: Club Paula, Dresden on Sat 12 Dec.
+Dominik Eulberg is a techno and house artist based in Germany, with 105 gigs on soundcheck across Amsterdam, Basel, Berlin and Cape Town and 20 more. Often billed alongside Prismode, Super Flu and Jonathan Kaspar. Next up: Club Paula, Dresden on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Dominik Eulberg is a techno and house artist based in Germany, with 104 gigs on 
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Club Paula | Dresden |
 | Sat, 19 Dec 2026 | Fridas Pier | Stuttgart |
+| Fri, 25 Dec 2026 | Bahnwärter Thiel | Munich |
 | Thu, 31 Dec 2026 | Ritter Butzke | Berlin |
 
 ## Recently played
@@ -27,4 +28,4 @@ Dominik Eulberg is a techno and house artist based in Germany, with 104 gigs on 
 
 Prismode, Super Flu, Jonathan Kaspar
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dominikeulberg/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dominikeulberg/)*

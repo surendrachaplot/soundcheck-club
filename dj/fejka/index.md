@@ -1,6 +1,6 @@
 # Fejká
 
-Fejká is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bike Jesus, Prague on Wed, 2 Dec 2026.
+Fejká is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bike Jesus, Prague on Wed, 2 Dec 2026.
 
 Fejká is a house and techno artist based in Germany, with 67 gigs on soundcheck across Amsterdam, Berlin, Budapest and Cologne and 24 more. Often billed alongside Estiva, Kalipo and ALLKNIGHT. Next up: Bike Jesus, Prague on Wed 2 Dec.
 
@@ -28,4 +28,4 @@ Fejká is a house and techno artist based in Germany, with 67 gigs on soundcheck
 
 Estiva, Kalipo, ALLKNIGHT
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fejka/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fejka/)*

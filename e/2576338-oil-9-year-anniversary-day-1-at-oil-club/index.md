@@ -1,6 +1,6 @@
 # 油九周年派对 OIL 9 Year Anniversary-Day 1 at OIL Club
 
-油九周年派对 OIL 9 Year Anniversary-Day 1 at OIL Club on Fri 4 Dec, Shenzhen. 11 artists: 33EMYBW, 3ASiC, Alion and Arthur Yeti and 7 more. Club. See the line-up on soundcheck.
+油九周年派对 OIL 9 Year Anniversary-Day 1 at OIL Club on Fri 4 Dec, Shenzhen. 12 artists: 33EMYBW, 3ASiC, Alion and Arthur Yeti and 8 more. Club. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -15,6 +15,7 @@
 - Alion
 - Arthur Yeti
 - Fengshui
+- Gandalf
 - Knopha
 - Replica.mp3
 - Shanghai Ultra

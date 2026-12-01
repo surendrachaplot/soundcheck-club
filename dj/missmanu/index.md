@@ -1,6 +1,6 @@
 # Miss Manu
 
-Miss Manu is a Tech House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Les Enfants Brillants, Barcelona on Sat, 19 Dec 2026.
+Miss Manu is a Tech House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Les Enfants Brillants, Barcelona on Sat, 19 Dec 2026.
 
 Miss Manu is a tech house and techno artist based in Italy, with 47 gigs on soundcheck across Barcelona, Berlin and Ibiza. Often billed alongside Jairo Uría, no_ip and Doctor Dru. Next up: Les Enfants Brillants, Barcelona on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Miss Manu is a tech house and techno artist based in Italy, with 47 gigs on soun
 
 Jairo Uría, no_ip, Doctor Dru
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/missmanu/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/missmanu/)*

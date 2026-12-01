@@ -1,6 +1,6 @@
 # Doc Scott
 
-Doc Scott is a Drum & Bass and Jungle artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Volks, Brighton on Sat, 5 Dec 2026.
+Doc Scott is a Drum & Bass and Jungle artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Volks, Brighton on Sat, 5 Dec 2026.
 
 Doc Scott is a drum & bass and jungle artist based in United Kingdom, with 121 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Barcelona and 31 more. Often billed alongside Goldie, Grooverider and Loxy. Next up: Volks, Brighton on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ Doc Scott is a drum & bass and jungle artist based in United Kingdom, with 121 g
 
 Goldie, Grooverider, Loxy
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/docscott/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/docscott/)*

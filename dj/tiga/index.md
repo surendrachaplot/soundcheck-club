@@ -1,6 +1,6 @@
 # Tiga
 
-Tiga is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Tiga is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 Tiga is a techno and house artist based in Canada, with 134 gigs on soundcheck across Amsterdam, Austin, Barcelona and Belgrade and 44 more. Often billed alongside DJ Holographic, DJ Tennis and Avalon Emerson. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -31,4 +31,4 @@ Tiga is a techno and house artist based in Canada, with 134 gigs on soundcheck a
 
 DJ Holographic, DJ Tennis, Avalon Emerson
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tiga/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiga/)*

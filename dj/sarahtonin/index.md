@@ -1,6 +1,6 @@
 # Sarahtonin
 
-Sarahtonin is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at M.O.T, London on Sat, 13 Feb 2027.
+Sarahtonin is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at M.O.T, London on Sat, 13 Feb 2027.
 
 Sarahtonin is a house and disco artist based in United Kingdom, with 79 gigs on soundcheck across Austin, Berlin, Bristol and Glasgow and 5 more. Often billed alongside Bill Brewster, Frank Broughton and Ariane V. Next up: M.O.T, London on Sat 13 Feb.
 
@@ -25,4 +25,4 @@ Sarahtonin is a house and disco artist based in United Kingdom, with 79 gigs on 
 
 Bill Brewster, Frank Broughton, Ariane V
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sarahtonin/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sarahtonin/)*

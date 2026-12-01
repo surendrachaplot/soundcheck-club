@@ -1,6 +1,6 @@
 # Chris Stevo
 
-Chris Stevo is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Spice Cellar, Sydney on Sat, 19 Dec 2026.
+Chris Stevo is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Spice Cellar, Sydney on Sat, 19 Dec 2026.
 
 Chris Stevo is a house and tech house artist based in Australia, with 19 gigs on soundcheck across Sydney. Often billed alongside Miliard, A.Well and Alternate State. Next up: Spice Cellar, Sydney on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Chris Stevo is a house and tech house artist based in Australia, with 19 gigs on
 
 Miliard, A.Well, Alternate State
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisstevo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisstevo/)*

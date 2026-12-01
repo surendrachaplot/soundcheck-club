@@ -1,14 +1,15 @@
 # NEBESNY
 
-NEBESNY is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Avve, Bangkok on Fri, 11 Dec 2026.
+NEBESNY is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Avve, Bangkok on Fri, 11 Dec 2026.
 
-NEBESNY is a techno and industrial artist based in Russia, with 9 gigs on soundcheck across Bangkok. Often billed alongside Jorgium, POKOLENIE MIKROZAYMOV and REIKS. Next up: Avve, Bangkok on Fri 11 Dec.
+NEBESNY is a techno and industrial artist based in Russia, with 10 gigs on soundcheck across Bangkok. Often billed alongside Jorgium, POKOLENIE MIKROZAYMOV and REIKS. Next up: Avve, Bangkok on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Avve | Bangkok |
+| Sat, 19 Dec 2026 | Begrüntes Haus | Bangkok |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ NEBESNY is a techno and industrial artist based in Russia, with 9 gigs on soundc
 
 Jorgium, POKOLENIE MIKROZAYMOV, REIKS
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nebesny/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nebesny/)*

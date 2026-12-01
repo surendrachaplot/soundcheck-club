@@ -1,6 +1,6 @@
 # Loxy
 
-Loxy is a Drum & Bass and Jungle artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Berkeley Suite, Glasgow on Sat, 16 Jan 2027.
+Loxy is a Drum & Bass and Jungle artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Berkeley Suite, Glasgow on Sat, 16 Jan 2027.
 
 Loxy is a drum & bass and jungle artist based in United Kingdom, with 69 gigs on soundcheck across Amsterdam, Antwerp, Belgium and Berlin and 20 more. Often billed alongside Doc Scott, Blackeye MC and Dillinja. Next up: The Berkeley Suite, Glasgow on Sat 16 Jan.
 
@@ -28,4 +28,4 @@ Loxy is a drum & bass and jungle artist based in United Kingdom, with 69 gigs on
 
 Doc Scott, Blackeye MC, Dillinja
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/loxy/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loxy/)*

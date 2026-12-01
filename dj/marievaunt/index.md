@@ -1,6 +1,6 @@
 # Marie Vaunt
 
-Marie Vaunt is a Techno and Acid artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Akvárium Klub, Budapest on Fri, 4 Dec 2026.
+Marie Vaunt is a Techno and Acid artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Akvárium Klub, Budapest on Fri, 4 Dec 2026.
 
 Marie Vaunt is a techno and acid artist based in United States of America, with 100 gigs on soundcheck across Amsterdam, Arizona, Athens and Atlanta and 51 more. Often billed alongside Space 92, Maddix and Eli Brown. Next up: Akvárium Klub, Budapest on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Marie Vaunt is a techno and acid artist based in United States of America, with 
 
 Space 92, Maddix, Eli Brown
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marievaunt/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marievaunt/)*

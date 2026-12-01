@@ -1,6 +1,6 @@
 # Zum Böhmischen Dorf
 
-Zum Böhmischen Dorf is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Chemistry Club" on Fri, 4 Dec 2026.
+Zum Böhmischen Dorf is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Chemistry Club" on Fri, 4 Dec 2026.
 
 Zum Böhmischen Dorf is a music venue in Berlin listed on soundcheck. 2 upcoming gigs, with line-ups including bad_dubs, glaesha, OK Jones and Pandora and 2 more. See dates, start times and who's playing. Sanderstraße 11, 12047 Berlin.
 
@@ -15,4 +15,4 @@ Zum Böhmischen Dorf is a music venue in Berlin listed on soundcheck. 2 upcoming
 
 Sanderstraße 11, 12047 Berlin, Berlin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/zum-b-hmischen-dorf/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/zum-b-hmischen-dorf/)*

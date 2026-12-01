@@ -1,14 +1,15 @@
 # Rhiavas
 
-Rhiavas is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at 93 Feet East, London on Sat, 12 Dec 2026.
+Rhiavas is a House and Garage artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 93 Feet East, London on Sat, 12 Dec 2026.
 
-Rhiavas is a house and tech house artist based in United Kingdom, with 20 gigs on soundcheck across London. Often billed alongside FLORA THA EXPLORA, DRIA and Jerome Six. Next up: 93 Feet East, London on Sat 12 Dec.
+Rhiavas is a house and garage artist based in United Kingdom, with 21 gigs on soundcheck across London. Often billed alongside FLORA THA EXPLORA, DRIA and Jerome Six. Next up: 93 Feet East, London on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | 93 Feet East | London |
+| Sat, 19 Dec 2026 | Ministry Of Sound | London |
 | Sun, 27 Dec 2026 | Tola | London |
 
 ## Recently played
@@ -26,4 +27,4 @@ Rhiavas is a house and tech house artist based in United Kingdom, with 20 gigs o
 
 FLORA THA EXPLORA, DRIA, Jerome Six
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rhiavas/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rhiavas/)*

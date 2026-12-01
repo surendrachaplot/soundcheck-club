@@ -1,8 +1,8 @@
 # Tonno Disko
 
-Tonno Disko is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at KOKO, London on Sat, 5 Dec 2026.
+Tonno Disko is a House and Disco artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at KOKO, London on Sat, 5 Dec 2026.
 
-Tonno Disko is a house and disco artist based in Netherlands, with 109 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bordeaux and 17 more. Often billed alongside Leroy Rey, Kirollus and Laura Meester. Next up: KOKO, London on Sat 5 Dec.
+Tonno Disko is a house and disco artist based in Netherlands, with 110 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bordeaux and 17 more. Often billed alongside Leroy Rey, Kirollus and Laura Meester. Next up: KOKO, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Tonno Disko is a house and disco artist based in Netherlands, with 109 gigs on s
 | Thu, 31 Dec 2026 | GASHOUDER | Amsterdam |
 | Fri, 1 Jan 2027 | Shelter Amsterdam | Amsterdam |
 | Fri, 1 Jan 2027 | Shelter Amsterdam | Amsterdam |
+| Sat, 23 Jan 2027 | SISSI'S Amsterdam | Amsterdam |
 | Sat, 6 Feb 2027 | Joshua Brooks | Manchester |
 | Sat, 20 Feb 2027 | BASIS | Utrecht |
 
@@ -30,4 +31,4 @@ Tonno Disko is a house and disco artist based in Netherlands, with 109 gigs on s
 
 Leroy Rey, Kirollus, Laura Meester
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tonnodisko/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tonnodisko/)*

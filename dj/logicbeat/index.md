@@ -1,6 +1,6 @@
 # LogicBeat
 
-LogicBeat is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Enter Shibuya, Tokyo on Fri, 4 Dec 2026.
+LogicBeat is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Enter Shibuya, Tokyo on Fri, 4 Dec 2026.
 
 LogicBeat is a techno and house artist based in Japan, with 52 gigs on soundcheck across Tokyo. Often billed alongside SIGNAL (JP), THE RATA and Alex Ormond. Next up: Enter Shibuya, Tokyo on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ LogicBeat is a techno and house artist based in Japan, with 52 gigs on soundchec
 
 SIGNAL (JP), THE RATA, Alex Ormond
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/logicbeat/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/logicbeat/)*

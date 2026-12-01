@@ -1,6 +1,6 @@
 # Rebecca Delle Piane
 
-Rebecca Delle Piane is a Techno and Electro artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Soap House - Ex Saponerie Mira Lanza, Rome on Fri, 4 Dec 2026.
+Rebecca Delle Piane is a Techno and Electro artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Soap House - Ex Saponerie Mira Lanza, Rome on Fri, 4 Dec 2026.
 
 Rebecca Delle Piane is a techno and electro artist based in Italy, with 100 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bratislava and 26 more. Often billed alongside Freddy K, SDN and Alarico. Next up: Soap House - Ex Saponerie Mira Lanza, Rome on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Rebecca Delle Piane is a techno and electro artist based in Italy, with 100 gigs
 
 Freddy K, SDN (1), Alarico
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rebeccadellepiane/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rebeccadellepiane/)*

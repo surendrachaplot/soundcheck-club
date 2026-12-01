@@ -44,7 +44,20 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon-180.png" />
+  <!-- iPhone launch screens (dusk + the logo), made by pwa-assets.mjs. Without them an
+       installed web app opens on a blank flash. device-width/height are CSS points. -->
+  <link rel="apple-touch-startup-image" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3)" href="/icons/splash-1320x2868.png" />
+  <link rel="apple-touch-startup-image" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3)" href="/icons/splash-1206x2622.png" />
+  <link rel="apple-touch-startup-image" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3)" href="/icons/splash-1290x2796.png" />
+  <link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3)" href="/icons/splash-1179x2556.png" />
+  <link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3)" href="/icons/splash-1284x2778.png" />
+  <link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3)" href="/icons/splash-1170x2532.png" />
+  <link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3)" href="/icons/splash-1125x2436.png" />
+  <link rel="apple-touch-startup-image" media="(device-width:360px) and (device-height:780px) and (-webkit-device-pixel-ratio:3)" href="/icons/splash-1080x2340.png" />
+  <link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3)" href="/icons/splash-1242x2688.png" />
+  <link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2)" href="/icons/splash-828x1792.png" />
+  <link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2)" href="/icons/splash-750x1334.png" />
   <!-- PWA: installable on iOS/Android, standalone, dark chrome -->
   <link rel="manifest" href="/manifest.webmanifest" />
   <meta name="theme-color" content="#16102a" />
@@ -5397,6 +5410,39 @@ a.fst-t:hover{text-decoration:underline}
     [data-ic="clip"]{ --ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 10v4M8 6v12M12 9v6M16 4v16M20 10v4' fill='none' stroke='%23000' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
     [data-ic="pause"]{ --ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 5h4v14H7zM13 5h4v14h-4z' fill='%23000'/%3E%3C/svg%3E"); }
     [data-ic="x"]{ --ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 6l12 12M18 6 6 18' fill='none' stroke='%23000' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+    [data-ic="download"]{ --ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 4v11M7 10l5 5 5-5M5 20h14' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+
+    /* ── INSTALL AS AN APP (Paper NEXT "Mobile web as an installed app", 1 Dec 2026) ──
+       Android: our card at the top of Home; "Install" opens Chrome's own dialog.
+       iPhone Safari has no install button, so a sheet shows the two taps, from the
+       2nd visit, "Not now" = 30 days. Neither ever shows once installed. */
+    .pwa-card{ display:flex; align-items:center; gap:14px; padding:14px; margin:4px 0 12px;
+      border-radius:16px; background:var(--surface); border:1px solid var(--line-2); }
+    .pwa-card[hidden], .pwa-sheet[hidden]{ display:none; }
+    .pwa-ic{ width:48px; height:48px; border-radius:11px; flex:none; }
+    .pwa-tx{ flex:1; min-width:0; display:flex; flex-direction:column; gap:2px; }
+    .pwa-t{ font:700 16px/22px var(--body); color:var(--fg); }
+    .pwa-s{ font:400 14px/20px var(--body); color:var(--muted); }
+    .pwa-sheet{ position:fixed; left:0; right:0; bottom:0; z-index:950; padding:12px 24px calc(28px + env(safe-area-inset-bottom));
+      background:var(--surface); border-top:1px solid var(--line-2); border-radius:28px 28px 0 0;
+      box-shadow:0 -12px 40px rgba(0,0,0,.45); display:flex; flex-direction:column; gap:18px; }
+    .pwa-grab{ width:36px; height:5px; border-radius:3px; background:var(--line-2); align-self:center; }
+    .pwa-head{ display:flex; gap:14px; align-items:center; }
+    .pwa-head .pwa-ic{ width:56px; height:56px; border-radius:13px; }
+    .pwa-head .pwa-t{ font:700 20px/26px var(--head); }
+    .pwa-step{ display:flex; gap:12px; align-items:center; font:400 16px/22px var(--body); color:var(--fg); }
+    .pwa-step b{ font-weight:700; }
+    .pwa-n{ width:28px; height:28px; border-radius:14px; background:var(--bg); flex:none; display:flex; align-items:center; justify-content:center; font:700 14px/1 var(--body); }
+    .pwa-step svg{ width:20px; height:20px; flex:none; }
+    .pwa-sheet .fp-pb{ align-self:flex-start; }
+    /* App feel. contain (not none): Android loses its native pull-to-refresh, so ours
+       (#ptr) is the only one; iOS keeps the bounce the overscroll hero stretches on. */
+    html{ overscroll-behavior-y:contain; touch-action:manipulation; }
+    button, [role="button"], .bnav, .qchip{ -webkit-user-select:none; user-select:none; }
+    @media (display-mode: standalone){
+      a, button{ -webkit-touch-callout:none; }   /* installed: no link-preview pop on long-press */
+      .promo{ display:none !important; }        /* no web promo strip inside the app */
+    }
 
     /* ═══ WEB HERO ≥760 — THE PICTURE WHOLE (founder 2 Oct 2026; Paper NEXT 23O1
        "Web hero: the picture whole, not full bleed") ═══
@@ -5541,7 +5587,7 @@ a.fst-t:hover{text-decoration:underline}
     function go(){if(go.d)return;go.d=1;E.forEach(function(e){removeEventListener(e,go,true)});
       var s=document.createElement('script');s.defer=true;s.src='https://cloud.umami.is/script.js';s.setAttribute('data-website-id','de210b6c-12e4-4819-95f6-f5120974855a');document.head.appendChild(s);}
     E.forEach(function(e){addEventListener(e,go,{capture:true,passive:true})});})();</script>
-<meta name="sc-build" content="1794438479939">
+<meta name="sc-build" content="1796128630564">
   <link rel="canonical" href="https://soundcheck.club/" />
   <meta property="og:image" content="https://api.soundcheck.club/api/og?v=2&t=soundcheck&s=Gigs%20%26%20artist%20sets%20in%20171%20cities" />
 </head>
@@ -5572,6 +5618,11 @@ a.fst-t:hover{text-decoration:underline}
          flex row, so a title placed inside becomes a flex item beside the dates,
          and letting the row wrap instead orphaned the filter button onto its own
          line. Both looked wrong on screen and fine in the markup. -->
+    <div class="pwa-card" id="pwa-card" hidden>
+      <img class="pwa-ic" src="/icons/icon-192.png" alt="" width="48" height="48" />
+      <div class="pwa-tx"><span class="pwa-t">Get the app</span><span class="pwa-s">No store needed. Opens full screen.</span></div>
+      <button class="fp-pb go" id="pwa-install" data-ic="download" type="button">Install</button>
+    </div>
     <h2 class="sc-lt" id="sc-lt">What&rsquo;s on</h2>
     <div class="daterow">
       <div class="daystrip" id="daystrip"></div>
@@ -5601,7 +5652,7 @@ a.fst-t:hover{text-decoration:underline}
     <div class="grid" id="grid"></div>
     <!-- Per-city "what's on this week" date links, injected by build-club (canonical
          /<city>/<date>/ pages). Empty in the source; hidden on client-side city switch. -->
-    <section id="home-seo-more" class="home-seo-more" data-city="london"><h2>What&rsquo;s on in London this week</h2><ul class="home-seo-dates"><li><a href="/london/2026-11-11/">Wed 11 Nov <span class="c">7 events</span></a></li><li><a href="/london/2026-11-12/">Thu 12 Nov <span class="c">37 events</span></a></li><li><a href="/london/2026-11-13/">Fri 13 Nov <span class="c">112 events</span></a></li><li><a href="/london/2026-11-14/">Sat 14 Nov <span class="c">143 events</span></a></li><li><a href="/london/2026-11-15/">Sun 15 Nov <span class="c">26 events</span></a></li><li><a href="/london/2026-11-17/">Tue 17 Nov <span class="c">4 events</span></a></li><li><a href="/london/2026-11-18/">Wed 18 Nov <span class="c">14 events</span></a></li></ul><nav class="home-seo-nav" aria-label="More on soundcheck"><a href="/london/this-weekend/">This weekend in London</a> <a href="/london/scene/">London scene guide</a> <a href="/cities/">All 171 cities</a></nav></section>
+    <section id="home-seo-more" class="home-seo-more" data-city="london"><h2>What&rsquo;s on in London this week</h2><ul class="home-seo-dates"><li><a href="/london/2026-12-01/">Tue 1 Dec <span class="c">7 events</span></a></li><li><a href="/london/2026-12-02/">Wed 2 Dec <span class="c">16 events</span></a></li><li><a href="/london/2026-12-03/">Thu 3 Dec <span class="c">34 events</span></a></li><li><a href="/london/2026-12-04/">Fri 4 Dec <span class="c">96 events</span></a></li><li><a href="/london/2026-12-05/">Sat 5 Dec <span class="c">135 events</span></a></li><li><a href="/london/2026-12-06/">Sun 6 Dec <span class="c">24 events</span></a></li><li><a href="/london/2026-12-08/">Tue 8 Dec <span class="c">10 events</span></a></li></ul><nav class="home-seo-nav" aria-label="More on soundcheck"><a href="/london/this-weekend/">This weekend in London</a> <a href="/london/scene/">London scene guide</a> <a href="/cities/">All 171 cities</a></nav></section>
 
     <!-- Crawlable home content (H1 + intro) — moved to the bottom of the page. Still a real
          h1 in the DOM (on home and city pages; build-seo makes it an h2 elsewhere), so it is
@@ -5714,6 +5765,15 @@ a.fst-t:hover{text-decoration:underline}
     <button class="bnav-tab" id="bnav-profile" type="button" aria-label="You"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span class="bnav-l">You</span></button>
   </nav>
 
+  <div class="pwa-sheet" id="pwa-sheet" role="dialog" aria-label="Put soundcheck on your Home Screen" hidden>
+    <div class="pwa-grab"></div>
+    <div class="pwa-head"><img class="pwa-ic" src="/icons/icon-192.png" alt="" width="56" height="56" />
+      <div class="pwa-tx"><span class="pwa-t">Put soundcheck on your Home Screen</span><span class="pwa-s">Opens full screen, like an app.</span></div></div>
+    <div class="pwa-step"><span class="pwa-n">1</span><span>Tap <b>Share</b> in Safari’s bar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 9H6v11h12V9h-2M12 3v12M8 7l4-4 4 4"/></svg></div>
+    <div class="pwa-step"><span class="pwa-n">2</span><span>Tap <b>Add to Home Screen</b></span></div>
+    <button class="fp-pb" id="pwa-later" type="button">Not now</button>
+  </div>
+
   <!-- My picks, Log a gig, profile, feed, artist & venue all render as full
        pages in #page-view now — no overlays. -->
 
@@ -5755,7 +5815,50 @@ a.fst-t:hover{text-decoration:underline}
     // PWA: register the service worker (scope = this dir). HTTPS/localhost only.
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', function(){ navigator.serviceWorker.register('/sw.js').catch(function(){}); });
+      // A new build took over (sw.js skips waiting): this page still runs the old
+      // bundle, so offer the reload instead of leaving a stale app open for days.
+      var _swHad = !!navigator.serviceWorker.controller;
+      navigator.serviceWorker.addEventListener('controllerchange', function(){
+        if(!_swHad){ _swHad = true; return; }   // first install, nothing stale
+        showToastAction('New version of soundcheck', 'Refresh', function(){ location.reload(); });
+      });
     }
+
+    // ── Install as an app (Paper NEXT, 1 Dec 2026) ──
+    (function(){
+      var KEY='sc_pwa_later', DAY=864e5;
+      function ls(k, v){ try{ if(v===undefined) return localStorage.getItem(k); localStorage.setItem(k, v); }catch(_){ return null; } }
+      var standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+      var later = +(ls(KEY)||0) > Date.now();
+      function snooze(){ ls(KEY, String(Date.now() + 30*DAY)); }
+      if(standalone) return;
+      // Android / Chrome: our card, then Chrome's own install dialog.
+      var card=document.getElementById('pwa-card'), deferred=null;
+      window.addEventListener('beforeinstallprompt', function(e){
+        if(later || innerWidth > 620) return;   // phones only, like the bottom nav
+        e.preventDefault(); deferred=e; card.hidden=false;
+      });
+      document.getElementById('pwa-install').addEventListener('click', function(){
+        if(!deferred) return;
+        deferred.prompt();
+        deferred.userChoice.then(function(c){ if(c.outcome!=='accepted') snooze(); card.hidden=true; deferred=null; });
+      });
+      window.addEventListener('appinstalled', function(){ card.hidden=true; });
+      // iPhone Safari: no install button exists, so show the two taps from the 2nd visit.
+      var n=navigator, ios=/iP(hone|od)/.test(n.userAgent), safari=ios && !/CriOS|FxiOS|EdgiOS|GSA\//.test(n.userAgent);
+      if(!safari || later) return;
+      var visits=+(ls('sc_visits')||0);
+      try{ if(!sessionStorage.getItem('sc_v')){ sessionStorage.setItem('sc_v','1'); ls('sc_visits', String(++visits)); } }catch(_){}
+      if(visits < 2) return;
+      var sheet=document.getElementById('pwa-sheet');
+      setTimeout(function(){ sheet.hidden=false; }, 2500);   // after the page has drawn, never over the first paint
+      document.getElementById('pwa-later').addEventListener('click', function(){ sheet.hidden=true; snooze(); });
+    })();
+
+    // Android taps on the tab bar get a tick, like the native app. iOS web has no haptics.
+    if(navigator.vibrate) document.addEventListener('click', function(e){
+      if(e.target.closest && e.target.closest('.bnav-tab, .bnav-log')) navigator.vibrate(10);
+    }, {passive:true});
 
     var SC_SVG = '<svg class="brand" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#ff9a3d" d="M23.999 14.165c-.052 1.796-1.612 3.169-3.4 3.169h-8.18a.68.68 0 0 1-.675-.683V7.862a.747.747 0 0 1 .452-.724s.75-.513 2.333-.513a5.364 5.364 0 0 1 2.763.755 5.433 5.433 0 0 1 2.57 3.54c.282-.08.574-.121.868-.12.884 0 1.73.358 2.347.992s.948 1.49.922 2.373ZM10.721 8.421c.247 2.98.427 5.697 0 8.672a.264.264 0 0 1-.53 0c-.395-2.946-.22-5.718 0-8.672a.264.264 0 0 1 .53 0ZM9.072 9.448c.285 2.659.37 4.986-.006 7.655a.277.277 0 0 1-.55 0c-.331-2.63-.256-5.02 0-7.655a.277.277 0 0 1 .556 0Zm-1.663-.257c.27 2.726.39 5.171 0 7.904a.266.266 0 0 1-.532 0c-.38-2.69-.257-5.21 0-7.904a.266.266 0 0 1 .532 0Zm-1.647.77a26.108 26.108 0 0 1-.008 7.147.272.272 0 0 1-.542 0 27.955 27.955 0 0 1 0-7.147.275.275 0 0 1 .55 0Zm-1.67 1.769c.421 1.865.228 3.5-.029 5.388a.257.257 0 0 1-.514 0c-.21-1.858-.398-3.549 0-5.389a.272.272 0 0 1 .543 0Zm-1.655-.273c.388 1.897.26 3.508-.01 5.412-.026.28-.514.283-.54 0-.244-1.878-.347-3.54-.01-5.412a.283.283 0 0 1 .56 0Zm-1.668.911c.4 1.268.257 2.292-.026 3.572a.257.257 0 0 1-.514 0c-.241-1.262-.354-2.312-.023-3.572a.283.283 0 0 1 .563 0Z"/></svg>';
     var YT_SVG = '<svg class="brand" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#ff0000" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814z"/><polygon fill="#fff" points="9.545,15.568 9.545,8.432 15.818,12"/></svg>';
@@ -12992,6 +13095,8 @@ a.fst-t:hover{text-decoration:underline}
     function frdDot(on){
       var b=document.getElementById('hdr-friends'), d=document.getElementById('frd-dot'); if(!b || !d) return;
       d.hidden=!on; b.setAttribute('aria-label', on?'Friends. New activity':'Friends');
+      // Installed app: the same "something new" as a dot on the Home Screen icon.
+      try{ if(navigator.setAppBadge){ on ? navigator.setAppBadge() : navigator.clearAppBadge(); } }catch(_){}
     }
     // Asked on load, on sign-in and when the tab comes back to the front; never more than once in 3 minutes.
     function frdDotCheck(){

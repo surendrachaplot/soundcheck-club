@@ -1,8 +1,8 @@
 # DEVEGILI
 
-DEVEGILI is a Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Racket Space, Dublin on Fri, 15 Jan 2027.
+DEVEGILI is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Racket Space, Dublin on Fri, 15 Jan 2027.
 
-DEVEGILI is a techno artist based in Brazil, with 1 gig on soundcheck across Dublin. Often billed alongside DECADANCE and F.HOLLOW. Next up: The Racket Space, Dublin on Fri 15 Jan.
+DEVEGILI is a techno and ebm artist based in Brazil, with 2 gigs on soundcheck across Dublin. Often billed alongside F.HOLLOW, Boyd Schidt and DECADANCE. Next up: The Racket Space, Dublin on Fri 15 Jan.
 
 ## Upcoming shows
 
@@ -10,8 +10,12 @@ DEVEGILI is a techno artist based in Brazil, with 1 gig on soundcheck across Dub
 | --- | --- | --- |
 | Fri, 15 Jan 2027 | The Racket Space | Dublin |
 
+## Recently played
+
+- Wigwam, Dublin · Sat, 14 Nov 2026
+
 ## Shares bills with
 
-DECADANCE, F.HOLLOW
+F.HOLLOW, Boyd Schidt, DECADANCE
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/devegili/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/devegili/)*

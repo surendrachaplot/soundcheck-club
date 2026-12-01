@@ -1,6 +1,6 @@
 # Bubba Oasis, Islington
 
-Bubba Oasis, Islington is a music venue in London with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Golden Hour" on Sat, 5 Dec 2026.
+Bubba Oasis, Islington is a music venue in London with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Golden Hour" on Sat, 5 Dec 2026.
 
 Bubba Oasis, Islington is a music venue in London listed on soundcheck. 6 upcoming gigs. See dates, start times and who's playing. 57-58 Upper St, London, N1 0NY.
 
@@ -19,4 +19,4 @@ Bubba Oasis, Islington is a music venue in London listed on soundcheck. 6 upcomi
 
 57-58 Upper St, London, N1 0NY, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/bubba-oasis-islington/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/bubba-oasis-islington/)*

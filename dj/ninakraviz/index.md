@@ -1,6 +1,6 @@
 # Nina Kraviz
 
-Nina Kraviz is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Umeda Club Quattro, Osaka on Fri, 4 Dec 2026.
+Nina Kraviz is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Umeda Club Quattro, Osaka on Fri, 4 Dec 2026.
 
 Nina Kraviz is a techno and house artist based in Russia, with 183 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 58 more. Often billed alongside Adiel, Héctor Oaks and Richie Hawtin. Next up: Umeda Club Quattro, Osaka on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Nina Kraviz is a techno and house artist based in Russia, with 183 gigs on sound
 
 Adiel, Héctor Oaks, Richie Hawtin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ninakraviz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ninakraviz/)*

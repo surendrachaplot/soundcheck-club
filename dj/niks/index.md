@@ -1,6 +1,6 @@
 # NIKS
 
-NIKS is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at RSO.BERLIN, Berlin on Thu, 31 Dec 2026.
+NIKS is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at RSO.BERLIN, Berlin on Thu, 31 Dec 2026.
 
 NIKS is a house and techno artist based in United Kingdom, with 171 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 39 more. Often billed alongside Amaliah, Josh Caffé and Moxie. Next up: RSO.BERLIN, Berlin on Thu 31 Dec.
 
@@ -27,4 +27,4 @@ NIKS is a house and techno artist based in United Kingdom, with 171 gigs on soun
 
 Amaliah, Josh Caffé, Moxie
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/niks/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/niks/)*

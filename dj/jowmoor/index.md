@@ -1,6 +1,6 @@
 # Jow Moor
 
-Jow Moor is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at City Hall, Barcelona on Tue, 8 Dec 2026.
+Jow Moor is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at City Hall, Barcelona on Tue, 8 Dec 2026.
 
 Jow Moor is a techno and tech house artist based in Spain, with 75 gigs on soundcheck across Amsterdam, Barcelona, Hamburg and Ibiza and 1 more. Often billed alongside o.robles, Felipe O and Frutis. Next up: City Hall, Barcelona on Tue 8 Dec.
 
@@ -25,4 +25,4 @@ Jow Moor is a techno and tech house artist based in Spain, with 75 gigs on sound
 
 o.robles, Felipe O, Frutis
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jowmoor/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jowmoor/)*

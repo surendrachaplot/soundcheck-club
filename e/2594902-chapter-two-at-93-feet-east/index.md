@@ -1,6 +1,6 @@
 # Chapter Two at 93 Feet East
 
-Chapter Two at 93 Feet East on Fri 11 Dec, London. 5 artists: Adaje, BOA, By Dusk and KATE RX and 1 more. Tech House. See the line-up on soundcheck.
+Chapter Two at 93 Feet East on Fri 11 Dec, London. 6 artists: Adaje, BOA, By Dusk and Ferra and 2 more. Tech House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -13,6 +13,7 @@ Chapter Two at 93 Feet East on Fri 11 Dec, London. 5 artists: Adaje, BOA, By Dus
 - Adaje
 - BOA (1)
 - By Dusk
+- Ferra
 - KATE RX
 - Samirah
 

@@ -1,6 +1,6 @@
 # Kim She
 
-Kim She is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at KREUZWERK, Berlin on Sat, 26 Dec 2026.
+Kim She is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at KREUZWERK, Berlin on Sat, 26 Dec 2026.
 
 Kim She is a techno and trance artist based in Germany, with 105 gigs on soundcheck across Amsterdam, Berlin, Cape Town and Cologne and 20 more. Often billed alongside Disguised, AYLIN IDAH and Acierate. Next up: KREUZWERK, Berlin on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ Kim She is a techno and trance artist based in Germany, with 105 gigs on soundch
 
 Disguised, AYLIN IDAH, Acierate
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kimshe/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kimshe/)*

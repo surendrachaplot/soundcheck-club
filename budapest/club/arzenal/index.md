@@ -1,8 +1,8 @@
 # Arzenal
 
-Arzenal is a music venue in Budapest with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Arzenal X Shangri-La with Hot Since 82" on Fri, 4 Dec 2026.
+Arzenal is a music venue in Budapest with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Arzenal X Shangri-La with Hot Since 82" on Fri, 4 Dec 2026.
 
-Arzenal is a music venue in Budapest listed on soundcheck. 8 upcoming gigs, with line-ups including Afterlife, Alive, Daniel Moritz and Davko and 2 more. See dates, start times and who's playing. Soroksári út 158/C Budapest, Hungary 1095.
+Arzenal is a music venue in Budapest listed on soundcheck. 9 upcoming gigs, with line-ups including Afterlife, Aiden (DE), Alive and Daniel Moritz and 2 more. See dates, start times and who's playing. Soroksári út 158/C Budapest, Hungary 1095.
 
 ## What's on
 
@@ -15,10 +15,11 @@ Arzenal is a music venue in Budapest listed on soundcheck. 8 upcoming gigs, with
 | Fri, 11 Dec 2026 | RAWE Pres. Dual Damage  | Dual Damage |
 | Sat, 12 Dec 2026 | The Project x Arzenal: Warehouse with HI:LO (Drumcode - NL) & KAS:ST (Afterlife - FR) | Afterlife, Alive, Davko, KAS:ST, Sikztah |
 | Sat, 19 Dec 2026 | Jauri F2F ALL NIGHT LONG by OUTBREAK | Daniel Moritz, Jauri, Kamafaka, Sikztah |
+| Fri, 5 Feb 2027 | ELYSIUM INVITES: AIDEN (44 FRONT ROW) + O.B.I (DE) + Sikztah | Aiden (DE), O.B.I. (DE), Sikztah |
 | Fri, 12 Mar 2027 | Arzenal pres.: Onlynumbers & SPEEDLIMITER | JAPAU, Jauri, Kamafaka |
 
 ## Address
 
 Soroksári út 158/C Budapest, Hungary 1095, Budapest
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/arzenal/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/arzenal/)*

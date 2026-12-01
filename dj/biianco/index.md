@@ -1,6 +1,6 @@
 # BIIANCO
 
-BIIANCO is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Flanders Expo Centre, Ghent on Sat, 5 Dec 2026.
+BIIANCO is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Flanders Expo Centre, Ghent on Sat, 5 Dec 2026.
 
 BIIANCO is a techno and trance artist based in United States of America, with 111 gigs on soundcheck across Amsterdam, Ankara, Antwerp and Basel and 41 more. Often billed alongside Fenrick, Adrian Mills and Afem Syko. Next up: Flanders Expo Centre, Ghent on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ BIIANCO is a techno and trance artist based in United States of America, with 11
 
 Fenrick, Adrian Mills, Afem Syko
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/biianco/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/biianco/)*

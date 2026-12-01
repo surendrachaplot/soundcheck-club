@@ -1,6 +1,6 @@
 # Margaret Dygas
 
-Margaret Dygas is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at NUMBER 90 LONDON, London on Sat, 5 Dec 2026.
+Margaret Dygas is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at NUMBER 90 LONDON, London on Sat, 5 Dec 2026.
 
 Margaret Dygas is a house and minimal artist based in Poland, with 156 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Belgrade and 41 more. Often billed alongside Edward, Zip and Francesco Del Garda. Next up: NUMBER 90 LONDON, London on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Margaret Dygas is a house and minimal artist based in Poland, with 156 gigs on s
 
 Edward, Zip, Francesco Del Garda
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/margaretdygas/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/margaretdygas/)*

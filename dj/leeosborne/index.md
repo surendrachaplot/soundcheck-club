@@ -1,6 +1,6 @@
 # Lee Osborne
 
-Lee Osborne is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Bsmt 254, Toronto on Sun, 27 Dec 2026.
+Lee Osborne is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bsmt 254, Toronto on Sun, 27 Dec 2026.
 
 Lee Osborne is a techno and electronica artist based in Canada, with 11 gigs on soundcheck across Toronto. Often billed alongside Jeremy P. Caulfield, Ian Guthrie and Bailey Ibbs. Next up: Bsmt 254, Toronto on Sun 27 Dec.
 
@@ -25,4 +25,4 @@ Lee Osborne is a techno and electronica artist based in Canada, with 11 gigs on 
 
 Jeremy P. Caulfield, Ian Guthrie, Bailey Ibbs
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/leeosborne/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leeosborne/)*

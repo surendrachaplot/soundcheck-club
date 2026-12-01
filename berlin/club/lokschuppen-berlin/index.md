@@ -1,6 +1,6 @@
 # Lokschuppen Berlin
 
-Lokschuppen Berlin is a music venue in Berlin with 46 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "SIGNALS - 5€ Tickets - with DJ Traytex, bbymeister, EZA" on Wed, 2 Dec 2026.
+Lokschuppen Berlin is a music venue in Berlin with 46 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "SIGNALS - 5€ Tickets - with DJ Traytex, bbymeister, EZA" on Wed, 2 Dec 2026.
 
 Lokschuppen Berlin is a music venue in Berlin listed on soundcheck. 46 upcoming gigs, with line-ups including 3LEEZA, 4NOUK, 5euroGoldi and YOVA and 2 more. See dates, start times and who's playing. Warschauer Brücke, Revaler Straße 99 Zugang über, 10245 Berlin, Germany.
 
@@ -23,4 +23,4 @@ Lokschuppen Berlin is a music venue in Berlin listed on soundcheck. 46 upcoming 
 
 Warschauer Brücke, Revaler Straße 99 Zugang über, 10245 Berlin, Germany, Berlin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/lokschuppen-berlin/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/lokschuppen-berlin/)*

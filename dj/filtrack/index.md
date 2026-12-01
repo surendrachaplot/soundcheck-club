@@ -1,6 +1,6 @@
 # FILTRACK
 
-FILTRACK is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at OIL Club, Shenzhen on Sat, 12 Dec 2026.
+FILTRACK is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OIL Club, Shenzhen on Sat, 12 Dec 2026.
 
 FILTRACK is a techno and hardcore artist based in Romania, with 46 gigs on soundcheck across Amsterdam, Bergen, Berlin and Bucharest and 6 more. Often billed alongside NTHR, BASSTIEN and FACDEZORDINESIPLEC. Next up: OIL Club, Shenzhen on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ FILTRACK is a techno and hardcore artist based in Romania, with 46 gigs on sound
 
 NTHR, BASSTIEN, FACDEZORDINESIPLEC
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/filtrack/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/filtrack/)*

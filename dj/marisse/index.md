@@ -1,6 +1,6 @@
 # Marisse
 
-Marisse is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Soul SKG, Thessaloniki on Fri, 18 Dec 2026.
+Marisse is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Soul SKG, Thessaloniki on Fri, 18 Dec 2026.
 
 Marisse is a techno and club artist based in Greece, with 7 gigs on soundcheck across Athens and Thessaloniki. Often billed alongside Delmon, Indelekt and Oppose. Next up: Soul SKG, Thessaloniki on Fri 18 Dec.
 
@@ -23,4 +23,4 @@ Marisse is a techno and club artist based in Greece, with 7 gigs on soundcheck a
 
 Delmon, Indelekt, Oppose
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marisse/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marisse/)*

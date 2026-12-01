@@ -1,14 +1,13 @@
 # DJ Bar Bridge Shinjuku
 
-DJ Bar Bridge Shinjuku is a music venue in Tokyo with 38 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "yone & ueue" on Mon, 30 Nov 2026.
+DJ Bar Bridge Shinjuku is a music venue in Tokyo with 40 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Toshiyuki Goto & Souta Raw" on Tue, 1 Dec 2026.
 
-DJ Bar Bridge Shinjuku is a music venue in Tokyo listed on soundcheck. 38 upcoming gigs, with line-ups including Abiu, Dazzle Drums, Dictionally and Dimitri From Paris and 2 more. See dates, start times and who's playing. B1F KADO BILD., 2-19-9 SHINJUKU, SHINJUKU-KU, Tokyo Japan.
+DJ Bar Bridge Shinjuku is a music venue in Tokyo listed on soundcheck. 40 upcoming gigs, with line-ups including Abiu, Dazzle Drums, Dictionally and Dimitri From Paris and 2 more. See dates, start times and who's playing. B1F KADO BILD., 2-19-9 SHINJUKU, SHINJUKU-KU, Tokyo Japan.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Mon, 30 Nov 2026 | yone & ueue | ueue (2) |
 | Tue, 1 Dec 2026 | Toshiyuki Goto & Souta Raw | Toshiyuki Goto |
 | Wed, 2 Dec 2026 | ZUKIE, 永z遼 & JOKI | JOKI, 永z遼 / Ryo Nagase |
 | Thu, 3 Dec 2026 | Fushiming & JITSUMITSU | Fushiming |
@@ -18,9 +17,10 @@ DJ Bar Bridge Shinjuku is a music venue in Tokyo listed on soundcheck. 38 upcomi
 | Wed, 9 Dec 2026 | Mr.Disco Kid & Abiu | Abiu, Mr. Disco Kid |
 | Thu, 10 Dec 2026 | Dubyama Jazzo, Kojin & Sach Lee |  |
 | Fri, 11 Dec 2026 | HIROSHI KAWANABE & YO.AN | YO.AN |
+| Sat, 12 Dec 2026 | DJ ISOROQU, SHOWHEY & KDT | KDT |
 
 ## Address
 
 B1F KADO BILD., 2-19-9 SHINJUKU, SHINJUKU-KU, Tokyo Japan, Tokyo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/dj-bar-bridge-shinjuku/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/dj-bar-bridge-shinjuku/)*

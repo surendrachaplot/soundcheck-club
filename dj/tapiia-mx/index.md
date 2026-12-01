@@ -1,6 +1,6 @@
 # TAPIIA
 
-TAPIIA is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Tunnel Club, Pereira on Sat, 12 Dec 2026.
+TAPIIA is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tunnel Club, Pereira on Sat, 12 Dec 2026.
 
 TAPIIA is a techno and electronica artist based in Mexico, with 27 gigs on soundcheck across Mexico City and Pereira. Often billed alongside Adrian Bluper, Madhouse and Goodlooking Bastard. Next up: Tunnel Club, Pereira on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ TAPIIA is a techno and electronica artist based in Mexico, with 27 gigs on sound
 
 Adrian Bluper, Madhouse, Goodlooking Bastard (2)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tapiia-mx/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tapiia-mx/)*

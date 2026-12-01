@@ -1,8 +1,8 @@
 # Collé
 
-Collé is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kastel, Istanbul on Sat, 5 Dec 2026.
+Collé is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kastel, Istanbul on Sat, 5 Dec 2026.
 
-Collé is a house and techno artist based in Netherlands, with 55 gigs on soundcheck across Amsterdam, Bali, Barcelona and Brussels and 13 more. Often billed alongside Hedda Stenberg, Joachim Pastor and Mees Salomé. Next up: Kastel, Istanbul on Sat 5 Dec.
+Collé is a house and techno artist based in Netherlands, with 56 gigs on soundcheck across Amsterdam, Bali, Barcelona and Brussels and 13 more. Often billed alongside Hedda Stenberg, Joachim Pastor and Mees Salomé. Next up: Kastel, Istanbul on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Collé is a house and techno artist based in Netherlands, with 55 gigs on soundc
 
 ## Recently played
 
+- Het Sieraad, Amsterdam · Fri, 13 Nov 2026
 - Crane Hotel Faralda, Amsterdam · Sun, 25 Oct 2026
 - WestWeelde, Amsterdam · Sat, 24 Oct 2026
 - Concerto Recordstore, Amsterdam · Sat, 24 Oct 2026
@@ -19,10 +20,9 @@ Collé is a house and techno artist based in Netherlands, with 55 gigs on soundc
 - Hotel Arena, Amsterdam · Wed, 21 Oct 2026
 - The Whisper Room, Singapore · Fri, 25 Sept 2026
 - Strijkviertel, Utrecht · Sat, 5 Sept 2026
-- Het Sieraad, Amsterdam · Sat, 15 Aug 2026
 
 ## Shares bills with
 
 Hedda Stenberg, Joachim Pastor, Mees Salomé
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/colle/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/colle/)*

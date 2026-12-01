@@ -1,6 +1,6 @@
 # BABY01
 
-BABY01 is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "MACHINE LEARNING x FFS w/ Hermeth, Phasmid   " on Sat, 5 Dec 2026.
+BABY01 is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "MACHINE LEARNING x FFS w/ Hermeth, Phasmid   " on Sat, 5 Dec 2026.
 
 BABY01 is a music venue in Berlin listed on soundcheck. 2 upcoming gigs, with line-ups including Acidic Juice, anna andersrum, ANTYA and Anunnaki and 2 more. See dates, start times and who's playing. Markgrafendamm 1, 10245 Berlin, Germany.
 
@@ -15,4 +15,4 @@ BABY01 is a music venue in Berlin listed on soundcheck. 2 upcoming gigs, with li
 
 Markgrafendamm 1, 10245 Berlin, Germany, Berlin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/baby01/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/baby01/)*

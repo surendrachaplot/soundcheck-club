@@ -1,8 +1,8 @@
 # EM2K
 
-EM2K is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Japan CDMX, Mexico City on Fri, 11 Dec 2026.
+EM2K is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Japan CDMX, Mexico City on Fri, 11 Dec 2026.
 
-EM2K is a house and techno artist based in Mexico, with 78 gigs on soundcheck across Guadalajara, Mexico City and Monterrey. Often billed alongside AGSULO, allangrank and Bluecommand. Next up: Japan CDMX, Mexico City on Fri 11 Dec.
+EM2K is a house and techno artist based in Mexico, with 79 gigs on soundcheck across Guadalajara, Mexico City and Monterrey. Often billed alongside AGSULO, allangrank and Bluecommand. Next up: Japan CDMX, Mexico City on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ EM2K is a house and techno artist based in Mexico, with 78 gigs on soundcheck ac
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Japan CDMX | Mexico City |
 | Sat, 12 Dec 2026 | Fünk | Mexico City |
+| Sat, 19 Dec 2026 | Brutal Mx | Mexico City |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ EM2K is a house and techno artist based in Mexico, with 78 gigs on soundcheck ac
 
 AGSULO, allangrank, Bluecommand
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/em2k/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/em2k/)*

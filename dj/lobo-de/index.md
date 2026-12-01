@@ -1,6 +1,6 @@
 # Lobo (DE)
 
-Lobo (DE) is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bulbul Berlin, Berlin on Fri, 4 Dec 2026.
+Lobo (DE) is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bulbul Berlin, Berlin on Fri, 4 Dec 2026.
 
 Lobo (DE) is a house and disco artist based in Germany, with 32 gigs on soundcheck across Berlin and Madrid. Often billed alongside Domhof, Monsai and anna G. Next up: Bulbul Berlin, Berlin on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Lobo (DE) is a house and disco artist based in Germany, with 32 gigs on soundche
 
 Domhof, Monsai, anna G
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lobo-de/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lobo-de/)*

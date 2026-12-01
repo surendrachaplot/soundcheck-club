@@ -1,8 +1,8 @@
 # Beate Uwe
 
-Beate Uwe is a music venue in Berlin with 13 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Soup for Breakfast - Sternchen Suppe" on Fri, 4 Dec 2026.
+Beate Uwe is a music venue in Berlin with 14 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Soup for Breakfast - Sternchen Suppe" on Fri, 4 Dec 2026.
 
-Beate Uwe is a music venue in Berlin listed on soundcheck. 13 upcoming gigs, with line-ups including Adrija, Ali Rajat, anahï and ANNAWAFFEL and 2 more. See dates, start times and who's playing. Schillingstr. 31, 10179, Berlin.
+Beate Uwe is a music venue in Berlin listed on soundcheck. 14 upcoming gigs, with line-ups including Adrija, Ali Rajat, anahï and ANNAWAFFEL and 2 more. See dates, start times and who's playing. Schillingstr. 31, 10179, Berlin.
 
 ## What's on
 
@@ -14,13 +14,13 @@ Beate Uwe is a music venue in Berlin listed on soundcheck. 13 upcoming gigs, wit
 | Fri, 11 Dec 2026 | Uwe's Winterglühen | Ali Rajat, Corios, romp about |
 | Sat, 12 Dec 2026 | Beate Invites /// 44HERTZ EQUAL | Dydaa Forne, Frau Kaufmann, Naicet, Nat SuPrise, Sika Akis, erika schneider |
 | Sun, 13 Dec 2026 | Beate Barfuß /// Serafin Audio Imprint Showcase | Ed Noodle, Iorie, Mark Mywords, Tvísker |
+| Thu, 17 Dec 2026 | Be Home /// Lara Elfara, Gogi Gunia (live), Ligal Tamir | Lara Elfara, Ligal Tamir |
 | Fri, 18 Dec 2026 | Groovy Grove at Home /// a Mystic Creatures Reunion | Adrija |
 | Sat, 19 Dec 2026 | Beate Invites /// Sumpfkrüge | Katzenohr |
 | Sun, 20 Dec 2026 | Beate Barfuß /// Heimlich Knüller, Feliks, Mandarin Moon, ANNAWAFFEL, Farn | ANNAWAFFEL, Farn, Feliks, Heimlich Knüller |
-| Sat, 26 Dec 2026 | BEATE HAT BOCK | In Between, Kainam |
 
 ## Address
 
 Schillingstr. 31, 10179, Berlin, Berlin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/beate-uwe/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/beate-uwe/)*

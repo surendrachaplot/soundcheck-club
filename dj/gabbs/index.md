@@ -1,8 +1,8 @@
 # Gabbs
 
-Gabbs is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Kapsule, Liverpool on Sat, 5 Dec 2026.
+Gabbs is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kapsule, Liverpool on Sat, 5 Dec 2026.
 
-Gabbs is a house and techno artist based in Italy, with 205 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Austin and 48 more. Often billed alongside Alexia Glensy, Alex Dima and Cap. Next up: Kapsule, Liverpool on Sat 5 Dec.
+Gabbs is a house and techno artist based in Italy, with 206 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Austin and 48 more. Often billed alongside Alexia Glensy, Alex Dima and Cap. Next up: Kapsule, Liverpool on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Gabbs is a house and techno artist based in Italy, with 205 gigs on soundcheck a
 | Sat, 5 Dec 2026 | Kapsule | Liverpool |
 | Sat, 5 Dec 2026 | The Quadraphonic Club | Melbourne |
 | Fri, 11 Dec 2026 | Cieloterra | Rome |
+| Sat, 12 Dec 2026 | Oven Club | Valencia |
 | Sun, 27 Dec 2026 | block. | Dublin |
 | Thu, 31 Dec 2026 | TBA | Barcelona |
 | Fri, 22 Jan 2027 | TBA - Downtown Los Angeles | Los Angeles |
@@ -30,4 +31,4 @@ Gabbs is a house and techno artist based in Italy, with 205 gigs on soundcheck a
 
 Alexia Glensy, Alex Dima, Cap
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gabbs/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabbs/)*

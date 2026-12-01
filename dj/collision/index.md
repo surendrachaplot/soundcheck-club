@@ -1,13 +1,14 @@
 # COLLISION
 
-COLLISION is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Lula Club, Madrid on Sat, 5 Dec 2026.
+COLLISION is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lula Club, Madrid on Fri, 4 Dec 2026.
 
-COLLISION is a techno and acid artist based in Italy, with 58 gigs on soundcheck across Antwerp, Berlin, Ghent and Houston and 6 more. Often billed alongside Fortuno, Torrione and Victor Carré. Next up: Lula Club, Madrid on Sat 5 Dec.
+COLLISION is a techno and acid artist based in Italy, with 59 gigs on soundcheck across Antwerp, Berlin, Ghent and Houston and 6 more. Often billed alongside Fortuno, Torrione and Victor Carré. Next up: Lula Club, Madrid on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Lula Club | Madrid |
 | Sat, 5 Dec 2026 | Lula Club | Madrid |
 
 ## Recently played
@@ -25,4 +26,4 @@ COLLISION is a techno and acid artist based in Italy, with 58 gigs on soundcheck
 
 Fortuno, Torrione, Victor Carré
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/collision/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/collision/)*

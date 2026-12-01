@@ -1,6 +1,6 @@
 # THYORA
 
-THYORA is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Druckerei Solothurn, Bern on Sat, 12 Dec 2026.
+THYORA is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Druckerei Solothurn, Bern on Sat, 12 Dec 2026.
 
 THYORA is a techno and house artist based in Switzerland, with 25 gigs on soundcheck across Basel, Bern and Zurich. Often billed alongside Michel Sacher, Read the News and NTO. Next up: Druckerei Solothurn, Bern on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ THYORA is a techno and house artist based in Switzerland, with 25 gigs on soundc
 
 Michel Sacher, Read the News, NTO
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thyora/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thyora/)*

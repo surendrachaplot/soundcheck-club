@@ -1,6 +1,6 @@
 # Ghandi
 
-Ghandi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bar v Krymský, Prague on Thu, 31 Dec 2026.
+Ghandi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bar v Krymský, Prague on Thu, 31 Dec 2026.
 
 Ghandi is a house and techno artist based in Czech Republic, with 27 gigs on soundcheck across Czech Republic, Glasgow, Ibiza and Los Angeles and 1 more. Often billed alongside Saku, Bazooka Joe and Dash (CZ). Next up: Bar v Krymský, Prague on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Ghandi is a house and techno artist based in Czech Republic, with 27 gigs on sou
 
 Saku, Bazooka Joe, Dash (CZ)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ghandi/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ghandi/)*

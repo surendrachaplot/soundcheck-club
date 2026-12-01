@@ -1,13 +1,14 @@
 # AFFKT
 
-AFFKT is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Macarena Club, Barcelona on Wed, 27 Jan 2027.
+AFFKT is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Oven Club, Valencia on Sat, 26 Dec 2026.
 
-AFFKT is a house and techno artist based in Spain, with 23 gigs on soundcheck across Barcelona, Berlin, London and Los Angeles and 12 more. Often billed alongside Acid Alien, Bonnie Spacey and Fernando Lagreca. Next up: Macarena Club, Barcelona on Wed 27 Jan.
+AFFKT is a house and techno artist based in Spain, with 24 gigs on soundcheck across Barcelona, Berlin, London and Los Angeles and 13 more. Often billed alongside Acid Alien, Bonnie Spacey and Fernando Lagreca. Next up: Oven Club, Valencia on Sat 26 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 26 Dec 2026 | Oven Club | Valencia |
 | Wed, 27 Jan 2027 | Macarena Club | Barcelona |
 
 ## Recently played
@@ -25,4 +26,4 @@ AFFKT is a house and techno artist based in Spain, with 23 gigs on soundcheck ac
 
 Acid Alien, Bonnie Spacey, Fernando Lagreca
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/affkt/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/affkt/)*

@@ -1,8 +1,8 @@
 # DJ DRECKISCH
 
-DJ DRECKISCH is a Techno and Trance artist with 13 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Lokschuppen Berlin, Berlin on Fri, 4 Dec 2026.
+DJ DRECKISCH is a Techno and Trance artist with 14 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lokschuppen Berlin, Berlin on Fri, 4 Dec 2026.
 
-DJ DRECKISCH is a techno and trance artist based in Germany, with 106 gigs on soundcheck across Amsterdam, Basel, Berlin and Cologne and 16 more. Often billed alongside Kacy, Paraçek and 3LEEZA. Next up: Lokschuppen Berlin, Berlin on Fri 4 Dec.
+DJ DRECKISCH is a techno and trance artist based in Germany, with 108 gigs on soundcheck across Amsterdam, Basel, Berlin and Cologne and 17 more. Often billed alongside Kacy, Paraçek and 3LEEZA. Next up: Lokschuppen Berlin, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -18,22 +18,22 @@ DJ DRECKISCH is a techno and trance artist based in Germany, with 106 gigs on so
 | Wed, 30 Dec 2026 | RAW- Lokschuppen + Astra Kulturhaus | Berlin |
 | Sat, 30 Jan 2027 | Fridas Pier | Stuttgart |
 | Fri, 19 Feb 2027 | Lokschuppen Berlin | Berlin |
+| Sun, 28 Feb 2027 | Zenith - Die Kulturhalle | Munich |
 | Sat, 1 May 2027 | DSTRKT Club Berlin | Berlin |
-| Sat, 5 Jun 2027 | Aquabest | Eindhoven |
 
 ## Recently played
 
 - Zinkbad Eventhalle, Zurich · Sat, 14 Nov 2026
+- Tama, Poznan · Fri, 13 Nov 2026
 - Nordstern, Basel · Sat, 7 Nov 2026
 - Schlachthof Wiesbaden, Frankfurt · Fri, 6 Nov 2026
 - Das Zimmer, Mannheim · Fri, 30 Oct 2026
 - Toekomstmuziek, Amsterdam · Sat, 24 Oct 2026
 - Edelfettwerk, Hamburg · Fri, 9 Oct 2026
 - Bootshaus, Cologne · Sat, 26 Sept 2026
-- Bootshaus, Cologne · Sat, 26 Sept 2026
 
 ## Shares bills with
 
 Kacy, Paraçek, 3LEEZA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djdreckisch/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdreckisch/)*

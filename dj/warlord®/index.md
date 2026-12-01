@@ -1,6 +1,6 @@
 # Warlord®
 
-Warlord® is a Club and R&B artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Chausseestrasse 131, Berlin on Wed, 2 Dec 2026.
+Warlord® is a Club and R&B artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Chausseestrasse 131, Berlin on Wed, 2 Dec 2026.
 
 Warlord® is a club and r&b artist based in Germany, with 28 gigs on soundcheck across Berlin, Prague and Tbilisi. Often billed alongside bod [包家巷], PAX and Locre. Next up: Chausseestrasse 131, Berlin on Wed 2 Dec.
 
@@ -27,4 +27,4 @@ Warlord® is a club and r&b artist based in Germany, with 28 gigs on soundcheck 
 
 bod [包家巷], PAX (2), Locre
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/warlord®/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/warlord®/)*

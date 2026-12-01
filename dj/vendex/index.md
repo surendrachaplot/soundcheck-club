@@ -1,6 +1,6 @@
 # Vendex
 
-Vendex is a Techno and Industrial artist with 12 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
+Vendex is a Techno and Industrial artist with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
 
 Vendex is a techno and industrial artist based in Spain, with 235 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 82 more. Often billed alongside CARV, Alignment and Azyr. Next up: Zenith - Die Kulturhalle, Munich on Sat 5 Dec.
 
@@ -36,4 +36,4 @@ Vendex is a techno and industrial artist based in Spain, with 235 gigs on soundc
 
 CARV, Alignment, Azyr
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vendex/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vendex/)*

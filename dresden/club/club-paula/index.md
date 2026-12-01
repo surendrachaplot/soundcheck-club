@@ -1,6 +1,6 @@
 # Club Paula
 
-Club Paula is a music venue in Dresden with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "BASS/CULTURE pres. YOUPHORIA (AT)" on Sat, 5 Dec 2026.
+Club Paula is a music venue in Dresden with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "BASS/CULTURE pres. YOUPHORIA (AT)" on Sat, 5 Dec 2026.
 
 Club Paula is a music venue in Dresden listed on soundcheck. 5 upcoming gigs, with line-ups including 808 CRIME, Dominik Eulberg, Kyau & Albert and M/THREE/D and 2 more. See dates, start times and who's playing. Meschwitzstr. 14, 01099 Dresden.
 
@@ -18,4 +18,4 @@ Club Paula is a music venue in Dresden listed on soundcheck. 5 upcoming gigs, wi
 
 Meschwitzstr. 14, 01099 Dresden, Dresden
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dresden/club/club-paula/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dresden/club/club-paula/)*

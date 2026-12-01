@@ -1,6 +1,6 @@
 # NIX Barcelona
 
-NIX Barcelona is a music venue in Barcelona with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "FRATELLO 2º ANIVERSARIO W/ EDGARGO VARGAS & LUISANA MARQUEZ" on Fri, 4 Dec 2026.
+NIX Barcelona is a music venue in Barcelona with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "FRATELLO 2º ANIVERSARIO W/ EDGARGO VARGAS & LUISANA MARQUEZ" on Fri, 4 Dec 2026.
 
 NIX Barcelona is a music venue in Barcelona listed on soundcheck. 4 upcoming gigs, with line-ups including ALBERTO DIMEO, Dellavega, Diego Teran and Rafa Aleman and 2 more. See dates, start times and who's playing. Diputacion 92, Barcelona.
 
@@ -17,4 +17,4 @@ NIX Barcelona is a music venue in Barcelona listed on soundcheck. 4 upcoming gig
 
 Diputacion 92, Barcelona, Barcelona
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/nix-barcelona/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/nix-barcelona/)*

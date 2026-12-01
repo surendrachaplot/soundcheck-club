@@ -1,6 +1,6 @@
 # Lady Starlight
 
-Lady Starlight is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Barraca, Valencia on Sat, 5 Dec 2026.
+Lady Starlight is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Barraca, Valencia on Sat, 5 Dec 2026.
 
 Lady Starlight is a techno and house artist based in United States of America, with 102 gigs on soundcheck across Amsterdam, Auckland, Barcelona and Basel and 42 more. Often billed alongside STERAC, Rødhåd and DVS1. Next up: Barraca, Valencia on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Lady Starlight is a techno and house artist based in United States of America, w
 
 STERAC, Rødhåd, DVS1
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ladystarlight/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ladystarlight/)*

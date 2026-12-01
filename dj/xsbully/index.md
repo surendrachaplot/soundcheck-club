@@ -1,6 +1,6 @@
 # XS BULLY
 
-XS BULLY is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Rolling Stock, London on Fri, 15 Jan 2027.
+XS BULLY is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Rolling Stock, London on Fri, 15 Jan 2027.
 
 XS BULLY is a techno and tech house artist based in Spain, with 26 gigs on soundcheck across Cardiff, London, Manchester and Mexico City. Often billed alongside SANTZZ, Sid The Science Bitch and 1000raks. Next up: Rolling Stock, London on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ XS BULLY is a techno and tech house artist based in Spain, with 26 gigs on sound
 
 SANTZZ, Sid The Science Bitch, 1000raks
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/xsbully/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xsbully/)*

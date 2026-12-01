@@ -1,8 +1,8 @@
 # Tomoki Tamura
 
-Tomoki Tamura is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Cobalt Studios, Newcastle on Sat, 12 Dec 2026.
+Tomoki Tamura is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Cobalt Studios, Newcastle on Sat, 12 Dec 2026.
 
-Tomoki Tamura is a house and techno artist based in Germany, with 121 gigs on soundcheck across Adelaide, Amsterdam, Atlanta and Baltimore and 45 more. Often billed alongside GARAN GARAN, Satoshi Tomiie and Alexander Skancke. Next up: Cobalt Studios, Newcastle on Sat 12 Dec.
+Tomoki Tamura is a house and techno artist based in Germany, with 122 gigs on soundcheck across Adelaide, Amsterdam, Atlanta and Baltimore and 46 more. Often billed alongside GARAN GARAN, Satoshi Tomiie and Alexander Skancke. Next up: Cobalt Studios, Newcastle on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Tomoki Tamura is a house and techno artist based in Germany, with 121 gigs on so
 | Sat, 12 Dec 2026 | Cobalt Studios | Newcastle |
 | Fri, 18 Dec 2026 | Circus Osaka | Osaka |
 | Sat, 19 Dec 2026 | VENT | Tokyo |
+| Sat, 2 Jan 2027 | Unmute | Hanoi |
 | Sun, 19 Mar 2028 | I Candelai | Sicily |
 
 ## Recently played
@@ -28,4 +29,4 @@ Tomoki Tamura is a house and techno artist based in Germany, with 121 gigs on so
 
 GARAN GARAN, Satoshi Tomiie, Alexander Skancke
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tomokitamura/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tomokitamura/)*

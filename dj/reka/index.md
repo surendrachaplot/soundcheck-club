@@ -1,6 +1,6 @@
 # Reka
 
-Reka is a Techno and EBM artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Atemporal, Berlin on Wed, 2 Dec 2026.
+Reka is a Techno and EBM artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Atemporal, Berlin on Wed, 2 Dec 2026.
 
 Reka is a techno and ebm artist based in Spain, with 48 gigs on soundcheck across Athens, Barcelona, Berlin and Brussels and 13 more. Often billed alongside Phase Fatale, Unhuman and Bloody Mary. Next up: Atemporal, Berlin on Wed 2 Dec.
 
@@ -27,4 +27,4 @@ Reka is a techno and ebm artist based in Spain, with 48 gigs on soundcheck acros
 
 Phase Fatale, Unhuman, Bloody Mary
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/reka/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reka/)*

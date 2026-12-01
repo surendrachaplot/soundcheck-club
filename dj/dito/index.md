@@ -1,6 +1,6 @@
 # Dito
 
-Dito is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bassiani, Tbilisi on Fri, 18 Dec 2026.
+Dito is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bassiani, Tbilisi on Fri, 18 Dec 2026.
 
 Dito is a house and techno artist based in Georgia, with 58 gigs on soundcheck across Berlin, Copenhagen, Munich and San Francisco/Oakland and 2 more. Often billed alongside Kvanchi, Sophie Phare and Newa. Next up: Bassiani, Tbilisi on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Dito is a house and techno artist based in Georgia, with 58 gigs on soundcheck a
 
 Kvanchi, Sophie Phare, Newa
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dito/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dito/)*

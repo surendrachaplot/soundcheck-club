@@ -1,6 +1,6 @@
 # Woki
 
-Woki is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kult, Belgrade on Wed, 9 Dec 2026.
+Woki is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kult, Belgrade on Wed, 9 Dec 2026.
 
 Woki is a techno and house artist, with 6 gigs on soundcheck across Belgrade and Hamburg. Often billed alongside Eightball, Fibe and Johann Boll. Next up: Kult, Belgrade on Wed 9 Dec.
 
@@ -22,4 +22,4 @@ Woki is a techno and house artist, with 6 gigs on soundcheck across Belgrade and
 
 Eightball, Fibe, Johann Boll
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/woki/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/woki/)*

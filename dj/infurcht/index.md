@@ -1,6 +1,6 @@
 # In Furcht
 
-In Furcht is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hans Bunte Areal, Freiburg on Sat, 16 Jan 2027.
+In Furcht is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hans Bunte Areal, Freiburg on Sat, 16 Jan 2027.
 
 In Furcht is a techno and trance artist based in Germany, with 67 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dortmund / Essen and 22 more. Often billed alongside Neon Graveyard, Johannes Schuster and Nachtigaller. Next up: Hans Bunte Areal, Freiburg on Sat 16 Jan.
 
@@ -26,4 +26,4 @@ In Furcht is a techno and trance artist based in Germany, with 67 gigs on soundc
 
 Neon Graveyard, Johannes Schuster, Nachtigaller
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/infurcht/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/infurcht/)*

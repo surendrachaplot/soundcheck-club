@@ -1,14 +1,18 @@
 # MiNNA
 
-MiNNA is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Merchant, Liverpool on Sat, 26 Dec 2026.
+MiNNA is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Merchant, Liverpool on Sat, 26 Dec 2026.
 
-MiNNA is a house and disco artist based in United Kingdom, with 163 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Beijing and 31 more. Often billed alongside Kirollus, Dan Shake and Melvo Baptiste. Next up: The Merchant, Liverpool on Sat 26 Dec.
+MiNNA is a house and disco artist based in United Kingdom, with 167 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Beijing and 31 more. Often billed alongside Kirollus, Dan Shake and Melvo Baptiste. Next up: The Merchant, Liverpool on Sat 26 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 26 Dec 2026 | The Merchant | Liverpool |
+| Sat, 6 Feb 2027 | Night Tales | London |
+| Sat, 13 Feb 2027 | Night Tales | London |
+| Sat, 20 Feb 2027 | Night Tales | London |
+| Sat, 27 Feb 2027 | Night Tales | London |
 | Sat, 1 May 2027 | Various Venues | London |
 
 ## Recently played
@@ -26,4 +30,4 @@ MiNNA is a house and disco artist based in United Kingdom, with 163 gigs on soun
 
 Kirollus, Dan Shake, Melvo Baptiste
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/minna-2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/minna-2/)*

@@ -1,6 +1,6 @@
 # Diskoan
 
-Diskoan is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Sala ART, Madrid on Sat, 5 Dec 2026.
+Diskoan is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sala ART, Madrid on Sat, 5 Dec 2026.
 
 Diskoan is a techno and house artist based in Spain, with 59 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Marcos in Dub, Josephine (ES) and -nico-. Next up: Sala ART, Madrid on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Diskoan is a techno and house artist based in Spain, with 59 gigs on soundcheck 
 
 Marcos in Dub, Josephine (ES), -nico-
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/diskoan/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diskoan/)*

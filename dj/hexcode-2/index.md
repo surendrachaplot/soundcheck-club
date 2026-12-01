@@ -1,6 +1,6 @@
 # Hexcode (2)
 
-Hexcode (2) is a Progressive House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Bar  Milagro, New York City on Sat, 12 Dec 2026.
+Hexcode (2) is a Progressive House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bar  Milagro, New York City on Sat, 12 Dec 2026.
 
 Hexcode is a progressive house and tech house artist based in United States of America, with 3 gigs on soundcheck across New York City. Often billed alongside okDUNC, Kindred and tyben. Next up: Bar  Milagro, New York City on Sat 12 Dec.
 
@@ -19,4 +19,4 @@ Hexcode is a progressive house and tech house artist based in United States of A
 
 okDUNC, Kindred (2), tyben
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hexcode-2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hexcode-2/)*

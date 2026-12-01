@@ -1,6 +1,6 @@
 # Tong 桐
 
-Tong 桐 is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sub Club Melbourne, Melbourne on Sat, 5 Dec 2026.
+Tong 桐 is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sub Club Melbourne, Melbourne on Sat, 5 Dec 2026.
 
 Tong 桐 is a house and techno artist based in China, with 41 gigs on soundcheck across Beijing, Melbourne and Shanghai. Often billed alongside Mike Callander, DJ JNETT and Lilian. Next up: Sub Club Melbourne, Melbourne on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Tong 桐 is a house and techno artist based in China, with 41 gigs on soundcheck
 
 Mike Callander, DJ JNETT, Lilian
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tong/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tong/)*

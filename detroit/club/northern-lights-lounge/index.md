@@ -1,6 +1,6 @@
 # Northern Lights Lounge
 
-Northern Lights Lounge is a music venue in Detroit with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "DONLITE: Donavan Glover, Fullbodydurag & Medha Achar" on Sat, 5 Dec 2026.
+Northern Lights Lounge is a music venue in Detroit with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "DONLITE: Donavan Glover, Fullbodydurag & Medha Achar" on Sat, 5 Dec 2026.
 
 Northern Lights Lounge is a music venue in Detroit listed on soundcheck. 3 upcoming gigs, with line-ups including The AM/AMX, AK (US), Detroit In Effect and DJ SWISHA and 2 more. See dates, start times and who's playing. 660 W. Baltimore Street; Detroit, MI 48202; United States.
 
@@ -16,4 +16,4 @@ Northern Lights Lounge is a music venue in Detroit listed on soundcheck. 3 upcom
 
 660 W. Baltimore Street; Detroit, MI 48202; United States, Detroit
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/northern-lights-lounge/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/northern-lights-lounge/)*

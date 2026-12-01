@@ -1,8 +1,8 @@
 # Lucky Done Gone
 
-Lucky Done Gone is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Thuishaven, Amsterdam on Sun, 20 Dec 2026.
+Lucky Done Gone is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Thuishaven, Amsterdam on Sun, 20 Dec 2026.
 
-Lucky Done Gone is a house and techno artist based in Netherlands, with 117 gigs on soundcheck across Amsterdam, Bali, Barcelona and Ho Chi Minh City and 7 more. Often billed alongside Moody Mehran, Tjade and Tsepo. Next up: Thuishaven, Amsterdam on Sun 20 Dec.
+Lucky Done Gone is a house and techno artist based in Netherlands, with 118 gigs on soundcheck across Amsterdam, Bali, Barcelona and Ho Chi Minh City and 7 more. Often billed alongside Moody Mehran, Tjade and Tsepo. Next up: Thuishaven, Amsterdam on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Lucky Done Gone is a house and techno artist based in Netherlands, with 117 gigs
 | Thu, 31 Dec 2026 | GASHOUDER | Amsterdam |
 | Thu, 31 Dec 2026 | BASIS | Utrecht |
 | Fri, 29 Jan 2027 | Shelter Amsterdam | Amsterdam |
+| Sat, 13 Feb 2027 | Lofi | Amsterdam |
 
 ## Recently played
 
@@ -28,4 +29,4 @@ Lucky Done Gone is a house and techno artist based in Netherlands, with 117 gigs
 
 Moody Mehran, Tjade, Tsepo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/luckydonegone-nl/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luckydonegone-nl/)*

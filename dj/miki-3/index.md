@@ -1,6 +1,6 @@
 # Miki (3)
 
-Miki (3) is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Northcote Theatre, Melbourne on Thu, 31 Dec 2026.
+Miki (3) is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Northcote Theatre, Melbourne on Thu, 31 Dec 2026.
 
 Miki is a house and tech house artist based in Australia, with 40 gigs on soundcheck across Melbourne, New York City and Sydney. Often billed alongside Hannah D, Activator (AU) and Moopie. Next up: Northcote Theatre, Melbourne on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Miki is a house and tech house artist based in Australia, with 40 gigs on soundc
 
 Hannah D, Activator (AU), Moopie
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/miki-3/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miki-3/)*

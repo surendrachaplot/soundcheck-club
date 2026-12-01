@@ -1,6 +1,6 @@
 # After11 at Supperclub
 
-After11 at Supperclub on Thu 3 Dec, Amsterdam. See the line-up on soundcheck.
+After11 at Supperclub on Thu 3 Dec, Amsterdam. House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Miss Puppy
 
-Miss Puppy is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tap1, Copenhagen on Fri, 4 Dec 2026.
+Miss Puppy is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tap1, Copenhagen on Fri, 4 Dec 2026.
 
 Miss Puppy is a techno and house artist based in Denmark, with 61 gigs on soundcheck across Brussels, Copenhagen and Hamburg. Often billed alongside Ida Aya, Phloem and steamboi. Next up: Tap1, Copenhagen on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Miss Puppy is a techno and house artist based in Denmark, with 61 gigs on soundc
 
 Ida Aya, Phloem, steamboi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/misspuppy/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/misspuppy/)*

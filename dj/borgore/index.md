@@ -1,13 +1,14 @@
 # Borgore
 
-Borgore is a Dubstep and Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Bootshaus, Cologne on Thu, 31 Dec 2026.
+Borgore is a Dubstep and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sala Starving, Madrid on Fri, 4 Dec 2026.
 
-Borgore is a dubstep and bass artist based in Israel, with 24 gigs on soundcheck across Amsterdam, Budapest, Chicago and Cologne and 9 more. Often billed alongside Eptic, Camo & Krooked and Sub Focus. Next up: Bootshaus, Cologne on Thu 31 Dec.
+Borgore is a dubstep and bass artist based in Israel, with 25 gigs on soundcheck across Amsterdam, Budapest, Chicago and Cologne and 10 more. Often billed alongside Eptic, Camo & Krooked and Sub Focus. Next up: Sala Starving, Madrid on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Sala Starving | Madrid |
 | Thu, 31 Dec 2026 | Bootshaus | Cologne |
 
 ## Recently played
@@ -25,4 +26,4 @@ Borgore is a dubstep and bass artist based in Israel, with 24 gigs on soundcheck
 
 Eptic, Camo & Krooked, Sub Focus
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/borgore/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/borgore/)*

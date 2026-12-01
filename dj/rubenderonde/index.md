@@ -1,6 +1,6 @@
 # Ruben de Ronde
 
-Ruben de Ronde is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mod Gallery, Missouri on Fri, 11 Dec 2026.
+Ruben de Ronde is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mod Gallery, Missouri on Fri, 11 Dec 2026.
 
 Ruben de Ronde is a trance and techno artist based in Netherlands, with 9 gigs on soundcheck across Calgary, Hamburg, London and Missouri and 4 more. Often billed alongside Cosmic Gate, Ferry Corsten and Madwave. Next up: Mod Gallery, Missouri on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Ruben de Ronde is a trance and techno artist based in Netherlands, with 9 gigs o
 
 Cosmic Gate, Ferry Corsten, Madwave
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rubenderonde/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rubenderonde/)*

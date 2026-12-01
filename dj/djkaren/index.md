@@ -1,14 +1,17 @@
 # DJ Karen
 
-DJ Karen is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Avant Garten, Buenos Aires on Tue, 1 Dec 2026.
+DJ Karen is a Afro House and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Avant Garten, Buenos Aires on Tue, 1 Dec 2026.
 
-DJ Karen is an afro house and house artist based in Argentina, with 60 gigs on soundcheck across Buenos Aires. Often billed alongside Gulp, Djs Pareja and Pabels. Next up: Avant Garten, Buenos Aires on Tue 1 Dec.
+DJ Karen is an afro house and house artist based in Argentina, with 63 gigs on soundcheck across Buenos Aires. Often billed alongside Gulp, Djs Pareja and Pabels. Next up: Avant Garten, Buenos Aires on Tue 1 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Tue, 1 Dec 2026 | Avant Garten | Buenos Aires |
+| Tue, 15 Dec 2026 | Avant Garten | Buenos Aires |
+| Tue, 22 Dec 2026 | Avant Garten | Buenos Aires |
+| Tue, 29 Dec 2026 | Avant Garten | Buenos Aires |
 
 ## Recently played
 
@@ -25,4 +28,4 @@ DJ Karen is an afro house and house artist based in Argentina, with 60 gigs on s
 
 Gulp, Djs Pareja, Pabels
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djkaren/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djkaren/)*

@@ -1,6 +1,6 @@
 # Raffa Guido
 
-Raffa Guido is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Audio Club, Geneva on Sat, 5 Dec 2026.
+Raffa Guido is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Audio Club, Geneva on Sat, 5 Dec 2026.
 
 Raffa Guido is an afro house and house artist based in Switzerland, with 36 gigs on soundcheck across Amsterdam, Athens, Barcelona and Copenhagen and 16 more. Often billed alongside Bernis, Qazi and SKAI (LT). Next up: Audio Club, Geneva on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Raffa Guido is an afro house and house artist based in Switzerland, with 36 gigs
 
 Bernis, Qazi, SKAI (LT)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/raffaguido/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raffaguido/)*

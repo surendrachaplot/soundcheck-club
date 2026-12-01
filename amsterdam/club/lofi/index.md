@@ -1,8 +1,8 @@
 # Lofi
 
-Lofi is a music venue in Amsterdam with 18 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Amsterdub weekender by King Shiloh Soundystem" on Fri, 4 Dec 2026.
+Lofi is a music venue in Amsterdam with 19 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Amsterdub weekender by King Shiloh Soundystem" on Fri, 4 Dec 2026.
 
-Lofi is a music venue in Amsterdam listed on soundcheck. 18 upcoming gigs, with line-ups including 36framez, Aaron J, Anfisa Letyago and Antal and 2 more. See dates, start times and who's playing. Basisweg 63, Amsterdam 1043AN, Netherlands.
+Lofi is a music venue in Amsterdam listed on soundcheck. 19 upcoming gigs, with line-ups including 36framez, Aaron J, Anfisa Letyago and Antal and 2 more. See dates, start times and who's playing. Basisweg 63, Amsterdam 1043AN, Netherlands.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Lofi is a music venue in Amsterdam listed on soundcheck. 18 upcoming gigs, with 
 
 Basisweg 63, Amsterdam 1043AN, Netherlands, Amsterdam
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/lofi/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/lofi/)*

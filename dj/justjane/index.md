@@ -1,6 +1,6 @@
 # Just Jane
 
-Just Jane is a Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sneaky Pete's, Edinburgh on Fri, 15 Jan 2027.
+Just Jane is a Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sneaky Pete's, Edinburgh on Fri, 15 Jan 2027.
 
 Just Jane is a bass and garage artist based in United Kingdom, with 88 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brighton and 10 more. Often billed alongside Tim Reaper, Oldboy and Plastician. Next up: Sneaky Pete's, Edinburgh on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ Just Jane is a bass and garage artist based in United Kingdom, with 88 gigs on s
 
 Tim Reaper, Oldboy (2), Plastician
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/justjane/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justjane/)*

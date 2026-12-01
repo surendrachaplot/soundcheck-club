@@ -1,6 +1,6 @@
 # DJ_FT
 
-DJ_FT is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Berlin on Sun, 6 Dec 2026.
+DJ_FT is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Berlin on Sun, 6 Dec 2026.
 
 DJ_FT is a house and electro artist based in Germany, with 6 gigs on soundcheck across Berlin. Often billed alongside Maïore, Thoma' and Raku. Next up: TBA, Berlin on Sun 6 Dec.
 
@@ -22,4 +22,4 @@ DJ_FT is a house and electro artist based in Germany, with 6 gigs on soundcheck 
 
 Maïore, Thoma', Raku
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dj_ft/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dj_ft/)*

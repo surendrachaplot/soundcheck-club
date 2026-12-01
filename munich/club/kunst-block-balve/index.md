@@ -1,6 +1,6 @@
 # Kunst Block Balve
 
-Kunst Block Balve is a music venue in Munich with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Joplyn -live-" on Fri, 11 Dec 2026.
+Kunst Block Balve is a music venue in Munich with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Joplyn -live-" on Fri, 11 Dec 2026.
 
 Kunst Block Balve is a music venue in Munich listed on soundcheck. 2 upcoming gigs, with line-ups including Aaron Leviz, Inu G, Joplyn and Jôka and 2 more. See dates, start times and who's playing.
 
@@ -11,4 +11,4 @@ Kunst Block Balve is a music venue in Munich listed on soundcheck. 2 upcoming gi
 | Fri, 11 Dec 2026 | Joplyn -live- | Aaron Leviz, Joplyn |
 | Thu, 31 Dec 2026 | KUNST BLOCK BALVE NYE | Inu G, Jôka, Moritz Butschek, Pawel, Rhode & Brown, WITTGENSTEIN |
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/munich/club/kunst-block-balve/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/munich/club/kunst-block-balve/)*

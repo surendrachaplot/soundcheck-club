@@ -1,6 +1,6 @@
 # KOTSU
 
-KOTSU is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at club asia, Tokyo on Fri, 4 Dec 2026.
+KOTSU is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at club asia, Tokyo on Fri, 4 Dec 2026.
 
 KOTSU is a house and techno artist based in Japan, with 247 gigs on soundcheck across Kyoto, London, Osaka and Seoul and 3 more. Often billed alongside Nari, kengotaki and Lomax. Next up: club asia, Tokyo on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ KOTSU is a house and techno artist based in Japan, with 247 gigs on soundcheck a
 
 Nari (2), kengotaki, Lomax
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kotsu/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kotsu/)*

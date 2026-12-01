@@ -1,8 +1,8 @@
 # Raphael Kosmos
 
-Raphael Kosmos is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Ankali & Planeta Za, Prague on Fri, 11 Dec 2026.
+Raphael Kosmos is a Techno and Electro artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ankali & Planeta Za, Prague on Fri, 11 Dec 2026.
 
-Raphael Kosmos is a techno and electro artist based in Czech Republic, with 103 gigs on soundcheck across Belgrade, Berlin, Bratislava and Brussels and 2 more. Often billed alongside Olinstvi, Manntracs and Midirama. Next up: Ankali & Planeta Za, Prague on Fri 11 Dec.
+Raphael Kosmos is a techno and electro artist based in Czech Republic, with 104 gigs on soundcheck across Belgrade, Berlin, Bratislava and Brussels and 2 more. Often billed alongside Olinstvi, Manntracs and Midirama. Next up: Ankali & Planeta Za, Prague on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Raphael Kosmos is a techno and electro artist based in Czech Republic, with 103 
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Ankali & Planeta Za | Prague |
 | Thu, 31 Dec 2026 | Fuchs2 | Prague |
+| Sat, 2 Jan 2027 | Sameheads | Berlin |
 | Sat, 16 Jan 2027 | Bar v Krymský | Prague |
 
 ## Recently played
@@ -27,4 +28,4 @@ Raphael Kosmos is a techno and electro artist based in Czech Republic, with 103 
 
 Olinstvi, Manntracs, Midirama
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/raphaelkosmos/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raphaelkosmos/)*

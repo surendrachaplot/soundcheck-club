@@ -1,6 +1,6 @@
 # Wigwam
 
-Wigwam is a music venue in Dublin with 14 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "DUVV presents: Krackk B2B Robin Tasi" on Fri, 4 Dec 2026.
+Wigwam is a music venue in Dublin with 14 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "DUVV presents: Krackk B2B Robin Tasi" on Fri, 4 Dec 2026.
 
 Wigwam is a music venue in Dublin listed on soundcheck. 14 upcoming gigs, with line-ups including BANSHE, Cirkle, Cromby and davyboi and 2 more. See dates, start times and who's playing. 54 Abbey Street Middle, North City, Dublin, Ireland.
 
@@ -23,4 +23,4 @@ Wigwam is a music venue in Dublin listed on soundcheck. 14 upcoming gigs, with l
 
 54 Abbey Street Middle, North City, Dublin, Ireland, Dublin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/wigwam/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/wigwam/)*

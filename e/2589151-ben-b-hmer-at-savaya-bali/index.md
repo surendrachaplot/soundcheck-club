@@ -1,6 +1,6 @@
 # Ben Böhmer at Savaya Bali
 
-Ben Böhmer at Savaya Bali on Sun 28 Feb, Bali. 1 artist: Ben Böhmer. See the line-up on soundcheck.
+Ben Böhmer at Savaya Bali on Sun 28 Feb, Bali. 1 artist: Ben Böhmer. Progressive House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

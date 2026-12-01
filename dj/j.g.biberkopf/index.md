@@ -1,6 +1,6 @@
 # J.G. Biberkopf
 
-J.G. Biberkopf is a Experimental and Club artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Various Venues (EartH theatre, Cafe OTO, ORMSIDE Projects), London on Thu, 18 Feb 2027.
+J.G. Biberkopf is a Experimental and Club artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Various Venues (EartH theatre, Cafe OTO, ORMSIDE Projects), London on Thu, 18 Feb 2027.
 
 J.G. Biberkopf is an experimental and club artist based in Germany, with 4 gigs on soundcheck across Berlin, London and Vilnius. Often billed alongside Rat Section, Wojciech Rusin and object blue. Next up: TBA - Various Venues (EartH theatre, Cafe OTO, ORMSIDE Projects), London on Thu 18 Feb.
 
@@ -20,4 +20,4 @@ J.G. Biberkopf is an experimental and club artist based in Germany, with 4 gigs 
 
 Rat Section, Wojciech Rusin, object blue
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/j.g.biberkopf/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/j.g.biberkopf/)*

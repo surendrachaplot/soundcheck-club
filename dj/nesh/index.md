@@ -1,6 +1,6 @@
 # NESH
 
-NESH is a Tech House and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at E1, London on Fri, 4 Dec 2026.
+NESH is a Tech House and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at E1, London on Fri, 4 Dec 2026.
 
 NESH is a tech house and electronica artist, with 4 gigs on soundcheck across London, Mexico City, Nashville and Tbilisi. Often billed alongside Baby Mango, DJezmo and Diego Walle. Next up: E1, London on Fri 4 Dec.
 
@@ -20,4 +20,4 @@ NESH is a tech house and electronica artist, with 4 gigs on soundcheck across Lo
 
 Baby Mango, DJezmo, Diego Walle
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nesh/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nesh/)*

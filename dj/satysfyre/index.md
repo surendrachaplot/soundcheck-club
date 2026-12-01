@@ -1,6 +1,6 @@
 # SATYS FYRE
 
-SATYS FYRE is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at OST, Berlin on Sat, 5 Dec 2026.
+SATYS FYRE is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OST, Berlin on Sat, 5 Dec 2026.
 
 SATYS FYRE is a techno and trance artist based in Germany, with 67 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dresden and 7 more. Often billed alongside Elotrance, Cleopard2000 and Mika Heggemann. Next up: OST, Berlin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ SATYS FYRE is a techno and trance artist based in Germany, with 67 gigs on sound
 
 Elotrance, Cleopard2000, Mika Heggemann
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/satysfyre/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/satysfyre/)*

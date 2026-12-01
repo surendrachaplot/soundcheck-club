@@ -1,6 +1,6 @@
 # Paramat
 
-Paramat is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Club 77, Sydney on Sun, 13 Dec 2026.
+Paramat is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Club 77, Sydney on Sun, 13 Dec 2026.
 
 Paramat is a techno and bass artist based in Australia, with 34 gigs on soundcheck across Melbourne and Sydney. Often billed alongside Paramat, D-Grade and au4r33y. Next up: Club 77, Sydney on Sun 13 Dec.
 
@@ -26,4 +26,4 @@ Paramat is a techno and bass artist based in Australia, with 34 gigs on soundche
 
 Paramat (2), D-Grade, au4r33y
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/paramat/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paramat/)*

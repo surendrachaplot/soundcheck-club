@@ -1,13 +1,14 @@
 # Vittorio Di Mango
 
-Vittorio Di Mango is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Club Dept 184, Milan on Sat, 19 Dec 2026.
+Vittorio Di Mango is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Company Club, Milan on Sat, 5 Dec 2026.
 
-Vittorio Di Mango is a techno and house artist based in Italy, with 35 gigs on soundcheck across Milan. Often billed alongside MISERIA, Re Pigi and o3.mp3. Next up: Club Dept 184, Milan on Sat 19 Dec.
+Vittorio Di Mango is a techno and house artist based in Italy, with 36 gigs on soundcheck across Milan. Often billed alongside Re Pigi, MISERIA and o3.mp3. Next up: Company Club, Milan on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Company Club | Milan |
 | Sat, 19 Dec 2026 | Club Dept 184 | Milan |
 
 ## Recently played
@@ -23,6 +24,6 @@ Vittorio Di Mango is a techno and house artist based in Italy, with 35 gigs on s
 
 ## Shares bills with
 
-MISERIA, Re Pigi, o3.mp3
+Re Pigi, MISERIA, o3.mp3
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vittoriodimango/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vittoriodimango/)*

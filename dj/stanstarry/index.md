@@ -1,13 +1,14 @@
 # Stan Starry
 
-Stan Starry is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ritter Butzke, Berlin on Sat, 16 Jan 2027.
+Stan Starry is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Zur Klappe, Berlin on Fri, 18 Dec 2026.
 
-Stan Starry is a techno and house artist based in Germany, with 56 gigs on soundcheck across Berlin, Cologne, Hamburg and Montreal and 1 more. Often billed alongside Mona Moore, justUS and Empro. Next up: Ritter Butzke, Berlin on Sat 16 Jan.
+Stan Starry is a techno and house artist based in Germany, with 57 gigs on soundcheck across Berlin, Cologne, Hamburg and Montreal and 1 more. Often billed alongside Mona Moore, justUS and Empro. Next up: Zur Klappe, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 18 Dec 2026 | Zur Klappe | Berlin |
 | Sat, 16 Jan 2027 | Ritter Butzke | Berlin |
 
 ## Recently played
@@ -25,4 +26,4 @@ Stan Starry is a techno and house artist based in Germany, with 56 gigs on sound
 
 Mona Moore, justUS, Empro
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/stanstarry/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stanstarry/)*

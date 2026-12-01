@@ -1,6 +1,6 @@
 # Täino
 
-Täino is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Fuchs2, Prague on Sat, 12 Dec 2026.
+Täino is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fuchs2, Prague on Sat, 12 Dec 2026.
 
 Täino is a techno and house artist based in Czech Republic, with 4 gigs on soundcheck across Prague. Often billed alongside Roman Rai, Etienn Grey and Fake Agent. Next up: Fuchs2, Prague on Sat 12 Dec.
 
@@ -20,4 +20,4 @@ Täino is a techno and house artist based in Czech Republic, with 4 gigs on soun
 
 Roman Rai, Etienn Grey, Fake Agent
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tainocz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tainocz/)*

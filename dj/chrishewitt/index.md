@@ -1,6 +1,6 @@
 # Chris Hewitt
 
-Chris Hewitt is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Pen And Pencil, Manchester on Sat, 27 Feb 2027.
+Chris Hewitt is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Pen And Pencil, Manchester on Sat, 27 Feb 2027.
 
 Chris Hewitt is a deep house and house artist based in United Kingdom, with 3 gigs on soundcheck across Glasgow, London and Manchester. Often billed alongside Ross Purcell, JOC (A Deeper Groove) and Steph (A Deeper Groove). Next up: The Pen And Pencil, Manchester on Sat 27 Feb.
 
@@ -19,4 +19,4 @@ Chris Hewitt is a deep house and house artist based in United Kingdom, with 3 gi
 
 Ross Purcell, JOC (A Deeper Groove), Steph (A Deeper Groove)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chrishewitt/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrishewitt/)*

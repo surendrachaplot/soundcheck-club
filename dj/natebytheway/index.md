@@ -1,14 +1,15 @@
 # natebytheway
 
-natebytheway is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Arcana, San Francisco/Oakland on Sat, 12 Dec 2026.
+natebytheway is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Arcana, San Francisco/Oakland on Sat, 12 Dec 2026.
 
-natebytheway is a house and techno artist based in United States of America, with 24 gigs on soundcheck across San Diego, San Francisco/Oakland, Seattle and West Wales. Often billed alongside Phil Spank, Clancy Hickinbotham and Jimmy B. Next up: Arcana, San Francisco/Oakland on Sat 12 Dec.
+natebytheway is a house and techno artist based in United States of America, with 25 gigs on soundcheck across Los Angeles, San Diego, San Francisco/Oakland and Seattle and 1 more. Often billed alongside Phil Spank, Clancy Hickinbotham and Daizz. Next up: Arcana, San Francisco/Oakland on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Arcana | San Francisco/Oakland |
+| Fri, 7 May 2027 | Sequoia National Forest | Los-angeles |
 | Thu, 22 Jul 2027 | Great Fulford | West-wales |
 
 ## Recently played
@@ -24,6 +25,6 @@ natebytheway is a house and techno artist based in United States of America, wit
 
 ## Shares bills with
 
-Phil Spank, Clancy Hickinbotham, Jimmy B
+Phil Spank, Clancy Hickinbotham, Daizz
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/natebytheway/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/natebytheway/)*

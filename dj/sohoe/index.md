@@ -1,6 +1,6 @@
 # SOHOE
 
-SOHOE is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Lokschuppen Berlin, Berlin on Sat, 19 Dec 2026.
+SOHOE is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sat, 19 Dec 2026.
 
 SOHOE is a techno and trance artist based in Germany, with 47 gigs on soundcheck across Berlin, Frankfurt, Hamburg and Los Angeles and 1 more. Often billed alongside Stinny Stone, futurristic and Salzbauer. Next up: Lokschuppen Berlin, Berlin on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ SOHOE is a techno and trance artist based in Germany, with 47 gigs on soundcheck
 
 Stinny Stone, futurristic, Salzbauer
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sohoe/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sohoe/)*

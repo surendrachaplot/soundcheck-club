@@ -1,8 +1,8 @@
 # Fidelity Studio
 
-Fidelity Studio is a music venue in Dublin with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Move D" on Fri, 4 Dec 2026.
+Fidelity Studio is a music venue in Dublin with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Move D" on Fri, 4 Dec 2026.
 
-Fidelity Studio is a music venue in Dublin listed on soundcheck. 2 upcoming gigs, with line-ups including Dr Banana, Leon Vynehall and Move D. See dates, start times and who's playing. 79 Queen Street, Smithfield, Dublin 7, D07 DW3R.
+Fidelity Studio is a music venue in Dublin listed on soundcheck. 3 upcoming gigs, with line-ups including Dr Banana, funksmack, Leon Vynehall and Move D. See dates, start times and who's playing. 79 Queen Street, Smithfield, Dublin 7, D07 DW3R.
 
 ## What's on
 
@@ -10,9 +10,10 @@ Fidelity Studio is a music venue in Dublin listed on soundcheck. 2 upcoming gigs
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Move D | Move D |
 | Fri, 11 Dec 2026 | Leon Vynehall & Dr. Banana | Dr Banana, Leon Vynehall |
+| Sat, 19 Dec 2026 | Funksmack - Fidelity Studio | funksmack |
 
 ## Address
 
 79 Queen Street, Smithfield, Dublin 7, D07 DW3R, Dublin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/fidelity-studio/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/fidelity-studio/)*

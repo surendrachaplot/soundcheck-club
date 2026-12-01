@@ -1,6 +1,6 @@
 # zi!
 
-zi! is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - 5720 RUE St-André, Montreal on Sat, 5 Dec 2026.
+zi! is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - 5720 RUE St-André, Montreal on Sat, 5 Dec 2026.
 
 zi! is a techno and bass artist based in Canada, with 79 gigs on soundcheck across Auckland, Baltimore, Berlin and Chicago and 11 more. Often billed alongside Field Note, Dijipoune and Lia Plutonic. Next up: TBA - 5720 RUE St-André, Montreal on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ zi! is a techno and bass artist based in Canada, with 79 gigs on soundcheck acro
 
 Field Note, Dijipoune, Lia Plutonic
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zi/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zi/)*

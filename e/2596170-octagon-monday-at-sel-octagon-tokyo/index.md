@@ -1,6 +1,6 @@
 # OCTAGON MONDAY at SEL OCTAGON TOKYO
 
-OCTAGON MONDAY at SEL OCTAGON TOKYO on Mon 7 Dec, Tokyo. 3 artists: kazuma, Lemi and Miki. Electro and Club. See the line-up on soundcheck.
+OCTAGON MONDAY at SEL OCTAGON TOKYO on Mon 7 Dec, Tokyo. 2 artists: Lemi and Miki. Electro and Club. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,7 +10,6 @@ OCTAGON MONDAY at SEL OCTAGON TOKYO on Mon 7 Dec, Tokyo. 3 artists: kazuma, Lemi
 
 ## Line-up
 
-- kazuma
 - Lemi
 - Miki
 

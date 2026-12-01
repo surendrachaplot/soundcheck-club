@@ -1,6 +1,6 @@
 # Peter Kaufmann
 
-Peter Kaufmann is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Jimmy Valentine's Lonely Hearts Club, Washington DC on Sat, 5 Dec 2026.
+Peter Kaufmann is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Jimmy Valentine's Lonely Hearts Club, Washington DC on Sat, 5 Dec 2026.
 
 Peter Kaufmann is a house and techno artist based in United States of America, with 16 gigs on soundcheck across New York City and Washington DC. Often billed alongside Taiga, Kenny M and Claudius. Next up: Jimmy Valentine's Lonely Hearts Club, Washington DC on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Peter Kaufmann is a house and techno artist based in United States of America, w
 
 Taiga, Kenny M, Claudius
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/peterkaufmann/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/peterkaufmann/)*

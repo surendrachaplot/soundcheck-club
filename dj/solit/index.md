@@ -1,6 +1,6 @@
 # SOLIT
 
-SOLIT is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Yellow House, Amsterdam on Thu, 31 Dec 2026.
+SOLIT is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Yellow House, Amsterdam on Thu, 31 Dec 2026.
 
 SOLIT is a house and tech house artist based in Netherlands, with 36 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Nottingham. Often billed alongside Kyra Khaldi, Merel Helderman and Boris Coelman. Next up: Yellow House, Amsterdam on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ SOLIT is a house and tech house artist based in Netherlands, with 36 gigs on sou
 
 Kyra Khaldi, Merel Helderman, Boris Coelman
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/solit/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/solit/)*

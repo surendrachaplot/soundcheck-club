@@ -1,13 +1,15 @@
 # LIZA (6)
 
-LIZA (6) is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Blvck Water, Osaka on Sun, 6 Dec 2026.
+LIZA (6) is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Blvck Water, Osaka on Wed, 2 Dec 2026.
 
-LIZA is a techno and industrial artist based in Japan, with 44 gigs on soundcheck across Osaka. Often billed alongside FENGX2, ZAGUN and Kaoll. Next up: Blvck Water, Osaka on Sun 6 Dec.
+LIZA is a techno and industrial artist based in Japan, with 46 gigs on soundcheck across Osaka. Often billed alongside FENGX2, ZAGUN and Kaoll. Next up: Blvck Water, Osaka on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 2 Dec 2026 | Blvck Water | Osaka |
+| Fri, 4 Dec 2026 | Blvck Water | Osaka |
 | Sun, 6 Dec 2026 | Blvck Water | Osaka |
 
 ## Recently played
@@ -25,4 +27,4 @@ LIZA is a techno and industrial artist based in Japan, with 44 gigs on soundchec
 
 FENGX2, ZAGUN, Kaoll
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/liza-6/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/liza-6/)*

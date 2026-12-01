@@ -1,6 +1,6 @@
 # Flavio Deff
 
-Flavio Deff is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Link, Bologna on Thu, 31 Dec 2026.
+Flavio Deff is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Link, Bologna on Thu, 31 Dec 2026.
 
 Flavio Deff is a techno and electro artist based in Italy, with 61 gigs on soundcheck across Bologna and Milan. Often billed alongside Dave Scott (IT), gAs and DJ Rou. Next up: Link, Bologna on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Flavio Deff is a techno and electro artist based in Italy, with 61 gigs on sound
 
 Dave Scott (IT), gAs, DJ Rou
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/flaviodeff/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flaviodeff/)*

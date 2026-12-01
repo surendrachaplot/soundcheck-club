@@ -1,8 +1,8 @@
 # TOSHIHISA HIRANO
 
-TOSHIHISA HIRANO is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at ZUBAR, Tokyo on Fri, 4 Dec 2026.
+TOSHIHISA HIRANO is a Techno and Experimental artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ZUBAR, Tokyo on Fri, 4 Dec 2026.
 
-TOSHIHISA HIRANO is a techno and experimental artist based in Japan, with 60 gigs on soundcheck across Tokyo. Often billed alongside Eda, Franzo Kolms and Oshi. Next up: ZUBAR, Tokyo on Fri 4 Dec.
+TOSHIHISA HIRANO is a techno and experimental artist based in Japan, with 61 gigs on soundcheck across Tokyo. Often billed alongside Eda, Franzo Kolms and Oshi. Next up: ZUBAR, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ TOSHIHISA HIRANO is a techno and experimental artist based in Japan, with 60 gig
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | ZUBAR | Tokyo |
 | Thu, 24 Dec 2026 | ZUBAR | Tokyo |
+| Sun, 27 Dec 2026 | ZUBAR | Tokyo |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ TOSHIHISA HIRANO is a techno and experimental artist based in Japan, with 60 gig
 
 Eda, Franzo Kolms, Oshi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/toshihisahirano/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toshihisahirano/)*

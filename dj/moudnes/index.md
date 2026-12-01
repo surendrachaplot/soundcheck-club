@@ -1,6 +1,6 @@
 # Moudnes
 
-Moudnes is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Minimal Bar, Berlin on Wed, 2 Dec 2026.
+Moudnes is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Minimal Bar, Berlin on Wed, 2 Dec 2026.
 
 Moudnes is a minimal and house artist, with 2 gigs on soundcheck across Berlin. Often billed alongside LFES, flayman and maniac&me. Next up: Minimal Bar, Berlin on Wed 2 Dec.
 
@@ -18,4 +18,4 @@ Moudnes is a minimal and house artist, with 2 gigs on soundcheck across Berlin. 
 
 LFES, flayman, maniac&me
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/moudnes/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moudnes/)*

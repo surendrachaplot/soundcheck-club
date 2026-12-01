@@ -1,6 +1,6 @@
 # DAWS
 
-DAWS is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Solace, Melbourne on Sat, 5 Dec 2026.
+DAWS is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Solace, Melbourne on Sat, 5 Dec 2026.
 
 DAWS is a house and techno artist based in Australia, with 76 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 9 more. Often billed alongside Baby G, Aldonna and Bertie. Next up: Solace, Melbourne on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ DAWS is a house and techno artist based in Australia, with 76 gigs on soundcheck
 
 Baby G, Aldonna, Bertie
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/daws/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daws/)*

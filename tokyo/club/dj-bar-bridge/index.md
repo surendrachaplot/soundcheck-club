@@ -1,14 +1,13 @@
 # DJ Bar Bridge
 
-DJ Bar Bridge is a music venue in Tokyo with 49 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Stone Jam" on Mon, 30 Nov 2026.
+DJ Bar Bridge is a music venue in Tokyo with 48 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "PRIMAL DUB, bungo, hayato hattori & YAYA子" on Tue, 1 Dec 2026.
 
-DJ Bar Bridge is a music venue in Tokyo listed on soundcheck. 49 upcoming gigs, with line-ups including AKIRAM EN, ALEXANDER M, bungo and DJ Emma and 2 more. See dates, start times and who's playing. Park Side Kyoudou Bldg.10F, 1-25-6 Shibuya, Shibuya-ku, Tokyo, 150-0002, Japan.
+DJ Bar Bridge is a music venue in Tokyo listed on soundcheck. 48 upcoming gigs, with line-ups including AKIRAM EN, ALEXANDER M, bungo and DJ Emma and 2 more. See dates, start times and who's playing. Park Side Kyoudou Bldg.10F, 1-25-6 Shibuya, Shibuya-ku, Tokyo, 150-0002, Japan.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Mon, 30 Nov 2026 | Stone Jam |  |
 | Tue, 1 Dec 2026 | PRIMAL DUB, bungo, hayato hattori & YAYA子 | bungo |
 | Wed, 2 Dec 2026 | Hiroshi Kawanabe & KAI |  |
 | Thu, 3 Dec 2026 | House-tex | DJ Emma, dj yumi-cco |
@@ -18,9 +17,10 @@ DJ Bar Bridge is a music venue in Tokyo listed on soundcheck. 49 upcoming gigs, 
 | Mon, 7 Dec 2026 | Kango, Shinya & Hiro |  |
 | Tue, 8 Dec 2026 | Ryosuke, Eddy & JION |  |
 | Wed, 9 Dec 2026 | KUBOTA,TAKESHI & Licaxxx | Licaxxx |
+| Thu, 10 Dec 2026 | House-Tex | DJ Emma, Rickey Shannon |
 
 ## Address
 
 Park Side Kyoudou Bldg.10F, 1-25-6 Shibuya, Shibuya-ku, Tokyo, 150-0002, Japan, Tokyo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/dj-bar-bridge/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/dj-bar-bridge/)*

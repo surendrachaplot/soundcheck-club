@@ -1,6 +1,6 @@
 # The Nu Po
 
-The Nu Po is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Harbour Event Centre, Vancouver on Sat, 19 Dec 2026.
+The Nu Po is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Harbour Event Centre, Vancouver on Sat, 19 Dec 2026.
 
 The Nu Po is a techno and hardcore artist based in Canada, with 10 gigs on soundcheck across Vancouver. Often billed alongside NIMAHA, Wonderboi and ALOKIN. Next up: Harbour Event Centre, Vancouver on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ The Nu Po is a techno and hardcore artist based in Canada, with 10 gigs on sound
 
 NIMAHA, Wonderboi, ALOKIN
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thenewpo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thenewpo/)*

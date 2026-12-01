@@ -1,6 +1,6 @@
 # Maglia
 
-Maglia is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kater, Berlin on Sat, 28 Nov 2026.
+Maglia is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kater, Berlin on Sat, 28 Nov 2026.
 
 Maglia is a tech house and techno artist based in France, with 7 gigs on soundcheck across Athens, Berlin, Ibiza and Paris. Often billed alongside Argia, Borella and Britta Arnold. Next up: Kater, Berlin on Sat 28 Nov.
 
@@ -24,4 +24,4 @@ Maglia is a tech house and techno artist based in France, with 7 gigs on soundch
 
 Argia, Borella, Britta Arnold
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maglia/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maglia/)*

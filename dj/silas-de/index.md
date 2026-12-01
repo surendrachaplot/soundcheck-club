@@ -1,6 +1,6 @@
 # SILAS (DE)
 
-SILAS (DE) is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - lisbon (location will be shared with ticket holders only), Lisbon on Sat, 5 Dec 2026.
+SILAS (DE) is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - lisbon (location will be shared with ticket holders only), Lisbon on Sat, 5 Dec 2026.
 
 SILAS (DE) is a house and tech house artist based in Germany, with 12 gigs on soundcheck across Berlin, Cape Town, Hamburg and Lisbon and 2 more. Often billed alongside Fletchy Boy, Jean Mauj and Zsa-Zsa. Next up: TBA - lisbon (location will be shared with ticket holders only), Lisbon on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ SILAS (DE) is a house and tech house artist based in Germany, with 12 gigs on so
 
 Fletchy Boy, Jean Mauj, Zsa-Zsa
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/silas-de/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/silas-de/)*

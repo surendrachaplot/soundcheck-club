@@ -1,8 +1,8 @@
 # Katzengold
 
-Katzengold is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Jonny Knüppel, Berlin on Fri, 11 Dec 2026.
+Katzengold is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Jonny Knüppel, Berlin on Fri, 11 Dec 2026.
 
-Katzengold is a techno and tech house artist based in Germany, with 147 gigs on soundcheck across Amsterdam, Berlin, Cologne and Copenhagen and 10 more. Often billed alongside justUS, Markus Klee and Maurice Mino. Next up: Jonny Knüppel, Berlin on Fri 11 Dec.
+Katzengold is a techno and tech house artist based in Germany, with 148 gigs on soundcheck across Amsterdam, Berlin, Cologne and Copenhagen and 10 more. Often billed alongside justUS, Markus Klee and Maurice Mino. Next up: Jonny Knüppel, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Katzengold is a techno and tech house artist based in Germany, with 147 gigs on 
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Jonny Knüppel | Berlin |
 | Sat, 12 Dec 2026 | Kater | Berlin |
+| Fri, 18 Dec 2026 | Zur Klappe | Berlin |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Katzengold is a techno and tech house artist based in Germany, with 147 gigs on 
 
 justUS, Markus Klee, Maurice Mino
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/katzengold/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katzengold/)*

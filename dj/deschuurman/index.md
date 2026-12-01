@@ -1,6 +1,6 @@
 # De Schuurman
 
-De Schuurman is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Skatecafe, Amsterdam on Fri, 18 Dec 2026.
+De Schuurman is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Skatecafe, Amsterdam on Fri, 18 Dec 2026.
 
 De Schuurman is a techno and bass artist based in Netherlands, with 66 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 24 more. Often billed alongside Nsasi, Catu Diosis and DJ Travella. Next up: Skatecafe, Amsterdam on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ De Schuurman is a techno and bass artist based in Netherlands, with 66 gigs on s
 
 Nsasi, Catu Diosis, DJ Travella
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/deschuurman/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deschuurman/)*

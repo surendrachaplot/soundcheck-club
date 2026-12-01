@@ -1,6 +1,6 @@
 # Measure Divide
 
-Measure Divide is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Secret Location, Toronto on Sat, 5 Dec 2026.
+Measure Divide is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location, Toronto on Sat, 5 Dec 2026.
 
 Measure Divide is a techno and acid artist based in Pakistan, with 96 gigs on soundcheck across Berlin, Chicago, Detroit and Istanbul and 12 more. Often billed alongside AADJA, Circumscums and Darkova. Next up: TBA - Secret Location, Toronto on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Measure Divide is a techno and acid artist based in Pakistan, with 96 gigs on so
 
 AADJA, Circumscums, Darkova
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/measuredivide/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/measuredivide/)*

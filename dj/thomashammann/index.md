@@ -1,6 +1,6 @@
 # Thomas Hammann
 
-Thomas Hammann is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Robert Johnson, Hesse on Sat, 19 Dec 2026.
+Thomas Hammann is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Robert Johnson, Hesse on Sat, 19 Dec 2026.
 
 Thomas Hammann is a house and deep house artist based in Germany, with 19 gigs on soundcheck across Amsterdam, Berlin, Darmstadt and Frankfurt and 3 more. Often billed alongside Phonk D, Gerd Janson and Robert Drewek. Next up: Robert Johnson, Hesse on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Thomas Hammann is a house and deep house artist based in Germany, with 19 gigs o
 
 Phonk D, Gerd Janson, Robert Drewek
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thomashammann/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thomashammann/)*

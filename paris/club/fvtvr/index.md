@@ -1,8 +1,8 @@
 # FVTVR
 
-FVTVR is a music venue in Paris with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "PONT NEUF 10 YEARS XXL CLOSING" on Fri, 4 Dec 2026.
+FVTVR is a music venue in Paris with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "PONT NEUF 10 YEARS XXL CLOSING" on Fri, 4 Dec 2026.
 
-FVTVR is a music venue in Paris listed on soundcheck. 6 upcoming gigs, with line-ups including Alba Franch, Bellaire, Black Loops and Blasha & Allatt and 2 more. See dates, start times and who's playing. 34 quai d'Austerlitz, 75013 Paris.
+FVTVR is a music venue in Paris listed on soundcheck. 7 upcoming gigs, with line-ups including Alba Franch, Bellaire, Black Loops and Blasha & Allatt and 2 more. See dates, start times and who's playing. 34 quai d'Austerlitz, 75013 Paris.
 
 ## What's on
 
@@ -14,9 +14,10 @@ FVTVR is a music venue in Paris listed on soundcheck. 6 upcoming gigs, with line
 | Sat, 19 Dec 2026 | TRANSGENIK | Alba Franch, DBBD, Vagabund |
 | Sat, 26 Dec 2026 | Sam Paganini, Carla Schmitt, Sev Dah | Carla Schmitt, Sam Paganini, Sev Dah |
 | Thu, 31 Dec 2026 | DI.X31.MINUIT.MIDI: David Asko, Samantha Togni, Hugo Prime | David Asko, Hugo Prime, Samantha Togni |
+| Fri, 5 Mar 2027 | DETROIT LOVE - Carl Craig B2B Seth Troxler (EXTENDED SET) | Blck Mamba, Carl Craig, DJ Stingray 313, GOTIS, Idriss D, Kenny Larkin, Klustone, Kyle Hall, Marli, Mel, Mel (FR), Mirko Loko, Seth Troxler |
 
 ## Address
 
 34 quai d'Austerlitz, 75013 Paris, Paris
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/paris/club/fvtvr/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/fvtvr/)*

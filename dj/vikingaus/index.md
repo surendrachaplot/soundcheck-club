@@ -1,6 +1,6 @@
 # Viking (AUS)
 
-Viking (AUS) is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Lass O'Gowrie Hotel, Sydney on Sat, 20 Feb 2027.
+Viking (AUS) is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Lass O'Gowrie Hotel, Sydney on Sat, 20 Feb 2027.
 
 Viking (AUS) is a techno and psytrance artist based in Australia, with 14 gigs on soundcheck across Berlin, Canberra, Melbourne and Münster and 2 more. Often billed alongside Shepz, Ebony Willis and Kate Doherty. Next up: The Lass O'Gowrie Hotel, Sydney on Sat 20 Feb.
 
@@ -25,4 +25,4 @@ Viking (AUS) is a techno and psytrance artist based in Australia, with 14 gigs o
 
 Shepz, Ebony Willis, Kate Doherty
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vikingaus/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vikingaus/)*

@@ -1,6 +1,6 @@
 # Lysia
 
-Lysia is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Tikal Praia Bar, Brazil on Sat, 26 Dec 2026.
+Lysia is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tikal Praia Bar, Brazil on Sat, 26 Dec 2026.
 
 Lysia is a house and disco artist based in Brazil, with 43 gigs on soundcheck across Brazil, Lisbon, Munich and Rio De Janeiro and 3 more. Often billed alongside Man From Rio, Gaspar Muniz and Gigios. Next up: Tikal Praia Bar, Brazil on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Lysia is a house and disco artist based in Brazil, with 43 gigs on soundcheck ac
 
 Man From Rio, Gaspar Muniz, Gigios
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lysia/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lysia/)*

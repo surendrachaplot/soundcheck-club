@@ -1,8 +1,8 @@
 # Priori
 
-Priori is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Stereo, Montreal on Sat, 5 Dec 2026.
+Priori is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Stereo, Montreal on Sat, 5 Dec 2026.
 
-Priori is a techno and house artist based in Canada, with 168 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Belgrade and 58 more. Often billed alongside Aurora Halal, Kia (AU) and DjRUM. Next up: Stereo, Montreal on Sat 5 Dec.
+Priori is a techno and house artist based in Canada, with 169 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Belgrade and 58 more. Often billed alongside Aurora Halal, Kia (AU) and DjRUM. Next up: Stereo, Montreal on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,7 @@ Priori is a techno and house artist based in Canada, with 168 gigs on soundcheck
 
 ## Recently played
 
+- Fünk, Mexico City · Sat, 7 Nov 2026
 - TBA - East Williamsburg, New York City · Sat, 31 Oct 2026
 - TBA, Montreal · Sun, 20 Sept 2026
 - The Cause, London · Sat, 12 Sept 2026
@@ -24,10 +25,9 @@ Priori is a techno and house artist based in Canada, with 168 gigs on soundcheck
 - UMI, Brussels · Sat, 5 Sept 2026
 - The Love Inn, Bristol · Sat, 29 Aug 2026
 - Lofi, Amsterdam · Sat, 15 Aug 2026
-- Sophie Festival, Malaga · Sat, 15 Aug 2026
 
 ## Shares bills with
 
 Aurora Halal, Kia (AU), DjRUM
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/priori/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/priori/)*

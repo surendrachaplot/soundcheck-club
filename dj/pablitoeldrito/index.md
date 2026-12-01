@@ -1,6 +1,6 @@
 # Pablito el Drito
 
-Pablito el Drito is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Salumeria del design, Milan on Thu, 3 Dec 2026.
+Pablito el Drito is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Salumeria del design, Milan on Thu, 3 Dec 2026.
 
 Pablito el Drito is a techno and electro artist based in Italy, with 20 gigs on soundcheck across Bologna, Florence, Milan and Rome and 1 more. Often billed alongside Andrea Benedetti, D'Arcangelo and Lory D. Next up: Salumeria del design, Milan on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Pablito el Drito is a techno and electro artist based in Italy, with 20 gigs on 
 
 Andrea Benedetti, D'Arcangelo, Lory D
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pablitoeldrito/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pablitoeldrito/)*

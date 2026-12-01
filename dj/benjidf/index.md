@@ -1,6 +1,6 @@
 # Benji DF
 
-Benji DF is a Disco and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Hoppetosse, Berlin on Sun, 13 Dec 2026.
+Benji DF is a Disco and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Hoppetosse, Berlin on Sun, 13 Dec 2026.
 
 Benji DF is a disco and techno artist based in Germany, with 28 gigs on soundcheck across Barcelona, Berlin, Houston and The Hague. Often billed alongside Intergalactic Gary, Lazercat and Loud E. Next up: Hoppetosse, Berlin on Sun 13 Dec.
 
@@ -25,4 +25,4 @@ Benji DF is a disco and techno artist based in Germany, with 28 gigs on soundche
 
 Intergalactic Gary, Lazercat, Loud E
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/benjidf/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benjidf/)*

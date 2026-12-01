@@ -1,6 +1,6 @@
 # Paralich
 
-Paralich is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Vektor - The Klub, Budapest on Fri, 4 Dec 2026.
+Paralich is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Vektor - The Klub, Budapest on Fri, 4 Dec 2026.
 
 Paralich is a techno and trance artist based in Hungary, with 177 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgrade and 36 more. Often billed alongside THIRD 2HIFT, Valenthin and RaverPik. Next up: Vektor - The Klub, Budapest on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Paralich is a techno and trance artist based in Hungary, with 177 gigs on soundc
 
 THIRD 2HIFT, Valenthin, RaverPik
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/paralich/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paralich/)*

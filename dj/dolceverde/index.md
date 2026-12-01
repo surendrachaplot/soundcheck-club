@@ -1,13 +1,14 @@
 # Dolce Verde
 
-Dolce Verde is a Downtempo artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Eastway Baths, London on Sat, 5 Dec 2026.
+Dolce Verde is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
 
-Dolce Verde is a downtempo artist based in United Kingdom, with 9 gigs on soundcheck across London. Often billed alongside Neidex, Darley and Ardishko. Next up: Eastway Baths, London on Sat 5 Dec.
+Dolce Verde is a house and club artist based in United Kingdom, with 10 gigs on soundcheck across London. Often billed alongside Neidex, Darley and Marina Lović. Next up: The Cause, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | The Cause | London |
 | Sat, 5 Dec 2026 | Eastway Baths | London |
 
 ## Recently played
@@ -23,6 +24,6 @@ Dolce Verde is a downtempo artist based in United Kingdom, with 9 gigs on soundc
 
 ## Shares bills with
 
-Neidex, Darley, Ardishko
+Neidex, Darley, Marina Lović
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dolceverde/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dolceverde/)*

@@ -1,8 +1,8 @@
 # Andy Martin
 
-Andy Martin is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Jasna 1, Warsaw on Fri, 4 Dec 2026.
+Andy Martin is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Jasna 1, Warsaw on Fri, 4 Dec 2026.
 
-Andy Martin is a techno and house artist based in Mexico, with 112 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 40 more. Often billed alongside Niño Arbol, Richard Akingbehin and Alarico. Next up: Jasna 1, Warsaw on Fri 4 Dec.
+Andy Martin is a techno and house artist based in Mexico, with 113 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 40 more. Often billed alongside Richard Akingbehin, Niño Arbol and Alarico. Next up: Jasna 1, Warsaw on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -16,6 +16,7 @@ Andy Martin is a techno and house artist based in Mexico, with 112 gigs on sound
 | Fri, 1 Jan 2027 | CLUB RAUM | Amsterdam |
 | Wed, 3 Mar 2027 | El Rio Hostel | Colombia |
 | Fri, 26 Mar 2027 | TBA - Djargurd Wurrong Country (Bookaar, Victoria, Australia) | Melbourne |
+| Wed, 28 Jul 2027 | Ungdomsøen | Copenhagen |
 
 ## Recently played
 
@@ -30,6 +31,6 @@ Andy Martin is a techno and house artist based in Mexico, with 112 gigs on sound
 
 ## Shares bills with
 
-Niño Arbol, Richard Akingbehin, Alarico
+Richard Akingbehin, Niño Arbol, Alarico
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/andymartin/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andymartin/)*

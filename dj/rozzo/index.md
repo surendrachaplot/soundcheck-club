@@ -1,6 +1,6 @@
 # Rozzo
 
-Rozzo is a Minimal artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Supermarket, Zurich on Sat, 12 Dec 2026.
+Rozzo is a Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Supermarket, Zurich on Sat, 12 Dec 2026.
 
 Rozzo is a minimal artist, with 4 gigs on soundcheck across Bucharest and Zurich. Often billed alongside Alissa, Amygdala and Aramiss. Next up: Supermarket, Zurich on Sat 12 Dec.
 
@@ -20,4 +20,4 @@ Rozzo is a minimal artist, with 4 gigs on soundcheck across Bucharest and Zurich
 
 Alissa, Amygdala, Aramiss
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rozzo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rozzo/)*

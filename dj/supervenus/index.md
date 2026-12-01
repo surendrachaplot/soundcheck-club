@@ -1,6 +1,6 @@
 # Super Venus
 
-Super Venus is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tokonoma Club, Frankfurt on Fri, 4 Dec 2026.
+Super Venus is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tokonoma Club, Frankfurt on Fri, 4 Dec 2026.
 
 Super Venus is a techno and house artist, with 50 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 20 more. Often billed alongside DJ Rino, Walrus and Alex Picone. Next up: Tokonoma Club, Frankfurt on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Super Venus is a techno and house artist, with 50 gigs on soundcheck across Amst
 
 DJ Rino, Walrus, Alex Picone
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/supervenus/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/supervenus/)*

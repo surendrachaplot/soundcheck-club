@@ -1,6 +1,6 @@
 # RIKHTER
 
-RIKHTER is a Techno and Industrial artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at OST, Berlin on Fri, 4 Dec 2026.
+RIKHTER is a Techno and Industrial artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OST, Berlin on Fri, 4 Dec 2026.
 
 RIKHTER is a techno and industrial artist based in Spain, with 178 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 56 more. Often billed alongside Somewhen, Kobosil and In Verruf. Next up: OST, Berlin on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ RIKHTER is a techno and industrial artist based in Spain, with 178 gigs on sound
 
 Somewhen, Kobosil, In Verruf
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rikhter/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rikhter/)*

@@ -1,14 +1,15 @@
 # Philip Goyette
 
-Philip Goyette is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Flash, Washington DC on Sat, 12 Dec 2026.
+Philip Goyette is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Flash, Washington DC on Sat, 12 Dec 2026.
 
-Philip Goyette is a house and deep house artist based in United States of America, with 30 gigs on soundcheck across Istanbul and Washington DC. Often billed alongside Edo, KayLaSoul and Aaron Sparks. Next up: Flash, Washington DC on Sat 12 Dec.
+Philip Goyette is a house and deep house artist based in United States of America, with 31 gigs on soundcheck across Istanbul and Washington DC. Often billed alongside Edo, Katrina Mir and KayLaSoul. Next up: Flash, Washington DC on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Flash | Washington DC |
+| Sat, 23 Jan 2027 | Flash | Washington DC |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Philip Goyette is a house and deep house artist based in United States of Americ
 
 ## Shares bills with
 
-Edo, KayLaSoul, Aaron Sparks
+Edo, Katrina Mir, KayLaSoul
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/philipgoyette/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philipgoyette/)*

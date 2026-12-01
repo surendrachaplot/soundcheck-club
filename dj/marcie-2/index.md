@@ -1,13 +1,14 @@
 # Marcie (2)
 
-Marcie (2) is a Hardcore and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Lokschuppen Berlin, Berlin on Sun, 27 Dec 2026.
+Marcie (2) is a Hardcore and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OXI, Berlin on Sat, 12 Dec 2026.
 
-Marcie is a hardcore and trance artist based in Germany, with 13 gigs on soundcheck across Berlin and Leipzig. Often billed alongside ZYNTAX, Alliezz and Dj Wifi. Next up: Lokschuppen Berlin, Berlin on Sun 27 Dec.
+Marcie is a hardcore and trance artist based in Germany, with 14 gigs on soundcheck across Berlin and Leipzig. Often billed alongside ZYNTAX, Osiris and Alliezz. Next up: OXI, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | OXI | Berlin |
 | Sun, 27 Dec 2026 | Lokschuppen Berlin | Berlin |
 
 ## Recently played
@@ -23,6 +24,6 @@ Marcie is a hardcore and trance artist based in Germany, with 13 gigs on soundch
 
 ## Shares bills with
 
-ZYNTAX, Alliezz, Dj Wifi (3)
+ZYNTAX, Osiris (2), Alliezz
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marcie-2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcie-2/)*

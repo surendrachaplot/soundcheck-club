@@ -1,6 +1,6 @@
 # Elpawel
 
-Elpawel is a House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at La18, Berlin on Fri, 11 Dec 2026.
+Elpawel is a House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at La18, Berlin on Fri, 11 Dec 2026.
 
 Elpawel is a house and hip-hop artist based in Germany, with 19 gigs on soundcheck across Berlin, Munich, Rio de Janeiro and Vienna. Often billed alongside Inu G, Jeyrototo and Benjamin Roeder. Next up: La18, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Elpawel is a house and hip-hop artist based in Germany, with 19 gigs on soundche
 
 Inu G, Jeyrototo, Benjamin Roeder
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/elpawel/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elpawel/)*

@@ -1,14 +1,14 @@
 # Gunni
 
-Gunni is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 14 Nov 2026. Next at Cantina SieteSeis, Mexico City on Wed, 11 Nov 2026.
+Gunni is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Hexagon Brussels, Brussels on Thu, 31 Dec 2026.
 
-Gunni is a techno and house artist based in Belgium, with 22 gigs on soundcheck across Berlin, Brussels, Cologne and Ghent and 2 more. Often billed alongside AliA, DJ Rino and EliseThere. Next up: Cantina SieteSeis, Mexico City on Wed 11 Nov.
+Gunni is a house and techno artist based in Belgium, with 23 gigs on soundcheck across Berlin, Brussels, Cologne and Ghent and 2 more. Often billed alongside AliA, DJ Rino and EliseThere. Next up: Hexagon Brussels, Brussels on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 11 Nov 2026 | Cantina SieteSeis | Mexico City |
+| Thu, 31 Dec 2026 | Hexagon Brussels | Brussels |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Gunni is a techno and house artist based in Belgium, with 22 gigs on soundcheck 
 
 AliA, DJ Rino, EliseThere
 
-*Updated Sat, 14 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gunni/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gunni/)*

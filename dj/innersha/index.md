@@ -1,14 +1,14 @@
 # Innersha
 
-Innersha is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Shunter, Rotterdam on Fri, 27 Nov 2026.
+Innersha is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ungdomsøen, Copenhagen on Wed, 28 Jul 2027.
 
-Innersha is a techno and experimental artist based in Armenia, with 32 gigs on soundcheck across Amsterdam, Armenia, Berlin and Brussels and 17 more. Often billed alongside Dasha Rush, Polar Inertia and Spekki Webu. Next up: Shunter, Rotterdam on Fri 27 Nov.
+Innersha is a techno and experimental artist based in Armenia, with 33 gigs on soundcheck across Amsterdam, Armenia, Berlin and Brussels and 18 more. Often billed alongside Dasha Rush, Polar Inertia and Spekki Webu. Next up: Ungdomsøen, Copenhagen on Wed 28 Jul.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Shunter | Rotterdam |
+| Wed, 28 Jul 2027 | Ungdomsøen | Copenhagen |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Innersha is a techno and experimental artist based in Armenia, with 32 gigs on s
 
 Dasha Rush, Polar Inertia, Spekki Webu
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/innersha/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/innersha/)*

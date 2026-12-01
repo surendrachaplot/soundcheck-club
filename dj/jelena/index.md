@@ -1,6 +1,6 @@
 # Jelena
 
-Jelena is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at CLINKER, Berlin on Sat, 5 Dec 2026.
+Jelena is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at CLINKER, Berlin on Sat, 5 Dec 2026.
 
 Jelena is a techno and house artist based in Switzerland, with 79 gigs on soundcheck across Amsterdam, Basel, Belgrade and Berlin and 10 more. Often billed alongside Cepheì, Gomorra and Near End. Next up: CLINKER, Berlin on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Jelena is a techno and house artist based in Switzerland, with 79 gigs on soundc
 
 Cepheì, Gomorra, Near End
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jelena/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jelena/)*

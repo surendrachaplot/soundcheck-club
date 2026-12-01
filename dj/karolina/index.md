@@ -1,6 +1,6 @@
 # KAROLINA
 
-KAROLINA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Multiversum Schwechat, Vienna on Sat, 12 Dec 2026.
+KAROLINA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Multiversum Schwechat, Vienna on Sat, 12 Dec 2026.
 
 KAROLINA is a techno and house artist based in Poland, with 60 gigs on soundcheck across Berlin, Bratislava, Lisbon and Munich and 2 more. Often billed alongside FX-31, GEN97 and MIA MIA. Next up: Multiversum Schwechat, Vienna on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ KAROLINA is a techno and house artist based in Poland, with 60 gigs on soundchec
 
 FX-31, GEN97, MIA MIA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/karolina/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karolina/)*

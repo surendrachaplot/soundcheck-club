@@ -1,6 +1,6 @@
 # 131bpm
 
-131bpm is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at KREUZWERK, Berlin on Fri, 1 Jan 2027.
+131bpm is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at KREUZWERK, Berlin on Fri, 1 Jan 2027.
 
 131bpm is a house and techno artist, with 135 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Berlin and 28 more. Often billed alongside Camilla Rae, Aaron Blau and Stella Zekri. Next up: KREUZWERK, Berlin on Fri 1 Jan.
 
@@ -25,4 +25,4 @@
 
 Camilla Rae, Aaron Blau, Stella Zekri
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/131bpm/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/131bpm/)*

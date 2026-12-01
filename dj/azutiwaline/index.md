@@ -1,6 +1,6 @@
 # Azu Tiwaline
 
-Azu Tiwaline is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at ingang, Amsterdam on Sat, 12 Dec 2026.
+Azu Tiwaline is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ingang, Amsterdam on Sat, 12 Dec 2026.
 
 Azu Tiwaline is a techno and bass artist based in France, with 110 gigs on soundcheck across Adelaide, Amsterdam, Bangkok and Barcelona and 40 more. Often billed alongside DJ Plead, upsammy and CCL. Next up: ingang, Amsterdam on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Azu Tiwaline is a techno and bass artist based in France, with 110 gigs on sound
 
 DJ Plead, upsammy, CCL
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/azutiwaline/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/azutiwaline/)*

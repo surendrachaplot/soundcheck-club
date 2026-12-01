@@ -1,14 +1,15 @@
 # Isa GT
 
-Isa GT is a Guaracha and Reggaeton artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ÆDEN, Berlin on Fri, 4 Dec 2026.
+Isa GT is a Guaracha and Reggaeton artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ÆDEN, Berlin on Fri, 4 Dec 2026.
 
-Isa GT is a guaracha and reggaeton artist based in United Kingdom, with 37 gigs on soundcheck across Barcelona, Berlin, Bogotá and Leipzig and 6 more. Often billed alongside Lazy Rosario, MALAGÜERA and Linapary. Next up: ÆDEN, Berlin on Fri 4 Dec.
+Isa GT is a guaracha and reggaeton artist based in United Kingdom, with 38 gigs on soundcheck across Barcelona, Berlin, Bogotá and Leipzig and 6 more. Often billed alongside Lazy Rosario, MALAGÜERA and Linapary. Next up: ÆDEN, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | ÆDEN | Berlin |
+| Fri, 11 Dec 2026 | 50 / 50 | Medellin |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Isa GT is a guaracha and reggaeton artist based in United Kingdom, with 37 gigs 
 
 Lazy Rosario, MALAGÜERA, Linapary
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/isagt/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/isagt/)*

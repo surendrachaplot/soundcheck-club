@@ -1,8 +1,8 @@
 # Samuel Moriero (2)
 
-Samuel Moriero (2) is a Techno and Psytrance artist with 13 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Ääniwalli, Helsinki on Fri, 11 Dec 2026.
+Samuel Moriero (2) is a Techno and Psytrance artist with 13 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ääniwalli, Helsinki on Fri, 11 Dec 2026.
 
-Samuel Moriero is a techno and psytrance artist based in Italy, with 36 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Barcelona and 24 more. Often billed alongside Onlynumbers, ASLO and Adam Bartas. Next up: Ääniwalli, Helsinki on Fri 11 Dec.
+Samuel Moriero is a techno and psytrance artist based in Italy, with 36 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Barcelona and 24 more. Often billed alongside Onlynumbers, Holy Priest and ASLO. Next up: Ääniwalli, Helsinki on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -34,6 +34,6 @@ Samuel Moriero is a techno and psytrance artist based in Italy, with 36 gigs on 
 
 ## Shares bills with
 
-Onlynumbers, ASLO, Adam Bartas
+Onlynumbers, Holy Priest, ASLO
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/samuelmoriero-2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samuelmoriero-2/)*

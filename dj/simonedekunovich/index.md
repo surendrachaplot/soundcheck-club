@@ -1,6 +1,6 @@
 # Simone de Kunovich
 
-Simone de Kunovich is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at public records, New York City on Sat, 19 Dec 2026.
+Simone de Kunovich is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at public records, New York City on Sat, 19 Dec 2026.
 
 Simone de Kunovich is a house and techno artist based in Italy, with 173 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 39 more. Often billed alongside PARAMIDA, Dante (H501) and Pancratio. Next up: public records, New York City on Sat 19 Dec.
 
@@ -27,4 +27,4 @@ Simone de Kunovich is a house and techno artist based in Italy, with 173 gigs on
 
 PARAMIDA, Dante (H501), Pancratio
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/simonedekunovich/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/simonedekunovich/)*

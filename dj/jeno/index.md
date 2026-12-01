@@ -1,6 +1,6 @@
 # Jeno
 
-Jeno is a Acid and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Great Northern, San Francisco/Oakland on Sat, 19 Dec 2026.
+Jeno is a Acid and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Sat, 19 Dec 2026.
 
 Jeno is an acid and house artist based in United States of America, with 30 gigs on soundcheck across Amsterdam, Eindhoven, Los Angeles and San Francisco/Oakland. Often billed alongside DJ Spun, Tranquil Elephantizer and Doc Martin. Next up: The Great Northern, San Francisco/Oakland on Sat 19 Dec.
 
@@ -27,4 +27,4 @@ Jeno is an acid and house artist based in United States of America, with 30 gigs
 
 DJ Spun, Tranquil Elephantizer, Doc Martin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jeno/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeno/)*

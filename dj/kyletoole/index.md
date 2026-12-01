@@ -1,6 +1,6 @@
 # Kyle Toole
 
-Kyle Toole is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 5 Dec 2026.
+Kyle Toole is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 5 Dec 2026.
 
 Kyle Toole is a house and techno artist based in United Kingdom, with 103 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 21 more. Often billed alongside Kian OK, DJ Dustin and Hamish & Toby. Next up: Seaseaclub Barcelona, Barcelona on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ Kyle Toole is a house and techno artist based in United Kingdom, with 103 gigs o
 
 Kian OK, DJ Dustin, Hamish & Toby
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kyletoole/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kyletoole/)*

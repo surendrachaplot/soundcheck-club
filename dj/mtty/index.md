@@ -1,6 +1,6 @@
 # MTTY
 
-MTTY is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - 3.5 Hours West of Gadigal, Sydney on Fri, 11 Dec 2026.
+MTTY is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - 3.5 Hours West of Gadigal, Sydney on Fri, 11 Dec 2026.
 
 MTTY is a house and minimal artist based in Australia, with 14 gigs on soundcheck across New South Wales and Sydney. Often billed alongside Pistaccio, Ari Kiko and JJ OKOCHA. Next up: TBA - 3.5 Hours West of Gadigal, Sydney on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ MTTY is a house and minimal artist based in Australia, with 14 gigs on soundchec
 
 Pistaccio, Ari Kiko, JJ OKOCHA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mtty/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mtty/)*

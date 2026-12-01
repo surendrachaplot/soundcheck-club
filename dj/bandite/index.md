@@ -1,6 +1,6 @@
 # Bandite
 
-Bandite is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at KitKatClub, Berlin on Fri, 4 Dec 2026.
+Bandite is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at KitKatClub, Berlin on Fri, 4 Dec 2026.
 
 Bandite is a house and techno artist, with 3 gigs on soundcheck across Berlin. Often billed alongside ANNARA, Annie O and Arne Schattenberg. Next up: KitKatClub, Berlin on Fri 4 Dec.
 
@@ -19,4 +19,4 @@ Bandite is a house and techno artist, with 3 gigs on soundcheck across Berlin. O
 
 ANNARA, Annie O, Arne Schattenberg
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bandite/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bandite/)*

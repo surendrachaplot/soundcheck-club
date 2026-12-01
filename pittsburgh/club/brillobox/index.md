@@ -1,6 +1,6 @@
 # Brillobox
 
-Brillobox is a music venue in Pittsburgh with 1 upcoming gig listed on soundcheck as of Sat, 14 Nov 2026. The next is "F**K My Computer" on Sat, 14 Nov 2026.
+Brillobox is a music venue in Pittsburgh with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "The Last Panda Claws" on Sat, 26 Dec 2026.
 
 Brillobox is a music venue in Pittsburgh listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing.
 
@@ -8,6 +8,6 @@ Brillobox is a music venue in Pittsburgh listed on soundcheck. 1 upcoming gig. S
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 14 Nov 2026 | F**K My Computer |  |
+| Sat, 26 Dec 2026 | The Last Panda Claws |  |
 
-*Updated Sat, 14 Nov 2026 · source: [soundcheck](https://soundcheck.club/pittsburgh/club/brillobox/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/pittsburgh/club/brillobox/)*

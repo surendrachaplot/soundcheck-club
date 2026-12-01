@@ -1,6 +1,6 @@
 # Lee Foss
 
-Lee Foss is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Edge Miami, Miami on Fri, 4 Dec 2026.
+Lee Foss is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Edge Miami, Miami on Fri, 4 Dec 2026.
 
 Lee Foss is a house and tech house artist based in United States of America, with 99 gigs on soundcheck across Atlanta, Austin, Barcelona and Bogotá and 34 more. Often billed alongside Claptone, Deeper Purpose and Joshwa. Next up: Edge Miami, Miami on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Lee Foss is a house and tech house artist based in United States of America, wit
 
 Claptone, Deeper Purpose, Joshwa
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/leefoss/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leefoss/)*

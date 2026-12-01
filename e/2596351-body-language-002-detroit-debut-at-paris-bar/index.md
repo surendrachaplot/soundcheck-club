@@ -1,6 +1,6 @@
 # BODY LANGUAGE 002 DETROIT DEBUT at Paris Bar
 
-BODY LANGUAGE 002 DETROIT DEBUT at Paris Bar on Sat 30 Jan, Detroit. 5 artists: FULLBODY, Fullbodydurag, jamea. and TONIC and 1 more. Club and Ghetto Tech. See the line-up on soundcheck.
+BODY LANGUAGE 002 DETROIT DEBUT at Paris Bar on Sat 30 Jan, Detroit. 6 artists: dgvmble, FULLBODY, Fullbodydurag and jamea. and 2 more. Club and Ghetto Tech. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ BODY LANGUAGE 002 DETROIT DEBUT at Paris Bar on Sat 30 Jan, Detroit. 5 artists: 
 
 ## Line-up
 
+- dgvmble
 - FULLBODY
 - Fullbodydurag
 - jamea.

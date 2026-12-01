@@ -1,6 +1,6 @@
 # Nas Leber with Mateo, HD at Bar  Milagro
 
-Nas Leber with Mateo, HD at Bar  Milagro on Fri 4 Dec, New York City. 5 artists: Brutkalt, ELIVVATE, HD (BE) and Mateo and 1 more. House and Hip-Hop. See the line-up on soundcheck.
+Nas Leber with Mateo, HD at Bar  Milagro on Fri 4 Dec, New York City. 5 artists: Brutkalt, ELIVVATE, HD (US) and Mateo and 1 more. House and Hip-Hop. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,7 +12,7 @@ Nas Leber with Mateo, HD at Bar  Milagro on Fri 4 Dec, New York City. 5 artists:
 
 - Brutkalt
 - ELIVVATE
-- HD (BE)
+- HD (US)
 - Mateo
 - Nas Leber
 

@@ -1,6 +1,6 @@
 # PSKLR
 
-PSKLR is a Techno and Deep House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Cross Club, Prague on Fri, 4 Dec 2026.
+PSKLR is a Techno and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Cross Club, Prague on Fri, 4 Dec 2026.
 
 PSKLR is a techno and deep house artist based in Czech Republic, with 11 gigs on soundcheck across Prague. Often billed alongside Ejdm, Icarian PB1 and Nonalis. Next up: Cross Club, Prague on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ PSKLR is a techno and deep house artist based in Czech Republic, with 11 gigs on
 
 Ejdm, Icarian PB1, Nonalis
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/psklr/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/psklr/)*

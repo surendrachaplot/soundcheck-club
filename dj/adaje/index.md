@@ -1,6 +1,6 @@
 # Adaje
 
-Adaje is a Tech House and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at 93 Feet East, London on Fri, 11 Dec 2026.
+Adaje is a Tech House and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 93 Feet East, London on Fri, 11 Dec 2026.
 
 Adaje is a tech house and afro tech artist based in United Kingdom, with 3 gigs on soundcheck across London. Often billed alongside Samirah, BOA and Blink Twice. Next up: 93 Feet East, London on Fri 11 Dec.
 
@@ -19,4 +19,4 @@ Adaje is a tech house and afro tech artist based in United Kingdom, with 3 gigs 
 
 Samirah, BOA (1), Blink Twice
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adaje/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adaje/)*

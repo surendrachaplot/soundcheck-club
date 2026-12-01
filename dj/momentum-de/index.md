@@ -1,6 +1,6 @@
 # Mømentum
 
-Mømentum is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hoppetosse, Berlin on Thu, 24 Dec 2026.
+Mømentum is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hoppetosse, Berlin on Thu, 24 Dec 2026.
 
 Mømentum is a techno and house artist based in Germany, with 26 gigs on soundcheck across Athens and Berlin. Often billed alongside Gunnar Stiller, Acid Foxy and Multifuse. Next up: Hoppetosse, Berlin on Thu 24 Dec.
 
@@ -26,4 +26,4 @@ Mømentum is a techno and house artist based in Germany, with 26 gigs on soundch
 
 Gunnar Stiller, Acid Foxy, Multifuse
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/momentum-de/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/momentum-de/)*

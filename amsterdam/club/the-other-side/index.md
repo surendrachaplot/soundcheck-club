@@ -1,6 +1,6 @@
 # THE OTHER SIDE
 
-THE OTHER SIDE is a music venue in Amsterdam with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "3000Grad at The Otherside" on Sat, 19 Dec 2026.
+THE OTHER SIDE is a music venue in Amsterdam with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "3000Grad at The Otherside" on Sat, 19 Dec 2026.
 
 THE OTHER SIDE is a music venue in Amsterdam listed on soundcheck. 5 upcoming gigs, with line-ups including Budakid, Cote de Boeuf and the Elegant 1, Deus Ex Machina (DEM) and Guz Thinks and 2 more. See dates, start times and who's playing. Rigakade 10, 1013BC, Amsterdam, The Netherlands.
 
@@ -18,4 +18,4 @@ THE OTHER SIDE is a music venue in Amsterdam listed on soundcheck. 5 upcoming gi
 
 Rigakade 10, 1013BC, Amsterdam, The Netherlands, Amsterdam
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/the-other-side/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/the-other-side/)*

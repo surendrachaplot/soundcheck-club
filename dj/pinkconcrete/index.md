@@ -1,8 +1,8 @@
 # Pink Concrete
 
-Pink Concrete is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Ankali & Planeta Za, Prague on Fri, 4 Dec 2026.
+Pink Concrete is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ankali & Planeta Za, Prague on Fri, 4 Dec 2026.
 
-Pink Concrete is a techno and house artist based in Turkey, with 166 gigs on soundcheck across Amsterdam, Athens, Beijing and Berlin and 31 more. Often billed alongside Adamatron, aláya and Raketa95. Next up: Ankali & Planeta Za, Prague on Fri 4 Dec.
+Pink Concrete is a techno and house artist based in Turkey, with 167 gigs on soundcheck across Amsterdam, Athens, Beijing and Berlin and 31 more. Often billed alongside Adamatron, aláya and Raketa95. Next up: Ankali & Planeta Za, Prague on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Pink Concrete is a techno and house artist based in Turkey, with 166 gigs on sou
 | Sat, 5 Dec 2026 | Frankhan Selectist | Istanbul |
 | Sat, 19 Dec 2026 | Pawnshop | Taipei |
 | Thu, 31 Dec 2026 | Ankali & Planeta Za | Prague |
+| Sat, 2 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 
 ## Recently played
 
@@ -28,4 +29,4 @@ Pink Concrete is a techno and house artist based in Turkey, with 166 gigs on sou
 
 Adamatron, aláya, Raketa95
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pinkconcrete/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pinkconcrete/)*

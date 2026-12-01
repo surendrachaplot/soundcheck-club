@@ -1,6 +1,6 @@
 # RichBeat
 
-RichBeat is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at ://about blank, Berlin on Sat, 9 Jan 2027.
+RichBeat is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ://about blank, Berlin on Sat, 9 Jan 2027.
 
 RichBeat is a techno and trance artist based in Germany, with 13 gigs on soundcheck across Berlin and Munich. Often billed alongside e.leptic, B.R.K.Ø. and DJ Taxiteller. Next up: ://about blank, Berlin on Sat 9 Jan.
 
@@ -26,4 +26,4 @@ RichBeat is a techno and trance artist based in Germany, with 13 gigs on soundch
 
 e.leptic, B.R.K.Ø., DJ Taxiteller
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/richbeat/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/richbeat/)*

@@ -1,6 +1,6 @@
 # Tyson Rodenfeld
 
-Tyson Rodenfeld is a Techno and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Climax-Institutes, Stuttgart on Thu, 3 Dec 2026.
+Tyson Rodenfeld is a Techno and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Climax-Institutes, Stuttgart on Thu, 3 Dec 2026.
 
 Tyson Rodenfeld is a techno and afro tech artist based in Germany, with 5 gigs on soundcheck across Bavaria, Munich and Stuttgart. Often billed alongside Martin Mind, Britta Arnold and JANKA. Next up: Climax-Institutes, Stuttgart on Thu 3 Dec.
 
@@ -21,4 +21,4 @@ Tyson Rodenfeld is a techno and afro tech artist based in Germany, with 5 gigs o
 
 Martin Mind, Britta Arnold, JANKA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tysonrodenfeld/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tysonrodenfeld/)*

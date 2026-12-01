@@ -1,6 +1,6 @@
 # Stupid Crew
 
-Stupid Crew is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - IYKYK, Amsterdam on Sat, 12 Dec 2026.
+Stupid Crew is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - IYKYK, Amsterdam on Sat, 12 Dec 2026.
 
 Stupid Crew is a drum & bass and dubstep artist based in Netherlands, with 11 gigs on soundcheck across Amsterdam and Istanbul. Often billed alongside AAlva, Not Yet and Pedro da Mata. Next up: TBA - IYKYK, Amsterdam on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Stupid Crew is a drum & bass and dubstep artist based in Netherlands, with 11 gi
 
 AAlva, Not Yet (2), Pedro da Mata
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/stupidcrew/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stupidcrew/)*

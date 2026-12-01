@@ -1,17 +1,18 @@
 # Angelo Perna
 
-Angelo Perna is a Afrobeat and Disco artist with 1 upcoming gig listed on soundcheck as of Fri, 27 Nov 2026. Next at Audioteca, Naples on Fri, 27 Nov 2026.
+Angelo Perna is a Afrobeat and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Audioteca, Naples on Sat, 12 Dec 2026.
 
-Angelo Perna is an afrobeat and disco artist based in Italy, with 30 gigs on soundcheck across Naples. Often billed alongside Davide D'Amico, Napoli Segreta and Danilo Plessow. Next up: Audioteca, Naples on Fri 27 Nov.
+Angelo Perna is an afrobeat and disco artist based in Italy, with 31 gigs on soundcheck across Naples. Often billed alongside Davide D'Amico, Napoli Segreta and Danilo Plessow. Next up: Audioteca, Naples on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Audioteca | Naples |
+| Sat, 12 Dec 2026 | Audioteca | Naples |
 
 ## Recently played
 
+- Audioteca, Naples · Fri, 27 Nov 2026
 - Audioteca, Naples · Fri, 16 Oct 2026
 - Calatheabeachclub, Naples · Sat, 18 Jul 2026
 - Calatheabeachclub, Naples · Sat, 20 Jun 2026
@@ -19,10 +20,9 @@ Angelo Perna is an afrobeat and disco artist based in Italy, with 30 gigs on sou
 - Audioteca, Naples · Fri, 20 Mar 2026
 - Basic Club, Naples · Sun, 22 Feb 2026
 - Audioteca, Naples · Fri, 13 Feb 2026
-- Audioteca, Naples · Fri, 9 Jan 2026
 
 ## Shares bills with
 
 Davide D'Amico, Napoli Segreta, Danilo Plessow
 
-*Updated Fri, 27 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/angeloperna/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/angeloperna/)*

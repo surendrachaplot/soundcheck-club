@@ -1,6 +1,6 @@
 # Millz
 
-Millz is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at E1, London on Sun, 27 Dec 2026.
+Millz is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at E1, London on Sun, 27 Dec 2026.
 
 Millz is a drum & bass and jungle artist based in United States of America, with 27 gigs on soundcheck across Amsterdam, Bangkok, Bristol and Detroit and 5 more. Often billed alongside Nicky Blackmarket, Marvelito and Nicky B. Next up: E1, London on Sun 27 Dec.
 
@@ -25,4 +25,4 @@ Millz is a drum & bass and jungle artist based in United States of America, with
 
 Nicky Blackmarket, Marvelito, Nicky B
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/millz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/millz/)*

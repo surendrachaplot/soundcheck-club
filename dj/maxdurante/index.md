@@ -1,6 +1,6 @@
 # MAX DURANTE
 
-MAX DURANTE is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Zinkbad Eventhalle, Zurich on Thu, 31 Dec 2026.
+MAX DURANTE is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Zinkbad Eventhalle, Zurich on Thu, 31 Dec 2026.
 
 MAX DURANTE is a techno and industrial artist based in Italy, with 61 gigs on soundcheck across Amsterdam, Azerbaijan, Bangkok and Beijing and 19 more. Often billed alongside Yu Kawabata, Dave Clarke and Stephanie Sykes. Next up: Zinkbad Eventhalle, Zurich on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ MAX DURANTE is a techno and industrial artist based in Italy, with 61 gigs on so
 
 Yu Kawabata, Dave Clarke, Stephanie Sykes
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maxdurante/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxdurante/)*

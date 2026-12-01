@@ -1,6 +1,6 @@
 # Sievert Serviert
 
-Sievert Serviert is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at PKH Warehouse, Berlin on Sat, 5 Dec 2026.
+Sievert Serviert is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at PKH Warehouse, Berlin on Sat, 5 Dec 2026.
 
 Sievert Serviert is a techno and trance artist based in Germany, with 45 gigs on soundcheck across Berlin. Often billed alongside elvito, OLED and cell1. Next up: PKH Warehouse, Berlin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Sievert Serviert is a techno and trance artist based in Germany, with 45 gigs on
 
 elvito, OLED, cell1
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sievertserviert/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sievertserviert/)*

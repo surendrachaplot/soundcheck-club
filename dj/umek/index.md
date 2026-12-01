@@ -1,6 +1,6 @@
 # Umek
 
-Umek is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Atlantic Sound, Barcelona on Sat, 12 Dec 2026.
+Umek is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Atlantic Sound, Barcelona on Sat, 12 Dec 2026.
 
 Umek is a techno and electro artist based in Slovenia, with 65 gigs on soundcheck across Amsterdam, Athens, Austin and Barcelona and 36 more. Often billed alongside SKIY, Sam Wolfe and A.N.I.. Next up: Atlantic Sound, Barcelona on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Umek is a techno and electro artist based in Slovenia, with 65 gigs on soundchec
 
 SKIY, Sam Wolfe, A.N.I.
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/umek/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/umek/)*

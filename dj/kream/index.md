@@ -1,6 +1,6 @@
 # KREAM
 
-KREAM is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Electric Bristol, Bristol on Fri, 4 Dec 2026.
+KREAM is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Electric Bristol, Bristol on Fri, 4 Dec 2026.
 
 KREAM is a house and tech house artist based in Norway, with 82 gigs on soundcheck across Amsterdam, Austin, Bergen and Berlin and 35 more. Often billed alongside James Hype (UK), Alesso and Boys Noize. Next up: Electric Bristol, Bristol on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ KREAM is a house and tech house artist based in Norway, with 82 gigs on soundche
 
 James Hype (UK), Alesso, Boys Noize
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kream/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kream/)*

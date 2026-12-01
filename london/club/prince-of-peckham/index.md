@@ -1,8 +1,8 @@
 # Prince of Peckham
 
-Prince of Peckham is a music venue in London with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "RnB Thursdays" on Thu, 3 Dec 2026.
+Prince of Peckham is a music venue in London with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "RnB Thursdays" on Thu, 3 Dec 2026.
 
-Prince of Peckham is a music venue in London listed on soundcheck. 9 upcoming gigs. See dates, start times and who's playing. 1 Clayton Rd, Peckham, London SE15 5JA.
+Prince of Peckham is a music venue in London listed on soundcheck. 12 upcoming gigs. See dates, start times and who's playing. 1 Clayton Rd, Peckham, London SE15 5JA.
 
 ## What's on
 
@@ -17,9 +17,10 @@ Prince of Peckham is a music venue in London listed on soundcheck. 9 upcoming gi
 | Thu, 24 Dec 2026 | RnB Thursdays |  |
 | Fri, 1 Jan 2027 | Culture |  |
 | Thu, 7 Jan 2027 | RnB Thursdays |  |
+| Thu, 21 Jan 2027 | RnB Thursdays |  |
 
 ## Address
 
 1 Clayton Rd, Peckham, London SE15 5JA, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/prince-of-peckham/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/prince-of-peckham/)*

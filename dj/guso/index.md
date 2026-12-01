@@ -1,14 +1,15 @@
 # Guso
 
-Guso is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at OIL Club, Shenzhen on Sat, 12 Dec 2026.
+Guso is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OIL Club, Shenzhen on Sat, 12 Dec 2026.
 
-Guso is a techno and hardcore artist based in China, with 28 gigs on soundcheck across Shanghai and Shenzhen. Often billed alongside Onyx, DJ EBP and 2Difficult. Next up: OIL Club, Shenzhen on Sat 12 Dec.
+Guso is a techno and hardcore artist based in China, with 29 gigs on soundcheck across Shanghai and Shenzhen. Often billed alongside Onyx, DJ EBP and Zean. Next up: OIL Club, Shenzhen on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | OIL Club | Shenzhen |
+| Fri, 18 Dec 2026 | Reactor Shanghai | Shanghai |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Guso is a techno and hardcore artist based in China, with 28 gigs on soundcheck 
 
 ## Shares bills with
 
-Onyx, DJ EBP, 2Difficult
+Onyx, DJ EBP, Zean
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/guso/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/guso/)*

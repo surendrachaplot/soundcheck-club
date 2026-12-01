@@ -1,13 +1,14 @@
 # Yeji
 
-Yeji is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Atdge Seoul, Seoul on Fri, 25 Dec 2026.
+Yeji is a Techno and Minimal artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Volnost, Seoul on Fri, 18 Dec 2026.
 
-Yeji is a techno and minimal artist based in South Korea, with 44 gigs on soundcheck across Seoul. Often billed alongside Recy, KYVU and Hwiah. Next up: Atdge Seoul, Seoul on Fri 25 Dec.
+Yeji is a techno and minimal artist based in South Korea, with 45 gigs on soundcheck across Seoul. Often billed alongside Recy, KYVU and Hwiah. Next up: Volnost, Seoul on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 18 Dec 2026 | Volnost | Seoul |
 | Fri, 25 Dec 2026 | Atdge Seoul | Seoul |
 
 ## Recently played
@@ -25,4 +26,4 @@ Yeji is a techno and minimal artist based in South Korea, with 44 gigs on soundc
 
 Recy, KYVU, Hwiah
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yeji/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yeji/)*

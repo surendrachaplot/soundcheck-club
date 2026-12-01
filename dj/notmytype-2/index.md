@@ -1,8 +1,8 @@
 # NOTMYTYPE (2)
 
-NOTMYTYPE (2) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Turbinenhalle, North-rhine-westphalia on Sat, 13 Mar 2027.
+NOTMYTYPE (2) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Turbinenhalle, North-rhine-westphalia on Sat, 13 Mar 2027.
 
-NOTMYTYPE is a techno and trance artist, with 60 gigs on soundcheck across Amsterdam, Basel, Berlin and Brussels and 20 more. Often billed alongside IGDA, Nicolas Julian and A.N.I.. Next up: Turbinenhalle, North Rhine Westphalia on Sat 13 Mar.
+NOTMYTYPE is a techno and trance artist, with 61 gigs on soundcheck across Amsterdam, Basel, Berlin and Brussels and 20 more. Often billed alongside IGDA, Nicolas Julian and A.N.I.. Next up: Turbinenhalle, North Rhine Westphalia on Sat 13 Mar.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ NOTMYTYPE is a techno and trance artist, with 60 gigs on soundcheck across Amste
 
 ## Recently played
 
+- Tama, Poznan · Fri, 13 Nov 2026
 - Sasazu, Prague · Tue, 27 Oct 2026
 - DSTRKT Club Berlin, Berlin · Fri, 4 Sept 2026
 - Edelfettwerk, Hamburg · Sun, 30 Aug 2026
@@ -19,10 +20,9 @@ NOTMYTYPE is a techno and trance artist, with 60 gigs on soundcheck across Amste
 - Straße des 17. Juni, Berlin · Sat, 15 Aug 2026
 - Waschhaus, Berlin · Fri, 7 Aug 2026
 - Donauinsel, Vienna · Sat, 1 Aug 2026
-- Arzenal, Budapest · Fri, 5 Jun 2026
 
 ## Shares bills with
 
 IGDA, Nicolas Julian, A.N.I.
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/notmytype-2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/notmytype-2/)*

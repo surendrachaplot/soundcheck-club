@@ -1,6 +1,6 @@
 # Gebrüder Teichmann
 
-Gebrüder Teichmann is a Experimental and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fame - des Katers Kantine, Berlin on Fri, 11 Dec 2026.
+Gebrüder Teichmann is a Experimental and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fame - des Katers Kantine, Berlin on Fri, 11 Dec 2026.
 
 Gebrüder Teichmann is an experimental and techno artist based in Germany, with 18 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Jackbox, S-max and Raymond Ernst. Next up: Fame - des Katers Kantine, Berlin on Fri 11 Dec.
 
@@ -13,7 +13,7 @@ Gebrüder Teichmann is an experimental and techno artist based in Germany, with 
 
 ## Recently played
 
-- Deutsche Kinemathek, Berlin · Sat, 21 Nov 2026
+- TBA, Berlin · Sat, 21 Nov 2026
 - Club der Visionaere, Berlin · Sat, 1 Aug 2026
 - Humboldt Forum, Berlin · Fri, 31 Jul 2026
 - Humboldt Forum, Berlin · Thu, 9 Jul 2026
@@ -26,4 +26,4 @@ Gebrüder Teichmann is an experimental and techno artist based in Germany, with 
 
 Jackbox, S-max, Raymond Ernst
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gebruderteichmann/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gebruderteichmann/)*

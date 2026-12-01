@@ -1,13 +1,14 @@
 # Arkan
 
-Arkan is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Algha Works: Living Womb, Not For Sale Gallery, Rhizomatic, London on Sat, 19 Dec 2026.
+Arkan is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Goethebunker, Dortmund / Essen on Sat, 5 Dec 2026.
 
-Arkan is a techno and house artist based in Germany, with 45 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 16 more. Often billed alongside Maris Shilton, Mathys Lenne and slin. Next up: TBA - Algha Works: Living Womb, Not For Sale Gallery, Rhizomatic, London on Sat 19 Dec.
+Arkan is a techno and house artist based in Germany, with 46 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 17 more. Often billed alongside Maris Shilton, Mathys Lenne and slin. Next up: Goethebunker, Dortmund / Essen on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Goethebunker | Dortmund / Essen |
 | Sat, 19 Dec 2026 | TBA - Algha Works: Living Womb, Not For Sale Gallery, Rhizomatic | London |
 
 ## Recently played
@@ -25,4 +26,4 @@ Arkan is a techno and house artist based in Germany, with 45 gigs on soundcheck 
 
 Maris Shilton, Mathys Lenne, slin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/arkan/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arkan/)*

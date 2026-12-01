@@ -1,17 +1,18 @@
 # Cassia
 
-Cassia is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Sat, 21 Nov 2026. Next at Flash, Washington DC on Sat, 21 Nov 2026.
+Cassia is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Washington DC on Sat, 5 Dec 2026.
 
-Cassia is a house and deep house artist based in United States of America, with 65 gigs on soundcheck across Budapest, Hamburg, Leipzig and London and 3 more. Often billed alongside SPCL.K, Cloud Ary and Chase Wilson. Next up: Flash, Washington DC on Sat 21 Nov.
+Cassia is a house and deep house artist based in United States of America, with 66 gigs on soundcheck across Budapest, Hamburg, Leipzig and London and 3 more. Often billed alongside SPCL.K, Cloud Ary and Chase Wilson. Next up: TBA, Washington DC on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 21 Nov 2026 | Flash | Washington DC |
+| Sat, 5 Dec 2026 | TBA | Washington DC |
 
 ## Recently played
 
+- Flash, Washington DC · Sat, 21 Nov 2026
 - Hootananny Brixton, London · Sat, 3 Oct 2026
 - La Fabrica, Washington DC · Fri, 14 Aug 2026
 - Obudai Island, Budapest · Tue, 11 Aug 2026
@@ -19,10 +20,9 @@ Cassia is a house and deep house artist based in United States of America, with 
 - Flash, Washington DC · Fri, 24 Jul 2026
 - Tigres de la Noche, Washington DC · Fri, 26 Jun 2026
 - La Fabrica, Washington DC · Fri, 15 May 2026
-- Distillery N17, London · Sat, 9 May 2026
 
 ## Shares bills with
 
 SPCL.K, Cloud Ary, Chase Wilson
 
-*Updated Sat, 21 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cassia/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cassia/)*

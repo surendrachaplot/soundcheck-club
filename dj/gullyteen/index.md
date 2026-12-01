@@ -1,6 +1,6 @@
 # Gullyteen
 
-Gullyteen is a Hardcore and Jungle artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Meraki, Liverpool on Sat, 12 Dec 2026.
+Gullyteen is a Hardcore and Jungle artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Meraki, Liverpool on Sat, 12 Dec 2026.
 
 Gullyteen is a hardcore and jungle artist based in United Kingdom, with 32 gigs on soundcheck across Bristol, Budapest, Leeds and Liverpool and 5 more. Often billed alongside IFFYHYPE, Kalisae and alterum. Next up: Meraki, Liverpool on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Gullyteen is a hardcore and jungle artist based in United Kingdom, with 32 gigs 
 
 IFFYHYPE, Kalisae, alterum
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gullyteen/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gullyteen/)*

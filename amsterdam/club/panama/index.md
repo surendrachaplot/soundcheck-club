@@ -1,6 +1,6 @@
 # Panama
 
-Panama is a music venue in Amsterdam with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "The Sun" on Fri, 4 Dec 2026.
+Panama is a music venue in Amsterdam with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "The Sun" on Fri, 4 Dec 2026.
 
 Panama is a music venue in Amsterdam listed on soundcheck. 7 upcoming gigs, with line-ups including BOA, Chris Bekker, Destt and DJ Crystal Bitch and 2 more. See dates, start times and who's playing. Oostelijke Handelskade 4; 1019 Zeeburg; Amsterdam; Netherlands.
 
@@ -20,4 +20,4 @@ Panama is a music venue in Amsterdam listed on soundcheck. 7 upcoming gigs, with
 
 Oostelijke Handelskade 4; 1019 Zeeburg; Amsterdam; Netherlands, Amsterdam
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/panama/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/panama/)*

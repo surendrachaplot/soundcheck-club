@@ -1,6 +1,6 @@
 # M.A.R.E.C
 
-M.A.R.E.C is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Secret Location, Berlin on Fri, 11 Dec 2026.
+M.A.R.E.C is a electronic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location, Berlin on Fri, 11 Dec 2026.
 
 M.A.R.E.C is an electronic artist, with 2 gigs on soundcheck across Berlin. Often billed alongside Blu:sh, Diva DJ and E-Talking. Next up: TBA - Secret Location, Berlin on Fri 11 Dec.
 
@@ -18,4 +18,4 @@ M.A.R.E.C is an electronic artist, with 2 gigs on soundcheck across Berlin. Ofte
 
 Blu:sh, Diva DJ, E-Talking
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marec/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marec/)*

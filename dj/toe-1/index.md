@@ -1,6 +1,6 @@
 # Toé (1)
 
-Toé (1) is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Super7, Lyon on Fri, 4 Dec 2026.
+Toé (1) is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Super7, Lyon on Fri, 4 Dec 2026.
 
 Toé is a techno and drum & bass artist, with 7 gigs on soundcheck across Barcelona, Lyon, Nantes and Paris. Often billed alongside ABSIS, AERAE and Al Blayney. Next up: Super7, Lyon on Fri 4 Dec.
 
@@ -23,4 +23,4 @@ Toé is a techno and drum & bass artist, with 7 gigs on soundcheck across Barcel
 
 ABSIS, AERAE, Al Blayney
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/toe-1/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toe-1/)*

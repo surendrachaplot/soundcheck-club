@@ -1,6 +1,6 @@
 # Jersey
 
-Jersey is a Electro and Garage artist with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at La Cigale, Paris on Wed, 13 Jan 2027.
+Jersey is a Electro and Garage artist with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Cigale, Paris on Wed, 13 Jan 2027.
 
 Jersey is an electro and garage artist based in France, with 46 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 24 more. Often billed alongside Marcel Dettmann, Marlon Hoffstadt and VTSS. Next up: La Cigale, Paris on Wed 13 Jan.
 
@@ -34,4 +34,4 @@ Jersey is an electro and garage artist based in France, with 46 gigs on soundche
 
 Marcel Dettmann, Marlon Hoffstadt, VTSS
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jersey/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jersey/)*

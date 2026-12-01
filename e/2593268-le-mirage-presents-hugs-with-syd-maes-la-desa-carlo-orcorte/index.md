@@ -1,6 +1,6 @@
 # Le Mirage presents hugs with Syd Maes, La Desa & Carlo Orcorte at TBA - Secret Terrace, Poble Nou
 
-Le Mirage presents hugs with Syd Maes, La Desa & Carlo Orcorte at TBA - Secret Terrace, Poble Nou on Sat 12 Dec, Barcelona. 1 artist: Syd Maes. House and Electronica. See the line-up on soundcheck.
+Le Mirage presents hugs with Syd Maes, La Desa & Carlo Orcorte at TBA - Secret Terrace, Poble Nou on Sat 12 Dec, Barcelona. 2 artists: Carlo Orcorte and Syd Maes. House and Electronica. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ Le Mirage presents hugs with Syd Maes, La Desa & Carlo Orcorte at TBA - Secret T
 
 ## Line-up
 
+- Carlo Orcorte
 - Syd Maes
 
 *Source: [soundcheck](https://soundcheck.club/e/2593268-le-mirage-presents-hugs-with-syd-maes-la-desa-carlo-orcorte/)*

@@ -1,6 +1,6 @@
 # Restricted
 
-Restricted is a Techno and Hardcore artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
+Restricted is a Techno and Hardcore artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
 
 Restricted is a techno and hardcore artist based in Australia, with 94 gigs on soundcheck across Amsterdam, Antwerp, Arizona and Athens and 58 more. Often billed alongside Azyr, Onlynumbers and Nikolina. Next up: Zenith - Die Kulturhalle, Munich on Sat 5 Dec.
 
@@ -32,4 +32,4 @@ Restricted is a techno and hardcore artist based in Australia, with 94 gigs on s
 
 Azyr, Onlynumbers, Nikolina
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/restricted/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/restricted/)*

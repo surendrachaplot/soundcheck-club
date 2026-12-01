@@ -1,6 +1,6 @@
 # dubble
 
-dubble is a music venue in Amsterdam with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "afternoon interlude: Katayoun" on Sat, 5 Dec 2026.
+dubble is a music venue in Amsterdam with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "afternoon interlude: Katayoun" on Sat, 5 Dec 2026.
 
 dubble is a music venue in Amsterdam listed on soundcheck. 9 upcoming gigs, with line-ups including 2tongues, F.Font, Katayoun and Lolo Batten and 1 more. See dates, start times and who's playing. Bilderdijkstraat 46H, Amsterdam, 1052NB.
 
@@ -22,4 +22,4 @@ dubble is a music venue in Amsterdam listed on soundcheck. 9 upcoming gigs, with
 
 Bilderdijkstraat 46H, Amsterdam, 1052NB, Amsterdam
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/dubble/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/dubble/)*

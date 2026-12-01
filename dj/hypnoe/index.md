@@ -1,6 +1,6 @@
 # hypnoe
 
-hypnoe is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kauz, Zurich on Sat, 26 Dec 2026.
+hypnoe is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kauz, Zurich on Sat, 26 Dec 2026.
 
 hypnoe is a techno and house artist based in Switzerland, with 19 gigs on soundcheck across Basel, Hamburg and Zurich. Often billed alongside Alissa, Playlove and fabulus. Next up: Kauz, Zurich on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ hypnoe is a techno and house artist based in Switzerland, with 19 gigs on soundc
 
 Alissa, Playlove, fabulus
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hypnoe/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hypnoe/)*

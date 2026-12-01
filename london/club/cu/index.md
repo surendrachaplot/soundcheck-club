@@ -1,6 +1,6 @@
 # Cu
 
-Cu is a music venue in London with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "JUICI 005 " on Sat, 12 Dec 2026.
+Cu is a music venue in London with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "JUICI 005 " on Sat, 12 Dec 2026.
 
 Cu is a music venue in London listed on soundcheck. 6 upcoming gigs, with line-ups including BIG REG, Calder, Dacxi and Ghost Dubs and 2 more. See dates, start times and who's playing. 574, 576 Kingsland Rd, London E8 4AP, United Kingdom.
 
@@ -19,4 +19,4 @@ Cu is a music venue in London listed on soundcheck. 6 upcoming gigs, with line-u
 
 574, 576 Kingsland Rd, London E8 4AP, United Kingdom, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/cu/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/cu/)*

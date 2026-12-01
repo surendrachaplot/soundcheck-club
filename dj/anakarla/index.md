@@ -1,8 +1,8 @@
 # Ana Karla
 
-Ana Karla is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Crack Bellmer, Berlin on Fri, 25 Dec 2026.
+Ana Karla is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Crack Bellmer, Berlin on Fri, 25 Dec 2026.
 
-Ana Karla is a house and minimal artist based in Argentina, with 62 gigs on soundcheck across Berlin, Copenhagen, Gothenburg and Hamburg and 2 more. Often billed alongside Ida Daugaard, Christina Evangelista and Geroge. Next up: Crack Bellmer, Berlin on Fri 25 Dec.
+Ana Karla is a house and minimal artist based in Argentina, with 63 gigs on soundcheck across Berlin, Copenhagen, Gothenburg and Hamburg and 2 more. Often billed alongside Ida Daugaard, Christina Evangelista and Geroge. Next up: Crack Bellmer, Berlin on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Ana Karla is a house and minimal artist based in Argentina, with 62 gigs on soun
 | --- | --- | --- |
 | Fri, 25 Dec 2026 | Crack Bellmer | Berlin |
 | Thu, 31 Dec 2026 | Culture Box | Copenhagen |
+| Wed, 28 Jul 2027 | Ungdomsøen | Copenhagen |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Ana Karla is a house and minimal artist based in Argentina, with 62 gigs on soun
 
 Ida Daugaard, Christina Evangelista, Geroge
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anakarla/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anakarla/)*

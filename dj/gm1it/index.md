@@ -1,13 +1,14 @@
 # GM1 (IT)
 
-GM1 (IT) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Lokschuppen Berlin, Berlin on Sat, 19 Dec 2026.
+GM1 (IT) is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OXI, Berlin on Sat, 12 Dec 2026.
 
-GM1 (IT) is a techno and trance artist based in Germany, with 35 gigs on soundcheck across Berlin. Often billed alongside Hanne B, Amo (IT) and 4NOUK. Next up: Lokschuppen Berlin, Berlin on Sat 19 Dec.
+GM1 (IT) is a techno and trance artist based in Germany, with 36 gigs on soundcheck across Berlin. Often billed alongside Hanne B, Amo (IT) and 4NOUK. Next up: OXI, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | OXI | Berlin |
 | Sat, 19 Dec 2026 | Lokschuppen Berlin | Berlin |
 
 ## Recently played
@@ -25,4 +26,4 @@ GM1 (IT) is a techno and trance artist based in Germany, with 35 gigs on soundch
 
 Hanne B, Amo (IT), 4NOUK
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gm1it/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gm1it/)*

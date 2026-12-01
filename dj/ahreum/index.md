@@ -1,6 +1,6 @@
 # AHREUM
 
-AHREUM is a Techno and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Z Maruyama, Tokyo on Fri, 4 Dec 2026.
+AHREUM is a Techno and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Z Maruyama, Tokyo on Fri, 4 Dec 2026.
 
 AHREUM is a techno and progressive house artist, with 63 gigs on soundcheck across Tokyo. Often billed alongside U:ICHI, Drunken Kong and Shogo Ito. Next up: Z Maruyama, Tokyo on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ AHREUM is a techno and progressive house artist, with 63 gigs on soundcheck acro
 
 U:ICHI, Drunken Kong, Shogo Ito
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ahreum/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ahreum/)*

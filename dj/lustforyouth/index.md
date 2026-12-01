@@ -1,6 +1,6 @@
 # Lust For Youth
 
-Lust For Youth is a New Wave and Post-Punk artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kantine am Berghain, Berlin on Fri, 15 Jan 2027.
+Lust For Youth is a New Wave and Post-Punk artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kantine am Berghain, Berlin on Fri, 15 Jan 2027.
 
 Lust For Youth is a new wave and post-punk artist based in Sweden, with 30 gigs on soundcheck across Belgrade, Berlin, Copenhagen and Glasgow and 9 more. Often billed alongside Croatian Amor, C.A.R. and Mai Mai Mai. Next up: Kantine am Berghain, Berlin on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ Lust For Youth is a new wave and post-punk artist based in Sweden, with 30 gigs 
 
 Croatian Amor, C.A.R., Mai Mai Mai
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lustforyouth/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lustforyouth/)*

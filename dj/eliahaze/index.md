@@ -1,8 +1,8 @@
 # EliaHaze
 
-EliaHaze is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Südpol, Hamburg on Fri, 4 Dec 2026.
+EliaHaze is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Südpol, Hamburg on Fri, 4 Dec 2026.
 
-EliaHaze is a techno and house artist based in Germany, with 128 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Dortmund / Essen and 5 more. Often billed alongside DJ Babyblade, DJ SOURCE and Anton Jonathan. Next up: Südpol, Hamburg on Fri 4 Dec.
+EliaHaze is a techno and house artist based in Germany, with 129 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Dortmund / Essen and 5 more. Often billed alongside DJ Babyblade, DJ SOURCE and Anton Jonathan. Next up: Südpol, Hamburg on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ EliaHaze is a techno and house artist based in Germany, with 128 gigs on soundch
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Südpol | Hamburg |
 | Fri, 11 Dec 2026 | Kater | Berlin |
+| Fri, 26 Feb 2027 | WDM | Hannover |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ EliaHaze is a techno and house artist based in Germany, with 128 gigs on soundch
 
 DJ Babyblade, DJ SOURCE, Anton Jonathan
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eliahaze/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eliahaze/)*

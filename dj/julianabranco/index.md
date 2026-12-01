@@ -1,6 +1,6 @@
 # Juliana Branco
 
-Juliana Branco is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Hoxton Cabin, London on Fri, 11 Dec 2026.
+Juliana Branco is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Hoxton Cabin, London on Fri, 11 Dec 2026.
 
 Juliana Branco is a techno and electro artist based in Brazil, with 43 gigs on soundcheck across London and South East. Often billed alongside Leonardo Cruz DJ, Simoon Pedro and GOIA AMO. Next up: Hoxton Cabin, London on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Juliana Branco is a techno and electro artist based in Brazil, with 43 gigs on s
 
 Leonardo Cruz DJ, Simoon Pedro, GOIA AMO
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/julianabranco/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julianabranco/)*

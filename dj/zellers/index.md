@@ -1,6 +1,6 @@
 # Zellers
 
-Zellers is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Macel Studios, Toronto on Sun, 3 Jan 2027.
+Zellers is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Macel Studios, Toronto on Sun, 3 Jan 2027.
 
 Zellers is a techno and house artist based in Canada, with 72 gigs on soundcheck across Montreal, New York City and Toronto. Often billed alongside Marnigurl, Jaw Jones and DJ RATA. Next up: Macel Studios, Toronto on Sun 3 Jan.
 
@@ -25,4 +25,4 @@ Zellers is a techno and house artist based in Canada, with 72 gigs on soundcheck
 
 Marnigurl, Jaw Jones, DJ RATA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zellers/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zellers/)*

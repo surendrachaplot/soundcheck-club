@@ -1,6 +1,6 @@
 # SYZYGY
 
-SYZYGY is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at or, Tokyo on Sat, 5 Dec 2026.
+SYZYGY is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at or, Tokyo on Sat, 5 Dec 2026.
 
 SYZYGY is a techno and progressive house artist, with 4 gigs on soundcheck across Paris and Tokyo. Often billed alongside Aaliyahnelle, Conures (DJ Tokunaga) and DALJAE. Next up: or, Tokyo on Sat 5 Dec.
 
@@ -20,4 +20,4 @@ SYZYGY is a techno and progressive house artist, with 4 gigs on soundcheck acros
 
 Aaliyahnelle, Conures (DJ Tokunaga), DALJAE
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/syzygy/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/syzygy/)*

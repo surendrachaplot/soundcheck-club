@@ -1,6 +1,6 @@
 # DJ Marta
 
-DJ Marta is a electronic artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Sala Independance Club, Madrid on Thu, 24 Dec 2026.
+DJ Marta is a electronic artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sala Independance Club, Madrid on Thu, 24 Dec 2026.
 
 DJ Marta is an electronic artist based in Argentina, with 28 gigs on soundcheck across Barcelona, Berlin and Madrid. Often billed alongside Da Terror, Frank Trax and 3ple Kix. Next up: Sala Independance Club, Madrid on Thu 24 Dec.
 
@@ -26,4 +26,4 @@ DJ Marta is an electronic artist based in Argentina, with 28 gigs on soundcheck 
 
 Da Terror, Frank Trax, 3ple Kix
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djmarta/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmarta/)*

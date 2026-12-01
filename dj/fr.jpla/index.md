@@ -1,14 +1,15 @@
 # fr. JPLA
 
-fr. JPLA is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at OXI, Berlin on Tue, 15 Dec 2026.
+fr. JPLA is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OXI, Berlin on Tue, 15 Dec 2026.
 
-fr. JPLA is a techno and house artist based in Germany, with 88 gigs on soundcheck across Berlin, Dresden, Hamburg and Hannover and 3 more. Often billed alongside karete bu, Barbara Hofmann and Hanna Baertig. Next up: OXI, Berlin on Tue 15 Dec.
+fr. JPLA is a techno and house artist based in Germany, with 89 gigs on soundcheck across Berlin, Dresden, Hamburg and Hannover and 3 more. Often billed alongside karete bu, Barbara Hofmann and Hanna Baertig. Next up: OXI, Berlin on Tue 15 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Tue, 15 Dec 2026 | OXI | Berlin |
+| Fri, 18 Dec 2026 | elipamanoke | Leipzig |
 | Sat, 23 Jan 2027 | ://about blank | Berlin |
 
 ## Recently played
@@ -26,4 +27,4 @@ fr. JPLA is a techno and house artist based in Germany, with 88 gigs on soundche
 
 karete bu, Barbara Hofmann, Hanna Baertig
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fr.jpla/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fr.jpla/)*

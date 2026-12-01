@@ -1,6 +1,6 @@
 # KD22LR
 
-KD22LR is a Bass and Experimental artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at EXIT Glasgow, Glasgow on Fri, 4 Dec 2026.
+KD22LR is a Bass and Experimental artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at EXIT Glasgow, Glasgow on Fri, 4 Dec 2026.
 
 KD22LR is a bass and experimental artist based in United Kingdom, with 59 gigs on soundcheck across Berlin, Glasgow, Leeds and London and 1 more. Often billed alongside Tom Boogizm, Medlock and Sockethead. Next up: EXIT Glasgow, Glasgow on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ KD22LR is a bass and experimental artist based in United Kingdom, with 59 gigs o
 
 Tom Boogizm, Medlock, Sockethead
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kd22lr/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kd22lr/)*

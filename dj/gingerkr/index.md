@@ -1,6 +1,6 @@
 # Ginger (KR)
 
-Ginger (KR) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Faust, Seoul on Fri, 4 Dec 2026.
+Ginger (KR) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Faust, Seoul on Fri, 4 Dec 2026.
 
 Ginger (KR) is a house and techno artist, with 50 gigs on soundcheck across Osaka, Seoul and Singapore. Often billed alongside Nocturnal (KR), Minish and Zion. Next up: Faust, Seoul on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Ginger (KR) is a house and techno artist, with 50 gigs on soundcheck across Osak
 
 Nocturnal (KR), Minish, Zion
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gingerkr/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gingerkr/)*

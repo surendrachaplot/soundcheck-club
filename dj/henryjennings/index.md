@@ -1,14 +1,15 @@
 # Henry Jennings
 
-Henry Jennings is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mood Ring, New York City on Fri, 11 Dec 2026.
+Henry Jennings is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mood Ring, New York City on Fri, 11 Dec 2026.
 
-Henry Jennings is a club and techno artist based in United States of America, with 7 gigs on soundcheck across New York City and Seattle. Often billed alongside BUNZ, Peregrine (US) and Ben Zo. Next up: Mood Ring, New York City on Fri 11 Dec.
+Henry Jennings is a club and techno artist based in United States of America, with 8 gigs on soundcheck across New York City and Seattle. Often billed alongside BUNZ, Peregrine (US) and Ben Zo. Next up: Mood Ring, New York City on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Mood Ring | New York City |
+| Wed, 20 Jan 2027 | Bossa Nova Civic Club | New York City |
 
 ## Recently played
 
@@ -23,4 +24,4 @@ Henry Jennings is a club and techno artist based in United States of America, wi
 
 BUNZ, Peregrine (US), Ben Zo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/henryjennings/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/henryjennings/)*

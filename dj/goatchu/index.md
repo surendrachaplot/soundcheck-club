@@ -1,6 +1,6 @@
 # Goatchu
 
-Goatchu is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Beat Boutique, Hamburg on Sat, 5 Dec 2026.
+Goatchu is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Beat Boutique, Hamburg on Sat, 5 Dec 2026.
 
 Goatchu is a techno and trance artist based in Georgia, with 3 gigs on soundcheck across Hamburg. Often billed alongside WhoisAlice, vibemeister and 3LEEZA. Next up: Beat Boutique, Hamburg on Sat 5 Dec.
 
@@ -19,4 +19,4 @@ Goatchu is a techno and trance artist based in Georgia, with 3 gigs on soundchec
 
 WhoisAlice, vibemeister, 3LEEZA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/goatchu/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/goatchu/)*

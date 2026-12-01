@@ -1,6 +1,6 @@
 # Briain
 
-Briain is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Tresor / Globus, Berlin on Fri, 11 Dec 2026.
+Briain is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 11 Dec 2026.
 
 Briain is a techno and house artist based in Ireland, with 8 gigs on soundcheck across Berlin. Often billed alongside VCO, Bailey Ibbs and Byron The Aquarius. Next up: Tresor / Globus, Berlin on Fri 11 Dec.
 
@@ -24,4 +24,4 @@ Briain is a techno and house artist based in Ireland, with 8 gigs on soundcheck 
 
 VCO, Bailey Ibbs, Byron The Aquarius
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/briain/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/briain/)*

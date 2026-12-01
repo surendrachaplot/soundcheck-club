@@ -1,6 +1,6 @@
 # Groceries
 
-Groceries is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Bar Datcha, Montreal on Sat, 12 Dec 2026.
+Groceries is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bar Datcha, Montreal on Sat, 12 Dec 2026.
 
 Groceries is a house and electro artist based in Canada, with 9 gigs on soundcheck across Montreal. Often billed alongside Jordan Gardner, 999ADJ and Ficilio. Next up: Bar Datcha, Montreal on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Groceries is a house and electro artist based in Canada, with 9 gigs on soundche
 
 Jordan Gardner, 999ADJ, Ficilio
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/groceries-ca/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/groceries-ca/)*

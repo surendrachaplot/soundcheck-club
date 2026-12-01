@@ -1,6 +1,6 @@
 # muzhit
 
-muzhit is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Lost Horizon, Bristol on Fri, 4 Dec 2026.
+muzhit is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lost Horizon, Bristol on Fri, 4 Dec 2026.
 
 muzhit is a trance and techno artist based in United Kingdom, with 3 gigs on soundcheck across Bristol and London. Often billed alongside Amor Ante, Berwick (Live) and Egyptian Lover. Next up: Lost Horizon, Bristol on Fri 4 Dec.
 
@@ -19,4 +19,4 @@ muzhit is a trance and techno artist based in United Kingdom, with 3 gigs on sou
 
 Amor Ante, Berwick (Live), Egyptian Lover
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/muzhit/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/muzhit/)*

@@ -1,6 +1,6 @@
 # Justin Strauss
 
-Justin Strauss is a House and Electro artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, New York City on Sat, 19 Dec 2026.
+Justin Strauss is a House and Electro artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, New York City on Sat, 19 Dec 2026.
 
 Justin Strauss is a house and electro artist based in United States of America, with 195 gigs on soundcheck across Belfast, Berlin, Bogotá and Boston and 16 more. Often billed alongside Amelia Holt, Andi and Eli Escobar. Next up: TBA, New York City on Sat 19 Dec.
 
@@ -28,4 +28,4 @@ Justin Strauss is a house and electro artist based in United States of America, 
 
 Amelia Holt, Andi, Eli Escobar
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/justinstrauss/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justinstrauss/)*

@@ -1,14 +1,15 @@
 # Barmbold
 
-Barmbold is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Südpol, Hamburg on Fri, 4 Dec 2026.
+Barmbold is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Südpol, Hamburg on Fri, 4 Dec 2026.
 
-Barmbold is a house and techno artist based in Germany, with 3 gigs on soundcheck across Hamburg. Often billed alongside DJ Babyblade, ATAVEM and Anton Jonathan. Next up: Südpol, Hamburg on Fri 4 Dec.
+Barmbold is a house and techno artist based in Germany, with 4 gigs on soundcheck across Berlin and Hamburg. Often billed alongside DJ Babyblade, ATAVEM and Amo (IT). Next up: Südpol, Hamburg on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Südpol | Hamburg |
+| Sun, 13 Dec 2026 | Lokschuppen Berlin | Berlin |
 
 ## Recently played
 
@@ -17,6 +18,6 @@ Barmbold is a house and techno artist based in Germany, with 3 gigs on soundchec
 
 ## Shares bills with
 
-DJ Babyblade, ATAVEM, Anton Jonathan
+DJ Babyblade, ATAVEM, Amo (IT)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/barmbold/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/barmbold/)*

@@ -1,6 +1,6 @@
 # Zerya
 
-Zerya is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sebastian de los Milagros Zipolite, Oaxaca on Thu, 31 Dec 2026.
+Zerya is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sebastian de los Milagros Zipolite, Oaxaca on Thu, 31 Dec 2026.
 
 Zerya is a house and disco artist based in United Kingdom, with 28 gigs on soundcheck across Berlin, Ghent, London and Mexico City and 2 more. Often billed alongside Irena Stanisic, Barreto and Dicky Trisco. Next up: Sebastian de los Milagros Zipolite, Oaxaca on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Zerya is a house and disco artist based in United Kingdom, with 28 gigs on sound
 
 Irena Stanisic, Barreto, Dicky Trisco
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zerya/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zerya/)*

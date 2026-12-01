@@ -1,14 +1,15 @@
 # Pau Guilera
 
-Pau Guilera is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Macarena Club, Barcelona on Wed, 2 Dec 2026.
+Pau Guilera is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Macarena Club, Barcelona on Wed, 2 Dec 2026.
 
-Pau Guilera is a tech house and house artist based in Spain, with 125 gigs on soundcheck across Barcelona, Ibiza and Utrecht. Often billed alongside Jones May, BizZa and Vidaloca. Next up: Macarena Club, Barcelona on Wed 2 Dec.
+Pau Guilera is a tech house and house artist based in Spain, with 126 gigs on soundcheck across Barcelona, Ibiza and Utrecht. Often billed alongside Jones May, BizZa and Vidaloca. Next up: Macarena Club, Barcelona on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 2 Dec 2026 | Macarena Club | Barcelona |
+| Thu, 31 Dec 2026 | Skyfall Cocktail Club | Barcelona |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Pau Guilera is a tech house and house artist based in Spain, with 125 gigs on so
 
 Jones May, BizZa, Vidaloca
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pauguilera/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pauguilera/)*

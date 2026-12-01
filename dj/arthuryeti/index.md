@@ -1,6 +1,6 @@
 # Arthur Yeti
 
-Arthur Yeti is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at OIL Club, Shenzhen on Fri, 4 Dec 2026.
+Arthur Yeti is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at OIL Club, Shenzhen on Fri, 4 Dec 2026.
 
 Arthur Yeti is a bass and techno artist based in China, with 37 gigs on soundcheck across Bali, Bangkok, Hanoi and Hong Kong and 11 more. Often billed alongside JFÜNG, Joesnotdead and Mengzy. Next up: OIL Club, Shenzhen on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Arthur Yeti is a bass and techno artist based in China, with 37 gigs on soundche
 
 JFÜNG, Joesnotdead, Mengzy
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/arthuryeti/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arthuryeti/)*

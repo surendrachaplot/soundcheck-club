@@ -1,6 +1,6 @@
 # Ghoztbomb
 
-Ghoztbomb is a Industrial and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Elektricity, Detroit on Fri, 11 Dec 2026.
+Ghoztbomb is a Industrial and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Elektricity, Detroit on Fri, 11 Dec 2026.
 
 Ghoztbomb is an industrial and techno artist based in United States of America, with 5 gigs on soundcheck across Detroit and Ohio. Often billed alongside Shakti and Shakti (US). Next up: Elektricity, Detroit on Fri 11 Dec.
 
@@ -21,4 +21,4 @@ Ghoztbomb is an industrial and techno artist based in United States of America, 
 
 Shakti, Shakti (US)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ghoztbomb/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ghoztbomb/)*

@@ -1,6 +1,6 @@
 # Lewis Taylor
 
-Lewis Taylor is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mint XL, Leeds on Fri, 18 Dec 2026.
+Lewis Taylor is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mint XL, Leeds on Fri, 18 Dec 2026.
 
 Lewis Taylor is a house and tech house artist based in United Kingdom, with 52 gigs on soundcheck across Aberdeen, Amsterdam, Brighton and Brisbane and 17 more. Often billed alongside Ellia Jaya, Gaskin and Harry Robson. Next up: Mint XL, Leeds on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Lewis Taylor is a house and tech house artist based in United Kingdom, with 52 g
 
 Ellia Jaya, Gaskin, Harry Robson
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lewistaylor/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lewistaylor/)*

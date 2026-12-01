@@ -1,14 +1,15 @@
 # TORI ANN
 
-TORI ANN is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Lioncity, Brussels on Sat, 5 Dec 2026.
+TORI ANN is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lioncity, Brussels on Sat, 5 Dec 2026.
 
-TORI ANN is a house and techno artist based in Democratic Republic of the Congo, with 35 gigs on soundcheck across Amsterdam, Antwerp and Brussels. Often billed alongside DTM Funk, Bibi Seck and Oko Stellar. Next up: Lioncity, Brussels on Sat 5 Dec.
+TORI ANN is a house and techno artist based in Democratic Republic of the Congo, with 36 gigs on soundcheck across Amsterdam, Antwerp and Brussels. Often billed alongside DTM Funk, Bibi Seck and Oko Stellar. Next up: Lioncity, Brussels on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Lioncity | Brussels |
+| Thu, 31 Dec 2026 | Hexagon Brussels | Brussels |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ TORI ANN is a house and techno artist based in Democratic Republic of the Congo,
 
 DTM Funk, Bibi Seck, Oko Stellar
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/toriann/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toriann/)*

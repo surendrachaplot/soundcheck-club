@@ -1,6 +1,6 @@
 # kajo
 
-kajo is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Gate Club, Armenia on Sat, 12 Dec 2026.
+kajo is a electronic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Gate Club, Armenia on Sat, 12 Dec 2026.
 
 kajo is an electronic artist based in Armenia, with 2 gigs on soundcheck across Armenia. Often billed alongside Anahit Vardanyan, Kiaro and Timelapse. Next up: The Gate Club, Armenia on Sat 12 Dec.
 
@@ -18,4 +18,4 @@ kajo is an electronic artist based in Armenia, with 2 gigs on soundcheck across 
 
 Anahit Vardanyan, Kiaro, Timelapse
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kajo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kajo/)*

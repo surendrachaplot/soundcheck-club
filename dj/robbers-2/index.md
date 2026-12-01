@@ -1,6 +1,6 @@
 # Robbers
 
-Robbers is a Acid and Gabber artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at KABUL à GoGo, Utrecht on Sat, 13 Feb 2027.
+Robbers is a Acid and Gabber artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at KABUL à GoGo, Utrecht on Sat, 13 Feb 2027.
 
 Robbers is an acid and gabber artist based in Netherlands, with 2 gigs on soundcheck across Netherlands and Utrecht. Often billed alongside vexer, Sevenum Six and Stefan ZMK. Next up: KABUL à GoGo, Utrecht on Sat 13 Feb.
 
@@ -18,4 +18,4 @@ Robbers is an acid and gabber artist based in Netherlands, with 2 gigs on soundc
 
 vexer, Sevenum Six, Stefan ZMK
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/robbers-2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robbers-2/)*

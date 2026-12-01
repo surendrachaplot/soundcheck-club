@@ -1,8 +1,8 @@
 # Kowalski
 
-Kowalski is a music venue in Stuttgart with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Playgrnd 28 presents AKANN (Eden Thessaloniki)" on Fri, 4 Dec 2026.
+Kowalski is a music venue in Stuttgart with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Playgrnd 28 presents AKANN (Eden Thessaloniki)" on Fri, 4 Dec 2026.
 
-Kowalski is a music venue in Stuttgart listed on soundcheck. 7 upcoming gigs, with line-ups including Dilby, DJ Soulstar, Einmusik and Jochen Pash and 2 more. See dates, start times and who's playing. Kriegsbergstr. 28, 70174 Stuttgart, Germany.
+Kowalski is a music venue in Stuttgart listed on soundcheck. 7 upcoming gigs, with line-ups including Adi Dassler, Dilby, DJ Soulstar and Einmusik and 2 more. See dates, start times and who's playing. Kriegsbergstr. 28, 70174 Stuttgart, Germany.
 
 ## What's on
 
@@ -11,7 +11,7 @@ Kowalski is a music venue in Stuttgart listed on soundcheck. 7 upcoming gigs, wi
 | Fri, 4 Dec 2026 | Playgrnd 28 presents AKANN (Eden Thessaloniki) | Téodoro |
 | Sat, 5 Dec 2026 | Kowalski SATURDAYS - HOUSE EDITION | Jochen Pash |
 | Fri, 11 Dec 2026 | timeless with TOM NOVY & Soulstar | DJ Soulstar, Tom Novy |
-| Sat, 12 Dec 2026 | Kowalski SATURDAYS w/FABRICE, LO LEE, Adi Dassler, Pitri Heil |  |
+| Sat, 12 Dec 2026 | Kowalski SATURDAYS w/FABRICE, LO LEE, Adi Dassler, Pitri Heil | Adi Dassler |
 | Fri, 18 Dec 2026 | TRUE LOVE with Einmusik | Einmusik, Noah Shah |
 | Sat, 19 Dec 2026 | Kowalski SATURDAYS SPECIAL | Dilby, Mustafa Ismaeel |
 | Thu, 31 Dec 2026 | Silvester im Kowalski | Jochen Pash, Sayuri (GER) |
@@ -20,4 +20,4 @@ Kowalski is a music venue in Stuttgart listed on soundcheck. 7 upcoming gigs, wi
 
 Kriegsbergstr. 28, 70174 Stuttgart, Germany, Stuttgart
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/stuttgart/club/kowalski/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/stuttgart/club/kowalski/)*

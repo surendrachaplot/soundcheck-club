@@ -1,6 +1,6 @@
 # a.metz
 
-a.metz is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Universe Athens, Athens on Thu, 31 Dec 2026.
+a.metz is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Universe Athens, Athens on Thu, 31 Dec 2026.
 
 a.metz is a techno and electro artist based in Greece, with 55 gigs on soundcheck across Amsterdam, Athens and Thessaloniki. Often billed alongside Cirkle, Katra and Adam Des. Next up: Universe Athens, Athens on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ a.metz is a techno and electro artist based in Greece, with 55 gigs on soundchec
 
 Cirkle, Katra, Adam Des
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/a.metz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/a.metz/)*

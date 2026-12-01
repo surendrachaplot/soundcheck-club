@@ -1,6 +1,6 @@
-# RESISTANCE: Ultrastation Cosmic Force + Comrade Winston, Elisa Bee, Marthial, Kora Lyssa, cccre at Tempio del Futuro Perduto
+# RESISTANCE: Ultrastation Cosmic Force + Comrade Winston, Elisa Bee, Marthial, cccre at Tempio del Futuro Perduto
 
-RESISTANCE: Ultrastation Cosmic Force + Comrade Winston, Elisa Bee, Marthial, Kora Lyssa, cccre at Tempio del Futuro Perduto on Sat 12 Dec, Milan. 7 artists: cccre, Comrade Winston, Cosmic Force and Elisa Bee and 3 more. See the line-up on soundcheck.
+RESISTANCE: Ultrastation Cosmic Force + Comrade Winston, Elisa Bee, Marthial, cccre at Tempio del Futuro Perduto on Sat 12 Dec, Milan. 6 artists: cccre, Comrade Winston, Cosmic Force and Elisa Bee and 2 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -14,7 +14,6 @@ RESISTANCE: Ultrastation Cosmic Force + Comrade Winston, Elisa Bee, Marthial, Ko
 - Comrade Winston
 - Cosmic Force
 - Elisa Bee
-- Kora Lyssa
 - Marthial
 - Ultrastation
 

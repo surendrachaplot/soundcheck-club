@@ -1,14 +1,15 @@
 # Convextion
 
-Convextion is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Biltmore Cabaret, Vancouver on Fri, 4 Dec 2026.
+Convextion is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Biltmore Cabaret, Vancouver on Fri, 4 Dec 2026.
 
-Convextion is a techno and electro artist based in United States of America, with 22 gigs on soundcheck across Barcelona, Berlin, Croatia and Dallas/Fort Worth and 12 more. Often billed alongside E.R.P., Cygnus and Kudeki. Next up: Biltmore Cabaret, Vancouver on Fri 4 Dec.
+Convextion is a techno and electro artist based in United States of America, with 23 gigs on soundcheck across Barcelona, Berlin, Croatia and Dallas/Fort Worth and 13 more. Often billed alongside E.R.P., Cygnus and Kudeki. Next up: Biltmore Cabaret, Vancouver on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Biltmore Cabaret | Vancouver |
+| Thu, 31 Dec 2026 | Fünk | Mexico City |
 | Thu, 26 Aug 2027 | The Garden Tisno | Croatia |
 
 ## Recently played
@@ -26,4 +27,4 @@ Convextion is a techno and electro artist based in United States of America, wit
 
 E.R.P., Cygnus, Kudeki
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/convextion/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/convextion/)*

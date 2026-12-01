@@ -1,6 +1,6 @@
 # Cinna
 
-Cinna is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Decibel, Chicago on Sat, 5 Dec 2026.
+Cinna is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Decibel, Chicago on Sat, 5 Dec 2026.
 
 Cinna is a techno and house artist based in United States of America, with 14 gigs on soundcheck across Brussels, Chicago, Detroit and Paris. Often billed alongside Lowki, AA/XX and Amy Unland. Next up: Decibel, Chicago on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Cinna is a techno and house artist based in United States of America, with 14 gi
 
 Lowki, AA/XX, Amy Unland
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cinna/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cinna/)*

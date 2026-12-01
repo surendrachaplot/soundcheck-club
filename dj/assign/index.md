@@ -1,17 +1,18 @@
 # ASSIGN
 
-ASSIGN is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Fri, 27 Nov 2026. Next at Z Maruyama, Tokyo on Sat, 28 Nov 2026.
+ASSIGN is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at WOMB, Tokyo on Sun, 27 Dec 2026.
 
-ASSIGN is a drum & bass and techno artist based in Japan, with 6 gigs on soundcheck across Tokyo. Often billed alongside KEiTA, Maozon and Velocity. Next up: Z Maruyama, Tokyo on Sat 28 Nov.
+ASSIGN is a drum & bass and techno artist based in Japan, with 7 gigs on soundcheck across Tokyo. Often billed alongside KEiTA, Velocity and Maozon. Next up: WOMB, Tokyo on Sun 27 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Z Maruyama | Tokyo |
+| Sun, 27 Dec 2026 | WOMB | Tokyo |
 
 ## Recently played
 
+- Z Maruyama, Tokyo · Sat, 28 Nov 2026
 - R Lounge, Tokyo · Fri, 23 Oct 2026
 - WOMB, Tokyo · Wed, 21 Oct 2026
 - Twinboxakihabara, Tokyo · Fri, 11 Sept 2026
@@ -20,6 +21,6 @@ ASSIGN is a drum & bass and techno artist based in Japan, with 6 gigs on soundch
 
 ## Shares bills with
 
-KEiTA, Maozon, Velocity
+KEiTA, Velocity, Maozon
 
-*Updated Fri, 27 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/assign/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/assign/)*

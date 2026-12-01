@@ -1,6 +1,6 @@
 # Innellea
 
-Innellea is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Warehouse ZRH, Switzerland on Sat, 19 Dec 2026.
+Innellea is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Warehouse ZRH, Switzerland on Sat, 19 Dec 2026.
 
 Innellea is a techno and house artist based in Germany, with 162 gigs on soundcheck across Amsterdam, Antwerp, Athens and Auckland and 57 more. Often billed alongside Colyn, Mind Against and Adriatique. Next up: Warehouse ZRH, Switzerland on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Innellea is a techno and house artist based in Germany, with 162 gigs on soundch
 
 Colyn, Mind Against, Adriatique
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/innellea/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/innellea/)*

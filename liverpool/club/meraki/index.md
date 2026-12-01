@@ -1,6 +1,6 @@
 # Meraki
 
-Meraki is a music venue in Liverpool with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "The Flower Pot Company: Unearthed" on Fri, 11 Dec 2026.
+Meraki is a music venue in Liverpool with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "The Flower Pot Company: Unearthed" on Fri, 11 Dec 2026.
 
 Meraki is a music venue in Liverpool listed on soundcheck. 4 upcoming gigs, with line-ups including Binny, DAISY, Fat Neast and FKA Hardcore and 2 more. See dates, start times and who's playing. 3 Dickson St, Liverpool, L3 7EB, United Kingdom.
 
@@ -17,4 +17,4 @@ Meraki is a music venue in Liverpool listed on soundcheck. 4 upcoming gigs, with
 
 3 Dickson St, Liverpool, L3 7EB, United Kingdom, Liverpool
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/liverpool/club/meraki/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/liverpool/club/meraki/)*

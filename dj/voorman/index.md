@@ -1,6 +1,6 @@
 # Voorman
 
-Voorman is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Gare Porto, Porto on Sat, 12 Dec 2026.
+Voorman is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Gare Porto, Porto on Sat, 12 Dec 2026.
 
 Voorman is a techno and electronica artist based in Netherlands, with 2 gigs on soundcheck across Netherlands and Porto. Often billed alongside Jeans (NL), Marcal and Montse. Next up: Gare Porto, Porto on Sat 12 Dec.
 
@@ -18,4 +18,4 @@ Voorman is a techno and electronica artist based in Netherlands, with 2 gigs on 
 
 Jeans (NL), Marcal, Montse
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/voorman/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/voorman/)*

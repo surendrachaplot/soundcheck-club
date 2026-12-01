@@ -1,6 +1,6 @@
 # Being at Rolling Stock
 
-Being at Rolling Stock on Fri 15 Jan, London. 2 artists: XS BULLY and Yazmin (UK). Techno and Bass. See the line-up on soundcheck.
+Being at Rolling Stock on Fri 15 Jan, London. 4 artists: DUJOUR, XS BULLY, YAPATAK and Yazmin (UK). Techno and Bass. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,7 +10,9 @@ Being at Rolling Stock on Fri 15 Jan, London. 2 artists: XS BULLY and Yazmin (UK
 
 ## Line-up
 
+- DUJOUR (2)
 - XS BULLY
+- YAPATAK
 - Yazmin (UK)
 
 *Source: [soundcheck](https://soundcheck.club/e/2575190-being-at-rolling-stock/)*

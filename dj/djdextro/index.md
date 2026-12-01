@@ -1,6 +1,6 @@
 # DJ Dextro
 
-DJ Dextro is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Village Underground Lisboa, Lisbon on Sat, 19 Dec 2026.
+DJ Dextro is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Village Underground Lisboa, Lisbon on Sat, 19 Dec 2026.
 
 DJ Dextro is a techno and acid artist based in Portugal, with 36 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 16 more. Often billed alongside Marco Ramos, CESAR ALMENA and Tommy Wada. Next up: Village Underground Lisboa, Lisbon on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ DJ Dextro is a techno and acid artist based in Portugal, with 36 gigs on soundch
 
 Marco Ramos, CESAR ALMENA, Tommy Wada
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djdextro/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdextro/)*

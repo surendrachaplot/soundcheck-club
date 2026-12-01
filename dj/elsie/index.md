@@ -1,6 +1,6 @@
 # Elsie
 
-Elsie is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Night Cat, Melbourne on Sat, 5 Dec 2026.
+Elsie is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Night Cat, Melbourne on Sat, 5 Dec 2026.
 
 Elsie is a house and electronica artist based in Australia, with 42 gigs on soundcheck across Canberra, Melbourne and Victoria. Often billed alongside Babycino, Bridget Small and Zjoso. Next up: The Night Cat, Melbourne on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Elsie is a house and electronica artist based in Australia, with 42 gigs on soun
 
 Babycino, Bridget Small (2), Zjoso
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/elsie/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elsie/)*

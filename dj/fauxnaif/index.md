@@ -1,6 +1,6 @@
 # Faux Naif
 
-Faux Naif is a EBM and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The White Hotel, Manchester on Sat, 26 Dec 2026.
+Faux Naif is a EBM and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The White Hotel, Manchester on Sat, 26 Dec 2026.
 
 Faux Naif is an ebm and techno artist based in United Kingdom, with 48 gigs on soundcheck across Berlin, Glasgow, London and Manchester and 1 more. Often billed alongside Conor Thomas, Ireen Amnes and Tapefeed. Next up: The White Hotel, Manchester on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Faux Naif is an ebm and techno artist based in United Kingdom, with 48 gigs on s
 
 Conor Thomas, Ireen Amnes, Tapefeed
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fauxnaif/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fauxnaif/)*

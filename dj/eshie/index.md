@@ -1,6 +1,6 @@
 # Eshie
 
-Eshie is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Bossa Nova Civic Club, New York City on Sat, 5 Dec 2026.
+Eshie is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 5 Dec 2026.
 
 Eshie is a house and disco artist based in United States of America, with 20 gigs on soundcheck across London, New York City and Washington DC. Often billed alongside ATST, Amrisha and Babypufff. Next up: Bossa Nova Civic Club, New York City on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Eshie is a house and disco artist based in United States of America, with 20 gig
 
 ATST, Amrisha, Babypufff
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eshie/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eshie/)*

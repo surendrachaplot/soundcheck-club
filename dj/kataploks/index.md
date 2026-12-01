@@ -1,17 +1,19 @@
 # Kataploks
 
-Kataploks is a Trance and Progressive House artist with 1 upcoming gig listed on soundcheck as of Sun, 22 Nov 2026. Next at Luka, Seoul on Sun, 22 Nov 2026.
+Kataploks is a Trance and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lion Super Club, Seoul on Fri, 4 Dec 2026.
 
-Kataploks is a trance and progressive house artist based in South Korea, with 35 gigs on soundcheck across Seoul and South Korea. Often billed alongside Casepeat, Rubato and Kago Pengchi. Next up: Luka, Seoul on Sun 22 Nov.
+Kataploks is a trance and progressive house artist based in South Korea, with 37 gigs on soundcheck across Seoul and South Korea. Often billed alongside Casepeat, Rubato and Kago Pengchi. Next up: Lion Super Club, Seoul on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 22 Nov 2026 | Luka | Seoul |
+| Fri, 4 Dec 2026 | Lion Super Club | Seoul |
+| Sun, 6 Dec 2026 | Luka | Seoul |
 
 ## Recently played
 
+- Luka, Seoul · Sun, 22 Nov 2026
 - Lion Super Club, Seoul · Sat, 21 Nov 2026
 - TBA - Jacks Bar, South-korea · Sat, 14 Nov 2026
 - Ximxim Bar, Seoul · Sat, 7 Nov 2026
@@ -19,10 +21,9 @@ Kataploks is a trance and progressive house artist based in South Korea, with 35
 - Lion Super Club, Seoul · Sat, 17 Oct 2026
 - Luka, Seoul · Sun, 11 Oct 2026
 - Luka, Seoul · Sun, 27 Sept 2026
-- Luka, Seoul · Sun, 13 Sept 2026
 
 ## Shares bills with
 
 Casepeat, Rubato, Kago Pengchi
 
-*Updated Sun, 22 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kataploks/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kataploks/)*

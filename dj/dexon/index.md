@@ -1,6 +1,6 @@
 # Dexon
 
-Dexon is a Techno and Minimal artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Melkweg, Amsterdam on Tue, 1 Dec 2026.
+Dexon is a Techno and Minimal artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Melkweg, Amsterdam on Tue, 1 Dec 2026.
 
 Dexon is a techno and minimal artist based in Netherlands, with 205 gigs on soundcheck across Amsterdam. Often billed alongside Dauphin Åka, Inez Akker and Jayzo. Next up: Melkweg, Amsterdam on Tue 1 Dec.
 
@@ -32,4 +32,4 @@ Dexon is a techno and minimal artist based in Netherlands, with 205 gigs on soun
 
 Dauphin Åka, Inez Akker, Jayzo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dexon/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dexon/)*

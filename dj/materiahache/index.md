@@ -1,6 +1,6 @@
 # materia hache
 
-materia hache is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fabrique im Gängeviertel, Hamburg on Sat, 5 Dec 2026.
+materia hache is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fabrique im Gängeviertel, Hamburg on Sat, 5 Dec 2026.
 
 materia hache is a house and techno artist based in Spain, with 93 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Hamburg and 3 more. Often billed alongside Fluffi, Mamede and ilbroccolovolante. Next up: Fabrique im Gängeviertel, Hamburg on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ materia hache is a house and techno artist based in Spain, with 93 gigs on sound
 
 Fluffi, Mamede, ilbroccolovolante
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/materiahache/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/materiahache/)*

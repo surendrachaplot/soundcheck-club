@@ -1,6 +1,6 @@
 # S3PPA
 
-S3PPA is a House and Trance artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Toffler, Rotterdam on Fri, 4 Dec 2026.
+S3PPA is a House and Trance artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Toffler, Rotterdam on Fri, 4 Dec 2026.
 
 S3PPA is a house and trance artist based in Netherlands, with 36 gigs on soundcheck across Amsterdam, Antwerp, Copenhagen and Dublin and 10 more. Often billed alongside Gerardo Niva, DART and Fiene. Next up: Toffler, Rotterdam on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ S3PPA is a house and trance artist based in Netherlands, with 36 gigs on soundch
 
 Gerardo Niva, DART, Fiene
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/s3ppa/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/s3ppa/)*

@@ -1,6 +1,6 @@
 # Mad Professor
 
-Mad Professor is a Dub and Bass artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at La Souris Verte, West on Sat, 5 Dec 2026.
+Mad Professor is a Dub and Bass artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Souris Verte, West on Sat, 5 Dec 2026.
 
 Mad Professor is a dub and bass artist based in United Kingdom, with 82 gigs on soundcheck across Amsterdam, Austria, Bali and Barcelona and 46 more. Often billed alongside DjRUM, Tash LC and Tim Reaper. Next up: La Souris Verte, West on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Mad Professor is a dub and bass artist based in United Kingdom, with 82 gigs on 
 
 DjRUM, Tash LC, Tim Reaper
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/madprofessor/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/madprofessor/)*

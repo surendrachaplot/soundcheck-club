@@ -1,6 +1,6 @@
 # UNSEEN
 
-UNSEEN is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Dada Beijing, Beijing on Sat, 5 Dec 2026.
+UNSEEN is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Dada Beijing, Beijing on Sat, 5 Dec 2026.
 
 UNSEEN is a techno and tech house artist based in Azerbaijan, with 14 gigs on soundcheck across Beijing, Berlin, Copenhagen and Frankfurt and 3 more. Often billed alongside MILAN MILANO, Einmusik and ANDATA. Next up: Dada Beijing, Beijing on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ UNSEEN is a techno and tech house artist based in Azerbaijan, with 14 gigs on so
 
 MILAN MILANO, Einmusik, ANDATA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/unseen/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unseen/)*

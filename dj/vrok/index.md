@@ -1,6 +1,6 @@
 # vRok
 
-vRok is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Monarch, San Francisco/Oakland on Thu, 3 Dec 2026.
+vRok is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Monarch, San Francisco/Oakland on Thu, 3 Dec 2026.
 
 vRok is a house and techno artist based in United States of America, with 43 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Black Panda, HUFFY and Sammy Taylor. Next up: Monarch, San Francisco/Oakland on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ vRok is a house and techno artist based in United States of America, with 43 gig
 
 Black Panda, HUFFY, Sammy Taylor
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vrok/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vrok/)*

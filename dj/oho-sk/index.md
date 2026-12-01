@@ -1,6 +1,6 @@
 # Oho.
 
-Oho. is a Minimal Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at teller, Seoul on Sat, 5 Dec 2026.
+Oho. is a Minimal Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at teller, Seoul on Sat, 5 Dec 2026.
 
 Oho. is a minimal techno and tech house artist based in South Korea, with 74 gigs on soundcheck across Bangkok, Barcelona, London and Seoul and 2 more. Often billed alongside Lyumin, Krijka and Kibum. Next up: teller, Seoul on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Oho. is a minimal techno and tech house artist based in South Korea, with 74 gig
 
 Lyumin, Krijka, Kibum
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/oho-sk/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oho-sk/)*

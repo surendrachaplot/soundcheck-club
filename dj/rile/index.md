@@ -1,6 +1,6 @@
 # rilé
 
-rilé is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at H26, Cologne on Sat, 19 Dec 2026.
+rilé is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at H26, Cologne on Sat, 19 Dec 2026.
 
 rilé is a techno and dub techno artist based in Germany, with 12 gigs on soundcheck across Cologne, Dortmund / Essen, Düsseldorf and Munich and 1 more. Often billed alongside Jayat, Shrff and HWRD. Next up: H26, Cologne on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ rilé is a techno and dub techno artist based in Germany, with 12 gigs on soundc
 
 Jayat, Shrff, HWRD
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rile/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rile/)*

@@ -1,6 +1,6 @@
 # TRAUM
 
-TRAUM is a music venue in Antwerp with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Freed with Conducta (UK) & Ineffekt (NL)" on Fri, 4 Dec 2026.
+TRAUM is a music venue in Antwerp with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Freed with Conducta (UK) & Ineffekt (NL)" on Fri, 4 Dec 2026.
 
 TRAUM is a music venue in Antwerp listed on soundcheck. 9 upcoming gigs, with line-ups including Alexander Koning, Bermio, Conducta and cyvira and 2 more. See dates, start times and who's playing.
 
@@ -18,4 +18,4 @@ TRAUM is a music venue in Antwerp listed on soundcheck. 9 upcoming gigs, with li
 | Thu, 31 Dec 2026 | Traum: NYE (12-Hour Rave) |  |
 | Sat, 2 Jan 2027 | Klank: Sam Paganini, JUWLZ, Notoir, Bermio | Bermio, JUWLZ, Notoir, Sam Paganini |
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/antwerp/club/traum/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/antwerp/club/traum/)*

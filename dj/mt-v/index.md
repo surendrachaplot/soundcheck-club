@@ -1,6 +1,6 @@
 # MT-V
 
-MT-V is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at MONKEY LOVE, Warsaw on Fri, 4 Dec 2026.
+MT-V is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at MONKEY LOVE, Warsaw on Fri, 4 Dec 2026.
 
 MT-V is a house and tech house artist based in Poland, with 45 gigs on soundcheck across Hamburg, Krakow and Warsaw. Often billed alongside Abrew, Kobayashkn and Easy Audio. Next up: MONKEY LOVE, Warsaw on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ MT-V is a house and tech house artist based in Poland, with 45 gigs on soundchec
 
 Abrew, Kobayashkn, Easy Audio
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mt-v/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mt-v/)*

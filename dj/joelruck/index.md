@@ -1,14 +1,14 @@
 # Joël Ruck
 
-Joël Ruck is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Südpol, Hamburg on Fri, 27 Nov 2026.
+Joël Ruck is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Golden Gate, Berlin on Fri, 4 Dec 2026.
 
-Joël Ruck is a house and minimal artist based in Germany, with 15 gigs on soundcheck across Hamburg and Switzerland. Often billed alongside MELINA, ple:xy and A.B.U.. Next up: Südpol, Hamburg on Fri 27 Nov.
+Joël Ruck is a house and minimal artist based in Germany, with 16 gigs on soundcheck across Berlin, Hamburg and Switzerland. Often billed alongside MELINA, ple:xy and A.B.U.. Next up: Golden Gate, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Südpol | Hamburg |
+| Fri, 4 Dec 2026 | Golden Gate | Berlin |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Joël Ruck is a house and minimal artist based in Germany, with 15 gigs on sound
 
 MELINA (3), ple:xy, A.B.U.
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joelruck/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joelruck/)*

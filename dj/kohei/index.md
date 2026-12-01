@@ -1,6 +1,6 @@
 # Kohei
 
-Kohei is a Minimal and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Enter Shibuya, Tokyo on Wed, 2 Dec 2026.
+Kohei is a Minimal and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Enter Shibuya, Tokyo on Wed, 2 Dec 2026.
 
 Kohei is a minimal and techno artist based in Japan, with 84 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside AOKI takamasa, Shingo and ONO. Next up: Enter Shibuya, Tokyo on Wed 2 Dec.
 
@@ -26,4 +26,4 @@ Kohei is a minimal and techno artist based in Japan, with 84 gigs on soundcheck 
 
 AOKI takamasa, Shingo, ONO (3)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kohei/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kohei/)*

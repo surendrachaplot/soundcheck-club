@@ -1,13 +1,14 @@
 # Que Sakamoto
 
-Que Sakamoto is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Disco Eddie's, Tokyo on Wed, 23 Dec 2026.
+Que Sakamoto is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Haven, Byron Bay on Sat, 5 Dec 2026.
 
-Que Sakamoto is a house and techno artist based in Japan, with 81 gigs on soundcheck across Barcelona, Beijing, Berlin and Bogotá and 29 more. Often billed alongside Cabanne, Carl H and Giu Nunez. Next up: Disco Eddie's, Tokyo on Wed 23 Dec.
+Que Sakamoto is a house and techno artist based in Japan, with 82 gigs on soundcheck across Barcelona, Beijing, Berlin and Bogotá and 30 more. Often billed alongside Cabanne, Carl H and Giu Nunez. Next up: Haven, Byron Bay on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Haven | Byron Bay |
 | Wed, 23 Dec 2026 | Disco Eddie's | Tokyo |
 | Thu, 26 Aug 2027 | The Garden Tisno | Croatia |
 
@@ -26,4 +27,4 @@ Que Sakamoto is a house and techno artist based in Japan, with 81 gigs on soundc
 
 Cabanne, Carl H, Giu Nunez
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/quesakamoto/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/quesakamoto/)*

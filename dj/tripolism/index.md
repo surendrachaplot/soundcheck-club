@@ -1,6 +1,6 @@
 # Tripolism
 
-Tripolism is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Moon Warsaw, Warsaw on Sat, 5 Dec 2026.
+Tripolism is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Moon Warsaw, Warsaw on Sat, 5 Dec 2026.
 
 Tripolism is a house and afro house artist based in Denmark, with 86 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 30 more. Often billed alongside WhoMadeWho, Bedouin and meera (NO). Next up: Moon Warsaw, Warsaw on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Tripolism is a house and afro house artist based in Denmark, with 86 gigs on sou
 
 WhoMadeWho, Bedouin, meera (NO)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tripolism/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tripolism/)*

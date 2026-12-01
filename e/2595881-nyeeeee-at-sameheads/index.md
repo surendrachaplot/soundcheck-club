@@ -1,6 +1,6 @@
 # NYEEEEE at Sameheads
 
-NYEEEEE at Sameheads on Thu 31 Dec, Berlin. 3 artists: Hara Katsiki, HiTOMi and Richii. See the line-up on soundcheck.
+NYEEEEE at Sameheads on Thu 31 Dec, Berlin. 4 artists: Hara Katsiki, HiTOMi, Paty Vapor and Richii. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,6 +12,7 @@ NYEEEEE at Sameheads on Thu 31 Dec, Berlin. 3 artists: Hara Katsiki, HiTOMi and 
 
 - Hara Katsiki
 - HiTOMi
+- Paty Vapor
 - Richii
 
 *Source: [soundcheck](https://soundcheck.club/e/2595881-nyeeeee-at-sameheads/)*

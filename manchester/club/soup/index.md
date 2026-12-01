@@ -1,6 +1,6 @@
 # Soup
 
-Soup is a music venue in Manchester with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Happy Sticks(mas) £3 TICKET , SOULFUL HOUSE + DISCO FUNDRAISER" on Thu, 3 Dec 2026.
+Soup is a music venue in Manchester with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Happy Sticks(mas) £3 TICKET , SOULFUL HOUSE + DISCO FUNDRAISER" on Thu, 3 Dec 2026.
 
 Soup is a music venue in Manchester listed on soundcheck. 9 upcoming gigs, with line-ups including Bobby Scallop, Cowper, Fenton Haslam and Frank Haag and 2 more. See dates, start times and who's playing. 31-33 Spear Street, Manchester, M1 1DF, United Kingdom.
 
@@ -22,4 +22,4 @@ Soup is a music venue in Manchester listed on soundcheck. 9 upcoming gigs, with 
 
 31-33 Spear Street, Manchester, M1 1DF, United Kingdom, Manchester
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/soup/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/soup/)*

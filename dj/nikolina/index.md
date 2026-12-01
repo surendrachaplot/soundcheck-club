@@ -1,14 +1,13 @@
 # Nikolina
 
-Nikolina is a Techno and Trance artist with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Music Station, Lisbon on Mon, 30 Nov 2026.
+Nikolina is a Techno and Trance artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hansemesse, Rostock, Mecklenburg-vorpommern on Fri, 4 Dec 2026.
 
-Nikolina is a techno and trance artist based in United Kingdom, with 133 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 62 more. Often billed alongside Restricted, Onlynumbers and Vendex. Next up: Music Station, Lisbon on Mon 30 Nov.
+Nikolina is a techno and trance artist based in United Kingdom, with 133 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 62 more. Often billed alongside Restricted, Onlynumbers and Vendex. Next up: Hansemesse, Rostock, Mecklenburg Vorpommern on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Mon, 30 Nov 2026 | Music Station | Lisbon |
 | Fri, 4 Dec 2026 | Hansemesse, Rostock | Mecklenburg-vorpommern |
 | Sat, 5 Dec 2026 | Maimarkthalle | Mannheim |
 | Sat, 5 Dec 2026 | Zenith - Die Kulturhalle | Munich |
@@ -21,6 +20,7 @@ Nikolina is a techno and trance artist based in United Kingdom, with 133 gigs on
 
 ## Recently played
 
+- Music Station, Lisbon · Mon, 30 Nov 2026
 - Edelfettwerk, Hamburg · Sat, 14 Nov 2026
 - TBA - 131 McCormack St., Toronto · Fri, 30 Oct 2026
 - Travis County Exposition Center, Austin · Fri, 30 Oct 2026
@@ -28,10 +28,9 @@ Nikolina is a techno and trance artist based in United Kingdom, with 133 gigs on
 - TBA - XOX Arena, Kuala Lumpur · Sat, 3 Oct 2026
 - Etko, Cyprus · Fri, 25 Sept 2026
 - Bootshaus, Cologne · Fri, 25 Sept 2026
-- Bootshaus, Cologne · Fri, 25 Sept 2026
 
 ## Shares bills with
 
 Restricted, Onlynumbers, Vendex
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nikolina/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikolina/)*

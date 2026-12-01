@@ -1,6 +1,6 @@
 # Randy Peterson
 
-Randy Peterson is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Timber Loft, London on Sat, 5 Dec 2026.
+Randy Peterson is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Timber Loft, London on Sat, 5 Dec 2026.
 
 Randy Peterson is a deep house and house artist based in United Kingdom, with 6 gigs on soundcheck across London. Often billed alongside Jamesey, Leigh Howlett and Matt L-S. Next up: The Timber Loft, London on Sat 5 Dec.
 
@@ -22,4 +22,4 @@ Randy Peterson is a deep house and house artist based in United Kingdom, with 6 
 
 Jamesey, Leigh Howlett, Matt L-S
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/randypeterson/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/randypeterson/)*

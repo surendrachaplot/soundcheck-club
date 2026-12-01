@@ -1,6 +1,6 @@
 # OCTAGON TUESDAY at SEL OCTAGON TOKYO
 
-OCTAGON TUESDAY at SEL OCTAGON TOKYO on Tue 29 Dec, Tokyo. 4 artists: kazuma, Lemi, V I V I D and WATARU. Electro and Club. See the line-up on soundcheck.
+OCTAGON TUESDAY at SEL OCTAGON TOKYO on Tue 29 Dec, Tokyo. 3 artists: Lemi, V I V I D and WATARU. Electro and Club. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,7 +10,6 @@ OCTAGON TUESDAY at SEL OCTAGON TOKYO on Tue 29 Dec, Tokyo. 4 artists: kazuma, Le
 
 ## Line-up
 
-- kazuma
 - Lemi
 - V I V I D
 - WATARU

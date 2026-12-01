@@ -1,6 +1,6 @@
 # JD (4)
 
-JD (4) is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Solace, Melbourne on Fri, 11 Dec 2026.
+JD (4) is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Solace, Melbourne on Fri, 11 Dec 2026.
 
 JD is a techno and tech house artist based in Australia, with 18 gigs on soundcheck across Melbourne. Often billed alongside Charlotte Rooney, Ricky Nord and Afrodisiac. Next up: Solace, Melbourne on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ JD is a techno and tech house artist based in Australia, with 18 gigs on soundch
 
 Charlotte Rooney, Ricky Nord, Afrodisiac
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jd-4/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jd-4/)*

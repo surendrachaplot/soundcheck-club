@@ -1,6 +1,6 @@
 # Nicol
 
-Nicol is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bien Public, Bordeaux on Fri, 4 Dec 2026.
+Nicol is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bien Public, Bordeaux on Fri, 4 Dec 2026.
 
 Nicol is a techno and house artist based in France, with 82 gigs on soundcheck across Berlin, Bordeaux, Dundee and Lyon and 3 more. Often billed alongside Ceyda Yagiz, Aubry and PEPIITA. Next up: Bien Public, Bordeaux on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Nicol is a techno and house artist based in France, with 82 gigs on soundcheck a
 
 Ceyda Yagiz, Aubry, PEPIITA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nicol/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nicol/)*

@@ -1,6 +1,6 @@
 # Nicolas Julian
 
-Nicolas Julian is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hansemesse, Rostock, Mecklenburg-vorpommern on Fri, 4 Dec 2026.
+Nicolas Julian is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hansemesse, Rostock, Mecklenburg-vorpommern on Fri, 4 Dec 2026.
 
 Nicolas Julian is a techno and trance artist based in Germany, with 126 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 53 more. Often billed alongside NOTMYTYPE, IGDA and A.N.I.. Next up: Hansemesse, Rostock, Mecklenburg Vorpommern on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Nicolas Julian is a techno and trance artist based in Germany, with 126 gigs on 
 
 NOTMYTYPE (2), IGDA, A.N.I.
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nicolasjulian/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nicolasjulian/)*

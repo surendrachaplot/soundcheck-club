@@ -1,6 +1,6 @@
 # Steph (A Deeper Groove)
 
-Steph (A Deeper Groove) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Pen And Pencil, Manchester on Sat, 27 Feb 2027.
+Steph (A Deeper Groove) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Pen And Pencil, Manchester on Sat, 27 Feb 2027.
 
 Steph (A Deeper Groove) is a house and techno artist based in United Kingdom, with 13 gigs on soundcheck across Athens, Austin, Glasgow and Manchester and 1 more. Often billed alongside JOC (A Deeper Groove), Chris Hewitt and Gary Beck. Next up: The Pen And Pencil, Manchester on Sat 27 Feb.
 
@@ -26,4 +26,4 @@ Steph (A Deeper Groove) is a house and techno artist based in United Kingdom, wi
 
 JOC (A Deeper Groove), Chris Hewitt, Gary Beck
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/stephadeepergroove/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stephadeepergroove/)*

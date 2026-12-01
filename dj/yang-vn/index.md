@@ -1,14 +1,15 @@
 # Yang (VN)
 
-Yang (VN) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Unmute, Hanoi on Sat, 5 Dec 2026.
+Yang (VN) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Unmute, Hanoi on Sat, 5 Dec 2026.
 
-Yang (VN) is a techno and house artist based in Vietnam, with 49 gigs on soundcheck across Hanoi. Often billed alongside CONG, Kway and dMb (VN). Next up: Unmute, Hanoi on Sat 5 Dec.
+Yang (VN) is a techno and house artist based in Vietnam, with 50 gigs on soundcheck across Hanoi. Often billed alongside CONG, Kway and dMb (VN). Next up: Unmute, Hanoi on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Unmute | Hanoi |
+| Thu, 31 Dec 2026 | Unmute | Hanoi |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Yang (VN) is a techno and house artist based in Vietnam, with 49 gigs on soundch
 
 CONG, Kway, dMb (VN)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yang-vn/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yang-vn/)*

@@ -1,6 +1,6 @@
 # Outer Heaven
 
-Outer Heaven is a music venue in New York City with 15 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Outer Heaven presents: Bruno Limma" on Wed, 2 Dec 2026.
+Outer Heaven is a music venue in New York City with 15 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Outer Heaven presents: Bruno Limma" on Wed, 2 Dec 2026.
 
 Outer Heaven is a music venue in New York City listed on soundcheck. 15 upcoming gigs, with line-ups including AGELESS, Amelia Holt, Bruno Limma and Bushwacka! and 2 more. See dates, start times and who's playing. 191 Chrystie Street, New York, NY 10002.
 
@@ -14,8 +14,8 @@ Outer Heaven is a music venue in New York City listed on soundcheck. 15 upcoming
 | Sat, 5 Dec 2026 | Outer Heaven presents: Jack Mulqueen | Jack Mulqueen |
 | Wed, 9 Dec 2026 | Outer Heaven presents: Kurilo | Kurilo |
 | Thu, 10 Dec 2026 | Outer Heaven presents: Eric Duncan | Eric Duncan |
-| Fri, 11 Dec 2026 | Outer Heaven presents: Jack Mulqueen - CAMILLA | CAMILLA, Jack Mulqueen |
-| Sat, 12 Dec 2026 | Karnak On Acid: Secret Guest / Der | Karnak On Acid |
+| Fri, 11 Dec 2026 | Karnak On Acid | Karnak On Acid |
+| Sat, 12 Dec 2026 | Outer Heaven presents: Red Axes | Red Axes, Tolga |
 | Wed, 16 Dec 2026 | Out The Bag presents: Choukroun b2b Monk | Monk (2) |
 | Thu, 17 Dec 2026 | Not So Static (re)launch: Ky William | Ky William |
 
@@ -23,4 +23,4 @@ Outer Heaven is a music venue in New York City listed on soundcheck. 15 upcoming
 
 191 Chrystie Street, New York, NY 10002, New York City
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/outer-heaven/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/outer-heaven/)*

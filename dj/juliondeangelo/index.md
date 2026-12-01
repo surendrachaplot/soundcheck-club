@@ -1,6 +1,6 @@
 # Julion De'Angelo
 
-Julion De'Angelo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Strange Brew, Bristol on Sat, 5 Dec 2026.
+Julion De'Angelo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Strange Brew, Bristol on Sat, 5 Dec 2026.
 
 Julion De'Angelo is a house and techno artist based in United States of America, with 56 gigs on soundcheck across Amsterdam, Berlin, Bristol and Chicago and 9 more. Often billed alongside Meftah, Whodat and CTRLZORA. Next up: Strange Brew, Bristol on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Julion De'Angelo is a house and techno artist based in United States of America,
 
 Meftah, Whodat, CTRLZORA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/juliondeangelo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juliondeangelo/)*

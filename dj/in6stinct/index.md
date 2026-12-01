@@ -1,6 +1,6 @@
 # IN6STINCT
 
-IN6STINCT is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Studio 60, Miami on Fri, 18 Dec 2026.
+IN6STINCT is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Studio 60, Miami on Fri, 18 Dec 2026.
 
 IN6STINCT is a techno and industrial artist based in United States of America, with 5 gigs on soundcheck across Miami. Often billed alongside DomnRob, Franky De Rey and Dadrev. Next up: Studio 60, Miami on Fri 18 Dec.
 
@@ -21,4 +21,4 @@ IN6STINCT is a techno and industrial artist based in United States of America, w
 
 DomnRob, Franky De Rey, Dadrev
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/in6stinct/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/in6stinct/)*

@@ -1,6 +1,6 @@
 # jiyun kim
 
-jiyun kim is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Paloma, Berlin on Fri, 4 Dec 2026.
+jiyun kim is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Paloma, Berlin on Fri, 4 Dec 2026.
 
 jiyun kim is a house and deep house artist based in Germany, with 40 gigs on soundcheck across Barcelona, Berlin, Detroit and New York City and 1 more. Often billed alongside Ana Molina, Carl Bergé and Lavan. Next up: Paloma, Berlin on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ jiyun kim is a house and deep house artist based in Germany, with 40 gigs on sou
 
 Ana Molina, Carl Bergé, Lavan
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jiyunkim/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jiyunkim/)*

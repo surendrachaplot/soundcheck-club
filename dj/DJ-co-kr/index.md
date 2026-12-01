@@ -1,13 +1,14 @@
 # DJ Co.kr
 
-DJ Co.kr is a Club and Bass artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Club Magno, Madrid on Thu, 10 Dec 2026.
+DJ Co.kr is a Club and Bass artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bolero, Seoul on Sat, 5 Dec 2026.
 
-DJ Co.kr is a club and bass artist based in South Korea, with 188 gigs on soundcheck across Bangkok, Barcelona, Beijing and Berlin and 10 more. Often billed alongside bojvck, ANDOW and Ligrye. Next up: Club Magno, Madrid on Thu 10 Dec.
+DJ Co.kr is a club and bass artist based in South Korea, with 189 gigs on soundcheck across Bangkok, Barcelona, Beijing and Berlin and 10 more. Often billed alongside bojvck, ANDOW and Ligrye. Next up: Bolero, Seoul on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Bolero | Seoul |
 | Thu, 10 Dec 2026 | Club Magno | Madrid |
 | Sat, 12 Dec 2026 | Razzmatazz | Barcelona |
 
@@ -26,4 +27,4 @@ DJ Co.kr is a club and bass artist based in South Korea, with 188 gigs on soundc
 
 bojvck, ANDOW, Ligrye
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/DJ-co-kr/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/DJ-co-kr/)*

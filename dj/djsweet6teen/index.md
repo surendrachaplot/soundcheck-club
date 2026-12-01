@@ -1,8 +1,8 @@
 # dj sweet6teen
 
-dj sweet6teen is a House and Techno artist with 13 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Wigwam, Dublin on Fri, 11 Dec 2026.
+dj sweet6teen is a House and Techno artist with 14 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Wigwam, Dublin on Fri, 11 Dec 2026.
 
-dj sweet6teen is a house and techno artist based in Germany, with 278 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 61 more. Often billed alongside Angel D'lite, Peach and Gene On Earth. Next up: Wigwam, Dublin on Fri 11 Dec.
+dj sweet6teen is a house and techno artist based in Germany, with 279 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 62 more. Often billed alongside Angel D'lite, Peach and Gene On Earth. Next up: Wigwam, Dublin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -19,7 +19,7 @@ dj sweet6teen is a house and techno artist based in Germany, with 278 gigs on so
 | Sat, 27 Feb 2027 | Mudgeeraba Showground | Gold-coast |
 | Fri, 5 Mar 2027 | Moyston | Melbourne |
 | Sat, 29 May 2027 | The Pitt Market | Edinburgh |
-| Wed, 7 Jul 2027 | The Garden Tisno | Croatia |
+| Thu, 10 Jun 2027 | Kasteel De Berckt | Netherlands |
 
 ## Recently played
 
@@ -36,4 +36,4 @@ dj sweet6teen is a house and techno artist based in Germany, with 278 gigs on so
 
 Angel D'lite, Peach, Gene On Earth
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djsweet6teen/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsweet6teen/)*

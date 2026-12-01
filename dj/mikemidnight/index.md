@@ -1,13 +1,14 @@
 # Mike Midnight
 
-Mike Midnight is a Downtempo and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Medane Beach, Croatia on Thu, 17 Jun 2027.
+Mike Midnight is a Downtempo and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Miscellania, Melbourne on Fri, 18 Dec 2026.
 
-Mike Midnight is a downtempo and electronica artist based in Australia, with 49 gigs on soundcheck across Athens, Berlin, Bologna and Copenhagen and 14 more. Often billed alongside Paper-Cuts, Roza Terenzi and Miscmeg. Next up: Medane Beach, Croatia on Thu 17 Jun.
+Mike Midnight is a downtempo and electronica artist based in Australia, with 50 gigs on soundcheck across Athens, Berlin, Bologna and Copenhagen and 14 more. Often billed alongside Paper-Cuts, Roza Terenzi and Miscmeg. Next up: Miscellania, Melbourne on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 18 Dec 2026 | Miscellania | Melbourne |
 | Thu, 17 Jun 2027 | Medane Beach | Croatia |
 
 ## Recently played
@@ -25,4 +26,4 @@ Mike Midnight is a downtempo and electronica artist based in Australia, with 49 
 
 Paper-Cuts, Roza Terenzi, Miscmeg
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mikemidnight/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikemidnight/)*

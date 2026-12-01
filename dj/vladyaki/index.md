@@ -1,6 +1,6 @@
 # Vlad Yaki
 
-Vlad Yaki is a Techno and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Ritter Butzke, Berlin on Sat, 5 Dec 2026.
+Vlad Yaki is a Techno and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ritter Butzke, Berlin on Sat, 5 Dec 2026.
 
 Vlad Yaki is a techno and progressive house artist based in Ukraine, with 88 gigs on soundcheck across Berlin, Hamburg, Ljubljana and Prague. Often billed alongside Bøgen, Lirity and Pascale Voltaire. Next up: Ritter Butzke, Berlin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Vlad Yaki is a techno and progressive house artist based in Ukraine, with 88 gig
 
 Bøgen, Lirity, Pascale Voltaire
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vladyaki/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vladyaki/)*

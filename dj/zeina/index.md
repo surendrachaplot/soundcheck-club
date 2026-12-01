@@ -1,6 +1,6 @@
 # Zeina
 
-Zeina is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Sat, 19 Dec 2026.
+Zeina is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at fabric, London on Sat, 19 Dec 2026.
 
 Zeina is a house and techno artist based in Egypt, with 55 gigs on soundcheck across Amsterdam, Berlin, Boston and Colombia and 16 more. Often billed alongside O.BEE, Mari.te and Omar Fayyad. Next up: fabric, London on Sat 19 Dec.
 
@@ -28,4 +28,4 @@ Zeina is a house and techno artist based in Egypt, with 55 gigs on soundcheck ac
 
 O.BEE, Mari.te, Omar Fayyad
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zeina/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zeina/)*

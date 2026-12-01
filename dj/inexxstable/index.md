@@ -1,6 +1,6 @@
 # INEXXSTABLE
 
-INEXXSTABLE is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Razzmatazz, Barcelona on Sat, 12 Dec 2026.
+INEXXSTABLE is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 12 Dec 2026.
 
 INEXXSTABLE is a house and techno artist based in Spain, with 121 gigs on soundcheck across Barcelona, Belgrade and Berlin. Often billed alongside CLANDESTINE, Cucut and Brieela. Next up: Razzmatazz, Barcelona on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ INEXXSTABLE is a house and techno artist based in Spain, with 121 gigs on soundc
 
 CLANDESTINE (2), Cucut, Brieela
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/inexxstable/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inexxstable/)*

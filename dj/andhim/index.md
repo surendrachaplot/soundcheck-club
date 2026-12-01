@@ -1,6 +1,6 @@
 # Andhim
 
-Andhim is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Pacha, Munich on Sat, 5 Dec 2026.
+Andhim is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Pacha, Munich on Sat, 5 Dec 2026.
 
 Andhim is a house and techno artist based in Germany, with 131 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 40 more. Often billed alongside Rafael Da Cruz, Claptone and HOSH. Next up: Pacha, Munich on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Andhim is a house and techno artist based in Germany, with 131 gigs on soundchec
 
 Rafael Da Cruz, Claptone, HOSH
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/andhim/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andhim/)*

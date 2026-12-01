@@ -1,6 +1,6 @@
 # Etherwood
 
-Etherwood is a Drum & Bass and Jungle artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at MÄX, Zurich on Sat, 19 Dec 2026.
+Etherwood is a Drum & Bass and Jungle artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at MÄX, Zurich on Sat, 19 Dec 2026.
 
 Etherwood is a drum & bass and jungle artist based in United Kingdom, with 40 gigs on soundcheck across Adelaide, Auckland, Barcelona and Berlin and 19 more. Often billed alongside Hugh Hardie, Fred V and Camo & Krooked. Next up: MÄX, Zurich on Sat 19 Dec.
 
@@ -27,4 +27,4 @@ Etherwood is a drum & bass and jungle artist based in United Kingdom, with 40 gi
 
 Hugh Hardie, Fred V, Camo & Krooked
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/etherwood/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/etherwood/)*

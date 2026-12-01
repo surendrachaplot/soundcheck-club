@@ -1,6 +1,6 @@
 # maniac&me
 
-maniac&me is a Minimal and House artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Minimal Bar, Berlin on Wed, 2 Dec 2026.
+maniac&me is a Minimal and House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Minimal Bar, Berlin on Wed, 2 Dec 2026.
 
 maniac&me is a minimal and house artist based in Germany, with 98 gigs on soundcheck across Berlin and Rome. Often billed alongside Sciarada, CL-ljud and Anthony Georges Patrice. Next up: Minimal Bar, Berlin on Wed 2 Dec.
 
@@ -31,4 +31,4 @@ maniac&me is a minimal and house artist based in Germany, with 98 gigs on soundc
 
 Sciarada, CL-ljud, Anthony Georges Patrice
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maniacme/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maniacme/)*

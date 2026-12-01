@@ -1,6 +1,6 @@
 # hiff
 
-hiff is a Industrial and Experimental artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at p.ara, Bremen on Sat, 5 Dec 2026.
+hiff is a Industrial and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at p.ara, Bremen on Sat, 5 Dec 2026.
 
 hiff is an industrial and experimental artist based in Germany, with 3 gigs on soundcheck across Bremen and Vienna. Often billed alongside Ariane V, Ben Gomori and Cynthia Matisse. Next up: p.ara, Bremen on Sat 5 Dec.
 
@@ -19,4 +19,4 @@ hiff is an industrial and experimental artist based in Germany, with 3 gigs on s
 
 Ariane V, Ben Gomori, Cynthia Matisse
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hiff/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hiff/)*

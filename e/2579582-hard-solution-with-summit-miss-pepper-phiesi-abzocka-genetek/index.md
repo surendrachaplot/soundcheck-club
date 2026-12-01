@@ -1,6 +1,6 @@
 # HARD SOLUTION with SUMMIT • MISS PEPPER • PHIESI&ABZOCKA • GENETekk • SLEDGE at M-BIA
 
-HARD SOLUTION with SUMMIT • MISS PEPPER • PHIESI&ABZOCKA • GENETekk • SLEDGE at M-BIA on Fri 4 Dec, Berlin. 7 artists: Sei A, Techno Frühstück, Tekk and Tekk DJ'z and 3 more. Techno and Hardcore. See the line-up on soundcheck.
+HARD SOLUTION with SUMMIT • MISS PEPPER • PHIESI&ABZOCKA • GENETekk • SLEDGE at M-BIA on Fri 4 Dec, Berlin. 11 artists: Andy C, DJ Q, Mau P and Nene H and 7 more. Techno and Hardcore. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,10 @@ HARD SOLUTION with SUMMIT • MISS PEPPER • PHIESI&ABZOCKA • GENETekk • SL
 
 ## Line-up
 
+- Andy C
+- DJ Q
+- Mau P
+- Nene H
 - Sei A
 - Techno Frühstück
 - Tekk

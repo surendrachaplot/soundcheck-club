@@ -1,6 +1,6 @@
 # Headhunterz
 
-Headhunterz is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Open Beatz Festival, Bavaria on Fri, 23 Jul 2027.
+Headhunterz is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Open Beatz Festival, Bavaria on Fri, 23 Jul 2027.
 
 Headhunterz is an electro and techno artist based in Netherlands, with 8 gigs on soundcheck across Amsterdam, Bavaria, Berlin and Glasgow and 3 more. Often billed alongside Wildstylez, Code Black and Act of Rage. Next up: Open Beatz Festival, Bavaria on Fri 23 Jul.
 
@@ -24,4 +24,4 @@ Headhunterz is an electro and techno artist based in Netherlands, with 8 gigs on
 
 Wildstylez, Code Black, Act of Rage
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/headhunterz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/headhunterz/)*

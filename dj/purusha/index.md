@@ -1,6 +1,6 @@
 # Purusha
 
-Purusha is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Synthasia Chamber, Seoul on Sat, 19 Dec 2026.
+Purusha is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Synthasia Chamber, Seoul on Sat, 19 Dec 2026.
 
 Purusha is a techno and industrial artist based in South Korea, with 95 gigs on soundcheck across Hong Kong, Seoul, Tokyo and Vienna. Often billed alongside DJ SIN, SIJIN and ComaRobot. Next up: Synthasia Chamber, Seoul on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Purusha is a techno and industrial artist based in South Korea, with 95 gigs on 
 
 DJ SIN, SIJIN, ComaRobot
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/purusha/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/purusha/)*

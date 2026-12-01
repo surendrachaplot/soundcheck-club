@@ -1,6 +1,6 @@
 # TOUMIYA
 
-TOUMIYA is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Numm, Tokyo on Mon, 21 Dec 2026.
+TOUMIYA is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Numm, Tokyo on Mon, 21 Dec 2026.
 
 TOUMIYA is a techno and acid artist based in Japan, with 3 gigs on soundcheck across Tokyo. Often billed alongside 35DH-1, AMIDAdrive and KaterUnser. Next up: Numm, Tokyo on Mon 21 Dec.
 
@@ -19,4 +19,4 @@ TOUMIYA is a techno and acid artist based in Japan, with 3 gigs on soundcheck ac
 
 35DH-1, AMIDAdrive, KaterUnser
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/toumiya/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toumiya/)*

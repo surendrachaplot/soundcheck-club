@@ -1,6 +1,6 @@
 # DIANA
 
-DIANA is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Electronic Music Division Rome, Rome on Sat, 26 Dec 2026.
+DIANA is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Electronic Music Division Rome, Rome on Sat, 26 Dec 2026.
 
 DIANA is a house and electronica artist based in Italy, with 38 gigs on soundcheck across Barcelona, Berlin, Boston and Dresden and 3 more. Often billed alongside Lorenzo Dada, Leo Benassi and MANZI!. Next up: Electronic Music Division Rome, Rome on Sat 26 Dec.
 
@@ -13,7 +13,7 @@ DIANA is a house and electronica artist based in Italy, with 38 gigs on soundche
 ## Recently played
 
 - Balagan Roma, Rome · Fri, 20 Nov 2026
-- TBA - Electronic Music Division , Rome · Wed, 4 Nov 2026
+- Electronic Music Division Rome, Rome · Wed, 4 Nov 2026
 - TBA - Electronic Music Division , Rome · Wed, 7 Oct 2026
 - Balagan Roma, Rome · Fri, 18 Sept 2026
 - The Chemist, Boston · Fri, 11 Sept 2026
@@ -25,4 +25,4 @@ DIANA is a house and electronica artist based in Italy, with 38 gigs on soundche
 
 Lorenzo Dada, Leo Benassi, MANZI!
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/diana/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diana/)*

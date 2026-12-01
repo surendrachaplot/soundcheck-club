@@ -1,14 +1,15 @@
 # STOZ
 
-STOZ is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Soul SKG, Thessaloniki on Sat, 5 Dec 2026.
+STOZ is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Soul SKG, Thessaloniki on Sat, 5 Dec 2026.
 
-STOZ is a house and electronica artist based in Greece, with 33 gigs on soundcheck across Athens, Greece, Milan and Stuttgart and 2 more. Often billed alongside 22, Irene Kimova and Nausicaä. Next up: Soul SKG, Thessaloniki on Sat 5 Dec.
+STOZ is a house and electronica artist based in Greece, with 34 gigs on soundcheck across Athens, Greece, Milan and Stuttgart and 2 more. Often billed alongside 22, Irene Kimova and Tomahs.. Next up: Soul SKG, Thessaloniki on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Soul SKG | Thessaloniki |
+| Sun, 20 Dec 2026 | Altrove | Milan |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ STOZ is a house and electronica artist based in Greece, with 33 gigs on soundche
 
 ## Shares bills with
 
-22 (1), Irene Kimova, Nausicaä
+22 (1), Irene Kimova, Tomahs.
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/stoz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stoz/)*

@@ -1,6 +1,6 @@
 # Marihito
 
-Marihito is a Dub Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Silence Please, New York City on Wed, 2 Dec 2026.
+Marihito is a Dub Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Silence Please, New York City on Wed, 2 Dec 2026.
 
 Marihito is a dub techno and ambient artist based in United States of America, with 13 gigs on soundcheck across New York City and Tokyo. Often billed alongside Eden Aurelius, The Hefker Girl and esoe. Next up: Silence Please, New York City on Wed 2 Dec.
 
@@ -25,4 +25,4 @@ Marihito is a dub techno and ambient artist based in United States of America, w
 
 Eden Aurelius, The Hefker Girl, esoe
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marihito/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marihito/)*

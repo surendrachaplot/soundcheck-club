@@ -1,6 +1,6 @@
 # MARWELL
 
-MARWELL is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Promenaden Eck, Berlin on Sat, 5 Dec 2026.
+MARWELL is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Promenaden Eck, Berlin on Sat, 5 Dec 2026.
 
 MARWELL is a house and deep house artist based in Tunisia, with 2 gigs on soundcheck across Berlin. Often billed alongside Eddeep, AMAN (TU) and Amed Nheiro. Next up: Promenaden Eck, Berlin on Sat 5 Dec.
 
@@ -18,4 +18,4 @@ MARWELL is a house and deep house artist based in Tunisia, with 2 gigs on soundc
 
 Eddeep, AMAN (TU), Amed Nheiro
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marwell/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marwell/)*

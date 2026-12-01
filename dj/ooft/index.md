@@ -1,6 +1,6 @@
 # OOFT
 
-OOFT is a Disco and House artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at La Cheetah Club, Glasgow on Sun, 6 Dec 2026.
+OOFT is a Disco and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Cheetah Club, Glasgow on Sun, 6 Dec 2026.
 
 OOFT is a disco and house artist based in United Kingdom, with 207 gigs on soundcheck across Aberdeen, Edinburgh, Glasgow and Leeds. Often billed alongside David Barbarossa, Charlotte Tuesday and ButhoTheWarrior. Next up: La Cheetah Club, Glasgow on Sun 6 Dec.
 
@@ -29,4 +29,4 @@ OOFT is a disco and house artist based in United Kingdom, with 207 gigs on sound
 
 David Barbarossa, Charlotte Tuesday, ButhoTheWarrior
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ooft/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ooft/)*

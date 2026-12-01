@@ -1,13 +1,14 @@
 # CLEO
 
-CLEO is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at KREUZWERK, Berlin on Sat, 5 Dec 2026.
+CLEO is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Georgia Bar, Berlin on Fri, 4 Dec 2026.
 
-CLEO is a techno and house artist based in France, with 46 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Dresden and 4 more. Often billed alongside Kiar Oscuro, ALP (DE) and Cleo (AU). Next up: KREUZWERK, Berlin on Sat 5 Dec.
+CLEO is a techno and house artist based in France, with 47 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Dresden and 4 more. Often billed alongside Kiar Oscuro, ALP (DE) and Cleo (AU). Next up: Georgia Bar, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Georgia Bar | Berlin |
 | Sat, 5 Dec 2026 | KREUZWERK | Berlin |
 | Sun, 13 Dec 2026 | Fitzroy | Berlin |
 
@@ -26,4 +27,4 @@ CLEO is a techno and house artist based in France, with 46 gigs on soundcheck ac
 
 Kiar Oscuro, ALP (DE), Cleo (AU)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cleo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cleo/)*

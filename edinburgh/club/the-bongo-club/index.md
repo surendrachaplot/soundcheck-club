@@ -1,8 +1,8 @@
 # The Bongo Club
 
-The Bongo Club is a music venue in Edinburgh with 16 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Disorder presents: Krust (V Recordings) [JUNGLE AND DRUM & BASS]" on Fri, 4 Dec 2026.
+The Bongo Club is a music venue in Edinburgh with 17 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Disorder presents: Krust (V Recordings) [JUNGLE AND DRUM & BASS]" on Fri, 4 Dec 2026.
 
-The Bongo Club is a music venue in Edinburgh listed on soundcheck. 16 upcoming gigs, with line-ups including Ben Kok, Dany, Darrell Pulse and Dombrance and 2 more. See dates, start times and who's playing. 66 Cowgate; Edinburgh, EH1 1JX;  Scotland; United Kingdom.
+The Bongo Club is a music venue in Edinburgh listed on soundcheck. 17 upcoming gigs, with line-ups including Ben Kok, cara hegarty, Dany and Darrell Pulse and 2 more. See dates, start times and who's playing. 66 Cowgate; Edinburgh, EH1 1JX;  Scotland; United Kingdom.
 
 ## What's on
 
@@ -15,12 +15,12 @@ The Bongo Club is a music venue in Edinburgh listed on soundcheck. 16 upcoming g
 | Fri, 11 Dec 2026 | Tektite |  |
 | Sat, 12 Dec 2026 | Messenger Sound System Winter Warmer Pt 2 |  |
 | Fri, 18 Dec 2026 | Pulse: Elli Acula | Darrell Pulse, E.DN, Elli Acula, Sean Laird |
+| Sat, 19 Dec 2026 | Chromatic and Friends  | Georj (2), Lara Sinclair, Myrtle, Sweeney, ZO3 (1) |
 | Sat, 26 Dec 2026 | EPiKA: LAZLO (5am license) | Dany (2), Hellæktra, LAZLO, Nikki Guild, iluna, ona:v |
-| Thu, 31 Dec 2026 | Carouse x OVERGROUND—Bongomanay '26 |  |
-| Sat, 2 Jan 2027 | Hobbes Music x Noetic Rhythm: First Footing Payback Party [Limited Free Tix, 5am licence] | Hobbes, Shosha |
+| Thu, 31 Dec 2026 | Carouse x OVERGROUND—Bongomanay '26 | DJ PLANE-SPOTTER, Lara Sinclair, Loz DJ, PASO, Wrisk, cara hegarty, franck |
 
 ## Address
 
 66 Cowgate; Edinburgh, EH1 1JX;  Scotland; United Kingdom, Edinburgh
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/edinburgh/club/the-bongo-club/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/edinburgh/club/the-bongo-club/)*

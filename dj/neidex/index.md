@@ -1,13 +1,14 @@
 # Neidex
 
-Neidex is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Eastway Baths, London on Sat, 5 Dec 2026.
+Neidex is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
 
-Neidex is a house and techno artist based in Austria, with 38 gigs on soundcheck across London, Paris and Prague. Often billed alongside Darley, Dolce Verde and Mary X. Next up: Eastway Baths, London on Sat 5 Dec.
+Neidex is a house and techno artist based in Austria, with 39 gigs on soundcheck across London, Paris and Prague. Often billed alongside Darley, Dolce Verde and Mary X. Next up: The Cause, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | The Cause | London |
 | Sat, 5 Dec 2026 | Eastway Baths | London |
 
 ## Recently played
@@ -25,4 +26,4 @@ Neidex is a house and techno artist based in Austria, with 38 gigs on soundcheck
 
 Darley, Dolce Verde, Mary X
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/neidex/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neidex/)*

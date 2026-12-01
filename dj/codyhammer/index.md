@@ -1,14 +1,15 @@
 # Cody Hammer
 
-Cody Hammer is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Moondog Cafe, Detroit on Fri, 4 Dec 2026.
+Cody Hammer is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Moondog Cafe, Detroit on Fri, 4 Dec 2026.
 
-Cody Hammer is a techno and house artist based in United States of America, with 49 gigs on soundcheck across Detroit and New York City. Often billed alongside Brent Shay, Floor Supervisor and Terrence Dixon. Next up: Moondog Cafe, Detroit on Fri 4 Dec.
+Cody Hammer is a techno and house artist based in United States of America, with 50 gigs on soundcheck across Detroit and New York City. Often billed alongside Brent Shay, Floor Supervisor and Terrence Dixon. Next up: Moondog Cafe, Detroit on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Moondog Cafe | Detroit |
+| Sat, 5 Dec 2026 | Spkrbox | Detroit |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Cody Hammer is a techno and house artist based in United States of America, with
 
 Brent Shay, Floor Supervisor, Terrence Dixon
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/codyhammer/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/codyhammer/)*

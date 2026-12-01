@@ -1,14 +1,14 @@
 # SEOD
 
-SEOD is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 14 Nov 2026. Next at Modeci, Seoul on Thu, 12 Nov 2026.
+SEOD is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Modeci, Seoul on Fri, 18 Dec 2026.
 
-SEOD is a house and techno artist based in South Korea, with 47 gigs on soundcheck across Seoul, South Korea and Tokyo. Often billed alongside Shinyoung, JAEHAN and Youknowsong. Next up: Modeci, Seoul on Thu 12 Nov.
+SEOD is a house and techno artist based in South Korea, with 48 gigs on soundcheck across Seoul, South Korea and Tokyo. Often billed alongside Shinyoung, JAEHAN and Youknowsong. Next up: Modeci, Seoul on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Thu, 12 Nov 2026 | Modeci | Seoul |
+| Fri, 18 Dec 2026 | Modeci | Seoul |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ SEOD is a house and techno artist based in South Korea, with 47 gigs on soundche
 
 Shinyoung, JAEHAN (2), Youknowsong
 
-*Updated Sat, 14 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/seod/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/seod/)*

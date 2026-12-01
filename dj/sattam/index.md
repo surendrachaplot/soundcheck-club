@@ -1,6 +1,6 @@
 # Sattam
 
-Sattam is a Trance and Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Castle, London on Fri, 15 Jan 2027.
+Sattam is a Trance and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Castle, London on Fri, 15 Jan 2027.
 
 Sattam is a trance and bass artist based in United Kingdom, with 4 gigs on soundcheck across London. Often billed alongside Cortese, Alien Izz and Giulia Tess. Next up: The Castle, London on Fri 15 Jan.
 
@@ -20,4 +20,4 @@ Sattam is a trance and bass artist based in United Kingdom, with 4 gigs on sound
 
 Cortese, Alien Izz, Giulia Tess
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sattam/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sattam/)*

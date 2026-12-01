@@ -1,6 +1,6 @@
 # OMAKS
 
-OMAKS is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Smoke & Mirrors, Chicago on Fri, 4 Dec 2026.
+OMAKS is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Smoke & Mirrors, Chicago on Fri, 4 Dec 2026.
 
 OMAKS is a techno and trance artist based in France, with 164 gigs on soundcheck across Amsterdam, Ankara, Antwerp and Barcelona and 55 more. Often billed alongside LESSSS, ANXHELA and Shlømo. Next up: Smoke & Mirrors, Chicago on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ OMAKS is a techno and trance artist based in France, with 164 gigs on soundcheck
 
 LESSSS, ANXHELA, Shlømo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/omaks/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/omaks/)*

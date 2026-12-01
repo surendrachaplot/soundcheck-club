@@ -1,6 +1,6 @@
 # Bar Shrimp
 
-Bar Shrimp is a music venue in Manchester with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Persona x Bar Shrimp - Xmas party with KRN" on Sun, 20 Dec 2026.
+Bar Shrimp is a music venue in Manchester with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Persona x Bar Shrimp - Xmas party with KRN" on Sun, 20 Dec 2026.
 
 Bar Shrimp is a music venue in Manchester listed on soundcheck. 2 upcoming gigs, with line-ups including Allius, Cersy, Elleinad and Jovak and 2 more. See dates, start times and who's playing. 7 New York Street, Manchester, M1 4JB.
 
@@ -9,10 +9,10 @@ Bar Shrimp is a music venue in Manchester listed on soundcheck. 2 upcoming gigs,
 | Date | Gig | Line-up |
 | --- | --- | --- |
 | Sun, 20 Dec 2026 | Persona x Bar Shrimp - Xmas party with KRN | Elleinad, KRN, Louie G, Ryan Ingleby |
-| Thu, 31 Dec 2026 | DIG MY BOX ON NEW YEARS EVE | Allius, Cersy, Jovak, Ngoma |
+| Thu, 31 Dec 2026 | DIG MY BOX ON NEW YEARS EVE | Allius, Cersy, Jovak, ngoma |
 
 ## Address
 
 7 New York Street, Manchester, M1 4JB, Manchester
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/bar-shrimp/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/bar-shrimp/)*

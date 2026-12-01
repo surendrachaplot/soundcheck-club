@@ -1,6 +1,6 @@
 # BLAKINETIC at TBA - Secret Location
 
-BLAKINETIC at TBA - Secret Location on Sat 2 Jan, Detroit. 2 artists: dej.y and Rick Wilhite. Deep House and Funk / Soul. See the line-up on soundcheck.
+BLAKINETIC at TBA - Secret Location on Sat 2 Jan, Detroit. 3 artists: dej.y, John Adams Detroit and Rick Wilhite. Deep House and Funk / Soul. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,6 +11,7 @@ BLAKINETIC at TBA - Secret Location on Sat 2 Jan, Detroit. 2 artists: dej.y and 
 ## Line-up
 
 - dej.y
+- John Adams Detroit
 - Rick Wilhite
 
 *Source: [soundcheck](https://soundcheck.club/e/2578466-blakinetic-at-tba-secret-location/)*

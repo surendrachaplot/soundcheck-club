@@ -1,8 +1,8 @@
 # zeze (2)
 
-zeze (2) is a Trance and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Artheater, Cologne on Fri, 15 Jan 2027.
+zeze (2) is a Trance and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Artheater, Cologne on Fri, 15 Jan 2027.
 
-zeze is a trance and hip-hop artist based in Germany, with 2 gigs on soundcheck across Cologne. Often billed alongside alleira, HiHat and Lizzle. Next up: Artheater, Cologne on Fri 15 Jan.
+zeze is a trance and hip-hop artist based in Germany, with 2 gigs on soundcheck across Cologne. Often billed alongside alleira, Butschi and HiHat. Next up: Artheater, Cologne on Fri 15 Jan.
 
 ## Upcoming shows
 
@@ -16,6 +16,6 @@ zeze is a trance and hip-hop artist based in Germany, with 2 gigs on soundcheck 
 
 ## Shares bills with
 
-alleira, HiHat, Lizzle
+alleira, Butschi, HiHat
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zeze-2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zeze-2/)*

@@ -1,6 +1,6 @@
 # MARNIK
 
-MARNIK is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Wayve Toronto, Toronto on Sat, 19 Dec 2026.
+MARNIK is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Wayve Toronto, Toronto on Sat, 19 Dec 2026.
 
 MARNIK is a techno and trance artist based in Italy, with 2 gigs on soundcheck across Milan and Toronto. Often billed alongside BL3CKSMITH, EDMMARO and N4C. Next up: Wayve Toronto, Toronto on Sat 19 Dec.
 
@@ -18,4 +18,4 @@ MARNIK is a techno and trance artist based in Italy, with 2 gigs on soundcheck a
 
 BL3CKSMITH, EDMMARO, N4C (1)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marnik/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marnik/)*

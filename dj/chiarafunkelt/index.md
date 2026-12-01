@@ -1,6 +1,6 @@
 # chiarafunkelt
 
-chiarafunkelt is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Skatehalle Berlin, Berlin on Fri, 4 Dec 2026.
+chiarafunkelt is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Skatehalle Berlin, Berlin on Fri, 4 Dec 2026.
 
 chiarafunkelt is a techno and house artist based in Germany, with 2 gigs on soundcheck across Berlin. Often billed alongside e.leptic, ASTRANA and Annakonda. Next up: Skatehalle Berlin, Berlin on Fri 4 Dec.
 
@@ -18,4 +18,4 @@ chiarafunkelt is a techno and house artist based in Germany, with 2 gigs on soun
 
 e.leptic, ASTRANA, Annakonda
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chiarafunkelt/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chiarafunkelt/)*

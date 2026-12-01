@@ -1,6 +1,6 @@
 # Kae2
 
-Kae2 is a Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Secret Location, Baltimore on Sat, 5 Dec 2026.
+Kae2 is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location, Baltimore on Sat, 5 Dec 2026.
 
 Kae2 is a techno artist based in South Korea, with 3 gigs on soundcheck across Baltimore. Often billed alongside Machin3lf, Associate and Bastet (US). Next up: TBA - Secret Location, Baltimore on Sat 5 Dec.
 
@@ -19,4 +19,4 @@ Kae2 is a techno artist based in South Korea, with 3 gigs on soundcheck across B
 
 Machin3lf, Associate, Bastet (US)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kae2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kae2/)*

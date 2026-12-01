@@ -1,14 +1,15 @@
 # SKNHDZ
 
-SKNHDZ is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at PBOX STND, Tokyo on Fri, 4 Dec 2026.
+SKNHDZ is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at PBOX STND, Tokyo on Fri, 4 Dec 2026.
 
-SKNHDZ is a house and techno artist based in Japan, with 47 gigs on soundcheck across Tokyo. Often billed alongside DJ246, KZA and CALPISS. Next up: PBOX STND, Tokyo on Fri 4 Dec.
+SKNHDZ is a house and techno artist based in Japan, with 48 gigs on soundcheck across Tokyo. Often billed alongside DJ246, KZA and CALPISS. Next up: PBOX STND, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | PBOX STND | Tokyo |
+| Thu, 28 Jan 2027 | DJ Bar Bridge Shinjuku | Tokyo |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ SKNHDZ is a house and techno artist based in Japan, with 47 gigs on soundcheck a
 
 DJ246, KZA, CALPISS
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sknhdz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sknhdz/)*

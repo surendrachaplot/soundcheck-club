@@ -1,14 +1,15 @@
 # DJ SABI
 
-DJ SABI is a Reggaeton and Neo Perreo artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Supernatural Haus, Miami on Fri, 4 Dec 2026.
+DJ SABI is a Reggaeton and Neo Perreo artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Supernatural Haus, Miami on Fri, 4 Dec 2026.
 
-DJ SABI is a reggaeton and neo perreo artist based in United States of America, with 45 gigs on soundcheck across Boston, Los Angeles, Miami and New York City and 5 more. Often billed alongside SPELL, Trippie Hippie (US) and p1no. Next up: Supernatural Haus, Miami on Fri 4 Dec.
+DJ SABI is a reggaeton and neo perreo artist based in United States of America, with 46 gigs on soundcheck across Boston, Los Angeles, Miami and New York City and 6 more. Often billed alongside SPELL, Trippie Hippie (US) and p1no. Next up: Supernatural Haus, Miami on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Supernatural Haus | Miami |
+| Fri, 18 Dec 2026 | TBA | Vancouver |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ DJ SABI is a reggaeton and neo perreo artist based in United States of America, 
 
 SPELL, Trippie Hippie (US), p1no
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djsabi/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsabi/)*

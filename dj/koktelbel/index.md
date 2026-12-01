@@ -1,8 +1,8 @@
 # koktelbel
 
-koktelbel is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mastak, Warsaw on Sat, 12 Dec 2026.
+koktelbel is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mastak, Warsaw on Sat, 12 Dec 2026.
 
-koktelbel is a techno and experimental artist based in Ukraine, with 24 gigs on soundcheck across Warsaw. Often billed alongside Inhaberin, zeroday and MARCUCCIO. Next up: Mastak, Warsaw on Sat 12 Dec.
+koktelbel is a techno and experimental artist based in Ukraine, with 24 gigs on soundcheck across Warsaw. Often billed alongside Inhaberin, Salat and zeroday. Next up: Mastak, Warsaw on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ koktelbel is a techno and experimental artist based in Ukraine, with 24 gigs on 
 
 ## Shares bills with
 
-Inhaberin (2), zeroday, MARCUCCIO
+Inhaberin (2), Salat, zeroday
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/koktelbel/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/koktelbel/)*

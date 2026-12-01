@@ -1,6 +1,6 @@
 # Bu Tea Den
 
-Bu Tea Den is a music venue in Los Angeles with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Bu Tea & Techno" on Fri, 4 Dec 2026.
+Bu Tea Den is a music venue in Los Angeles with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Bu Tea & Techno" on Fri, 4 Dec 2026.
 
 Bu Tea Den is a music venue in Los Angeles listed on soundcheck. 3 upcoming gigs. See dates, start times and who's playing. 2715 S Main St, Los Angeles 90007, USA.
 
@@ -16,4 +16,4 @@ Bu Tea Den is a music venue in Los Angeles listed on soundcheck. 3 upcoming gigs
 
 2715 S Main St, Los Angeles 90007, USA, Los Angeles
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/losangeles/club/bu-tea-den/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/losangeles/club/bu-tea-den/)*

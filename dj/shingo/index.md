@@ -1,13 +1,14 @@
 # Shingo
 
-Shingo is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Circus Osaka, Osaka on Sat, 12 Dec 2026.
+Shingo is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Compufunk Records, Osaka on Sat, 5 Dec 2026.
 
-Shingo is a techno and house artist based in Japan, with 76 gigs on soundcheck across Bali, Hanoi, Kyoto and Liverpool and 3 more. Often billed alongside ONO, VIDEOBOY and AOKI takamasa. Next up: Circus Osaka, Osaka on Sat 12 Dec.
+Shingo is a techno and house artist based in Japan, with 77 gigs on soundcheck across Bali, Hanoi, Kyoto and Liverpool and 3 more. Often billed alongside ONO, VIDEOBOY and AOKI takamasa. Next up: Compufunk Records, Osaka on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Compufunk Records | Osaka |
 | Sat, 12 Dec 2026 | Circus Osaka | Osaka |
 | Sat, 19 Dec 2026 | BAR Inc | Osaka |
 
@@ -26,4 +27,4 @@ Shingo is a techno and house artist based in Japan, with 76 gigs on soundcheck a
 
 ONO (3), VIDEOBOY, AOKI takamasa
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shingo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shingo/)*

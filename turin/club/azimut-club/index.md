@@ -1,6 +1,6 @@
 # Azimut Club
 
-Azimut Club is a music venue in Turin with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "BLANKA All Night Long (Room Trax /ES)" on Sat, 5 Dec 2026.
+Azimut Club is a music venue in Turin with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "BLANKA All Night Long (Room Trax /ES)" on Sat, 5 Dec 2026.
 
 Azimut Club is a music venue in Turin listed on soundcheck. 9 upcoming gigs, with line-ups including Alberto Tolo, BLACK CROW, BLANKA and Bobby. and 2 more. See dates, start times and who's playing. Via Modena, 55 10153 Torino TO, Italy.
 
@@ -22,4 +22,4 @@ Azimut Club is a music venue in Turin listed on soundcheck. 9 upcoming gigs, wit
 
 Via Modena, 55 10153 Torino TO, Italy, Turin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/turin/club/azimut-club/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/turin/club/azimut-club/)*

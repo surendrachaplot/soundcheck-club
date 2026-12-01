@@ -1,6 +1,6 @@
 # Oleg Deluxe
 
-Oleg Deluxe is a Club and Experimental artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sensorium, Berlin on Thu, 31 Dec 2026.
+Oleg Deluxe is a Club and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sensorium, Berlin on Thu, 31 Dec 2026.
 
 Oleg Deluxe is a club and experimental artist based in Germany, with 6 gigs on soundcheck across Berlin. Often billed alongside Warlord®, Seviliya and e03. Next up: Sensorium, Berlin on Thu 31 Dec.
 
@@ -22,4 +22,4 @@ Oleg Deluxe is a club and experimental artist based in Germany, with 6 gigs on s
 
 Warlord®, Seviliya, e03 (1)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/olegdeluxe/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olegdeluxe/)*

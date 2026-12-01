@@ -1,6 +1,6 @@
 # Tanzhaus West
 
-Tanzhaus West is a music venue in Frankfurt with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Electric Grooves - The Final Closing" on Sat, 5 Dec 2026.
+Tanzhaus West is a music venue in Frankfurt with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Electric Grooves - The Final Closing" on Sat, 5 Dec 2026.
 
 Tanzhaus West is a music venue in Frankfurt listed on soundcheck. 6 upcoming gigs, with line-ups including 1luu, 5euroGoldi, Alexander Aurel and Andrale and 2 more. See dates, start times and who's playing. Gutleutstrasse 294; 60327 Frankfurt; Germany.
 
@@ -19,4 +19,4 @@ Tanzhaus West is a music venue in Frankfurt listed on soundcheck. 6 upcoming gig
 
 Gutleutstrasse 294; 60327 Frankfurt; Germany, Frankfurt
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/frankfurt/club/tanzhaus-west/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/frankfurt/club/tanzhaus-west/)*

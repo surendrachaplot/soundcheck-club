@@ -1,6 +1,6 @@
 # Hubbabubbaklubb
 
-Hubbabubbaklubb is a House and Italo Disco artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Jaeger, Oslo on Fri, 4 Dec 2026.
+Hubbabubbaklubb is a House and Italo Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Jaeger, Oslo on Fri, 4 Dec 2026.
 
 Hubbabubbaklubb is a house and italo disco artist based in Norway, with 16 gigs on soundcheck across Oslo. Often billed alongside G-HA, Olanskii and Axel Boman. Next up: Jaeger, Oslo on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Hubbabubbaklubb is a house and italo disco artist based in Norway, with 16 gigs 
 
 G-HA, Olanskii, Axel Boman
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hubbabubbaklubb/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hubbabubbaklubb/)*

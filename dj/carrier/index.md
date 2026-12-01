@@ -1,6 +1,6 @@
 # Carrier
 
-Carrier is a Techno and Experimental artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at VENT, Tokyo on Sat, 5 Dec 2026.
+Carrier is a Techno and Experimental artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at VENT, Tokyo on Sat, 5 Dec 2026.
 
 Carrier is a techno and experimental artist based in United Kingdom, with 91 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 38 more. Often billed alongside Emily Jeanne, Patrick Russell and Zohar. Next up: VENT, Tokyo on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Carrier is a techno and experimental artist based in United Kingdom, with 91 gig
 
 Emily Jeanne, Patrick Russell, Zohar
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carrier/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carrier/)*

@@ -1,8 +1,8 @@
 # Kimberly
 
-Kimberly is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at OXI, Berlin on Fri, 4 Dec 2026.
+Kimberly is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OXI, Berlin on Fri, 4 Dec 2026.
 
-Kimberly is a techno and trance artist based in Germany, with 7 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Treibende Kraft, two girls one mom and .Cheka. Next up: OXI, Berlin on Fri 4 Dec.
+Kimberly is a techno and trance artist based in Germany, with 7 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Treibende Kraft, NÁSSIA and two girls one mom. Next up: OXI, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Kimberly is a techno and trance artist based in Germany, with 7 gigs on soundche
 
 ## Shares bills with
 
-Treibende Kraft, two girls one mom, .Cheka
+Treibende Kraft, NÁSSIA, two girls one mom
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kimberly/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kimberly/)*

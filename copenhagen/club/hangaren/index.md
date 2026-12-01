@@ -1,6 +1,6 @@
 # Hangaren
 
-Hangaren is a music venue in Copenhagen with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Diffrent, samgood, DRABER666" on Fri, 4 Dec 2026.
+Hangaren is a music venue in Copenhagen with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Diffrent, samgood, DRABER666" on Fri, 4 Dec 2026.
 
 Hangaren is a music venue in Copenhagen listed on soundcheck. 9 upcoming gigs, with line-ups including babysquid, Bad Boombox, Diffrent and DJ 2LATE and 2 more. See dates, start times and who's playing. Refshalevej 185, 1432 København, Denmark.
 
@@ -22,4 +22,4 @@ Hangaren is a music venue in Copenhagen listed on soundcheck. 9 upcoming gigs, w
 
 Refshalevej 185, 1432 København, Denmark, Copenhagen
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/hangaren/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/hangaren/)*

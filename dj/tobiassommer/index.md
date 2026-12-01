@@ -1,6 +1,6 @@
 # Tobias Sommer
 
-Tobias Sommer is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Café Flora, Brussels on Sat, 12 Dec 2026.
+Tobias Sommer is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Café Flora, Brussels on Sat, 12 Dec 2026.
 
 Tobias Sommer is a techno and house artist based in Germany, with 51 gigs on soundcheck across Berlin, Brussels, Frankfurt and Freiburg and 2 more. Often billed alongside KEN (DE), Chris Bekker and Tim Hagemann. Next up: Café Flora, Brussels on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Tobias Sommer is a techno and house artist based in Germany, with 51 gigs on sou
 
 KEN (DE), Chris Bekker, Tim Hagemann
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tobiassommer/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tobiassommer/)*

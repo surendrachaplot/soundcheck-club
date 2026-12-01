@@ -1,6 +1,6 @@
 # Capodanno - Nye - 元旦: Ticket Mattina - Morning Ticket - 早场票 at Tempio del Futuro Perduto
 
-Capodanno - Nye - 元旦: Ticket Mattina - Morning Ticket - 早场票 at Tempio del Futuro Perduto on Fri 1 Jan, Milan. 19 artists: Acidalia, Alimac, Berlin Bunny and cccre and 15 more. See the line-up on soundcheck.
+Capodanno - Nye - 元旦: Ticket Mattina - Morning Ticket - 早场票 at Tempio del Futuro Perduto on Fri 1 Jan, Milan. 18 artists: Acidalia, Alimac, Berlin Bunny and cccre and 14 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -17,7 +17,6 @@ Capodanno - Nye - 元旦: Ticket Mattina - Morning Ticket - 早场票 at Tempio 
 - Elisa Bee
 - Eyesdice
 - Industrial Romantico
-- Kora Lyssa
 - Marthial
 - Morva
 - Nadia Struiwigh

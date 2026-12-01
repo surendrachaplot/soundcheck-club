@@ -1,14 +1,15 @@
 # Lara Elfara
 
-Lara Elfara is a House and Downtempo artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Prisma, Berlin on Tue, 15 Dec 2026.
+Lara Elfara is a Downtempo and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Prisma, Berlin on Tue, 15 Dec 2026.
 
-Lara Elfara is a house and downtempo artist based in Germany, with 8 gigs on soundcheck across Berlin. Often billed alongside Abdallah and I, Andeel and Noor Sanchez. Next up: Prisma, Berlin on Tue 15 Dec.
+Lara Elfara is a downtempo and house artist based in Germany, with 9 gigs on soundcheck across Berlin. Often billed alongside Abdallah and I, Andeel and Noor Sanchez. Next up: Prisma, Berlin on Tue 15 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Tue, 15 Dec 2026 | Prisma | Berlin |
+| Thu, 17 Dec 2026 | Beate Uwe | Berlin |
 
 ## Recently played
 
@@ -24,4 +25,4 @@ Lara Elfara is a house and downtempo artist based in Germany, with 8 gigs on sou
 
 Abdallah and I, Andeel, Noor Sanchez
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/laraelfara/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laraelfara/)*

@@ -1,8 +1,8 @@
 # Franz Scala
 
-Franz Scala is a Italo Disco and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Golden Lion, Manchester on Fri, 4 Dec 2026.
+Franz Scala is a Italo Disco and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Golden Lion, Manchester on Fri, 4 Dec 2026.
 
-Franz Scala is an italo disco and house artist based in Italy, with 189 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 35 more. Often billed alongside Fabrizio Mammarella, Giulia Gutterer and Paty Vapor. Next up: The Golden Lion, Manchester on Fri 4 Dec.
+Franz Scala is an italo disco and house artist based in Italy, with 190 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 35 more. Often billed alongside Fabrizio Mammarella, Giulia Gutterer and Paty Vapor. Next up: The Golden Lion, Manchester on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Franz Scala is an italo disco and house artist based in Italy, with 189 gigs on 
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | The Golden Lion | Manchester |
 | Sat, 5 Dec 2026 | The White Hotel | Manchester |
+| Sat, 2 Jan 2027 | Sameheads | Berlin |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Franz Scala is an italo disco and house artist based in Italy, with 189 gigs on 
 
 Fabrizio Mammarella, Giulia Gutterer, Paty Vapor
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/franzunderwear/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/franzunderwear/)*

@@ -1,6 +1,6 @@
 # Alois
 
-Alois is a Electronica and Downtempo artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sacré, Paris on Fri, 8 Jan 2027.
+Alois is a Electronica and Downtempo artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sacré, Paris on Fri, 8 Jan 2027.
 
 Alois is an electronica and downtempo artist, with 16 gigs on soundcheck across Hamburg, Mexico City and Paris. Often billed alongside Kodemul, Cybebe and ED (MX). Next up: Sacré, Paris on Fri 8 Jan.
 
@@ -25,4 +25,4 @@ Alois is an electronica and downtempo artist, with 16 gigs on soundcheck across 
 
 Kodemul, Cybebe, ED (MX)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alois/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alois/)*

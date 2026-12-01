@@ -1,8 +1,8 @@
 # Ogazón
 
-Ogazón is a Techno and House artist with 14 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Open Ground, Wuppertal on Sat, 5 Dec 2026.
+Ogazón is a Techno and House artist with 15 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Open Ground, Wuppertal on Sat, 5 Dec 2026.
 
-Ogazón is a techno and house artist based in Luxembourg, with 319 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 81 more. Often billed alongside Ryan Elliott, Marcel Dettmann and BASHKKA. Next up: Open Ground, Wuppertal on Sat 5 Dec.
+Ogazón is a techno and house artist based in Luxembourg, with 320 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 81 more. Often billed alongside Ryan Elliott, BASHKKA and Marcel Dettmann. Next up: Open Ground, Wuppertal on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -14,12 +14,12 @@ Ogazón is a techno and house artist based in Luxembourg, with 319 gigs on sound
 | Sat, 12 Dec 2026 | essaim | Paris |
 | Sat, 12 Dec 2026 | RADION | Amsterdam |
 | Fri, 18 Dec 2026 | Nordstern | Basel |
+| Fri, 1 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 | Sat, 30 Jan 2027 | Kapsule | Liverpool |
 | Sat, 30 Jan 2027 | Mint XL | Leeds |
 | Sat, 6 Mar 2027 | fabric | London |
 | Sat, 20 Mar 2027 | den Atelier | Luxembourg |
 | Sat, 15 May 2027 | Plage De Torcy | Paris |
-| Fri, 28 May 2027 | Peckham Rye Park | London |
 
 ## Recently played
 
@@ -34,6 +34,6 @@ Ogazón is a techno and house artist based in Luxembourg, with 319 gigs on sound
 
 ## Shares bills with
 
-Ryan Elliott, Marcel Dettmann, BASHKKA
+Ryan Elliott, BASHKKA, Marcel Dettmann
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ogazon/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ogazon/)*

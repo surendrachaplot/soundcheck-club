@@ -1,13 +1,14 @@
 # Seo Youngcha
 
-Seo Youngcha is a Minimal and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Atdge Seoul, Seoul on Wed, 16 Dec 2026.
+Seo Youngcha is a Minimal and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Volnost, Seoul on Thu, 3 Dec 2026.
 
-Seo Youngcha is a minimal and techno artist based in South Korea, with 49 gigs on soundcheck across Seoul and South Korea. Often billed alongside Haemi Park, Deekay and KYVU. Next up: Atdge Seoul, Seoul on Wed 16 Dec.
+Seo Youngcha is a minimal and techno artist based in South Korea, with 50 gigs on soundcheck across Seoul and South Korea. Often billed alongside Haemi Park, Deekay and KYVU. Next up: Volnost, Seoul on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | Volnost | Seoul |
 | Wed, 16 Dec 2026 | Atdge Seoul | Seoul |
 
 ## Recently played
@@ -25,4 +26,4 @@ Seo Youngcha is a minimal and techno artist based in South Korea, with 49 gigs o
 
 Haemi Park, Deekay, KYVU
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/seoyoungcha/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/seoyoungcha/)*

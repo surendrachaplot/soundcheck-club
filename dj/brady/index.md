@@ -1,6 +1,6 @@
 # Brady
 
-Brady is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Weetamix, Geneva on Fri, 18 Dec 2026.
+Brady is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Weetamix, Geneva on Fri, 18 Dec 2026.
 
 Brady is a techno and industrial artist based in Switzerland, with 4 gigs on soundcheck across Geneva and Prague. Often billed alongside Sad Paco, Christelle Angela and ALIASLOH. Next up: Weetamix, Geneva on Fri 18 Dec.
 
@@ -20,4 +20,4 @@ Brady is a techno and industrial artist based in Switzerland, with 4 gigs on sou
 
 Sad Paco, Christelle Angela, ALIASLOH
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/brady/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brady/)*

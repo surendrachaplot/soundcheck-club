@@ -1,6 +1,6 @@
 # trickpony LIVE at Miscellania
 
-trickpony LIVE at Miscellania on Fri 18 Dec, Melbourne. 2 artists: C.FRIM and Nak (AU). See the line-up on soundcheck.
+trickpony LIVE at Miscellania on Fri 18 Dec, Melbourne. 3 artists: C.FRIM, Mike Midnight and Nak (AU). See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,6 +11,7 @@ trickpony LIVE at Miscellania on Fri 18 Dec, Melbourne. 2 artists: C.FRIM and Na
 ## Line-up
 
 - C.FRIM
+- Mike Midnight
 - Nak (AU)
 
 *Source: [soundcheck](https://soundcheck.club/e/2595436-trickpony-live-at-miscellania/)*

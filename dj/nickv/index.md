@@ -1,8 +1,8 @@
 # Nick V
 
-Nick V is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at La Bellevilloise, Paris on Sat, 12 Dec 2026.
+Nick V is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at La Bellevilloise, Paris on Sat, 12 Dec 2026.
 
-Nick V is a house and disco artist based in France, with 88 gigs on soundcheck across Berlin, Bordeaux, Geneva and Liverpool and 6 more. Often billed alongside DJ André, Odd Sweet and Crowd Control. Next up: La Bellevilloise, Paris on Sat 12 Dec.
+Nick V is a house and disco artist based in France, with 89 gigs on soundcheck across Berlin, Bordeaux, Geneva and Liverpool and 6 more. Often billed alongside DJ André, Odd Sweet and Crowd Control. Next up: La Bellevilloise, Paris on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -13,16 +13,16 @@ Nick V is a house and disco artist based in France, with 88 gigs on soundcheck a
 ## Recently played
 
 - Cabaret Sauvage, Paris · Fri, 27 Nov 2026
+- Badaboum, Paris · Fri, 20 Nov 2026
 - La Bellevilloise, Paris · Fri, 6 Nov 2026
 - Bien Public, Bordeaux · Sat, 31 Oct 2026
 - Plantation, Paris · Fri, 9 Oct 2026
 - Le Chapiteau - Marseille, Marseille · Sat, 3 Oct 2026
 - La Bellevilloise, Paris · Sat, 26 Sept 2026
 - Canal Barboteur, Paris · Sun, 6 Sept 2026
-- La Javelle (Bercy), Paris · Sat, 29 Aug 2026
 
 ## Shares bills with
 
 DJ André, Odd Sweet, Crowd Control
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nickv/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nickv/)*

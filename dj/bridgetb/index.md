@@ -1,6 +1,6 @@
 # Bridget B
 
-Bridget B is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Bastet, Philadelphia on Fri, 11 Dec 2026.
+Bridget B is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bastet, Philadelphia on Fri, 11 Dec 2026.
 
 Bridget B is a house and deep house artist based in United States of America, with 30 gigs on soundcheck across Philadelphia. Often billed alongside Rob Paine, Francisco Collazo and Sweater. Next up: Bastet, Philadelphia on Fri 11 Dec.
 
@@ -13,7 +13,7 @@ Bridget B is a house and deep house artist based in United States of America, wi
 ## Recently played
 
 - The Dolphin, Philadelphia · Sat, 28 Nov 2026
-- TBA, Philadelphia · Sun, 1 Nov 2026
+- TBA -, Philadelphia · Sun, 1 Nov 2026
 - The Barbary, Philadelphia · Sat, 3 Oct 2026
 - Bastet, Philadelphia · Fri, 24 Jul 2026
 - The Barbary, Philadelphia · Sat, 27 Jun 2026
@@ -25,4 +25,4 @@ Bridget B is a house and deep house artist based in United States of America, wi
 
 Rob Paine, Francisco Collazo, Sweater
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bridgetb/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bridgetb/)*

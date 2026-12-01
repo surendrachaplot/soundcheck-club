@@ -1,6 +1,6 @@
 # Ahadadream
 
-Ahadadream is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fållan, Stockholm on Fri, 22 Jan 2027.
+Ahadadream is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fållan, Stockholm on Fri, 22 Jan 2027.
 
 Ahadadream is a house and techno artist based in United Kingdom, with 132 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 50 more. Often billed alongside SHERELLE, salute and Tash LC. Next up: Fållan, Stockholm on Fri 22 Jan.
 
@@ -28,4 +28,4 @@ Ahadadream is a house and techno artist based in United Kingdom, with 132 gigs o
 
 SHERELLE, salute, Tash LC
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ahadadream/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ahadadream/)*

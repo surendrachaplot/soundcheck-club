@@ -1,13 +1,14 @@
 # Thomas Melchior
 
-Thomas Melchior is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Soundscapes Zanzi, Tanzania on Thu, 21 Jan 2027.
+Thomas Melchior is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Zur Klappe, Berlin on Thu, 10 Dec 2026.
 
-Thomas Melchior is a house and minimal artist based in Germany, with 90 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 27 more. Often billed alongside Edward, Konstantin and Lawrence. Next up: Soundscapes Zanzi, Tanzania on Thu 21 Jan.
+Thomas Melchior is a house and minimal artist based in Germany, with 91 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 27 more. Often billed alongside Edward, Konstantin and Lawrence. Next up: Zur Klappe, Berlin on Thu 10 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 10 Dec 2026 | Zur Klappe | Berlin |
 | Thu, 21 Jan 2027 | Soundscapes Zanzi | Tanzania |
 | Fri, 22 Jan 2027 | TBA | Cape Town |
 
@@ -26,4 +27,4 @@ Thomas Melchior is a house and minimal artist based in Germany, with 90 gigs on 
 
 Edward, Konstantin, Lawrence
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thomasmelchior/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thomasmelchior/)*

@@ -1,6 +1,6 @@
 # Ste Roberts
 
-Ste Roberts is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hidden, Manchester on Sat, 5 Dec 2026.
+Ste Roberts is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hidden, Manchester on Sat, 5 Dec 2026.
 
 Ste Roberts is a techno and electro artist based in United Kingdom, with 63 gigs on soundcheck across Berlin, Bristol, Edinburgh and Leeds and 4 more. Often billed alongside Alien Communications, Jos and De La Reef. Next up: Hidden, Manchester on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Ste Roberts is a techno and electro artist based in United Kingdom, with 63 gigs
 
 Alien Communications, Jos, De La Reef
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/steroberts/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/steroberts/)*

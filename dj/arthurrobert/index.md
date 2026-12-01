@@ -1,6 +1,6 @@
 # Arthur Robert
 
-Arthur Robert is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Solace, Melbourne on Fri, 11 Dec 2026.
+Arthur Robert is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Solace, Melbourne on Fri, 11 Dec 2026.
 
 Arthur Robert is a techno and house artist based in Austria, with 99 gigs on soundcheck across Amsterdam, Austin, Bangkok and Beijing and 41 more. Often billed alongside Pink Concrete, Philippa Pacho and Altinbas. Next up: Solace, Melbourne on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Arthur Robert is a techno and house artist based in Austria, with 99 gigs on sou
 
 Pink Concrete, Philippa Pacho, Altinbas
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/arthurrobert/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arthurrobert/)*

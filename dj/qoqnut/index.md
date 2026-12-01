@@ -1,6 +1,6 @@
 # Qoqnut
 
-Qoqnut is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The DBA, Manchester on Wed, 2 Dec 2026.
+Qoqnut is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The DBA, Manchester on Wed, 2 Dec 2026.
 
 Qoqnut is a techno and house artist based in United Kingdom, with 24 gigs on soundcheck across Manchester. Often billed alongside atalaya, Jess Rose and Deventi. Next up: The DBA, Manchester on Wed 2 Dec.
 
@@ -26,4 +26,4 @@ Qoqnut is a techno and house artist based in United Kingdom, with 24 gigs on sou
 
 atalaya, Jess Rose, Deventi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/qoqnut/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/qoqnut/)*

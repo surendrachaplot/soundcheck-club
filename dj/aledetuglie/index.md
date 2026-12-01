@@ -1,6 +1,6 @@
 # Ale De Tuglie
 
-Ale De Tuglie is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Edge Miami, Miami on Thu, 3 Dec 2026.
+Ale De Tuglie is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Edge Miami, Miami on Thu, 3 Dec 2026.
 
 Ale De Tuglie is a tech house and house artist based in Italy, with 88 gigs on soundcheck across Amsterdam, Athens, Barcelona and Bogotá and 24 more. Often billed alongside Marco Carola, Joey Daniel and Franky Rizardo. Next up: Edge Miami, Miami on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Ale De Tuglie is a tech house and house artist based in Italy, with 88 gigs on s
 
 Marco Carola, Joey Daniel, Franky Rizardo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aledetuglie/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aledetuglie/)*

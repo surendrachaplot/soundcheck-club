@@ -1,6 +1,6 @@
 # PRADA2000
 
-PRADA2000 is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
+PRADA2000 is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
 
 PRADA2000 is a techno and trance artist based in Germany, with 215 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 53 more. Often billed alongside Adrian Mills, Mika Heggemann and Cleopard2000. Next up: Zenith - Die Kulturhalle, Munich on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ PRADA2000 is a techno and trance artist based in Germany, with 215 gigs on sound
 
 Adrian Mills, Mika Heggemann, Cleopard2000
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/prada2000/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prada2000/)*

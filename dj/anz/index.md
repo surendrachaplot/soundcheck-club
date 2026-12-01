@@ -1,6 +1,6 @@
 # Anz
 
-Anz is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Amber's, Manchester on Sat, 19 Dec 2026.
+Anz is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Amber's, Manchester on Sat, 19 Dec 2026.
 
 Anz is a house and techno artist based in United Kingdom, with 114 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Barcelona and 33 more. Often billed alongside Call Super, Special Request and Sedef Adasï. Next up: Amber's, Manchester on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Anz is a house and techno artist based in United Kingdom, with 114 gigs on sound
 
 Call Super, Special Request, Sedef Adasï
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anz/)*

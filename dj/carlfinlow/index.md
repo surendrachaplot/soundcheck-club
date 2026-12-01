@@ -1,6 +1,6 @@
 # Carl Finlow
 
-Carl Finlow is a Electro and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Moon Club, Bristol on Fri, 4 Dec 2026.
+Carl Finlow is a Electro and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Moon Club, Bristol on Fri, 4 Dec 2026.
 
 Carl Finlow is an electro and techno artist based in France, with 33 gigs on soundcheck across Barcelona, Berlin, Brighton and Bristol and 12 more. Often billed alongside Random Factor, Alien Communications and Anna Wall. Next up: Moon Club, Bristol on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Carl Finlow is an electro and techno artist based in France, with 33 gigs on sou
 
 Random Factor, Alien Communications, Anna Wall
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/carlfinlow/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlfinlow/)*

@@ -1,6 +1,6 @@
 # Naomi (Berlin)
 
-Naomi (Berlin) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Golden Pudel Club, Hamburg on Thu, 3 Dec 2026.
+Naomi (Berlin) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Golden Pudel Club, Hamburg on Thu, 3 Dec 2026.
 
 Naomi (Berlin) is a house and techno artist, with 105 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dortmund / Essen and 15 more. Often billed alongside Dj Heartbreak, Natalie Robinson and LOVEFOXY. Next up: Golden Pudel Club, Hamburg on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Naomi (Berlin) is a house and techno artist, with 105 gigs on soundcheck across 
 
 Dj Heartbreak, Natalie Robinson, LOVEFOXY
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/naomi-berlin/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naomi-berlin/)*

@@ -1,6 +1,6 @@
 # Label Night at Mastak
 
-Label Night at Mastak on Sat 12 Dec, Warsaw. 4 artists: Kacper Fronczak, koktelbel, NOSAL and zeroday. Techno. See the line-up on soundcheck.
+Label Night at Mastak on Sat 12 Dec, Warsaw. 6 artists: Dolu, Kacper Fronczak, koktelbel and NOSAL and 2 more. Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,9 +10,11 @@ Label Night at Mastak on Sat 12 Dec, Warsaw. 4 artists: Kacper Fronczak, koktelb
 
 ## Line-up
 
+- Dolu
 - Kacper Fronczak
 - koktelbel
 - NOSAL
+- Salat
 - zeroday
 
 *Source: [soundcheck](https://soundcheck.club/e/2518564-label-night-at-mastak/)*

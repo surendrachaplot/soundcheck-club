@@ -1,6 +1,6 @@
 # Rhadoo
 
-Rhadoo is a Minimal and House artist with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Club Guesthouse, Bucharest on Sat, 5 Dec 2026.
+Rhadoo is a Minimal and House artist with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Guesthouse, Bucharest on Sat, 5 Dec 2026.
 
 Rhadoo is a minimal and house artist based in Romania, with 202 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 42 more. Often billed alongside Petre Inspirescu, Raresh and Cap. Next up: Club Guesthouse, Bucharest on Sat 5 Dec.
 
@@ -34,4 +34,4 @@ Rhadoo is a minimal and house artist based in Romania, with 202 gigs on soundche
 
 Petre Inspirescu, Raresh, Cap
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rhadoo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rhadoo/)*

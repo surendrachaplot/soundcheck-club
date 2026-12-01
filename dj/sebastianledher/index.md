@@ -1,6 +1,6 @@
 # Sebastian Ledher
 
-Sebastian Ledher is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at LAB theCLUB, Madrid on Sat, 5 Dec 2026.
+Sebastian Ledher is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at LAB theCLUB, Madrid on Sat, 5 Dec 2026.
 
 Sebastian Ledher is a tech house and house artist based in Spain, with 31 gigs on soundcheck across Barcelona, Boston, Buenos Aires and Ibiza and 5 more. Often billed alongside DH Moon, Freddy Bello and Shahar. Next up: LAB theCLUB, Madrid on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Sebastian Ledher is a tech house and house artist based in Spain, with 31 gigs o
 
 DH Moon, Freddy Bello, Shahar
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sebastianledher/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sebastianledher/)*

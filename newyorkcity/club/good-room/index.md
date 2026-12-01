@@ -1,6 +1,6 @@
 # Good Room
 
-Good Room is a music venue in New York City with 15 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "PAURRO, Love Letters, Ric Piccolo, SMURFOUDIRTY, Bella De Leon " on Fri, 4 Dec 2026.
+Good Room is a music venue in New York City with 15 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "PAURRO, Love Letters, Ric Piccolo, SMURFOUDIRTY, Bella De Leon " on Fri, 4 Dec 2026.
 
 Good Room is a music venue in New York City listed on soundcheck. 15 upcoming gigs, with line-ups including Adam R, Alinka, Curses and Dangerous Rose and 2 more. See dates, start times and who's playing. 98 Meserole Ave, Brooklyn, NY 11222 USA.
 
@@ -23,4 +23,4 @@ Good Room is a music venue in New York City listed on soundcheck. 15 upcoming gi
 
 98 Meserole Ave, Brooklyn, NY 11222 USA, New York City
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/good-room/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/good-room/)*

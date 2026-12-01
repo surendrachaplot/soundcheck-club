@@ -1,6 +1,6 @@
 # MC Tazo
 
-MC Tazo is a Hardcore and Club artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Classic Grand, Glasgow on Fri, 4 Dec 2026.
+MC Tazo is a Hardcore and Club artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Classic Grand, Glasgow on Fri, 4 Dec 2026.
 
 MC Tazo is a hardcore and club artist based in United Kingdom, with 13 gigs on soundcheck across Glasgow, London, Manchester and Newcastle. Often billed alongside Andy Whitby, Klubfiller and Lozza. Next up: The Classic Grand, Glasgow on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ MC Tazo is a hardcore and club artist based in United Kingdom, with 13 gigs on s
 
 Andy Whitby, Klubfiller, Lozza
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mctazo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mctazo/)*

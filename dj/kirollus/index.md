@@ -1,6 +1,6 @@
 # Kirollus
 
-Kirollus is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Electric Bristol, Bristol on Sat, 5 Dec 2026.
+Kirollus is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Electric Bristol, Bristol on Sat, 5 Dec 2026.
 
 Kirollus is a house and disco artist based in United Kingdom, with 162 gigs on soundcheck across Amsterdam, Antwerp, Athens and Auckland and 45 more. Often billed alongside MiNNA, Tonno Disko and Dan Shake. Next up: Electric Bristol, Bristol on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Kirollus is a house and disco artist based in United Kingdom, with 162 gigs on s
 
 MiNNA, Tonno Disko, Dan Shake
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kirollus/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kirollus/)*

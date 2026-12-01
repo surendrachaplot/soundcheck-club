@@ -1,8 +1,8 @@
 # Frost Children
 
-Frost Children is a Pop and Electronica artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fortune Sound Club, Vancouver on Sat, 5 Dec 2026.
+Frost Children is a Pop and Electronica artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fortune Sound Club, Vancouver on Sat, 5 Dec 2026.
 
-Frost Children is a pop and electronica artist based in United States of America, with 67 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Berlin and 27 more. Often billed alongside 10cust, ali rq and Anetha. Next up: Fortune Sound Club, Vancouver on Sat 5 Dec.
+Frost Children is a pop and electronica artist based in United States of America, with 68 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Berlin and 28 more. Often billed alongside 10cust, ali rq and Anetha. Next up: Fortune Sound Club, Vancouver on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -20,16 +20,16 @@ Frost Children is a pop and electronica artist based in United States of America
 ## Recently played
 
 - The Grand Boston, Boston · Thu, 19 Nov 2026
+- Warehouse on Watts, Philadelphia · Tue, 17 Nov 2026
 - BERHTA, Washington DC · Sat, 14 Nov 2026
 - Radius, Chicago · Thu, 12 Nov 2026
 - Spirit of the Suwannee Music Park, Jacksonville · Thu, 22 Oct 2026
 - Snapdragon Stadium, Los Angeles · Fri, 9 Oct 2026
 - Yamamori Tengu, Dublin · Sun, 6 Sept 2026
 - Strange Brew, Bristol · Wed, 2 Sept 2026
-- Belgrave Music Hall, Leeds · Tue, 1 Sept 2026
 
 ## Shares bills with
 
 10cust, ali rq, Anetha
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/frostchildren/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frostchildren/)*

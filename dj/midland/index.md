@@ -1,6 +1,6 @@
 # Midland
 
-Midland is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Den Anden Side, Copenhagen on Sat, 5 Dec 2026.
+Midland is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Den Anden Side, Copenhagen on Sat, 5 Dec 2026.
 
 Midland is a house and techno artist based in United Kingdom, with 128 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belfast and 48 more. Often billed alongside NIKS, Peach and Shanti Celeste. Next up: Den Anden Side, Copenhagen on Sat 5 Dec.
 
@@ -32,4 +32,4 @@ Midland is a house and techno artist based in United Kingdom, with 128 gigs on s
 
 NIKS, Peach, Shanti Celeste
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/midland/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/midland/)*

@@ -1,6 +1,6 @@
 # Yoshihiro Okino
 
-Yoshihiro Okino is a Jazz and Club artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Room, Tokyo on Sat, 5 Dec 2026.
+Yoshihiro Okino is a Jazz and Club artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Room, Tokyo on Sat, 5 Dec 2026.
 
 Yoshihiro Okino is a jazz and club artist based in Japan, with 78 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside Kyoto Jazz Massive, Shuya Okino and Masaki Tamura. Next up: The Room, Tokyo on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Yoshihiro Okino is a jazz and club artist based in Japan, with 78 gigs on soundc
 
 Kyoto Jazz Massive, Shuya Okino, Masaki Tamura
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yoshihirookino/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoshihirookino/)*

@@ -1,6 +1,6 @@
 # Supperclub
 
-Supperclub is a music venue in Amsterdam with 24 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "SOURCE" on Thu, 3 Dec 2026.
+Supperclub is a music venue in Amsterdam with 24 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "SOURCE" on Thu, 3 Dec 2026.
 
 Supperclub is a music venue in Amsterdam listed on soundcheck. 24 upcoming gigs, with line-ups including Emma Champagne Queen, Heritage Listed, Kirilski and Pura Pachanga. See dates, start times and who's playing. Singel 460, 1017 AW Amsterdam.
 
@@ -23,4 +23,4 @@ Supperclub is a music venue in Amsterdam listed on soundcheck. 24 upcoming gigs,
 
 Singel 460, 1017 AW Amsterdam, Amsterdam
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/supperclub/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/supperclub/)*

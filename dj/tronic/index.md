@@ -1,6 +1,6 @@
 # Tronic
 
-Tronic is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Metropolis Fremantle, Perth on Sat, 30 Jan 2027.
+Tronic is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Metropolis Fremantle, Perth on Sat, 30 Jan 2027.
 
 Tronic is a techno and acid artist based in United States of America, with 8 gigs on soundcheck across Amsterdam, Berlin, Hamburg and Okinawa and 2 more. Often billed alongside 249.92, 2nd Floor and 4UK. Next up: Metropolis Fremantle, Perth on Sat 30 Jan.
 
@@ -24,4 +24,4 @@ Tronic is a techno and acid artist based in United States of America, with 8 gig
 
 249.92, 2nd Floor, 4UK (1)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tronic/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tronic/)*

@@ -1,14 +1,15 @@
 # Nina Hepburn
 
-Nina Hepburn is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Lieberscholli, Munich on Fri, 11 Dec 2026.
+Nina Hepburn is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lieberscholli, Munich on Fri, 11 Dec 2026.
 
-Nina Hepburn is a techno and house artist based in Germany, with 80 gigs on soundcheck across Amsterdam, Berlin, Cologne and Copenhagen and 5 more. Often billed alongside Bizzarro Universe, KENZ and SKKIN VELVET. Next up: Lieberscholli, Munich on Fri 11 Dec.
+Nina Hepburn is a techno and house artist based in Germany, with 81 gigs on soundcheck across Amsterdam, Berlin, Cologne and Copenhagen and 5 more. Often billed alongside Bizzarro Universe, KENZ and SKKIN VELVET. Next up: Lieberscholli, Munich on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Lieberscholli | Munich |
+| Fri, 1 Jan 2027 | Grüner Jäger | Hamburg |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Nina Hepburn is a techno and house artist based in Germany, with 80 gigs on soun
 
 Bizzarro Universe, KENZ, SKKIN VELVET
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ninahepburn/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ninahepburn/)*

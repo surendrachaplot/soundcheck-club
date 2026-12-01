@@ -1,6 +1,6 @@
 # Ahotna
 
-Ahotna is a Electronica and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Egg London, London on Sat, 12 Dec 2026.
+Ahotna is a Electronica and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Egg London, London on Sat, 12 Dec 2026.
 
 Ahotna is an electronica and tech house artist, with 2 gigs on soundcheck across London. Often billed alongside Alexi Shell, HangryRacoon and Kilo Vee. Next up: Egg London, London on Sat 12 Dec.
 
@@ -18,4 +18,4 @@ Ahotna is an electronica and tech house artist, with 2 gigs on soundcheck across
 
 Alexi Shell, HangryRacoon, Kilo Vee
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ahotna/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ahotna/)*

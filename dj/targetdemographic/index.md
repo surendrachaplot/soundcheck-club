@@ -1,6 +1,6 @@
 # Target Demographic
 
-Target Demographic is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tito Club Mx, Guadalajara on Fri, 4 Dec 2026.
+Target Demographic is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tito Club Mx, Guadalajara on Fri, 4 Dec 2026.
 
 Target Demographic is a house and garage artist based in United States of America, with 27 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 15 more. Often billed alongside Shaolin Cowboy, Pijus and Baltra. Next up: Tito Club Mx, Guadalajara on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Target Demographic is a house and garage artist based in United States of Americ
 
 Shaolin Cowboy, Pijus, Baltra
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/targetdemographic/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/targetdemographic/)*

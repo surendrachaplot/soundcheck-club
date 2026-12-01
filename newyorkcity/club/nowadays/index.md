@@ -1,6 +1,6 @@
 # Nowadays
 
-Nowadays is a music venue in New York City with 15 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Batu All Night" on Fri, 4 Dec 2026.
+Nowadays is a music venue in New York City with 15 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Batu All Night" on Fri, 4 Dec 2026.
 
 Nowadays is a music venue in New York City listed on soundcheck. 15 upcoming gigs, with line-ups including 1morning, 8ULENTINA, MORENXXX and Paula Tape and 2 more. See dates, start times and who's playing. 56-06 Cooper Ave. Ridgewood, NY 11385 USA.
 
@@ -23,4 +23,4 @@ Nowadays is a music venue in New York City listed on soundcheck. 15 upcoming gig
 
 56-06 Cooper Ave. Ridgewood, NY 11385 USA, New York City
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/nowadays/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/nowadays/)*

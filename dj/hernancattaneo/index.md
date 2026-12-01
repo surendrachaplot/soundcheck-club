@@ -1,6 +1,6 @@
 # Hernan Cattaneo
 
-Hernan Cattaneo is a Progressive House and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - P12 Beach Club, Jurerê, Florianopolis, Brazil on Fri, 22 Jan 2027.
+Hernan Cattaneo is a Progressive House and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - P12 Beach Club, Jurerê, Florianopolis, Brazil on Fri, 22 Jan 2027.
 
 Hernan Cattaneo is a progressive house and house artist based in Argentina, with 154 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Barcelona and 33 more. Often billed alongside Nick Warren, Graziano Raffa and Simply City. Next up: TBA - P12 Beach Club, Jurerê, Florianopolis, Brazil on Fri 22 Jan.
 
@@ -27,4 +27,4 @@ Hernan Cattaneo is a progressive house and house artist based in Argentina, with
 
 Nick Warren, Graziano Raffa, Simply City
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hernancattaneo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hernancattaneo/)*

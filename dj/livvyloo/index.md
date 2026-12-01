@@ -1,6 +1,6 @@
 # Livvy Loo
 
-Livvy Loo is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at NT's Loft, London on Sat, 5 Dec 2026.
+Livvy Loo is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at NT's Loft, London on Sat, 5 Dec 2026.
 
 Livvy Loo is a house and techno artist based in United Kingdom, with 16 gigs on soundcheck across Leeds and London. Often billed alongside FLORA THA EXPLORA, FITS ME FUNNY and M'Lover. Next up: NT's Loft, London on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Livvy Loo is a house and techno artist based in United Kingdom, with 16 gigs on 
 
 FLORA THA EXPLORA, FITS ME FUNNY, M'Lover
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/livvyloo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/livvyloo/)*

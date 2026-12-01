@@ -1,6 +1,6 @@
 # Shabi1
 
-Shabi1 is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Cologne on Sat, 12 Dec 2026.
+Shabi1 is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Cologne on Sat, 12 Dec 2026.
 
 Shabi1 is a techno and trance artist based in Germany, with 3 gigs on soundcheck across Cologne. Often billed alongside die jane., lollo and Annemalie. Next up: TBA, Cologne on Sat 12 Dec.
 
@@ -19,4 +19,4 @@ Shabi1 is a techno and trance artist based in Germany, with 3 gigs on soundcheck
 
 die jane., lollo, Annemalie
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shabi1/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shabi1/)*

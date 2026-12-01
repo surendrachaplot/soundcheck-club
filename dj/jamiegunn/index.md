@@ -1,6 +1,6 @@
 # Jamie Gunn
 
-Jamie Gunn is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hillhead Bookclub, Glasgow on Sat, 26 Dec 2026.
+Jamie Gunn is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hillhead Bookclub, Glasgow on Sat, 26 Dec 2026.
 
 Jamie Gunn is a house and techno artist based in United Kingdom, with 66 gigs on soundcheck across Aberdeen, Dundee, Edinburgh and Glasgow. Often billed alongside Robbie, Carmen Baía and Breathe. Next up: Hillhead Bookclub, Glasgow on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ Jamie Gunn is a house and techno artist based in United Kingdom, with 66 gigs on
 
 Robbie, Carmen Baía, Breathe
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jamiegunn/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamiegunn/)*

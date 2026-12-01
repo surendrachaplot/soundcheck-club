@@ -1,6 +1,6 @@
 # Cristian Marras
 
-Cristian Marras is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at KitKatClub, Berlin on Fri, 22 Jan 2027.
+Cristian Marras is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at KitKatClub, Berlin on Fri, 22 Jan 2027.
 
 Cristian Marras is a techno and house artist based in Germany, with 78 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Bologna and 18 more. Often billed alongside Mar/us, Metaraph and OCD. Next up: KitKatClub, Berlin on Fri 22 Jan.
 
@@ -26,4 +26,4 @@ Cristian Marras is a techno and house artist based in Germany, with 78 gigs on s
 
 Mar/us, Metaraph, OCD
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cristianmarras-de/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cristianmarras-de/)*

@@ -1,13 +1,14 @@
 # Wax Material
 
-Wax Material is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Gaswrx Birmingham, Birmingham on Sat, 12 Dec 2026.
+Wax Material is a House and Garage artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Croft, Bristol on Wed, 2 Dec 2026.
 
-Wax Material is a house and tech house artist based in United Kingdom, with 47 gigs on soundcheck across Amsterdam, Berlin, Birmingham and Bristol and 9 more. Often billed alongside Laidlaw, Just Jam and Samuel Deep. Next up: Gaswrx Birmingham, Birmingham on Sat 12 Dec.
+Wax Material is a house and garage artist based in United Kingdom, with 48 gigs on soundcheck across Amsterdam, Berlin, Birmingham and Bristol and 9 more. Often billed alongside Laidlaw, Just Jam and Samuel Deep. Next up: The Croft, Bristol on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 2 Dec 2026 | The Croft | Bristol |
 | Sat, 12 Dec 2026 | Gaswrx Birmingham | Birmingham |
 | Fri, 18 Dec 2026 | Kapsule | Liverpool |
 | Thu, 31 Dec 2026 | Mint XL | Leeds |
@@ -27,4 +28,4 @@ Wax Material is a house and tech house artist based in United Kingdom, with 47 g
 
 Laidlaw, Just Jam, Samuel Deep
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/waxmaterial/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/waxmaterial/)*

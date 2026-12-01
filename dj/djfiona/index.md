@@ -1,6 +1,6 @@
 # DJ Fiona
 
-DJ Fiona is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Crack Bellmer, Berlin on Sat, 5 Dec 2026.
+DJ Fiona is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Crack Bellmer, Berlin on Sat, 5 Dec 2026.
 
 DJ Fiona is a house and progressive house artist based in Germany, with 7 gigs on soundcheck across Berlin. Often billed alongside Heshumi, Holywanderer and OatMilk. Next up: Crack Bellmer, Berlin on Sat 5 Dec.
 
@@ -23,4 +23,4 @@ DJ Fiona is a house and progressive house artist based in Germany, with 7 gigs o
 
 Heshumi, Holywanderer, OatMilk
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djfiona/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djfiona/)*

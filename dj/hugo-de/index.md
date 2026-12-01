@@ -1,14 +1,14 @@
 # Hugo
 
-Hugo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 11 Nov 2026. Next at feedbk, New York City on Fri, 20 Nov 2026.
+Hugo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ungdomsøen, Copenhagen on Wed, 28 Jul 2027.
 
-Hugo is a techno and house artist based in Germany, with 20 gigs on soundcheck across Berlin, Chicago, Copenhagen and London and 7 more. Often billed alongside Britney Speed, Hugo (US) and JOIE. Next up: feedbk, New York City on Fri 20 Nov.
+Hugo is a house and techno artist based in Germany, with 20 gigs on soundcheck across Berlin, Chicago, Copenhagen and London and 7 more. Often billed alongside Matriark, Andy Martin and Britney Speed. Next up: Ungdomsøen, Copenhagen on Wed 28 Jul.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 20 Nov 2026 | feedbk | New York City |
+| Wed, 28 Jul 2027 | Ungdomsøen | Copenhagen |
 
 ## Recently played
 
@@ -23,6 +23,6 @@ Hugo is a techno and house artist based in Germany, with 20 gigs on soundcheck a
 
 ## Shares bills with
 
-Britney Speed, Hugo (US), JOIE
+Matriark, Andy Martin, Britney Speed
 
-*Updated Wed, 11 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hugo-de/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hugo-de/)*

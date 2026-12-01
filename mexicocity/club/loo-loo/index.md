@@ -1,6 +1,6 @@
 # Loo Loo
 
-Loo Loo is a music venue in Mexico City with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Øostil" on Thu, 3 Dec 2026.
+Loo Loo is a music venue in Mexico City with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Øostil" on Thu, 3 Dec 2026.
 
 Loo Loo is a music venue in Mexico City listed on soundcheck. 7 upcoming gigs, with line-ups including Johnny Chief, Josefo, Matador and Mat Zo and 2 more. See dates, start times and who's playing. Londres 195 Cuauhtemoc Mexico City, Mexico.
 
@@ -20,4 +20,4 @@ Loo Loo is a music venue in Mexico City listed on soundcheck. 7 upcoming gigs, w
 
 Londres 195 Cuauhtemoc Mexico City, Mexico, Mexico City
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/mexicocity/club/loo-loo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/mexicocity/club/loo-loo/)*

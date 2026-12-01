@@ -1,6 +1,6 @@
 # Midline
 
-Midline is a music venue in Miami with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "NOREH MIAMI" on Fri, 11 Dec 2026.
+Midline is a music venue in Miami with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "NOREH MIAMI" on Fri, 11 Dec 2026.
 
 Midline is a music venue in Miami listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Midline is a music venue in Miami listed on soundcheck. 1 upcoming gig. See date
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | NOREH MIAMI |  |
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/miami/club/midline/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/miami/club/midline/)*

@@ -1,8 +1,8 @@
 # The Jazz Cafe
 
-The Jazz Cafe is a music venue in London with 51 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Horace Andy & The Dub Asante Band" on Tue, 1 Dec 2026.
+The Jazz Cafe is a music venue in London with 52 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Horace Andy & The Dub Asante Band" on Tue, 1 Dec 2026.
 
-The Jazz Cafe is a music venue in London listed on soundcheck. 51 upcoming gigs, with line-ups including Afriquoi, Ayce & Spirit Of House, Bobby. and Bustin' Loose and 2 more. See dates, start times and who's playing. 5 Parkway; Camden Town; London NW1 7PG; United Kingdom.
+The Jazz Cafe is a music venue in London listed on soundcheck. 52 upcoming gigs, with line-ups including Afriquoi, Ayce & Spirit Of House, Bobby. and Bustin' Loose and 2 more. See dates, start times and who's playing. 5 Parkway; Camden Town; London NW1 7PG; United Kingdom.
 
 ## What's on
 
@@ -23,4 +23,4 @@ The Jazz Cafe is a music venue in London listed on soundcheck. 51 upcoming gigs,
 
 5 Parkway; Camden Town; London NW1 7PG; United Kingdom, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-jazz-cafe/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-jazz-cafe/)*

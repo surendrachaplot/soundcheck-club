@@ -1,6 +1,6 @@
 # Bonq
 
-Bonq is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Void Hall, Berlin on Fri, 11 Dec 2026.
+Bonq is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Void Hall, Berlin on Fri, 11 Dec 2026.
 
 Bonq is a techno and house artist based in Germany, with 62 gigs on soundcheck across Bangkok, Berlin, Frankfurt and Freiburg and 5 more. Often billed alongside DJ Jordan, KEN (DE) and DJ PayPaul. Next up: Void Hall, Berlin on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Bonq is a techno and house artist based in Germany, with 62 gigs on soundcheck a
 
 DJ Jordan, KEN (DE), DJ PayPaul
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bonq/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonq/)*

@@ -1,6 +1,6 @@
 # Prospa
 
-Prospa is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Club Space Miami, Miami on Tue, 1 Dec 2026.
+Prospa is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Space Miami, Miami on Tue, 1 Dec 2026.
 
 Prospa is a house and techno artist based in United Kingdom, with 197 gigs on soundcheck across Amsterdam, Austin, Bali and Barcelona and 54 more. Often billed alongside Seth Troxler, Josh Baker and Carlita. Next up: Club Space Miami, Miami on Tue 1 Dec.
 
@@ -29,4 +29,4 @@ Prospa is a house and techno artist based in United Kingdom, with 197 gigs on so
 
 Seth Troxler, Josh Baker, Carlita
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/prospa/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prospa/)*

@@ -1,17 +1,18 @@
 # grey.ish
 
-grey.ish is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Fri, 20 Nov 2026. Next at Zur Klappe, Berlin on Fri, 20 Nov 2026.
+grey.ish is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club U, Vienna on Sat, 5 Dec 2026.
 
-grey.ish is a techno and house artist based in Germany, with 15 gigs on soundcheck across Berlin and Vienna. Often billed alongside vinsk., Leon Licht and Fast (DE). Next up: Zur Klappe, Berlin on Fri 20 Nov.
+grey.ish is a techno and tech house artist based in Germany, with 16 gigs on soundcheck across Berlin and Vienna. Often billed alongside vinsk., Leon Licht and Fast (DE). Next up: Club U, Vienna on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 20 Nov 2026 | Zur Klappe | Berlin |
+| Sat, 5 Dec 2026 | Club U | Vienna |
 
 ## Recently played
 
+- Zur Klappe, Berlin · Fri, 20 Nov 2026
 - Hoppetosse, Berlin · Sat, 6 Jun 2026
 - FLUCC, Vienna · Wed, 13 May 2026
 - Club Lucia, Vienna · Sat, 25 Apr 2026
@@ -19,10 +20,9 @@ grey.ish is a techno and house artist based in Germany, with 15 gigs on soundche
 - Hoppetosse, Berlin · Sat, 13 Dec 2025
 - Kramladen, Vienna · Thu, 13 Nov 2025
 - Tagada, Vienna · Thu, 6 Nov 2025
-- Pratersauna, Vienna · Sat, 30 Aug 2025
 
 ## Shares bills with
 
 vinsk., Leon Licht, Fast (DE)
 
-*Updated Fri, 20 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/grey.ish/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grey.ish/)*

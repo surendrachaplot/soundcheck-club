@@ -1,6 +1,6 @@
 # Void Hall
 
-Void Hall is a music venue in Berlin with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "New Blood Sessions XII - Drum & Bass Event for Newcomers" on Fri, 4 Dec 2026.
+Void Hall is a music venue in Berlin with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "New Blood Sessions XII - Drum & Bass Event for Newcomers" on Fri, 4 Dec 2026.
 
 Void Hall is a music venue in Berlin listed on soundcheck. 4 upcoming gigs, with line-ups including Bonq, Bouras, Fibe and Førehand and 2 more. See dates, start times and who's playing. Wiesenweg 5-9, 10365 Berlin.
 
@@ -17,4 +17,4 @@ Void Hall is a music venue in Berlin listed on soundcheck. 4 upcoming gigs, with
 
 Wiesenweg 5-9, 10365 Berlin, Berlin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/void-hall/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/void-hall/)*

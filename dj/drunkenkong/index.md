@@ -1,13 +1,14 @@
 # Drunken Kong
 
-Drunken Kong is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at WOMB, Tokyo on Tue, 29 Dec 2026.
+Drunken Kong is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Yodobashi Ikebukuro Hall, Tokyo on Sat, 19 Dec 2026.
 
-Drunken Kong is a techno and house artist based in Japan, with 162 gigs on soundcheck across Amsterdam, Bali, Bangkok and Berlin and 24 more. Often billed alongside Shogo Ito, U:ICHI and RINALUCKY. Next up: WOMB, Tokyo on Tue 29 Dec.
+Drunken Kong is a techno and house artist based in Japan, with 163 gigs on soundcheck across Amsterdam, Bali, Bangkok and Berlin and 24 more. Often billed alongside Shogo Ito, U:ICHI and RINALUCKY. Next up: Yodobashi Ikebukuro Hall, Tokyo on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Yodobashi Ikebukuro Hall | Tokyo |
 | Tue, 29 Dec 2026 | WOMB | Tokyo |
 | Thu, 31 Dec 2026 | or | Tokyo |
 | Fri, 1 Jan 2027 | R Lounge | Tokyo |
@@ -29,4 +30,4 @@ Drunken Kong is a techno and house artist based in Japan, with 162 gigs on sound
 
 Shogo Ito, U:ICHI, RINALUCKY
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/drunkenkong/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drunkenkong/)*

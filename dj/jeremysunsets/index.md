@@ -1,6 +1,6 @@
 # Jeremy Sunsets
 
-Jeremy Sunsets is a Electro and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Audio Club, Geneva on Sat, 5 Dec 2026.
+Jeremy Sunsets is a Electro and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Audio Club, Geneva on Sat, 5 Dec 2026.
 
 Jeremy Sunsets is an electro and deep house artist based in Switzerland, with 18 gigs on soundcheck across Berlin, Geneva, Lausanne and Oslo. Often billed alongside La Forêt, Solvane and Cosmokolor. Next up: Audio Club, Geneva on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Jeremy Sunsets is an electro and deep house artist based in Switzerland, with 18
 
 La Forêt, Solvane, Cosmokolor
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jeremysunsets/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeremysunsets/)*

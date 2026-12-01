@@ -1,13 +1,14 @@
 # DJ Q
 
-DJ Q is a Garage and Bass artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Club JB's, Chubu on Sat, 26 Dec 2026.
+DJ Q is a Garage and Bass artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at M-BIA, Berlin on Fri, 4 Dec 2026.
 
-DJ Q is a garage and bass artist based in United Kingdom, with 95 gigs on soundcheck across Adelaide, Amsterdam, Austin and Barcelona and 22 more. Often billed alongside Jamie Duggan, Flava D and Chad Harrison. Next up: Club JB's, Chubu on Sat 26 Dec.
+DJ Q is a garage and bass artist based in United Kingdom, with 96 gigs on soundcheck across Adelaide, Amsterdam, Austin and Barcelona and 23 more. Often billed alongside Jamie Duggan, Flava D and Chad Harrison. Next up: M-BIA, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | M-BIA | Berlin |
 | Sat, 26 Dec 2026 | Club JB's | Chubu |
 | Sun, 27 Dec 2026 | club asia | Tokyo |
 
@@ -26,4 +27,4 @@ DJ Q is a garage and bass artist based in United Kingdom, with 95 gigs on soundc
 
 Jamie Duggan, Flava D, Chad Harrison
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djq/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djq/)*

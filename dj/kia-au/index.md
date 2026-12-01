@@ -1,6 +1,6 @@
 # Kia (AU)
 
-Kia (AU) is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Final, Taipei on Fri, 4 Dec 2026.
+Kia (AU) is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Final, Taipei on Fri, 4 Dec 2026.
 
 Kia (AU) is a techno and house artist based in Australia, with 232 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Bangkok and 63 more. Often billed alongside Reptant, Bitter Babe and Moopie. Next up: Final, Taipei on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Kia (AU) is a techno and house artist based in Australia, with 232 gigs on sound
 
 Reptant, Bitter Babe, Moopie
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kia-au/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kia-au/)*

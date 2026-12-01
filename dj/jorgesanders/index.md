@@ -1,17 +1,18 @@
 # Jorge Sanders
 
-Jorge Sanders is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 23 Nov 2026. Next at Bossa Nova Civic Club, New York City on Mon, 23 Nov 2026.
+Jorge Sanders is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 618 DC, Washington DC on Sat, 12 Dec 2026.
 
-Jorge Sanders is a techno and minimal techno artist based in United States of America, with 7 gigs on soundcheck across New York City and Washington DC. Often billed alongside Anthorp, Constructible and Megan Rosengarten. Next up: Bossa Nova Civic Club, New York City on Mon 23 Nov.
+Jorge Sanders is a techno and minimal techno artist based in United States of America, with 8 gigs on soundcheck across New York City and Washington DC. Often billed alongside Anthorp, Constructible and JADE CAO. Next up: 618 DC, Washington DC on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Mon, 23 Nov 2026 | Bossa Nova Civic Club | New York City |
+| Sat, 12 Dec 2026 | 618 DC | Washington DC |
 
 ## Recently played
 
+- Bossa Nova Civic Club, New York City · Mon, 23 Nov 2026
 - TBA - 16915 Darnestown Road, Boyds, Maryland 20841, Washington DC · Sat, 17 Oct 2026
 - Bossa Nova Civic Club, New York City · Wed, 20 May 2026
 - Bossa Nova Civic Club, New York City · Thu, 2 Apr 2026
@@ -21,6 +22,6 @@ Jorge Sanders is a techno and minimal techno artist based in United States of Am
 
 ## Shares bills with
 
-Anthorp, Constructible, Megan Rosengarten
+Anthorp, Constructible, JADE CAO
 
-*Updated Mon, 23 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jorgesanders/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jorgesanders/)*

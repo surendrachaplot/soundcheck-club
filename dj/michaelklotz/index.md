@@ -1,6 +1,6 @@
 # Michael Klotz
 
-Michael Klotz is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Artheater, Cologne on Fri, 4 Dec 2026.
+Michael Klotz is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Artheater, Cologne on Fri, 4 Dec 2026.
 
 Michael Klotz is a techno and trance artist based in Germany, with 7 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dresden and 2 more. Often billed alongside A.T.E.K, An Chen and Atype. Next up: Artheater, Cologne on Fri 4 Dec.
 
@@ -23,4 +23,4 @@ Michael Klotz is a techno and trance artist based in Germany, with 7 gigs on sou
 
 A.T.E.K, An Chen, Atype
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelklotz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelklotz/)*

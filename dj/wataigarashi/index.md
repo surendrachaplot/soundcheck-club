@@ -1,6 +1,6 @@
 # Wata Igarashi
 
-Wata Igarashi is a Techno and House artist with 13 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Pisco Bar, Kuala Lumpur on Fri, 4 Dec 2026.
+Wata Igarashi is a Techno and House artist with 13 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Pisco Bar, Kuala Lumpur on Fri, 4 Dec 2026.
 
 Wata Igarashi is a techno and house artist based in Japan, with 254 gigs on soundcheck across Adelaide, Amsterdam, Athens and Barcelona and 65 more. Often billed alongside DJ Nobu, CCL and Polygonia. Next up: Pisco Bar, Kuala Lumpur on Fri 4 Dec.
 
@@ -36,4 +36,4 @@ Wata Igarashi is a techno and house artist based in Japan, with 254 gigs on soun
 
 DJ Nobu, CCL, Polygonia
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wataigarashi/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wataigarashi/)*

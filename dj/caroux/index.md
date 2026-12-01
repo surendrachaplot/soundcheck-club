@@ -1,6 +1,6 @@
 # Caroux
 
-Caroux is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Zur Klappe, Berlin on Thu, 10 Dec 2026.
+Caroux is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Zur Klappe, Berlin on Thu, 10 Dec 2026.
 
 Caroux is a house and techno artist based in Germany, with 17 gigs on soundcheck across Berlin, Frankfurt and London. Often billed alongside Amin Fallaha, Montague and Eluzid. Next up: Zur Klappe, Berlin on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Caroux is a house and techno artist based in Germany, with 17 gigs on soundcheck
 
 Amin Fallaha, Montague, Eluzid
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/caroux/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caroux/)*

@@ -1,6 +1,6 @@
 # Stray
 
-Stray is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at FOLD, London on Sat, 27 Feb 2027.
+Stray is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at FOLD, London on Sat, 27 Feb 2027.
 
 Stray is a bass and club artist based in United Kingdom, with 2 gigs on soundcheck across London. Often billed alongside Amoss, Arkaik and Black Sun Empire. Next up: FOLD, London on Sat 27 Feb.
 
@@ -18,4 +18,4 @@ Stray is a bass and club artist based in United Kingdom, with 2 gigs on soundche
 
 Amoss, Arkaik, Black Sun Empire
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/stray/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stray/)*

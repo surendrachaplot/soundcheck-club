@@ -1,6 +1,6 @@
 # LINHTONIK
 
-LINHTONIK is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Unmute, Hanoi on Sat, 12 Dec 2026.
+LINHTONIK is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Unmute, Hanoi on Sat, 12 Dec 2026.
 
 LINHTONIK is a techno and house artist based in Vietnam, with 35 gigs on soundcheck across Hanoi and Ho Chi Minh City. Often billed alongside Emmytee, HDMI? and Fomococo. Next up: Unmute, Hanoi on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ LINHTONIK is a techno and house artist based in Vietnam, with 35 gigs on soundch
 
 Emmytee, HDMI?, Fomococo (2)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/linhtonik/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/linhtonik/)*

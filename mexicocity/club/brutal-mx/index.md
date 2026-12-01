@@ -1,8 +1,8 @@
 # Brutal Mx
 
-Brutal Mx is a music venue in Mexico City with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Panic Room x Brutal MX: Posada" on Sat, 5 Dec 2026.
+Brutal Mx is a music venue in Mexico City with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Panic Room x Brutal MX: Posada" on Sat, 5 Dec 2026.
 
-Brutal Mx is a music venue in Mexico City listed on soundcheck. 2 upcoming gigs, with line-ups including Ann García, Dj Fucci, Enya Botello and Magnolia Coronado and 1 more. See dates, start times and who's playing. Revillagigedo 20, Colonia Centro, Centro, Cuauhtémoc, 06050 Ciudad de México, CDMX, Mexico.
+Brutal Mx is a music venue in Mexico City listed on soundcheck. 3 upcoming gigs, with line-ups including Ann García, daveh00d, Dj Fucci and Eliel Capa and 2 more. See dates, start times and who's playing. Revillagigedo 20, Colonia Centro, Centro, Cuauhtémoc, 06050 Ciudad de México, CDMX, Mexico.
 
 ## What's on
 
@@ -10,9 +10,10 @@ Brutal Mx is a music venue in Mexico City listed on soundcheck. 2 upcoming gigs,
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Panic Room x Brutal MX: Posada | Ann García, Rafa Beltran |
 | Sat, 12 Dec 2026 | La posada Brutal MX | Ann García, Dj Fucci, Enya Botello, Magnolia Coronado |
+| Sat, 19 Dec 2026 | TRANCE ALL NIGHT LONG | EM2K, Eliel Capa, Ramiro Puente, daveh00d |
 
 ## Address
 
 Revillagigedo 20, Colonia Centro, Centro, Cuauhtémoc, 06050 Ciudad de México, CDMX, Mexico, Mexico City
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/mexicocity/club/brutal-mx/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/mexicocity/club/brutal-mx/)*

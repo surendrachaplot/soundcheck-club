@@ -1,13 +1,14 @@
 # Aury
 
-Aury is a Electronica and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Les Enfants Brillants, Barcelona on Sun, 6 Dec 2026.
+Aury is a House and Electronica artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Oven Club, Valencia on Fri, 4 Dec 2026.
 
-Aury is an electronica and house artist based in Spain, with 11 gigs on soundcheck across Barcelona, Ibiza and Madrid. Often billed alongside Sindicato Del Baile, 4Pleasure and A.M. Project. Next up: Les Enfants Brillants, Barcelona on Sun 6 Dec.
+Aury is a house and electronica artist based in Spain, with 12 gigs on soundcheck across Barcelona, Ibiza, Madrid and Valencia. Often billed alongside 4Pleasure, Ladrillovitz and Sindicato Del Baile. Next up: Oven Club, Valencia on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Oven Club | Valencia |
 | Sun, 6 Dec 2026 | Les Enfants Brillants | Barcelona |
 | Fri, 11 Dec 2026 | Cadavra | Madrid |
 
@@ -24,6 +25,6 @@ Aury is an electronica and house artist based in Spain, with 11 gigs on soundche
 
 ## Shares bills with
 
-Sindicato Del Baile, 4Pleasure, A.M. Project
+4Pleasure, Ladrillovitz, Sindicato Del Baile
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aury/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aury/)*

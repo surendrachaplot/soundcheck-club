@@ -1,6 +1,6 @@
 # Tim Rausch
 
-Tim Rausch is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at PKH Warehouse, Berlin on Fri, 18 Dec 2026.
+Tim Rausch is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at PKH Warehouse, Berlin on Fri, 18 Dec 2026.
 
 Tim Rausch is a trance and techno artist based in Germany, with 14 gigs on soundcheck across Berlin, Dresden, Hamburg and Munich and 1 more. Often billed alongside DJ Dings, Palastoni and DJ Henk. Next up: PKH Warehouse, Berlin on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Tim Rausch is a trance and techno artist based in Germany, with 14 gigs on sound
 
 DJ Dings, Palastoni, DJ Henk
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/timrausch/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/timrausch/)*

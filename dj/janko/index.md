@@ -1,6 +1,6 @@
 # Janko
 
-Janko is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kult, Belgrade on Sat, 5 Dec 2026.
+Janko is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kult, Belgrade on Sat, 5 Dec 2026.
 
 Janko is a house and techno artist based in Serbia, with 38 gigs on soundcheck across Baltimore, Bangkok, Belgrade and Lisbon and 2 more. Often billed alongside Knower, Runy and Baldo. Next up: Kult, Belgrade on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Janko is a house and techno artist based in Serbia, with 38 gigs on soundcheck a
 
 Knower, Runy, Baldo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/janko/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/janko/)*

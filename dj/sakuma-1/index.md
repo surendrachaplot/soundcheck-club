@@ -1,6 +1,6 @@
 # Sakuma
 
-Sakuma is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at club asia, Tokyo on Sat, 5 Dec 2026.
+Sakuma is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at club asia, Tokyo on Sat, 5 Dec 2026.
 
 Sakuma is a techno and house artist based in Japan, with 122 gigs on soundcheck across Osaka, Seoul and Tokyo. Often billed alongside Celter, YouForgot and AKIRAM EN. Next up: club asia, Tokyo on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Sakuma is a techno and house artist based in Japan, with 122 gigs on soundcheck 
 
 Celter, YouForgot, AKIRAM EN
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sakuma-1/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sakuma-1/)*

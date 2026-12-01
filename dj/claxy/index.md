@@ -1,6 +1,6 @@
 # Claxy
 
-Claxy is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at KOKO, London on Fri, 11 Dec 2026.
+Claxy is a electronic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at KOKO, London on Fri, 11 Dec 2026.
 
 Claxy is an electronic artist based in Brazil, with 1 gig on soundcheck across London. Often billed alongside AMOUNKA and Jan Blomqvist. Next up: KOKO, London on Fri 11 Dec.
 
@@ -14,4 +14,4 @@ Claxy is an electronic artist based in Brazil, with 1 gig on soundcheck across L
 
 AMOUNKA, Jan Blomqvist
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/claxy/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/claxy/)*

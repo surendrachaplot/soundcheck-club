@@ -1,6 +1,6 @@
 # pissxie
 
-pissxie is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Colour Factory, London on Fri, 26 Feb 2027.
+pissxie is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Colour Factory, London on Fri, 26 Feb 2027.
 
 pissxie is a hardcore and techno artist based in United Kingdom, with 26 gigs on soundcheck across London. Often billed alongside alterum, Lewis G. Burton and Takenbymarshall. Next up: Colour Factory, London on Fri 26 Feb.
 
@@ -25,4 +25,4 @@ pissxie is a hardcore and techno artist based in United Kingdom, with 26 gigs on
 
 alterum, Lewis G. Burton, Takenbymarshall
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pissxie/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pissxie/)*

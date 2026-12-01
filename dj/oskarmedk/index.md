@@ -1,6 +1,6 @@
 # oskar med k
 
-oskar med k is a House and Deep House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Barunah Plains, Victoria on Mon, 28 Dec 2026.
+oskar med k is a House and Deep House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Barunah Plains, Victoria on Mon, 28 Dec 2026.
 
 oskar med k is a house and deep house artist based in Norway, with 27 gigs on soundcheck across Barcelona, Berlin, Brisbane and Budapest and 20 more. Often billed alongside Boys Noize, Dean Turnley and Skepta. Next up: Barunah Plains, Victoria on Mon 28 Dec.
 
@@ -30,4 +30,4 @@ oskar med k is a house and deep house artist based in Norway, with 27 gigs on so
 
 Boys Noize, Dean Turnley, Skepta
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/oskarmedk/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oskarmedk/)*

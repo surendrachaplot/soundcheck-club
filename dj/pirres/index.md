@@ -1,6 +1,6 @@
 # Pirrès
 
-Pirrès is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ampere, Antwerp on Thu, 31 Dec 2026.
+Pirrès is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ampere, Antwerp on Thu, 31 Dec 2026.
 
 Pirrès is a house and techno artist based in Belgium, with 17 gigs on soundcheck across Antwerp and Brussels. Often billed alongside Veebo, Calvache and Delbaen. Next up: Ampere, Antwerp on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Pirrès is a house and techno artist based in Belgium, with 17 gigs on soundchec
 
 Veebo, Calvache, Delbaen
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pirres/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pirres/)*

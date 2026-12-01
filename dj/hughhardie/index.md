@@ -1,6 +1,6 @@
 # Hugh Hardie
 
-Hugh Hardie is a Drum & Bass and Jungle artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Doornroosje, Nijmegen on Fri, 18 Dec 2026.
+Hugh Hardie is a Drum & Bass and Jungle artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Doornroosje, Nijmegen on Fri, 18 Dec 2026.
 
 Hugh Hardie is a drum & bass and jungle artist based in United Kingdom, with 30 gigs on soundcheck across Amsterdam, Austin, Barcelona and Denver and 13 more. Often billed alongside Etherwood, Makoto and Solah. Next up: Doornroosje, Nijmegen on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ Hugh Hardie is a drum & bass and jungle artist based in United Kingdom, with 30 
 
 Etherwood, Makoto, Solah
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hughhardie/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hughhardie/)*

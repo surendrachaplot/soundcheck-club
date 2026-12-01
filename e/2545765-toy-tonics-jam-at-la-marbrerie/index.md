@@ -1,6 +1,6 @@
 # Toy Tonics Jam at La Marbrerie
 
-Toy Tonics Jam at La Marbrerie on Fri 4 Dec, Paris. 3 artists: Barbara Boeing, Davide Dev and geneva. House and Disco. See the line-up on soundcheck.
+Toy Tonics Jam at La Marbrerie on Fri 4 Dec, Paris. 3 artists: Barbara Boeing, Davide Dev and Geneva_. House and Disco. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,6 +12,6 @@ Toy Tonics Jam at La Marbrerie on Fri 4 Dec, Paris. 3 artists: Barbara Boeing, D
 
 - Barbara Boeing
 - Davide Dev
-- geneva
+- Geneva_
 
 *Source: [soundcheck](https://soundcheck.club/e/2545765-toy-tonics-jam-at-la-marbrerie/)*

@@ -1,6 +1,6 @@
 # Fitzroy
 
-Fitzroy is a music venue in Berlin with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Last Resort x Radical Sounds Latin America: Siete Catorce/Viiaan/lloydfears/Orieta Chrem/Popon" on Thu, 3 Dec 2026.
+Fitzroy is a music venue in Berlin with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Last Resort x Radical Sounds Latin America: Siete Catorce/Viiaan/lloydfears/Orieta Chrem/Popon" on Thu, 3 Dec 2026.
 
 Fitzroy is a music venue in Berlin listed on soundcheck. 10 upcoming gigs, with line-ups including ADNS, Ahni, Amowia and angelboy and 2 more. See dates, start times and who's playing. Holzmarktstraße 15, 10179 Berlin, Germany.
 
@@ -16,11 +16,11 @@ Fitzroy is a music venue in Berlin listed on soundcheck. 10 upcoming gigs, with 
 | Fri, 11 Dec 2026 | Art For Industry | Katnada, Mara Menace, Schönfeld (2), X-S (DE) |
 | Sat, 12 Dec 2026 | tm8.club x Dissident ★ Mama Snake, Jan Loup, Cryptofauna + residents | Carly Zeng, Cryptofauna, Jan Loup, Mama Snake, Mohajer, Simrana, olesia, source:link |
 | Sun, 13 Dec 2026 | BabeCore Launch Party Showcase | Butch2Bitch, CLEO, Kiar Oscuro, Mafille, Miss T Delight, Or_ion |
-| Sat, 19 Dec 2026 | FILLAN with ADNS, Malingula, Matthieu P, sinkaaf | ADNS, Helia Kiani, Malingula, Matthieu P, Parisha, sinkaaf |
+| Sat, 19 Dec 2026 | FILLAN | ADNS, Helia Kiani, Malingula, Matthieu P, Parisha, sinkaaf |
 | Sat, 6 Feb 2027 | FREITUM:XXX |  |
 
 ## Address
 
 Holzmarktstraße 15, 10179 Berlin, Germany, Berlin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/fitzroy/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/fitzroy/)*

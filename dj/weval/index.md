@@ -1,6 +1,6 @@
 # Weval
 
-Weval is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Foothills of Nandi, Karahalli, Bangalore on Sat, 5 Dec 2026.
+Weval is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Foothills of Nandi, Karahalli, Bangalore on Sat, 5 Dec 2026.
 
 Weval is a house and electro artist based in Netherlands, with 64 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bangalore and 27 more. Often billed alongside Ross From Friends, Actress and CHRIS STASSY. Next up: TBA - Foothills of Nandi, Karahalli, Bangalore on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Weval is a house and electro artist based in Netherlands, with 64 gigs on soundc
 
 Ross From Friends, Actress, CHRIS STASSY
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/weval/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/weval/)*

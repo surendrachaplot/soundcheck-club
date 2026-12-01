@@ -1,6 +1,6 @@
 # Lily
 
-Lily is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Poetry Club, Glasgow on Sat, 5 Dec 2026.
+Lily is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Poetry Club, Glasgow on Sat, 5 Dec 2026.
 
 Lily is a club and techno artist based in United Kingdom, with 7 gigs on soundcheck across Glasgow. Often billed alongside Babyjaii, Bellarosa and Danyo. Next up: The Poetry Club, Glasgow on Sat 5 Dec.
 
@@ -23,4 +23,4 @@ Lily is a club and techno artist based in United Kingdom, with 7 gigs on soundch
 
 Babyjaii, Bellarosa, Danyo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lily/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lily/)*

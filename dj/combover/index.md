@@ -1,6 +1,6 @@
 # Combover
 
-Combover is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Apotheke, Los Angeles on Sun, 6 Dec 2026.
+Combover is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Apotheke, Los Angeles on Sun, 6 Dec 2026.
 
 Combover is a house and tech house artist based in United States of America, with 46 gigs on soundcheck across Los Angeles, San Diego and San Francisco/Oakland. Often billed alongside Louiv, Philco and DJ M3. Next up: Apotheke, Los Angeles on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ Combover is a house and tech house artist based in United States of America, wit
 
 Louiv, Philco, DJ M3
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/combover/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/combover/)*

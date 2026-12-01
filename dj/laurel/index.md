@@ -1,6 +1,6 @@
 # Laurel
 
-Laurel is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Tunnel Club, Pereira on Sat, 12 Dec 2026.
+Laurel is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tunnel Club, Pereira on Sat, 12 Dec 2026.
 
 Laurel is a techno and electronica artist based in Colombia, with 28 gigs on soundcheck across Berlin, Bogotá and Pereira. Often billed alongside Iris Leidenschaft, QV and Thyme. Next up: Tunnel Club, Pereira on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Laurel is a techno and electronica artist based in Colombia, with 28 gigs on sou
 
 Iris Leidenschaft, QV (1), Thyme
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/laurel/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laurel/)*

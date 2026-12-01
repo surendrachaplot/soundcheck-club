@@ -1,6 +1,6 @@
 # Charlotte de Witte
 
-Charlotte de Witte is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Telekom Center Athens, Athens on Sat, 5 Dec 2026.
+Charlotte de Witte is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Telekom Center Athens, Athens on Sat, 5 Dec 2026.
 
 Charlotte de Witte is a techno and house artist based in Belgium, with 170 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 63 more. Often billed alongside Enrico Sangiuliano, Adiel and Joseph Capriati. Next up: Telekom Center Athens, Athens on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ Charlotte de Witte is a techno and house artist based in Belgium, with 170 gigs 
 
 Enrico Sangiuliano, Adiel, Joseph Capriati
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/charlottedewitte/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/charlottedewitte/)*

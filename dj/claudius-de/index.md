@@ -1,17 +1,18 @@
 # Claudius (DE)
 
-Claudius (DE) is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Sat, 14 Nov 2026. Next at Pracht, Frankfurt on Sat, 14 Nov 2026.
+Claudius (DE) is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Terraza Catedral, Mexico City on Sat, 5 Dec 2026.
 
-Claudius (DE) is a techno and progressive house artist based in Germany, with 48 gigs on soundcheck across Berlin and Frankfurt. Often billed alongside Dario Milkovic, stefan mueller and Maex. Next up: Pracht, Frankfurt on Sat 14 Nov.
+Claudius (DE) is a techno and progressive house artist based in Germany, with 49 gigs on soundcheck across Berlin, Frankfurt and Mexico City. Often billed alongside Dario Milkovic, stefan mueller and Maex. Next up: Terraza Catedral, Mexico City on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 14 Nov 2026 | Pracht | Frankfurt |
+| Sat, 5 Dec 2026 | Terraza Catedral | Mexico City |
 
 ## Recently played
 
+- Pracht, Frankfurt · Sat, 14 Nov 2026
 - Tanzhaus West, Frankfurt · Sat, 24 Oct 2026
 - Pracht, Frankfurt · Sat, 17 Oct 2026
 - Pracht, Frankfurt · Sat, 19 Sept 2026
@@ -19,10 +20,9 @@ Claudius (DE) is a techno and progressive house artist based in Germany, with 48
 - Pracht, Frankfurt · Fri, 21 Aug 2026
 - Pracht, Frankfurt · Fri, 17 Jul 2026
 - Adam Riese, Frankfurt · Sat, 4 Jul 2026
-- Pracht, Frankfurt · Fri, 19 Jun 2026
 
 ## Shares bills with
 
 Dario Milkovic, stefan mueller, Maex
 
-*Updated Sat, 14 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/claudius-de/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/claudius-de/)*

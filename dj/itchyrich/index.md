@@ -1,6 +1,6 @@
 # Itchy Rich
 
-Itchy Rich is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Woodland Glade, Horseheath Racecourse, South-east on Fri, 18 Jun 2027.
+Itchy Rich is a electronic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Woodland Glade, Horseheath Racecourse, South-east on Fri, 18 Jun 2027.
 
 Itchy Rich is an electronic artist, with 3 gigs on soundcheck across London and South East. Often billed alongside Casey Spillman, Elliot Schooling and Liam Palmer. Next up: The Woodland Glade, Horseheath Racecourse, South East on Fri 18 Jun.
 
@@ -19,4 +19,4 @@ Itchy Rich is an electronic artist, with 3 gigs on soundcheck across London and 
 
 Casey Spillman, Elliot Schooling, Liam Palmer
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/itchyrich/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/itchyrich/)*

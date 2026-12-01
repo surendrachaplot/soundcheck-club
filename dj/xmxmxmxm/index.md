@@ -1,6 +1,6 @@
 # XMXMXMXM
 
-XMXMXMXM is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Karmakoma, Belgrade on Sat, 19 Dec 2026.
+XMXMXMXM is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Karmakoma, Belgrade on Sat, 19 Dec 2026.
 
 XMXMXMXM is a techno and bass artist based in Serbia, with 7 gigs on soundcheck across Belgrade. Often billed alongside Stevie Whisper, Anit Levan and Anymodal. Next up: Karmakoma, Belgrade on Sat 19 Dec.
 
@@ -23,4 +23,4 @@ XMXMXMXM is a techno and bass artist based in Serbia, with 7 gigs on soundcheck 
 
 Stevie Whisper, Anit Levan, Anymodal
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/xmxmxmxm/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xmxmxmxm/)*

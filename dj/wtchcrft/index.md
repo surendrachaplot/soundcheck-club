@@ -1,6 +1,6 @@
 # WTCHCRFT
 
-WTCHCRFT is a Techno and Club artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mood Ring, New York City on Fri, 11 Dec 2026.
+WTCHCRFT is a Techno and Club artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mood Ring, New York City on Fri, 11 Dec 2026.
 
 WTCHCRFT is a techno and club artist based in United States of America, with 163 gigs on soundcheck across Austin, Berlin, Boston and Chicago and 18 more. Often billed alongside KYRUH, estoc and RITCHRD. Next up: Mood Ring, New York City on Fri 11 Dec.
 
@@ -28,4 +28,4 @@ WTCHCRFT is a techno and club artist based in United States of America, with 163
 
 KYRUH, estoc, RITCHRD
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wtchcrft/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wtchcrft/)*

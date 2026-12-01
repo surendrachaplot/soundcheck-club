@@ -1,6 +1,6 @@
 # No Police
 
-No Police is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Stereo, Montreal on Fri, 4 Dec 2026.
+No Police is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Stereo, Montreal on Fri, 4 Dec 2026.
 
 No Police is a techno and trance artist based in Canada, with 61 gigs on soundcheck across Amsterdam, Berlin, Montreal and Paris and 3 more. Often billed alongside Corinita, Meen Moreen and Dopamyne. Next up: Stereo, Montreal on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ No Police is a techno and trance artist based in Canada, with 61 gigs on soundch
 
 Corinita, Meen Moreen, Dopamyne
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nopolice/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nopolice/)*

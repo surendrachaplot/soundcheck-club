@@ -1,8 +1,8 @@
 # ANN-LUX
 
-ANN-LUX is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Pracht, Frankfurt on Wed, 2 Dec 2026.
+ANN-LUX is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Pracht, Frankfurt on Wed, 2 Dec 2026.
 
-ANN-LUX is a techno and trance artist based in Germany, with 15 gigs on soundcheck across Frankfurt, Nürnberg and Stuttgart. Often billed alongside The Belgian Stallion, Kacy and DeGuzman. Next up: Pracht, Frankfurt on Wed 2 Dec.
+ANN-LUX is a techno and trance artist based in Germany, with 16 gigs on soundcheck across Frankfurt, Nürnberg and Stuttgart. Often billed alongside Kacy, The Belgian Stallion and DeGuzman. Next up: Pracht, Frankfurt on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ ANN-LUX is a techno and trance artist based in Germany, with 15 gigs on soundche
 | --- | --- | --- |
 | Wed, 2 Dec 2026 | Pracht | Frankfurt |
 | Fri, 4 Dec 2026 | Airport Würzburg | Nürnberg |
+| Sat, 26 Dec 2026 | Roof 175 | Frankfurt |
 
 ## Recently played
 
@@ -24,6 +25,6 @@ ANN-LUX is a techno and trance artist based in Germany, with 15 gigs on soundche
 
 ## Shares bills with
 
-The Belgian Stallion, Kacy, DeGuzman
+Kacy, The Belgian Stallion, DeGuzman
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ann-lux/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ann-lux/)*

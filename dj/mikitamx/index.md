@@ -1,13 +1,14 @@
 # MIKITA (MX)
 
-MIKITA (MX) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - La dirección de la fiesta será enviada a los correos electronicos asociados a la compra el 31/12 a las 11:00hrs., Mexico City on Thu, 31 Dec 2026.
+MIKITA (MX) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at un club bonito, Mexico City on Thu, 3 Dec 2026.
 
-MIKITA (MX) is a techno and house artist based in Mexico, with 35 gigs on soundcheck across Guadalajara, Leipzig and Mexico City. Often billed alongside Portugal, sadgal and Enya Botello. Next up: TBA - La dirección de la fiesta será enviada a los correos electronicos asociados a la compra el 31/12 a las 11:00hrs., Mexico City on Thu 31 Dec.
+MIKITA (MX) is a techno and house artist based in Mexico, with 36 gigs on soundcheck across Guadalajara, Leipzig and Mexico City. Often billed alongside Portugal, sadgal and Enya Botello. Next up: un club bonito, Mexico City on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | un club bonito | Mexico City |
 | Thu, 31 Dec 2026 | TBA - La dirección de la fiesta será enviada a los correos electronicos asociados a la compra el 31/12 a las 11:00hrs. | Mexico City |
 
 ## Recently played
@@ -25,4 +26,4 @@ MIKITA (MX) is a techno and house artist based in Mexico, with 35 gigs on soundc
 
 Portugal, sadgal, Enya Botello
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mikitamx/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikitamx/)*

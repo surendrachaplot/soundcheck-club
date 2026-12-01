@@ -1,6 +1,6 @@
 # Luigi Di Venere
 
-Luigi Di Venere is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tokonoma Club, Frankfurt on Sat, 5 Dec 2026.
+Luigi Di Venere is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tokonoma Club, Frankfurt on Sat, 5 Dec 2026.
 
 Luigi Di Venere is a house and techno artist based in Germany, with 114 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 27 more. Often billed alongside Stathis (GR), Massimiliano Pagliara and Chris Cruse. Next up: Tokonoma Club, Frankfurt on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Luigi Di Venere is a house and techno artist based in Germany, with 114 gigs on 
 
 Stathis (GR), Massimiliano Pagliara, Chris Cruse
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/luigidivenere/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luigidivenere/)*

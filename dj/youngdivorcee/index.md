@@ -1,6 +1,6 @@
 # Young Divorcée
 
-Young Divorcée is a Bass and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Secret Location, Berlin on Fri, 11 Dec 2026.
+Young Divorcée is a Bass and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location, Berlin on Fri, 11 Dec 2026.
 
 Young Divorcée is a bass and house artist based in Germany, with 10 gigs on soundcheck across Berlin. Often billed alongside NiKi K, Diva DJ and Blu:sh. Next up: TBA - Secret Location, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Young Divorcée is a bass and house artist based in Germany, with 10 gigs on sou
 
 NiKi K, Diva DJ, Blu:sh
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/youngdivorcee/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/youngdivorcee/)*

@@ -1,6 +1,6 @@
 # Heva Vaupel
 
-Heva Vaupel is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mayhem, Copenhagen on Sat, 12 Dec 2026.
+Heva Vaupel is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mayhem, Copenhagen on Sat, 12 Dec 2026.
 
 Heva Vaupel is an experimental and ambient artist based in Denmark, with 13 gigs on soundcheck across Copenhagen. Often billed alongside Franarchy, Internazionale and Ryong. Next up: Mayhem, Copenhagen on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Heva Vaupel is an experimental and ambient artist based in Denmark, with 13 gigs
 
 Franarchy, Internazionale, Ryong
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hevavaupel/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hevavaupel/)*

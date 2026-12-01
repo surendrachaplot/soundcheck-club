@@ -1,6 +1,6 @@
 # ILUVDOMRICH
 
-ILUVDOMRICH is a Ghetto Tech and Club artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Hart Bar, New York City on Fri, 4 Dec 2026.
+ILUVDOMRICH is a Ghetto Tech and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Hart Bar, New York City on Fri, 4 Dec 2026.
 
 ILUVDOMRICH is a ghetto tech and club artist based in United States of America, with 3 gigs on soundcheck across New York City. Often billed alongside Caratastrophe, DJ Passion Fruit and DJ mouthbreather. Next up: Hart Bar, New York City on Fri 4 Dec.
 
@@ -19,4 +19,4 @@ ILUVDOMRICH is a ghetto tech and club artist based in United States of America, 
 
 Caratastrophe, DJ Passion Fruit, DJ mouthbreather
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/iluvdomrich/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iluvdomrich/)*

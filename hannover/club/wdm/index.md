@@ -1,8 +1,8 @@
 # WDM
 
-WDM is a music venue in Hannover with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "WDM x Raum für Ton Klubnacht w/ Josh Heywood, Alex Hall, Leskus, Tarkan" on Fri, 4 Dec 2026.
+WDM is a music venue in Hannover with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "WDM x Raum für Ton Klubnacht w/ Josh Heywood, Alex Hall, Leskus, Tarkan" on Fri, 4 Dec 2026.
 
-WDM is a music venue in Hannover listed on soundcheck. 11 upcoming gigs, with line-ups including 2HOT2PLAY, 5euroGoldi, AEREA and Amy Dabbs and 2 more. See dates, start times and who's playing. Weidendamm 8, 30167 Hannover.
+WDM is a music venue in Hannover listed on soundcheck. 12 upcoming gigs, with line-ups including 2HOT2PLAY, 5euroGoldi, AEREA and Amy Dabbs and 2 more. See dates, start times and who's playing. Weidendamm 8, 30167 Hannover.
 
 ## What's on
 
@@ -23,4 +23,4 @@ WDM is a music venue in Hannover listed on soundcheck. 11 upcoming gigs, with li
 
 Weidendamm 8, 30167 Hannover, Hannover
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/hannover/club/wdm/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/hannover/club/wdm/)*

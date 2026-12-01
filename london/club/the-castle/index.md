@@ -1,6 +1,6 @@
 # The Castle
 
-The Castle is a music venue in London with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Rollin' Rhythms: The London Underground" on Sat, 12 Dec 2026.
+The Castle is a music venue in London with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Rollin' Rhythms: The London Underground" on Sat, 12 Dec 2026.
 
 The Castle is a music venue in London listed on soundcheck. 2 upcoming gigs, with line-ups including Joku, Sattam and Tyvion Valentine. See dates, start times and who's playing. 44 Commercial Road; Whitechapel; London E1 1LN; United Kingdom.
 
@@ -15,4 +15,4 @@ The Castle is a music venue in London listed on soundcheck. 2 upcoming gigs, wit
 
 44 Commercial Road; Whitechapel; London E1 1LN; United Kingdom, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-castle/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-castle/)*

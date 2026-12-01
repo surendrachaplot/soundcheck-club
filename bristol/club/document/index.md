@@ -1,6 +1,6 @@
 # Document
 
-Document is a music venue in Bristol with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Bugged Out! presents: Sven Väth, Dave Clarke, Erol Alkan" on Fri, 4 Dec 2026.
+Document is a music venue in Bristol with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Bugged Out! presents: Sven Väth, Dave Clarke, Erol Alkan" on Fri, 4 Dec 2026.
 
 Document is a music venue in Bristol listed on soundcheck. 8 upcoming gigs, with line-ups including Artemis, A Sagittariun, Bateman and Break and 2 more. See dates, start times and who's playing. 30 Pennywell Rd, St Jude's, Bristol, BS5 0TH.
 
@@ -21,4 +21,4 @@ Document is a music venue in Bristol listed on soundcheck. 8 upcoming gigs, with
 
 30 Pennywell Rd, St Jude's, Bristol, BS5 0TH, Bristol
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/document/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/document/)*

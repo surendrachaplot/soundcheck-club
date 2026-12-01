@@ -1,6 +1,6 @@
 # Josh.DLM
 
-Josh.DLM is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mødular., Cape Town on Sat, 19 Dec 2026.
+Josh.DLM is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mødular., Cape Town on Sat, 19 Dec 2026.
 
 Josh.DLM is a house and deep house artist based in South Africa, with 11 gigs on soundcheck across Beijing and Cape Town. Often billed alongside Hypoestes, Ben Probert and Kyle Russouw. Next up: Mødular., Cape Town on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Josh.DLM is a house and deep house artist based in South Africa, with 11 gigs on
 
 Hypoestes, Ben Probert, Kyle Russouw
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joshdlm/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joshdlm/)*

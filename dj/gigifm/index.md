@@ -1,8 +1,8 @@
 # GiGi FM
 
-GiGi FM is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at public records, New York City on Fri, 4 Dec 2026.
+GiGi FM is a Techno and House artist with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at public records, New York City on Fri, 4 Dec 2026.
 
-GiGi FM is a techno and house artist, with 200 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Athens and 66 more. Often billed alongside Altinbas, Polygonia and DVS1. Next up: public records, New York City on Fri 4 Dec.
+GiGi FM is a techno and house artist, with 201 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Athens and 66 more. Often billed alongside Altinbas, Polygonia and DVS1. Next up: public records, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -15,6 +15,7 @@ GiGi FM is a techno and house artist, with 200 gigs on soundcheck across Adelaid
 | Fri, 18 Dec 2026 | FORGE | Sheffield |
 | Sat, 19 Dec 2026 | Strange Brew | Bristol |
 | Sat, 26 Dec 2026 | SMUT Athens | Athens |
+| Sat, 2 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 | Thu, 28 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 | Sun, 7 Feb 2027 | Macadam | Nantes |
 | Thu, 19 Aug 2027 | The Garden Tisno | Croatia |
@@ -34,4 +35,4 @@ GiGi FM is a techno and house artist, with 200 gigs on soundcheck across Adelaid
 
 Altinbas, Polygonia, DVS1
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gigifm/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gigifm/)*

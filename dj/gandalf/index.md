@@ -1,13 +1,14 @@
 # Gandalf
 
-Gandalf is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at not|or|ius Club, Turin on Sat, 12 Dec 2026.
+Gandalf is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OIL Club, Shenzhen on Fri, 4 Dec 2026.
 
-Gandalf is a techno and house artist based in Italy, with 119 gigs on soundcheck across Amsterdam, Berlin, Mexico City and Milan and 2 more. Often billed alongside sizing, Marbox and Polizei. Next up: not|or|ius Club, Turin on Sat 12 Dec.
+Gandalf is a techno and house artist based in Italy, with 120 gigs on soundcheck across Amsterdam, Berlin, Mexico City and Milan and 3 more. Often billed alongside sizing, Marbox and Polizei. Next up: OIL Club, Shenzhen on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | OIL Club | Shenzhen |
 | Sat, 12 Dec 2026 | not/or/ius Club | Turin |
 
 ## Recently played
@@ -25,4 +26,4 @@ Gandalf is a techno and house artist based in Italy, with 119 gigs on soundcheck
 
 sizing, Marbox, Polizei
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gandalf/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gandalf/)*

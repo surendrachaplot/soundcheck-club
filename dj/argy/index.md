@@ -1,8 +1,8 @@
 # Argy
 
-Argy is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Club Cultural Lima, Peru on Fri, 4 Dec 2026.
+Argy is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Cultural Lima, Peru on Fri, 4 Dec 2026.
 
-Argy is a techno and house artist based in United Kingdom, with 137 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 52 more. Often billed alongside Tale Of Us, Artbat and Chris Avantgarde. Next up: Club Cultural Lima, Peru on Fri 4 Dec.
+Argy is a techno and house artist based in United Kingdom, with 138 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 53 more. Often billed alongside Tale Of Us, Artbat and Chris Avantgarde. Next up: Club Cultural Lima, Peru on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Argy is a techno and house artist based in United Kingdom, with 137 gigs on soun
 | Fri, 4 Dec 2026 | Club Cultural Lima | Peru |
 | Sat, 2 Jan 2027 | Savaya Bali | Bali |
 | Fri, 8 Jan 2027 | Café del Mar Phuket | Thailand |
+| Fri, 19 Feb 2027 | Renginiu Arena | Vilnius |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Argy is a techno and house artist based in United Kingdom, with 137 gigs on soun
 
 Tale Of Us, Artbat, Chris Avantgarde
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/argy/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/argy/)*

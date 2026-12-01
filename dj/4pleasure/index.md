@@ -1,13 +1,14 @@
 # 4Pleasure
 
-4Pleasure is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Esbirra Ibiza, Ibiza on Sat, 12 Dec 2026.
+4Pleasure is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Oven Club, Valencia on Fri, 4 Dec 2026.
 
-4Pleasure is a house and minimal artist based in Spain, with 36 gigs on soundcheck across Amsterdam, Barcelona, Ibiza and London and 2 more. Often billed alongside Angel Sani, Ion Pananides and Alvaro Medina. Next up: Esbirra Ibiza, Ibiza on Sat 12 Dec.
+4Pleasure is a house and tech house artist based in Spain, with 37 gigs on soundcheck across Amsterdam, Barcelona, Ibiza and London and 2 more. Often billed alongside Angel Sani, Ion Pananides and Alvaro Medina. Next up: Oven Club, Valencia on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Oven Club | Valencia |
 | Sat, 12 Dec 2026 | Esbirra Ibiza | Ibiza |
 
 ## Recently played
@@ -25,4 +26,4 @@
 
 Angel Sani, Ion Pananides, Alvaro Medina
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/4pleasure/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/4pleasure/)*

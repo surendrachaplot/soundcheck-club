@@ -1,6 +1,6 @@
 # Mojo
 
-Mojo is a music venue in Hamburg with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Hungry4 New Years Eve with Upper90, Aldonna, Maruwa & many more Mojo Club + Jazz Café" on Thu, 31 Dec 2026.
+Mojo is a music venue in Hamburg with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Hungry4 New Years Eve with Upper90, Aldonna, Maruwa & many more Mojo Club + Jazz Café" on Thu, 31 Dec 2026.
 
 Mojo is a music venue in Hamburg listed on soundcheck. 2 upcoming gigs, with line-ups including Aldonna, Carluschka, charli/e and Jean Mauj and 2 more. See dates, start times and who's playing. Reeperbahn 1, 20359 Hamburg.
 
@@ -15,4 +15,4 @@ Mojo is a music venue in Hamburg listed on soundcheck. 2 upcoming gigs, with lin
 
 Reeperbahn 1, 20359 Hamburg, Hamburg
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/mojo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/mojo/)*

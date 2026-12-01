@@ -1,8 +1,8 @@
 # The Night Cat
 
-The Night Cat is a music venue in Melbourne with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Spritz! ft Mikaelah Watego, with Ess, Ruby Lou" on Thu, 3 Dec 2026.
+The Night Cat is a music venue in Melbourne with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Spritz! ft Mikaelah Watego, with Ess, Ruby Lou" on Thu, 3 Dec 2026.
 
-The Night Cat is a music venue in Melbourne listed on soundcheck. 7 upcoming gigs, with line-ups including Bellaire, Elsie, Flamingo Pier and Mikalah Watego and 2 more. See dates, start times and who's playing. 137-141 Johnston St, Fitzroy VIC 3065, Australia.
+The Night Cat is a music venue in Melbourne listed on soundcheck. 9 upcoming gigs, with line-ups including Ayebatonye, Bellaire, Champagnemuma and Elsie and 2 more. See dates, start times and who's playing. 137-141 Johnston St, Fitzroy VIC 3065, Australia.
 
 ## What's on
 
@@ -10,6 +10,8 @@ The Night Cat is a music venue in Melbourne listed on soundcheck. 7 upcoming gig
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | Spritz! ft Mikaelah Watego, with Ess, Ruby Lou | Mikalah Watego, Ruby Lou, With Ess |
 | Sat, 5 Dec 2026 | Now Always Fades 'Coalesce' Album Launch | Elsie |
+| Thu, 10 Dec 2026 | Spritz! ft Ayebatonye, Champagnemuma, Harvey Tait | Ayebatonye, Champagnemuma, Harvey Tait |
+| Sat, 2 Jan 2027 | Nu Aspect | Nu Aspect |
 | Sat, 9 Jan 2027 | Soul Mass Transit System | Soul Mass Transit System |
 | Sat, 16 Jan 2027 | DANIEL ALLAN |  |
 | Sat, 23 Jan 2027 | Flamingo Pier (live) - Woven Together Tour | Flamingo Pier |
@@ -20,4 +22,4 @@ The Night Cat is a music venue in Melbourne listed on soundcheck. 7 upcoming gig
 
 137-141 Johnston St, Fitzroy VIC 3065, Australia, Melbourne
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/the-night-cat/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/the-night-cat/)*

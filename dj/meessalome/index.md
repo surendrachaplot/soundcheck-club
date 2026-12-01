@@ -1,14 +1,13 @@
 # Mees Salomé
 
-Mees Salomé is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Loft Amsterdam, Amsterdam on Sun, 29 Nov 2026.
+Mees Salomé is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hemkade 48, Amsterdam on Sat, 30 Jan 2027.
 
-Mees Salomé is a techno and house artist based in Netherlands, with 70 gigs on soundcheck across Amsterdam, Berlin, Brussels and Ibiza and 8 more. Often billed alongside Benny Rodrigues, Miss Melera and Rose Ringed. Next up: The Loft Amsterdam, Amsterdam on Sun 29 Nov.
+Mees Salomé is a techno and house artist based in Netherlands, with 70 gigs on soundcheck across Amsterdam, Berlin, Brussels and Ibiza and 8 more. Often billed alongside Benny Rodrigues, Miss Melera and Rose Ringed. Next up: Hemkade 48, Amsterdam on Sat 30 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | The Loft Amsterdam | Amsterdam |
 | Sat, 30 Jan 2027 | Hemkade 48 | Amsterdam |
 | Sat, 20 Feb 2027 | Thuishaven | Amsterdam |
 | Sat, 6 Mar 2027 | Onyx (E1) | London |
@@ -28,4 +27,4 @@ Mees Salomé is a techno and house artist based in Netherlands, with 70 gigs on 
 
 Benny Rodrigues, Miss Melera, Rose Ringed
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/meessalome/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meessalome/)*

@@ -1,13 +1,14 @@
 # Katy De Jesus
 
-Katy De Jesus is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
+Katy De Jesus is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Silencio, Paris on Fri, 11 Dec 2026.
 
-Katy De Jesus is a house and techno artist based in Luxembourg, with 72 gigs on soundcheck across Amsterdam, Berlin, Brussels and Denver and 13 more. Often billed alongside Natalie Robinson, Handmade and Jesse G. Next up: Tresor / Globus, Berlin on Mon 28 Dec.
+Katy De Jesus is a house and techno artist based in Luxembourg, with 73 gigs on soundcheck across Amsterdam, Berlin, Brussels and Denver and 14 more. Often billed alongside Natalie Robinson, Handmade and Jesse G. Next up: Silencio, Paris on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Silencio | Paris |
 | Mon, 28 Dec 2026 | Tresor / Globus | Berlin |
 | Wed, 30 Dec 2026 | Tresor / Globus | Berlin |
 | Fri, 1 Jan 2027 | Club Magno | Madrid |
@@ -27,4 +28,4 @@ Katy De Jesus is a house and techno artist based in Luxembourg, with 72 gigs on 
 
 Natalie Robinson, Handmade, Jesse G
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/katydejesus/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katydejesus/)*

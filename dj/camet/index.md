@@ -1,14 +1,15 @@
 # CAMET
 
-CAMET is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Lula Club, Madrid on Fri, 11 Dec 2026.
+CAMET is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lula Club, Madrid on Fri, 11 Dec 2026.
 
-CAMET is a house and electronica artist based in United Kingdom, with 41 gigs on soundcheck across Barcelona, Berlin, Cyprus and Madrid. Often billed alongside Torrione, JP Candela and COLLISION. Next up: Lula Club, Madrid on Fri 11 Dec.
+CAMET is a house and electronica artist based in United Kingdom, with 42 gigs on soundcheck across Barcelona, Berlin, Cyprus and Madrid. Often billed alongside Torrione, JP Candela and COLLISION. Next up: Lula Club, Madrid on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Lula Club | Madrid |
+| Fri, 18 Dec 2026 | Lula Club | Madrid |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ CAMET is a house and electronica artist based in United Kingdom, with 41 gigs on
 
 Torrione, JP Candela, COLLISION
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/camet/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/camet/)*

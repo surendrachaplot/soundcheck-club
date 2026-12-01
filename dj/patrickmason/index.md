@@ -1,6 +1,6 @@
 # Patrick Mason
 
-Patrick Mason is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fabrik, Madrid on Sat, 5 Dec 2026.
+Patrick Mason is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fabrik, Madrid on Sat, 5 Dec 2026.
 
 Patrick Mason is a techno and house artist based in Germany, with 319 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 98 more. Often billed alongside Héctor Oaks, Indira Paganotto and 999999999. Next up: Fabrik, Madrid on Sat 5 Dec.
 
@@ -33,4 +33,4 @@ Patrick Mason is a techno and house artist based in Germany, with 319 gigs on so
 
 Héctor Oaks, Indira Paganotto, 999999999
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/patrickmason/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/patrickmason/)*

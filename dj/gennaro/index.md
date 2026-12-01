@@ -1,6 +1,6 @@
 # GENNARO
 
-GENNARO is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+GENNARO is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 GENNARO is a house and tech house artist based in Italy, with 31 gigs on soundcheck across Amsterdam, Barcelona, Chicago and Cologne and 15 more. Often billed alongside Jay de Lys, Mason Collective and Ben Sterling. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -28,4 +28,4 @@ GENNARO is a house and tech house artist based in Italy, with 31 gigs on soundch
 
 Jay de Lys, Mason Collective, Ben Sterling
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gennaro/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gennaro/)*

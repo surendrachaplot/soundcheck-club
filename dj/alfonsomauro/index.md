@@ -1,6 +1,6 @@
 # Alfonso Mauro
 
-Alfonso Mauro is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Quartiere Intelligente, Naples on Mon, 7 Dec 2026.
+Alfonso Mauro is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Quartiere Intelligente, Naples on Mon, 7 Dec 2026.
 
 Alfonso Mauro is a house and electronica artist based in Italy, with 12 gigs on soundcheck across Naples. Often billed alongside Deep Futuristic, Bardamu and Carlo Martino. Next up: Quartiere Intelligente, Naples on Mon 7 Dec.
 
@@ -25,4 +25,4 @@ Alfonso Mauro is a house and electronica artist based in Italy, with 12 gigs on 
 
 Deep Futuristic, Bardamu, Carlo Martino
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alfonsomauro/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alfonsomauro/)*

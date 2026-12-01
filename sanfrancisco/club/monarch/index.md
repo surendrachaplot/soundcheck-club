@@ -1,6 +1,6 @@
 # Monarch
 
-Monarch is a music venue in San Francisco/Oakland with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Sonic Solstice" on Thu, 3 Dec 2026.
+Monarch is a music venue in San Francisco/Oakland with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Sonic Solstice" on Thu, 3 Dec 2026.
 
 Monarch is a music venue in San Francisco/Oakland listed on soundcheck. 10 upcoming gigs, with line-ups including .KINA, 1ycia, 93FM and AandrickK and 2 more. See dates, start times and who's playing. 101 6th Street, San Francisco, CA 94103, United States.
 
@@ -23,4 +23,4 @@ Monarch is a music venue in San Francisco/Oakland listed on soundcheck. 10 upcom
 
 101 6th Street, San Francisco, CA 94103, United States, San Francisco/Oakland
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/monarch/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/monarch/)*

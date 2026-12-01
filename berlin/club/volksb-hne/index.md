@@ -1,6 +1,6 @@
 # Volksbühne
 
-Volksbühne is a music venue in Berlin with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "Daniel Blumberg / Gibrana Cervantes & Geraldo Salas" on Mon, 14 Dec 2026.
+Volksbühne is a music venue in Berlin with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Daniel Blumberg / Gibrana Cervantes & Geraldo Salas" on Mon, 14 Dec 2026.
 
 Volksbühne is a music venue in Berlin listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. Rosa-Luxemburg-Platz, 10178 Berlin, Germany.
 
@@ -14,4 +14,4 @@ Volksbühne is a music venue in Berlin listed on soundcheck. 1 upcoming gig. See
 
 Rosa-Luxemburg-Platz, 10178 Berlin, Germany, Berlin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/volksb-hne/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/volksb-hne/)*

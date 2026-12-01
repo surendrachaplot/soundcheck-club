@@ -1,6 +1,6 @@
 # Sidney & Matilda
 
-Sidney & Matilda is a music venue in Sheffield with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "flock presents: Crazy P" on Sat, 5 Dec 2026.
+Sidney & Matilda is a music venue in Sheffield with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "flock presents: Crazy P" on Sat, 5 Dec 2026.
 
 Sidney & Matilda is a music venue in Sheffield listed on soundcheck. 8 upcoming gigs, with line-ups including Addison Groove, Crazy P, Doctor P and Harry Shotta and 2 more. See dates, start times and who's playing. Rivelin Works, 46B Sidney St, Sheffield S1 4RH, United Kingdom.
 
@@ -21,4 +21,4 @@ Sidney & Matilda is a music venue in Sheffield listed on soundcheck. 8 upcoming 
 
 Rivelin Works, 46B Sidney St, Sheffield S1 4RH, United Kingdom, Sheffield
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/sheffield/club/sidney-matilda/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/sheffield/club/sidney-matilda/)*

@@ -1,6 +1,6 @@
 # PRO G
 
-PRO G is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TAG Culture Rome, Rome on Sat, 12 Dec 2026.
+PRO G is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TAG Culture Rome, Rome on Sat, 12 Dec 2026.
 
 PRO G is a techno and trance artist based in Italy, with 14 gigs on soundcheck across Bangkok, Naples and Rome. Often billed alongside GIANO, 00100 and SP3RISH. Next up: TAG Culture Rome, Rome on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ PRO G is a techno and trance artist based in Italy, with 14 gigs on soundcheck a
 
 GIANO (2), 00100, SP3RISH
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/prog/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prog/)*

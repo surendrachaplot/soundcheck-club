@@ -1,14 +1,15 @@
 # Shabaka
 
-Shabaka is a Electronica and Jazz artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Good Room, New York City on Sun, 17 Jan 2027.
+Shabaka is a Electronica and Jazz artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Good Room, New York City on Sun, 17 Jan 2027.
 
-Shabaka is an electronica and jazz artist based in United Kingdom, with 12 gigs on soundcheck across Antwerp, Bristol, Chicago and Dublin and 7 more. Often billed alongside Arsenal Mikebe, John Glacier and Olof Dreijer. Next up: Good Room, New York City on Sun 17 Jan.
+Shabaka is an electronica and jazz artist based in United Kingdom, with 13 gigs on soundcheck across Antwerp, Bristol, Chicago and Dublin and 7 more. Often billed alongside Arsenal Mikebe, John Glacier and Olof Dreijer. Next up: Good Room, New York City on Sun 17 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 17 Jan 2027 | Good Room | New York City |
+| Fri, 22 Jan 2027 | TBA - Théâtre Romain Rolland - Villejuif | Paris |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Shabaka is an electronica and jazz artist based in United Kingdom, with 12 gigs 
 
 Arsenal Mikebe, John Glacier, Olof Dreijer
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shabaka/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shabaka/)*

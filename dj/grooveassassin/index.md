@@ -1,6 +1,6 @@
 # Groove Assassin
 
-Groove Assassin is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Steel Yard, London on Fri, 1 Jan 2027.
+Groove Assassin is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Steel Yard, London on Fri, 1 Jan 2027.
 
 Groove Assassin is a house and disco artist based in United Kingdom, with 40 gigs on soundcheck across Amsterdam, Belgrade, Birmingham and Edinburgh and 8 more. Often billed alongside Billy Cocks, DJ Murrell and Gavin Peters. Next up: The Steel Yard, London on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Groove Assassin is a house and disco artist based in United Kingdom, with 40 gig
 
 Billy Cocks, DJ Murrell, Gavin Peters
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/grooveassassin/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grooveassassin/)*

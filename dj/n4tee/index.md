@@ -1,13 +1,14 @@
 # n4tee
 
-n4tee is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Heide Museum of Modern Art Sculpture Park, Melbourne on Sat, 27 Mar 2027.
+n4tee is a Garage and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Carpet Shop, London on Fri, 29 Jan 2027.
 
-n4tee is a garage and house artist based in United Kingdom, with 45 gigs on soundcheck across Amsterdam, Barcelona, Belfast and Berlin and 16 more. Often billed alongside Auramatic, Skeptic and Soul Mass Transit System. Next up: Heide Museum of Modern Art Sculpture Park, Melbourne on Sat 27 Mar.
+n4tee is a garage and house artist based in United Kingdom, with 46 gigs on soundcheck across Amsterdam, Barcelona, Belfast and Berlin and 16 more. Often billed alongside Auramatic, Skeptic and Soul Mass Transit System. Next up: The Carpet Shop, London on Fri 29 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 29 Jan 2027 | The Carpet Shop | London |
 | Sat, 27 Mar 2027 | Heide Museum of Modern Art Sculpture Park | Melbourne |
 
 ## Recently played
@@ -25,4 +26,4 @@ n4tee is a garage and house artist based in United Kingdom, with 45 gigs on soun
 
 Auramatic, Skeptic, Soul Mass Transit System
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/n4tee/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/n4tee/)*

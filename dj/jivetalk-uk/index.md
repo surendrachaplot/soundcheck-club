@@ -1,6 +1,6 @@
 # Jive Talk
 
-Jive Talk is a House and Electro artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at NUMBER 90 LONDON, London on Sat, 5 Dec 2026.
+Jive Talk is a House and Electro artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at NUMBER 90 LONDON, London on Sat, 5 Dec 2026.
 
 Jive Talk is a house and electro artist based in United Kingdom, with 76 gigs on soundcheck across Aberdeen, Amsterdam, Brighton and Bristol and 9 more. Often billed alongside Just Jam, Lulah Francs and Trixie (UK). Next up: NUMBER 90 LONDON, London on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Jive Talk is a house and electro artist based in United Kingdom, with 76 gigs on
 
 Just Jam, Lulah Francs, Trixie (UK)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jivetalk-uk/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jivetalk-uk/)*

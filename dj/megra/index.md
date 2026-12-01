@@ -1,6 +1,6 @@
 # Megra
 
-Megra is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Klokgebouw, Eindhoven on Sat, 30 Jan 2027.
+Megra is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Klokgebouw, Eindhoven on Sat, 30 Jan 2027.
 
 Megra is a techno and house artist based in Sweden, with 32 gigs on soundcheck across Amsterdam, Antwerp, Belfast and Brighton and 13 more. Often billed alongside Sam Alfred, Faster Horses and Clouds. Next up: Klokgebouw, Eindhoven on Sat 30 Jan.
 
@@ -26,4 +26,4 @@ Megra is a techno and house artist based in Sweden, with 32 gigs on soundcheck a
 
 Sam Alfred, Faster Horses, Clouds
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/megra/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/megra/)*

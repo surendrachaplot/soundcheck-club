@@ -1,6 +1,6 @@
 # Maris Shilton
 
-Maris Shilton is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at La Station - Gare des Mines, Paris on Sun, 13 Dec 2026.
+Maris Shilton is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Station - Gare des Mines, Paris on Sun, 13 Dec 2026.
 
 Maris Shilton is a techno and house artist based in France, with 81 gigs on soundcheck across Amsterdam, Berlin, Frankfurt and Hannover and 5 more. Often billed alongside Mara Menace, Sicion and Jessie Granqvist. Next up: La Station - Gare des Mines, Paris on Sun 13 Dec.
 
@@ -26,4 +26,4 @@ Maris Shilton is a techno and house artist based in France, with 81 gigs on soun
 
 Mara Menace, Sicion, Jessie Granqvist
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marisshilton/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marisshilton/)*

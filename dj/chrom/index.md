@@ -1,6 +1,6 @@
 # Chrom
 
-Chrom is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Toldi Klub, Budapest on Tue, 22 Dec 2026.
+Chrom is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Toldi Klub, Budapest on Tue, 22 Dec 2026.
 
 Chrom is a house and techno artist based in Hungary, with 10 gigs on soundcheck across Berlin, Budapest and Montreal. Often billed alongside isu, DJ Crimson and Absolute Body Control. Next up: Toldi Klub, Budapest on Tue 22 Dec.
 
@@ -25,4 +25,4 @@ Chrom is a house and techno artist based in Hungary, with 10 gigs on soundcheck 
 
 isu, DJ Crimson, Absolute Body Control
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chrom/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrom/)*

@@ -1,8 +1,8 @@
 # KILL 9 1
 
-KILL 9 1 is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Comfort Zone, Toronto on Fri, 4 Dec 2026.
+KILL 9 1 is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Comfort Zone, Toronto on Fri, 4 Dec 2026.
 
-KILL 9 1 is a techno and trance artist based in Canada, with 57 gigs on soundcheck across Toronto. Often billed alongside R4TS, Maul and Mand0. Next up: The Comfort Zone, Toronto on Fri 4 Dec.
+KILL 9 1 is a techno and trance artist based in Canada, with 58 gigs on soundcheck across Toronto. Often billed alongside R4TS, Maul and Mand0. Next up: The Comfort Zone, Toronto on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -20,12 +20,12 @@ KILL 9 1 is a techno and trance artist based in Canada, with 57 gigs on soundche
 - Trinity Drug Store, Toronto · Sun, 22 Nov 2026
 - Geary Avenue Warehouse Project, Toronto · Fri, 20 Nov 2026
 - Trinity Drug Store, Toronto · Sun, 15 Nov 2026
+- Trinity Drug Store, Toronto · Sun, 15 Nov 2026
 - The Comfort Zone, Toronto · Fri, 13 Nov 2026
 - The Comfort Zone, Toronto · Fri, 6 Nov 2026
-- Story Toronto, Toronto · Sat, 31 Oct 2026
 
 ## Shares bills with
 
 R4TS, Maul (2), Mand0
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kill91/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kill91/)*

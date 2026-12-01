@@ -1,6 +1,6 @@
 # Jane Muss
 
-Jane Muss is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at De Plas, Belgium on Fri, 14 May 2027.
+Jane Muss is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at De Plas, Belgium on Fri, 14 May 2027.
 
 Jane Muss is a techno and trance artist based in Belgium, with 54 gigs on soundcheck across Antwerp, Belgium, Berlin and Brussels and 2 more. Often billed alongside Massimo Mephisto, Kompass Traxx and Maharti. Next up: De Plas, Belgium on Fri 14 May.
 
@@ -25,4 +25,4 @@ Jane Muss is a techno and trance artist based in Belgium, with 54 gigs on soundc
 
 Massimo Mephisto, Kompass Traxx, Maharti
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/janemuss/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/janemuss/)*

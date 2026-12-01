@@ -1,6 +1,6 @@
 # Black Paps
 
-Black Paps is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Halle W, Geneva on Sat, 12 Dec 2026.
+Black Paps is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Halle W, Geneva on Sat, 12 Dec 2026.
 
 Black Paps is a house and tech house artist based in Switzerland, with 2 gigs on soundcheck across Barcelona and Geneva. Often billed alongside Cyrus (CH), Jazz K and Saulo Pisa. Next up: Halle W, Geneva on Sat 12 Dec.
 
@@ -18,4 +18,4 @@ Black Paps is a house and tech house artist based in Switzerland, with 2 gigs on
 
 Cyrus (CH), Jazz K, Saulo Pisa
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/blackpaps/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blackpaps/)*

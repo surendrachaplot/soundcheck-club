@@ -1,6 +1,6 @@
 # Michelle Manetti
 
-Michelle Manetti is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Cause, London on Sat, 5 Dec 2026.
+Michelle Manetti is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
 
 Michelle Manetti is a house and techno artist based in United Kingdom, with 151 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brighton and 18 more. Often billed alongside FAFF, THEMPRESS and Marie Malarie. Next up: The Cause, London on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Michelle Manetti is a house and techno artist based in United Kingdom, with 151 
 
 FAFF, THEMPRESS, Marie Malarie
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/michellemanetti/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michellemanetti/)*

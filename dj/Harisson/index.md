@@ -1,6 +1,6 @@
 # Harisson
 
-Harisson is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Hen's Teeth, Dublin on Wed, 23 Dec 2026.
+Harisson is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Hen's Teeth, Dublin on Wed, 23 Dec 2026.
 
 Harisson is a disco and house artist based in Ireland, with 1 gig on soundcheck across Dublin. Often billed alongside Aidan, Bella Festa and Fhionn. Next up: Hen's Teeth, Dublin on Wed 23 Dec.
 
@@ -14,4 +14,4 @@ Harisson is a disco and house artist based in Ireland, with 1 gig on soundcheck 
 
 Aidan, Bella Festa, Fhionn
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/Harisson/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/Harisson/)*

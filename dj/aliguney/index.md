@@ -1,6 +1,6 @@
 # Ali Guney
 
-Ali Guney is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Karmakoma, Belgrade on Sat, 5 Dec 2026.
+Ali Guney is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Karmakoma, Belgrade on Sat, 5 Dec 2026.
 
 Ali Guney is a house and techno artist based in Turkey, with 37 gigs on soundcheck across Belgrade. Often billed alongside Nikola Vemic, Stellarcompanion and schwabe. Next up: Karmakoma, Belgrade on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Ali Guney is a house and techno artist based in Turkey, with 37 gigs on soundche
 
 Nikola Vemic, Stellarcompanion, schwabe
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aliguney/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aliguney/)*

@@ -1,6 +1,6 @@
 # Printersbar
 
-Printersbar is a music venue in London with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "12to12. friends of" on Sat, 5 Dec 2026.
+Printersbar is a music venue in London with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "12to12. friends of" on Sat, 5 Dec 2026.
 
 Printersbar is a music venue in London listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Printersbar is a music venue in London listed on soundcheck. 1 upcoming gig. See
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | 12to12. friends of |  |
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/printersbar/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/printersbar/)*

@@ -1,6 +1,6 @@
 # Kapusta
 
-Kapusta is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Monkey Club, Riga on Fri, 18 Dec 2026.
+Kapusta is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Monkey Club, Riga on Fri, 18 Dec 2026.
 
 Kapusta is a house and deep house artist, with 38 gigs on soundcheck across Riga and Tallinn. Often billed alongside Adam Blake, Kelvin and Nicolas Barnes. Next up: Monkey Club, Riga on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Kapusta is a house and deep house artist, with 38 gigs on soundcheck across Riga
 
 Adam Blake, Kelvin, Nicolas Barnes
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kapusta/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kapusta/)*

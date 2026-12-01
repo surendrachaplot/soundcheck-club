@@ -1,6 +1,6 @@
 # HVL
 
-HVL is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bassiani, Tbilisi on Fri, 11 Dec 2026.
+HVL is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bassiani, Tbilisi on Fri, 11 Dec 2026.
 
 HVL is a techno and house artist based in Georgia, with 111 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 17 more. Often billed alongside Kvanchi, Ndrx and Newa. Next up: Bassiani, Tbilisi on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ HVL is a techno and house artist based in Georgia, with 111 gigs on soundcheck a
 
 Kvanchi, Ndrx, Newa
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hvl/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hvl/)*

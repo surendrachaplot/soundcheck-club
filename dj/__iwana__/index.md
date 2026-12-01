@@ -1,6 +1,6 @@
 # __iwana__
 
-__iwana__ is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Madame Claude, Berlin on Fri, 11 Dec 2026.
+__iwana__ is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Madame Claude, Berlin on Fri, 11 Dec 2026.
 
 __iwana__ is a house and disco artist based in Ecuador, with 13 gigs on soundcheck across Berlin. Often billed alongside doctor doms, Roots. and Luminick. Next up: Madame Claude, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ __iwana__ is a house and disco artist based in Ecuador, with 13 gigs on soundche
 
 doctor doms, Roots., Luminick
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/__iwana__/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/__iwana__/)*

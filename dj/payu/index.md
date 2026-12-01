@@ -1,14 +1,15 @@
 # Payu
 
-Payu is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+Payu is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
-Payu is a techno and house artist based in Thailand, with 88 gigs on soundcheck across Bali, Bangkok, Hanoi and Seoul and 1 more. Often billed alongside JAKRIN, Jirus (MELA) and DOTT. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
+Payu is a techno and house artist based in Thailand, with 89 gigs on soundcheck across Bali, Bangkok, Hanoi and Seoul and 1 more. Often billed alongside JAKRIN, Jirus (MELA) and DOTT. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | The Fields at Siam Country Club | Thailand |
+| Fri, 11 Dec 2026 | Dual | Bangkok |
 | Thu, 17 Dec 2026 | Culture Cafe | Bangkok |
 | Sat, 19 Dec 2026 | Dual | Bangkok |
 | Thu, 24 Dec 2026 | Culture Cafe | Bangkok |
@@ -29,4 +30,4 @@ Payu is a techno and house artist based in Thailand, with 88 gigs on soundcheck 
 
 JAKRIN, Jirus (MELA), DOTT
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/payu/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/payu/)*

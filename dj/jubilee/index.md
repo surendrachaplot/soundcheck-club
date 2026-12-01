@@ -1,8 +1,8 @@
 # Jubilee
 
-Jubilee is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Jubilee is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
-Jubilee is a house and techno artist based in United States of America, with 164 gigs on soundcheck across Berlin, Bristol, Chicago and Copenhagen and 20 more. Often billed alongside NIGELTHREETIMES, Eli Escobar and Berrakka. Next up: Factory Town, Miami on Wed 2 Dec.
+Jubilee is a house and techno artist based in United States of America, with 165 gigs on soundcheck across Berlin, Bristol, Chicago and Copenhagen and 20 more. Often billed alongside NIGELTHREETIMES, Eli Escobar and Berrakka. Next up: Factory Town, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Jubilee is a house and techno artist based in United States of America, with 164
 | --- | --- | --- |
 | Wed, 2 Dec 2026 | Factory Town | Miami |
 | Wed, 2 Dec 2026 | Factory Town | Miami |
+| Fri, 11 Dec 2026 | Bar  Milagro | New York City |
 | Fri, 18 Dec 2026 | Spirit | Pittsburgh |
 | Fri, 15 Jan 2027 | Good Room | New York City |
 
@@ -28,4 +29,4 @@ Jubilee is a house and techno artist based in United States of America, with 164
 
 NIGELTHREETIMES, Eli Escobar, Berrakka
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jubilee/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jubilee/)*

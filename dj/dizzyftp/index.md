@@ -1,6 +1,6 @@
 # Dizzy FTP
 
-Dizzy FTP is a Ghetto Tech and Club artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Hall Pass Chinatown, Philadelphia on Sat, 19 Dec 2026.
+Dizzy FTP is a Ghetto Tech and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Hall Pass Chinatown, Philadelphia on Sat, 19 Dec 2026.
 
 Dizzy FTP is a ghetto tech and club artist based in United States of America, with 19 gigs on soundcheck across Chicago, Detroit, New York City and Philadelphia and 1 more. Often billed alongside jamea., sel in space and AK (US). Next up: TBA - Hall Pass Chinatown, Philadelphia on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Dizzy FTP is a ghetto tech and club artist based in United States of America, wi
 
 jamea., sel in space, AK (US)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dizzyftp/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dizzyftp/)*

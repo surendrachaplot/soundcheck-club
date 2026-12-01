@@ -1,6 +1,6 @@
 # Abdullah Miniawy
 
-Abdullah Miniawy is a Experimental and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at De Thomaskerk, Amsterdam on Wed, 2 Dec 2026.
+Abdullah Miniawy is a Experimental and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at De Thomaskerk, Amsterdam on Wed, 2 Dec 2026.
 
 Abdullah Miniawy is an experimental and techno artist based in Egypt, with 37 gigs on soundcheck across Amsterdam, Austria, Barcelona and Bergen and 18 more. Often billed alongside Simo Cell, Moin and gyrofield. Next up: De Thomaskerk, Amsterdam on Wed 2 Dec.
 
@@ -27,4 +27,4 @@ Abdullah Miniawy is an experimental and techno artist based in Egypt, with 37 gi
 
 Simo Cell, Moin, gyrofield
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/abdullahminiawy/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/abdullahminiawy/)*

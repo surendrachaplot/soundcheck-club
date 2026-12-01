@@ -1,6 +1,6 @@
 # Mari Sakurai
 
-Mari Sakurai is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - DTLA, Los Angeles on Sat, 12 Dec 2026.
+Mari Sakurai is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - DTLA, Los Angeles on Sat, 12 Dec 2026.
 
 Mari Sakurai is a techno and house artist based in Japan, with 170 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 26 more. Often billed alongside Shinsuke Goto, YANNY and 7e. Next up: TBA - DTLA, Los Angeles on Sat 12 Dec.
 
@@ -28,4 +28,4 @@ Mari Sakurai is a techno and house artist based in Japan, with 170 gigs on sound
 
 Shinsuke Goto, YANNY (1), 7e
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marisakurai/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marisakurai/)*

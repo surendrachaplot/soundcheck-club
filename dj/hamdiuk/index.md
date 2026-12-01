@@ -1,6 +1,6 @@
 # Hamdi (UK)
 
-Hamdi (UK) is a Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mission Ballroom, Denver on Fri, 12 Mar 2027.
+Hamdi (UK) is a Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mission Ballroom, Denver on Fri, 12 Mar 2027.
 
 Hamdi (UK) is a bass and dubstep artist based in United Kingdom, with 79 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Austin and 41 more. Often billed alongside SICARIA, Ahadadream and MPH. Next up: Mission Ballroom, Denver on Fri 12 Mar.
 
@@ -25,4 +25,4 @@ Hamdi (UK) is a bass and dubstep artist based in United Kingdom, with 79 gigs on
 
 SICARIA, Ahadadream, MPH (1)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hamdiuk/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hamdiuk/)*

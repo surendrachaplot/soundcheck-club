@@ -1,6 +1,6 @@
 # Orieta Chrem
 
-Orieta Chrem is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Fitzroy, Berlin on Thu, 3 Dec 2026.
+Orieta Chrem is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fitzroy, Berlin on Thu, 3 Dec 2026.
 
 Orieta Chrem is a bass and club artist based in Peru, with 23 gigs on soundcheck across Barcelona, Berlin, Brussels and Madrid and 4 more. Often billed alongside Viiaan, Vitu Valera and Basy Tropikalne. Next up: Fitzroy, Berlin on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Orieta Chrem is a bass and club artist based in Peru, with 23 gigs on soundcheck
 
 Viiaan, Vitu Valera, Basy Tropikalne
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/orietachrem/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/orietachrem/)*

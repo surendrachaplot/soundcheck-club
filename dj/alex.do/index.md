@@ -1,18 +1,18 @@
 # Alex.Do
 
-Alex.Do is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tresor / Globus, Berlin on Mon, 30 Nov 2026.
+Alex.Do is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ://about blank, Berlin on Thu, 31 Dec 2026.
 
-Alex.Do is a techno and house artist based in Germany, with 41 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Hang Aoki, Sylvie Maziarz and Jessamine. Next up: Tresor / Globus, Berlin on Mon 30 Nov.
+Alex.Do is a techno and house artist based in Germany, with 41 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Hang Aoki, Sylvie Maziarz and Jessamine. Next up: ://about blank, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Mon, 30 Nov 2026 | Tresor / Globus | Berlin |
 | Thu, 31 Dec 2026 | ://about blank | Berlin |
 
 ## Recently played
 
+- Tresor / Globus, Berlin · Mon, 30 Nov 2026
 - ://about blank, Berlin · Sat, 21 Nov 2026
 - ://about blank, Berlin · Sat, 7 Nov 2026
 - ://about blank, Berlin · Sat, 26 Sept 2026
@@ -20,10 +20,9 @@ Alex.Do is a techno and house artist based in Germany, with 41 gigs on soundchec
 - Jonny Knüppel, Berlin · Sat, 5 Sept 2026
 - ://about blank, Berlin · Sat, 1 Aug 2026
 - Tresor / Globus, Berlin · Mon, 22 Jun 2026
-- ://about blank, Berlin · Fri, 24 Apr 2026
 
 ## Shares bills with
 
 Hang Aoki, Sylvie Maziarz, Jessamine
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alex.do/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alex.do/)*

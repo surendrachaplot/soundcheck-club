@@ -1,6 +1,6 @@
 # Remo-con
 
-Remo-con is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at ZEROTOKYO, Tokyo on Sat, 5 Dec 2026.
+Remo-con is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ZEROTOKYO, Tokyo on Sat, 5 Dec 2026.
 
 Remo-con is a techno and house artist based in Japan, with 55 gigs on soundcheck across Chubu, Kyoto, Osaka and Tokyo. Often billed alongside YOSHIMASA, BEPPU and Takami. Next up: ZEROTOKYO, Tokyo on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Remo-con is a techno and house artist based in Japan, with 55 gigs on soundcheck
 
 YOSHIMASA, BEPPU, Takami
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/remo-con/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/remo-con/)*

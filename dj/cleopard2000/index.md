@@ -1,6 +1,6 @@
 # Cleopard2000
 
-Cleopard2000 is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at OST, Berlin on Sat, 5 Dec 2026.
+Cleopard2000 is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OST, Berlin on Sat, 5 Dec 2026.
 
 Cleopard2000 is a techno and trance artist based in Germany, with 195 gigs on soundcheck across Amsterdam, Antwerp, Augsburg and Barcelona and 41 more. Often billed alongside Mika Heggemann, Elotrance and Trancemaster Krause. Next up: OST, Berlin on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ Cleopard2000 is a techno and trance artist based in Germany, with 195 gigs on so
 
 Mika Heggemann, Elotrance, Trancemaster Krause
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cleopard2000/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cleopard2000/)*

@@ -1,6 +1,6 @@
 # cccre
 
-cccre is a Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tempio del Futuro Perduto, Milan on Sat, 12 Dec 2026.
+cccre is a Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tempio del Futuro Perduto, Milan on Sat, 12 Dec 2026.
 
 cccre is a techno artist based in Italy, with 24 gigs on soundcheck across Milan. Often billed alongside Marthial, Kora Lyssa and Elisa Bee. Next up: Tempio del Futuro Perduto, Milan on Sat 12 Dec.
 
@@ -28,4 +28,4 @@ cccre is a techno artist based in Italy, with 24 gigs on soundcheck across Milan
 
 Marthial, Kora Lyssa, Elisa Bee
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cccre/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cccre/)*

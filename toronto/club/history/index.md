@@ -1,6 +1,6 @@
 # History
 
-History is a music venue in Toronto with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "Interplanetary Criminal" on Fri, 26 Feb 2027.
+History is a music venue in Toronto with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Interplanetary Criminal" on Fri, 26 Feb 2027.
 
 History is a music venue in Toronto listed on soundcheck. 1 upcoming gig, with line-ups including Interplanetary Criminal and RIRIA. See dates, start times and who's playing. 1663 Queen St E, Toronto, ON M4L 1G5.
 
@@ -14,4 +14,4 @@ History is a music venue in Toronto listed on soundcheck. 1 upcoming gig, with l
 
 1663 Queen St E, Toronto, ON M4L 1G5, Toronto
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/history/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/history/)*

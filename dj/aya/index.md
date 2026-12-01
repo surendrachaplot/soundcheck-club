@@ -1,6 +1,6 @@
 # aya
 
-aya is a Experimental and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Reactor Shanghai, Shanghai on Fri, 4 Dec 2026.
+aya is a Experimental and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Reactor Shanghai, Shanghai on Fri, 4 Dec 2026.
 
 aya is an experimental and techno artist based in United Kingdom, with 151 gigs on soundcheck across Adelaide, Amsterdam, Athens and Austria and 55 more. Often billed alongside 96 Back, Jennifer Walton and Heinali. Next up: Reactor Shanghai, Shanghai on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ aya is an experimental and techno artist based in United Kingdom, with 151 gigs 
 
 96 Back, Jennifer Walton, Heinali
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aya/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aya/)*

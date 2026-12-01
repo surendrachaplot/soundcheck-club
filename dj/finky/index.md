@@ -1,6 +1,6 @@
 # FINKY
 
-FINKY is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Cell, Nottingham on Sat, 6 Feb 2027.
+FINKY is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cell, Nottingham on Sat, 6 Feb 2027.
 
 FINKY is a house and tech house artist based in United Kingdom, with 43 gigs on soundcheck across Amsterdam, Barcelona, Birmingham and Ibiza and 7 more. Often billed alongside Ryan Resso, Chopper (UK) and Stef Davidse. Next up: The Cell, Nottingham on Sat 6 Feb.
 
@@ -25,4 +25,4 @@ FINKY is a house and tech house artist based in United Kingdom, with 43 gigs on 
 
 Ryan Resso, Chopper (UK), Stef Davidse
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/finky/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/finky/)*

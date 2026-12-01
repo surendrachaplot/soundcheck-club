@@ -1,6 +1,6 @@
 # TBA - Los Angeles
 
-TBA - Los Angeles is a music venue in Los Angeles with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "WORK Harder presents: Rebekah [All Night Long]" on Fri, 4 Dec 2026.
+TBA - Los Angeles is a music venue in Los Angeles with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "WORK Harder presents: Rebekah [All Night Long]" on Fri, 4 Dec 2026.
 
 TBA - Los Angeles is a music venue in Los Angeles listed on soundcheck. 10 upcoming gigs, with line-ups including 999999999, Aiden (DE), Akua and Annika Wolfe and 2 more. See dates, start times and who's playing.
 
@@ -19,4 +19,4 @@ TBA - Los Angeles is a music venue in Los Angeles listed on soundcheck. 10 upcom
 | Fri, 12 Feb 2027 | WORK presents Dubfire20: Dubfire, Truncate, & NEKTER | Dubfire, NEKTER, Truncate |
 | Sat, 20 Feb 2027 | Time Travelers Ball |  |
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/losangeles/club/tba-los-angeles/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/losangeles/club/tba-los-angeles/)*

@@ -1,14 +1,15 @@
 # Saloon
 
-Saloon is a music venue in Tokyo with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "IHATOV.vol02" on Thu, 3 Dec 2026.
+Saloon is a music venue in Tokyo with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "IHATOV.vol02" on Thu, 3 Dec 2026.
 
-Saloon is a music venue in Tokyo listed on soundcheck. 8 upcoming gigs, with line-ups including Alix Perez, Allen Mock, Benny L and Eichi Abe and 2 more. See dates, start times and who's playing. 1-34-17 ZA House Bldg B3F, Ebisu-nishi, Shibuya-ku, Tokyo,  Japan.
+Saloon is a music venue in Tokyo listed on soundcheck. 9 upcoming gigs, with line-ups including Alix Perez, Allen Mock, Benny L and Eichi Abe and 2 more. See dates, start times and who's playing. 1-34-17 ZA House Bldg B3F, Ebisu-nishi, Shibuya-ku, Tokyo,  Japan.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | IHATOV.vol02 |  |
+| Fri, 4 Dec 2026 | AZU, K3ITO B DAY BASH | Gen Yamada, u5 (1) |
 | Sun, 6 Dec 2026 | SHOMA&CHABO BIRTHDAY BASH | KUNPEI, SAMO (JP), YUVIE, u5 (1) |
 | Wed, 9 Dec 2026 | -Denki x Aorta- | Eichi Abe |
 | Fri, 11 Dec 2026 | Luna Studio presents 'MU' |  |
@@ -21,4 +22,4 @@ Saloon is a music venue in Tokyo listed on soundcheck. 8 upcoming gigs, with lin
 
 1-34-17 ZA House Bldg B3F, Ebisu-nishi, Shibuya-ku, Tokyo,  Japan, Tokyo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/saloon/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/saloon/)*

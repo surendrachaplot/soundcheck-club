@@ -1,6 +1,6 @@
 # Elliot Moriarty
 
-Elliot Moriarty is a Progressive House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Jungla London, London on Fri, 22 Jan 2027.
+Elliot Moriarty is a Progressive House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Jungla London, London on Fri, 22 Jan 2027.
 
 Elliot Moriarty is a progressive house and deep house artist based in United Kingdom, with 22 gigs on soundcheck across Amsterdam, Budapest, Chicago and Copenhagen and 4 more. Often billed alongside Arterapsy, Harry Wilson and Cris-H. Next up: Jungla London, London on Fri 22 Jan.
 
@@ -26,4 +26,4 @@ Elliot Moriarty is a progressive house and deep house artist based in United Kin
 
 Arterapsy, Harry Wilson, Cris-H
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/elliotmoriarty/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elliotmoriarty/)*

@@ -1,6 +1,6 @@
 # DRAGONCAT
 
-DRAGONCAT is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Korpuss, Riga on Fri, 4 Dec 2026.
+DRAGONCAT is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Korpuss, Riga on Fri, 4 Dec 2026.
 
 DRAGONCAT is a drum & bass and techno artist based in Latvia, with 14 gigs on soundcheck across Riga. Often billed alongside deembvss, ARRISHA and Juman. Next up: Korpuss, Riga on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ DRAGONCAT is a drum & bass and techno artist based in Latvia, with 14 gigs on so
 
 deembvss, ARRISHA, Juman
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dragoncat/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dragoncat/)*

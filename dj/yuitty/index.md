@@ -1,6 +1,6 @@
 # yuitty
 
-yuitty is a Bass and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at UTOPIA / DYSTOPIA, Tokyo on Fri, 4 Dec 2026.
+yuitty is a Bass and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at UTOPIA / DYSTOPIA, Tokyo on Fri, 4 Dec 2026.
 
 yuitty is a bass and drum & bass artist based in Japan, with 75 gigs on soundcheck across Tokyo. Often billed alongside CITY1, Azumai and DJ MIYU. Next up: UTOPIA / DYSTOPIA, Tokyo on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ yuitty is a bass and drum & bass artist based in Japan, with 75 gigs on soundche
 
 CITY1, Azumai, DJ MIYU
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yuitty/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuitty/)*

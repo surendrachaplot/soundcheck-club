@@ -1,14 +1,15 @@
 # DRIA
 
-DRIA is a Tech House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at 93 Feet East, London on Sat, 12 Dec 2026.
+DRIA is a Tech House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 93 Feet East, London on Sat, 12 Dec 2026.
 
-DRIA is a tech house and deep house artist based in United Kingdom, with 32 gigs on soundcheck across London. Often billed alongside Beezo, Shenin Amara and Lance Morgan. Next up: 93 Feet East, London on Sat 12 Dec.
+DRIA is a tech house and deep house artist based in United Kingdom, with 33 gigs on soundcheck across London. Often billed alongside Beezo, Shenin Amara and Lance Morgan. Next up: 93 Feet East, London on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | 93 Feet East | London |
+| Sat, 19 Dec 2026 | Ministry Of Sound | London |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ DRIA is a tech house and deep house artist based in United Kingdom, with 32 gigs
 
 Beezo, Shenin Amara, Lance Morgan
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dria/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dria/)*

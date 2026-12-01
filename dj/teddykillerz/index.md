@@ -1,6 +1,6 @@
 # Teddy Killerz
 
-Teddy Killerz is a Drum & Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Lakota, Bristol on Sat, 6 Feb 2027.
+Teddy Killerz is a Drum & Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lakota, Bristol on Sat, 6 Feb 2027.
 
 Teddy Killerz is a drum & bass and bass artist based in Russia, with 44 gigs on soundcheck across Amsterdam, Antwerp, Bratislava and Brisbane and 26 more. Often billed alongside Black Sun Empire, Magnetude and Audio. Next up: Lakota, Bristol on Sat 6 Feb.
 
@@ -25,4 +25,4 @@ Teddy Killerz is a drum & bass and bass artist based in Russia, with 44 gigs on 
 
 Black Sun Empire, Magnetude, Audio
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/teddykillerz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teddykillerz/)*

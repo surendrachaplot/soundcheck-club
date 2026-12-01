@@ -1,6 +1,6 @@
 # KUKO
 
-KUKO is a Techno and Trance artist with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hansemesse, Rostock, Mecklenburg-vorpommern on Fri, 4 Dec 2026.
+KUKO is a Techno and Trance artist with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hansemesse, Rostock, Mecklenburg-vorpommern on Fri, 4 Dec 2026.
 
 KUKO is a techno and trance artist based in Germany, with 263 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 72 more. Often billed alongside Cloudy, Adrian Mills and Johannes Schuster. Next up: Hansemesse, Rostock, Mecklenburg Vorpommern on Fri 4 Dec.
 
@@ -35,4 +35,4 @@ KUKO is a techno and trance artist based in Germany, with 263 gigs on soundcheck
 
 Cloudy, Adrian Mills, Johannes Schuster
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kuko-de/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kuko-de/)*

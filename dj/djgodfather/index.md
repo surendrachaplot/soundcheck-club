@@ -1,6 +1,6 @@
 # DJ Godfather
 
-DJ Godfather is a Techno and Ghetto Tech artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Green Room NYC, New York City on Sat, 5 Dec 2026.
+DJ Godfather is a Techno and Ghetto Tech artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Green Room NYC, New York City on Sat, 5 Dec 2026.
 
 DJ Godfather is a techno and ghetto tech artist based in United States of America, with 90 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Bangkok and 27 more. Often billed alongside Sheefy McFly, Disc Jockey George and Stacey Hotwaxx Hale. Next up: Green Room NYC, New York City on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ DJ Godfather is a techno and ghetto tech artist based in United States of Americ
 
 Sheefy McFly, Disc Jockey George, Stacey Hotwaxx Hale
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djgodfather/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djgodfather/)*

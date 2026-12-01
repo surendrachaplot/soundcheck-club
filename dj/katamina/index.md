@@ -1,6 +1,6 @@
 # Katamina
 
-Katamina is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Entrepôts Dominion, Montreal on Fri, 8 Jan 2027.
+Katamina is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Entrepôts Dominion, Montreal on Fri, 8 Jan 2027.
 
 Katamina is a techno and hardcore artist based in Canada, with 57 gigs on soundcheck across Montreal, Quebec City and Toronto. Often billed alongside Casa Kobrae, nastygloss and Meen Moreen. Next up: Entrepôts Dominion, Montreal on Fri 8 Jan.
 
@@ -25,4 +25,4 @@ Katamina is a techno and hardcore artist based in Canada, with 57 gigs on soundc
 
 Casa Kobrae, nastygloss, Meen Moreen
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/katamina/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katamina/)*

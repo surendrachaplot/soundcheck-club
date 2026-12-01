@@ -1,6 +1,6 @@
 # GOODBYE × HELLO at Distillery
 
-GOODBYE × HELLO at Distillery on Thu 31 Dec, Leipzig. 13 artists: BIGALKE, Cynthia Matisse, InterStella and KREONE and 9 more. Techno and House. See the line-up on soundcheck.
+GOODBYE × HELLO at Distillery on Thu 31 Dec, Leipzig. 13 artists: BIGALKE, Cynthia Matisse, F.D.M and InterStella and 9 more. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,12 +12,12 @@ GOODBYE × HELLO at Distillery on Thu 31 Dec, Leipzig. 13 artists: BIGALKE, Cynt
 
 - BIGALKE
 - Cynthia Matisse
+- F.D.M
 - InterStella
 - KREONE
 - Nadine Talakovics
 - Napoleon Dynamite
 - Ninette
-- Paps
 - SubkoØne
 - Submod
 - Timstagram

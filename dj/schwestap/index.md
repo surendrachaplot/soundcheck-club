@@ -1,14 +1,15 @@
 # Schwesta P
 
-Schwesta P is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Junkyard Dortmund, Dortmund / Essen on Sat, 5 Dec 2026.
+Schwesta P is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Junkyard Dortmund, Dortmund / Essen on Sat, 5 Dec 2026.
 
-Schwesta P is a techno and trance artist based in Germany, with 117 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dortmund / Essen and 11 more. Often billed alongside Valeby, EliaHaze and snoritz. Next up: Junkyard Dortmund, Dortmund / Essen on Sat 5 Dec.
+Schwesta P is a techno and trance artist based in Germany, with 118 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dortmund / Essen and 12 more. Often billed alongside Valeby, EliaHaze and snoritz. Next up: Junkyard Dortmund, Dortmund / Essen on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Junkyard Dortmund | Dortmund / Essen |
+| Fri, 26 Feb 2027 | WDM | Hannover |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Schwesta P is a techno and trance artist based in Germany, with 117 gigs on soun
 
 Valeby, EliaHaze, snoritz
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/schwestap/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/schwestap/)*

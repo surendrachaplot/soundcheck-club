@@ -1,14 +1,15 @@
 # Mandrake
 
-Mandrake is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Do Not Sit On The Furniture, Miami on Sat, 5 Dec 2026.
+Mandrake is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Do Not Sit On The Furniture, Miami on Sat, 5 Dec 2026.
 
-Mandrake is a house and deep house artist based in Mexico, with 44 gigs on soundcheck across Berlin, Buenos Aires, Byron Bay and Istanbul and 11 more. Often billed alongside Chris Schwarzwälder, Mira and Britta Arnold. Next up: Do Not Sit On The Furniture, Miami on Sat 5 Dec.
+Mandrake is a house and deep house artist based in Mexico, with 45 gigs on soundcheck across Berlin, Buenos Aires, Byron Bay and Istanbul and 11 more. Often billed alongside Chris Schwarzwälder, Mira and Britta Arnold. Next up: Do Not Sit On The Furniture, Miami on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Do Not Sit On The Furniture | Miami |
+| Sat, 19 Dec 2026 | Fünk | Mexico City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Mandrake is a house and deep house artist based in Mexico, with 44 gigs on sound
 
 Chris Schwarzwälder, Mira, Britta Arnold
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mandrake/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mandrake/)*

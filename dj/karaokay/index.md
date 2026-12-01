@@ -1,6 +1,6 @@
 # Kara Okay
 
-Kara Okay is a House and Trance artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mint Warehouse, Leeds on Fri, 4 Dec 2026.
+Kara Okay is a House and Trance artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mint Warehouse, Leeds on Fri, 4 Dec 2026.
 
 Kara Okay is a house and trance artist based in Netherlands, with 88 gigs on soundcheck across Amsterdam, Antwerp, Australian Capital Territory and Bali and 20 more. Often billed alongside DART, Bella Claxton and Freddi. Next up: Mint Warehouse, Leeds on Fri 4 Dec.
 
@@ -32,4 +32,4 @@ Kara Okay is a house and trance artist based in Netherlands, with 88 gigs on sou
 
 DART, Bella Claxton, Freddi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/karaokay/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karaokay/)*

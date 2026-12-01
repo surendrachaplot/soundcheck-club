@@ -1,6 +1,6 @@
 # Eelke Kleijn (LIVE) at ORIGIN
 
-Eelke Kleijn (LIVE) at ORIGIN on Fri 18 Dec, Los Angeles. 2 artists: Eelke Kleijn and Suzanne Ciani. See the line-up on soundcheck.
+Eelke Kleijn (LIVE) at ORIGIN on Fri 18 Dec, Los Angeles. 2 artists: Eelke Kleijn and MANTi. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,6 +11,6 @@ Eelke Kleijn (LIVE) at ORIGIN on Fri 18 Dec, Los Angeles. 2 artists: Eelke Kleij
 ## Line-up
 
 - Eelke Kleijn
-- Suzanne Ciani
+- MANTi
 
 *Source: [soundcheck](https://soundcheck.club/e/2561773-eelke-kleijn-live-at-origin/)*

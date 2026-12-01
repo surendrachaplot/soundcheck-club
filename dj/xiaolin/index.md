@@ -1,6 +1,6 @@
 # Xiaolin
 
-Xiaolin is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+Xiaolin is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
 Xiaolin is a house and techno artist, with 111 gigs on soundcheck across Amsterdam, Bali, Barcelona and Beijing and 36 more. Often billed alongside Sunsiaré, Mr. Ho and Emel. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
@@ -30,4 +30,4 @@ Xiaolin is a house and techno artist, with 111 gigs on soundcheck across Amsterd
 
 Sunsiaré, Mr. Ho, Emel
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/xiaolin/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xiaolin/)*

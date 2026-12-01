@@ -1,6 +1,6 @@
 # The Grand Boston
 
-The Grand Boston is a music venue in Boston with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "KLOUD" on Thu, 17 Dec 2026.
+The Grand Boston is a music venue in Boston with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "KLOUD" on Thu, 17 Dec 2026.
 
 The Grand Boston is a music venue in Boston listed on soundcheck. 7 upcoming gigs, with line-ups including bradeazy, GRAVEDGR and KLOUD. See dates, start times and who's playing. 58 Seaport Blvd Suite 300, Boston, MA 02210.
 
@@ -20,4 +20,4 @@ The Grand Boston is a music venue in Boston listed on soundcheck. 7 upcoming gig
 
 58 Seaport Blvd Suite 300, Boston, MA 02210, Boston
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/boston/club/the-grand-boston/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/boston/club/the-grand-boston/)*

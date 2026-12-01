@@ -1,6 +1,6 @@
 # Outlaws Yacht Club
 
-Outlaws Yacht Club is a music venue in Leeds with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Club Cosmos - Cosmikuro, Etienne Groh, Maves & Simon Scott" on Sun, 6 Dec 2026.
+Outlaws Yacht Club is a music venue in Leeds with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Club Cosmos - Cosmikuro, Etienne Groh, Maves & Simon Scott" on Sun, 6 Dec 2026.
 
 Outlaws Yacht Club is a music venue in Leeds listed on soundcheck. 3 upcoming gigs, with line-ups including airsine, Cosmikuro, Etienne Groh and John Paynter and 2 more. See dates, start times and who's playing. 38 New York St, Leeds, West Yorkshire, LS2 7DY, United Kingdom.
 
@@ -16,4 +16,4 @@ Outlaws Yacht Club is a music venue in Leeds listed on soundcheck. 3 upcoming gi
 
 38 New York St, Leeds, West Yorkshire, LS2 7DY, United Kingdom, Leeds
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/leeds/club/outlaws-yacht-club/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/leeds/club/outlaws-yacht-club/)*

@@ -1,6 +1,6 @@
 # Mayell
 
-Mayell is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Wanderlust, Paris on Fri, 18 Dec 2026.
+Mayell is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Wanderlust, Paris on Fri, 18 Dec 2026.
 
 Mayell is a house and minimal artist based in Slovenia, with 138 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 34 more. Often billed alongside Sibil, Tomas Station and O.BEE. Next up: Wanderlust, Paris on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Mayell is a house and minimal artist based in Slovenia, with 138 gigs on soundch
 
 Sibil (1), Tomas Station, O.BEE
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mayell/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mayell/)*

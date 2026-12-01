@@ -1,6 +1,6 @@
 # Hart Bar
 
-Hart Bar is a music venue in New York City with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "HOT WAX" on Fri, 4 Dec 2026.
+Hart Bar is a music venue in New York City with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "HOT WAX" on Fri, 4 Dec 2026.
 
 Hart Bar is a music venue in New York City listed on soundcheck. 5 upcoming gigs, with line-ups including AceMo, Ah Dek, alter.world and Bookworms and 2 more. See dates, start times and who's playing. 538 Hart Street, Brooklyn, NY 11221 USA.
 
@@ -18,4 +18,4 @@ Hart Bar is a music venue in New York City listed on soundcheck. 5 upcoming gigs
 
 538 Hart Street, Brooklyn, NY 11221 USA, New York City
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/hart-bar/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/hart-bar/)*

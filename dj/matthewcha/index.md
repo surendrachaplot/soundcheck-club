@@ -1,14 +1,16 @@
 # Matthew Cha
 
-Matthew Cha is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Washington DC , Washington DC on Fri, 4 Dec 2026.
+Matthew Cha is a Techno and Experimental artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Washington DC , Washington DC on Fri, 4 Dec 2026.
 
-Matthew Cha is a techno and experimental artist based in South Korea, with 37 gigs on soundcheck across Baltimore, Berlin, Boston and New York City and 3 more. Often billed alongside Marteka Fair, JADE CAO and TonalTheory. Next up: TBA - Washington DC , Washington DC on Fri 4 Dec.
+Matthew Cha is a techno and experimental artist based in South Korea, with 39 gigs on soundcheck across Baltimore, Berlin, Boston and New York City and 3 more. Often billed alongside Marteka Fair, JADE CAO and TonalTheory. Next up: TBA - Washington DC , Washington DC on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | TBA - Washington DC  | Washington DC |
+| Sat, 12 Dec 2026 | 618 DC | Washington DC |
+| Sun, 13 Dec 2026 | 618 DC | Washington DC |
 
 ## Recently played
 
@@ -25,4 +27,4 @@ Matthew Cha is a techno and experimental artist based in South Korea, with 37 gi
 
 Marteka Fair, JADE CAO, TonalTheory
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/matthewcha/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matthewcha/)*

@@ -1,6 +1,6 @@
 # Slay
 
-Slay is a music venue in Glasgow with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Stigmata Present Covenant 1986-2026 Legacy Tour" on Thu, 3 Dec 2026.
+Slay is a music venue in Glasgow with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Stigmata Present Covenant 1986-2026 Legacy Tour" on Thu, 3 Dec 2026.
 
 Slay is a music venue in Glasgow listed on soundcheck. 2 upcoming gigs, with line-ups including Da Terror, Quince and RETALIATE. See dates, start times and who's playing. 24 Glassford Street, Glasgow, G1 1UL.
 
@@ -15,4 +15,4 @@ Slay is a music venue in Glasgow listed on soundcheck. 2 upcoming gigs, with lin
 
 24 Glassford Street, Glasgow, G1 1UL, Glasgow
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/slay/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/slay/)*

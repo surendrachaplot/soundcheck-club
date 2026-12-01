@@ -1,6 +1,6 @@
 # Numm
 
-Numm is a music venue in Tokyo with 27 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "REDEMPTION" on Wed, 2 Dec 2026.
+Numm is a music venue in Tokyo with 27 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "REDEMPTION" on Wed, 2 Dec 2026.
 
 Numm is a music venue in Tokyo listed on soundcheck. 27 upcoming gigs, with line-ups including CHIDA, Dazzle Drums, DJ Sodeyama and DNG and 2 more. See dates, start times and who's playing. B1F AiiA ANEX bld 2-9-13 Shibuya, Shibuya-ku, Tokyo-to 150-0002 Japan.
 
@@ -23,4 +23,4 @@ Numm is a music venue in Tokyo listed on soundcheck. 27 upcoming gigs, with line
 
 B1F AiiA ANEX bld 2-9-13 Shibuya, Shibuya-ku, Tokyo-to 150-0002 Japan, Tokyo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/numm/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/numm/)*

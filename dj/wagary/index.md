@@ -1,6 +1,6 @@
 # Wagary
 
-Wagary is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sekta Selekta, Krakow on Fri, 11 Dec 2026.
+Wagary is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sekta Selekta, Krakow on Fri, 11 Dec 2026.
 
 Wagary is an electro and techno artist based in Poland, with 26 gigs on soundcheck across Berlin, Krakow and Warsaw. Often billed alongside Meke, Kondrat and Badalian. Next up: Sekta Selekta, Krakow on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Wagary is an electro and techno artist based in Poland, with 26 gigs on soundche
 
 Meke, Kondrat, Badalian
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wagary/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wagary/)*

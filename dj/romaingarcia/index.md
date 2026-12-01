@@ -1,14 +1,13 @@
 # Romain Garcia
 
-Romain Garcia is a House and Progressive House artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Loft Amsterdam, Amsterdam on Sun, 29 Nov 2026.
+Romain Garcia is a House and Progressive House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Electric Circus, Adelaide on Fri, 11 Dec 2026.
 
-Romain Garcia is a house and progressive house artist based in France, with 78 gigs on soundcheck across Adelaide, Amsterdam, Austin and Bali and 35 more. Often billed alongside Hana, Jody Wisternoff and Nicky Elisabeth. Next up: The Loft Amsterdam, Amsterdam on Sun 29 Nov.
+Romain Garcia is a house and progressive house artist based in France, with 78 gigs on soundcheck across Adelaide, Amsterdam, Austin and Bali and 35 more. Often billed alongside Hana, Jody Wisternoff and Nicky Elisabeth. Next up: Electric Circus, Adelaide on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | The Loft Amsterdam | Amsterdam |
 | Fri, 11 Dec 2026 | Electric Circus | Adelaide |
 | Sat, 12 Dec 2026 | Cadman Cruises | Sydney |
 | Fri, 22 Jan 2027 | Prysm Nightclub | Chicago |
@@ -32,4 +31,4 @@ Romain Garcia is a house and progressive house artist based in France, with 78 g
 
 Hana, Jody Wisternoff, Nicky Elisabeth
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/romaingarcia/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/romaingarcia/)*

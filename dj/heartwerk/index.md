@@ -1,6 +1,6 @@
 # HeartWerk
 
-HeartWerk is a Disco and Deep House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at St. Vitus, Oklahoma on Fri, 4 Dec 2026.
+HeartWerk is a Disco and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at St. Vitus, Oklahoma on Fri, 4 Dec 2026.
 
 HeartWerk is a disco and deep house artist based in United States of America, with 17 gigs on soundcheck across Austin, Cleveland, Dallas/Fort Worth and Detroit and 4 more. Often billed alongside Arina Krondeva, Bea Trinidad and Bradley Zero. Next up: St. Vitus, Oklahoma on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ HeartWerk is a disco and deep house artist based in United States of America, wi
 
 Arina Krondeva, Bea Trinidad, Bradley Zero
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/heartwerk/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/heartwerk/)*

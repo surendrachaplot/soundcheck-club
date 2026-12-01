@@ -1,6 +1,6 @@
 # Liquid Earth
 
-Liquid Earth is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Rhythm, Toronto on Fri, 4 Dec 2026.
+Liquid Earth is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Rhythm, Toronto on Fri, 4 Dec 2026.
 
 Liquid Earth is a house and techno artist based in United States of America, with 214 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Atlanta and 65 more. Often billed alongside Mari.te, tINI and Hamish & Toby. Next up: Rhythm, Toronto on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Liquid Earth is a house and techno artist based in United States of America, wit
 
 Mari.te, tINI, Hamish & Toby
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/liquidearth/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/liquidearth/)*

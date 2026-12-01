@@ -1,14 +1,15 @@
 # Velocity
 
-Velocity is a Drum & Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at 神田明神文化交流館, Tokyo on Sat, 12 Dec 2026.
+Velocity is a Drum & Bass and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 神田明神文化交流館, Tokyo on Sat, 12 Dec 2026.
 
-Velocity is a drum & bass and bass artist based in Japan, with 68 gigs on soundcheck across Okinawa, Osaka and Tokyo. Often billed alongside KEiTA, Aya ( Human Elements ) and Zusan. Next up: 神田明神文化交流館, Tokyo on Sat 12 Dec.
+Velocity is a drum & bass and bass artist based in Japan, with 69 gigs on soundcheck across Okinawa, Osaka and Tokyo. Often billed alongside KEiTA, Aya ( Human Elements ) and Zusan. Next up: 神田明神文化交流館, Tokyo on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | 神田明神文化交流館 | Tokyo |
+| Sun, 27 Dec 2026 | WOMB | Tokyo |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Velocity is a drum & bass and bass artist based in Japan, with 68 gigs on soundc
 
 KEiTA, Aya ( Human Elements ), Zusan (3)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/velocity/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/velocity/)*

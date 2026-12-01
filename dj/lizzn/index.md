@@ -1,6 +1,6 @@
 # LIZZN
 
-LIZZN is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at KitKatClub, Berlin on Fri, 4 Dec 2026.
+LIZZN is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at KitKatClub, Berlin on Fri, 4 Dec 2026.
 
 LIZZN is a house and techno artist based in Germany, with 86 gigs on soundcheck across Berlin, Brussels, Cologne and Copenhagen and 6 more. Often billed alongside Ana Cover, Ligal Tamir and justUS. Next up: KitKatClub, Berlin on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ LIZZN is a house and techno artist based in Germany, with 86 gigs on soundcheck 
 
 Ana Cover, Ligal Tamir, justUS
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lizzn/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lizzn/)*

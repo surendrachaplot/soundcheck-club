@@ -1,6 +1,6 @@
 # STK 47 WAREHOUSE
 
-STK 47 WAREHOUSE is a music venue in Krakow with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "TECHNIAWA: Budapest Klubb Mission" on Fri, 4 Dec 2026.
+STK 47 WAREHOUSE is a music venue in Krakow with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "TECHNIAWA: Budapest Klubb Mission" on Fri, 4 Dec 2026.
 
 STK 47 WAREHOUSE is a music venue in Krakow listed on soundcheck. 7 upcoming gigs, with line-ups including 3daywknd, Axel Karakasis, BOM83L and Buchan and 2 more. See dates, start times and who's playing. Kraków, 30-727, Pana Tadeusza 6, Poland.
 
@@ -13,11 +13,11 @@ STK 47 WAREHOUSE is a music venue in Krakow listed on soundcheck. 7 upcoming gig
 | Fri, 11 Dec 2026 | RAVE4LOVE X PURPLEART: WAREHOUSE EDITION II | Kowa, SNDR |
 | Sat, 12 Dec 2026 | IT'S OVER – LAST WAREHOUSE TAKEOVER & BOM83L 30TH B-DAY with Private Press & MORE | BOM83L, Buchan, MRV (1), Mordeaux, Private Press, RAJZ |
 | Fri, 15 Jan 2027 | HARD NIGHT PRESENTS V Ø R T A K |  |
-| Sat, 6 Feb 2027 | Citadel invtes:TBA | Axel Karakasis, Forest (PL) |
+| Sat, 6 Feb 2027 | Citadel invtes:AXEL KARAKASİS (GR) | Axel Karakasis, Forest (PL) |
 | Fri, 5 Mar 2027 | MOMENTUUM pres 3daywknd (NL / BCCO, Atöm, 6XL) - Poland Debut | 3daywknd |
 
 ## Address
 
 Kraków, 30-727, Pana Tadeusza 6, Poland, Krakow
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/krakow/club/stk-47-warehouse/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/krakow/club/stk-47-warehouse/)*

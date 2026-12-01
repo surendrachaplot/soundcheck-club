@@ -1,14 +1,15 @@
 # Jeena
 
-Jeena is a Ambient and Experimental artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ingwer, Berlin on Wed, 2 Dec 2026.
+Jeena is a Ambient and Experimental artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ingwer, Berlin on Wed, 2 Dec 2026.
 
-Jeena is an ambient and experimental artist, with 36 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Seoul. Often billed alongside Keeptress, Blu:sh and DINA. Next up: Ingwer, Berlin on Wed 2 Dec.
+Jeena is an ambient and experimental artist, with 37 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Seoul. Often billed alongside Keeptress, Blu:sh and DINA. Next up: Ingwer, Berlin on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 2 Dec 2026 | Ingwer | Berlin |
+| Fri, 1 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Jeena is an ambient and experimental artist, with 36 gigs on soundcheck across A
 
 Keeptress, Blu:sh, DINA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jeena/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeena/)*

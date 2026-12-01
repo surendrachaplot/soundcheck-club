@@ -1,6 +1,6 @@
 # Rochelle Jordan
 
-Rochelle Jordan is a House and R&B artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ZeyZey, Miami on Thu, 3 Dec 2026.
+Rochelle Jordan is a House and R&B artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ZeyZey, Miami on Thu, 3 Dec 2026.
 
 Rochelle Jordan is a house and r&b artist based in Canada, with 35 gigs on soundcheck across Atlanta, Austin, Chicago and Dallas/Fort Worth and 18 more. Often billed alongside Disclosure, CHRYSALIS and DARIUS. Next up: ZeyZey, Miami on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Rochelle Jordan is a house and r&b artist based in Canada, with 35 gigs on sound
 
 Disclosure, CHRYSALIS, DARIUS
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rochellejordan/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rochellejordan/)*

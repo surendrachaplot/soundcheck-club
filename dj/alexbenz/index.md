@@ -1,6 +1,6 @@
 # Alex Benz
 
-Alex Benz is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Die Rakete, Nürnberg on Fri, 29 Jan 2027.
+Alex Benz is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Die Rakete, Nürnberg on Fri, 29 Jan 2027.
 
 Alex Benz is a techno and house artist based in Germany, with 38 gigs on soundcheck across Berlin, Hamburg, Leipzig and Medellin and 1 more. Often billed alongside djcob, Bailey Brown and Madman. Next up: Die Rakete, Nürnberg on Fri 29 Jan.
 
@@ -25,4 +25,4 @@ Alex Benz is a techno and house artist based in Germany, with 38 gigs on soundch
 
 djcob, Bailey Brown, Madman
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alexbenz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexbenz/)*

@@ -1,6 +1,6 @@
 # Bianca Oblivion
 
-Bianca Oblivion is a Bass and Club artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Paragon, New York City on Sat, 5 Dec 2026.
+Bianca Oblivion is a Bass and Club artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Paragon, New York City on Sat, 5 Dec 2026.
 
 Bianca Oblivion is a bass and club artist based in United States of America, with 178 gigs on soundcheck across Amsterdam, Atlanta, Auckland and Austin and 53 more. Often billed alongside Star Eyes, Sam Binga and Cquestt. Next up: Paragon, New York City on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Bianca Oblivion is a bass and club artist based in United States of America, wit
 
 Star Eyes, Sam Binga, Cquestt
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/biancaoblivion/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/biancaoblivion/)*

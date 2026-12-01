@@ -1,6 +1,6 @@
 # The Glove That Fits
 
-The Glove That Fits is a music venue in London with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "fabric Records - Tapefeed Launch Party" on Thu, 3 Dec 2026.
+The Glove That Fits is a music venue in London with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "fabric Records - Tapefeed Launch Party" on Thu, 3 Dec 2026.
 
 The Glove That Fits is a music venue in London listed on soundcheck. 11 upcoming gigs, with line-ups including Alaïs, Aniaef, ANTØNIØ. and chimney sweep and 2 more. See dates, start times and who's playing. 179 Morning Lane, Hackney, E96LH, United Kingdom.
 
@@ -23,4 +23,4 @@ The Glove That Fits is a music venue in London listed on soundcheck. 11 upcoming
 
 179 Morning Lane, Hackney, E96LH, United Kingdom, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-glove-that-fits/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-glove-that-fits/)*

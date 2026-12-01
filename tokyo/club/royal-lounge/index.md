@@ -1,6 +1,6 @@
 # Royal Lounge
 
-Royal Lounge is a music venue in Tokyo with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Sunset House -ROOFTOP-" on Sun, 6 Dec 2026.
+Royal Lounge is a music venue in Tokyo with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Sunset House -ROOFTOP-" on Sun, 6 Dec 2026.
 
 Royal Lounge is a music venue in Tokyo listed on soundcheck. 2 upcoming gigs, with line-ups including AY, Junya, MOTOKA and Passion Mod and 2 more. See dates, start times and who's playing. 10F QPRAZA HARAJUKU, 6-28-6, JINGUUMAE, SHIBUYA-KU, Tokyo, 150-0001.
 
@@ -15,4 +15,4 @@ Royal Lounge is a music venue in Tokyo listed on soundcheck. 2 upcoming gigs, wi
 
 10F QPRAZA HARAJUKU, 6-28-6, JINGUUMAE, SHIBUYA-KU, Tokyo, 150-0001, Tokyo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/royal-lounge/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/royal-lounge/)*

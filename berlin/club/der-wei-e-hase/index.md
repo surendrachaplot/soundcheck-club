@@ -1,6 +1,6 @@
 # Der Weiße Hase
 
-Der Weiße Hase is a music venue in Berlin with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Smash & HART ◢◤ Tuesday Rave [free entry until midnight*]" on Tue, 1 Dec 2026.
+Der Weiße Hase is a music venue in Berlin with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Smash & HART ◢◤ Tuesday Rave [free entry until midnight*]" on Tue, 1 Dec 2026.
 
 Der Weiße Hase is a music venue in Berlin listed on soundcheck. 8 upcoming gigs, with line-ups including August Kind, bbymeister, BioTec -official- and Bisk and 2 more. See dates, start times and who's playing. Revaler Str 99, 10245 Berlin.
 
@@ -21,4 +21,4 @@ Der Weiße Hase is a music venue in Berlin listed on soundcheck. 8 upcoming gigs
 
 Revaler Str 99, 10245 Berlin, Berlin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/der-wei-e-hase/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/der-wei-e-hase/)*

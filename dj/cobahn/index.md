@@ -1,6 +1,6 @@
 # Cobahn
 
-Cobahn is a Techno and Experimental artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at De Fik Garden, Amsterdam on Sat, 12 Dec 2026.
+Cobahn is a Techno and Experimental artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at De Fik Garden, Amsterdam on Sat, 12 Dec 2026.
 
 Cobahn is a techno and experimental artist based in South Korea, with 73 gigs on soundcheck across Amsterdam, Barcelona, Belfast and Berlin and 10 more. Often billed alongside Woody92, Remma and Human Space Machine. Next up: De Fik Garden, Amsterdam on Sat 12 Dec.
 
@@ -28,4 +28,4 @@ Cobahn is a techno and experimental artist based in South Korea, with 73 gigs on
 
 Woody92, Remma, Human Space Machine
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cobahn/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cobahn/)*

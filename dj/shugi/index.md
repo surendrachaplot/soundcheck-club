@@ -1,6 +1,6 @@
 # shugi
 
-shugi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - lisbon (location will be shared with ticket holders only), Lisbon on Sat, 5 Dec 2026.
+shugi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - lisbon (location will be shared with ticket holders only), Lisbon on Sat, 5 Dec 2026.
 
 shugi is a house and techno artist based in France, with 48 gigs on soundcheck across Berlin, Cape Town, Lisbon and London and 3 more. Often billed alongside just.kelly, Antilope and Elderbrook. Next up: TBA - lisbon (location will be shared with ticket holders only), Lisbon on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ shugi is a house and techno artist based in France, with 48 gigs on soundcheck a
 
 just.kelly, Antilope, Elderbrook
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shugi/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shugi/)*

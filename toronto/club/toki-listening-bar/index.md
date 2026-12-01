@@ -1,6 +1,6 @@
 # Toki Listening Bar
 
-Toki Listening Bar is a music venue in Toronto with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. The next is "Canned Heat w Roland Gonzales" on Sat, 28 Nov 2026.
+Toki Listening Bar is a music venue in Toronto with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Canned Heat w Roland Gonzales" on Sat, 19 Dec 2026.
 
 Toki Listening Bar is a music venue in Toronto listed on soundcheck. 1 upcoming gig, with line-ups including Roland Gonzales. See dates, start times and who's playing.
 
@@ -8,6 +8,6 @@ Toki Listening Bar is a music venue in Toronto listed on soundcheck. 1 upcoming 
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Canned Heat w Roland Gonzales | Roland Gonzales |
+| Sat, 19 Dec 2026 | Canned Heat w Roland Gonzales | Roland Gonzales |
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/toki-listening-bar/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/toki-listening-bar/)*

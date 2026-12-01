@@ -1,6 +1,6 @@
 # Ồn Ào presents RHR (New Year's Eve 2026-2027) at 4th Floor, 161 Điện Biên Phủ, Gia Định, Hồ Chí Minh City
 
-Ồn Ào presents RHR (New Year's Eve 2026-2027) at 4th Floor, 161 Điện Biên Phủ, Gia Định, Hồ Chí Minh City on Thu 31 Dec, Ho Chi Minh City. 4 artists: Anh Vy, LINHTONIK, RHR and Smoothie Boiz. Techno and Club. See the line-up on soundcheck.
+Ồn Ào presents RHR (New Year's Eve 2026-2027) at 4th Floor, 161 Điện Biên Phủ, Gia Định, Hồ Chí Minh City on Thu 31 Dec, Ho Chi Minh City. 4 artists: Dan Lo, LINHTONIK, RHR and Smoothie Boiz. Techno and Club. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,7 +10,7 @@
 
 ## Line-up
 
-- Anh Vy
+- Dan Lo
 - LINHTONIK
 - RHR
 - Smoothie Boiz

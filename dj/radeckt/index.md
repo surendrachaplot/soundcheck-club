@@ -1,6 +1,6 @@
 # Radeckt
 
-Radeckt is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Culture Box, Copenhagen on Sat, 23 Jan 2027.
+Radeckt is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Culture Box, Copenhagen on Sat, 23 Jan 2027.
 
 Radeckt is a techno and house artist based in Denmark, with 44 gigs on soundcheck across Barcelona, Brussels, Copenhagen and Gothenburg and 6 more. Often billed alongside SCHAARUP, Baime and NILU. Next up: Culture Box, Copenhagen on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ Radeckt is a techno and house artist based in Denmark, with 44 gigs on soundchec
 
 SCHAARUP, Baime, NILU
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/radeckt/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/radeckt/)*

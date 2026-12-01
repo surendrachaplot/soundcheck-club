@@ -1,14 +1,15 @@
 # Moni von Pisani
 
-Moni von Pisani is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Crack Bellmer, Berlin on Fri, 4 Dec 2026.
+Moni von Pisani is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Crack Bellmer, Berlin on Fri, 4 Dec 2026.
 
-Moni von Pisani is a house and disco artist based in Germany, with 12 gigs on soundcheck across Berlin. Often billed alongside Zehlendorfer Disco Squad, Nicki Spumante and Nigel Nagel. Next up: Crack Bellmer, Berlin on Fri 4 Dec.
+Moni von Pisani is a house and disco artist based in Germany, with 13 gigs on soundcheck across Berlin. Often billed alongside Nicki Spumante, Zehlendorfer Disco Squad and Mirya. Next up: Crack Bellmer, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Crack Bellmer | Berlin |
+| Sat, 12 Dec 2026 | BruchBerg Bar | Berlin |
 | Sat, 19 Dec 2026 | Crack Bellmer | Berlin |
 | Thu, 31 Dec 2026 | Kater | Berlin |
 
@@ -25,6 +26,6 @@ Moni von Pisani is a house and disco artist based in Germany, with 12 gigs on so
 
 ## Shares bills with
 
-Zehlendorfer Disco Squad, Nicki Spumante, Nigel Nagel
+Nicki Spumante, Zehlendorfer Disco Squad, Mirya
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/monivonpisani/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/monivonpisani/)*

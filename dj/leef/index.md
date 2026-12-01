@@ -1,6 +1,6 @@
 # Leef
 
-Leef is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Point Ephémère, Paris on Fri, 4 Dec 2026.
+Leef is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Point Ephémère, Paris on Fri, 4 Dec 2026.
 
 Leef is a house and electro artist based in Canada, with 45 gigs on soundcheck across Brussels, Leipzig, Marseille and Montreal and 2 more. Often billed alongside Evita, JP Metis and Poppy (BE). Next up: Point Ephémère, Paris on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Leef is a house and electro artist based in Canada, with 45 gigs on soundcheck a
 
 Evita, JP Metis, Poppy (BE)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/leef/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leef/)*

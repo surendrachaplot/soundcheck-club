@@ -1,8 +1,8 @@
 # Serge André
 
-Serge André is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Brooklyn, New York City on Fri, 4 Dec 2026.
+Serge André is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Brooklyn, New York City on Fri, 4 Dec 2026.
 
-Serge André is a techno and dub techno artist, with 7 gigs on soundcheck across Bogotá, Buenos Aires, Hamburg and Madrid and 2 more. Often billed alongside JESUZ X, Ne/Re/A and BLACK LYON. Next up: TBA - Brooklyn, New York City on Fri 4 Dec.
+Serge André is a techno and dub techno artist, with 7 gigs on soundcheck across Bogotá, Buenos Aires, Hamburg and Madrid and 2 more. Often billed alongside JESUZ X, Ne/Re/A and Aýlu. Next up: TBA - Brooklyn, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Serge André is a techno and dub techno artist, with 7 gigs on soundcheck across
 
 ## Shares bills with
 
-JESUZ X, Ne/Re/A, BLACK LYON
+JESUZ X, Ne/Re/A, Aýlu
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sergeandre/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sergeandre/)*

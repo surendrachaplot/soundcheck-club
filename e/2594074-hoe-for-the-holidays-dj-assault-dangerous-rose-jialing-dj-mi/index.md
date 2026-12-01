@@ -1,6 +1,6 @@
-# Hoe for the Holidays: DJ Assault, Dangerous Rose, JIALING + DJ Miss Parker & Vesolo at Paragon
+# Hoe for the Holidays: DJ Assault, Dangerous Rose, JIALING + DJ Miss Parker & Vesolo b2b BFD at Paragon
 
-Hoe for the Holidays: DJ Assault, Dangerous Rose, JIALING + DJ Miss Parker & Vesolo at Paragon on Sat 19 Dec, New York City. 5 artists: Dangerous Rose, DJ Assault, DJ Miss Parker and JIALING and 1 more. House and Club. See the line-up on soundcheck.
+Hoe for the Holidays: DJ Assault, Dangerous Rose, JIALING + DJ Miss Parker & Vesolo b2b BFD at Paragon on Sat 19 Dec, New York City. 6 artists: Boyfriend Dick, Dangerous Rose, DJ Assault and DJ Miss Parker and 2 more. House and Club. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ Hoe for the Holidays: DJ Assault, Dangerous Rose, JIALING + DJ Miss Parker & Ves
 
 ## Line-up
 
+- Boyfriend Dick
 - Dangerous Rose
 - DJ Assault
 - DJ Miss Parker

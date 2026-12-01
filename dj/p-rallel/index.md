@@ -1,6 +1,6 @@
 # p-rallel
 
-p-rallel is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sacré, Paris on Fri, 18 Dec 2026.
+p-rallel is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sacré, Paris on Fri, 18 Dec 2026.
 
 p-rallel is a garage and house artist based in United Kingdom, with 89 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 23 more. Often billed alongside Casnova, Dr Dubplate and Special Request. Next up: Sacré, Paris on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ p-rallel is a garage and house artist based in United Kingdom, with 89 gigs on s
 
 Casnova, Dr Dubplate, Special Request
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/p-rallel/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/p-rallel/)*

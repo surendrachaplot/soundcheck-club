@@ -1,6 +1,6 @@
 # Apache
 
-Apache is a Afro House and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Historic Virginia Key Beach Park, Miami on Thu, 3 Dec 2026.
+Apache is a Afro House and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Historic Virginia Key Beach Park, Miami on Thu, 3 Dec 2026.
 
 Apache is an afro house and house artist based in France, with 60 gigs on soundcheck across Austin, Bali, Basel and Buenos Aires and 14 more. Often billed alongside 2 Nomads, Andrea Oliva and Calussa. Next up: Historic Virginia Key Beach Park, Miami on Thu 3 Dec.
 
@@ -28,4 +28,4 @@ Apache is an afro house and house artist based in France, with 60 gigs on soundc
 
 2 Nomads, Andrea Oliva, Calussa
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/apache/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/apache/)*

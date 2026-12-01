@@ -1,6 +1,6 @@
 # Joseph Platz
 
-Joseph Platz is a Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Cadavra, Madrid on Fri, 4 Dec 2026.
+Joseph Platz is a Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cadavra, Madrid on Fri, 4 Dec 2026.
 
 Joseph Platz is an electronica artist based in Spain, with 2 gigs on soundcheck across Madrid. Often billed alongside Certain People, Emi Koto and Luska. Next up: Cadavra, Madrid on Fri 4 Dec.
 
@@ -18,4 +18,4 @@ Joseph Platz is an electronica artist based in Spain, with 2 gigs on soundcheck 
 
 Certain People, Emi Koto, Luska
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/josephplatz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/josephplatz/)*

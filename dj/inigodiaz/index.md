@@ -1,14 +1,15 @@
 # Iñigo Díaz
 
-Iñigo Díaz is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Macarena Club, Barcelona on Fri, 18 Dec 2026.
+Iñigo Díaz is a Techno and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Macarena Club, Barcelona on Fri, 18 Dec 2026.
 
-Iñigo Díaz is a disco and house artist based in Spain, with 25 gigs on soundcheck across Barcelona. Often billed alongside Luis Bonias, Regina Star and Frankie G. Next up: Macarena Club, Barcelona on Fri 18 Dec.
+Iñigo Díaz is a techno and disco artist based in Spain, with 26 gigs on soundcheck across Barcelona. Often billed alongside Luis Bonias, Regina Star and Frankie G. Next up: Macarena Club, Barcelona on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Macarena Club | Barcelona |
+| Sun, 20 Dec 2026 | LAUT | Barcelona |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Iñigo Díaz is a disco and house artist based in Spain, with 25 gigs on soundch
 
 Luis Bonias, Regina Star, Frankie G
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/inigodiaz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inigodiaz/)*

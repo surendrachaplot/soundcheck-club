@@ -1,6 +1,6 @@
 # Anthracene
 
-Anthracene is a Club and R&B artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sensorium, Berlin on Thu, 31 Dec 2026.
+Anthracene is a Club and R&B artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sensorium, Berlin on Thu, 31 Dec 2026.
 
 Anthracene is a club and r&b artist based in Germany, with 18 gigs on soundcheck across Berlin. Often billed alongside Nyennea, Sugar Barbie and Warlord®. Next up: Sensorium, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Anthracene is a club and r&b artist based in Germany, with 18 gigs on soundcheck
 
 Nyennea, Sugar Barbie, Warlord®
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anthracene/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anthracene/)*

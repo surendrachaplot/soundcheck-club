@@ -1,6 +1,6 @@
 # LEGACY New Years Day Special at The Steel Yard
 
-LEGACY New Years Day Special at The Steel Yard on Fri 1 Jan, London. 12 artists: Atjazz, DJ DEC, DJ GGB and DJ Listener and 8 more. Garage and Afro House. See the line-up on soundcheck.
+LEGACY New Years Day Special at The Steel Yard on Fri 1 Jan, London. 13 artists: Atjazz, DJ DEC, DJ GGB and DJ Listener and 9 more. Garage and Afro House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -22,5 +22,6 @@ LEGACY New Years Day Special at The Steel Yard on Fri 1 Jan, London. 12 artists:
 - MC Creed
 - Mike ruff cut Lloyd
 - Neat MC
+- Wookie
 
 *Source: [soundcheck](https://soundcheck.club/e/2584497-legacy-new-years-day-special-at-the-steel-yard/)*

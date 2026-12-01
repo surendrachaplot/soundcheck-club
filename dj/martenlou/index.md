@@ -1,6 +1,6 @@
 # Marten Lou
 
-Marten Lou is a Afro House and House artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Audio SF, San Francisco/Oakland on Sat, 12 Dec 2026.
+Marten Lou is a Afro House and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Audio SF, San Francisco/Oakland on Sat, 12 Dec 2026.
 
 Marten Lou is an afro house and house artist based in Germany, with 117 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 41 more. Often billed alongside ARODES, Miss Monique and Andrea Oliva. Next up: Audio SF, San Francisco/Oakland on Sat 12 Dec.
 
@@ -29,4 +29,4 @@ Marten Lou is an afro house and house artist based in Germany, with 117 gigs on 
 
 ARODES, Miss Monique, Andrea Oliva
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/martenlou/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martenlou/)*

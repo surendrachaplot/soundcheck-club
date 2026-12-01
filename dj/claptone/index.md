@@ -1,6 +1,6 @@
 # Claptone
 
-Claptone is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Zumana Bali, Bali on Fri, 4 Dec 2026.
+Claptone is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Zumana Bali, Bali on Fri, 4 Dec 2026.
 
 Claptone is a house and tech house artist based in Germany, with 263 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 75 more. Often billed alongside DIEGO SAN DIEGO, Hannah Wants and Solardo. Next up: Zumana Bali, Bali on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Claptone is a house and tech house artist based in Germany, with 263 gigs on sou
 
 DIEGO SAN DIEGO, Hannah Wants, Solardo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/claptone/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/claptone/)*

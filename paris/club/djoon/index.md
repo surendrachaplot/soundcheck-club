@@ -1,6 +1,6 @@
 # Djoon
 
-Djoon is a music venue in Paris with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Groove Boys Project: 9 YEARS ANNIVERSARY" on Fri, 4 Dec 2026.
+Djoon is a music venue in Paris with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Groove Boys Project: 9 YEARS ANNIVERSARY" on Fri, 4 Dec 2026.
 
 Djoon is a music venue in Paris listed on soundcheck. 4 upcoming gigs, with line-ups including Chris Thomas, CTRLZORA, Groove Boys Project and Kapela and 2 more. See dates, start times and who's playing. 22 boulevard Vincent Auriol; 75013; Paris; France.
 
@@ -17,4 +17,4 @@ Djoon is a music venue in Paris listed on soundcheck. 4 upcoming gigs, with line
 
 22 boulevard Vincent Auriol; 75013; Paris; France, Paris
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/paris/club/djoon/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/djoon/)*

@@ -1,6 +1,6 @@
 # Switch Bar
 
-Switch Bar is a music venue in Barcelona with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Bobare Wednesday: Konnin / LeMichael" on Wed, 2 Dec 2026.
+Switch Bar is a music venue in Barcelona with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Bobare Wednesday: Konnin / LeMichael" on Wed, 2 Dec 2026.
 
 Switch Bar is a music venue in Barcelona listed on soundcheck. 4 upcoming gigs, with line-ups including inner quiet, Konnin and LeMichael. See dates, start times and who's playing. Carrer Francisco Giner, 24, 08012 Barcelona, Spain.
 
@@ -17,4 +17,4 @@ Switch Bar is a music venue in Barcelona listed on soundcheck. 4 upcoming gigs, 
 
 Carrer Francisco Giner, 24, 08012 Barcelona, Spain, Barcelona
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/switch-bar/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/switch-bar/)*

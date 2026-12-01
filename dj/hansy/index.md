@@ -1,13 +1,14 @@
 # Hansy
 
-Hansy is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Faust, Seoul on Thu, 24 Dec 2026.
+Hansy is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ring, Seoul on Sat, 19 Dec 2026.
 
-Hansy is a techno and house artist based in South Korea, with 43 gigs on soundcheck across Seoul and South Korea. Often billed alongside Rob Goodspeed, S.Telecom and A.Attack. Next up: Faust, Seoul on Thu 24 Dec.
+Hansy is a techno and house artist based in South Korea, with 44 gigs on soundcheck across Seoul and South Korea. Often billed alongside Rob Goodspeed, S.Telecom and A.Attack. Next up: Ring, Seoul on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Ring | Seoul |
 | Thu, 24 Dec 2026 | Faust | Seoul |
 
 ## Recently played
@@ -25,4 +26,4 @@ Hansy is a techno and house artist based in South Korea, with 43 gigs on soundch
 
 Rob Goodspeed, S.Telecom, A.Attack
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hansy/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hansy/)*

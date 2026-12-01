@@ -1,6 +1,6 @@
 # Max Dean
 
-Max Dean is a House and Tech House artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Max Dean is a House and Tech House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 Max Dean is a house and tech house artist based in United Kingdom, with 249 gigs on soundcheck across Amsterdam, Atlanta, Auckland and Austin and 46 more. Often billed alongside Luke Dean_, Josh Baker and East End Dubs. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -31,4 +31,4 @@ Max Dean is a house and tech house artist based in United Kingdom, with 249 gigs
 
 Luke Dean_, Josh Baker, East End Dubs
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maxdean-uk/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxdean-uk/)*

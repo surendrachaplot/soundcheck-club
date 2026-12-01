@@ -1,6 +1,6 @@
 # Motiv with Moody Mehran, Kara Okay and More at TivoliVredenburg
 
-Motiv with Moody Mehran, Kara Okay and More at TivoliVredenburg on Sat 5 Dec, Utrecht. 2 artists: Kara Okay and Moody Mehran. See the line-up on soundcheck.
+Motiv with Moody Mehran, Kara Okay and More at TivoliVredenburg on Sat 5 Dec, Utrecht. 3 artists: CVNTS, Kara Okay and Moody Mehran. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ Motiv with Moody Mehran, Kara Okay and More at TivoliVredenburg on Sat 5 Dec, Ut
 
 ## Line-up
 
+- CVNTS
 - Kara Okay
 - Moody Mehran
 

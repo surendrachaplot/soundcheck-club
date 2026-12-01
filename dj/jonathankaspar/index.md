@@ -1,6 +1,6 @@
 # Jonathan Kaspar
 
-Jonathan Kaspar is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Kater, Berlin on Sat, 28 Nov 2026.
+Jonathan Kaspar is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kater, Berlin on Sat, 28 Nov 2026.
 
 Jonathan Kaspar is a house and techno artist based in Germany, with 218 gigs on soundcheck across Amsterdam, Argentina, Athens and Barcelona and 35 more. Often billed alongside Mira, Chris Schwarzwälder and Kollektiv Turmstrasse. Next up: Kater, Berlin on Sat 28 Nov.
 
@@ -31,4 +31,4 @@ Jonathan Kaspar is a house and techno artist based in Germany, with 218 gigs on 
 
 Mira, Chris Schwarzwälder, Kollektiv Turmstrasse
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jonathankaspar/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jonathankaspar/)*

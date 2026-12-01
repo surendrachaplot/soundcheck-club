@@ -1,14 +1,15 @@
 # André Galluzzi
 
-André Galluzzi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Robert Johnson, Hesse on Fri, 25 Dec 2026.
+André Galluzzi is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Robert Johnson, Hesse on Fri, 25 Dec 2026.
 
-André Galluzzi is a house and techno artist based in Germany, with 84 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cologne and 15 more. Often billed alongside Sven Vath, Maurizio Schmitz and Dana Ruh. Next up: Robert Johnson, Hesse on Fri 25 Dec.
+André Galluzzi is a house and techno artist based in Germany, with 85 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cologne and 15 more. Often billed alongside Sven Vath, Maurizio Schmitz and Dana Ruh. Next up: Robert Johnson, Hesse on Fri 25 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 25 Dec 2026 | Robert Johnson | Hesse |
+| Fri, 1 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 | Sat, 3 Apr 2027 | Stromwerk Dresden | Dresden |
 
 ## Recently played
@@ -26,4 +27,4 @@ André Galluzzi is a house and techno artist based in Germany, with 84 gigs on s
 
 Sven Vath, Maurizio Schmitz, Dana Ruh
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/andregalluzzi/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andregalluzzi/)*

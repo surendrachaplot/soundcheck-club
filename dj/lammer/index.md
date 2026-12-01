@@ -1,8 +1,8 @@
 # LAMMER
 
-LAMMER is a Trance and Techno artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Concourse Project, Austin on Sat, 5 Dec 2026.
+LAMMER is a Trance and Techno artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Concourse Project, Austin on Sat, 5 Dec 2026.
 
-LAMMER is a trance and techno artist based in Netherlands, with 133 gigs on soundcheck across Amsterdam, Antwerp, Austin and Barcelona and 36 more. Often billed alongside Lisa Korver, Bella Claxton and SAIDAH. Next up: The Concourse Project, Austin on Sat 5 Dec.
+LAMMER is a trance and techno artist based in Netherlands, with 134 gigs on soundcheck across Amsterdam, Antwerp, Austin and Barcelona and 36 more. Often billed alongside Lisa Korver, Bella Claxton and SAIDAH. Next up: The Concourse Project, Austin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ LAMMER is a trance and techno artist based in Netherlands, with 133 gigs on soun
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | The Concourse Project | Austin |
 | Sat, 19 Dec 2026 | Zeefgebouw | Netherlands |
+| Sat, 26 Dec 2026 | The Ferry | Glasgow |
 | Thu, 31 Dec 2026 | Mondo | Madrid |
 | Fri, 1 Jan 2027 | Whitehouse | The Hague |
 | Sat, 30 Jan 2027 | Klokgebouw | Eindhoven |
@@ -32,4 +33,4 @@ LAMMER is a trance and techno artist based in Netherlands, with 133 gigs on soun
 
 Lisa Korver, Bella Claxton, SAIDAH
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lammer/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lammer/)*

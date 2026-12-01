@@ -1,6 +1,6 @@
 # hidemi
 
-hidemi is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at or, Tokyo on Sat, 5 Dec 2026.
+hidemi is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at or, Tokyo on Sat, 5 Dec 2026.
 
 hidemi is a techno and house artist based in Japan, with 151 gigs on soundcheck across Osaka and Tokyo. Often billed alongside Takami, cosmolady and BEPPU. Next up: or, Tokyo on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ hidemi is a techno and house artist based in Japan, with 151 gigs on soundcheck 
 
 Takami, cosmolady, BEPPU
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hidemi/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hidemi/)*

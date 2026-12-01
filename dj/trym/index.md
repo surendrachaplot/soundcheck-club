@@ -1,6 +1,6 @@
 # Trym
 
-Trym is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Concourse Project, Austin on Sat, 5 Dec 2026.
+Trym is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Concourse Project, Austin on Sat, 5 Dec 2026.
 
 Trym is a techno and trance artist based in France, with 217 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Arizona and 80 more. Often billed alongside Shlømo, Nico Moreno and Alignment. Next up: The Concourse Project, Austin on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ Trym is a techno and trance artist based in France, with 217 gigs on soundcheck 
 
 Shlømo, Nico Moreno, Alignment
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/trym/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trym/)*

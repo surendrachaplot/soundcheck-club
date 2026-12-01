@@ -1,13 +1,14 @@
 # Andre Zimmer
 
-Andre Zimmer is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Lass O'Gowrie Hotel, Sydney on Fri, 18 Dec 2026.
+Andre Zimmer is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Haven, Byron Bay on Fri, 11 Dec 2026.
 
-Andre Zimmer is a house and techno artist based in Canada, with 72 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 16 more. Often billed alongside AKWA, Jacob de Hooge and Carluschka. Next up: The Lass O'Gowrie Hotel, Sydney on Fri 18 Dec.
+Andre Zimmer is a house and techno artist based in Canada, with 73 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 17 more. Often billed alongside AKWA, Jacob de Hooge and Carluschka. Next up: Haven, Byron Bay on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Haven | Byron Bay |
 | Fri, 18 Dec 2026 | The Lass O'Gowrie Hotel | Sydney |
 | Sat, 19 Dec 2026 | Heide Museum of Modern Art Sculpture Park | Melbourne |
 | Sat, 26 Dec 2026 | Café Schöne Aussichten (CSA) | Hamburg |
@@ -29,4 +30,4 @@ Andre Zimmer is a house and techno artist based in Canada, with 72 gigs on sound
 
 AKWA, Jacob de Hooge, Carluschka
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/andrezimmer/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andrezimmer/)*

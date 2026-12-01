@@ -1,6 +1,6 @@
 # Justin Hahn
 
-Justin Hahn is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Tanzhaus West, Frankfurt on Fri, 25 Dec 2026.
+Justin Hahn is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tanzhaus West, Frankfurt on Fri, 25 Dec 2026.
 
 Justin Hahn is a techno and trance artist based in Germany, with 20 gigs on soundcheck across Amsterdam, Frankfurt and Ibiza. Often billed alongside MRCL, CiKi and Kacy. Next up: Tanzhaus West, Frankfurt on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ Justin Hahn is a techno and trance artist based in Germany, with 20 gigs on soun
 
 MRCL, CiKi, Kacy
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/justinhahn/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justinhahn/)*

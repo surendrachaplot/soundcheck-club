@@ -1,6 +1,6 @@
 # NHOAH
 
-NHOAH is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at WUK, Vienna on Thu, 31 Dec 2026.
+NHOAH is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at WUK, Vienna on Thu, 31 Dec 2026.
 
 NHOAH is a techno and house artist based in Germany, with 15 gigs on soundcheck across Amsterdam, Athens and Vienna. Often billed alongside Tanison, SAMDMA and Special Guest (US). Next up: WUK, Vienna on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ NHOAH is a techno and house artist based in Germany, with 15 gigs on soundcheck 
 
 Tanison, SAMDMA, Special Guest (US)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nhoah/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nhoah/)*

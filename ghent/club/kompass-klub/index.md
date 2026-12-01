@@ -1,6 +1,6 @@
 # Kompass Klub
 
-Kompass Klub is a music venue in Ghent with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Primal Instinct x Kompass" on Fri, 11 Dec 2026.
+Kompass Klub is a music venue in Ghent with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Primal Instinct x Kompass" on Fri, 11 Dec 2026.
 
 Kompass Klub is a music venue in Ghent listed on soundcheck. 2 upcoming gigs, with line-ups including Alignment, BLANKA, Chlär and DAX J and 2 more. See dates, start times and who's playing. Vliegtuiglaan 12, 9000 Gent - Belgium.
 
@@ -15,4 +15,4 @@ Kompass Klub is a music venue in Ghent listed on soundcheck. 2 upcoming gigs, wi
 
 Vliegtuiglaan 12, 9000 Gent - Belgium, Ghent
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/ghent/club/kompass-klub/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/ghent/club/kompass-klub/)*

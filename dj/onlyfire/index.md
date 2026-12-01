@@ -1,6 +1,6 @@
 # Only Fire
 
-Only Fire is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Elsewhere, New York City on Fri, 11 Dec 2026.
+Only Fire is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Elsewhere, New York City on Fri, 11 Dec 2026.
 
 Only Fire is a techno and club artist based in Croatia, with 97 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 36 more. Often billed alongside River Moon, Chippy Nonstop and Memphy. Next up: Elsewhere, New York City on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Only Fire is a techno and club artist based in Croatia, with 97 gigs on soundche
 
 River Moon, Chippy Nonstop, Memphy
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/onlyfire/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/onlyfire/)*

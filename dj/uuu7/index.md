@@ -1,6 +1,6 @@
 # uuu7
 
-uuu7 is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at WOMB, Tokyo on Wed, 2 Dec 2026.
+uuu7 is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at WOMB, Tokyo on Wed, 2 Dec 2026.
 
 uuu7 is a techno and house artist based in Japan, with 142 gigs on soundcheck across Tokyo. Often billed alongside EMILIO, Drinkss and SIGNAL (JP). Next up: WOMB, Tokyo on Wed 2 Dec.
 
@@ -28,4 +28,4 @@ uuu7 is a techno and house artist based in Japan, with 142 gigs on soundcheck ac
 
 EMILIO (3), Drinkss, SIGNAL (JP)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/uuu7/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uuu7/)*

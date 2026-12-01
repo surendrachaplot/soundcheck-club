@@ -1,14 +1,15 @@
 # Hanne B
 
-Hanne B is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
+Hanne B is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
 
-Hanne B is a techno and trance artist based in Germany, with 48 gigs on soundcheck across Berlin, Ljubljana and Munich. Often billed alongside Amo (IT), Bruno Brero and 4NOUK. Next up: ÆDEN, Berlin on Fri 11 Dec.
+Hanne B is a trance and techno artist based in Germany, with 49 gigs on soundcheck across Berlin, Ljubljana and Munich. Often billed alongside Amo (IT), Bruno Brero and 4NOUK. Next up: ÆDEN, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | ÆDEN | Berlin |
+| Sun, 13 Dec 2026 | Lokschuppen Berlin | Berlin |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Hanne B is a techno and trance artist based in Germany, with 48 gigs on soundche
 
 Amo (IT), Bruno Brero, 4NOUK
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hanneb/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hanneb/)*

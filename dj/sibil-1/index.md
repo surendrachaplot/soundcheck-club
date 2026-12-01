@@ -1,8 +1,8 @@
 # Sibil (1)
 
-Sibil (1) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Wanderlust, Paris on Fri, 18 Dec 2026.
+Sibil (1) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Wanderlust, Paris on Fri, 18 Dec 2026.
 
-Sibil is a house and techno artist based in France, with 142 gigs on soundcheck across Amsterdam, Austin, Barcelona and Berlin and 40 more. Often billed alongside Mayell, Tau Car and Tomas Station. Next up: Wanderlust, Paris on Fri 18 Dec.
+Sibil is a house and techno artist based in France, with 143 gigs on soundcheck across Amsterdam, Austin, Barcelona and Berlin and 41 more. Often billed alongside Mayell, Tau Car and Tomas Station. Next up: Wanderlust, Paris on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -16,14 +16,14 @@ Sibil is a house and techno artist based in France, with 142 gigs on soundcheck 
 - Gaffe, London · Sat, 28 Nov 2026
 - Circolo degli Illuminati, Rome · Sat, 21 Nov 2026
 - TBA, Mexico City · Sat, 14 Nov 2026
+- Polifonic.MX, Guadalajara · Sat, 14 Nov 2026
 - Signal, New York City · Fri, 6 Nov 2026
 - H0L0, New York City · Sat, 31 Oct 2026
 - XuXa, Austin · Fri, 30 Oct 2026
 - TBA, Amsterdam · Sat, 24 Oct 2026
-- Blast Galaxy, Amsterdam · Fri, 23 Oct 2026
 
 ## Shares bills with
 
 Mayell, Tau Car, Tomas Station
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sibil-1/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sibil-1/)*

@@ -1,8 +1,8 @@
 # Obskur
 
-Obskur is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Klokgebouw, Eindhoven on Sat, 12 Dec 2026.
+Obskur is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Klokgebouw, Eindhoven on Sat, 12 Dec 2026.
 
-Obskur is a house and tech house artist, with 167 gigs on soundcheck across Aberdeen, Amsterdam, Austin and Barcelona and 42 more. Often billed alongside East End Dubs, Max Dean and Jamback. Next up: Klokgebouw, Eindhoven on Sat 12 Dec.
+Obskur is a house and tech house artist, with 168 gigs on soundcheck across Aberdeen, Amsterdam, Austin and Barcelona and 42 more. Often billed alongside East End Dubs, Max Dean and Jamback. Next up: Klokgebouw, Eindhoven on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Obskur is a house and tech house artist, with 167 gigs on soundcheck across Aber
 | Sat, 12 Dec 2026 | Klokgebouw | Eindhoven |
 | Sat, 30 Jan 2027 | Blackstone Street Warehouse | Liverpool |
 | Sat, 6 Feb 2027 | Magazine London | London |
+| Sat, 13 Feb 2027 | Coda | Toronto |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Obskur is a house and tech house artist, with 167 gigs on soundcheck across Aber
 
 East End Dubs, Max Dean, Jamback
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/obskur/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/obskur/)*

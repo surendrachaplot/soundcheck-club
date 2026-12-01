@@ -1,6 +1,6 @@
 # XuXa
 
-XuXa is a music venue in Austin with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "XuXa presents: Gi Gi + PINTALABIOS & Designer Beatnik" on Fri, 4 Dec 2026.
+XuXa is a music venue in Austin with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "XuXa presents: Gi Gi + PINTALABIOS & Designer Beatnik" on Fri, 4 Dec 2026.
 
 XuXa is a music venue in Austin listed on soundcheck. 5 upcoming gigs, with line-ups including Akufen, Brett Johnson, Cuillere and Doc Martin and 2 more. See dates, start times and who's playing. 6910 Shirley Ave, Unit I, Austin, TX 78752, USA.
 
@@ -18,4 +18,4 @@ XuXa is a music venue in Austin listed on soundcheck. 5 upcoming gigs, with line
 
 6910 Shirley Ave, Unit I, Austin, TX 78752, USA, Austin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/austin/club/xuxa/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/austin/club/xuxa/)*

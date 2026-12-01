@@ -1,6 +1,6 @@
 # Detroit Club: Eklipse New Year at DETROIT CLUB
 
-Detroit Club: Eklipse New Year at DETROIT CLUB on Thu 31 Dec, Barcelona. 4 artists: JKEY, JSTIN, Pergo and VOICEX. See the line-up on soundcheck.
+Detroit Club: Eklipse New Year at DETROIT CLUB on Thu 31 Dec, Barcelona. 4 artists: J KEY (ES), JSTIN, Pergo and VOICEX. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,7 +10,7 @@ Detroit Club: Eklipse New Year at DETROIT CLUB on Thu 31 Dec, Barcelona. 4 artis
 
 ## Line-up
 
-- JKEY
+- J KEY (ES)
 - JSTIN
 - Pergo
 - VOICEX

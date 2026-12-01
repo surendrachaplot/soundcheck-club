@@ -1,6 +1,6 @@
 # Gabberolas
 
-Gabberolas is a Gabber and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Desterro, Lisbon on Fri, 18 Dec 2026.
+Gabberolas is a Gabber and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Desterro, Lisbon on Fri, 18 Dec 2026.
 
 Gabberolas is a gabber and electronica artist, with 4 gigs on soundcheck across Lisbon. Often billed alongside DJ Privilégio, 420@ôa and NICØ. Next up: Desterro, Lisbon on Fri 18 Dec.
 
@@ -20,4 +20,4 @@ Gabberolas is a gabber and electronica artist, with 4 gigs on soundcheck across 
 
 DJ Privilégio, 420@ôa, NICØ
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gabberolas/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabberolas/)*

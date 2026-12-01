@@ -1,6 +1,6 @@
 # Ernesto Chahoud
 
-Ernesto Chahoud is a Disco and Funk / Soul artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Jago, London on Fri, 4 Dec 2026.
+Ernesto Chahoud is a Disco and Funk / Soul artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Jago, London on Fri, 4 Dec 2026.
 
 Ernesto Chahoud is a disco and funk / soul artist based in United Kingdom, with 38 gigs on soundcheck across Berlin, Hamburg, London and Los Angeles and 1 more. Often billed alongside Natalie Shooter, Beirut Groove Collective and Hamish & Toby. Next up: The Jago, London on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Ernesto Chahoud is a disco and funk / soul artist based in United Kingdom, with 
 
 Natalie Shooter, Beirut Groove Collective, Hamish & Toby
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ernestochahoud/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ernestochahoud/)*

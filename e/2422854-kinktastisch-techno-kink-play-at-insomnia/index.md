@@ -1,6 +1,6 @@
 # Kinktastisch! Techno. Kink. Play at Insomnia
 
-Kinktastisch! Techno. Kink. Play at Insomnia on Sat 12 Dec, Berlin. 3 artists: Epicx, Mia Mangata and MINJA. Techno and Tech House. See the line-up on soundcheck.
+Kinktastisch! Techno. Kink. Play at Insomnia on Sat 12 Dec, Berlin. 2 artists: Epicx and Mia Mangata. Techno and Tech House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,6 +12,5 @@ Kinktastisch! Techno. Kink. Play at Insomnia on Sat 12 Dec, Berlin. 3 artists: E
 
 - Epicx
 - Mia Mangata
-- MINJA
 
 *Source: [soundcheck](https://soundcheck.club/e/2422854-kinktastisch-techno-kink-play-at-insomnia/)*

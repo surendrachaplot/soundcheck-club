@@ -1,6 +1,6 @@
 # 91 Brick Lane
 
-91 Brick Lane is a music venue in London with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Sounds Like London: Scratchclart (UK Funky Special) + Donsurf" on Sat, 5 Dec 2026.
+91 Brick Lane is a music venue in London with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Sounds Like London: Scratchclart (UK Funky Special) + Donsurf" on Sat, 5 Dec 2026.
 
 91 Brick Lane is a music venue in London listed on soundcheck. 3 upcoming gigs, with line-ups including Lily London, Manara, Pinty and M Hunny and 2 more. See dates, start times and who's playing. 91 Brick Lane, London E1 6QL.
 
@@ -16,4 +16,4 @@
 
 91 Brick Lane, London E1 6QL, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/91-brick-lane/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/91-brick-lane/)*

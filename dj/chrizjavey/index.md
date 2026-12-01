@@ -1,6 +1,6 @@
 # Chriz Javey
 
-Chriz Javey is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at 1-800-Lucky, Miami on Thu, 3 Dec 2026.
+Chriz Javey is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 1-800-Lucky, Miami on Thu, 3 Dec 2026.
 
 Chriz Javey is a house and club artist based in United States of America, with 16 gigs on soundcheck across Baltimore, Miami, New York City and Toronto and 1 more. Often billed alongside Darling Cool, 2theT and Tim Fields. Next up: 1-800-Lucky, Miami on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Chriz Javey is a house and club artist based in United States of America, with 1
 
 Darling Cool, 2theT, Tim Fields
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/chrizjavey/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrizjavey/)*

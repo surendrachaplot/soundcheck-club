@@ -1,6 +1,6 @@
 # Colour Factory
 
-Colour Factory is a music venue in London with 15 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "GAG (Arabic pop party)" on Fri, 4 Dec 2026.
+Colour Factory is a music venue in London with 15 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "GAG (Arabic pop party)" on Fri, 4 Dec 2026.
 
 Colour Factory is a music venue in London listed on soundcheck. 15 upcoming gigs, with line-ups including 3MR., Andrea Giudice, ASHTATTZ and Batu and 2 more. See dates, start times and who's playing. 8 Queen's Yard, London E9 5EN.
 
@@ -23,4 +23,4 @@ Colour Factory is a music venue in London listed on soundcheck. 15 upcoming gigs
 
 8 Queen's Yard, London E9 5EN, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/colour-factory/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/colour-factory/)*

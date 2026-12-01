@@ -1,6 +1,6 @@
 # Delivery
 
-Delivery is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Treefort Music Hall, Idaho on Wed, 31 Mar 2027.
+Delivery is a electronic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Treefort Music Hall, Idaho on Wed, 31 Mar 2027.
 
 Delivery is an electronic artist based in United States of America, with 2 gigs on soundcheck across Idaho and Sydney. Often billed alongside 1tbsp, Antenna and BULLY. Next up: Treefort Music Hall, Idaho on Wed 31 Mar.
 
@@ -18,4 +18,4 @@ Delivery is an electronic artist based in United States of America, with 2 gigs 
 
 1tbsp, Antenna (2), BULLY
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/delivery/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/delivery/)*

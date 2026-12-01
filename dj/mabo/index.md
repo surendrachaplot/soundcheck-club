@@ -1,6 +1,6 @@
 # mabo
 
-mabo is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Garagen, Cologne on Thu, 31 Dec 2026.
+mabo is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Garagen, Cologne on Thu, 31 Dec 2026.
 
 mabo is a house and disco artist based in Colombia, with 32 gigs on soundcheck across Barcelona, Bogotá, Cologne and Medellin. Often billed alongside Alex Thunder, Intruso and Rivaldo. Next up: Garagen, Cologne on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ mabo is a house and disco artist based in Colombia, with 32 gigs on soundcheck a
 
 Alex Thunder, Intruso, Rivaldo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mabo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mabo/)*

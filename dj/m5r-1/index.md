@@ -1,6 +1,6 @@
 # M5R (1)
 
-M5R (1) is a Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at City Hall, Barcelona on Tue, 8 Dec 2026.
+M5R (1) is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at City Hall, Barcelona on Tue, 8 Dec 2026.
 
 M5R is a techno artist based in Spain, with 6 gigs on soundcheck across Barcelona. Often billed alongside Avraxas, Bapho999 and Gabriella Ponce. Next up: City Hall, Barcelona on Tue 8 Dec.
 
@@ -22,4 +22,4 @@ M5R is a techno artist based in Spain, with 6 gigs on soundcheck across Barcelon
 
 Avraxas, Bapho999, Gabriella Ponce
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/m5r-1/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/m5r-1/)*

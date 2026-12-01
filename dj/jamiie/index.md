@@ -1,6 +1,6 @@
 # JAMIIE
 
-JAMIIE is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Volt Club Milano, Milan on Sat, 5 Dec 2026.
+JAMIIE is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Volt Club Milano, Milan on Sat, 5 Dec 2026.
 
 JAMIIE is a house and techno artist based in Germany, with 110 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 30 more. Often billed alongside Black Coffee, Âme and Jimi Jules. Next up: Volt Club Milano, Milan on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ JAMIIE is a house and techno artist based in Germany, with 110 gigs on soundchec
 
 Black Coffee, Âme, Jimi Jules
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jamiie/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamiie/)*

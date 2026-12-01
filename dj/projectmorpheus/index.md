@@ -1,6 +1,6 @@
 # Project Morpheus
 
-Project Morpheus is a Techno and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Blindspot*, Bucharest on Sat, 5 Dec 2026.
+Project Morpheus is a Techno and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Blindspot*, Bucharest on Sat, 5 Dec 2026.
 
 Project Morpheus is a techno and hardcore artist based in Romania, with 18 gigs on soundcheck across Bucharest. Often billed alongside Neotroxian, Dalek and Meiremax. Next up: Blindspot*, Bucharest on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Project Morpheus is a techno and hardcore artist based in Romania, with 18 gigs 
 
 Neotroxian, Dalek, Meiremax
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/projectmorpheus/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/projectmorpheus/)*

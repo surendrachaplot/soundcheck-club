@@ -1,6 +1,6 @@
 # sinkaaf
 
-sinkaaf is a Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Fitzroy, Berlin on Sat, 19 Dec 2026.
+sinkaaf is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fitzroy, Berlin on Sat, 19 Dec 2026.
 
 sinkaaf is a techno artist based in Iran, with 2 gigs on soundcheck across Berlin. Often billed alongside ADNS, Malingula and Parisha. Next up: Fitzroy, Berlin on Sat 19 Dec.
 
@@ -18,4 +18,4 @@ sinkaaf is a techno artist based in Iran, with 2 gigs on soundcheck across Berli
 
 ADNS, Malingula, Parisha
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sinkaaf/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sinkaaf/)*

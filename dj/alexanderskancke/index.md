@@ -1,8 +1,8 @@
 # Alexander Skancke
 
-Alexander Skancke is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Racket Space, Dublin on Fri, 18 Dec 2026.
+Alexander Skancke is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Racket Space, Dublin on Fri, 18 Dec 2026.
 
-Alexander Skancke is a house and techno artist based in Norway, with 104 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 30 more. Often billed alongside Henriku, Trent Voyage and Dorian Paic. Next up: The Racket Space, Dublin on Fri 18 Dec.
+Alexander Skancke is a house and techno artist based in Norway, with 105 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 31 more. Often billed alongside Henriku, Trent Voyage and Dorian Paic. Next up: The Racket Space, Dublin on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Alexander Skancke is a house and techno artist based in Norway, with 104 gigs on
 | Fri, 18 Dec 2026 | The Racket Space | Dublin |
 | Sat, 19 Dec 2026 | Circolo degli Illuminati | Rome |
 | Fri, 1 Jan 2027 | NUMBER 90 LONDON | London |
+| Fri, 7 May 2027 | Sequoia National Forest | Los-angeles |
 | Thu, 26 Aug 2027 | The Garden Tisno | Croatia |
 
 ## Recently played
@@ -28,4 +29,4 @@ Alexander Skancke is a house and techno artist based in Norway, with 104 gigs on
 
 Henriku, Trent Voyage, Dorian Paic
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alexanderskancke/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexanderskancke/)*

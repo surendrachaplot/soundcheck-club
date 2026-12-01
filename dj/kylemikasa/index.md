@@ -1,6 +1,6 @@
 # KYLE MIKASA
 
-KYLE MIKASA is a Hardcore and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Spread, Tokyo on Sat, 5 Dec 2026.
+KYLE MIKASA is a Hardcore and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Spread, Tokyo on Sat, 5 Dec 2026.
 
 KYLE MIKASA is a hardcore and techno artist based in Japan, with 54 gigs on soundcheck across Kyoto, Osaka, Shanghai and Tokyo. Often billed alongside RICKY, KAMIKAZE and egomania. Next up: Spread, Tokyo on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ KYLE MIKASA is a hardcore and techno artist based in Japan, with 54 gigs on soun
 
 RICKY, KAMIKAZE, egomania
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kylemikasa/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kylemikasa/)*

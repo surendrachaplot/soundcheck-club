@@ -1,8 +1,8 @@
 # Blasha & Allatt
 
-Blasha & Allatt is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Sub Club, Glasgow on Sat, 5 Dec 2026.
+Blasha & Allatt is a Techno and House artist with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sub Club, Glasgow on Sat, 5 Dec 2026.
 
-Blasha & Allatt are a techno and house duo based in United Kingdom, with 318 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 66 more. Often billed alongside aalice, Freddy K and Steffi. Next up: Sub Club, Glasgow on Sat 5 Dec.
+Blasha & Allatt are a techno and house duo based in United Kingdom, with 319 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 66 more. Often billed alongside aalice, Freddy K and Steffi. Next up: Sub Club, Glasgow on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -15,6 +15,7 @@ Blasha & Allatt are a techno and house duo based in United Kingdom, with 318 gig
 | Sat, 19 Dec 2026 | Karmen Camina | Strasbourg |
 | Fri, 1 Jan 2027 | The DBA | Manchester |
 | Fri, 1 Jan 2027 | TBA - Off Location | Nürnberg |
+| Sat, 2 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 | Fri, 22 Jan 2027 | The White Hotel | Manchester |
 | Fri, 5 Feb 2027 | RADION | Amsterdam |
 | Thu, 19 Aug 2027 | The Garden Tisno | Croatia |
@@ -34,4 +35,4 @@ Blasha & Allatt are a techno and house duo based in United Kingdom, with 318 gig
 
 aalice, Freddy K, Steffi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/blashaallatt/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blashaallatt/)*

@@ -1,6 +1,6 @@
 # Isaac Carter
 
-Isaac Carter is a House and Deep House artist with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Floyd, Miami on Wed, 2 Dec 2026.
+Isaac Carter is a House and Deep House artist with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Floyd, Miami on Wed, 2 Dec 2026.
 
 Isaac Carter is a house and deep house artist based in United Kingdom, with 109 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 31 more. Often billed alongside Laidlaw, Ella Knight and Enzo Siragusa. Next up: Floyd, Miami on Wed 2 Dec.
 
@@ -34,4 +34,4 @@ Isaac Carter is a house and deep house artist based in United Kingdom, with 109 
 
 Laidlaw, Ella Knight, Enzo Siragusa
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/isaaccarter/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/isaaccarter/)*

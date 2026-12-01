@@ -1,6 +1,6 @@
 # Sinistarr
 
-Sinistarr is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at SOS, Detroit on Sat, 12 Dec 2026.
+Sinistarr is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at SOS, Detroit on Sat, 12 Dec 2026.
 
 Sinistarr is a drum & bass and techno artist based in United States of America, with 90 gigs on soundcheck across Denver, Detroit, London and Miami and 9 more. Often billed alongside Sheefy McFly, Charles Trees and JMT. Next up: SOS, Detroit on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Sinistarr is a drum & bass and techno artist based in United States of America, 
 
 Sheefy McFly, Charles Trees, JMT (2)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sinistarr/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sinistarr/)*

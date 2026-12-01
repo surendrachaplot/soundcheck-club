@@ -1,6 +1,6 @@
 # Neck of the Woods
 
-Neck of the Woods is a music venue in Auckland with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "BSM And EP Present: Sorchalula Why So Far EP Release" on Fri, 4 Dec 2026.
+Neck of the Woods is a music venue in Auckland with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "BSM And EP Present: Sorchalula Why So Far EP Release" on Fri, 4 Dec 2026.
 
 Neck of the Woods is a music venue in Auckland listed on soundcheck. 5 upcoming gigs, with line-ups including Lady Shaka, monoga.my and umru. See dates, start times and who's playing. 155 Karangahape Road, Auckland 1010, New Zealand.
 
@@ -18,4 +18,4 @@ Neck of the Woods is a music venue in Auckland listed on soundcheck. 5 upcoming 
 
 155 Karangahape Road, Auckland 1010, New Zealand, Auckland
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/auckland/club/neck-of-the-woods/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/auckland/club/neck-of-the-woods/)*

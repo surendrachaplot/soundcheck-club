@@ -1,6 +1,6 @@
 # MARCEL db
 
-MARCEL db is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at KitKatClub, Berlin on Wed, 2 Dec 2026.
+MARCEL db is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at KitKatClub, Berlin on Wed, 2 Dec 2026.
 
 MARCEL db is a techno and electro artist based in Germany, with 34 gigs on soundcheck across Amsterdam, Berlin, Freiburg and Munich. Often billed alongside DJ Jordan, Chris Veron and Daniel Boon. Next up: KitKatClub, Berlin on Wed 2 Dec.
 
@@ -25,4 +25,4 @@ MARCEL db is a techno and electro artist based in Germany, with 34 gigs on sound
 
 DJ Jordan, Chris Veron, Daniel Boon
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marceldb/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marceldb/)*

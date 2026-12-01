@@ -1,6 +1,6 @@
 # Mimu
 
-Mimu is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ya Teng Homestay, Thailand on Fri, 12 Feb 2027.
+Mimu is a electronic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ya Teng Homestay, Thailand on Fri, 12 Feb 2027.
 
 Mimu is an electronic artist based in Japan, with 2 gigs on soundcheck across Amsterdam and Thailand. Often billed alongside Anyss, Apsāya and Atsushi Maeda. Next up: Ya Teng Homestay, Thailand on Fri 12 Feb.
 
@@ -18,4 +18,4 @@ Mimu is an electronic artist based in Japan, with 2 gigs on soundcheck across Am
 
 Anyss, Apsāya, Atsushi Maeda
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mimu/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mimu/)*

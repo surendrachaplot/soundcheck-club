@@ -1,6 +1,6 @@
 # Violent Magic Orchestra
 
-Violent Magic Orchestra is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Spotify O-EAST, Tokyo on Thu, 14 Jan 2027.
+Violent Magic Orchestra is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Spotify O-EAST, Tokyo on Thu, 14 Jan 2027.
 
 Violent Magic Orchestra is a techno and experimental artist based in Japan, with 58 gigs on soundcheck across Amsterdam, Antwerp, Austria and Barcelona and 25 more. Often billed alongside VMO, hOLysHiT and Marie Davidson. Next up: Spotify O-EAST, Tokyo on Thu 14 Jan.
 
@@ -26,4 +26,4 @@ Violent Magic Orchestra is a techno and experimental artist based in Japan, with
 
 VMO, hOLysHiT, Marie Davidson
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/violentmagicorchestra/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/violentmagicorchestra/)*

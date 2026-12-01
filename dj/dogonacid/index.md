@@ -1,6 +1,6 @@
 # Dog on Acid
 
-Dog on Acid is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Secret Location, Stockholm on Fri, 4 Dec 2026.
+Dog on Acid is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location, Stockholm on Fri, 4 Dec 2026.
 
 Dog on Acid is a techno and house artist based in Sweden, with 20 gigs on soundcheck across Amsterdam, Berlin, Dublin and Gothenburg and 2 more. Often billed alongside Psykoterapi, Jessie Granqvist and Andemon. Next up: TBA - Secret Location, Stockholm on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Dog on Acid is a techno and house artist based in Sweden, with 20 gigs on soundc
 
 Psykoterapi, Jessie Granqvist, Andemon
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dogonacid/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dogonacid/)*

@@ -1,6 +1,6 @@
 # Kahil El'Zabar
 
-Kahil El'Zabar is a Jazz and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ääniwalli, Helsinki on Sat, 12 Dec 2026.
+Kahil El'Zabar is a Jazz and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ääniwalli, Helsinki on Sat, 12 Dec 2026.
 
 Kahil El'Zabar is a jazz and house artist based in Australia, with 3 gigs on soundcheck across Chicago, Helsinki and Melbourne. Often billed alongside Cordell Johnson, DJ Celeste Alexander and DJ Mochi. Next up: Ääniwalli, Helsinki on Sat 12 Dec.
 
@@ -19,4 +19,4 @@ Kahil El'Zabar is a jazz and house artist based in Australia, with 3 gigs on sou
 
 Cordell Johnson, DJ Celeste Alexander, DJ Mochi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kahilelzabar/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kahilelzabar/)*

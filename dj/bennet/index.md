@@ -1,14 +1,15 @@
 # Bennet
 
-Bennet is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Macadam, Nantes on Sat, 6 Feb 2027.
+Bennet is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Macadam, Nantes on Sat, 6 Feb 2027.
 
-Bennet is a techno and house artist based in Germany, with 23 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 11 more. Often billed alongside Bennet (DE), MAKS and Byron Yeates. Next up: Macadam, Nantes on Sat 6 Feb.
+Bennet is a techno and house artist based in Germany, with 24 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 12 more. Often billed alongside Bennet (DE), MAKS and Byron Yeates. Next up: Macadam, Nantes on Sat 6 Feb.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 6 Feb 2027 | Macadam | Nantes |
+| Thu, 10 Jun 2027 | Kasteel De Berckt | Netherlands |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Bennet is a techno and house artist based in Germany, with 23 gigs on soundcheck
 
 Bennet (DE), MAKS (5), Byron Yeates
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bennet/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bennet/)*

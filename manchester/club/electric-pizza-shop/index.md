@@ -1,6 +1,6 @@
 # Electric Pizza Shop
 
-Electric Pizza Shop is a music venue in Manchester with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Shimrise All Night Long" on Fri, 4 Dec 2026.
+Electric Pizza Shop is a music venue in Manchester with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Shimrise All Night Long" on Fri, 4 Dec 2026.
 
 Electric Pizza Shop is a music venue in Manchester listed on soundcheck. 6 upcoming gigs, with line-ups including B.Love, Egg On Toast, Groove Division and Hayley Zalassi and 2 more. See dates, start times and who's playing. 140 Deansgate, Manchester, M3 2RP.
 
@@ -19,4 +19,4 @@ Electric Pizza Shop is a music venue in Manchester listed on soundcheck. 6 upcom
 
 140 Deansgate, Manchester, M3 2RP, Manchester
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/electric-pizza-shop/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/electric-pizza-shop/)*

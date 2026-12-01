@@ -1,6 +1,6 @@
 # The Star Of Kings
 
-The Star Of Kings is a music venue in London with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Cold Knights London NYE" on Thu, 31 Dec 2026.
+The Star Of Kings is a music venue in London with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Cold Knights London NYE" on Thu, 31 Dec 2026.
 
 The Star Of Kings is a music venue in London listed on soundcheck. 2 upcoming gigs. See dates, start times and who's playing. 126 York Way; Kings Cross; London N1 0AX; United Kingdom.
 
@@ -15,4 +15,4 @@ The Star Of Kings is a music venue in London listed on soundcheck. 2 upcoming gi
 
 126 York Way; Kings Cross; London N1 0AX; United Kingdom, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-star-of-kings/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-star-of-kings/)*

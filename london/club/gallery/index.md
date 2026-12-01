@@ -1,6 +1,6 @@
 # Gallery
 
-Gallery is a music venue in London with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Paradox Nexus: Rakim Under, Boogieboy, Kasumov  - Thursdays at Gallery" on Thu, 3 Dec 2026.
+Gallery is a music venue in London with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Paradox Nexus: Rakim Under, Boogieboy, Kasumov  - Thursdays at Gallery" on Thu, 3 Dec 2026.
 
 Gallery is a music venue in London listed on soundcheck. 9 upcoming gigs, with line-ups including &friends, Davide Del Vecchio, David Ferreira and Ellis Garner and 2 more. See dates, start times and who's playing. 2A Kensington High Street, London, W8 4PT.
 
@@ -22,4 +22,4 @@ Gallery is a music venue in London listed on soundcheck. 9 upcoming gigs, with l
 
 2A Kensington High Street, London, W8 4PT, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/gallery/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/gallery/)*

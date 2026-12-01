@@ -1,6 +1,6 @@
 # Roe Deers
 
-Roe Deers is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at La Station - Gare des Mines, Paris on Sat, 5 Dec 2026.
+Roe Deers is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Station - Gare des Mines, Paris on Sat, 5 Dec 2026.
 
 Roe Deers is a house and techno artist based in Lithuania, with 63 gigs on soundcheck across Bali, Barcelona, Bergen and Berlin and 10 more. Often billed alongside Aiste Regina, Clicklounge and Donatas Chipak. Next up: La Station - Gare des Mines, Paris on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Roe Deers is a house and techno artist based in Lithuania, with 63 gigs on sound
 
 Aiste Regina, Clicklounge, Donatas Chipak
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/roedeers/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roedeers/)*

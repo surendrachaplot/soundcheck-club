@@ -1,6 +1,6 @@
 # batgirl
 
-batgirl is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Club Cheek, London on Fri, 4 Dec 2026.
+batgirl is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Cheek, London on Fri, 4 Dec 2026.
 
 batgirl is a techno and house artist based in United Kingdom, with 22 gigs on soundcheck across Brighton and London. Often billed alongside Ruby SD, Delano (UK) and Jacob Trip. Next up: Club Cheek, London on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ batgirl is a techno and house artist based in United Kingdom, with 22 gigs on so
 
 Ruby SD, Delano (UK), Jacob Trip
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/batgirl/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/batgirl/)*

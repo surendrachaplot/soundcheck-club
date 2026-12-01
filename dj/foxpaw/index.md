@@ -1,6 +1,6 @@
 # FoxPaw
 
-FoxPaw is a Club artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ILLUM, Shanghai on Fri, 4 Dec 2026.
+FoxPaw is a Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ILLUM, Shanghai on Fri, 4 Dec 2026.
 
 FoxPaw is a club artist, with 3 gigs on soundcheck across Shanghai. Often billed alongside MAQ 22, PVSSY and Pastel Funeral. Next up: ILLUM, Shanghai on Fri 4 Dec.
 
@@ -19,4 +19,4 @@ FoxPaw is a club artist, with 3 gigs on soundcheck across Shanghai. Often billed
 
 MAQ 22, PVSSY, Pastel Funeral
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/foxpaw/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/foxpaw/)*

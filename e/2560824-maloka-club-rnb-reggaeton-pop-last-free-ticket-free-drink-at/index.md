@@ -1,6 +1,6 @@
-# MALOKA CLUB – RNB, REGGAETON, POP – LAST FREE TICKET + FREE DRINK at Egg London
+# MALOKA CLUB – Rnb, Reggaeton, Pop – LAST FREE TICKET + FREE DRINK at Egg London
 
-MALOKA CLUB – RNB, REGGAETON, POP – LAST FREE TICKET + FREE DRINK at Egg London on Fri 4 Dec, London. R&B and Reggaeton. See the line-up on soundcheck.
+MALOKA CLUB – Rnb, Reggaeton, Pop – LAST FREE TICKET + FREE DRINK at Egg London on Fri 4 Dec, London. R&B and Reggaeton. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

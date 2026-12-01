@@ -1,8 +1,8 @@
 # NDR2 Red Room
 
-NDR2 Red Room is a music venue in London with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Friendship Circles presents: Yu Su" on Fri, 4 Dec 2026.
+NDR2 Red Room is a music venue in London with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Friendship Circles presents: Yu Su" on Fri, 4 Dec 2026.
 
-NDR2 Red Room is a music venue in London listed on soundcheck. 3 upcoming gigs, with line-ups including Asa Ray, Harri Pepper, IZP and Penzik & Burns and 2 more. See dates, start times and who's playing. 182 Stoke Newington Rd, London N16 7UY.
+NDR2 Red Room is a music venue in London listed on soundcheck. 4 upcoming gigs, with line-ups including Asa Ray, Harri Pepper, IZP and Penzik & Burns and 2 more. See dates, start times and who's playing. 182 Stoke Newington Rd, London N16 7UY.
 
 ## What's on
 
@@ -10,10 +10,11 @@ NDR2 Red Room is a music venue in London listed on soundcheck. 3 upcoming gigs, 
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Friendship Circles presents: Yu Su | Penzik & Burns, Yu Su |
 | Sat, 5 Dec 2026 | The Syz Birthday Shangooli | Syz |
+| Fri, 11 Dec 2026 | Colour Codes x Primaudial |  |
 | Sat, 19 Dec 2026 | The Naughty Step w/ Harri Pepper | Asa Ray, Harri Pepper, IZP (1) |
 
 ## Address
 
 182 Stoke Newington Rd, London N16 7UY, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/ndr2-red-room/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/ndr2-red-room/)*

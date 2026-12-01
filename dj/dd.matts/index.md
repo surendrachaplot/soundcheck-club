@@ -1,6 +1,6 @@
 # DD.MATTS
 
-DD.MATTS is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at D9 Aribau, Barcelona on Fri, 4 Dec 2026.
+DD.MATTS is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at D9 Aribau, Barcelona on Fri, 4 Dec 2026.
 
 DD.MATTS is a techno and acid artist based in Spain, with 22 gigs on soundcheck across Barcelona. Often billed alongside Freeka, ROSS z and Erico Rampas. Next up: D9 Aribau, Barcelona on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ DD.MATTS is a techno and acid artist based in Spain, with 22 gigs on soundcheck 
 
 Freeka, ROSS z, Erico Rampas
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dd.matts/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dd.matts/)*

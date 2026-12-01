@@ -1,6 +1,6 @@
 # Stephanie Radionova
 
-Stephanie Radionova is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Spice 99, Stockholm on Sat, 12 Dec 2026.
+Stephanie Radionova is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Spice 99, Stockholm on Sat, 12 Dec 2026.
 
 Stephanie Radionova is a techno and deep house artist, with 4 gigs on soundcheck across Stockholm. Often billed alongside Acronym, Alexi Delano and Axel Boman. Next up: Spice 99, Stockholm on Sat 12 Dec.
 
@@ -20,4 +20,4 @@ Stephanie Radionova is a techno and deep house artist, with 4 gigs on soundcheck
 
 Acronym, Alexi Delano, Axel Boman
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/stephanieradionova/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stephanieradionova/)*

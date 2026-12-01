@@ -1,6 +1,6 @@
 # Ezio Aguiar
 
-Ezio Aguiar is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Westhafen, Leipzig on Thu, 31 Dec 2026.
+Ezio Aguiar is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Westhafen, Leipzig on Thu, 31 Dec 2026.
 
 Ezio Aguiar is a techno and house artist based in Germany, with 13 gigs on soundcheck across Berlin, Copenhagen, Leipzig and Nürnberg. Often billed alongside Janoma, Mad Son and Mona Pirzad. Next up: Westhafen, Leipzig on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Ezio Aguiar is a techno and house artist based in Germany, with 13 gigs on sound
 
 Janoma, Mad Son, Mona Pirzad
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ezioaguiar/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ezioaguiar/)*

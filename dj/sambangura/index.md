@@ -1,6 +1,6 @@
 # Sam Bangura
 
-Sam Bangura is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at NUMBER 90 LONDON, London on Sat, 5 Dec 2026.
+Sam Bangura is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at NUMBER 90 LONDON, London on Sat, 5 Dec 2026.
 
 Sam Bangura is a house and techno artist based in United Kingdom, with 128 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Birmingham and 23 more. Often billed alongside Harry McCanna, Dale Mussington and NorthSouth. Next up: NUMBER 90 LONDON, London on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ Sam Bangura is a house and techno artist based in United Kingdom, with 128 gigs 
 
 Harry McCanna, Dale Mussington, NorthSouth
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sambangura/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sambangura/)*

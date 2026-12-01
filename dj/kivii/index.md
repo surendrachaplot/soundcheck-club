@@ -1,8 +1,8 @@
 # KIVII
 
-KIVII is a Tech House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Sensorium, Berlin on Fri, 4 Dec 2026.
+KIVII is a Tech House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sensorium, Berlin on Fri, 4 Dec 2026.
 
-KIVII is a tech house and techno artist based in Germany, with 3 gigs on soundcheck across Berlin. Often billed alongside Dudulina, Julka and ChéRebel. Next up: Sensorium, Berlin on Fri 4 Dec.
+KIVII is a tech house and techno artist based in Germany, with 4 gigs on soundcheck across Berlin. Often billed alongside ChéRebel, Dudulina and EVYA. Next up: Sensorium, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -14,9 +14,10 @@ KIVII is a tech house and techno artist based in Germany, with 3 gigs on soundch
 ## Recently played
 
 - Sensorium, Berlin · Sat, 21 Nov 2026
+- Sensorium, Berlin · Wed, 4 Nov 2026
 
 ## Shares bills with
 
-Dudulina, Julka (2), ChéRebel
+ChéRebel, Dudulina, EVYA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kivii/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kivii/)*

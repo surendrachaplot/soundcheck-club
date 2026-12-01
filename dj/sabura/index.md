@@ -1,6 +1,6 @@
 # Sabura
 
-Sabura is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Artheater, Cologne on Sat, 5 Dec 2026.
+Sabura is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Artheater, Cologne on Sat, 5 Dec 2026.
 
 Sabura is a techno and house artist based in Germany, with 115 gigs on soundcheck across Berlin, Cologne, Frankfurt and Freiburg and 12 more. Often billed alongside Maurice Mino, Konfusia and Sin:port. Next up: Artheater, Cologne on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Sabura is a techno and house artist based in Germany, with 115 gigs on soundchec
 
 Maurice Mino, Konfusia, Sin:port
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sabura/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sabura/)*

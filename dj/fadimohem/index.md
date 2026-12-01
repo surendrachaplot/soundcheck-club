@@ -1,8 +1,8 @@
 # Fadi Mohem
 
-Fadi Mohem is a Techno and House artist with 13 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 5 Dec 2026.
+Fadi Mohem is a Techno and House artist with 14 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 5 Dec 2026.
 
-Fadi Mohem is a techno and house artist based in Germany, with 272 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 75 more. Often billed alongside Ben Klock, Rødhåd and Ogazón. Next up: Berghain | Panorama Bar | Säule, Berlin on Sat 5 Dec.
+Fadi Mohem is a techno and house artist based in Germany, with 273 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 75 more. Often billed alongside Ben Klock, Rødhåd and Ogazón. Next up: Berghain | Panorama Bar | Säule, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -17,9 +17,9 @@ Fadi Mohem is a techno and house artist based in Germany, with 272 gigs on sound
 | Sat, 26 Dec 2026 | Open Ground | Wuppertal |
 | Sun, 27 Dec 2026 | Kapsule | Liverpool |
 | Thu, 31 Dec 2026 | fabric | London |
+| Sat, 2 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 | Sat, 23 Jan 2027 | Open Ground | Wuppertal |
 | Sat, 30 Jan 2027 | Preston Warehouse | Melbourne |
-| Sat, 20 Mar 2027 | fabric | London |
 
 ## Recently played
 
@@ -36,4 +36,4 @@ Fadi Mohem is a techno and house artist based in Germany, with 272 gigs on sound
 
 Ben Klock, Rødhåd, Ogazón
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fadimohem/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fadimohem/)*

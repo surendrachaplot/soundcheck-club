@@ -1,6 +1,6 @@
 # Market Hotel
 
-Market Hotel is a music venue in New York City with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "THE HUNGER GAMES RAVE" on Fri, 4 Dec 2026.
+Market Hotel is a music venue in New York City with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "THE HUNGER GAMES RAVE" on Fri, 4 Dec 2026.
 
 Market Hotel is a music venue in New York City listed on soundcheck. 3 upcoming gigs, with line-ups including THELIMITDOESNOTEXIST. See dates, start times and who's playing. 1140 Myrtle Avenue; Brooklyn, NY 11206; United States.
 
@@ -16,4 +16,4 @@ Market Hotel is a music venue in New York City listed on soundcheck. 3 upcoming 
 
 1140 Myrtle Avenue; Brooklyn, NY 11206; United States, New York City
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/market-hotel/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/market-hotel/)*

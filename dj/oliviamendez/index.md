@@ -1,8 +1,8 @@
 # Olivia Mendez
 
-Olivia Mendez is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Abercrombie Hotel, Sydney on Fri, 4 Dec 2026.
+Olivia Mendez is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Abercrombie Hotel, Sydney on Fri, 4 Dec 2026.
 
-Olivia Mendez is a techno and house artist based in France, with 161 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 43 more. Often billed alongside Chami, Blasha & Allatt and Freddy K. Next up: Abercrombie Hotel, Sydney on Fri 4 Dec.
+Olivia Mendez is a techno and house artist based in France, with 162 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 43 more. Often billed alongside Chami, Blasha & Allatt and Freddy K. Next up: Abercrombie Hotel, Sydney on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Olivia Mendez is a techno and house artist based in France, with 161 gigs on sou
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Abercrombie Hotel | Sydney |
 | Sun, 13 Dec 2026 | La Station - Gare des Mines | Paris |
+| Fri, 1 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 | Sat, 16 Jan 2027 | SMUT Athens | Athens |
 
 ## Recently played
@@ -27,4 +28,4 @@ Olivia Mendez is a techno and house artist based in France, with 161 gigs on sou
 
 Chami, Blasha & Allatt, Freddy K
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/oliviamendez/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oliviamendez/)*

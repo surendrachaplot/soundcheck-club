@@ -1,6 +1,6 @@
 # Katie Pearson
 
-Katie Pearson is a House and Club artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at OneSixOne, Melbourne on Fri, 4 Dec 2026.
+Katie Pearson is a House and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at OneSixOne, Melbourne on Fri, 4 Dec 2026.
 
 Katie Pearson is a house and club artist based in Australia, with 33 gigs on soundcheck across Brisbane, Melbourne, Perth and Sydney. Often billed alongside Millú, Naycab and Activator (AU). Next up: OneSixOne, Melbourne on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Katie Pearson is a house and club artist based in Australia, with 33 gigs on sou
 
 Millú, Naycab, Activator (AU)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/katiepearson/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katiepearson/)*

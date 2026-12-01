@@ -1,14 +1,15 @@
 # James Zabiela
 
-James Zabiela is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Uruguay on Mon, 21 Dec 2026.
+James Zabiela is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Uruguay on Mon, 21 Dec 2026.
 
-James Zabiela is a house and techno artist based in United Kingdom, with 68 gigs on soundcheck across Adelaide, Auckland, Barcelona and Beijing and 31 more. Often billed alongside Sasha, Danny Howells and Anthony Pappa. Next up: TBA, Uruguay on Mon 21 Dec.
+James Zabiela is a house and techno artist based in United Kingdom, with 69 gigs on soundcheck across Adelaide, Auckland, Barcelona and Beijing and 31 more. Often billed alongside Sasha, Danny Howells and Anthony Pappa. Next up: TBA, Uruguay on Mon 21 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Mon, 21 Dec 2026 | TBA | Uruguay |
+| Sat, 6 Feb 2027 | SWG3 | Glasgow |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ James Zabiela is a house and techno artist based in United Kingdom, with 68 gigs
 
 Sasha, Danny Howells, Anthony Pappa
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jameszabiela/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jameszabiela/)*

@@ -1,6 +1,6 @@
 # OCTAGON TUESDAY at SEL OCTAGON TOKYO
 
-OCTAGON TUESDAY at SEL OCTAGON TOKYO on Tue 1 Dec, Tokyo. 2 artists: kazuma and Lemi. Electro and Club. See the line-up on soundcheck.
+OCTAGON TUESDAY at SEL OCTAGON TOKYO on Tue 1 Dec, Tokyo. 1 artist: Lemi. Electro and Club. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,7 +10,6 @@ OCTAGON TUESDAY at SEL OCTAGON TOKYO on Tue 1 Dec, Tokyo. 2 artists: kazuma and 
 
 ## Line-up
 
-- kazuma
 - Lemi
 
 *Source: [soundcheck](https://soundcheck.club/e/2596163-octagon-tuesday-at-sel-octagon-tokyo/)*

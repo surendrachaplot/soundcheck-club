@@ -1,6 +1,6 @@
 # NOR (4)
 
-NOR (4) is a Club artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ZEROTOKYO, Tokyo on Sat, 27 Feb 2027.
+NOR (4) is a Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ZEROTOKYO, Tokyo on Sat, 27 Feb 2027.
 
 NOR is a club artist based in Germany, with 4 gigs on soundcheck across Berlin, Bogotá, Münster and Tokyo. Often billed alongside Aiobahn, Bambus and Fra. Next up: ZEROTOKYO, Tokyo on Sat 27 Feb.
 
@@ -20,4 +20,4 @@ NOR is a club artist based in Germany, with 4 gigs on soundcheck across Berlin, 
 
 Aiobahn, Bambus, Fra (24)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nor-4/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nor-4/)*

@@ -1,8 +1,8 @@
 # Bridge (NY)
 
-Bridge (NY) is a House and Disco artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Loso, Richmond on Sat, 12 Dec 2026.
+Bridge (NY) is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Loso, Richmond on Sat, 12 Dec 2026.
 
-Bridge (NY) is a house and disco artist based in United States of America, with 58 gigs on soundcheck across Amsterdam, Boston, Dublin and Lisbon and 9 more. Often billed alongside CRVM, Wolf Spritzer and DJ Shannon. Next up: Loso, Richmond on Sat 12 Dec.
+Bridge (NY) is a house and disco artist based in United States of America, with 59 gigs on soundcheck across Amsterdam, Boston, Dublin and Lisbon and 9 more. Often billed alongside CRVM, Wolf Spritzer and DJ Shannon. Next up: Loso, Richmond on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Bridge (NY) is a house and disco artist based in United States of America, with 
 | Sat, 12 Dec 2026 | Loso | Richmond |
 | Sat, 19 Dec 2026 | Nowadays | New York City |
 | Fri, 29 Jan 2027 | Village Underground | London |
+| Sat, 30 Jan 2027 | New Century Locker | Manchester |
 | Sat, 6 Feb 2027 | Knockdown Center | New-york-city |
 | Sat, 1 May 2027 | Various Venues | London |
 
@@ -29,4 +30,4 @@ Bridge (NY) is a house and disco artist based in United States of America, with 
 
 CRVM, Wolf Spritzer, DJ Shannon
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bridge-ny/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bridge-ny/)*

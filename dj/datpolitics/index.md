@@ -1,6 +1,6 @@
 # Dat Politics
 
-Dat Politics is a Experimental and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Maxim Gorki Theater, Berlin on Fri, 11 Dec 2026.
+Dat Politics is a Experimental and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Maxim Gorki Theater, Berlin on Fri, 11 Dec 2026.
 
 Dat Politics is an experimental and electronica artist, with 4 gigs on soundcheck across Berlin, Munich and Paris. Often billed alongside 300SkullsAndCounting, Bartolome and Brnjsmin. Next up: Maxim Gorki Theater, Berlin on Fri 11 Dec.
 
@@ -20,4 +20,4 @@ Dat Politics is an experimental and electronica artist, with 4 gigs on soundchec
 
 300SkullsAndCounting, Bartolome, Brnjsmin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/datpolitics/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/datpolitics/)*

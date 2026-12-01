@@ -1,6 +1,6 @@
 # TELLEMRALF
 
-TELLEMRALF is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Club Studio, Tallinn on Fri, 4 Dec 2026.
+TELLEMRALF is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Studio, Tallinn on Fri, 4 Dec 2026.
 
 TELLEMRALF is a garage and house artist based in Estonia, with 3 gigs on soundcheck across Tallinn. Often billed alongside dj lumi. Next up: Club Studio, Tallinn on Fri 4 Dec.
 
@@ -19,4 +19,4 @@ TELLEMRALF is a garage and house artist based in Estonia, with 3 gigs on soundch
 
 dj lumi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tellemralf/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tellemralf/)*

@@ -1,6 +1,6 @@
 # KVKN
 
-KVKN is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at KREUZWERK, Berlin on Sat, 5 Dec 2026.
+KVKN is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at KREUZWERK, Berlin on Sat, 5 Dec 2026.
 
 KVKN is a techno and trance artist based in Ecuador, with 26 gigs on soundcheck across Barcelona, Berlin, Bogotá and Copenhagen and 6 more. Often billed alongside BOYCA, Khloe and Cristian Marras. Next up: KREUZWERK, Berlin on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ KVKN is a techno and trance artist based in Ecuador, with 26 gigs on soundcheck 
 
 BOYCA, Khloe, Cristian Marras
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kvkn/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kvkn/)*

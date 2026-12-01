@@ -1,8 +1,8 @@
 # Effy Michelle
 
-Effy Michelle is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Zur Klappe, Berlin on Sat, 12 Dec 2026.
+Effy Michelle is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Zur Klappe, Berlin on Sat, 12 Dec 2026.
 
-Effy Michelle is a techno and trance artist based in Germany, with 2 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Carotin, DJ SKIPLIST and ELOISA. Next up: Zur Klappe, Berlin on Sat 12 Dec.
+Effy Michelle is a techno and trance artist based in Germany, with 2 gigs on soundcheck across Berlin and Leipzig. Often billed alongside 3-phasen-depot, Carotin and DJ SKIPLIST. Next up: Zur Klappe, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -16,6 +16,6 @@ Effy Michelle is a techno and trance artist based in Germany, with 2 gigs on sou
 
 ## Shares bills with
 
-Carotin, DJ SKIPLIST, ELOISA
+3-phasen-depot, Carotin, DJ SKIPLIST
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/effymichelle/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/effymichelle/)*

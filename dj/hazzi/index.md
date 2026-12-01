@@ -1,6 +1,6 @@
 # hazzi
 
-hazzi is a House and Club artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Jupiter Disco, New-york-city on Sun, 20 Dec 2026.
+hazzi is a House and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Jupiter Disco, New-york-city on Sun, 20 Dec 2026.
 
 hazzi is a house and club artist based in United States of America, with 4 gigs on soundcheck across New York City. Often billed alongside Subcultures, Brutal Twink and Civil. Next up: Jupiter Disco, New York City on Sun 20 Dec.
 
@@ -20,4 +20,4 @@ hazzi is a house and club artist based in United States of America, with 4 gigs 
 
 Subcultures, Brutal Twink, Civil
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hazzi/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hazzi/)*

@@ -1,6 +1,6 @@
 # ch4r20tte
 
-ch4r20tte is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Distillery, Leipzig on Fri, 11 Dec 2026.
+ch4r20tte is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Distillery, Leipzig on Fri, 11 Dec 2026.
 
 ch4r20tte is a techno and trance artist based in Germany, with 37 gigs on soundcheck across Basel, Berlin, Dresden and Heidelberg and 1 more. Often billed alongside DJ ritalino, Gladee and NACHTIGALL. Next up: Distillery, Leipzig on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ ch4r20tte is a techno and trance artist based in Germany, with 37 gigs on soundc
 
 DJ ritalino, Gladee, NACHTIGALL
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ch4r20tte/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ch4r20tte/)*

@@ -1,6 +1,6 @@
 # Subsense
 
-Subsense is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Lass O'Gowrie Hotel, Sydney on Sat, 20 Feb 2027.
+Subsense is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Lass O'Gowrie Hotel, Sydney on Sat, 20 Feb 2027.
 
 Subsense is a psytrance and techno artist, with 2 gigs on soundcheck across Sydney. Often billed alongside Boundless, Bryan Ro and Gwyn. Next up: The Lass O'Gowrie Hotel, Sydney on Sat 20 Feb.
 
@@ -18,4 +18,4 @@ Subsense is a psytrance and techno artist, with 2 gigs on soundcheck across Sydn
 
 Boundless (1), Bryan Ro, Gwyn
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/subsense/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/subsense/)*

@@ -1,6 +1,6 @@
 # Angel D'lite
 
-Angel D'lite is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Funke, Ghent on Fri, 4 Dec 2026.
+Angel D'lite is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Funke, Ghent on Fri, 4 Dec 2026.
 
 Angel D'lite is a house and techno artist based in United Kingdom, with 256 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 44 more. Often billed alongside dj sweet6teen, THC and FAFF. Next up: Funke, Ghent on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Angel D'lite is a house and techno artist based in United Kingdom, with 256 gigs
 
 dj sweet6teen, THC, FAFF
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/angeld-lite/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/angeld-lite/)*

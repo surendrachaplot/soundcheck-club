@@ -1,6 +1,6 @@
 # Daniel Szlajnda
 
-Daniel Szlajnda is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Wesola Immersive, Krakow on Sat, 19 Dec 2026.
+Daniel Szlajnda is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Wesola Immersive, Krakow on Sat, 19 Dec 2026.
 
 Daniel Szlajnda is an electronica and techno artist based in Poland, with 3 gigs on soundcheck across Krakow and Shenzhen. Often billed alongside Chino, Glassz and Olivia. Next up: Wesola Immersive, Krakow on Sat 19 Dec.
 
@@ -19,4 +19,4 @@ Daniel Szlajnda is an electronica and techno artist based in Poland, with 3 gigs
 
 Chino, Glassz, Olivia
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/danielszlajnda/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danielszlajnda/)*

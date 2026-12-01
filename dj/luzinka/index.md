@@ -1,6 +1,6 @@
 # Luzinka
 
-Luzinka is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fusion Club, Münster on Sat, 12 Dec 2026.
+Luzinka is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fusion Club, Münster on Sat, 12 Dec 2026.
 
 Luzinka is a techno and trance artist based in Germany, with 16 gigs on soundcheck across Kassel and Münster. Often billed alongside snoritz, Valeby and M.A.S.C. Next up: Fusion Club, Münster on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Luzinka is a techno and trance artist based in Germany, with 16 gigs on soundche
 
 snoritz, Valeby, M.A.S.C
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/luzinka/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luzinka/)*

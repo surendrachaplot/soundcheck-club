@@ -1,14 +1,15 @@
 # Franz!
 
-Franz! is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kalif Storch, Erfurt on Sat, 5 Dec 2026.
+Franz! is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kalif Storch, Erfurt on Sat, 5 Dec 2026.
 
-Franz! is a techno and house artist, with 10 gigs on soundcheck across Berlin, Erfurt, Frankfurt and Leipzig. Often billed alongside Carina Posse, Sierra and Britta Arnold. Next up: Kalif Storch, Erfurt on Sat 5 Dec.
+Franz! is a techno and house artist based in Germany, with 11 gigs on soundcheck across Berlin, Erfurt, Frankfurt and Jena and 1 more. Often billed alongside Sierra, Carina Posse and Britta Arnold. Next up: Kalif Storch, Erfurt on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Kalif Storch | Erfurt |
+| Fri, 25 Dec 2026 | Muna | Jena |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Franz! is a techno and house artist, with 10 gigs on soundcheck across Berlin, E
 
 ## Shares bills with
 
-Carina Posse, Sierra, Britta Arnold
+Sierra, Carina Posse, Britta Arnold
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/franz-de/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/franz-de/)*

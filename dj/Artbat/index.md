@@ -1,20 +1,20 @@
 # Artbat
 
-Artbat is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Pavilhão Carlos Lopes, Lisbon on Mon, 30 Nov 2026.
+Artbat is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Zurich on Fri, 4 Dec 2026.
 
-Artbat is a techno and house artist based in Ukraine, with 148 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 46 more. Often billed alongside Miss Monique, Adam Beyer and Argy. Next up: Pavilhão Carlos Lopes, Lisbon on Mon 30 Nov.
+Artbat is a techno and house artist based in Ukraine, with 148 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 46 more. Often billed alongside Miss Monique, Adam Beyer and Argy. Next up: TBA, Zurich on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Mon, 30 Nov 2026 | Pavilhão Carlos Lopes | Lisbon |
 | Fri, 4 Dec 2026 | TBA | Zurich |
 | Wed, 9 Dec 2026 | Café del Mar Phuket | Thailand |
 | Tue, 29 Dec 2026 | Jardins do MAM | Rio de Janeiro |
 
 ## Recently played
 
+- Pavilhão Carlos Lopes, Lisbon · Mon, 30 Nov 2026
 - The Queen Mary, Los Angeles · Fri, 20 Nov 2026
 - Olympic Stadium, Berlin · Fri, 20 Nov 2026
 - Obudai Island, Budapest · Fri, 23 Oct 2026
@@ -22,10 +22,9 @@ Artbat is a techno and house artist based in Ukraine, with 148 gigs on soundchec
 - Zumana Bali, Bali · Fri, 16 Oct 2026
 - Zumana Bali, Bali · Fri, 16 Oct 2026
 - Unidad Deportiva Atanasio Girardot, Medellin · Sat, 10 Oct 2026
-- Château de Fontainebleau, Paris · Sat, 12 Sept 2026
 
 ## Shares bills with
 
 Miss Monique, Adam Beyer, Argy
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/Artbat/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/Artbat/)*

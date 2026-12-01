@@ -1,6 +1,6 @@
 # I.D.A
 
-I.D.A is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Garagen, Cologne on Thu, 31 Dec 2026.
+I.D.A is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Garagen, Cologne on Thu, 31 Dec 2026.
 
 I.D.A is a techno and trance artist based in Germany, with 15 gigs on soundcheck across Cologne and Düsseldorf. Often billed alongside Ropemaker, MAURO and Atzendent. Next up: Garagen, Cologne on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ I.D.A is a techno and trance artist based in Germany, with 15 gigs on soundcheck
 
 Ropemaker, MAURO, Atzendent
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/i.d.a/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/i.d.a/)*

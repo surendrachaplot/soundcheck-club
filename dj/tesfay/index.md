@@ -1,6 +1,6 @@
 # TESFAY
 
-TESFAY is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Reverie at the Park, Toronto on Sat, 5 Dec 2026.
+TESFAY is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Reverie at the Park, Toronto on Sat, 5 Dec 2026.
 
 TESFAY is a house and tech house artist based in Canada, with 21 gigs on soundcheck across London and Toronto. Often billed alongside AKWA, Hep (CA) and Blooma. Next up: Reverie at the Park, Toronto on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ TESFAY is a house and tech house artist based in Canada, with 21 gigs on soundch
 
 AKWA, Hep (CA), Blooma
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tesfay/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tesfay/)*

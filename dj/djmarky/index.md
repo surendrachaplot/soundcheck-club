@@ -1,6 +1,6 @@
 # DJ Marky
 
-DJ Marky is a Drum & Bass and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at KOKO, London on Sat, 5 Dec 2026.
+DJ Marky is a Drum & Bass and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at KOKO, London on Sat, 5 Dec 2026.
 
 DJ Marky is a drum & bass and house artist based in Brazil, with 115 gigs on soundcheck across Antwerp, Barcelona, Belfast and Berlin and 24 more. Often billed alongside MC GQ, Makoto and SP:MC. Next up: KOKO, London on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ DJ Marky is a drum & bass and house artist based in Brazil, with 115 gigs on sou
 
 MC GQ, Makoto, SP:MC
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djmarky/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmarky/)*

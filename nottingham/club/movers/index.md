@@ -1,6 +1,6 @@
 # Movers
 
-Movers is a music venue in Nottingham with 12 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Honey Dips: Bedazzle Workshop + Party" on Thu, 3 Dec 2026.
+Movers is a music venue in Nottingham with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Honey Dips: Bedazzle Workshop + Party" on Thu, 3 Dec 2026.
 
 Movers is a music venue in Nottingham listed on soundcheck. 12 upcoming gigs, with line-ups including Charles Webster and Inland Knights. See dates, start times and who's playing. 15 Hockley, Nottingham, NG1 1FH.
 
@@ -23,4 +23,4 @@ Movers is a music venue in Nottingham listed on soundcheck. 12 upcoming gigs, wi
 
 15 Hockley, Nottingham, NG1 1FH, Nottingham
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/nottingham/club/movers/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/nottingham/club/movers/)*

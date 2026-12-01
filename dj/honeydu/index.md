@@ -1,17 +1,18 @@
 # Honeydü
 
-Honeydü is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - DTLA, Los Angeles on Sat, 28 Nov 2026.
+Honeydü is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sequoia National Forest, Los-angeles on Fri, 7 May 2027.
 
-Honeydü is a house and electro artist based in United States of America, with 7 gigs on soundcheck across Los Angeles and San Diego. Often billed alongside Boyfriends, Gelato Boy and Sami Sebastian. Next up: TBA - DTLA, Los Angeles on Sat 28 Nov.
+Honeydü is a house and electro artist based in United States of America, with 8 gigs on soundcheck across Los Angeles and San Diego. Often billed alongside Sami Sebastian, Boyfriends and Gelato Boy. Next up: Sequoia National Forest, Los Angeles on Fri 7 May.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | TBA - DTLA | Los Angeles |
+| Fri, 7 May 2027 | Sequoia National Forest | Los-angeles |
 
 ## Recently played
 
+- TBA, Los Angeles · Sat, 28 Nov 2026
 - 3oz Dive Club, San Diego · Thu, 30 Apr 2026
 - EQ San Diego, San Diego · Sat, 21 Mar 2026
 - TBA - 8253 Ronson Rd, San Diego, CA 92111, San Diego · Fri, 6 Mar 2026
@@ -21,6 +22,6 @@ Honeydü is a house and electro artist based in United States of America, with 7
 
 ## Shares bills with
 
-Boyfriends, Gelato Boy, Sami Sebastian
+Sami Sebastian, Boyfriends, Gelato Boy
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/honeydu/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/honeydu/)*

@@ -1,8 +1,8 @@
 # Cam Stockman
 
-Cam Stockman is a House and Tech House artist with 12 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Cam Stockman is a House and Tech House artist with 13 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
-Cam Stockman is a house and tech house artist based in United Kingdom, with 84 gigs on soundcheck across Aberdeen, Amsterdam, Auckland and Barcelona and 28 more. Often billed alongside Tommy Phillips, Jamback and Locky. Next up: Factory Town, Miami on Wed 2 Dec.
+Cam Stockman is a house and tech house artist based in United Kingdom, with 85 gigs on soundcheck across Aberdeen, Amsterdam, Auckland and Barcelona and 28 more. Often billed alongside Tommy Phillips, Jamback and Locky. Next up: Factory Town, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -19,7 +19,7 @@ Cam Stockman is a house and tech house artist based in United Kingdom, with 84 g
 | Sat, 19 Dec 2026 | Spin | San Diego |
 | Sat, 26 Dec 2026 | The Loft | Manchester |
 | Sat, 30 Jan 2027 | Shelter Amsterdam | Amsterdam |
-| Sat, 5 Jun 2027 | Wollaton Park | Nottingham |
+| Fri, 19 Feb 2027 | Electric Studios | Sheffield |
 
 ## Recently played
 
@@ -36,4 +36,4 @@ Cam Stockman is a house and tech house artist based in United Kingdom, with 84 g
 
 Tommy Phillips, Jamback, Locky
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/camstockman/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/camstockman/)*

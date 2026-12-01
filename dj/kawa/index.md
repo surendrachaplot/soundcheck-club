@@ -1,6 +1,6 @@
 # KAWA
 
-KAWA is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Gabriel Loci, Prague on Thu, 31 Dec 2026.
+KAWA is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Gabriel Loci, Prague on Thu, 31 Dec 2026.
 
 KAWA is a house and tech house artist based in Czech Republic, with 36 gigs on soundcheck across Paris, Prague and Tokyo. Often billed alongside Sam Gittis, Diva and S.N.R.I.. Next up: Gabriel Loci, Prague on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ KAWA is a house and tech house artist based in Czech Republic, with 36 gigs on s
 
 Sam Gittis, Diva, S.N.R.I.
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kawa/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kawa/)*

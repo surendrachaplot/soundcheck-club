@@ -1,6 +1,6 @@
 # NONSENSE (CZ)
 
-NONSENSE (CZ) is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Sacre Coeur Prague, Prague on Thu, 31 Dec 2026.
+NONSENSE (CZ) is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sacre Coeur Prague, Prague on Thu, 31 Dec 2026.
 
 NONSENSE (CZ) is a techno and industrial artist based in Czech Republic, with 28 gigs on soundcheck across Czech Republic, Dortmund / Essen, Prague and Wroclaw. Often billed alongside Paul Krist, Nøteleks and KOBOV. Next up: Sacre Coeur Prague, Prague on Thu 31 Dec.
 
@@ -27,4 +27,4 @@ NONSENSE (CZ) is a techno and industrial artist based in Czech Republic, with 28
 
 Paul Krist, Nøteleks, KOBOV
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nonsense-CZ/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nonsense-CZ/)*

@@ -1,6 +1,6 @@
 # DJ Cringey
 
-DJ Cringey is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at 8 Marvila, Lisbon on Tue, 1 Dec 2026.
+DJ Cringey is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 8 Marvila, Lisbon on Tue, 1 Dec 2026.
 
 DJ Cringey is a techno and trance artist based in New Zealand, with 123 gigs on soundcheck across Amsterdam, Antwerp, Basel and Belfast and 31 more. Often billed alongside TOXIMAMI, DJ Hyperdrive and davyboi. Next up: 8 Marvila, Lisbon on Tue 1 Dec.
 
@@ -30,4 +30,4 @@ DJ Cringey is a techno and trance artist based in New Zealand, with 123 gigs on 
 
 TOXIMAMI, DJ Hyperdrive, davyboi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djcringey/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djcringey/)*

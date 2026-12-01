@@ -1,6 +1,6 @@
 # Atree
 
-Atree is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Golden Gate, Berlin on Fri, 11 Dec 2026.
+Atree is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Golden Gate, Berlin on Fri, 11 Dec 2026.
 
 Atree is a house and techno artist based in Germany, with 54 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bordeaux and 8 more. Often billed alongside Cleymoore, ALINA and rubi*. Next up: Golden Gate, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Atree is a house and techno artist based in Germany, with 54 gigs on soundcheck 
 
 Cleymoore, ALINA (3), rubi*
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/atree/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/atree/)*

@@ -1,6 +1,6 @@
 # jeanska
 
-jeanska is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at ://about blank, Berlin on Sat, 19 Dec 2026.
+jeanska is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ://about blank, Berlin on Sat, 19 Dec 2026.
 
 jeanska is a techno and trance artist based in Germany, with 66 gigs on soundcheck across Berlin and Taipei. Often billed alongside bbymeister, August Kind and Deltapeak. Next up: ://about blank, Berlin on Sat 19 Dec.
 
@@ -27,4 +27,4 @@ jeanska is a techno and trance artist based in Germany, with 66 gigs on soundche
 
 bbymeister, August Kind, Deltapeak
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jeanska/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeanska/)*

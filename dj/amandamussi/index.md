@@ -1,14 +1,15 @@
 # Amanda Mussi
 
-Amanda Mussi is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - SECRET LOCATION, Hannover on Fri, 25 Dec 2026.
+Amanda Mussi is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - SECRET LOCATION, Hannover on Fri, 25 Dec 2026.
 
-Amanda Mussi is a techno and house artist based in Brazil, with 129 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 34 more. Often billed alongside Rachel Noon, Sept and Volvox. Next up: TBA - SECRET LOCATION, Hannover on Fri 25 Dec.
+Amanda Mussi is a techno and house artist based in Brazil, with 130 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 34 more. Often billed alongside Rachel Noon, Sept and Volvox. Next up: TBA - SECRET LOCATION, Hannover on Fri 25 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 25 Dec 2026 | TBA - SECRET LOCATION | Hannover |
+| Fri, 1 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 | Fri, 1 Jan 2027 | CLUB RAUM | Amsterdam |
 | Thu, 11 Nov 2027 | Hall | Tallinn |
 
@@ -27,4 +28,4 @@ Amanda Mussi is a techno and house artist based in Brazil, with 129 gigs on soun
 
 Rachel Noon, Sept, Volvox
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amandamussi/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amandamussi/)*

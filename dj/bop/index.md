@@ -1,6 +1,6 @@
 # Bop
 
-Bop is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Panke, Berlin on Sat, 5 Dec 2026.
+Bop is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Panke, Berlin on Sat, 5 Dec 2026.
 
 Bop is a drum & bass and jungle artist based in Russia, with 30 gigs on soundcheck across Amsterdam, Berlin, Brighton and Brussels and 2 more. Often billed alongside Synkro, London Elektricity and Nu:Tone. Next up: Panke, Berlin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Bop is a drum & bass and jungle artist based in Russia, with 30 gigs on soundche
 
 Synkro, London Elektricity, Nu:Tone
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bop/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bop/)*

@@ -1,8 +1,8 @@
 # AIIA
 
-AIIA is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at X-Tra, Zurich on Sat, 19 Dec 2026.
+AIIA is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at X-Tra, Zurich on Sat, 19 Dec 2026.
 
-AIIA is a techno and deep house artist based in Switzerland, with 4 gigs on soundcheck across Switzerland and Zurich. Often billed alongside AWEN, Alay and Anja Schneider. Next up: X-Tra, Zurich on Sat 19 Dec.
+AIIA is a techno and deep house artist based in Switzerland, with 5 gigs on soundcheck across Switzerland and Zurich. Often billed alongside AWEN, Alay and Alessio da Silva. Next up: X-Tra, Zurich on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -14,10 +14,11 @@ AIIA is a techno and deep house artist based in Switzerland, with 4 gigs on soun
 
 - Trübsee Station, Engelberg, Switzerland · Sat, 28 Nov 2026
 - Hive Club, Zurich · Sat, 14 Nov 2026
+- Frieda's Büxe, Zurich · Sun, 1 Nov 2026
 - Zürich - Various Venues, Zurich · Mon, 3 Aug 2026
 
 ## Shares bills with
 
-AWEN, Alay, Anja Schneider
+AWEN, Alay, Alessio da Silva
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aiia/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aiia/)*

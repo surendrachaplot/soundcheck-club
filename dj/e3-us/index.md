@@ -1,14 +1,15 @@
 # E3
 
-E3 is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Atdge Seoul, Seoul on Sat, 5 Dec 2026.
+E3 is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Atdge Seoul, Seoul on Sat, 5 Dec 2026.
 
-E3 is a techno and house artist based in United States of America, with 38 gigs on soundcheck across Bangkok, Portland, Seoul and South Korea. Often billed alongside Joon Kwak, KONA and Kim.Qna. Next up: Atdge Seoul, Seoul on Sat 5 Dec.
+E3 is a techno and house artist based in United States of America, with 39 gigs on soundcheck across Bangkok, Portland, Seoul and South Korea. Often billed alongside Joon Kwak, KONA and Kim.Qna. Next up: Atdge Seoul, Seoul on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Atdge Seoul | Seoul |
+| Fri, 11 Dec 2026 | Volnost | Seoul |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ E3 is a techno and house artist based in United States of America, with 38 gigs 
 
 Joon Kwak, KONA (2), Kim.Qna
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/e3-us/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/e3-us/)*

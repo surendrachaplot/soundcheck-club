@@ -1,8 +1,8 @@
 # Holy Priest
 
-Holy Priest is a Techno and Hardcore artist with 14 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fabrique, Milan on Fri, 4 Dec 2026.
+Holy Priest is a Techno and Hardcore artist with 15 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fabrique, Milan on Fri, 4 Dec 2026.
 
-Holy Priest is a techno and hardcore artist based in Germany, with 161 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Austin and 73 more. Often billed alongside elMefti, Onlynumbers and Fantasm. Next up: Fabrique, Milan on Fri 4 Dec.
+Holy Priest is a techno and hardcore artist based in Germany, with 162 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Austin and 73 more. Often billed alongside elMefti, Onlynumbers and Fantasm. Next up: Fabrique, Milan on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -15,11 +15,11 @@ Holy Priest is a techno and hardcore artist based in Germany, with 161 gigs on s
 | Sat, 19 Dec 2026 | TBA - Palax Arena - Ferrara Fiere | North |
 | Wed, 30 Dec 2026 | Brussels Expo | Brussels |
 | Fri, 1 Jan 2027 | La Cubierta de Leganés | Madrid |
+| Fri, 15 Jan 2027 | Arena Joondalup | Perth |
 | Fri, 22 Jan 2027 | Eatons Hill Hotel and Function Centre | Brisbane |
 | Sat, 23 Jan 2027 | Melbourne Showgrounds | Melbourne |
 | Sat, 23 Jan 2027 | Morphettville Racecourse | Adelaide |
 | Fri, 23 Apr 2027 | Panther Island Pavilion | Dallas-fort-worth |
-| Fri, 7 May 2027 | Tap1 | Copenhagen |
 
 ## Recently played
 
@@ -36,4 +36,4 @@ Holy Priest is a techno and hardcore artist based in Germany, with 161 gigs on s
 
 elMefti, Onlynumbers, Fantasm
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/holypriest/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/holypriest/)*

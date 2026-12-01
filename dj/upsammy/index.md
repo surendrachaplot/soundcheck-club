@@ -1,13 +1,14 @@
 # upsammy
 
-upsammy is a Techno and Experimental artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at 09h30-05h30, Antwerp on Sat, 12 Dec 2026.
+upsammy is a Techno and Experimental artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Garage Noord, Amsterdam on Fri, 11 Dec 2026.
 
-upsammy is a techno and experimental artist based in Netherlands, with 211 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 61 more. Often billed alongside Valentina Magaletti, CCL and Skee Mask. Next up: 09h30-05h30, Antwerp on Sat 12 Dec.
+upsammy is a techno and experimental artist based in Netherlands, with 212 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 61 more. Often billed alongside Valentina Magaletti, CCL and Skee Mask. Next up: Garage Noord, Amsterdam on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Garage Noord | Amsterdam |
 | Sat, 12 Dec 2026 | 09h30-05h30 | Antwerp |
 | Fri, 18 Dec 2026 | Østre | Bergen |
 | Sat, 19 Dec 2026 | Fuse | Brussels |
@@ -30,4 +31,4 @@ upsammy is a techno and experimental artist based in Netherlands, with 211 gigs 
 
 Valentina Magaletti, CCL, Skee Mask
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/upsammy/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/upsammy/)*

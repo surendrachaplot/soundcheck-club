@@ -1,6 +1,6 @@
 # D|K|OXY
 
-D|K|OXY is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Arzenal, Budapest on Sat, 5 Dec 2026.
+D|K|OXY is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Arzenal, Budapest on Sat, 5 Dec 2026.
 
 D|K|OXY is a techno and industrial artist based in Ireland, with 52 gigs on soundcheck across Amsterdam, Antwerp, Belgrade and Berlin and 15 more. Often billed alongside PARAPHER, Sørenga and Bildgewalt. Next up: Arzenal, Budapest on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ D|K|OXY is a techno and industrial artist based in Ireland, with 52 gigs on soun
 
 PARAPHER, Sørenga, Bildgewalt
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dkoxy/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dkoxy/)*

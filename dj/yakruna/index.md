@@ -1,6 +1,6 @@
 # Yakruna
 
-Yakruna is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Secret Location, Madrid on Sat, 5 Dec 2026.
+Yakruna is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location, Madrid on Sat, 5 Dec 2026.
 
 Yakruna is a techno and house artist based in Italy, with 3 gigs on soundcheck across Amsterdam and Madrid. Often billed alongside Makam, Mystral and Valody. Next up: TBA - Secret Location, Madrid on Sat 5 Dec.
 
@@ -19,4 +19,4 @@ Yakruna is a techno and house artist based in Italy, with 3 gigs on soundcheck a
 
 Makam, Mystral, Valody
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yakruna/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yakruna/)*

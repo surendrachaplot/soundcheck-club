@@ -1,6 +1,6 @@
 # Ostrich
 
-Ostrich is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Vancouver on Sat, 12 Dec 2026.
+Ostrich is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Vancouver on Sat, 12 Dec 2026.
 
 Ostrich is a house and tech house artist based in Canada, with 54 gigs on soundcheck across Montreal, New York City, Toronto and Vancouver. Often billed alongside John Digweed, Nature of Music and Crescenzo. Next up: TBA, Vancouver on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Ostrich is a house and tech house artist based in Canada, with 54 gigs on soundc
 
 John Digweed, Nature of Music, Crescenzo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ostrich/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ostrich/)*

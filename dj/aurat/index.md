@@ -1,13 +1,14 @@
 # Aurat
 
-Aurat is a Post-Punk and New Wave artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Yes, Manchester on Wed, 17 Feb 2027.
+Aurat is a Post-Punk and New Wave artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Paard, Netherlands on Fri, 12 Feb 2027.
 
-Aurat is a post-punk and new wave artist, with 4 gigs on soundcheck across Los Angeles and Manchester. Often billed alongside mimi cry, Jinx (MK) and Kohinoorgasm. Next up: Yes, Manchester on Wed 17 Feb.
+Aurat is a post-punk and new wave artist based in United States of America, with 5 gigs on soundcheck across Los Angeles, Manchester and Netherlands. Often billed alongside mimi cry, Curses and Dina Summer. Next up: Paard, Netherlands on Fri 12 Feb.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 12 Feb 2027 | Paard | Netherlands |
 | Wed, 17 Feb 2027 | Yes | Manchester |
 
 ## Recently played
@@ -18,6 +19,6 @@ Aurat is a post-punk and new wave artist, with 4 gigs on soundcheck across Los A
 
 ## Shares bills with
 
-mimi cry, Jinx (MK), Kohinoorgasm
+mimi cry, Curses, Dina Summer
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aurat/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aurat/)*

@@ -1,6 +1,6 @@
 # Ethan.
 
-Ethan. is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - The Den, North on Wed, 23 Dec 2026.
+Ethan. is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - The Den, North on Wed, 23 Dec 2026.
 
 Ethan. is a techno and house artist based in United Kingdom, with 46 gigs on soundcheck across Birmingham, Leeds, Liverpool and London and 4 more. Often billed alongside Louie G, Ryan Ingleby and Blason. Next up: TBA - The Den, North on Wed 23 Dec.
 
@@ -25,4 +25,4 @@ Ethan. is a techno and house artist based in United Kingdom, with 46 gigs on sou
 
 Louie G, Ryan Ingleby, Blason
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ethan./)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ethan./)*

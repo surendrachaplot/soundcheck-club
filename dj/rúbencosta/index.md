@@ -1,6 +1,6 @@
 # Rúben Costa
 
-Rúben Costa is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Plano B, Porto on Sat, 5 Dec 2026.
+Rúben Costa is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Plano B, Porto on Sat, 5 Dec 2026.
 
 Rúben Costa is a house and techno artist based in Portugal, with 67 gigs on soundcheck across Lisbon and Porto. Often billed alongside Let, Pedro Tabuada and AIKKO. Next up: Plano B, Porto on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Rúben Costa is a house and techno artist based in Portugal, with 67 gigs on sou
 
 Let (3), Pedro Tabuada, AIKKO
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rúbencosta/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rúbencosta/)*

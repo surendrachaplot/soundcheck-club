@@ -1,13 +1,14 @@
 # Dombresky
 
-Dombresky is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Petco Park, San-diego on Thu, 31 Dec 2026.
+Dombresky is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sable Miami, Miami on Fri, 4 Dec 2026.
 
-Dombresky is a house and tech house artist based in France, with 162 gigs on soundcheck across Arizona, Atlanta, Austin and Bali and 45 more. Often billed alongside Jaded (UK), Tini Gessler and Cassian. Next up: Petco Park, San Diego on Thu 31 Dec.
+Dombresky is a house and tech house artist based in France, with 163 gigs on soundcheck across Arizona, Atlanta, Austin and Bali and 45 more. Often billed alongside Jaded (UK), Tini Gessler and Cassian. Next up: Sable Miami, Miami on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Sable Miami | Miami |
 | Thu, 31 Dec 2026 | Petco Park | San-diego |
 | Wed, 17 Mar 2027 | Happy Bay Beach | Saint-martin |
 
@@ -26,4 +27,4 @@ Dombresky is a house and tech house artist based in France, with 162 gigs on sou
 
 Jaded (UK), Tini Gessler, Cassian
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dombresky/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dombresky/)*

@@ -1,6 +1,6 @@
 # asvany
 
-asvany is a Ambient and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Atno, Budapest on Fri, 4 Dec 2026.
+asvany is a Ambient and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Atno, Budapest on Fri, 4 Dec 2026.
 
 asvany is an ambient and electronica artist based in Hungary, with 2 gigs on soundcheck across Budapest. Often billed alongside ItsLucid, Nice Trick and TRYCE. Next up: Atno, Budapest on Fri 4 Dec.
 
@@ -18,4 +18,4 @@ asvany is an ambient and electronica artist based in Hungary, with 2 gigs on sou
 
 ItsLucid, Nice Trick, TRYCE
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/asvany/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/asvany/)*

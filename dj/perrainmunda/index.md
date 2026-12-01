@@ -1,6 +1,6 @@
 # Perra Inmunda
 
-Perra Inmunda is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Prince Charles, Berlin on Sat, 19 Dec 2026.
+Perra Inmunda is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Prince Charles, Berlin on Sat, 19 Dec 2026.
 
 Perra Inmunda is a techno and house artist based in Germany, with 83 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 17 more. Often billed alongside DJ Gigola, MCR-T and ALCATRAZ. Next up: Prince Charles, Berlin on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Perra Inmunda is a techno and house artist based in Germany, with 83 gigs on sou
 
 DJ Gigola, MCR-T, ALCATRAZ
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/perrainmunda/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/perrainmunda/)*

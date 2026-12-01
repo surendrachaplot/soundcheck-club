@@ -1,6 +1,6 @@
 # Limbo (1)
 
-Limbo (1) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sub Club Melbourne, Melbourne on Sat, 5 Dec 2026.
+Limbo (1) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sub Club Melbourne, Melbourne on Sat, 5 Dec 2026.
 
 Limbo is a techno and trance artist based in France, with 4 gigs on soundcheck across Melbourne. Often billed alongside WISER, BDE and DJ Alien. Next up: Sub Club Melbourne, Melbourne on Sat 5 Dec.
 
@@ -20,4 +20,4 @@ Limbo is a techno and trance artist based in France, with 4 gigs on soundcheck a
 
 WISER, BDE, DJ Alien
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/limbo-1/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/limbo-1/)*

@@ -1,6 +1,6 @@
 # Bored Lord
 
-Bored Lord is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Tamarack, San Francisco/Oakland on Fri, 18 Dec 2026.
+Bored Lord is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tamarack, San Francisco/Oakland on Fri, 18 Dec 2026.
 
 Bored Lord is a house and techno artist based in United States of America, with 152 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Atlanta and 43 more. Often billed alongside RITCHRD, bastiengoat and Tom Marsi. Next up: Tamarack, San Francisco/Oakland on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Bored Lord is a house and techno artist based in United States of America, with 
 
 RITCHRD, bastiengoat, Tom Marsi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/boredlord/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boredlord/)*

@@ -1,6 +1,6 @@
 # Jamz Supernova
 
-Jamz Supernova is a House and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Colour Factory, London on Fri, 18 Dec 2026.
+Jamz Supernova is a House and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Colour Factory, London on Fri, 18 Dec 2026.
 
 Jamz Supernova is a house and funk / soul artist based in United Kingdom, with 112 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 27 more. Often billed alongside Tash LC, Ezra Collective and Gilles Peterson. Next up: Colour Factory, London on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Jamz Supernova is a house and funk / soul artist based in United Kingdom, with 1
 
 Tash LC, Ezra Collective, Gilles Peterson
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jamzsupernova/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamzsupernova/)*

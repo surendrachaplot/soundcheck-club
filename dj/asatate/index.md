@@ -1,6 +1,6 @@
 # Asa Tate
 
-Asa Tate is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sneaky Pete's, Edinburgh on Sat, 12 Dec 2026.
+Asa Tate is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sneaky Pete's, Edinburgh on Sat, 12 Dec 2026.
 
 Asa Tate is a house and balearic artist based in United Kingdom, with 27 gigs on soundcheck across Berlin, Brighton, Bucharest and Edinburgh and 2 more. Often billed alongside Meg Paine, Tech Support and Zaltsman. Next up: Sneaky Pete's, Edinburgh on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Asa Tate is a house and balearic artist based in United Kingdom, with 27 gigs on
 
 Meg Paine, Tech Support, Zaltsman
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/asatate/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/asatate/)*

@@ -1,6 +1,6 @@
 # Rossi
 
-Rossi is a House and Tech House artist with 14 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Rossi is a House and Tech House artist with 14 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 Rossi is a house and tech house artist based in United Kingdom, with 260 gigs on soundcheck across Amsterdam, Auckland, Austin and Austria and 58 more. Often billed alongside Josh Baker, Enzo Siragusa and Jamback. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -36,4 +36,4 @@ Rossi is a house and tech house artist based in United Kingdom, with 260 gigs on
 
 Josh Baker, Enzo Siragusa, Jamback
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rossi/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rossi/)*

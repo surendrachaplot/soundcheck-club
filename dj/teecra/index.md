@@ -1,6 +1,6 @@
 # Teecra
 
-Teecra is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Cause, London on Sat, 5 Dec 2026.
+Teecra is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
 
 Teecra is a techno and house artist based in United Kingdom, with 59 gigs on soundcheck across Berlin, Brussels, Copenhagen and London and 1 more. Often billed alongside Riva, TEDESCO and Jaye Ward. Next up: The Cause, London on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Teecra is a techno and house artist based in United Kingdom, with 59 gigs on sou
 
 Riva, TEDESCO, Jaye Ward
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/teecra/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teecra/)*

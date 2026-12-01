@@ -1,6 +1,6 @@
 # Adult Hits
 
-Adult Hits is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - DTLA, Los Angeles on Fri, 15 Jan 2027.
+Adult Hits is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - DTLA, Los Angeles on Fri, 15 Jan 2027.
 
 Adult Hits is a house and disco artist based in United States of America, with 22 gigs on soundcheck across Chicago and Los Angeles. Often billed alongside Capes, James Axon and Club Tularosa. Next up: TBA - DTLA, Los Angeles on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ Adult Hits is a house and disco artist based in United States of America, with 2
 
 Capes, James Axon, Club Tularosa
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adulthits/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adulthits/)*

@@ -1,6 +1,6 @@
 # Rubén Secaduras
 
-Rubén Secaduras is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at OST, Berlin on Thu, 31 Dec 2026.
+Rubén Secaduras is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OST, Berlin on Thu, 31 Dec 2026.
 
 Rubén Secaduras is a techno and electronica artist based in Spain, with 25 gigs on soundcheck across Barcelona, Berlin, Lisbon and Madrid and 1 more. Often billed alongside TOM CHIESA, PATTY&SELMA and DISTORT (ES). Next up: OST, Berlin on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Rubén Secaduras is a techno and electronica artist based in Spain, with 25 gigs
 
 TOM CHIESA, PATTY&SELMA, DISTORT (ES)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rubensecaduras/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rubensecaduras/)*

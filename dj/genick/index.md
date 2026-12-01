@@ -1,6 +1,6 @@
 # Genick
 
-Genick is a Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at club asia, Tokyo on Sun, 27 Dec 2026.
+Genick is a Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at club asia, Tokyo on Sun, 27 Dec 2026.
 
 Genick is a bass and garage artist based in Japan, with 85 gigs on soundcheck across Kyoto, Osaka, Seoul and Tokyo. Often billed alongside Jacotanu, VECSILLE and SPRAYBOX. Next up: club asia, Tokyo on Sun 27 Dec.
 
@@ -25,4 +25,4 @@ Genick is a bass and garage artist based in Japan, with 85 gigs on soundcheck ac
 
 Jacotanu, VECSILLE, SPRAYBOX
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/genick/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/genick/)*

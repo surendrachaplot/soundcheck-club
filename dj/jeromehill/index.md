@@ -1,6 +1,6 @@
 # Jerome Hill
 
-Jerome Hill is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at M.O.T, London on Fri, 11 Dec 2026.
+Jerome Hill is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at M.O.T, London on Fri, 11 Dec 2026.
 
 Jerome Hill is a techno and acid artist based in United Kingdom, with 136 gigs on soundcheck across Bangkok, Barcelona, Belfast and Belgrade and 31 more. Often billed alongside Louise Plus One, Hughesee and Equinox (UK). Next up: M.O.T, London on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Jerome Hill is a techno and acid artist based in United Kingdom, with 136 gigs o
 
 Louise Plus One, Hughesee, Equinox (UK)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jeromehill/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeromehill/)*

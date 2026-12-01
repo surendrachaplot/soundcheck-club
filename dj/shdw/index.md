@@ -1,6 +1,6 @@
 # SHDW
 
-SHDW is a Techno and House artist with 14 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+SHDW is a Techno and House artist with 14 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 SHDW is a techno and house artist based in Germany, with 266 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 86 more. Often billed alongside ANNĒ, Alarico and DAX J. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -36,4 +36,4 @@ SHDW is a techno and house artist based in Germany, with 266 gigs on soundcheck 
 
 ANNĒ, Alarico, DAX J
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shdw/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shdw/)*

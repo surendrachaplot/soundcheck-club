@@ -1,6 +1,6 @@
 # NEOTIKA: LAST DANCE OF THE YEAR at Sala Muv
 
-NEOTIKA: LAST DANCE OF THE YEAR at Sala Muv on Fri 11 Dec, Madrid. 3 artists: KSAL, Naij and Yuull. Techno and Industrial. See the line-up on soundcheck.
+NEOTIKA: LAST DANCE OF THE YEAR at Sala Muv on Fri 11 Dec, Madrid. 2 artists: Naij and Yuull. Techno and Industrial. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,7 +10,6 @@ NEOTIKA: LAST DANCE OF THE YEAR at Sala Muv on Fri 11 Dec, Madrid. 3 artists: KS
 
 ## Line-up
 
-- KSAL
 - Naij
 - Yuull
 

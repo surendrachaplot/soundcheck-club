@@ -1,14 +1,15 @@
 # Adriana A
 
-Adriana A is a Pop and Club artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Cat Club, San Francisco/Oakland on Sat, 5 Dec 2026.
+Adriana A is a Pop and Club artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Cat Club, San Francisco/Oakland on Sat, 5 Dec 2026.
 
-Adriana A is a pop and club artist, with 25 gigs on soundcheck across Berlin and San Francisco/Oakland. Often billed alongside Jupiter Gatling, KEN (DE) and DJ PayPaul. Next up: Cat Club, San Francisco/Oakland on Sat 5 Dec.
+Adriana A is a pop and club artist based in United States of America, with 26 gigs on soundcheck across Berlin and San Francisco/Oakland. Often billed alongside Jupiter Gatling, KEN (DE) and Juan Del Chambo. Next up: Cat Club, San Francisco/Oakland on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Cat Club | San Francisco/Oakland |
+| Fri, 18 Dec 2026 | KitKatClub | Berlin |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Adriana A is a pop and club artist, with 25 gigs on soundcheck across Berlin and
 
 ## Shares bills with
 
-Jupiter Gatling, KEN (DE), DJ PayPaul
+Jupiter Gatling, KEN (DE), Juan Del Chambo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adrianaa/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adrianaa/)*

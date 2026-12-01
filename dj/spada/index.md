@@ -1,13 +1,14 @@
 # Spada
 
-Spada is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Culture Box, Copenhagen on Sat, 9 Jan 2027.
+Spada is a Techno and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Reactor Shanghai, Shanghai on Sat, 19 Dec 2026.
 
-Spada is a techno and progressive house artist based in Czech Republic, with 26 gigs on soundcheck across Berlin, Cologne, Copenhagen and Dubai and 8 more. Often billed alongside Caferoglu, Giuseppe Ottaviani and Hugorieri. Next up: Culture Box, Copenhagen on Sat 9 Jan.
+Spada is a techno and progressive house artist based in Czech Republic, with 27 gigs on soundcheck across Berlin, Cologne, Copenhagen and Dubai and 8 more. Often billed alongside Caferoglu, Giuseppe Ottaviani and Hugorieri. Next up: Reactor Shanghai, Shanghai on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Reactor Shanghai | Shanghai |
 | Sat, 9 Jan 2027 | Culture Box | Copenhagen |
 
 ## Recently played
@@ -25,4 +26,4 @@ Spada is a techno and progressive house artist based in Czech Republic, with 26 
 
 Caferoglu, Giuseppe Ottaviani, Hugorieri
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/spada/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spada/)*

@@ -1,6 +1,6 @@
 # Skream
 
-Skream is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Historic Virginia Key Beach Park, Miami on Thu, 3 Dec 2026.
+Skream is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Historic Virginia Key Beach Park, Miami on Thu, 3 Dec 2026.
 
 Skream is a house and techno artist based in United Kingdom, with 245 gigs on soundcheck across Amsterdam, Antwerp, Austria and Bali and 71 more. Often billed alongside Seth Troxler, Benga and DJ Tennis. Next up: Historic Virginia Key Beach Park, Miami on Thu 3 Dec.
 
@@ -33,4 +33,4 @@ Skream is a house and techno artist based in United Kingdom, with 245 gigs on so
 
 Seth Troxler, Benga, DJ Tennis
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/skream/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skream/)*

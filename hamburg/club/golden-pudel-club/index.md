@@ -1,6 +1,6 @@
 # Golden Pudel Club
 
-Golden Pudel Club is a music venue in Hamburg with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Good Planets (are hard 2 find) with DJ Heartbreak & Naomi" on Thu, 3 Dec 2026.
+Golden Pudel Club is a music venue in Hamburg with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Good Planets (are hard 2 find) with DJ Heartbreak & Naomi" on Thu, 3 Dec 2026.
 
 Golden Pudel Club is a music venue in Hamburg listed on soundcheck. 5 upcoming gigs, with line-ups including 0megavybe, Alas, beccs and Bennet (DE) and 2 more. See dates, start times and who's playing. St. Pauli Fischmarkt 27; 20359 Hamburg; Germany.
 
@@ -18,4 +18,4 @@ Golden Pudel Club is a music venue in Hamburg listed on soundcheck. 5 upcoming g
 
 St. Pauli Fischmarkt 27; 20359 Hamburg; Germany, Hamburg
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/golden-pudel-club/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/golden-pudel-club/)*

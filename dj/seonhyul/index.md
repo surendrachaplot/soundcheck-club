@@ -1,6 +1,6 @@
 # Seon Hyul
 
-Seon Hyul is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Synthasia Chamber, Seoul on Sat, 19 Dec 2026.
+Seon Hyul is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Synthasia Chamber, Seoul on Sat, 19 Dec 2026.
 
 Seon Hyul is a house and techno artist based in South Korea, with 92 gigs on soundcheck across Seoul. Often billed alongside Moeuv, DARIMI TABLE and RTRP. Next up: Synthasia Chamber, Seoul on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Seon Hyul is a house and techno artist based in South Korea, with 92 gigs on sou
 
 Moeuv, DARIMI TABLE, RTRP
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/seonhyul/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/seonhyul/)*

@@ -1,14 +1,15 @@
 # TRSSX
 
-TRSSX is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at EXIT Glasgow, Glasgow on Sat, 12 Dec 2026.
+TRSSX is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at EXIT Glasgow, Glasgow on Sat, 12 Dec 2026.
 
-TRSSX is a techno and experimental artist based in Poland, with 52 gigs on soundcheck across Athens, Düsseldorf, Edinburgh and Glasgow and 4 more. Often billed alongside Brandon Lee Vear, JayJay and Alliyah Enyo. Next up: EXIT Glasgow, Glasgow on Sat 12 Dec.
+TRSSX is a techno and experimental artist based in Poland, with 53 gigs on soundcheck across Athens, Düsseldorf, Edinburgh and Glasgow and 4 more. Often billed alongside Brandon Lee Vear, JayJay and Alliyah Enyo. Next up: EXIT Glasgow, Glasgow on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | EXIT Glasgow | Glasgow |
+| Thu, 31 Dec 2026 | EXIT Glasgow | Glasgow |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ TRSSX is a techno and experimental artist based in Poland, with 52 gigs on sound
 
 Brandon Lee Vear, JayJay, Alliyah Enyo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/trssx/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trssx/)*

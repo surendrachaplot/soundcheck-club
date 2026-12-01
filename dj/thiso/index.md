@@ -1,6 +1,6 @@
 # THISO
 
-THISO is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at La Cité Fertile, Paris on Sun, 6 Dec 2026.
+THISO is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Cité Fertile, Paris on Sun, 6 Dec 2026.
 
 THISO is a techno and trance artist based in Netherlands, with 41 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 16 more. Often billed alongside HANÀ, Niotech and 3LEEZA. Next up: La Cité Fertile, Paris on Sun 6 Dec.
 
@@ -28,4 +28,4 @@ THISO is a techno and trance artist based in Netherlands, with 41 gigs on soundc
 
 HANÀ, Niotech, 3LEEZA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thiso/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thiso/)*

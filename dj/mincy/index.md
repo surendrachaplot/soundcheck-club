@@ -1,6 +1,6 @@
 # Mincy
 
-Mincy is a Garage and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mudgeeraba Showground, Gold-coast on Sat, 27 Feb 2027.
+Mincy is a Garage and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mudgeeraba Showground, Gold-coast on Sat, 27 Feb 2027.
 
 Mincy is a garage and techno artist based in Australia, with 65 gigs on soundcheck across Barcelona, Brisbane, Bristol and Byron Bay and 10 more. Often billed alongside Killjoy, Caitlin Medcalf and Dr Dubplate. Next up: Mudgeeraba Showground, Gold Coast on Sat 27 Feb.
 
@@ -25,4 +25,4 @@ Mincy is a garage and techno artist based in Australia, with 65 gigs on soundche
 
 Killjoy, Caitlin Medcalf, Dr Dubplate
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mincy/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mincy/)*

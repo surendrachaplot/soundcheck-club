@@ -1,6 +1,6 @@
-# Half Baked x Art of Dark - NYD 2027 at NUMBER 90 LONDON
+# Half Baked x Art Of Dark - NYD 2027 at NUMBER 90 LONDON
 
-Half Baked x Art of Dark - NYD 2027 at NUMBER 90 LONDON on Fri 1 Jan, London. 10 artists: Alexander Skancke, Buddy Love, Dale Mussington and Harry McCanna and 6 more. Techno and House. See the line-up on soundcheck.
+Half Baked x Art Of Dark - NYD 2027 at NUMBER 90 LONDON on Fri 1 Jan, London. 10 artists: Alexander Skancke, Buddy Love, Dale Mussington and Harry McCanna and 6 more. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

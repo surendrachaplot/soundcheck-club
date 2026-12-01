@@ -1,14 +1,15 @@
 # Vardae
 
-Vardae is a Techno and Dub Techno artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Pillbox Beijing, Beijing on Fri, 4 Dec 2026.
+Vardae is a Techno and Dub Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Pillbox Beijing, Beijing on Fri, 4 Dec 2026.
 
-Vardae is a techno and dub techno artist based in France, with 50 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 22 more. Often billed alongside Konduku, GiGi FM and Spekki Webu. Next up: Pillbox Beijing, Beijing on Fri 4 Dec.
+Vardae is a techno and dub techno artist based in France, with 51 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 23 more. Often billed alongside Konduku, GiGi FM and Spekki Webu. Next up: Pillbox Beijing, Beijing on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Pillbox Beijing | Beijing |
+| Sat, 5 Dec 2026 | Heim Shanghai | Shanghai |
 | Fri, 11 Dec 2026 | OIL Club | Shenzhen |
 | Fri, 18 Dec 2026 | vurt. | Seoul |
 | Thu, 18 Mar 2027 | Cadavra | Madrid |
@@ -29,4 +30,4 @@ Vardae is a techno and dub techno artist based in France, with 50 gigs on soundc
 
 Konduku, GiGi FM, Spekki Webu
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vardae/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vardae/)*

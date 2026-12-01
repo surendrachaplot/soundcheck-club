@@ -1,6 +1,6 @@
 # DJ Rap
 
-DJ Rap is a Drum & Bass and Jungle artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Hootananny Brixton, London on Sat, 12 Dec 2026.
+DJ Rap is a Drum & Bass and Jungle artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hootananny Brixton, London on Sat, 12 Dec 2026.
 
 DJ Rap is a drum & bass and jungle artist based in United States of America, with 40 gigs on soundcheck across Amsterdam, Birmingham, Brighton and Bristol and 9 more. Often billed alongside Nicky Blackmarket, DJ Hype and Navigator. Next up: Hootananny Brixton, London on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ DJ Rap is a drum & bass and jungle artist based in United States of America, wit
 
 Nicky Blackmarket, DJ Hype, Navigator
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djrap/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djrap/)*

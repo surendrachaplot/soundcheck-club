@@ -1,13 +1,14 @@
 # Errol
 
-Errol is a House and Jazz artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Villa Alexandrino, Rio de Janeiro on Sat, 19 Dec 2026.
+Errol is a House and Jazz artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Matiz, Sao Paulo on Thu, 3 Dec 2026.
 
-Errol is a house and jazz artist based in United Kingdom, with 74 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 23 more. Often billed alongside Alex Rita, DTM Funk and Shy One. Next up: Villa Alexandrino, Rio de Janeiro on Sat 19 Dec.
+Errol is a house and jazz artist based in United Kingdom, with 75 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 24 more. Often billed alongside Alex Rita, DTM Funk and Shy One. Next up: Matiz, Sao Paulo on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | Matiz | Sao Paulo |
 | Sat, 19 Dec 2026 | Villa Alexandrino | Rio de Janeiro |
 
 ## Recently played
@@ -25,4 +26,4 @@ Errol is a house and jazz artist based in United Kingdom, with 74 gigs on soundc
 
 Alex Rita, DTM Funk, Shy One
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/errol/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/errol/)*

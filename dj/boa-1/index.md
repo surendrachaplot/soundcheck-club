@@ -1,6 +1,6 @@
 # BOA (1)
 
-BOA (1) is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at 93 Feet East, London on Fri, 11 Dec 2026.
+BOA (1) is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 93 Feet East, London on Fri, 11 Dec 2026.
 
 BOA is a tech house and house artist based in United Kingdom, with 20 gigs on soundcheck across Amsterdam, Ibiza, London and Malta and 1 more. Often billed alongside Olly Brady, Philip Ackowsky and SAM PHONIC. Next up: 93 Feet East, London on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ BOA is a tech house and house artist based in United Kingdom, with 20 gigs on so
 
 Olly Brady, Philip Ackowsky, SAM PHONIC
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/boa-1/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boa-1/)*

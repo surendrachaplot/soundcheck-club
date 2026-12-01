@@ -1,14 +1,14 @@
 # VYNX
 
-VYNX is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 26 Nov 2026. Next at Flash, Washington DC on Wed, 25 Nov 2026.
+VYNX is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Washington DC on Sat, 5 Dec 2026.
 
-VYNX is a house and tech house artist based in United States of America, with 47 gigs on soundcheck across Detroit, New York City, San Diego and Washington DC. Often billed alongside SPCL.K, ANNYA and Jess in the Flesh. Next up: Flash, Washington DC on Wed 25 Nov.
+VYNX is a house and tech house artist based in United States of America, with 48 gigs on soundcheck across Detroit, New York City, San Diego and Washington DC. Often billed alongside SPCL.K, ANNYA and Jess in the Flesh. Next up: TBA, Washington DC on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 25 Nov 2026 | Flash | Washington DC |
+| Sat, 5 Dec 2026 | TBA | Washington DC |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ VYNX is a house and tech house artist based in United States of America, with 47
 
 SPCL.K, ANNYA, Jess in the Flesh
 
-*Updated Thu, 26 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vynx/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vynx/)*

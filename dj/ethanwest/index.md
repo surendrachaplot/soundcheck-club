@@ -1,13 +1,14 @@
 # Ethan West
 
-Ethan West is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Baltic Market, Liverpool on Thu, 31 Dec 2026.
+Ethan West is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The BBE Store, London on Fri, 11 Dec 2026.
 
-Ethan West is a house and disco artist based in United Kingdom, with 27 gigs on soundcheck across Liverpool and London. Often billed alongside AC Groove, Davide Del Vecchio and Sy Sez. Next up: Baltic Market, Liverpool on Thu 31 Dec.
+Ethan West is a house and disco artist based in United Kingdom, with 28 gigs on soundcheck across Liverpool and London. Often billed alongside AC Groove, Davide Del Vecchio and Sy Sez. Next up: The BBE Store, London on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | The BBE Store | London |
 | Thu, 31 Dec 2026 | Baltic Market | Liverpool |
 
 ## Recently played
@@ -25,4 +26,4 @@ Ethan West is a house and disco artist based in United Kingdom, with 27 gigs on 
 
 AC Groove, Davide Del Vecchio, Sy Sez
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ethanwest/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ethanwest/)*

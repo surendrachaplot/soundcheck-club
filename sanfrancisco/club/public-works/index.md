@@ -1,6 +1,6 @@
 # Public Works
 
-Public Works is a music venue in San Francisco/Oakland with 19 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Local 500 & Public Works present: Function 500 with Pulse Finder" on Thu, 3 Dec 2026.
+Public Works is a music venue in San Francisco/Oakland with 19 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Local 500 & Public Works present: Function 500 with Pulse Finder" on Thu, 3 Dec 2026.
 
 Public Works is a music venue in San Francisco/Oakland listed on soundcheck. 19 upcoming gigs, with line-ups including AGROPOL, Alkemiss Erika, Bryn Avery and Cali Rose and 2 more. See dates, start times and who's playing. 161 Erie Street, San Francisco, CA 94103, United States.
 
@@ -23,4 +23,4 @@ Public Works is a music venue in San Francisco/Oakland listed on soundcheck. 19 
 
 161 Erie Street, San Francisco, CA 94103, United States, San Francisco/Oakland
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/public-works/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/public-works/)*

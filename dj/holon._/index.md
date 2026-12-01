@@ -1,6 +1,6 @@
 # Holon._
 
-Holon._ is a House and Club artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Grub Records, Sheffield on Fri, 4 Dec 2026.
+Holon._ is a House and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Grub Records, Sheffield on Fri, 4 Dec 2026.
 
 Holon._ is a house and club artist based in Sri Lanka, with 11 gigs on soundcheck across Sheffield. Often billed alongside Joi La Frique, Linga Sound and Sam J. Next up: Grub Records, Sheffield on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Holon._ is a house and club artist based in Sri Lanka, with 11 gigs on soundchec
 
 Joi La Frique, Linga Sound, Sam J
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/holon._/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/holon._/)*

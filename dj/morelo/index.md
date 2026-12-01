@@ -1,17 +1,18 @@
 # morelo
 
-morelo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 15 Nov 2026. Next at Stoked&stoned, Seoul on Mon, 9 Nov 2026.
+morelo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Stoked&stoned, Seoul on Thu, 3 Dec 2026.
 
-morelo is a house and techno artist based in South Korea, with 13 gigs on soundcheck across Seoul. Often billed alongside Mignon, Riskii and Nolove. Next up: Stoked&stoned, Seoul on Mon 9 Nov.
+morelo is a house and techno artist based in South Korea, with 15 gigs on soundcheck across Seoul. Often billed alongside Mignon, Nolove and Riskii. Next up: Stoked&stoned, Seoul on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Mon, 9 Nov 2026 | Stoked&stoned | Seoul |
+| Thu, 3 Dec 2026 | Stoked&stoned | Seoul |
 
 ## Recently played
 
+- Stoked&stoned, Seoul · Mon, 30 Nov 2026
 - Stoked&stoned, Seoul · Sat, 14 Nov 2026
 - Stoked&stoned, Seoul · Mon, 9 Nov 2026
 - Stoked&stoned, Seoul · Fri, 16 Oct 2026
@@ -19,10 +20,9 @@ morelo is a house and techno artist based in South Korea, with 13 gigs on soundc
 - Stoked&stoned, Seoul · Thu, 24 Sept 2026
 - Stoked&stoned, Seoul · Mon, 21 Sept 2026
 - Stoked&stoned, Seoul · Sat, 15 Aug 2026
-- Stoked&stoned, Seoul · Fri, 14 Aug 2026
 
 ## Shares bills with
 
-Mignon (2), Riskii (2), Nolove
+Mignon (2), Nolove, Riskii (2)
 
-*Updated Sun, 15 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/morelo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/morelo/)*

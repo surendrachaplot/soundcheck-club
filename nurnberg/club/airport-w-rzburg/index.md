@@ -1,6 +1,6 @@
 # Airport Würzburg
 
-Airport Würzburg is a music venue in Nürnberg with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "ZERO SIX NINE GOES AIRPORT PART II" on Fri, 4 Dec 2026.
+Airport Würzburg is a music venue in Nürnberg with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "ZERO SIX NINE GOES AIRPORT PART II" on Fri, 4 Dec 2026.
 
 Airport Würzburg is a music venue in Nürnberg listed on soundcheck. 6 upcoming gigs, with line-ups including 333CXT, AMBAM, ANN-LUX and Ben Techy and 2 more. See dates, start times and who's playing. Gattingerstr. 17; 97076 Würzburg; Germany.
 
@@ -19,4 +19,4 @@ Airport Würzburg is a music venue in Nürnberg listed on soundcheck. 6 upcoming
 
 Gattingerstr. 17; 97076 Würzburg; Germany, Nürnberg
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/nurnberg/club/airport-w-rzburg/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/nurnberg/club/airport-w-rzburg/)*

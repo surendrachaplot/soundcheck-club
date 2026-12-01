@@ -1,6 +1,6 @@
 # SupaDupaBlackBoyFly
 
-SupaDupaBlackBoyFly is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Jupiter Disco, New York City on Thu, 17 Dec 2026.
+SupaDupaBlackBoyFly is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Jupiter Disco, New York City on Thu, 17 Dec 2026.
 
 SupaDupaBlackBoyFly is a disco and house artist, with 6 gigs on soundcheck across New York City. Often billed alongside diedforthis, Cosmo (NY) and DEBONAIR. Next up: Jupiter Disco, New York City on Thu 17 Dec.
 
@@ -22,4 +22,4 @@ SupaDupaBlackBoyFly is a disco and house artist, with 6 gigs on soundcheck acros
 
 diedforthis, Cosmo (NY), DEBONAIR
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/supadupablackboyfly/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/supadupablackboyfly/)*

@@ -1,14 +1,15 @@
 # Kekeneko
 
-Kekeneko is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Vespers Club, London on Tue, 1 Dec 2026.
+Kekeneko is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Vespers Club, London on Tue, 1 Dec 2026.
 
-Kekeneko is a club and techno artist based in Japan, with 19 gigs on soundcheck across Brighton, London, Manchester and Tokyo. Often billed alongside Kop-Z, Loveblade and Seren 4 Ever. Next up: Vespers Club, London on Tue 1 Dec.
+Kekeneko is a club and techno artist based in Japan, with 20 gigs on soundcheck across Brighton, London, Manchester and Tokyo. Often billed alongside DJ mǐn, Kop-Z and Loveblade. Next up: Vespers Club, London on Tue 1 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Tue, 1 Dec 2026 | Vespers Club | London |
+| Fri, 11 Dec 2026 | M.O.T | London |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Kekeneko is a club and techno artist based in Japan, with 19 gigs on soundcheck 
 
 ## Shares bills with
 
-Kop-Z, Loveblade, Seren 4 Ever
+DJ mǐn, Kop-Z, Loveblade
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kekeneko/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kekeneko/)*

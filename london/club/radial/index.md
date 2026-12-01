@@ -1,6 +1,6 @@
 # radial
 
-radial is a music venue in London with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Tom VR b2b Hodge + Caroune + Black Prius" on Fri, 4 Dec 2026.
+radial is a music venue in London with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Tom VR b2b Hodge + Caroune + Black Prius" on Fri, 4 Dec 2026.
 
 radial is a music venue in London listed on soundcheck. 9 upcoming gigs, with line-ups including Alien Communications, Amy Cutter, Baby Rollén and Blue Method and 2 more. See dates, start times and who's playing. 39b Markfield Rd, N154QA, London, United Kingdom.
 
@@ -13,7 +13,7 @@ radial is a music venue in London listed on soundcheck. 9 upcoming gigs, with li
 | Sat, 12 Dec 2026 | theoracle with Melody & Theo Kottis | Melody RA+RE, Theo Kottis |
 | Thu, 17 Dec 2026 | grounded SOCIAL | Delay Grounds |
 | Fri, 18 Dec 2026 | Electrobar: PRZ live + Alien Communications + Cignol live + CASE | Alien Communications, Case (2), Cignol (2), PRZ |
-| Thu, 31 Dec 2026 | new years eve | Carré, Lou Nour, Pariah |
+| Thu, 31 Dec 2026 | new year's eve | Carré, Lou Nour, Pariah |
 | Fri, 15 Jan 2027 | IT'S MUTUAL | Blue Method, Jïmono |
 | Sat, 16 Jan 2027 | Soulmates | Dennis Christensen, Matt Pond, Rap Saunders |
 | Fri, 29 Jan 2027 | Solar Body w/ Cooly G, MJK, Otik | Cooly G, MJK, Otik |
@@ -22,4 +22,4 @@ radial is a music venue in London listed on soundcheck. 9 upcoming gigs, with li
 
 39b Markfield Rd, N154QA, London, United Kingdom, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/radial/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/radial/)*

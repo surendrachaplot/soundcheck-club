@@ -1,6 +1,6 @@
 # Sound and Fury
 
-Sound and Fury is a Bass and Dancehall artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sigurd CPH, Copenhagen on Sat, 19 Dec 2026.
+Sound and Fury is a Bass and Dancehall artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sigurd CPH, Copenhagen on Sat, 19 Dec 2026.
 
 Sound and Fury are a bass and dancehall duo based in Colombia, with 33 gigs on soundcheck across Copenhagen and Malmo. Often billed alongside RDG, Mbizo and DJ Lukey. Next up: Sigurd CPH, Copenhagen on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Sound and Fury are a bass and dancehall duo based in Colombia, with 33 gigs on s
 
 RDG, Mbizo, DJ Lukey
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/soundandfury/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soundandfury/)*

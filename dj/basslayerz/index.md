@@ -1,6 +1,6 @@
 # BassLayerz
 
-BassLayerz is a Drum & Bass and Jungle artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Langley Park, Perth on Fri, 1 Jan 2027.
+BassLayerz is a Drum & Bass and Jungle artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Langley Park, Perth on Fri, 1 Jan 2027.
 
 BassLayerz is a drum & bass and jungle artist based in United Kingdom, with 68 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Birmingham and 16 more. Often billed alongside Hedex, Eksman and IC3. Next up: Langley Park, Perth on Fri 1 Jan.
 
@@ -27,4 +27,4 @@ BassLayerz is a drum & bass and jungle artist based in United Kingdom, with 68 g
 
 Hedex, Eksman, IC3
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/basslayerz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/basslayerz/)*

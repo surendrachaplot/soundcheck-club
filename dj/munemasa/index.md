@@ -1,6 +1,6 @@
 # MUNEMASA
 
-MUNEMASA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Synthasia Chamber, Seoul on Sat, 19 Dec 2026.
+MUNEMASA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Synthasia Chamber, Seoul on Sat, 19 Dec 2026.
 
 MUNEMASA is a techno and house artist based in Japan, with 69 gigs on soundcheck across Seoul and Tokyo. Often billed alongside savezearth, LØST and SIGNAL (JP). Next up: Synthasia Chamber, Seoul on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ MUNEMASA is a techno and house artist based in Japan, with 69 gigs on soundcheck
 
 savezearth, LØST, SIGNAL (JP)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/munemasa/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/munemasa/)*

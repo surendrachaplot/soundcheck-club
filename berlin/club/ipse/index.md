@@ -1,6 +1,6 @@
 # Ipse
 
-Ipse is a music venue in Berlin with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "Kampground Vol. 2" on Sat, 12 Dec 2026.
+Ipse is a music venue in Berlin with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Kampground Vol. 2" on Sat, 12 Dec 2026.
 
 Ipse is a music venue in Berlin listed on soundcheck. 1 upcoming gig, with line-ups including PEACEOFHIT, ROBERT KAMP and Sassy Honey. See dates, start times and who's playing. Vor Dem Schlesischen Tor 2a, Berlin, 10997, Germany.
 
@@ -14,4 +14,4 @@ Ipse is a music venue in Berlin listed on soundcheck. 1 upcoming gig, with line-
 
 Vor Dem Schlesischen Tor 2a, Berlin, 10997, Germany, Berlin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/ipse/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/ipse/)*

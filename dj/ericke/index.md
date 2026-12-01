@@ -1,6 +1,6 @@
 # Erick E
 
-Erick E is a House and Acid artist with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Thuishaven, Amsterdam on Sat, 12 Dec 2026.
+Erick E is a House and Acid artist with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Thuishaven, Amsterdam on Sat, 12 Dec 2026.
 
 Erick E is a house and acid artist based in Netherlands, with 76 gigs on soundcheck across Amsterdam, Netherlands, Nijmegen and Rotterdam and 2 more. Often billed alongside ROOG, Alexander Koning and Lucien Foort. Next up: Thuishaven, Amsterdam on Sat 12 Dec.
 
@@ -34,4 +34,4 @@ Erick E is a house and acid artist based in Netherlands, with 76 gigs on soundch
 
 ROOG, Alexander Koning, Lucien Foort
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ericke/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ericke/)*

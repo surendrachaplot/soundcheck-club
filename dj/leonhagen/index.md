@@ -1,6 +1,6 @@
 # Leon Hagen
 
-Leon Hagen is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Der Schwarze Hase, Cologne on Fri, 1 Jan 2027.
+Leon Hagen is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Der Schwarze Hase, Cologne on Fri, 1 Jan 2027.
 
 Leon Hagen is a house and techno artist based in Germany, with 32 gigs on soundcheck across Barcelona, Berlin, Cologne and Düsseldorf and 1 more. Often billed alongside Pascal Wagner, Thalo Santana and Julian Bomm. Next up: Der Schwarze Hase, Cologne on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Leon Hagen is a house and techno artist based in Germany, with 32 gigs on soundc
 
 Pascal Wagner, Thalo Santana, Julian Bomm
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/leonhagen/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leonhagen/)*

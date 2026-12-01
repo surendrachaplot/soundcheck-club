@@ -1,6 +1,6 @@
 # Villaseñor
 
-Villaseñor is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Bodega Club, Ozumba Edoméx, Estado-de-m-xico on Fri, 18 Dec 2026.
+Villaseñor is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Bodega Club, Ozumba Edoméx, Estado-de-m-xico on Fri, 18 Dec 2026.
 
 Villaseñor is a techno and house artist based in Mexico, with 136 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 12 more. Often billed alongside Enya Botello, sadgal and Portugal. Next up: TBA - Bodega Club, Ozumba Edoméx, Estado De M Xico on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ Villaseñor is a techno and house artist based in Mexico, with 136 gigs on sound
 
 Enya Botello, sadgal, Portugal
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/villasenor/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/villasenor/)*

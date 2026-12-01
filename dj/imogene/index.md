@@ -1,6 +1,6 @@
 # Imogene
 
-Imogene is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Nyapi, Seoul on Thu, 24 Dec 2026.
+Imogene is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Nyapi, Seoul on Thu, 24 Dec 2026.
 
 Imogene is a house and disco artist based in South Korea, with 63 gigs on soundcheck across Beijing and Seoul. Often billed alongside Cozyhoon, Gyusco and Ligrye. Next up: Nyapi, Seoul on Thu 24 Dec.
 
@@ -25,4 +25,4 @@ Imogene is a house and disco artist based in South Korea, with 63 gigs on soundc
 
 Cozyhoon, Gyusco, Ligrye
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/imogene/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/imogene/)*

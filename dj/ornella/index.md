@@ -1,14 +1,13 @@
 # Ornella
 
-Ornella is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Music Station, Lisbon on Mon, 30 Nov 2026.
+Ornella is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
 
-Ornella is a techno and trance artist based in Portugal, with 134 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 27 more. Often billed alongside Madson Carpenter, Stëh and Kobosil. Next up: Music Station, Lisbon on Mon 30 Nov.
+Ornella is a techno and trance artist based in Portugal, with 134 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 27 more. Often billed alongside Madson Carpenter, Stëh and Kobosil. Next up: Zenith - Die Kulturhalle, Munich on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Mon, 30 Nov 2026 | Music Station | Lisbon |
 | Sat, 5 Dec 2026 | Zenith - Die Kulturhalle | Munich |
 | Sat, 5 Dec 2026 | Zoom Club | Frankfurt |
 | Sat, 19 Dec 2026 | Pavilhão Carlos Lopes | Lisbon |
@@ -18,6 +17,7 @@ Ornella is a techno and trance artist based in Portugal, with 134 gigs on soundc
 
 ## Recently played
 
+- Music Station, Lisbon · Mon, 30 Nov 2026
 - BASIS, Utrecht · Sat, 28 Nov 2026
 - Hans Bunte Areal, Freiburg · Sat, 14 Nov 2026
 - MÄX, Zurich · Fri, 13 Nov 2026
@@ -25,10 +25,9 @@ Ornella is a techno and trance artist based in Portugal, with 134 gigs on soundc
 - La Cubierta de Leganés, Madrid · Fri, 30 Oct 2026
 - Airport Würzburg, Nürnberg · Fri, 16 Oct 2026
 - Airport Würzburg, Nürnberg · Fri, 16 Oct 2026
-- Das Zimmer, Mannheim · Fri, 9 Oct 2026
 
 ## Shares bills with
 
 Madson Carpenter, Stëh, Kobosil
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ornella/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ornella/)*

@@ -1,6 +1,6 @@
 # Le Petit Salon
 
-Le Petit Salon is a music venue in Lyon with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Encore x Winson [All Night Long]" on Fri, 4 Dec 2026.
+Le Petit Salon is a music venue in Lyon with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Encore x Winson [All Night Long]" on Fri, 4 Dec 2026.
 
 Le Petit Salon is a music venue in Lyon listed on soundcheck. 3 upcoming gigs, with line-ups including MATRAKK, Maudux, Paraçek and The Jakob Sister. See dates, start times and who's playing. Rue de Cronstadt 69007 Lyon France.
 
@@ -16,4 +16,4 @@ Le Petit Salon is a music venue in Lyon listed on soundcheck. 3 upcoming gigs, w
 
 Rue de Cronstadt 69007 Lyon France, Lyon
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/lyon/club/le-petit-salon/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/lyon/club/le-petit-salon/)*

@@ -1,8 +1,8 @@
 # DJ Hannah
 
-DJ Hannah is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Twisted Element, Calgary on Sat, 12 Dec 2026.
+DJ Hannah is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Twisted Element, Calgary on Sat, 12 Dec 2026.
 
-DJ Hannah is a house and techno artist based in Canada, with 54 gigs on soundcheck across Amsterdam, Berlin, Calgary and Edmonton and 3 more. Often billed alongside Angel Science, INNEZZ and Mark Adam. Next up: Twisted Element, Calgary on Sat 12 Dec.
+DJ Hannah is a house and techno artist based in Canada, with 55 gigs on soundcheck across Amsterdam, Berlin, Calgary and Edmonton and 3 more. Often billed alongside Angel Science, INNEZZ and Mark Adam. Next up: Twisted Element, Calgary on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ DJ Hannah is a house and techno artist based in Canada, with 54 gigs on soundche
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Twisted Element | Calgary |
 | Fri, 18 Dec 2026 | TBA | Calgary |
+| Sat, 2 Jan 2027 | Common/UNDRGRND | Calgary |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ DJ Hannah is a house and techno artist based in Canada, with 54 gigs on soundche
 
 Angel Science, INNEZZ, Mark Adam
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djhannah/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhannah/)*

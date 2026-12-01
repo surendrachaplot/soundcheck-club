@@ -1,6 +1,6 @@
 # Jordan Brando
 
-Jordan Brando is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
+Jordan Brando is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
 
 Jordan Brando is a house and tech house artist based in Australia, with 54 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Australian Capital Territory and 16 more. Often billed alongside William Kiss, Luke Alessi and Luuk van Dijk. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
 
@@ -28,4 +28,4 @@ Jordan Brando is a house and tech house artist based in Australia, with 54 gigs 
 
 William Kiss, Luke Alessi, Luuk van Dijk
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jordanbrando/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jordanbrando/)*

@@ -1,6 +1,6 @@
 # LE KLOWN
 
-LE KLOWN is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Il Mercato Centrale, Melbourne on Sat, 5 Dec 2026.
+LE KLOWN is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Sat, 5 Dec 2026.
 
 LE KLOWN is a techno and hardcore artist based in France, with 32 gigs on soundcheck across Bangkok, Barcelona, Beijing and Bordeaux and 12 more. Often billed alongside KARELBLADE, DUNA ËDEN and Drivr. Next up: TBA - Il Mercato Centrale, Melbourne on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ LE KLOWN is a techno and hardcore artist based in France, with 32 gigs on soundc
 
 KARELBLADE, DUNA ËDEN, Drivr
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/leklown/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leklown/)*

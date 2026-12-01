@@ -1,6 +1,6 @@
 # Quest (IT)
 
-Quest (IT) is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Oddity Club, Athens on Thu, 31 Dec 2026.
+Quest (IT) is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Oddity Club, Athens on Thu, 31 Dec 2026.
 
 Quest (IT) is a house and techno artist based in Italy, with 193 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 64 more. Often billed alongside Christian AB, Adiel and Francesco Del Garda. Next up: Oddity Club, Athens on Thu 31 Dec.
 
@@ -29,4 +29,4 @@ Quest (IT) is a house and techno artist based in Italy, with 193 gigs on soundch
 
 Christian AB, Adiel, Francesco Del Garda
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/questit/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/questit/)*

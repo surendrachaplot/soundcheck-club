@@ -1,6 +1,6 @@
 # Miami Community Radio Mana Art Week Takeover 2026 at Loft 10
 
-Miami Community Radio Mana Art Week Takeover 2026 at Loft 10 on Wed 2 Dec, Miami. 3 artists: Erick Paredes, House of Pris and Nicholas G. Padilla. House and Electro. See the line-up on soundcheck.
+Miami Community Radio Mana Art Week Takeover 2026 at Loft 10 on Wed 2 Dec, Miami. 4 artists: Erick Paredes, House of Pris, Jojo.mp3 and Nicholas G. Padilla. House and Electro. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,6 +12,7 @@ Miami Community Radio Mana Art Week Takeover 2026 at Loft 10 on Wed 2 Dec, Miami
 
 - Erick Paredes
 - House of Pris
+- Jojo.mp3
 - Nicholas G. Padilla
 
 *Source: [soundcheck](https://soundcheck.club/e/2595137-miami-community-radio-mana-art-week-takeover-2026-at-loft-10/)*

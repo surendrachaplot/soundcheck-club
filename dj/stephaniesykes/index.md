@@ -1,6 +1,6 @@
 # Stephanie Sykes
 
-Stephanie Sykes is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
+Stephanie Sykes is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
 
 Stephanie Sykes is a techno and house artist based in United Kingdom, with 158 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 50 more. Often billed alongside Grace Dahl, Remco Beekwilder and Beau Didier. Next up: Tresor / Globus, Berlin on Mon 28 Dec.
 
@@ -28,4 +28,4 @@ Stephanie Sykes is a techno and house artist based in United Kingdom, with 158 g
 
 Grace Dahl, Remco Beekwilder, Beau Didier
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/stephaniesykes/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stephaniesykes/)*

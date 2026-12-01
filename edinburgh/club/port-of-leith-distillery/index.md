@@ -1,6 +1,6 @@
 # Port of Leith Distillery
 
-Port of Leith Distillery is a music venue in Edinburgh with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Habitat" on Sat, 12 Dec 2026.
+Port of Leith Distillery is a music venue in Edinburgh with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Habitat" on Sat, 12 Dec 2026.
 
 Port of Leith Distillery is a music venue in Edinburgh listed on soundcheck. 3 upcoming gigs, with line-ups including Babs Flow, David Holmes, Peacey and Shaka Loves You. See dates, start times and who's playing. 11 Whisky Quay, Edinburgh, EH6 6FH.
 
@@ -16,4 +16,4 @@ Port of Leith Distillery is a music venue in Edinburgh listed on soundcheck. 3 u
 
 11 Whisky Quay, Edinburgh, EH6 6FH, Edinburgh
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/edinburgh/club/port-of-leith-distillery/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/edinburgh/club/port-of-leith-distillery/)*

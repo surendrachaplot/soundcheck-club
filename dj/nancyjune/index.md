@@ -1,6 +1,6 @@
 # Nancy June
 
-Nancy June is a Dubstep and Jungle artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Cu, London on Sat, 9 Jan 2027.
+Nancy June is a Dubstep and Jungle artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cu, London on Sat, 9 Jan 2027.
 
 Nancy June is a dubstep and jungle artist based in United Kingdom, with 63 gigs on soundcheck across Berlin, Brighton, Bristol and Leeds and 3 more. Often billed alongside SGT Pokes, SP:MC and Neffa-T. Next up: Cu, London on Sat 9 Jan.
 
@@ -25,4 +25,4 @@ Nancy June is a dubstep and jungle artist based in United Kingdom, with 63 gigs 
 
 SGT Pokes, SP:MC, Neffa-T
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nancyjune/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nancyjune/)*

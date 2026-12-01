@@ -1,6 +1,6 @@
 # Caiano
 
-Caiano is a Electronica and Progressive House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Subcero Club, Madrid on Sun, 6 Dec 2026.
+Caiano is a Electronica and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Subcero Club, Madrid on Sun, 6 Dec 2026.
 
 Caiano is an electronica and progressive house artist based in Portugal, with 2 gigs on soundcheck across Madrid and Naples. Often billed alongside ETNA and Vice Luna. Next up: Subcero Club, Madrid on Sun 6 Dec.
 
@@ -18,4 +18,4 @@ Caiano is an electronica and progressive house artist based in Portugal, with 2 
 
 ETNA, Vice Luna
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/caiano/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caiano/)*

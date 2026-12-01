@@ -1,8 +1,8 @@
 # Bonnie Spacey
 
-Bonnie Spacey is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at fi, Cologne on Sat, 5 Dec 2026.
+Bonnie Spacey is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at fi, Cologne on Sat, 5 Dec 2026.
 
-Bonnie Spacey is a techno and house artist based in France, with 61 gigs on soundcheck across Berlin, Brussels, Cologne and Frankfurt and 8 more. Often billed alongside Franz Matthews, BOHO and gizA djs. Next up: fi, Cologne on Sat 5 Dec.
+Bonnie Spacey is a house and techno artist based in France, with 62 gigs on soundcheck across Berlin, Brussels, Cologne and Frankfurt and 8 more. Often billed alongside Franz Matthews, BOHO and gizA djs. Next up: fi, Cologne on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Bonnie Spacey is a techno and house artist based in France, with 61 gigs on soun
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | fi | Cologne |
 | Fri, 22 Jan 2027 | Crack Bellmer | Berlin |
+| Fri, 29 Jan 2027 | POPUP! | Paris |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Bonnie Spacey is a techno and house artist based in France, with 61 gigs on soun
 
 Franz Matthews, BOHO, gizA djs
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bonniespacey/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonniespacey/)*

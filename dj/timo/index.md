@@ -1,6 +1,6 @@
 # TIMO
 
-TIMO is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at PBOX STND, Tokyo on Fri, 4 Dec 2026.
+TIMO is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at PBOX STND, Tokyo on Fri, 4 Dec 2026.
 
 TIMO is a house and techno artist based in Japan, with 52 gigs on soundcheck across Bali, Berlin, Bogotá and Hanoi and 4 more. Often billed alongside Celter, Ren Yokoi and Satoshi Otsuki. Next up: PBOX STND, Tokyo on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ TIMO is a house and techno artist based in Japan, with 52 gigs on soundcheck acr
 
 Celter, Ren Yokoi, Satoshi Otsuki
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/timo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/timo/)*

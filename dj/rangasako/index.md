@@ -1,6 +1,6 @@
 # rangasako
 
-rangasako is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Circus Osaka, Osaka on Sat, 5 Dec 2026.
+rangasako is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Circus Osaka, Osaka on Sat, 5 Dec 2026.
 
 rangasako is a house and deep house artist based in Japan, with 4 gigs on soundcheck across Kyoto and Osaka. Often billed alongside Garrett David, KOTSU and MUSCLECARS. Next up: Circus Osaka, Osaka on Sat 5 Dec.
 
@@ -20,4 +20,4 @@ rangasako is a house and deep house artist based in Japan, with 4 gigs on soundc
 
 Garrett David, KOTSU, MUSCLECARS
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rangasako/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rangasako/)*

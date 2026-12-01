@@ -1,6 +1,6 @@
 # Mantra
 
-Mantra is a Jungle and Drum & Bass artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at FORGE, Sheffield on Fri, 4 Dec 2026.
+Mantra is a Jungle and Drum & Bass artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at FORGE, Sheffield on Fri, 4 Dec 2026.
 
 Mantra is a jungle and drum & bass artist based in United Kingdom, with 168 gigs on soundcheck across Amsterdam, Austria, Barcelona and Berlin and 33 more. Often billed alongside Double O, Blackeye MC and Tim Reaper. Next up: FORGE, Sheffield on Fri 4 Dec.
 
@@ -33,4 +33,4 @@ Mantra is a jungle and drum & bass artist based in United Kingdom, with 168 gigs
 
 Double O, Blackeye MC, Tim Reaper
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mantra/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mantra/)*

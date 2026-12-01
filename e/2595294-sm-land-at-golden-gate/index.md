@@ -1,6 +1,6 @@
 # Smāland at Golden Gate
 
-Smāland at Golden Gate on Thu 3 Dec, Berlin. 5 artists: Brieela, Christa K, Dizzy & Lance and Pizzicatto and 1 more. See the line-up on soundcheck.
+Smāland at Golden Gate on Thu 3 Dec, Berlin. 6 artists: Brieela, Christa K, Dizzy & Lance and le0never and 2 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -13,6 +13,7 @@ Smāland at Golden Gate on Thu 3 Dec, Berlin. 5 artists: Brieela, Christa K, Diz
 - Brieela
 - Christa K
 - Dizzy & Lance
+- le0never
 - Pizzicatto
 - Taisy
 

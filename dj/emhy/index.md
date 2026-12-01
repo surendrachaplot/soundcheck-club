@@ -1,8 +1,8 @@
 # emhy
 
-emhy is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Bossa Nova Civic Club, New York City on Tue, 5 Jan 2027.
+emhy is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bossa Nova Civic Club, New York City on Tue, 5 Jan 2027.
 
-emhy is a tech house and techno artist based in United States of America, with 1 gig on soundcheck across New York City. Often billed alongside Code Jin. Next up: Bossa Nova Civic Club, New York City on Tue 5 Jan.
+emhy is a techno and tech house artist based in United States of America, with 2 gigs on soundcheck across New York City. Often billed alongside ASTER (DJ), CYNTHESZR and Code Jin. Next up: Bossa Nova Civic Club, New York City on Tue 5 Jan.
 
 ## Upcoming shows
 
@@ -10,8 +10,12 @@ emhy is a tech house and techno artist based in United States of America, with 1
 | --- | --- | --- |
 | Tue, 5 Jan 2027 | Bossa Nova Civic Club | New York City |
 
+## Recently played
+
+- Bootleg Bar NYC, New York City · Fri, 13 Nov 2026
+
 ## Shares bills with
 
-Code Jin
+ASTER (DJ), CYNTHESZR, Code Jin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/emhy/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emhy/)*

@@ -1,14 +1,15 @@
 # Maher Daniel
 
-Maher Daniel is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
+Maher Daniel is a House and Minimal artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
 
-Maher Daniel is a house and minimal artist based in Palestine, with 115 gigs on soundcheck across Amsterdam, Atlanta, Baltimore and Barcelona and 29 more. Often billed alongside Ricardo Villalobos, Danyelino and Sonja Moonear. Next up: The Pickle, Miami on Thu 3 Dec.
+Maher Daniel is a house and minimal artist based in Palestine, with 116 gigs on soundcheck across Amsterdam, Atlanta, Baltimore and Barcelona and 29 more. Often billed alongside Ricardo Villalobos, Danyelino and Sonja Moonear. Next up: The Pickle, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | The Pickle | Miami |
+| Fri, 11 Dec 2026 | Fünk | Mexico City |
 | Sat, 12 Dec 2026 | TBA - Downtown Los Angeles | Los Angeles |
 | Fri, 1 Oct 2027 | Chinois Ibiza | Ibiza |
 
@@ -27,4 +28,4 @@ Maher Daniel is a house and minimal artist based in Palestine, with 115 gigs on 
 
 Ricardo Villalobos, Danyelino, Sonja Moonear
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maherdaniel/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maherdaniel/)*

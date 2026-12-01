@@ -1,6 +1,6 @@
 # Hugo Hoppmann
 
-Hugo Hoppmann is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at JAKI, Cologne on Fri, 25 Dec 2026.
+Hugo Hoppmann is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at JAKI, Cologne on Fri, 25 Dec 2026.
 
 Hugo Hoppmann is a house and disco artist, with 2 gigs on soundcheck across Cologne. Often billed alongside lyzanne. Next up: JAKI, Cologne on Fri 25 Dec.
 
@@ -18,4 +18,4 @@ Hugo Hoppmann is a house and disco artist, with 2 gigs on soundcheck across Colo
 
 lyzanne
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hugohoppmann/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hugohoppmann/)*

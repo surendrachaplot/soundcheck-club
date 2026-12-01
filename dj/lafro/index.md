@@ -1,6 +1,6 @@
 # LAFRO
 
-LAFRO is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Kult, Belgrade on Wed, 2 Dec 2026.
+LAFRO is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kult, Belgrade on Wed, 2 Dec 2026.
 
 LAFRO is a techno and house artist based in Serbia, with 9 gigs on soundcheck across Belgrade. Often billed alongside Flaki, Wrong Call and Ad-Hoc. Next up: Kult, Belgrade on Wed 2 Dec.
 
@@ -25,4 +25,4 @@ LAFRO is a techno and house artist based in Serbia, with 9 gigs on soundcheck ac
 
 Flaki, Wrong Call, Ad-Hoc
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lafro/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lafro/)*

@@ -1,6 +1,6 @@
 # Salvador Ricardo
 
-Salvador Ricardo is a Disco and Balearic artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Dr Morse, Melbourne on Sat, 5 Dec 2026.
+Salvador Ricardo is a Disco and Balearic artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Dr Morse, Melbourne on Sat, 5 Dec 2026.
 
 Salvador Ricardo is a disco and balearic artist based in Australia, with 10 gigs on soundcheck across Melbourne. Often billed alongside Bell Towers, Berkay Mete and DJ Luv You. Next up: Dr Morse, Melbourne on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Salvador Ricardo is a disco and balearic artist based in Australia, with 10 gigs
 
 Bell Towers, Berkay Mete, DJ Luv You
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/salvadorricardo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salvadorricardo/)*

@@ -1,6 +1,6 @@
 # Simo Cell
 
-Simo Cell is a Bass and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at OCZKI, Warsaw on Sat, 12 Dec 2026.
+Simo Cell is a Bass and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OCZKI, Warsaw on Sat, 12 Dec 2026.
 
 Simo Cell is a bass and techno artist based in France, with 140 gigs on soundcheck across Adelaide, Amsterdam, Atlanta and Barcelona and 61 more. Often billed alongside CCL, DjRUM and Abdullah Miniawy. Next up: OCZKI, Warsaw on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Simo Cell is a bass and techno artist based in France, with 140 gigs on soundche
 
 CCL, DjRUM, Abdullah Miniawy
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/simocell/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/simocell/)*

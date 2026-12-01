@@ -1,8 +1,8 @@
 # CEB (FI)
 
-CEB (FI) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Post Bar, Helsinki on Fri, 4 Dec 2026.
+CEB (FI) is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Post Bar, Helsinki on Fri, 4 Dec 2026.
 
-CEB (FI) is a techno and house artist based in Finland, with 94 gigs on soundcheck across Amsterdam, Berlin, Helsinki and Leipzig and 1 more. Often billed alongside Paula Koski, LARA SILVA and 2THEMAX. Next up: Post Bar, Helsinki on Fri 4 Dec.
+CEB (FI) is a techno and house artist based in Finland, with 95 gigs on soundcheck across Amsterdam, Berlin, Helsinki and Leipzig and 1 more. Often billed alongside Paula Koski, LARA SILVA and 2THEMAX. Next up: Post Bar, Helsinki on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ CEB (FI) is a techno and house artist based in Finland, with 94 gigs on soundche
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Post Bar | Helsinki |
 | Fri, 4 Dec 2026 | Post Bar | Helsinki |
+| Fri, 18 Dec 2026 | Kaiku | Helsinki |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ CEB (FI) is a techno and house artist based in Finland, with 94 gigs on soundche
 
 Paula Koski, LARA SILVA, 2THEMAX
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ceb-fi/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ceb-fi/)*

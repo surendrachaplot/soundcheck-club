@@ -1,6 +1,6 @@
 # The Art School
 
-The Art School is a music venue in Glasgow with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "DUB CLUB: Daddy Scotty & Hometown Sound System" on Thu, 3 Dec 2026.
+The Art School is a music venue in Glasgow with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "DUB CLUB: Daddy Scotty & Hometown Sound System" on Thu, 3 Dec 2026.
 
 The Art School is a music venue in Glasgow listed on soundcheck. 6 upcoming gigs, with line-ups including BCee, Dilemma, Egyptian Lover and Hometown Sound and 2 more. See dates, start times and who's playing. 20 Scott Street, Glasgow, G3 6RQ, Scotland, United Kingdom.
 
@@ -19,4 +19,4 @@ The Art School is a music venue in Glasgow listed on soundcheck. 6 upcoming gigs
 
 20 Scott Street, Glasgow, G3 6RQ, Scotland, United Kingdom, Glasgow
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/the-art-school/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/the-art-school/)*

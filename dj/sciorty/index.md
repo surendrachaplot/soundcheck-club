@@ -1,6 +1,6 @@
 # Sciorty
 
-Sciorty is a Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Malaga Sin City, Milan on Sun, 6 Dec 2026.
+Sciorty is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Malaga Sin City, Milan on Sun, 6 Dec 2026.
 
 Sciorty is a techno artist, with 8 gigs on soundcheck across Milan. Often billed alongside Gabriel LMRN, Soft Planet and TOP. Next up: Malaga Sin City, Milan on Sun 6 Dec.
 
@@ -24,4 +24,4 @@ Sciorty is a techno artist, with 8 gigs on soundcheck across Milan. Often billed
 
 Gabriel LMRN, Soft Planet, TOP
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sciorty/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sciorty/)*

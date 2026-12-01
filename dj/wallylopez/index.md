@@ -1,6 +1,6 @@
 # Wally Lopez
 
-Wally Lopez is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Fabrik, Madrid on Fri, 1 Jan 2027.
+Wally Lopez is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fabrik, Madrid on Fri, 1 Jan 2027.
 
 Wally Lopez is a house and tech house artist based in Spain, with 48 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Geneva and 10 more. Often billed alongside NODUS, Oscar Colorado and Anthony Godfather. Next up: Fabrik, Madrid on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Wally Lopez is a house and tech house artist based in Spain, with 48 gigs on sou
 
 NODUS, Oscar Colorado, Anthony Godfather (2)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wallylopez/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wallylopez/)*

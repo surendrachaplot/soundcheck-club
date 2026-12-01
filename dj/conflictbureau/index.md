@@ -1,6 +1,6 @@
 # CONFLICT BUREAU
 
-CONFLICT BUREAU is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Model, Nottingham on Fri, 11 Dec 2026.
+CONFLICT BUREAU is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Model, Nottingham on Fri, 11 Dec 2026.
 
 CONFLICT BUREAU is a house and acid artist based in United States of America, with 19 gigs on soundcheck across Bristol, Chicago, Detroit and London and 4 more. Often billed alongside Dretraxx, Eric Schwab and Max Daley. Next up: The Model, Nottingham on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ CONFLICT BUREAU is a house and acid artist based in United States of America, wi
 
 Dretraxx, Eric Schwab, Max Daley
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/conflictbureau/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/conflictbureau/)*

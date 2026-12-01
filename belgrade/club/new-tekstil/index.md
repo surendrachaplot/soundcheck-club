@@ -1,6 +1,6 @@
 # New Tekstil
 
-New Tekstil is a music venue in Belgrade with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "HEAT BELGRADE NY" on Thu, 31 Dec 2026.
+New Tekstil is a music venue in Belgrade with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "HEAT BELGRADE NY" on Thu, 31 Dec 2026.
 
 New Tekstil is a music venue in Belgrade listed on soundcheck. 1 upcoming gig, with line-ups including Andrew Meller. See dates, start times and who's playing. Dunavska 86, Beograd 11000, Serbia.
 
@@ -14,4 +14,4 @@ New Tekstil is a music venue in Belgrade listed on soundcheck. 1 upcoming gig, w
 
 Dunavska 86, Beograd 11000, Serbia, Belgrade
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/new-tekstil/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/new-tekstil/)*

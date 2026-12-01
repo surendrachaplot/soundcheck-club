@@ -1,6 +1,6 @@
 # Ben UFO
 
-Ben UFO is a Techno and House artist with 18 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Mexico City on Sat, 5 Dec 2026.
+Ben UFO is a Techno and House artist with 18 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Mexico City on Sat, 5 Dec 2026.
 
 Ben UFO is a techno and house artist based in United Kingdom, with 275 gigs on soundcheck across Amsterdam, Athens, Atlanta and Auckland and 82 more. Often billed alongside Helena Hauff, Ogazón and Avalon Emerson. Next up: TBA, Mexico City on Sat 5 Dec.
 
@@ -36,4 +36,4 @@ Ben UFO is a techno and house artist based in United Kingdom, with 275 gigs on s
 
 Helena Hauff, Ogazón, Avalon Emerson
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/benufo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benufo/)*

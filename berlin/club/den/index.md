@@ -1,6 +1,6 @@
 # ÆDEN
 
-ÆDEN is a music venue in Berlin with 12 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "ＬＩＬＩＴＨ ✦ 5€ PRE-SALE ✦" on Wed, 2 Dec 2026.
+ÆDEN is a music venue in Berlin with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "ＬＩＬＩＴＨ ✦ 5€ PRE-SALE ✦" on Wed, 2 Dec 2026.
 
 ÆDEN is a music venue in Berlin listed on soundcheck. 12 upcoming gigs, with line-ups including 4NOUK, Alberto Tolo, Amo (IT) and Anahita Shamsaei and 2 more. See dates, start times and who's playing. Schleusenufer 2, 10997 Berlin.
 
@@ -23,4 +23,4 @@
 
 Schleusenufer 2, 10997 Berlin, Berlin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/den/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/den/)*

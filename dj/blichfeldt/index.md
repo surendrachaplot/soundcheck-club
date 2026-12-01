@@ -1,6 +1,6 @@
 # blichfeldt
 
-blichfeldt is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Jaeger, Oslo on Sun, 27 Dec 2026.
+blichfeldt is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Jaeger, Oslo on Sun, 27 Dec 2026.
 
 blichfeldt is a house and deep house artist based in Norway, with 27 gigs on soundcheck across London and Oslo. Often billed alongside Simon Field, G-HA and Olanskii. Next up: Jaeger, Oslo on Sun 27 Dec.
 
@@ -25,4 +25,4 @@ blichfeldt is a house and deep house artist based in Norway, with 27 gigs on sou
 
 Simon Field, G-HA, Olanskii
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/blichfeldt/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blichfeldt/)*

@@ -1,6 +1,6 @@
 # Costanza
 
-Costanza is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Jasna 1, Warsaw on Fri, 4 Dec 2026.
+Costanza is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Jasna 1, Warsaw on Fri, 4 Dec 2026.
 
 Costanza is a techno and house artist based in Italy, with 50 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cologne and 13 more. Often billed alongside Hitam, Freddy K and Woody92. Next up: Jasna 1, Warsaw on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Costanza is a techno and house artist based in Italy, with 50 gigs on soundcheck
 
 Hitam, Freddy K, Woody92
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/costanza/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/costanza/)*

@@ -1,6 +1,6 @@
 # Arman John
 
-Arman John is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Distillery, Leipzig on Fri, 4 Dec 2026.
+Arman John is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Distillery, Leipzig on Fri, 4 Dec 2026.
 
 Arman John is a techno and trance artist based in Germany, with 162 gigs on soundcheck across Amsterdam, Antwerp, Basel and Belfast and 34 more. Often billed alongside Melushka, VIVUS and 5euroGoldi. Next up: Distillery, Leipzig on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Arman John is a techno and trance artist based in Germany, with 162 gigs on soun
 
 Melushka, VIVUS, 5euroGoldi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/armanjohn/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/armanjohn/)*

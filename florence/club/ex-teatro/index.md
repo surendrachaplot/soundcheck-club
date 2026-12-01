@@ -1,6 +1,6 @@
 # Ex Teatro
 
-Ex Teatro is a music venue in Florence with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "ARTAX with VINO" on Sat, 5 Dec 2026.
+Ex Teatro is a music venue in Florence with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "ARTAX with VINO" on Sat, 5 Dec 2026.
 
 Ex Teatro is a music venue in Florence listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Ex Teatro is a music venue in Florence listed on soundcheck. 1 upcoming gig. See
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | ARTAX with VINO |  |
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/florence/club/ex-teatro/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/florence/club/ex-teatro/)*

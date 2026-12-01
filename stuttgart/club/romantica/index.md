@@ -1,6 +1,6 @@
 # Romantica
 
-Romantica is a music venue in Stuttgart with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "KATZENGOLD am DONNERSTAG meets JELLYFISH KOLLEKTIV" on Thu, 3 Dec 2026.
+Romantica is a music venue in Stuttgart with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "KATZENGOLD am DONNERSTAG meets JELLYFISH KOLLEKTIV" on Thu, 3 Dec 2026.
 
 Romantica is a music venue in Stuttgart listed on soundcheck. 5 upcoming gigs, with line-ups including Alexander Maier, Anna Panilli, Enes Çakır and Femcat and 2 more. See dates, start times and who's playing. Hauptstatter Str. 40, Stuttgart.
 
@@ -18,4 +18,4 @@ Romantica is a music venue in Stuttgart listed on soundcheck. 5 upcoming gigs, w
 
 Hauptstatter Str. 40, Stuttgart, Stuttgart
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/stuttgart/club/romantica/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/stuttgart/club/romantica/)*

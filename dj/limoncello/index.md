@@ -1,6 +1,6 @@
 # Limoncello
 
-Limoncello is a Trance and Techno artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at ://about blank, Berlin on Sat, 5 Dec 2026.
+Limoncello is a Trance and Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ://about blank, Berlin on Sat, 5 Dec 2026.
 
 Limoncello is a trance and techno artist based in Germany, with 111 gigs on soundcheck across Austria, Berlin, Cologne and Dresden and 9 more. Often billed alongside alemiko, bbymeister and BENITO (DE). Next up: ://about blank, Berlin on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ Limoncello is a trance and techno artist based in Germany, with 111 gigs on soun
 
 alemiko, bbymeister, BENITO (DE)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/limoncello/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/limoncello/)*

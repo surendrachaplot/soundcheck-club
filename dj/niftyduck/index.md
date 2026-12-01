@@ -1,6 +1,6 @@
 # NiftyDuck
 
-NiftyDuck is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Soul SKG, Thessaloniki on Fri, 18 Dec 2026.
+NiftyDuck is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Soul SKG, Thessaloniki on Fri, 18 Dec 2026.
 
 NiftyDuck is a trance and techno artist based in Greece, with 2 gigs on soundcheck across London and Thessaloniki. Often billed alongside JFOX, Adela and D LAI. Next up: Soul SKG, Thessaloniki on Fri 18 Dec.
 
@@ -18,4 +18,4 @@ NiftyDuck is a trance and techno artist based in Greece, with 2 gigs on soundche
 
 JFOX, Adela, D LAI
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/niftyduck/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/niftyduck/)*

@@ -1,6 +1,6 @@
 # Nico Moreno
 
-Nico Moreno is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fortuna Hall, Prague on Sat, 5 Dec 2026.
+Nico Moreno is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fortuna Hall, Prague on Sat, 5 Dec 2026.
 
 Nico Moreno is a techno and house artist based in France, with 230 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 86 more. Often billed alongside I Hate Models, DYEN and Trym. Next up: Fortuna Hall, Prague on Sat 5 Dec.
 
@@ -33,4 +33,4 @@ Nico Moreno is a techno and house artist based in France, with 230 gigs on sound
 
 I Hate Models, DYEN, Trym
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nicomoreno/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nicomoreno/)*

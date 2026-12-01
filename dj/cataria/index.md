@@ -1,6 +1,6 @@
 # Cataria
 
-Cataria is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Vancouver on Sat, 26 Dec 2026.
+Cataria is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Vancouver on Sat, 26 Dec 2026.
 
 Cataria is a techno and house artist based in Colombia, with 48 gigs on soundcheck across Vancouver. Often billed alongside C-Star, Behrad Tehrani and DK PAU. Next up: TBA, Vancouver on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Cataria is a techno and house artist based in Colombia, with 48 gigs on soundche
 
 C-Star, Behrad Tehrani, DK PAU
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cataria/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cataria/)*

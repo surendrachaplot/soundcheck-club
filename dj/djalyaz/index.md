@@ -1,6 +1,6 @@
 # Dj Alyaz
 
-Dj Alyaz is a Grime and Dubstep artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Fuchs2, Prague on Sat, 19 Dec 2026.
+Dj Alyaz is a Grime and Dubstep artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fuchs2, Prague on Sat, 19 Dec 2026.
 
 Dj Alyaz is a grime and dubstep artist based in Czech Republic, with 29 gigs on soundcheck across Berlin, Helsinki, Prague and Riga. Often billed alongside Sir Free, JohnyM and Tereza.Pro. Next up: Fuchs2, Prague on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Dj Alyaz is a grime and dubstep artist based in Czech Republic, with 29 gigs on 
 
 Sir Free, JohnyM, Tereza.Pro
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djalyaz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djalyaz/)*

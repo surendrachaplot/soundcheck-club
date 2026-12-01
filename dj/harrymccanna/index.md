@@ -1,6 +1,6 @@
 # Harry McCanna
 
-Harry McCanna is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Sat, 12 Dec 2026.
+Harry McCanna is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at fabric, London on Sat, 12 Dec 2026.
 
 Harry McCanna is a house and tech house artist based in United Kingdom, with 143 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 22 more. Often billed alongside Sam Bangura, Dale Mussington and NorthSouth. Next up: fabric, London on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Harry McCanna is a house and tech house artist based in United Kingdom, with 143
 
 Sam Bangura, Dale Mussington, NorthSouth
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/harrymccanna/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/harrymccanna/)*

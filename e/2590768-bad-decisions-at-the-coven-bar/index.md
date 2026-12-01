@@ -1,6 +1,6 @@
-# Bad Decisions at The Coven Bar
+# BAD DECISIONS at The Coven Bar
 
-Bad Decisions at The Coven Bar on Wed 30 Dec, Berlin. House and Tech House. See the line-up on soundcheck.
+BAD DECISIONS at The Coven Bar on Wed 30 Dec, Berlin. House and Tech House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

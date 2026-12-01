@@ -1,14 +1,15 @@
 # Will Lewis
 
-Will Lewis is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Egg London, London on Sat, 26 Dec 2026.
+Will Lewis is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Egg London, London on Sat, 26 Dec 2026.
 
-Will Lewis is a techno and industrial artist based in United Kingdom, with 41 gigs on soundcheck across London and Milan. Often billed alongside Kyle E, DREIAN and Raden (UK). Next up: Egg London, London on Sat 26 Dec.
+Will Lewis is a techno and industrial artist based in United Kingdom, with 42 gigs on soundcheck across London and Milan. Often billed alongside Kyle E, DREIAN and Raden (UK). Next up: Egg London, London on Sat 26 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 26 Dec 2026 | Egg London | London |
+| Sat, 20 Feb 2027 | Egg London | London |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Will Lewis is a techno and industrial artist based in United Kingdom, with 41 gi
 
 Kyle E, DREIAN, Raden (UK)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/willlewis/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/willlewis/)*

@@ -1,6 +1,6 @@
 # SEIichiro Mitsuma
 
-SEIichiro Mitsuma is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at DeTour, Tokyo on Fri, 4 Dec 2026.
+SEIichiro Mitsuma is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at DeTour, Tokyo on Fri, 4 Dec 2026.
 
 SEIichiro Mitsuma is a techno and house artist based in Japan, with 6 gigs on soundcheck across Tokyo. Often billed alongside KASHIWAGI, Nobuharu Morimoto and 35DH-1. Next up: DeTour, Tokyo on Fri 4 Dec.
 
@@ -22,4 +22,4 @@ SEIichiro Mitsuma is a techno and house artist based in Japan, with 6 gigs on so
 
 KASHIWAGI, Nobuharu Morimoto, 35DH-1
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/seiichiromitsuma/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/seiichiromitsuma/)*

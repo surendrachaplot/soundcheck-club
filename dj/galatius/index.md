@@ -1,6 +1,6 @@
 # GALATIUS
 
-GALATIUS is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Culture Box, Copenhagen on Sat, 23 Jan 2027.
+GALATIUS is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Culture Box, Copenhagen on Sat, 23 Jan 2027.
 
 GALATIUS is a techno and house artist based in Denmark, with 4 gigs on soundcheck across Copenhagen. Often billed alongside Adrian Salcedo, Aio and Bestrawa. Next up: Culture Box, Copenhagen on Sat 23 Jan.
 
@@ -20,4 +20,4 @@ GALATIUS is a techno and house artist based in Denmark, with 4 gigs on soundchec
 
 Adrian Salcedo, Aio, Bestrawa
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/galatius/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/galatius/)*

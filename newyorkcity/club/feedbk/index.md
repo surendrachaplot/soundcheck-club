@@ -1,6 +1,6 @@
 # feedbk
 
-feedbk is a music venue in New York City with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "feedbk with Jeff Evans and Gvantsky" on Thu, 3 Dec 2026.
+feedbk is a music venue in New York City with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "feedbk with Jeff Evans and Gvantsky" on Thu, 3 Dec 2026.
 
 feedbk is a music venue in New York City listed on soundcheck. 9 upcoming gigs, with line-ups including AG (NYC), Burchan Acar, Bushwacka! and CAMILLA and 2 more. See dates, start times and who's playing. 153 Morgan Avenue.
 
@@ -22,4 +22,4 @@ feedbk is a music venue in New York City listed on soundcheck. 9 upcoming gigs, 
 
 153 Morgan Avenue, New York City
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/feedbk/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/feedbk/)*

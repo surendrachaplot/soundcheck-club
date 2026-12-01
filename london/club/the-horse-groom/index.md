@@ -1,6 +1,6 @@
 # The Horse & Groom
 
-The Horse & Groom is a music venue in London with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "The Chaka x Sade free late night party" on Fri, 4 Dec 2026.
+The Horse & Groom is a music venue in London with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "The Chaka x Sade free late night party" on Fri, 4 Dec 2026.
 
 The Horse & Groom is a music venue in London listed on soundcheck. 7 upcoming gigs, with line-ups including Lil Meesh, Mark Osborne, Mikey DJ and Neil Thornton and 1 more. See dates, start times and who's playing. 28 Curtain Road; Shoreditch; London EC2A 3NZ; United Kingdom.
 
@@ -20,4 +20,4 @@ The Horse & Groom is a music venue in London listed on soundcheck. 7 upcoming gi
 
 28 Curtain Road; Shoreditch; London EC2A 3NZ; United Kingdom, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-horse-groom/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-horse-groom/)*

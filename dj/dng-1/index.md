@@ -1,14 +1,15 @@
 # DNG (1)
 
-DNG (1) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Numm, Tokyo on Fri, 4 Dec 2026.
+DNG (1) is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Numm, Tokyo on Fri, 4 Dec 2026.
 
-DNG is a house and techno artist based in Japan, with 136 gigs on soundcheck across Berlin, Kyoto, Osaka and Tokyo. Often billed alongside Nari, KOTSU and Hayato. Next up: Numm, Tokyo on Fri 4 Dec.
+DNG is a house and techno artist based in Japan, with 137 gigs on soundcheck across Berlin, Kyoto, Osaka and Tokyo. Often billed alongside Nari, KOTSU and Hayato. Next up: Numm, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Numm | Tokyo |
+| Sat, 12 Dec 2026 | SHeLTeR | Tokyo |
 | Sat, 26 Dec 2026 | VENT | Tokyo |
 
 ## Recently played
@@ -26,4 +27,4 @@ DNG is a house and techno artist based in Japan, with 136 gigs on soundcheck acr
 
 Nari (2), KOTSU, Hayato
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dng-1/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dng-1/)*

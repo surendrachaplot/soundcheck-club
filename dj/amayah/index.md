@@ -1,6 +1,6 @@
 # AMAYAH
 
-AMAYAH is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - KING KTV, Chicago on Sat, 5 Dec 2026.
+AMAYAH is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - KING KTV, Chicago on Sat, 5 Dec 2026.
 
 AMAYAH is a techno and house artist based in United States of America, with 38 gigs on soundcheck across Atlanta, Chicago, Detroit and Los Angeles and 2 more. Often billed alongside PIP3DR3AM, Microdot and hhunter. Next up: TBA - KING KTV, Chicago on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ AMAYAH is a techno and house artist based in United States of America, with 38 g
 
 PIP3DR3AM, Microdot, hhunter
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amayah/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amayah/)*

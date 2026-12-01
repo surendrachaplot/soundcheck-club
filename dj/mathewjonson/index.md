@@ -1,8 +1,8 @@
 # Mathew Jonson
 
-Mathew Jonson is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bassiani, Tbilisi on Fri, 11 Dec 2026.
+Mathew Jonson is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bassiani, Tbilisi on Fri, 11 Dec 2026.
 
-Mathew Jonson is a techno and house artist based in Canada, with 163 gigs on soundcheck across Amsterdam, Atlanta, Bali and Barcelona and 58 more. Often billed alongside EVGHENIIA, Francesco Del Garda and O.BEE. Next up: Bassiani, Tbilisi on Fri 11 Dec.
+Mathew Jonson is a techno and house artist based in Canada, with 164 gigs on soundcheck across Amsterdam, Atlanta, Bali and Barcelona and 58 more. Often billed alongside EVGHENIIA, Francesco Del Garda and O.BEE. Next up: Bassiani, Tbilisi on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Mathew Jonson is a techno and house artist based in Canada, with 163 gigs on sou
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Bassiani | Tbilisi |
 | Fri, 18 Dec 2026 | DURO | Milan |
+| Sat, 23 Jan 2027 | Night Tales | London |
 | Fri, 19 Feb 2027 | Sala de Armas | North |
 | Thu, 26 Aug 2027 | The Garden Tisno | Croatia |
 
@@ -28,4 +29,4 @@ Mathew Jonson is a techno and house artist based in Canada, with 163 gigs on sou
 
 EVGHENIIA, Francesco Del Garda, O.BEE
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mathewjonson/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mathewjonson/)*

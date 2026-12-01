@@ -1,6 +1,6 @@
 # TIFLO
 
-TIFLO is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Toekomstmuziek, Amsterdam on Sat, 23 Jan 2027.
+TIFLO is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Toekomstmuziek, Amsterdam on Sat, 23 Jan 2027.
 
 TIFLO is a house and techno artist based in Netherlands, with 3 gigs on soundcheck across Amsterdam. Often billed alongside Baker (NL), Club Soda and MCL.. Next up: Toekomstmuziek, Amsterdam on Sat 23 Jan.
 
@@ -19,4 +19,4 @@ TIFLO is a house and techno artist based in Netherlands, with 3 gigs on soundche
 
 Baker (NL), Club Soda, MCL.
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tiflo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiflo/)*

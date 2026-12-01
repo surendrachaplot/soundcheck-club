@@ -1,6 +1,6 @@
 # BØĘRY
 
-BØĘRY is a Techno and Hardcore artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at BASIS, Utrecht on Fri, 11 Dec 2026.
+BØĘRY is a Techno and Hardcore artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at BASIS, Utrecht on Fri, 11 Dec 2026.
 
 BØĘRY is a techno and hardcore artist based in Netherlands, with 36 gigs on soundcheck across Amsterdam, Antwerp, Belgium and Berlin and 14 more. Often billed alongside Raxeller, LIEKS and BLNK. Next up: BASIS, Utrecht on Fri 11 Dec.
 
@@ -32,4 +32,4 @@ BØĘRY is a techno and hardcore artist based in Netherlands, with 36 gigs on so
 
 Raxeller, LIEKS, BLNK
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/boery/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boery/)*

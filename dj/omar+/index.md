@@ -1,6 +1,6 @@
 # Omar+
 
-Omar+ is a House and Tech House artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Omar+ is a House and Tech House artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 Omar+ is a house and tech house artist based in United Kingdom, with 87 gigs on soundcheck across Aberdeen, Amsterdam, Auckland and Barcelona and 36 more. Often billed alongside Max Dean, Obskur and Prospa. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -33,4 +33,4 @@ Omar+ is a house and tech house artist based in United Kingdom, with 87 gigs on 
 
 Max Dean, Obskur, Prospa
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/omar+/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/omar+/)*

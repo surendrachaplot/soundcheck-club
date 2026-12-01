@@ -1,6 +1,6 @@
 # Marco Bellacozza (2)
 
-Marco Bellacozza (2) is a Tech House and Downtempo artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Secret Location, Berlin on Sun, 13 Dec 2026.
+Marco Bellacozza (2) is a Tech House and Downtempo artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location, Berlin on Sun, 13 Dec 2026.
 
 Marco Bellacozza is a tech house and downtempo artist based in Italy, with 2 gigs on soundcheck across Berlin. Often billed alongside Juan Neira, Kabasa and Mila. Next up: TBA - Secret Location, Berlin on Sun 13 Dec.
 
@@ -18,4 +18,4 @@ Marco Bellacozza is a tech house and downtempo artist based in Italy, with 2 gig
 
 Juan Neira, Kabasa, Mila (4)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marcobellacozza-2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcobellacozza-2/)*

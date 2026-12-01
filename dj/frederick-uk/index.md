@@ -1,6 +1,6 @@
 # Frederick
 
-Frederick is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at People's Leisure Club, Edinburgh on Sat, 9 Jan 2027.
+Frederick is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at People's Leisure Club, Edinburgh on Sat, 9 Jan 2027.
 
 Frederick is a deep house and house artist based in United Kingdom, with 7 gigs on soundcheck across Amsterdam, Edinburgh and London. Often billed alongside Harry de Courcy, OriaBela and Rap Saunders. Next up: People's Leisure Club, Edinburgh on Sat 9 Jan.
 
@@ -23,4 +23,4 @@ Frederick is a deep house and house artist based in United Kingdom, with 7 gigs 
 
 Harry de Courcy, OriaBela, Rap Saunders
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/frederick-uk/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frederick-uk/)*

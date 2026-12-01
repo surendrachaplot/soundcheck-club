@@ -1,6 +1,6 @@
 # L.P. Rhythm
 
-L.P. Rhythm is a House and Tech House artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mint XL, Leeds on Fri, 11 Dec 2026.
+L.P. Rhythm is a House and Tech House artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mint XL, Leeds on Fri, 11 Dec 2026.
 
 L.P. Rhythm is a house and tech house artist based in United Kingdom, with 195 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Bali and 36 more. Often billed alongside Gaskin, Locky and Luuk van Dijk. Next up: Mint XL, Leeds on Fri 11 Dec.
 
@@ -33,4 +33,4 @@ L.P. Rhythm is a house and tech house artist based in United Kingdom, with 195 g
 
 Gaskin, Locky, Luuk van Dijk
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/l.p.rhythm/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/l.p.rhythm/)*

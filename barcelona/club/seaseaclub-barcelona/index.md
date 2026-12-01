@@ -1,6 +1,6 @@
 # Seaseaclub Barcelona
 
-Seaseaclub Barcelona is a music venue in Barcelona with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Alta Fidelidad x DJ Service x Chez Perros pres. Lola Haro & Kyle Toole - 20-03h - 2 stages" on Sat, 5 Dec 2026.
+Seaseaclub Barcelona is a music venue in Barcelona with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Alta Fidelidad x DJ Service x Chez Perros pres. Lola Haro & Kyle Toole - 20-03h - 2 stages" on Sat, 5 Dec 2026.
 
 Seaseaclub Barcelona is a music venue in Barcelona listed on soundcheck. 5 upcoming gigs, with line-ups including Adria (ES), Alex Garcia, Alex Neri and Althoff and 2 more. See dates, start times and who's playing. Carrer Port Esportiu, 14P, 08930 Barcelona.
 
@@ -18,4 +18,4 @@ Seaseaclub Barcelona is a music venue in Barcelona listed on soundcheck. 5 upcom
 
 Carrer Port Esportiu, 14P, 08930 Barcelona, Barcelona
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/seaseaclub-barcelona/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/seaseaclub-barcelona/)*

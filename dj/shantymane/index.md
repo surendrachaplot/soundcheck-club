@@ -1,14 +1,15 @@
 # shanty mane
 
-shanty mane is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Ground at Club Space, Miami on Thu, 3 Dec 2026.
+shanty mane is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Ground at Club Space, Miami on Thu, 3 Dec 2026.
 
-shanty mane is a house and tech house artist based in United States of America, with 46 gigs on soundcheck across Amsterdam, Detroit, Los Angeles and Mexico City and 5 more. Often billed alongside EREZ.JPG, Willy Gorgon and Jeny Michelle. Next up: The Ground at Club Space, Miami on Thu 3 Dec.
+shanty mane is a house and tech house artist based in United States of America, with 47 gigs on soundcheck across Amsterdam, Detroit, Los Angeles and Mexico City and 5 more. Often billed alongside EREZ.JPG, Willy Gorgon and Jeny Michelle. Next up: The Ground at Club Space, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | The Ground at Club Space | Miami |
+| Fri, 7 May 2027 | Sequoia National Forest | Los-angeles |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ shanty mane is a house and tech house artist based in United States of America, 
 
 EREZ.JPG, Willy Gorgon, Jeny Michelle
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shantymane/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shantymane/)*

@@ -1,6 +1,6 @@
 # Ricky Mawzlin
 
-Ricky Mawzlin is a House and Italo Disco artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mary's Bar, Pittsburgh on Sat, 5 Dec 2026.
+Ricky Mawzlin is a House and Italo Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mary's Bar, Pittsburgh on Sat, 5 Dec 2026.
 
 Ricky Mawzlin is a house and italo disco artist based in United States of America, with 70 gigs on soundcheck across Berlin, Ho Chi Minh City, London and Mexico City and 5 more. Often billed alongside Formosa, Jellyfish and smoko.world. Next up: Mary's Bar, Pittsburgh on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Ricky Mawzlin is a house and italo disco artist based in United States of Americ
 
 Formosa (1), Jellyfish, smoko.world
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rickymawzlin/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rickymawzlin/)*

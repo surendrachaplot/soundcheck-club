@@ -1,6 +1,6 @@
 # Whitenoise (PT)
 
-Whitenoise (PT) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Plano B, Porto on Sat, 26 Dec 2026.
+Whitenoise (PT) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Plano B, Porto on Sat, 26 Dec 2026.
 
 Whitenoise (PT) is a house and techno artist based in Portugal, with 45 gigs on soundcheck across Lisbon, Madrid, Porto and Valencia. Often billed alongside DJ Nox, Fragoso and Cuba (PT). Next up: Plano B, Porto on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Whitenoise (PT) is a house and techno artist based in Portugal, with 45 gigs on 
 
 DJ Nox, Fragoso, Cuba (PT)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/whitenoise-pt/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/whitenoise-pt/)*

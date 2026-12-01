@@ -1,8 +1,8 @@
 # Romy White
 
-Romy White is a Afrobeats and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mono, Rotterdam on Sat, 19 Dec 2026.
+Romy White is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mono, Rotterdam on Sat, 19 Dec 2026.
 
-Romy White is an afrobeats and baile funk artist based in France, with 1 gig on soundcheck across Rotterdam. Next up: Mono, Rotterdam on Sat 19 Dec.
+Romy White is a house and bass artist based in France, with 2 gigs on soundcheck across Paris and Rotterdam. Often billed alongside CHEF, DJ FRRR and DJ Polo. Next up: Mono, Rotterdam on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -10,4 +10,12 @@ Romy White is an afrobeats and baile funk artist based in France, with 1 gig on 
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Mono | Rotterdam |
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/romywhite/)*
+## Recently played
+
+- La Java, Paris · Tue, 10 Nov 2026
+
+## Shares bills with
+
+CHEF, DJ FRRR, DJ Polo
+
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/romywhite/)*

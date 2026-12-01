@@ -1,6 +1,6 @@
 # Turno
 
-Turno is a Drum & Bass and Jungle artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Gare Porto, Porto on Fri, 4 Dec 2026.
+Turno is a Drum & Bass and Jungle artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Gare Porto, Porto on Fri, 4 Dec 2026.
 
 Turno is a drum & bass and jungle artist based in United Kingdom, with 80 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Bangkok and 30 more. Often billed alongside Hedex, BassLayerz and Bou (UK). Next up: Gare Porto, Porto on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Turno is a drum & bass and jungle artist based in United Kingdom, with 80 gigs o
 
 Hedex, BassLayerz, Bou (UK)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/turno/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/turno/)*

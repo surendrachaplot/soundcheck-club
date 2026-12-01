@@ -1,6 +1,6 @@
 # Circolo Magnolia
 
-Circolo Magnolia is a music venue in Milan with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "Electric Wave with Noisia" on Fri, 11 Dec 2026.
+Circolo Magnolia is a music venue in Milan with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Electric Wave with Noisia" on Fri, 11 Dec 2026.
 
 Circolo Magnolia is a music venue in Milan listed on soundcheck. 1 upcoming gig, with line-ups including Drvmmer (IT) and Noisia. See dates, start times and who's playing. Via Circonvallazione Idroscalo, 20090 Segrate (MI), Italy.
 
@@ -14,4 +14,4 @@ Circolo Magnolia is a music venue in Milan listed on soundcheck. 1 upcoming gig,
 
 Via Circonvallazione Idroscalo, 20090 Segrate (MI), Italy, Milan
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/milan/club/circolo-magnolia/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/milan/club/circolo-magnolia/)*

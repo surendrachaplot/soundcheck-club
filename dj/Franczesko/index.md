@@ -1,6 +1,6 @@
 # Franczesko
 
-Franczesko is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ciało, Wroclaw on Fri, 11 Dec 2026.
+Franczesko is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ciało, Wroclaw on Fri, 11 Dec 2026.
 
 Franczesko is a house and tech house artist, with 8 gigs on soundcheck across Warsaw and Wroclaw. Often billed alongside Jellin, Easy Audio and Alarico. Next up: Ciało, Wroclaw on Fri 11 Dec.
 
@@ -24,4 +24,4 @@ Franczesko is a house and tech house artist, with 8 gigs on soundcheck across Wa
 
 Jellin, Easy Audio, Alarico
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/Franczesko/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/Franczesko/)*

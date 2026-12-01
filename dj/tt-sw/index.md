@@ -1,8 +1,8 @@
 # TT (2)
 
-TT (2) is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Weetamix, Geneva on Sat, 5 Dec 2026.
+TT (2) is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Weetamix, Geneva on Sat, 5 Dec 2026.
 
-TT is a house and deep house artist based in Switzerland, with 22 gigs on soundcheck across Geneva, Lausanne and Zurich. Often billed alongside Adolpho & Franky, Cora M. and DimSum. Next up: Weetamix, Geneva on Sat 5 Dec.
+TT is a house and deep house artist based in Switzerland, with 22 gigs on soundcheck across Geneva, Lausanne and Zurich. Often billed alongside Adolpho & Franky, Cora M and DimSum. Next up: Weetamix, Geneva on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ TT is a house and deep house artist based in Switzerland, with 22 gigs on soundc
 
 ## Shares bills with
 
-Adolpho & Franky, Cora M., DimSum
+Adolpho & Franky, Cora M, DimSum
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tt-sw/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tt-sw/)*

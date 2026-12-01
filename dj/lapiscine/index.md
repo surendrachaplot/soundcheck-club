@@ -1,6 +1,6 @@
 # la piscine
 
-la piscine is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Lab.Club, London on Thu, 3 Dec 2026.
+la piscine is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lab.Club, London on Thu, 3 Dec 2026.
 
 la piscine is a house and techno artist, with 7 gigs on soundcheck across London. Often billed alongside EWERED, MIZNIK and Misura. Next up: Lab.Club, London on Thu 3 Dec.
 
@@ -23,4 +23,4 @@ la piscine is a house and techno artist, with 7 gigs on soundcheck across London
 
 EWERED, MIZNIK, Misura
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lapiscine/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lapiscine/)*

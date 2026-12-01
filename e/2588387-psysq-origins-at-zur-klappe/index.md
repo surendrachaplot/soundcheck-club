@@ -1,6 +1,6 @@
 # psYsq - origins at Zur Klappe
 
-psYsq - origins at Zur Klappe on Sat 12 Dec, Berlin. 3 artists: Effy Michelle, Krumelur and Nnamael. Techno and Psytrance. See the line-up on soundcheck.
+psYsq - origins at Zur Klappe on Sat 12 Dec, Berlin. 4 artists: 3-phasen-depot, Effy Michelle, Krumelur and Nnamael. Techno and Psytrance. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ psYsq - origins at Zur Klappe on Sat 12 Dec, Berlin. 3 artists: Effy Michelle, K
 
 ## Line-up
 
+- 3-phasen-depot
 - Effy Michelle
 - Krumelur
 - Nnamael

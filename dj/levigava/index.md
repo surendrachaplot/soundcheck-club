@@ -1,8 +1,8 @@
 # Levi Gava
 
-Levi Gava is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Turbina, Budapest on Thu, 3 Dec 2026.
+Levi Gava is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Turbina, Budapest on Thu, 3 Dec 2026.
 
-Levi Gava is a house and techno artist based in Hungary, with 5 gigs on soundcheck across Budapest. Often billed alongside AIRKEY, some1 and Baron. Next up: Turbina, Budapest on Thu 3 Dec.
+Levi Gava is a house and techno artist based in Hungary, with 6 gigs on soundcheck across Budapest. Often billed alongside AIRKEY, some1 and Baron. Next up: Turbina, Budapest on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -16,9 +16,10 @@ Levi Gava is a house and techno artist based in Hungary, with 5 gigs on soundche
 ## Recently played
 
 - Turbina, Budapest · Thu, 12 Nov 2026
+- Vektor - The Klub, Budapest · Sat, 7 Nov 2026
 
 ## Shares bills with
 
 AIRKEY, some1, Baron
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/levigava/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/levigava/)*

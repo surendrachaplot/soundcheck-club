@@ -1,6 +1,6 @@
 # Soul of Sydney OPEN AIR feat. Kenny Dope (NYC Hip Hop & House Icon) at The Greenwood Hotel
 
-Soul of Sydney OPEN AIR feat. Kenny Dope (NYC Hip Hop & House Icon) at The Greenwood Hotel on Sun 28 Feb, Sydney. 3 artists: Kenny Dope, Phil Toke and Soul of Sydney. See the line-up on soundcheck.
+Soul of Sydney OPEN AIR feat. Kenny Dope (NYC Hip Hop & House Icon) at The Greenwood Hotel on Sun 28 Feb, Sydney. 3 artists: Kenny Dope, Phil Toke and Soul of Sydney. House and Disco. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

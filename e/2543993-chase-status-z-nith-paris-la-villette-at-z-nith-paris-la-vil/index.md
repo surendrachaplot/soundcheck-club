@@ -1,6 +1,6 @@
 # Chase & Status @ Zénith Paris - La Villette at Zénith Paris - La Villette
 
-Chase & Status @ Zénith Paris - La Villette on Sun 28 Feb, Paris. 1 artist: Chase & Status. See the line-up on soundcheck.
+Chase & Status @ Zénith Paris - La Villette on Sun 28 Feb, Paris. 1 artist: Chase & Status. Drum & Bass and Electro. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

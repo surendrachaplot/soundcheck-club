@@ -1,8 +1,8 @@
 # Headache
 
-Headache is a Electronica and Downtempo artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Phonox, London on Wed, 2 Dec 2026.
+Headache is a Electronica and Pop artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Phonox, London on Wed, 2 Dec 2026.
 
-Headache is an electronica and downtempo artist based in United Kingdom, with 4 gigs on soundcheck across Chicago, London and Miami. Often billed alongside AMR*, Vegyn and Madeline (UK). Next up: Phonox, London on Wed 2 Dec.
+Headache is an electronica and pop artist based in United Kingdom, with 7 gigs on soundcheck across Chicago, London, Miami and Paris and 2 more. Often billed alongside Vegyn, AMR* and Arca. Next up: Phonox, London on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -15,9 +15,12 @@ Headache is an electronica and downtempo artist based in United Kingdom, with 4 
 - The Ground at Club Space, Miami · Sun, 22 Nov 2026
 - Outset, Chicago · Fri, 20 Nov 2026
 - smartbar, Chicago · Fri, 20 Nov 2026
+- Mooi Space, Toronto · Sat, 7 Nov 2026
+- Elysée Montmartre, Paris · Mon, 2 Nov 2026
+- Lingotto Fiere, Turin · Thu, 29 Oct 2026
 
 ## Shares bills with
 
-AMR*, Vegyn, Madeline (UK)
+Vegyn, AMR*, Arca
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/headache/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/headache/)*

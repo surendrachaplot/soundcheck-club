@@ -1,6 +1,6 @@
-# CHARITY RAVE: ILM with August Kind, DJ Dings & Tim Rausch, NSLZ, Julia Wulf, Xetex at PKH Warehouse
+# CHARITY RAVE: ILM with August Kind, DJ Dings & Tim Rausch, NSLZ, Julia Wulf, XETEX at PKH Warehouse
 
-CHARITY RAVE: ILM with August Kind, DJ Dings & Tim Rausch, NSLZ, Julia Wulf, Xetex at PKH Warehouse on Fri 18 Dec, Berlin. 10 artists: August Kind, DJ Dings, DJ Jetset and EZA (DE) and 6 more. Trance. See the line-up on soundcheck.
+CHARITY RAVE: ILM with August Kind, DJ Dings & Tim Rausch, NSLZ, Julia Wulf, XETEX at PKH Warehouse on Fri 18 Dec, Berlin. 10 artists: August Kind, DJ Dings, DJ Jetset and EZA (DE) and 6 more. Trance. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

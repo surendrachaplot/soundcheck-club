@@ -1,6 +1,6 @@
 # KAZUYO
 
-KAZUYO is a New Wave and Ambient artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Cafe&diner ｽﾀｼﾞｵ, Tokyo on Mon, 7 Dec 2026.
+KAZUYO is a New Wave and Ambient artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cafe&diner ｽﾀｼﾞｵ, Tokyo on Mon, 7 Dec 2026.
 
 KAZUYO is a new wave and ambient artist, with 2 gigs on soundcheck across Tokyo. Often billed alongside Itti and Shiba. Next up: Cafe&diner ｽﾀｼﾞｵ, Tokyo on Mon 7 Dec.
 
@@ -18,4 +18,4 @@ KAZUYO is a new wave and ambient artist, with 2 gigs on soundcheck across Tokyo.
 
 Itti, Shiba
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kazuyo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kazuyo/)*

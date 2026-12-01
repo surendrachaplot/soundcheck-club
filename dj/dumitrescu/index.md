@@ -1,6 +1,6 @@
 # DumitrEscu
 
-DumitrEscu is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Platforma Wolff, Bucharest on Sat, 26 Dec 2026.
+DumitrEscu is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Platforma Wolff, Bucharest on Sat, 26 Dec 2026.
 
 DumitrEscu is a house and techno artist based in Romania, with 37 gigs on soundcheck across Amsterdam, Belgrade, Berlin and Bucharest and 7 more. Often billed alongside Mihnea Rog, Priku and Arapu. Next up: Platforma Wolff, Bucharest on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ DumitrEscu is a house and techno artist based in Romania, with 37 gigs on soundc
 
 Mihnea Rog, Priku, Arapu
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dumitrescu/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dumitrescu/)*

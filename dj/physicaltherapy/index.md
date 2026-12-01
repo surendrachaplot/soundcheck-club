@@ -1,8 +1,8 @@
 # Physical Therapy
 
-Physical Therapy is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at BIKO, Milan on Fri, 4 Dec 2026.
+Physical Therapy is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at BIKO, Milan on Fri, 4 Dec 2026.
 
-Physical Therapy is a techno and house artist based in United States of America, with 156 gigs on soundcheck across Amsterdam, Beijing, Berlin and Boston and 31 more. Often billed alongside Michael Magnan, Fatherhood and Lauren Flax. Next up: BIKO, Milan on Fri 4 Dec.
+Physical Therapy is a techno and house artist based in United States of America, with 157 gigs on soundcheck across Amsterdam, Beijing, Berlin and Boston and 31 more. Often billed alongside Michael Magnan, Fatherhood and Lauren Flax. Next up: BIKO, Milan on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -14,16 +14,16 @@ Physical Therapy is a techno and house artist based in United States of America,
 ## Recently played
 
 - House of Yes, New York City · Sat, 21 Nov 2026
+- BIKO, Milan · Wed, 4 Nov 2026
 - public records, New York City · Sun, 1 Nov 2026
 - TBA -  Secret Location, New York City · Sat, 31 Oct 2026
 - Refuge, New York City · Fri, 23 Oct 2026
 - crobar, Cleveland · Sat, 5 Sept 2026
 - public records, New York City · Sat, 22 Aug 2026
 - TBA - Downtown LA, Los Angeles · Sat, 15 Aug 2026
-- Green Room NYC, New York City · Sat, 1 Aug 2026
 
 ## Shares bills with
 
 Michael Magnan, Fatherhood, Lauren Flax
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/physicaltherapy/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/physicaltherapy/)*

@@ -1,8 +1,8 @@
 # Kasper Marott
 
-Kasper Marott is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Ankali & Planeta Za, Prague on Thu, 31 Dec 2026.
+Kasper Marott is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ankali & Planeta Za, Prague on Thu, 31 Dec 2026.
 
-Kasper Marott is a techno and trance artist based in Denmark, with 174 gigs on soundcheck across Amsterdam, Auckland, Barcelona and Berlin and 27 more. Often billed alongside Audrey Danza, Téa and Martin Gilleshøj. Next up: Ankali & Planeta Za, Prague on Thu 31 Dec.
+Kasper Marott is a techno and trance artist based in Denmark, with 175 gigs on soundcheck across Amsterdam, Auckland, Barcelona and Berlin and 27 more. Often billed alongside Audrey Danza, Téa and Martin Gilleshøj. Next up: Ankali & Planeta Za, Prague on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Kasper Marott is a techno and trance artist based in Denmark, with 174 gigs on s
 | --- | --- | --- |
 | Thu, 31 Dec 2026 | Ankali & Planeta Za | Prague |
 | Fri, 1 Jan 2027 | Backsteinboot | Berlin |
+| Wed, 28 Jul 2027 | Ungdomsøen | Copenhagen |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Kasper Marott is a techno and trance artist based in Denmark, with 174 gigs on s
 
 Audrey Danza, Téa, Martin Gilleshøj
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kaspermarott/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaspermarott/)*

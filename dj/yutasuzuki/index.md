@@ -1,6 +1,6 @@
 # Yuta Suzuki
 
-Yuta Suzuki is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mitsuki, Tokyo on Sat, 5 Dec 2026.
+Yuta Suzuki is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mitsuki, Tokyo on Sat, 5 Dec 2026.
 
 Yuta Suzuki is a techno and house artist based in Japan, with 24 gigs on soundcheck across Osaka, Tokyo and Warsaw. Often billed alongside Shingo, Atsuki and Chihoshi. Next up: Mitsuki, Tokyo on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Yuta Suzuki is a techno and house artist based in Japan, with 24 gigs on soundch
 
 Shingo, Atsuki, Chihoshi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yutasuzuki/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yutasuzuki/)*

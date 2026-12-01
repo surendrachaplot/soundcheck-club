@@ -1,20 +1,20 @@
 # Sister System
 
-Sister System is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Jolene Downtown Miami, Miami on Mon, 30 Nov 2026.
+Sister System is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
-Sister System is a techno and house artist based in United States of America, with 74 gigs on soundcheck across Chicago, Denver, Medellin and Miami and 1 more. Often billed alongside Coffintexts, Jonny From Space and Bakke. Next up: Jolene Downtown Miami, Miami on Mon 30 Nov.
+Sister System is a techno and house artist based in United States of America, with 74 gigs on soundcheck across Chicago, Denver, Medellin and Miami and 1 more. Often billed alongside Coffintexts, Jonny From Space and Bakke. Next up: Factory Town, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Mon, 30 Nov 2026 | Jolene Downtown Miami | Miami |
 | Wed, 2 Dec 2026 | Factory Town | Miami |
 | Thu, 3 Dec 2026 | The Ground at Club Space | Miami |
 | Fri, 4 Dec 2026 | Factory Town | Miami |
 
 ## Recently played
 
+- Jolene Downtown Miami, Miami · Mon, 30 Nov 2026
 - Club Space Miami, Miami · Sat, 14 Nov 2026
 - Dead Letter No. 9, New York City · Sat, 24 Oct 2026
 - Club Space Miami, Miami · Fri, 23 Oct 2026
@@ -22,10 +22,9 @@ Sister System is a techno and house artist based in United States of America, wi
 - Jolene Downtown Miami, Miami · Thu, 15 Oct 2026
 - Floyd, Miami · Sat, 19 Sept 2026
 - Jolene Downtown Miami, Miami · Fri, 18 Sept 2026
-- Jolene Downtown Miami, Miami · Thu, 17 Sept 2026
 
 ## Shares bills with
 
 Coffintexts, Jonny From Space, Bakke
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sistersystem/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sistersystem/)*

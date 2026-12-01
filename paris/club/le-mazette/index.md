@@ -1,17 +1,17 @@
 # Le Mazette
 
-Le Mazette is a music venue in Paris with 1 upcoming gig listed on soundcheck as of Fri, 23 Oct 2026. The next is "La Grande Fête Pour L'anniversaire De La Patronne " on Sat, 24 Oct 2026.
+Le Mazette is a music venue in Paris with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Brunch On The Moon E.P Release Party" on Fri, 4 Dec 2026.
 
-Le Mazette is a music venue in Paris listed on soundcheck. 1 upcoming gig, with line-ups including PHonolith (FR). See dates, start times and who's playing. 69 Port de la Rapée.
+Le Mazette is a music venue in Paris listed on soundcheck. 1 upcoming gig, with line-ups including C.LYYA, Georges and Larry Houl. See dates, start times and who's playing. 69 Port de la Rapée.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 24 Oct 2026 | La Grande Fête Pour L'anniversaire De La Patronne  | PHonolith (FR) |
+| Fri, 4 Dec 2026 | Brunch On The Moon E.P Release Party | C.LYYA, Georges, Larry Houl |
 
 ## Address
 
 69 Port de la Rapée, Paris
 
-*Updated Fri, 23 Oct 2026 · source: [soundcheck](https://soundcheck.club/paris/club/le-mazette/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/le-mazette/)*

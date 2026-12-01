@@ -1,6 +1,6 @@
 # Daura
 
-Daura is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Secret Location DTLA , Los Angeles on Fri, 4 Dec 2026.
+Daura is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location DTLA , Los Angeles on Fri, 4 Dec 2026.
 
 Daura is a techno and house artist based in Canada, with 69 gigs on soundcheck across Amsterdam, Berlin, Brussels and Düsseldorf and 26 more. Often billed alongside Moaad BKR, Mr. Murray and ATEQ. Next up: TBA - Secret Location DTLA , Los Angeles on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Daura is a techno and house artist based in Canada, with 69 gigs on soundcheck a
 
 Moaad BKR, Mr. Murray, ATEQ
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/daura/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daura/)*

@@ -1,8 +1,8 @@
 # Annigato
 
-Annigato is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Käärmeenpesä, Helsinki on Thu, 31 Dec 2026.
+Annigato is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Käärmeenpesä, Helsinki on Thu, 31 Dec 2026.
 
-Annigato is an electronic artist based in Finland, with 1 gig on soundcheck across Helsinki. Often billed alongside Nikolucky, P o B and Rawbert. Next up: Käärmeenpesä, Helsinki on Thu 31 Dec.
+Annigato is a techno and trance artist based in Finland, with 2 gigs on soundcheck across Helsinki. Often billed alongside Lionize, Nikolucky and ORYMA. Next up: Käärmeenpesä, Helsinki on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -10,8 +10,12 @@ Annigato is an electronic artist based in Finland, with 1 gig on soundcheck acro
 | --- | --- | --- |
 | Thu, 31 Dec 2026 | Käärmeenpesä | Helsinki |
 
+## Recently played
+
+- Delgalleria - Espa, Helsinki · Sat, 21 Nov 2026
+
 ## Shares bills with
 
-Nikolucky, P o B, Rawbert
+Lionize, Nikolucky, ORYMA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/annigato/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/annigato/)*

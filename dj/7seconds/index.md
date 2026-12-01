@@ -1,6 +1,6 @@
 # 7seconds
 
-7seconds is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Karmen Camina, Strasbourg on Sat, 12 Dec 2026.
+7seconds is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Karmen Camina, Strasbourg on Sat, 12 Dec 2026.
 
 7seconds is a techno and electro artist based in France, with 1 gig on soundcheck across Strasbourg. Often billed alongside Angel D'lite, Clarence Rise and Sansibar. Next up: Karmen Camina, Strasbourg on Sat 12 Dec.
 
@@ -14,4 +14,4 @@
 
 Angel D'lite, Clarence Rise, Sansibar
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/7seconds/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/7seconds/)*

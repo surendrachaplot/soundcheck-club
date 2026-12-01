@@ -1,6 +1,6 @@
 # John Bryars
 
-John Bryars is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - DTLA, Los Angeles on Fri, 4 Dec 2026.
+John Bryars is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - DTLA, Los Angeles on Fri, 4 Dec 2026.
 
 John Bryars is a techno and house artist based in United States of America, with 19 gigs on soundcheck across Los Angeles, New York City, San Diego and San Francisco/Oakland. Often billed alongside Katie Rex, Annika Wolfe and Corey Sizemore. Next up: TBA - DTLA, Los Angeles on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ John Bryars is a techno and house artist based in United States of America, with
 
 Katie Rex, Annika Wolfe, Corey Sizemore
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/johnbryars/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johnbryars/)*

@@ -1,6 +1,6 @@
 # Dirty Channels
 
-Dirty Channels is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Twiga Milano, Milan on Thu, 3 Dec 2026.
+Dirty Channels is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Twiga Milano, Milan on Thu, 3 Dec 2026.
 
 Dirty Channels is a house and disco artist based in Italy, with 111 gigs on soundcheck across Amsterdam, Barcelona, Bologna and Brazil and 17 more. Often billed alongside Eternal Love, DJLMP and Bugsy. Next up: Twiga Milano, Milan on Thu 3 Dec.
 
@@ -27,4 +27,4 @@ Dirty Channels is a house and disco artist based in Italy, with 111 gigs on soun
 
 Eternal Love, DJLMP, Bugsy
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dirtychannels/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dirtychannels/)*

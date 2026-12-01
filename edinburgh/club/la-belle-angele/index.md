@@ -1,6 +1,6 @@
 # La Belle Angele
 
-La Belle Angele is a music venue in Edinburgh with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Jackhammer 25 Years - Neil Landstrumm, Gary Beck, Co-Accused, Keyte, WolfJazz" on Tue, 29 Dec 2026.
+La Belle Angele is a music venue in Edinburgh with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Jackhammer 25 Years - Neil Landstrumm, Gary Beck, Co-Accused, Keyte, WolfJazz" on Tue, 29 Dec 2026.
 
 La Belle Angele is a music venue in Edinburgh listed on soundcheck. 3 upcoming gigs, with line-ups including Chris Astrojazz, Co-Accused, Darrell Pulse and DAX J and 2 more. See dates, start times and who's playing. 11 Hasties Close, Edinburgh, EH1 1HJ, Scotland, United Kingdom.
 
@@ -16,4 +16,4 @@ La Belle Angele is a music venue in Edinburgh listed on soundcheck. 3 upcoming g
 
 11 Hasties Close, Edinburgh, EH1 1HJ, Scotland, United Kingdom, Edinburgh
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/edinburgh/club/la-belle-angele/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/edinburgh/club/la-belle-angele/)*

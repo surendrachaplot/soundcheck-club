@@ -1,17 +1,18 @@
 # PADERKID
 
-PADERKID is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Fri, 27 Nov 2026. Next at KitKatClub, Berlin on Fri, 27 Nov 2026.
+PADERKID is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at KitKatClub, Berlin on Fri, 18 Dec 2026.
 
-PADERKID is a house and techno artist based in Germany, with 56 gigs on soundcheck across Berlin. Often billed alongside KEN (DE), Chris Bekker and DJ PayPaul. Next up: KitKatClub, Berlin on Fri 27 Nov.
+PADERKID is a house and techno artist based in Germany, with 57 gigs on soundcheck across Berlin. Often billed alongside KEN (DE), Chris Bekker and DJ PayPaul. Next up: KitKatClub, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | KitKatClub | Berlin |
+| Fri, 18 Dec 2026 | KitKatClub | Berlin |
 
 ## Recently played
 
+- KitKatClub, Berlin · Fri, 27 Nov 2026
 - PKH Warehouse, Berlin · Fri, 2 Oct 2026
 - Cassiopeia, Berlin · Sat, 26 Sept 2026
 - KitKatClub, Berlin · Fri, 25 Sept 2026
@@ -19,10 +20,9 @@ PADERKID is a house and techno artist based in Germany, with 56 gigs on soundche
 - KitKatClub, Berlin · Fri, 24 Jul 2026
 - KitKatClub, Berlin · Fri, 24 Apr 2026
 - Cassiopeia, Berlin · Sat, 28 Feb 2026
-- KitKatClub, Berlin · Fri, 27 Feb 2026
 
 ## Shares bills with
 
 KEN (DE), Chris Bekker, DJ PayPaul
 
-*Updated Fri, 27 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/paderkid/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paderkid/)*

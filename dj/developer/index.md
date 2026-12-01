@@ -1,6 +1,6 @@
 # Developer
 
-Developer is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
+Developer is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
 
 Developer is a techno and acid artist based in United States of America, with 68 gigs on soundcheck across Amsterdam, Athens, Belgrade and Berlin and 17 more. Often billed alongside Aztekan, Jeff Mills and Nick Dagher. Next up: Tresor / Globus, Berlin on Mon 28 Dec.
 
@@ -14,7 +14,7 @@ Developer is a techno and acid artist based in United States of America, with 68
 
 ## Recently played
 
-- The Bankle, Detroit · Sat, 21 Nov 2026
+- TBA, Detroit · Sat, 21 Nov 2026
 - Hizz Lounge, Detroit · Sat, 7 Nov 2026
 - Eden NYC, New York City · Sun, 1 Nov 2026
 - TBA, Detroit · Fri, 30 Oct 2026
@@ -27,4 +27,4 @@ Developer is a techno and acid artist based in United States of America, with 68
 
 Aztekan, Jeff Mills, Nick Dagher
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/developer/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/developer/)*

@@ -1,6 +1,6 @@
 # Arts Club
 
-Arts Club is a music venue in Liverpool with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Harder Disorder: Intimate Hard Rave with 333CXT KXD STEVIE" on Fri, 4 Dec 2026.
+Arts Club is a music venue in Liverpool with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Harder Disorder: Intimate Hard Rave with 333CXT KXD STEVIE" on Fri, 4 Dec 2026.
 
 Arts Club is a music venue in Liverpool listed on soundcheck. 3 upcoming gigs, with line-ups including 333CXT, Luke Alessi and The Trip. See dates, start times and who's playing. 90 Seel Street; Liverpool; L1 4BH; United Kingdom.
 
@@ -16,4 +16,4 @@ Arts Club is a music venue in Liverpool listed on soundcheck. 3 upcoming gigs, w
 
 90 Seel Street; Liverpool; L1 4BH; United Kingdom, Liverpool
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/liverpool/club/arts-club/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/liverpool/club/arts-club/)*

@@ -1,14 +1,15 @@
 # Auntie Chanel
 
-Auntie Chanel is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Paris Bar, Detroit on Sat, 12 Dec 2026.
+Auntie Chanel is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Paris Bar, Detroit on Sat, 12 Dec 2026.
 
-Auntie Chanel is a techno and electro artist based in United States of America, with 134 gigs on soundcheck across Detroit, Pittsburgh and Seattle. Often billed alongside Sapphyre, Cherriel and Gallons. Next up: Paris Bar, Detroit on Sat 12 Dec.
+Auntie Chanel is a techno and electro artist based in United States of America, with 135 gigs on soundcheck across Detroit, Pittsburgh and Seattle. Often billed alongside Sapphyre, Cherriel and Gallons. Next up: Paris Bar, Detroit on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Paris Bar | Detroit |
+| Sat, 13 Feb 2027 | Paris Bar | Detroit |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Auntie Chanel is a techno and electro artist based in United States of America, 
 
 Sapphyre, Cherriel, Gallons
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/auntiechanel/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/auntiechanel/)*

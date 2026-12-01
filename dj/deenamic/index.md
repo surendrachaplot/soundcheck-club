@@ -1,17 +1,18 @@
 # Deenamic
 
-Deenamic is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 18 Nov 2026. Next at Say No More Madrid, Madrid on Fri, 20 Nov 2026.
+Deenamic is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Oven Club, Valencia on Fri, 11 Dec 2026.
 
-Deenamic is a house and deep house artist based in Spain, with 5 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Rafa Santos, ANIMANUEL and DJ Gostoso. Next up: Say No More Madrid, Madrid on Fri 20 Nov.
+Deenamic is a house and deep house artist based in Spain, with 6 gigs on soundcheck across Barcelona, Madrid and Valencia. Often billed alongside Rafa Santos, ANIMANUEL and Ariezzz. Next up: Oven Club, Valencia on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 20 Nov 2026 | Say No More Madrid | Madrid |
+| Fri, 11 Dec 2026 | Oven Club | Valencia |
 
 ## Recently played
 
+- Say No More Madrid, Madrid · Fri, 20 Nov 2026
 - Cadavra, Madrid · Sat, 18 Jul 2026
 - TBA - Mansion Near Plaza Catalunya, Barcelona · Sun, 31 May 2026
 - Specka, Madrid · Sat, 10 May 2025
@@ -19,6 +20,6 @@ Deenamic is a house and deep house artist based in Spain, with 5 gigs on soundch
 
 ## Shares bills with
 
-Rafa Santos, ANIMANUEL, DJ Gostoso
+Rafa Santos, ANIMANUEL, Ariezzz
 
-*Updated Wed, 18 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/deenamic/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deenamic/)*

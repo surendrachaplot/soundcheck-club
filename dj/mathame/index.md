@@ -1,6 +1,6 @@
 # Mathame
 
-Mathame is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Demo Room, Toronto on Fri, 4 Dec 2026.
+Mathame is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Demo Room, Toronto on Fri, 4 Dec 2026.
 
 Mathame is a techno and house artist based in Italy, with 181 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 51 more. Often billed alongside Lyke, Olympe and KAS:ST. Next up: Demo Room, Toronto on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Mathame is a techno and house artist based in Italy, with 181 gigs on soundcheck
 
 Lyke, Olympe, KAS:ST
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mathame/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mathame/)*

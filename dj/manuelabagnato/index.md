@@ -1,6 +1,6 @@
 # Manuela Bagnato
 
-Manuela Bagnato is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Lime Milano, Milan on Sat, 12 Dec 2026.
+Manuela Bagnato is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lime Milano, Milan on Sat, 12 Dec 2026.
 
 Manuela Bagnato is a techno and acid artist based in Italy, with 3 gigs on soundcheck across Milan. Often billed alongside Ari Denaro, Obi Baby and AIN'T GEORGE. Next up: Lime Milano, Milan on Sat 12 Dec.
 
@@ -19,4 +19,4 @@ Manuela Bagnato is a techno and acid artist based in Italy, with 3 gigs on sound
 
 Ari Denaro, Obi Baby, AIN'T GEORGE
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/manuelabagnato/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manuelabagnato/)*

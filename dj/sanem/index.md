@@ -1,6 +1,6 @@
 # SANEM
 
-SANEM is a Techno and Afro House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Cocoricò, North on Thu, 31 Dec 2026.
+SANEM is a Techno and Afro House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cocoricò, North on Thu, 31 Dec 2026.
 
 SANEM is a techno and afro house artist based in Switzerland, with 27 gigs on soundcheck across Amsterdam, Basel, Frankfurt and Hamburg and 5 more. Often billed alongside Galopp, Cortez and FALCO. Next up: Cocoricò, North on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ SANEM is a techno and afro house artist based in Switzerland, with 27 gigs on so
 
 Galopp, Cortez (2), FALCO (2)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sanem/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sanem/)*

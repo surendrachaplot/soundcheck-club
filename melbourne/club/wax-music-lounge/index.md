@@ -1,8 +1,8 @@
 # Wax Music Lounge
 
-Wax Music Lounge is a music venue in Melbourne with 23 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "BRAZLOMBIA" on Tue, 1 Dec 2026.
+Wax Music Lounge is a music venue in Melbourne with 24 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "BRAZLOMBIA" on Tue, 1 Dec 2026.
 
-Wax Music Lounge is a music venue in Melbourne listed on soundcheck. 23 upcoming gigs, with line-ups including Miles Nautu, Savage The Girl, Steely Ann and Tanzer. See dates, start times and who's playing. 250 Flinders St (basement), Melbourne, VIC, Australia, Victoria.
+Wax Music Lounge is a music venue in Melbourne listed on soundcheck. 24 upcoming gigs, with line-ups including Miles Nautu, Savage The Girl, Steely Ann and Tanzer. See dates, start times and who's playing. 250 Flinders St (basement), Melbourne, VIC, Australia, Victoria.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Wax Music Lounge is a music venue in Melbourne listed on soundcheck. 23 upcoming
 
 250 Flinders St (basement), Melbourne, VIC, Australia, Victoria, Melbourne
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/wax-music-lounge/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/wax-music-lounge/)*

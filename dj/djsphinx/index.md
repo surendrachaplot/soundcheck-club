@@ -1,6 +1,6 @@
 # DJ SPHiNX
 
-DJ SPHiNX is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Tangent Gallery, Detroit on Thu, 31 Dec 2026.
+DJ SPHiNX is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tangent Gallery, Detroit on Thu, 31 Dec 2026.
 
 DJ SPHiNX is a techno and house artist based in United States of America, with 95 gigs on soundcheck across Adelaide, Cleveland, Detroit and Paris. Often billed alongside Craig Gonzalez, LATEX GIRL and hypemelo. Next up: Tangent Gallery, Detroit on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ DJ SPHiNX is a techno and house artist based in United States of America, with 9
 
 Craig Gonzalez, LATEX GIRL, hypemelo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djsphinx/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsphinx/)*

@@ -1,6 +1,6 @@
 # Children of Valis
 
-Children of Valis is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Legal, Munich on Fri, 4 Dec 2026.
+Children of Valis is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Legal, Munich on Fri, 4 Dec 2026.
 
 Children of Valis is a house and techno artist based in Netherlands, with 35 gigs on soundcheck across Amsterdam, Berlin and Munich. Often billed alongside Christian AB, Noach and Ogazón. Next up: Legal, Munich on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Children of Valis is a house and techno artist based in Netherlands, with 35 gig
 
 Christian AB, Noach, Ogazón
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/childrenofvalis/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/childrenofvalis/)*

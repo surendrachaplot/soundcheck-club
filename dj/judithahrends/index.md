@@ -1,6 +1,6 @@
 # Judith Ahrends
 
-Judith Ahrends is a Deep House and Downtempo artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Lac De Géronde, Switzerland on Thu, 24 Jun 2027.
+Judith Ahrends is a Deep House and Downtempo artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lac De Géronde, Switzerland on Thu, 24 Jun 2027.
 
 Judith Ahrends is a deep house and downtempo artist based in Germany, with 2 gigs on soundcheck across Berlin and Switzerland. Often billed alongside Adrian Schneider, Cedric Scheibel and Fernanda Pistelli. Next up: Lac De Géronde, Switzerland on Thu 24 Jun.
 
@@ -18,4 +18,4 @@ Judith Ahrends is a deep house and downtempo artist based in Germany, with 2 gig
 
 Adrian Schneider, Cedric Scheibel, Fernanda Pistelli
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/judithahrends/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/judithahrends/)*

@@ -1,6 +1,6 @@
 # Jellin
 
-Jellin is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Klubokawiarnia Recepcja, Wroclaw on Fri, 4 Dec 2026.
+Jellin is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Klubokawiarnia Recepcja, Wroclaw on Fri, 4 Dec 2026.
 
 Jellin is a house and minimal artist based in Poland, with 26 gigs on soundcheck across Berlin, Warsaw and Wroclaw. Often billed alongside Nowosad, uiava and Easy Audio. Next up: Klubokawiarnia Recepcja, Wroclaw on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Jellin is a house and minimal artist based in Poland, with 26 gigs on soundcheck
 
 Nowosad, uiava, Easy Audio
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jellin/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jellin/)*

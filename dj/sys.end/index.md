@@ -1,6 +1,6 @@
 # SYS.END
 
-SYS.END is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ciało, Wroclaw on Fri, 19 Feb 2027.
+SYS.END is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ciało, Wroclaw on Fri, 19 Feb 2027.
 
 SYS.END is a techno and house artist based in Belarus, with 22 gigs on soundcheck across Warsaw and Wroclaw. Often billed alongside Francesca (PL), Butwho and Casper Weiss. Next up: Ciało, Wroclaw on Fri 19 Feb.
 
@@ -25,4 +25,4 @@ SYS.END is a techno and house artist based in Belarus, with 22 gigs on soundchec
 
 Francesca (PL), Butwho, Casper Weiss
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sys.end/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sys.end/)*

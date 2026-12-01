@@ -1,6 +1,6 @@
 # DJ MELL G
 
-DJ MELL G is a Techno and Electro artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at RSO.BERLIN, Berlin on Sat, 5 Dec 2026.
+DJ MELL G is a Techno and Electro artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at RSO.BERLIN, Berlin on Sat, 5 Dec 2026.
 
 DJ MELL G is a techno and electro artist based in Germany, with 221 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 54 more. Often billed alongside Newinfluenzer, DJ Stingray 313 and DJ Spit. Next up: RSO.BERLIN, Berlin on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ DJ MELL G is a techno and electro artist based in Germany, with 221 gigs on soun
 
 Newinfluenzer, DJ Stingray 313, DJ Spit
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djmellg/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmellg/)*

@@ -1,6 +1,6 @@
 # EKKO
 
-EKKO is a music venue in Utrecht with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Bus 12" on Thu, 3 Dec 2026.
+EKKO is a music venue in Utrecht with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Bus 12" on Thu, 3 Dec 2026.
 
 EKKO is a music venue in Utrecht listed on soundcheck. 9 upcoming gigs. See dates, start times and who's playing. Bemuurde Weerd WZ 3, 3513 BH, Utrecht, Netherlands.
 
@@ -22,4 +22,4 @@ EKKO is a music venue in Utrecht listed on soundcheck. 9 upcoming gigs. See date
 
 Bemuurde Weerd WZ 3, 3513 BH, Utrecht, Netherlands, Utrecht
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/utrecht/club/ekko/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/utrecht/club/ekko/)*

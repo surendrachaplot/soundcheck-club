@@ -1,6 +1,6 @@
 # Small Crab
 
-Small Crab is a House and Ambient artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
+Small Crab is a House and Ambient artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
 
 Small Crab is a house and ambient artist based in Ireland, with 6 gigs on soundcheck across Berlin, Central, London and Seoul. Often billed alongside Yasmine (UK), 69DB and A Guy Called Gerald. Next up: Renate, Berlin on Thu 31 Dec.
 
@@ -22,4 +22,4 @@ Small Crab is a house and ambient artist based in Ireland, with 6 gigs on soundc
 
 Yasmine (UK), 69DB, A Guy Called Gerald
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/smallcrab/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/smallcrab/)*

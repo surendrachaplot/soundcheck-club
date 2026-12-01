@@ -1,8 +1,8 @@
 # Marli
 
-Marli is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Abbots Yard, Melbourne on Sun, 6 Dec 2026.
+Marli is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Abbots Yard, Melbourne on Sun, 6 Dec 2026.
 
-Marli is a house and techno artist based in Australia, with 73 gigs on soundcheck across Amsterdam, Auckland, Berlin and Madrid and 3 more. Often billed alongside Ricky Nord, Emma Moon and Hannah D. Next up: Abbots Yard, Melbourne on Sun 6 Dec.
+Marli is a house and techno artist based in Australia, with 74 gigs on soundcheck across Amsterdam, Auckland, Berlin and Madrid and 3 more. Often billed alongside Ricky Nord, Emma Moon and Hannah D. Next up: Abbots Yard, Melbourne on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Marli is a house and techno artist based in Australia, with 73 gigs on soundchec
 | Sun, 6 Dec 2026 | Abbots Yard | Melbourne |
 | Sat, 12 Dec 2026 | Il Brutto Auckland | Auckland |
 | Sat, 23 Jan 2027 | essaim | Paris |
+| Fri, 5 Mar 2027 | FVTVR | Paris |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Marli is a house and techno artist based in Australia, with 73 gigs on soundchec
 
 Ricky Nord, Emma Moon, Hannah D
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marli/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marli/)*

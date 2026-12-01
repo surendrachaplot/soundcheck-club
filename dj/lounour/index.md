@@ -1,6 +1,6 @@
 # Lou Nour
 
-Lou Nour is a Bass and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at radial, London on Thu, 31 Dec 2026.
+Lou Nour is a Bass and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at radial, London on Thu, 31 Dec 2026.
 
 Lou Nour is a bass and techno artist based in United Kingdom, with 18 gigs on soundcheck across Berlin, Bristol, Brussels and Copenhagen and 7 more. Often billed alongside SICARIA, Ahadadream and Alexi Shell. Next up: radial, London on Thu 31 Dec.
 
@@ -28,4 +28,4 @@ Lou Nour is a bass and techno artist based in United Kingdom, with 18 gigs on so
 
 SICARIA, Ahadadream, Alexi Shell
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lounour/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lounour/)*

@@ -1,6 +1,6 @@
 # Toni Yotzi
 
-Toni Yotzi is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Heide Museum of Modern Art Sculpture Park, Melbourne on Sat, 19 Dec 2026.
+Toni Yotzi is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Heide Museum of Modern Art Sculpture Park, Melbourne on Sat, 19 Dec 2026.
 
 Toni Yotzi is a house and tech house artist based in Australia, with 59 gigs on soundcheck across Bangkok, Bristol, Canberra and Hobart and 8 more. Often billed alongside Primitive Needs, Bex and Dawn Again. Next up: Heide Museum of Modern Art Sculpture Park, Melbourne on Sat 19 Dec.
 
@@ -12,6 +12,7 @@ Toni Yotzi is a house and tech house artist based in Australia, with 59 gigs on 
 
 ## Recently played
 
+- OneSixOne, Melbourne · Mon, 30 Nov 2026
 - Angel Music Bar, Melbourne · Sat, 28 Nov 2026
 - TBA - Rooftop Bar, Level 7, Curtain House, Melbourne · Wed, 18 Nov 2026
 - TBA, Victoria · Fri, 6 Nov 2026
@@ -19,10 +20,9 @@ Toni Yotzi is a house and tech house artist based in Australia, with 59 gigs on 
 - Solace, Melbourne · Sat, 4 Jul 2026
 - Solace, Melbourne · Thu, 25 Jun 2026
 - Angel Music Bar, Melbourne · Fri, 5 Jun 2026
-- Miscellania, Melbourne · Sun, 31 May 2026
 
 ## Shares bills with
 
 Primitive Needs, Bex, Dawn Again
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/toniyotzi-au/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toniyotzi-au/)*

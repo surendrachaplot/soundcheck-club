@@ -1,13 +1,14 @@
 # Paolo Ferrara
 
-Paolo Ferrara is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Halcyon, San Francisco/Oakland on Fri, 1 Jan 2027.
+Paolo Ferrara is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Domicile, Miami on Fri, 4 Dec 2026.
 
-Paolo Ferrara is a techno and hardcore artist based in Italy, with 97 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 48 more. Often billed alongside Lorenzo Raganzini, Alignment and BIIA. Next up: Halcyon, San Francisco/Oakland on Fri 1 Jan.
+Paolo Ferrara is a techno and hardcore artist based in Italy, with 98 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 49 more. Often billed alongside Lorenzo Raganzini, Alignment and BIIA. Next up: Domicile, Miami on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Domicile | Miami |
 | Fri, 1 Jan 2027 | Halcyon | San Francisco/Oakland |
 
 ## Recently played
@@ -25,4 +26,4 @@ Paolo Ferrara is a techno and hardcore artist based in Italy, with 97 gigs on so
 
 Lorenzo Raganzini, Alignment, BIIA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/PaoloFerrara/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/PaoloFerrara/)*

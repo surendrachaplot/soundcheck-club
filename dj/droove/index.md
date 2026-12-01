@@ -1,17 +1,18 @@
 # droove
 
-droove is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Fri, 20 Nov 2026. Next at West Harlem, Kyoto on Fri, 20 Nov 2026.
+droove is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at West Harlem, Kyoto on Wed, 2 Dec 2026.
 
-droove is a house and techno artist based in Japan, with 75 gigs on soundcheck across Kyoto, Osaka and Rome. Often billed alongside kitapon, Lomax and KOTSU. Next up: West Harlem, Kyoto on Fri 20 Nov.
+droove is a house and techno artist based in Japan, with 76 gigs on soundcheck across Kyoto, Osaka and Rome. Often billed alongside kitapon, Lomax and KOTSU. Next up: West Harlem, Kyoto on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 20 Nov 2026 | West Harlem | Kyoto |
+| Wed, 2 Dec 2026 | West Harlem | Kyoto |
 
 ## Recently played
 
+- West Harlem, Kyoto · Fri, 20 Nov 2026
 - West Harlem, Kyoto · Mon, 9 Nov 2026
 - West Harlem, Kyoto · Fri, 23 Oct 2026
 - West Harlem, Kyoto · Fri, 9 Oct 2026
@@ -19,10 +20,9 @@ droove is a house and techno artist based in Japan, with 75 gigs on soundcheck a
 - West Harlem, Kyoto · Wed, 9 Sept 2026
 - West Harlem, Kyoto · Wed, 12 Aug 2026
 - West Harlem, Kyoto · Sat, 11 Jul 2026
-- West Harlem, Kyoto · Fri, 26 Jun 2026
 
 ## Shares bills with
 
 kitapon, Lomax, KOTSU
 
-*Updated Fri, 20 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/droove/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/droove/)*

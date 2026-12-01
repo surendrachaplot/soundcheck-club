@@ -1,6 +1,6 @@
 # RIRIA
 
-RIRIA is a Garage and Bass artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Parallel, Amsterdam on Fri, 4 Dec 2026.
+RIRIA is a Garage and Bass artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Parallel, Amsterdam on Fri, 4 Dec 2026.
 
 RIRIA is a garage and bass artist based in Japan, with 117 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Bali and 44 more. Often billed alongside Diffrent, Yung Singh and Interplanetary Criminal. Next up: Parallel, Amsterdam on Fri 4 Dec.
 
@@ -33,4 +33,4 @@ RIRIA is a garage and bass artist based in Japan, with 117 gigs on soundcheck ac
 
 Diffrent, Yung Singh, Interplanetary Criminal
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/riria/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/riria/)*

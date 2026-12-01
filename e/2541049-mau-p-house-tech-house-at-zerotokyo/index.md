@@ -1,6 +1,6 @@
 # Mau P - HOUSE / TECH HOUSE - at ZEROTOKYO
 
-Mau P - HOUSE / TECH HOUSE - at ZEROTOKYO on Sat 12 Dec, Tokyo. 15 artists: Airu, ALEXANDER M, ANDY DEDE and AY and 11 more. House and Tech House. See the line-up on soundcheck.
+Mau P - HOUSE / TECH HOUSE - at ZEROTOKYO on Sat 12 Dec, Tokyo. 18 artists: Airu, ALEXANDER M, ANDY DEDE and AY and 14 more. House and Tech House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -16,12 +16,15 @@ Mau P - HOUSE / TECH HOUSE - at ZEROTOKYO on Sat 12 Dec, Tokyo. 15 artists: Airu
 - AY (10)
 - EIGHT
 - HATSUYUKI
+- Keigo (JP)
 - Kijta
 - Kotono Shirai
 - KURIOS(JP)
 - Mary-chan
 - Mau P
-- Satoru
+- NeeGo
+- Passion Mod
+- satoru (2)
 - Stev3NN
 - TAKUTO (2)
 - Tenju

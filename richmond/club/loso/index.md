@@ -1,6 +1,6 @@
 # Loso
 
-Loso is a music venue in Richmond with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Planet Had2: Dedro" on Fri, 4 Dec 2026.
+Loso is a music venue in Richmond with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Planet Had2: Dedro" on Fri, 4 Dec 2026.
 
 Loso is a music venue in Richmond listed on soundcheck. 7 upcoming gigs, with line-ups including Adam Ward, Bridge (NY), Colored Craig and Joanna O. and 2 more. See dates, start times and who's playing. 2727 W Broad St, Richmond, VA 23220, USA.
 
@@ -20,4 +20,4 @@ Loso is a music venue in Richmond listed on soundcheck. 7 upcoming gigs, with li
 
 2727 W Broad St, Richmond, VA 23220, USA, Richmond
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/richmond/club/loso/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/richmond/club/loso/)*

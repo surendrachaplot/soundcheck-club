@@ -1,6 +1,6 @@
 # eveava
 
-eveava is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Tresor / Globus, Berlin on Wed, 23 Dec 2026.
+eveava is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 23 Dec 2026.
 
 eveava is a house and techno artist based in Colombia, with 56 gigs on soundcheck across Berlin, Bogotá, Frankfurt and Lisbon and 2 more. Often billed alongside True Vine, Peter Schumann and Whitesquare. Next up: Tresor / Globus, Berlin on Wed 23 Dec.
 
@@ -25,4 +25,4 @@ eveava is a house and techno artist based in Colombia, with 56 gigs on soundchec
 
 True Vine, Peter Schumann, Whitesquare
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eveava/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eveava/)*

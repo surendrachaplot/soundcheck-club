@@ -1,6 +1,6 @@
 # Jongho
 
-Jongho is a Minimal and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at teller, Seoul on Thu, 24 Dec 2026.
+Jongho is a Minimal and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at teller, Seoul on Thu, 24 Dec 2026.
 
 Jongho is a minimal and minimal techno artist based in South Korea, with 110 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Milan and 4 more. Often billed alongside Kibum, Mihak and Nomal. Next up: teller, Seoul on Thu 24 Dec.
 
@@ -25,4 +25,4 @@ Jongho is a minimal and minimal techno artist based in South Korea, with 110 gig
 
 Kibum, Mihak, Nomal
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jongho/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jongho/)*

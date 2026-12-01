@@ -1,6 +1,6 @@
 # Anunnaki
 
-Anunnaki is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at BABY01, Berlin on Fri, 11 Dec 2026.
+Anunnaki is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at BABY01, Berlin on Fri, 11 Dec 2026.
 
 Anunnaki is a tech house and house artist based in Germany, with 1 gig on soundcheck across Berlin. Often billed alongside ANTYA, Daniel Jaeger and Deebel. Next up: BABY01, Berlin on Fri 11 Dec.
 
@@ -14,4 +14,4 @@ Anunnaki is a tech house and house artist based in Germany, with 1 gig on soundc
 
 ANTYA, Daniel Jaeger, Deebel
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anunnaki/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anunnaki/)*

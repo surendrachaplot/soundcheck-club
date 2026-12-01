@@ -1,6 +1,6 @@
 # we1sman
 
-we1sman is a Techno and Club artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mood Ring, New York City on Thu, 10 Dec 2026.
+we1sman is a Techno and Club artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mood Ring, New York City on Thu, 10 Dec 2026.
 
 we1sman is a techno and club artist based in United States of America, with 164 gigs on soundcheck across Amsterdam, Denver, Detroit and New York City. Often billed alongside Wax Assassin, jamea. and LATEX GIRL. Next up: Mood Ring, New York City on Thu 10 Dec.
 
@@ -29,4 +29,4 @@ we1sman is a techno and club artist based in United States of America, with 164 
 
 Wax Assassin, jamea., LATEX GIRL
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/we1sman/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/we1sman/)*

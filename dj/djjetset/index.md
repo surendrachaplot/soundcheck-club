@@ -1,8 +1,8 @@
 # DJ Jetset
 
-DJ Jetset is a Trance and Techno artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Humboldthain Club, Berlin on Fri, 4 Dec 2026.
+DJ Jetset is a Trance and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Humboldthain Club, Berlin on Fri, 4 Dec 2026.
 
-DJ Jetset is a trance and techno artist based in Germany, with 18 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Zukunftsfritze, MILANCHOLIE and senaitstar. Next up: Humboldthain Club, Berlin on Fri 4 Dec.
+DJ Jetset is a trance and techno artist based in Germany, with 19 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Zukunftsfritze, MILANCHOLIE and senaitstar. Next up: Humboldthain Club, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ DJ Jetset is a trance and techno artist based in Germany, with 18 gigs on soundc
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Humboldthain Club | Berlin |
 | Sat, 12 Dec 2026 | Void Club | Berlin |
+| Sun, 13 Dec 2026 | Lokschuppen Berlin | Berlin |
 | Fri, 18 Dec 2026 | PKH Warehouse | Berlin |
 
 ## Recently played
@@ -27,4 +28,4 @@ DJ Jetset is a trance and techno artist based in Germany, with 18 gigs on soundc
 
 Zukunftsfritze, MILANCHOLIE, senaitstar
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djjetset/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djjetset/)*

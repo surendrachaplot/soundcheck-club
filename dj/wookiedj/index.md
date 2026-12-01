@@ -1,8 +1,8 @@
 # Wookie
 
-Wookie is a Garage and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Love Inn, Bristol on Fri, 4 Dec 2026.
+Wookie is a Garage and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Love Inn, Bristol on Fri, 4 Dec 2026.
 
-Wookie is a garage and house artist based in United Kingdom, with 39 gigs on soundcheck across Birmingham, Bristol, Edinburgh and Liverpool and 4 more. Often billed alongside Matt Jam Lamont, DJ Spoony and Mark Radford. Next up: The Love Inn, Bristol on Fri 4 Dec.
+Wookie is a garage and house artist based in United Kingdom, with 40 gigs on soundcheck across Birmingham, Bristol, Edinburgh and Liverpool and 4 more. Often billed alongside Matt Jam Lamont, DJ Listener and DJ Spoony. Next up: The Love Inn, Bristol on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Wookie is a garage and house artist based in United Kingdom, with 39 gigs on sou
 | Fri, 4 Dec 2026 | The Love Inn | Bristol |
 | Thu, 10 Dec 2026 | Fisher Gate Point | Nottingham |
 | Tue, 29 Dec 2026 | Dahlia Stereo | Manchester |
+| Fri, 1 Jan 2027 | The Steel Yard | London |
 
 ## Recently played
 
@@ -25,6 +26,6 @@ Wookie is a garage and house artist based in United Kingdom, with 39 gigs on sou
 
 ## Shares bills with
 
-Matt Jam Lamont, DJ Spoony, Mark Radford
+Matt Jam Lamont, DJ Listener, DJ Spoony
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wookiedj/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wookiedj/)*

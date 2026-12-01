@@ -1,6 +1,6 @@
 # Rolling Stock
 
-Rolling Stock is a music venue in London with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Thursday Social" on Thu, 3 Dec 2026.
+Rolling Stock is a music venue in London with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Thursday Social" on Thu, 3 Dec 2026.
 
 Rolling Stock is a music venue in London listed on soundcheck. 11 upcoming gigs, with line-ups including Adiian, Alan Banks, Aubrey Fry and BIG DRECO and 2 more. See dates, start times and who's playing. 48 Kingsland Road, Shoreditch E2 8AA.
 
@@ -15,7 +15,7 @@ Rolling Stock is a music venue in London listed on soundcheck. 11 upcoming gigs,
 | Thu, 10 Dec 2026 | Thursday Social |  |
 | Thu, 17 Dec 2026 | Thursday Social |  |
 | Sat, 19 Dec 2026 | The Foundation: Xmas Party (DNB & Jungle) |  |
-| Fri, 15 Jan 2027 | Being | XS BULLY, Yazmin (UK) |
+| Fri, 15 Jan 2027 | Being | DUJOUR (2), XS BULLY, YAPATAK, Yazmin (UK) |
 | Fri, 29 Jan 2027 | Crate Classics presents | Jamie Rodigan |
 | Sat, 20 Feb 2027 | Phase Six | Alan Banks |
 
@@ -23,4 +23,4 @@ Rolling Stock is a music venue in London listed on soundcheck. 11 upcoming gigs,
 
 48 Kingsland Road, Shoreditch E2 8AA, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/rolling-stock/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/rolling-stock/)*

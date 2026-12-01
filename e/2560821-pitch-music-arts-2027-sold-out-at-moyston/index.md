@@ -43,6 +43,7 @@ Pitch Music & Arts 2027 (SOLD OUT) at Moyston on Fri 5 Mar, Melbourne. 61 artist
 - JAZZ (2)
 - Jenny Cara
 - Jo Christy
+- John Ugalde
 - Julie Desire
 - Jump Source
 - Kara Okay
@@ -62,7 +63,6 @@ Pitch Music & Arts 2027 (SOLD OUT) at Moyston on Fri 5 Mar, Melbourne. 61 artist
 - RONI
 - SAIDAH
 - Sam Girling
-- Soju Gang
 - Sweely
 - Tangerine
 - Verraco

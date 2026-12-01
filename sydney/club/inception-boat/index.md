@@ -1,6 +1,6 @@
 # Inception Boat
 
-Inception Boat is a music venue in Sydney with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Throw Back - Sydney Harbours Iconic 80s, 90s, 2000s Cruise (5.12)" on Sat, 5 Dec 2026.
+Inception Boat is a music venue in Sydney with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Throw Back - Sydney Harbours Iconic 80s, 90s, 2000s Cruise (5.12)" on Sat, 5 Dec 2026.
 
 Inception Boat is a music venue in Sydney listed on soundcheck. 7 upcoming gigs. See dates, start times and who's playing. King Street Wharf 3, The Promenade, Sydney NSW 2000, Australia.
 
@@ -20,4 +20,4 @@ Inception Boat is a music venue in Sydney listed on soundcheck. 7 upcoming gigs.
 
 King Street Wharf 3, The Promenade, Sydney NSW 2000, Australia, Sydney
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/inception-boat/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/inception-boat/)*

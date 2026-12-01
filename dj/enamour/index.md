@@ -1,6 +1,6 @@
 # Enamour
 
-Enamour is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Armature Works Riverfront, Florida on Fri, 11 Dec 2026.
+Enamour is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Armature Works Riverfront, Florida on Fri, 11 Dec 2026.
 
 Enamour is a house and progressive house artist based in United States of America, with 91 gigs on soundcheck across Amsterdam, Baltimore, Berlin and Bogotá and 25 more. Often billed alongside Cassian, Dastan and Lee Burridge. Next up: Armature Works Riverfront, Florida on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Enamour is a house and progressive house artist based in United States of Americ
 
 Cassian, Dastan, Lee Burridge
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/enamour/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/enamour/)*

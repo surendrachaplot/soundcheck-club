@@ -1,6 +1,6 @@
 # Kunanon
 
-Kunanon is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Dual, Bangkok on Sat, 19 Dec 2026.
+Kunanon is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Dual, Bangkok on Sat, 19 Dec 2026.
 
 Kunanon is a house and techno artist based in Thailand, with 96 gigs on soundcheck across Bangkok and Hanoi. Often billed alongside MOODYBOOM, Jayja and DMT Disco. Next up: Dual, Bangkok on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Kunanon is a house and techno artist based in Thailand, with 96 gigs on soundche
 
 MOODYBOOM, Jayja, DMT Disco
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kunanon/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kunanon/)*

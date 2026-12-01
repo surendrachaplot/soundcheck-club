@@ -1,6 +1,6 @@
 # TEEMON&POOMBA
 
-TEEMON&POOMBA is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Specka, Madrid on Thu, 31 Dec 2026.
+TEEMON&POOMBA is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Specka, Madrid on Thu, 31 Dec 2026.
 
 TEEMON&POOMBA is an electronica and house artist based in Spain, with 59 gigs on soundcheck across Amsterdam and Madrid. Often billed alongside David Ponziano, PAULA ZAPY and Alvaro Cabana. Next up: Specka, Madrid on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ TEEMON&POOMBA is an electronica and house artist based in Spain, with 59 gigs on
 
 David Ponziano, PAULA ZAPY, Alvaro Cabana
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/teemonpoomba/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teemonpoomba/)*

@@ -1,6 +1,6 @@
 # Marss The Person
 
-Marss The Person is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kaņepes Kultūras Centrs, Riga on Sat, 12 Dec 2026.
+Marss The Person is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kaņepes Kultūras Centrs, Riga on Sat, 12 Dec 2026.
 
 Marss The Person is a techno and house artist based in Latvia, with 25 gigs on soundcheck across Riga. Often billed alongside Ksenia Kamikaza, Freiya March and Merlin Cum. Next up: Kaņepes Kultūras Centrs, Riga on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Marss The Person is a techno and house artist based in Latvia, with 25 gigs on s
 
 Ksenia Kamikaza, Freiya March, Merlin Cum
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marsstheperson/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marsstheperson/)*

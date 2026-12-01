@@ -1,8 +1,8 @@
 # MADVILLA
 
-MADVILLA is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Secret Location - North London, London on Fri, 4 Dec 2026.
+MADVILLA is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Secret Location - North London, London on Fri, 4 Dec 2026.
 
-MADVILLA is a house and tech house artist based in United States of America, with 71 gigs on soundcheck across Amsterdam, Austin, Barcelona and Birmingham and 22 more. Often billed alongside Garrett David, Benji King and Captain Wallop. Next up: Secret Location - North London, London on Fri 4 Dec.
+MADVILLA is a house and tech house artist based in United States of America, with 72 gigs on soundcheck across Amsterdam, Austin, Barcelona and Birmingham and 22 more. Often billed alongside Garrett David, Benji King and Captain Wallop. Next up: Secret Location - North London, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -15,16 +15,16 @@ MADVILLA is a house and tech house artist based in United States of America, wit
 ## Recently played
 
 - The Berkeley Suite, Glasgow · Thu, 26 Nov 2026
+- Kiku Room, San Diego · Mon, 16 Nov 2026
 - H0L0, New York City · Sat, 7 Nov 2026
 - The Cause, London · Sat, 7 Nov 2026
 - The Cause, London · Sun, 1 Nov 2026
 - The Racket Space, Dublin · Fri, 25 Sept 2026
 - Hidden, Manchester · Sat, 19 Sept 2026
 - Night Tales, London · Sat, 15 Aug 2026
-- NUMBER 90 LONDON, London · Thu, 30 Jul 2026
 
 ## Shares bills with
 
 Garrett David, Benji King, Captain Wallop
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/madvilla/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/madvilla/)*

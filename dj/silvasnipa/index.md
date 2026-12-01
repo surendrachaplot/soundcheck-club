@@ -1,6 +1,6 @@
 # Silva Snipa
 
-Silva Snipa is a Jungle and Drum & Bass artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at La Nau, Barcelona on Sat, 5 Dec 2026.
+Silva Snipa is a Jungle and Drum & Bass artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Nau, Barcelona on Sat, 5 Dec 2026.
 
 Silva Snipa is a jungle and drum & bass artist based in United Kingdom, with 113 gigs on soundcheck across Amsterdam, Barcelona, Birmingham and Brighton and 16 more. Often billed alongside VXRGO, The Bass Injector and Janaway. Next up: La Nau, Barcelona on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Silva Snipa is a jungle and drum & bass artist based in United Kingdom, with 113
 
 VXRGO, The Bass Injector, Janaway
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/silvasnipa/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/silvasnipa/)*

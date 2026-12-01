@@ -1,6 +1,6 @@
 # Ksenyeah
 
-Ksenyeah is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at H0L0, New York City on Fri, 4 Dec 2026.
+Ksenyeah is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at H0L0, New York City on Fri, 4 Dec 2026.
 
 Ksenyeah is a house and deep house artist based in Ukraine, with 51 gigs on soundcheck across New York City. Often billed alongside Manguito, Nacho Isa and Van Der Laan. Next up: H0L0, New York City on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Ksenyeah is a house and deep house artist based in Ukraine, with 51 gigs on soun
 
 Manguito, Nacho Isa, Van Der Laan
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ksenyeah/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ksenyeah/)*

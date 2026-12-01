@@ -1,6 +1,6 @@
 # Cara Carpaccio
 
-Cara Carpaccio is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ulotnie BAR & Street ART, Poznan on Fri, 11 Dec 2026.
+Cara Carpaccio is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ulotnie BAR & Street ART, Poznan on Fri, 11 Dec 2026.
 
 Cara Carpaccio is a disco and house artist based in Germany, with 45 gigs on soundcheck across Berlin, Dresden, Hamburg and Poznan. Often billed alongside Shimanski, Apolonia and Marabou. Next up: Ulotnie BAR & Street ART, Poznan on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Cara Carpaccio is a disco and house artist based in Germany, with 45 gigs on sou
 
 Shimanski, Apolonia, Marabou
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/caracarpaccio/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caracarpaccio/)*

@@ -1,6 +1,6 @@
 # The Great Northern
 
-The Great Northern is a music venue in San Francisco/Oakland with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Opulent Temple & Mioli's 4th Annual Holiday Party with Marten Hørger" on Sat, 5 Dec 2026.
+The Great Northern is a music venue in San Francisco/Oakland with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Opulent Temple & Mioli's 4th Annual Holiday Party with Marten Hørger" on Sat, 5 Dec 2026.
 
 The Great Northern is a music venue in San Francisco/Oakland listed on soundcheck. 8 upcoming gigs, with line-ups including 3kelves, ALEX GOODCAT, ALMAS and Anderson Bourne and 2 more. See dates, start times and who's playing. 119 Utah St, San Francisco, CA 94103.
 
@@ -21,4 +21,4 @@ The Great Northern is a music venue in San Francisco/Oakland listed on soundchec
 
 119 Utah St, San Francisco, CA 94103, San Francisco/Oakland
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/the-great-northern/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/the-great-northern/)*

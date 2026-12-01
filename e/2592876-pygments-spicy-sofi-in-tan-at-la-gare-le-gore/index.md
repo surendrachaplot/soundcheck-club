@@ -1,6 +1,6 @@
 # PYGMENTS: SPICY SOFI & In-Tan at La Gare / Le Gore
 
-PYGMENTS: SPICY SOFI & In-Tan at La Gare / Le Gore on Wed 2 Dec, Paris. 1 artist: In-Tan. Techno and House. See the line-up on soundcheck.
+PYGMENTS: SPICY SOFI & In-Tan at La Gare / Le Gore on Wed 2 Dec, Paris. 2 artists: In-Tan and Spicy Sofi. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,5 +11,6 @@ PYGMENTS: SPICY SOFI & In-Tan at La Gare / Le Gore on Wed 2 Dec, Paris. 1 artist
 ## Line-up
 
 - In-Tan
+- Spicy Sofi
 
 *Source: [soundcheck](https://soundcheck.club/e/2592876-pygments-spicy-sofi-in-tan-at-la-gare-le-gore/)*

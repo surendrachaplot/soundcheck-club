@@ -1,6 +1,6 @@
 # kuntress
 
-kuntress is a Club and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Siberia, New Orleans on Sat, 19 Dec 2026.
+kuntress is a Club and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Siberia, New Orleans on Sat, 19 Dec 2026.
 
 kuntress is a club and ghetto tech artist based in United States of America, with 14 gigs on soundcheck across Austin, Detroit, Houston and Los Angeles and 4 more. Often billed alongside Amarji King, BabiDoll and HYPERFEMME. Next up: Siberia, New Orleans on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ kuntress is a club and ghetto tech artist based in United States of America, wit
 
 Amarji King, BabiDoll, HYPERFEMME
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kuntress/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kuntress/)*

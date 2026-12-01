@@ -1,6 +1,6 @@
 # Ikigai presents Raresh at Baggen
 
-Ikigai presents Raresh at Baggen on Sat 5 Dec, Copenhagen. 3 artists: lowfek, Raresh and Tomás Cebrero. House and Minimal. See the line-up on soundcheck.
+Ikigai presents Raresh at Baggen on Sat 5 Dec, Copenhagen. 3 artists: Cebrero, lowfek and Raresh. House and Minimal. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,8 +10,8 @@ Ikigai presents Raresh at Baggen on Sat 5 Dec, Copenhagen. 3 artists: lowfek, Ra
 
 ## Line-up
 
+- Cebrero
 - lowfek
 - Raresh
-- Tomás Cebrero
 
 *Source: [soundcheck](https://soundcheck.club/e/2583334-ikigai-presents-raresh-at-baggen/)*

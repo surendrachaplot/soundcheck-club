@@ -1,6 +1,6 @@
 # Fabrik
 
-Fabrik is a music venue in Madrid with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "CODE 23 Anniversary: La Trilogía [Part III]" on Sat, 5 Dec 2026.
+Fabrik is a music venue in Madrid with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "CODE 23 Anniversary: La Trilogía [Part III]" on Sat, 5 Dec 2026.
 
 Fabrik is a music venue in Madrid listed on soundcheck. 6 upcoming gigs, with line-ups including 999999999, Abel Ramos, Adrian Mills and Akira and 2 more. See dates, start times and who's playing. Av. de la Industria 82, 28970 Humanes de Madrid, Spain.
 
@@ -19,4 +19,4 @@ Fabrik is a music venue in Madrid listed on soundcheck. 6 upcoming gigs, with li
 
 Av. de la Industria 82, 28970 Humanes de Madrid, Spain, Madrid
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/fabrik/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/fabrik/)*

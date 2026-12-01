@@ -1,6 +1,6 @@
 # The Meadows
 
-The Meadows is a music venue in New York City with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Reggaeton Throwbacks [21+]" on Sat, 12 Dec 2026.
+The Meadows is a music venue in New York City with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Reggaeton Throwbacks [21+]" on Sat, 12 Dec 2026.
 
 The Meadows is a music venue in New York City listed on soundcheck. 3 upcoming gigs. See dates, start times and who's playing. 17 Meadow St, Brooklyn, NY 11206.
 
@@ -16,4 +16,4 @@ The Meadows is a music venue in New York City listed on soundcheck. 3 upcoming g
 
 17 Meadow St, Brooklyn, NY 11206, New York City
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/the-meadows/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/the-meadows/)*

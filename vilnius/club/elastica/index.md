@@ -1,6 +1,6 @@
 # Elastica
 
-Elastica is a music venue in Vilnius with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "LATINO KINGS: BAILE ON BAILE" on Fri, 4 Dec 2026.
+Elastica is a music venue in Vilnius with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "LATINO KINGS: BAILE ON BAILE" on Fri, 4 Dec 2026.
 
 Elastica is a music venue in Vilnius listed on soundcheck. 5 upcoming gigs, with line-ups including Boyfriend, DJ Alwayslate, Egyptian Lover and Homemade Explosives and 2 more. See dates, start times and who's playing. Geležinkelio 6, Vilnius, Lithuania.
 
@@ -18,4 +18,4 @@ Elastica is a music venue in Vilnius listed on soundcheck. 5 upcoming gigs, with
 
 Geležinkelio 6, Vilnius, Lithuania, Vilnius
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/vilnius/club/elastica/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/vilnius/club/elastica/)*

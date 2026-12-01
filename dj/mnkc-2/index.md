@@ -1,6 +1,6 @@
 # MNKC
 
-MNKC is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at club asia, Tokyo on Sat, 5 Dec 2026.
+MNKC is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at club asia, Tokyo on Sat, 5 Dec 2026.
 
 MNKC is a club and techno artist based in Japan, with 2 gigs on soundcheck across Tokyo. Often billed alongside Sunga, CRAZY-T and IYO. Next up: club asia, Tokyo on Sat 5 Dec.
 
@@ -18,4 +18,4 @@ MNKC is a club and techno artist based in Japan, with 2 gigs on soundcheck acros
 
 Sunga, CRAZY-T, IYO (1)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mnkc-2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mnkc-2/)*

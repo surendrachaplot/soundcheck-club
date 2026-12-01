@@ -1,6 +1,6 @@
 # FILM
 
-FILM is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at DeTour, Tokyo on Fri, 4 Dec 2026.
+FILM is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at DeTour, Tokyo on Fri, 4 Dec 2026.
 
 FILM is a house and techno artist based in India, with 6 gigs on soundcheck across Bangalore, Bangkok, Lisbon and Miami and 1 more. Often billed alongside BEPPU, ANSWER (IN) and Anyasa. Next up: DeTour, Tokyo on Fri 4 Dec.
 
@@ -22,4 +22,4 @@ FILM is a house and techno artist based in India, with 6 gigs on soundcheck acro
 
 BEPPU, ANSWER (IN), Anyasa
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/film/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/film/)*

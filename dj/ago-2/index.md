@@ -1,6 +1,6 @@
 # Ago (2)
 
-Ago (2) is a Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Weird Studio, Florence on Wed, 2 Dec 2026.
+Ago (2) is a Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Weird Studio, Florence on Wed, 2 Dec 2026.
 
 Ago is a bass and dubstep artist based in Italy, with 6 gigs on soundcheck across Denver, Florence, Kyoto and London and 1 more. Often billed alongside Commodo, D.J.Fulltono and Fearless Dread. Next up: TBA - Weird Studio, Florence on Wed 2 Dec.
 
@@ -22,4 +22,4 @@ Ago is a bass and dubstep artist based in Italy, with 6 gigs on soundcheck acros
 
 Commodo, D.J.Fulltono, Fearless Dread
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ago-2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ago-2/)*

@@ -1,6 +1,6 @@
 # LYNE
 
-LYNE is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Bootshaus, Cologne on Sat, 9 Jan 2027.
+LYNE is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bootshaus, Cologne on Sat, 9 Jan 2027.
 
 LYNE is a drum & bass and techno artist based in Germany, with 27 gigs on soundcheck across Cologne and Dortmund / Essen. Often billed alongside Gourski, DELTA LABS and Enaly. Next up: Bootshaus, Cologne on Sat 9 Jan.
 
@@ -25,4 +25,4 @@ LYNE is a drum & bass and techno artist based in Germany, with 27 gigs on soundc
 
 Gourski, DELTA LABS, Enaly
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lyne/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lyne/)*

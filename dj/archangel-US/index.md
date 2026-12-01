@@ -1,14 +1,15 @@
 # ARCHANGEL (US)
 
-ARCHANGEL (US) is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Nowadays, New York City on Thu, 10 Dec 2026.
+ARCHANGEL (US) is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Nowadays, New York City on Thu, 10 Dec 2026.
 
-ARCHANGEL (US) is a club and techno artist based in United States of America, with 97 gigs on soundcheck across Amsterdam, Atlanta, Baltimore and Berlin and 12 more. Often billed alongside Cisne, BLAIZE and Kilopatrah Jones. Next up: Nowadays, New York City on Thu 10 Dec.
+ARCHANGEL (US) is a club and techno artist based in United States of America, with 98 gigs on soundcheck across Amsterdam, Atlanta, Baltimore and Berlin and 12 more. Often billed alongside Cisne, BLAIZE and Kilopatrah Jones. Next up: Nowadays, New York City on Thu 10 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 10 Dec 2026 | Nowadays | New York City |
+| Sat, 12 Dec 2026 | Mood Ring | New York City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ ARCHANGEL (US) is a club and techno artist based in United States of America, wi
 
 Cisne, BLAIZE, Kilopatrah Jones
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/archangel-US/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/archangel-US/)*

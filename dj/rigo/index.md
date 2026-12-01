@@ -1,17 +1,18 @@
 # RIGO
 
-RIGO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sat, 21 Nov 2026. Next at TBA - Lyon/Villeurbanne, Lyon on Sat, 21 Nov 2026.
+RIGO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - SECRET PLACE, Lyon on Sat, 6 Feb 2027.
 
-RIGO is a techno and trance artist, with 42 gigs on soundcheck across Berlin, Bordeaux, Brussels and Düsseldorf and 5 more. Often billed alongside CallBackSami, Neida and Juniore (FR). Next up: TBA - Lyon/Villeurbanne, Lyon on Sat 21 Nov.
+RIGO is a techno and trance artist, with 43 gigs on soundcheck across Berlin, Bordeaux, Brussels and Düsseldorf and 5 more. Often billed alongside CallBackSami, Neida and Juniore (FR). Next up: TBA - SECRET PLACE, Lyon on Sat 6 Feb.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 21 Nov 2026 | TBA - Lyon/Villeurbanne | Lyon |
+| Sat, 6 Feb 2027 | TBA - SECRET PLACE | Lyon |
 
 ## Recently played
 
+- TBA - Lyon/Villeurbanne, Lyon · Sat, 21 Nov 2026
 - UMI, Brussels · Sat, 14 Nov 2026
 - La Gare / Le Gore, Paris · Fri, 13 Nov 2026
 - Enter Shibuya, Tokyo · Tue, 20 Oct 2026
@@ -19,10 +20,9 @@ RIGO is a techno and trance artist, with 42 gigs on soundcheck across Berlin, Bo
 - Atdge Seoul, Seoul · Wed, 7 Oct 2026
 - Paper, Seoul · Sat, 3 Oct 2026
 - Cabaret Sauvage, Paris · Sat, 26 Sept 2026
-- Le Sucre, Lyon · Sat, 26 Sept 2026
 
 ## Shares bills with
 
 CallBackSami, Neida, Juniore (FR)
 
-*Updated Sat, 21 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rigo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rigo/)*

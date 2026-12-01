@@ -1,6 +1,6 @@
 # Sweely
 
-Sweely is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+Sweely is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
 Sweely is a house and techno artist based in France, with 193 gigs on soundcheck across Amsterdam, Athens, Bali and Bangalore and 57 more. Often billed alongside Enzo Siragusa, Traumer and The Ghost. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
@@ -31,4 +31,4 @@ Sweely is a house and techno artist based in France, with 193 gigs on soundcheck
 
 Enzo Siragusa, Traumer, The Ghost
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sweely/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sweely/)*

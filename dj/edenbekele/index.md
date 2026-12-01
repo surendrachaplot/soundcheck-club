@@ -1,14 +1,15 @@
 # EDEN BEKELE
 
-EDEN BEKELE is a Club and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Green Room NYC, New York City on Sat, 5 Dec 2026.
+EDEN BEKELE is a Club and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Green Room NYC, New York City on Sat, 5 Dec 2026.
 
-EDEN BEKELE is a club and house artist based in United States of America, with 58 gigs on soundcheck across New York City, Tokyo and Washington DC. Often billed alongside Teigh, HiTech and Dennis Free. Next up: Green Room NYC, New York City on Sat 5 Dec.
+EDEN BEKELE is a club and house artist based in United States of America, with 59 gigs on soundcheck across New York City, Tokyo and Washington DC. Often billed alongside Teigh, HiTech and Dennis Free. Next up: Green Room NYC, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Green Room NYC | New York City |
+| Sat, 19 Dec 2026 | Mood Ring | New York City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ EDEN BEKELE is a club and house artist based in United States of America, with 5
 
 Teigh, HiTech, Dennis Free
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/edenbekele/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edenbekele/)*

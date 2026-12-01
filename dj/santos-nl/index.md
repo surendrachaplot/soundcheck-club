@@ -1,6 +1,6 @@
 # SANTØS
 
-SANTØS is a Techno and Industrial artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Ministry Club, Medellin on Mon, 7 Dec 2026.
+SANTØS is a Techno and Industrial artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ministry Club, Medellin on Mon, 7 Dec 2026.
 
 SANTØS is a techno and industrial artist based in Netherlands, with 120 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 38 more. Often billed alongside KARAH, KLOFAMA and SLVL. Next up: Ministry Club, Medellin on Mon 7 Dec.
 
@@ -31,4 +31,4 @@ SANTØS is a techno and industrial artist based in Netherlands, with 120 gigs on
 
 KARAH, KLOFAMA, SLVL
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/santos-nl/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/santos-nl/)*

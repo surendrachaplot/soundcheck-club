@@ -1,6 +1,6 @@
 # RUST
 
-RUST is a music venue in Copenhagen with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Tony Bontana (UK) // RUST" on Tue, 1 Dec 2026.
+RUST is a music venue in Copenhagen with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Tony Bontana (UK) // RUST" on Tue, 1 Dec 2026.
 
 RUST is a music venue in Copenhagen listed on soundcheck. 6 upcoming gigs, with line-ups including Absalon Rieper, Anton Goltermann, Tiffi M and Tony Bontana and 1 more. See dates, start times and who's playing. Guldbergsgade 8, 2200 København N.
 
@@ -19,4 +19,4 @@ RUST is a music venue in Copenhagen listed on soundcheck. 6 upcoming gigs, with 
 
 Guldbergsgade 8, 2200 København N, Copenhagen
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/rust/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/rust/)*

@@ -1,6 +1,6 @@
 # Troy
 
-Troy is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fuchs2, Prague on Fri, 18 Dec 2026.
+Troy is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fuchs2, Prague on Fri, 18 Dec 2026.
 
 Troy is a techno and bass artist, with 6 gigs on soundcheck across Berlin, Perth, Prague and Tbilisi. Often billed alongside Nicole, 0neo and 4UK. Next up: Fuchs2, Prague on Fri 18 Dec.
 
@@ -22,4 +22,4 @@ Troy is a techno and bass artist, with 6 gigs on soundcheck across Berlin, Perth
 
 Nicole, 0neo, 4UK (1)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/troy/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/troy/)*

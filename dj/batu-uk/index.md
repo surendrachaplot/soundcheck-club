@@ -1,8 +1,8 @@
 # Batu
 
-Batu is a Techno and Bass artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Nowadays, New York City on Fri, 4 Dec 2026.
+Batu is a Techno and Bass artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Nowadays, New York City on Fri, 4 Dec 2026.
 
-Batu is a techno and bass artist based in United Kingdom, with 181 gigs on soundcheck across Amsterdam, Atlanta, Austin and Austria and 54 more. Often billed alongside Verraco, Ben UFO and CCL. Next up: Nowadays, New York City on Fri 4 Dec.
+Batu is a techno and bass artist based in United Kingdom, with 182 gigs on soundcheck across Amsterdam, Atlanta, Austin and Austria and 55 more. Often billed alongside Verraco, Ben UFO and CCL. Next up: Nowadays, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Batu is a techno and bass artist based in United Kingdom, with 181 gigs on sound
 | Fri, 4 Dec 2026 | Nowadays | New York City |
 | Fri, 11 Dec 2026 | Final | Taipei |
 | Sat, 12 Dec 2026 | VENT | Tokyo |
+| Fri, 18 Dec 2026 | Reactor Shanghai | Shanghai |
 | Thu, 31 Dec 2026 | Colour Factory | London |
 | Thu, 4 Mar 2027 | Dom im Berg | Austria |
 | Sat, 6 Mar 2027 | fabric | London |
@@ -32,4 +33,4 @@ Batu is a techno and bass artist based in United Kingdom, with 181 gigs on sound
 
 Verraco, Ben UFO, CCL
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/batu-uk/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/batu-uk/)*

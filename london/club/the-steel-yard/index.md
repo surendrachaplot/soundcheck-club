@@ -1,6 +1,6 @@
 # The Steel Yard
 
-The Steel Yard is a music venue in London with 14 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Modestep Live" on Fri, 4 Dec 2026.
+The Steel Yard is a music venue in London with 14 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Modestep Live" on Fri, 4 Dec 2026.
 
 The Steel Yard is a music venue in London listed on soundcheck. 14 upcoming gigs, with line-ups including CLEIDO, AfroKillerz, Arrosa and Ashley Knights and 2 more. See dates, start times and who's playing. 13-16 Allhallows Lane, London, EC4R 3UL.
 
@@ -17,10 +17,10 @@ The Steel Yard is a music venue in London listed on soundcheck. 14 upcoming gigs
 | Sat, 26 Dec 2026 | Inked Ldn • Warehouse Party | Beezo, DJ Majesty, Jerome Six, Shenin Amara |
 | Sat, 26 Dec 2026 | Fever meets 88 | Beezo, DJ Majesty, JAYDAA, Jerome Six, Shenin Amara |
 | Thu, 31 Dec 2026 | My House - NYE | Dean Lambert, Dolly Rockers, Lizzie Curious, Seb Fontaine |
-| Fri, 1 Jan 2027 | LEGACY New Years Day Special | Atjazz, DJ DEC, DJ GGB, DJ Listener, DJ Majesty, Gavin Peters, Groove Assassin, INTUIT, MC Creed, Matt Jam Lamont, Mike ruff cut Lloyd, Neat MC |
+| Fri, 1 Jan 2027 | LEGACY New Years Day Special | Atjazz, DJ DEC, DJ GGB, DJ Listener, DJ Majesty, Gavin Peters, Groove Assassin, INTUIT, MC Creed, Matt Jam Lamont, Mike ruff cut Lloyd, Neat MC, Wookie |
 
 ## Address
 
 13-16 Allhallows Lane, London, EC4R 3UL, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-steel-yard/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-steel-yard/)*

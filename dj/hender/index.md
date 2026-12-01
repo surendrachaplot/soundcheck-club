@@ -1,6 +1,6 @@
 # Hender
 
-Hender is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Nyapi, Seoul on Thu, 10 Dec 2026.
+Hender is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Nyapi, Seoul on Thu, 10 Dec 2026.
 
 Hender is a house and disco artist based in South Korea, with 92 gigs on soundcheck across Manila and Seoul. Often billed alongside VENEBOE, Cityboy from Seoul and Yeonju. Next up: Nyapi, Seoul on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Hender is a house and disco artist based in South Korea, with 92 gigs on soundch
 
 VENEBOE, Cityboy from Seoul, Yeonju
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hender/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hender/)*

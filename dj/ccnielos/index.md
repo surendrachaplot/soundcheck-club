@@ -1,6 +1,6 @@
 # CC:NIELOS
 
-CC:NIELOS is a House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Distillery, Leipzig on Sat, 12 Dec 2026.
+CC:NIELOS is a House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Distillery, Leipzig on Sat, 12 Dec 2026.
 
 CC:NIELOS is a house and hip-hop artist based in Germany, with 6 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Vanree, Florian Pas and M A R. Next up: Distillery, Leipzig on Sat 12 Dec.
 
@@ -22,4 +22,4 @@ CC:NIELOS is a house and hip-hop artist based in Germany, with 6 gigs on soundch
 
 Vanree, Florian Pas, M A R
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ccnielos/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ccnielos/)*

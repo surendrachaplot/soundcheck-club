@@ -1,6 +1,6 @@
 # Client_03
 
-Client_03 is a Electro and Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Village Underground, London on Fri, 12 Feb 2027.
+Client_03 is a Electro and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Village Underground, London on Fri, 12 Feb 2027.
 
 Client_03 is an electro and bass artist based in United Kingdom, with 32 gigs on soundcheck across Barcelona, Berlin, Bristol and Brussels and 7 more. Often billed alongside Alien Communications, BLUMITSU and Giulia Tess. Next up: Village Underground, London on Fri 12 Feb.
 
@@ -25,4 +25,4 @@ Client_03 is an electro and bass artist based in United Kingdom, with 32 gigs on
 
 Alien Communications, BLUMITSU, Giulia Tess
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/client_03/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/client_03/)*

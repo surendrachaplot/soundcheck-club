@@ -1,6 +1,6 @@
 # DJ BENDER
 
-DJ BENDER is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Den Anden Side, Copenhagen on Sat, 19 Dec 2026.
+DJ BENDER is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Den Anden Side, Copenhagen on Sat, 19 Dec 2026.
 
 DJ BENDER is a techno and house artist based in Poland, with 26 gigs on soundcheck across Copenhagen, Malmo and Stockholm. Often billed alongside babysquid, DJ Greatfruit Grapefruit and ASTA MARI. Next up: Den Anden Side, Copenhagen on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ DJ BENDER is a techno and house artist based in Poland, with 26 gigs on soundche
 
 babysquid, DJ Greatfruit Grapefruit, ASTA MARI
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djbender/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djbender/)*

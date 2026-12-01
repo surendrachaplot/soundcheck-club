@@ -1,6 +1,6 @@
 # DBBD
 
-DBBD is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at PRST, Vienna on Mon, 7 Dec 2026.
+DBBD is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at PRST, Vienna on Mon, 7 Dec 2026.
 
 DBBD is a techno and trance artist based in Germany, with 111 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 43 more. Often billed alongside Miss Bashful, Miss Bashful x DBBD and MCR-T. Next up: PRST, Vienna on Mon 7 Dec.
 
@@ -27,4 +27,4 @@ DBBD is a techno and trance artist based in Germany, with 111 gigs on soundcheck
 
 Miss Bashful, Miss Bashful x DBBD, MCR-T
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dbbd/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dbbd/)*

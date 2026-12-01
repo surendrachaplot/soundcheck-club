@@ -1,6 +1,6 @@
 # DINA
 
-DINA is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Faust, Seoul on Sat, 12 Dec 2026.
+DINA is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Faust, Seoul on Sat, 12 Dec 2026.
 
 DINA is a techno and trance artist based in Canada, with 148 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Basel and 42 more. Often billed alongside Alpha Tracks, Philipp Drube and Jeans (NL). Next up: Faust, Seoul on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ DINA is a techno and trance artist based in Canada, with 148 gigs on soundcheck 
 
 Alpha Tracks, Philipp Drube, Jeans (NL)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dina/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dina/)*

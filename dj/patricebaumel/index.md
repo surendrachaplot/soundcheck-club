@@ -1,6 +1,6 @@
 # Patrice Bäumel
 
-Patrice Bäumel is a Techno and Progressive House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Do Not Sit On The Furniture, Miami on Fri, 4 Dec 2026.
+Patrice Bäumel is a Techno and Progressive House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Do Not Sit On The Furniture, Miami on Fri, 4 Dec 2026.
 
 Patrice Bäumel is a techno and progressive house artist based in Germany, with 170 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Barcelona and 51 more. Often billed alongside Patrice, Sasha and Hernan Cattaneo. Next up: Do Not Sit On The Furniture, Miami on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Patrice Bäumel is a techno and progressive house artist based in Germany, with 
 
 Patrice, Sasha, Hernan Cattaneo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/patricebaumel/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/patricebaumel/)*

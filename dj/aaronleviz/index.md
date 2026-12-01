@@ -1,6 +1,6 @@
 # Aaron Leviz
 
-Aaron Leviz is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kunst Block Balve, Munich on Fri, 11 Dec 2026.
+Aaron Leviz is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kunst Block Balve, Munich on Fri, 11 Dec 2026.
 
 Aaron Leviz is a techno and electro artist based in Germany, with 17 gigs on soundcheck across Amsterdam, Berlin, Munich and Wroclaw. Often billed alongside RIØ (DE), Sarica and Juan.Caballo. Next up: Kunst Block Balve, Munich on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Aaron Leviz is a techno and electro artist based in Germany, with 17 gigs on sou
 
 RIØ (DE), Sarica, Juan.Caballo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aaronleviz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aaronleviz/)*

@@ -1,6 +1,6 @@
 # Folamour
 
-Folamour is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Nitsa Club, Barcelona on Sat, 5 Dec 2026.
+Folamour is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Nitsa Club, Barcelona on Sat, 5 Dec 2026.
 
 Folamour is a house and disco artist based in France, with 165 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 56 more. Often billed alongside Dan Shake, Seth Troxler and TSHA. Next up: Nitsa Club, Barcelona on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Folamour is a house and disco artist based in France, with 165 gigs on soundchec
 
 Dan Shake, Seth Troxler, TSHA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/folamour/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/folamour/)*

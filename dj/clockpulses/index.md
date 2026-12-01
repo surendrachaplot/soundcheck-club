@@ -1,6 +1,6 @@
 # Clock Pulses
 
-Clock Pulses is a Jazz and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Crate Brewery, London on Sat, 5 Dec 2026.
+Clock Pulses is a Jazz and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Crate Brewery, London on Sat, 5 Dec 2026.
 
 Clock Pulses is a jazz and disco artist based in United Kingdom, with 1 gig on soundcheck across London. Next up: Crate Brewery, London on Sat 5 Dec.
 
@@ -10,4 +10,4 @@ Clock Pulses is a jazz and disco artist based in United Kingdom, with 1 gig on s
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Crate Brewery | London |
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/clockpulses/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clockpulses/)*

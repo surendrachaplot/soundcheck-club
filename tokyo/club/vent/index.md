@@ -1,6 +1,6 @@
 # VENT
 
-VENT is a music venue in Tokyo with 12 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Cleric / Clergy Records × RHYTOS" on Fri, 4 Dec 2026.
+VENT is a music venue in Tokyo with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Cleric / Clergy Records × RHYTOS" on Fri, 4 Dec 2026.
 
 VENT is a music venue in Tokyo listed on soundcheck. 12 upcoming gigs, with line-ups including 50Minimals, AI, AKIRAM EN and Aldonna and 2 more. See dates, start times and who's playing. Festae Omotesando Building B1F, 3-18-19 Minami Aoyama, Minato-ku, Tokyo, 107-0062 Japan.
 
@@ -23,4 +23,4 @@ VENT is a music venue in Tokyo listed on soundcheck. 12 upcoming gigs, with line
 
 Festae Omotesando Building B1F, 3-18-19 Minami Aoyama, Minato-ku, Tokyo, 107-0062 Japan, Tokyo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/vent/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/vent/)*

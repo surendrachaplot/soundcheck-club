@@ -1,8 +1,8 @@
 # flotussin
 
-flotussin is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Compound, Baltimore on Sat, 12 Dec 2026.
+flotussin is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Compound, Baltimore on Sat, 12 Dec 2026.
 
-flotussin is a club and techno artist based in United States of America, with 106 gigs on soundcheck across Atlanta, Baltimore, Boston and Chicago and 10 more. Often billed alongside Tromac, DJ-SUN and Kotic Couture. Next up: The Compound, Baltimore on Sat 12 Dec.
+flotussin is a club and techno artist based in United States of America, with 106 gigs on soundcheck across Atlanta, Baltimore, Boston and Chicago and 10 more. Often billed alongside Tromac, DJ-SUN and Jacq Jill. Next up: The Compound, Baltimore on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ flotussin is a club and techno artist based in United States of America, with 10
 
 ## Shares bills with
 
-Tromac, DJ-SUN, Kotic Couture
+Tromac, DJ-SUN, Jacq Jill
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/flotussin/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flotussin/)*

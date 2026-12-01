@@ -1,14 +1,15 @@
 # Ty Salone
 
-Ty Salone is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Bastet, Philadelphia on Sat, 12 Dec 2026.
+Ty Salone is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bastet, Philadelphia on Sat, 12 Dec 2026.
 
-Ty Salone is a house and deep house artist based in United States of America, with 66 gigs on soundcheck across Berlin, Budapest, London and Manchester and 5 more. Often billed alongside Rob Paine, Willyum and Rasho. Next up: Bastet, Philadelphia on Sat 12 Dec.
+Ty Salone is a house and deep house artist based in United States of America, with 67 gigs on soundcheck across Berlin, Budapest, London and Manchester and 5 more. Often billed alongside Rob Paine, Willyum and Rasho. Next up: Bastet, Philadelphia on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Bastet | Philadelphia |
+| Fri, 18 Dec 2026 | Oven Club | Valencia |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Ty Salone is a house and deep house artist based in United States of America, wi
 
 Rob Paine, Willyum, Rasho
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tysalone/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tysalone/)*

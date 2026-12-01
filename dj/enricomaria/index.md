@@ -1,6 +1,6 @@
 # Enrico Maria
 
-Enrico Maria is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ex Base, Naples on Sun, 6 Dec 2026.
+Enrico Maria is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ex Base, Naples on Sun, 6 Dec 2026.
 
 Enrico Maria is a house and tech house artist based in Italy, with 14 gigs on soundcheck across Barcelona and Naples. Often billed alongside Carlo Martino, Joshua (IT) and VNP. Next up: ex Base, Naples on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Enrico Maria is a house and tech house artist based in Italy, with 14 gigs on so
 
 Carlo Martino, Joshua (IT), VNP
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/enricomaria/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/enricomaria/)*

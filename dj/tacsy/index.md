@@ -1,6 +1,6 @@
 # TACSY
 
-TACSY is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Triangle, Osaka on Sat, 5 Dec 2026.
+TACSY is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Triangle, Osaka on Sat, 5 Dec 2026.
 
 TACSY is a techno and house artist based in Japan, with 9 gigs on soundcheck across Osaka. Often billed alongside EYEMAY, Koichi (Koichiro Okada) and Ashikaga. Next up: Triangle, Osaka on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ TACSY is a techno and house artist based in Japan, with 9 gigs on soundcheck acr
 
 EYEMAY, Koichi (Koichiro Okada), Ashikaga
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tacsy/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tacsy/)*

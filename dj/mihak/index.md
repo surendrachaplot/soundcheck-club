@@ -1,13 +1,14 @@
 # Mihak
 
-Mihak is a Tech House and Electro artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at teller, Seoul on Fri, 18 Dec 2026.
+Mihak is a Tech House and Electro artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ring, Seoul on Fri, 11 Dec 2026.
 
-Mihak is a tech house and electro artist based in South Korea, with 158 gigs on soundcheck across Bangkok, Hanoi, Osaka and Seoul and 3 more. Often billed alongside Lyumin, Kang Seongmin and Krijka. Next up: teller, Seoul on Fri 18 Dec.
+Mihak is a tech house and electro artist based in South Korea, with 159 gigs on soundcheck across Bangkok, Hanoi, Osaka and Seoul and 3 more. Often billed alongside Lyumin, Kang Seongmin and Krijka. Next up: Ring, Seoul on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Ring | Seoul |
 | Fri, 18 Dec 2026 | teller | Seoul |
 | Fri, 25 Dec 2026 | teller | Seoul |
 
@@ -26,4 +27,4 @@ Mihak is a tech house and electro artist based in South Korea, with 158 gigs on 
 
 Lyumin, Kang Seongmin, Krijka
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mihak/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mihak/)*

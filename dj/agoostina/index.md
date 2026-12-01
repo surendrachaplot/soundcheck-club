@@ -1,6 +1,6 @@
 # Agoostina
 
-Agoostina is a Progressive House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at City Hall, Barcelona on Mon, 7 Dec 2026.
+Agoostina is a Progressive House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at City Hall, Barcelona on Mon, 7 Dec 2026.
 
 Agoostina is a progressive house and deep house artist based in Argentina, with 15 gigs on soundcheck across Barcelona. Often billed alongside GUS PICCO, Santi Gonzalez and Enzo Lautaro. Next up: City Hall, Barcelona on Mon 7 Dec.
 
@@ -25,4 +25,4 @@ Agoostina is a progressive house and deep house artist based in Argentina, with 
 
 GUS PICCO, Santi Gonzalez, Enzo Lautaro
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/agoostina/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/agoostina/)*

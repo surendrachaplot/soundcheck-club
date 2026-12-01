@@ -1,6 +1,6 @@
 # Yes
 
-Yes is a music venue in Manchester with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Oscar Farrell" on Fri, 4 Dec 2026.
+Yes is a music venue in Manchester with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Oscar Farrell" on Fri, 4 Dec 2026.
 
 Yes is a music venue in Manchester listed on soundcheck. 10 upcoming gigs, with line-ups including Anish Kumar, Aurat, Girls of the Internet and Jackum and 2 more. See dates, start times and who's playing. 38 Charles Street Manchester, M1 7BD, United Kingdom.
 
@@ -23,4 +23,4 @@ Yes is a music venue in Manchester listed on soundcheck. 10 upcoming gigs, with 
 
 38 Charles Street Manchester, M1 7BD, United Kingdom, Manchester
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/yes/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/yes/)*

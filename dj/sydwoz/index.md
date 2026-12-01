@@ -1,6 +1,6 @@
 # Syd Woz
 
-Syd Woz is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bar Datcha, Montreal on Fri, 11 Dec 2026.
+Syd Woz is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bar Datcha, Montreal on Fri, 11 Dec 2026.
 
 Syd Woz is a techno and house artist based in Canada, with 50 gigs on soundcheck across Berlin, Calgary, Helsinki and Montreal and 4 more. Often billed alongside ZDBT, Frankie Teardrop and DJ dood. Next up: Bar Datcha, Montreal on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Syd Woz is a techno and house artist based in Canada, with 50 gigs on soundcheck
 
 ZDBT, Frankie Teardrop, DJ dood
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sydwoz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sydwoz/)*

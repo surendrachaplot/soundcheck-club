@@ -1,6 +1,6 @@
 # Pehpeyh
 
-Pehpeyh is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kult, Belgrade on Wed, 30 Dec 2026.
+Pehpeyh is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kult, Belgrade on Wed, 30 Dec 2026.
 
 Pehpeyh is a house and techno artist, with 7 gigs on soundcheck across Belgrade and London. Often billed alongside 011bpm, Aleksandar Pavlovic and Bebé. Next up: Kult, Belgrade on Wed 30 Dec.
 
@@ -23,4 +23,4 @@ Pehpeyh is a house and techno artist, with 7 gigs on soundcheck across Belgrade 
 
 011bpm, Aleksandar Pavlovic, Bebé
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pehpeyh/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pehpeyh/)*

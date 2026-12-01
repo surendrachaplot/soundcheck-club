@@ -1,6 +1,6 @@
 # The Lower Third
 
-The Lower Third is a music venue in London with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Shadobeni: All Night Long" on Sat, 5 Dec 2026.
+The Lower Third is a music venue in London with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Shadobeni: All Night Long" on Sat, 5 Dec 2026.
 
 The Lower Third is a music venue in London listed on soundcheck. 5 upcoming gigs, with line-ups including Bambii, HARUNA, il:lo and Mista Trick and 2 more. See dates, start times and who's playing. 26 Denmark St, London, WC2H 8NJ.
 
@@ -18,4 +18,4 @@ The Lower Third is a music venue in London listed on soundcheck. 5 upcoming gigs
 
 26 Denmark St, London, WC2H 8NJ, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-lower-third/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-lower-third/)*

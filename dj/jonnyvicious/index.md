@@ -1,14 +1,15 @@
 # JonnyVicious
 
-JonnyVicious is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+JonnyVicious is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
-JonnyVicious is a house and techno artist based in Malaysia, with 96 gigs on soundcheck across Bali, Bangkok, Hanoi and Hong Kong and 3 more. Often billed alongside LZZY, Alam and Roshan. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
+JonnyVicious is a house and techno artist based in Malaysia, with 97 gigs on soundcheck across Bali, Bangkok, Hanoi and Hong Kong and 3 more. Often billed alongside LZZY, Alam and Roshan. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | The Fields at Siam Country Club | Thailand |
+| Sat, 12 Dec 2026 | TBA - JOLOKO | Kuala Lumpur |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ JonnyVicious is a house and techno artist based in Malaysia, with 96 gigs on sou
 
 LZZY, Alam, Roshan
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jonnyvicious/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jonnyvicious/)*

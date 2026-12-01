@@ -1,6 +1,6 @@
 # CFF.VALE
 
-CFF.VALE is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ciao ciao Bar, Berlin on Sun, 13 Dec 2026.
+CFF.VALE is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ciao ciao Bar, Berlin on Sun, 13 Dec 2026.
 
 CFF.VALE is a techno and house artist based in Germany, with 1 gig on soundcheck across Berlin. Often billed alongside Champagner.Jannick, KARINA and Marit. Next up: ciao ciao Bar, Berlin on Sun 13 Dec.
 
@@ -14,4 +14,4 @@ CFF.VALE is a techno and house artist based in Germany, with 1 gig on soundcheck
 
 Champagner.Jannick, KARINA (3), Marit
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cffvale/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cffvale/)*

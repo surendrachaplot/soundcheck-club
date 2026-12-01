@@ -1,6 +1,6 @@
 # Club Cheek
 
-Club Cheek is a music venue in London with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Floor Play presents: Lola Haro " on Fri, 4 Dec 2026.
+Club Cheek is a music venue in London with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Floor Play presents: Lola Haro " on Fri, 4 Dec 2026.
 
 Club Cheek is a music venue in London listed on soundcheck. 6 upcoming gigs, with line-ups including Ruby SD, batgirl, Cardi-O and DMX Krew and 2 more. See dates, start times and who's playing. 302-304 Barrington Road, London, SW9 7JJ.
 
@@ -19,4 +19,4 @@ Club Cheek is a music venue in London listed on soundcheck. 6 upcoming gigs, wit
 
 302-304 Barrington Road, London, SW9 7JJ, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/club-cheek/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/club-cheek/)*

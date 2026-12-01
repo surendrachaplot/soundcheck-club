@@ -1,6 +1,6 @@
 # Juri Heidemann
 
-Juri Heidemann is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Fridas Pier, Stuttgart on Fri, 4 Dec 2026.
+Juri Heidemann is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fridas Pier, Stuttgart on Fri, 4 Dec 2026.
 
 Juri Heidemann is a techno and house artist based in Germany, with 59 gigs on soundcheck across Amsterdam, Berlin, Bratislava and Budapest and 22 more. Often billed alongside Brut., Disguised and Miran N. Next up: Fridas Pier, Stuttgart on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Juri Heidemann is a techno and house artist based in Germany, with 59 gigs on so
 
 Brut., Disguised, Miran N
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/juriheidemann/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juriheidemann/)*

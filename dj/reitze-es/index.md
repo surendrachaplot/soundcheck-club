@@ -1,6 +1,6 @@
 # Reitze
 
-Reitze is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Powered by Void Acoustics, Madrid on Fri, 4 Dec 2026.
+Reitze is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Powered by Void Acoustics, Madrid on Fri, 4 Dec 2026.
 
 Reitze is a techno and trance artist based in Spain, with 253 gigs on soundcheck across Barcelona, Berlin, Lyon and Madrid and 1 more. Often billed alongside SAINT SINNER, Noot Noot and Dyans. Next up: TBA - Powered by Void Acoustics, Madrid on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Reitze is a techno and trance artist based in Spain, with 253 gigs on soundcheck
 
 SAINT SINNER, Noot Noot, Dyans
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/reitze-es/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reitze-es/)*

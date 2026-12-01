@@ -1,6 +1,6 @@
 # Ellie Anderson
 
-Ellie Anderson is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The White Hotel, Manchester on Sat, 5 Dec 2026.
+Ellie Anderson is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The White Hotel, Manchester on Sat, 5 Dec 2026.
 
 Ellie Anderson is a house and acid artist based in United Kingdom, with 37 gigs on soundcheck across Bristol, London and Manchester. Often billed alongside Flash Mitra, Ellie Stokes and Dave Harvey. Next up: The White Hotel, Manchester on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Ellie Anderson is a house and acid artist based in United Kingdom, with 37 gigs 
 
 Flash Mitra, Ellie Stokes, Dave Harvey
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ellieanderson/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ellieanderson/)*

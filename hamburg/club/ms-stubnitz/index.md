@@ -1,6 +1,6 @@
 # MS Stubnitz
 
-MS Stubnitz is a music venue in Hamburg with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "AFAR, Anadol" on Tue, 1 Dec 2026.
+MS Stubnitz is a music venue in Hamburg with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "AFAR, Anadol" on Tue, 1 Dec 2026.
 
 MS Stubnitz is a music venue in Hamburg listed on soundcheck. 6 upcoming gigs, with line-ups including AFAR, Dis Fig, Fejká and Nils Hoffmann and 1 more. See dates, start times and who's playing. Kirchenpauerkai 29, 20457 Hamburg, Germany.
 
@@ -19,4 +19,4 @@ MS Stubnitz is a music venue in Hamburg listed on soundcheck. 6 upcoming gigs, w
 
 Kirchenpauerkai 29, 20457 Hamburg, Germany, Hamburg
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/ms-stubnitz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/ms-stubnitz/)*

@@ -1,6 +1,6 @@
 # Riko Dan
 
-Riko Dan is a Grime and Bass artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bigcat, Osaka on Thu, 24 Dec 2026.
+Riko Dan is a Grime and Bass artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bigcat, Osaka on Thu, 24 Dec 2026.
 
 Riko Dan is a grime and bass artist based in United Kingdom, with 33 gigs on soundcheck across Berlin, Bristol, Brussels and Copenhagen and 7 more. Often billed alongside Slimzee, SGT Pokes and MC Yallah. Next up: Bigcat, Osaka on Thu 24 Dec.
 
@@ -28,4 +28,4 @@ Riko Dan is a grime and bass artist based in United Kingdom, with 33 gigs on sou
 
 Slimzee, SGT Pokes, MC Yallah
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rikodan/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rikodan/)*

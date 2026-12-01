@@ -1,8 +1,8 @@
 # Dweedo
 
-Dweedo is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Faith in Strangers, South-east on Fri, 4 Dec 2026.
+Dweedo is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Faith in Strangers, South-east on Fri, 4 Dec 2026.
 
-Dweedo is a techno and electro artist, with 19 gigs on soundcheck across Amsterdam, Berlin, Edinburgh and Glasgow and 8 more. Often billed alongside J.Wiltshire, Roman Flügel and Elena Colombi. Next up: Faith in Strangers, South East on Fri 4 Dec.
+Dweedo is a techno and electro artist, with 20 gigs on soundcheck across Amsterdam, Berlin, Edinburgh and Glasgow and 8 more. Often billed alongside J.Wiltshire, Roman Flügel and Elena Colombi. Next up: Faith in Strangers, South East on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Dweedo is a techno and electro artist, with 19 gigs on soundcheck across Amsterd
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Faith in Strangers | South-east |
 | Sat, 5 Dec 2026 | Eiger Studios | Leeds |
+| Sun, 6 Dec 2026 | Holding Patterns | Leeds |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Dweedo is a techno and electro artist, with 19 gigs on soundcheck across Amsterd
 
 J.Wiltshire, Roman Flügel, Elena Colombi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dweedo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dweedo/)*

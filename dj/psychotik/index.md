@@ -1,8 +1,8 @@
 # Psychotik
 
-Psychotik is a Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Atlantic Sound, Barcelona on Sat, 19 Dec 2026.
+Psychotik is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Atlantic Sound, Barcelona on Sat, 19 Dec 2026.
 
-Psychotik is a techno artist based in Spain, with 1 gig on soundcheck across Barcelona. Often billed alongside Kyanøs, LE KLOWN and PENCIL. Next up: Atlantic Sound, Barcelona on Sat 19 Dec.
+Psychotik is a techno artist based in Spain, with 2 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Dexphase, Kyanøs and LE KLOWN. Next up: Atlantic Sound, Barcelona on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -10,8 +10,12 @@ Psychotik is a techno artist based in Spain, with 1 gig on soundcheck across Bar
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Atlantic Sound | Barcelona |
 
+## Recently played
+
+- La Riviera, Madrid · Sat, 21 Nov 2026
+
 ## Shares bills with
 
-Kyanøs, LE KLOWN, PENCIL
+Dexphase, Kyanøs, LE KLOWN
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/psychotik/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/psychotik/)*

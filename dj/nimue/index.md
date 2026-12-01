@@ -1,14 +1,16 @@
 # Nimue
 
-Nimue is a House and Classical artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at YuYu Cine Club, Mexico City on Fri, 11 Dec 2026.
+Nimue is a House and Classical artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at YuYu Cine Club, Mexico City on Fri, 11 Dec 2026.
 
-Nimue is a house and classical artist based in Italy, with 23 gigs on soundcheck across Berlin, Guadalajara, Lisbon and Madrid and 1 more. Often billed alongside AB, DECO (MX) and Irena Stanisic. Next up: YuYu Cine Club, Mexico City on Fri 11 Dec.
+Nimue is a house and classical artist based in Italy, with 25 gigs on soundcheck across Berlin, Guadalajara, Lisbon and Madrid and 1 more. Often billed alongside AB, DECO (MX) and El Zárate. Next up: YuYu Cine Club, Mexico City on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | YuYu Cine Club | Mexico City |
+| Sat, 12 Dec 2026 | Bar Oriente | Mexico City |
+| Sat, 26 Dec 2026 | Fünk | Mexico City |
 
 ## Recently played
 
@@ -23,6 +25,6 @@ Nimue is a house and classical artist based in Italy, with 23 gigs on soundcheck
 
 ## Shares bills with
 
-AB, DECO (MX), Irena Stanisic
+AB, DECO (MX), El Zárate
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nimue/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nimue/)*

@@ -14,7 +14,7 @@ Año Nuevo en CLUB 1: Andrea Riffo/DUPØUY/Eurydome/Joaks/Kalopsia/Marejadasss/M
 - DUPØUY
 - Eurydome
 - Joaks
-- Kalopsia
+- Kalopsia (CL)
 - Mothz
 
 *Source: [soundcheck](https://soundcheck.club/e/2592814-a-o-nuevo-en-club-1-andrea-riffo-dup-uy-eurydome-joaks-kalop/)*

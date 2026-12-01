@@ -1,6 +1,6 @@
 # XOYO Birmingham
 
-XOYO Birmingham is a music venue in Birmingham with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "R&B Together Meets UKG Brunch - Winter Festival 2026" on Sat, 5 Dec 2026.
+XOYO Birmingham is a music venue in Birmingham with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "R&B Together Meets UKG Brunch - Winter Festival 2026" on Sat, 5 Dec 2026.
 
 XOYO Birmingham is a music venue in Birmingham listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. B9 4AG.
 
@@ -14,4 +14,4 @@ XOYO Birmingham is a music venue in Birmingham listed on soundcheck. 1 upcoming 
 
 B9 4AG, Birmingham
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/birmingham/club/xoyo-birmingham/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/birmingham/club/xoyo-birmingham/)*

@@ -1,6 +1,6 @@
 # David Berrie
 
-David Berrie is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
+David Berrie is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
 
 David Berrie is a house and techno artist based in United States of America, with 80 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Boston and 6 more. Often billed alongside CHKLTE, Bruno Limma and Chuwee. Next up: The Pickle, Miami on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ David Berrie is a house and techno artist based in United States of America, wit
 
 CHKLTE, Bruno Limma, Chuwee
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davidberrie/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidberrie/)*

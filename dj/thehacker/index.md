@@ -1,8 +1,8 @@
 # The Hacker
 
-The Hacker is a Techno and Electro artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at The Berkeley Suite, Glasgow on Fri, 4 Dec 2026.
+The Hacker is a Electro and Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Berkeley Suite, Glasgow on Fri, 4 Dec 2026.
 
-The Hacker is a techno and electro artist based in France, with 134 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 49 more. Often billed alongside Miss Kittin, Alessandro Adriani and Charlie. Next up: The Berkeley Suite, Glasgow on Fri 4 Dec.
+The Hacker is an electro and techno artist based in France, with 136 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 50 more. Often billed alongside Miss Kittin, Alessandro Adriani and Charlie. Next up: The Berkeley Suite, Glasgow on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,8 @@ The Hacker is a techno and electro artist based in France, with 134 gigs on soun
 | Fri, 4 Dec 2026 | The Berkeley Suite | Glasgow |
 | Fri, 18 Dec 2026 | Rex Club | Paris |
 | Sat, 26 Dec 2026 | Luma | Milan |
+| Fri, 1 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
+| Fri, 12 Feb 2027 | Paard | Netherlands |
 | Wed, 7 Jul 2027 | The Garden Tisno | Croatia |
 
 ## Recently played
@@ -28,4 +30,4 @@ The Hacker is a techno and electro artist based in France, with 134 gigs on soun
 
 Miss Kittin, Alessandro Adriani, Charlie
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thehacker/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thehacker/)*

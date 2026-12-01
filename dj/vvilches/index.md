@@ -1,6 +1,6 @@
 # (V)Vilches
 
-(V)Vilches is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Flat HiFi Bar, Madrid on Sun, 6 Dec 2026.
+(V)Vilches is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Flat HiFi Bar, Madrid on Sun, 6 Dec 2026.
 
 (V)Vilches is a house and electro artist based in Colombia, with 10 gigs on soundcheck across Bogotá and Madrid. Often billed alongside Raisa, Liquid Sunshine and AL MANDO. Next up: Flat HiFi Bar, Madrid on Sun 6 Dec.
 
@@ -25,4 +25,4 @@
 
 Raisa, Liquid Sunshine, AL MANDO
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vvilches/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vvilches/)*

@@ -1,13 +1,14 @@
 # Cruz (PT)
 
-Cruz (PT) is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Collect LX Factory, Lisbon on Thu, 31 Dec 2026.
+Cruz (PT) is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 5A, Lisbon on Sat, 12 Dec 2026.
 
-Cruz (PT) is a house and electronica artist based in Portugal, with 88 gigs on soundcheck across Barcelona, Belgrade, Bogotá and Dublin and 4 more. Often billed alongside Kaesar, Ze Salvador and Mary B. Next up: Collect LX Factory, Lisbon on Thu 31 Dec.
+Cruz (PT) is a house and electronica artist based in Portugal, with 89 gigs on soundcheck across Barcelona, Belgrade, Bogotá and Dublin and 4 more. Often billed alongside Kaesar, Ze Salvador and Mary B. Next up: 5A, Lisbon on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | 5A | Lisbon |
 | Thu, 31 Dec 2026 | Collect LX Factory | Lisbon |
 
 ## Recently played
@@ -25,4 +26,4 @@ Cruz (PT) is a house and electronica artist based in Portugal, with 88 gigs on s
 
 Kaesar, Ze Salvador, Mary B (2)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cruz-pt/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cruz-pt/)*

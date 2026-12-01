@@ -1,6 +1,6 @@
 # Anaté
 
-Anaté is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Crack Bellmer, Berlin on Sat, 5 Dec 2026.
+Anaté is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Crack Bellmer, Berlin on Sat, 5 Dec 2026.
 
 Anaté is a techno and house artist based in Germany, with 54 gigs on soundcheck across Berlin and Copenhagen. Often billed alongside Upzet, Anton Quasi and DE.fine. Next up: Crack Bellmer, Berlin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Anaté is a techno and house artist based in Germany, with 54 gigs on soundcheck
 
 Upzet, Anton Quasi, DE.fine
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/anate/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anate/)*

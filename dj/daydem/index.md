@@ -1,6 +1,6 @@
 # DAY/DEM
 
-DAY/DEM is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Nightclub 101, New York City on Thu, 17 Dec 2026.
+DAY/DEM is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Nightclub 101, New York City on Thu, 17 Dec 2026.
 
 DAY/DEM is a techno and house artist based in United States of America, with 25 gigs on soundcheck across Jacksonville, Miami and New York City. Often billed alongside Duality (US), True Vine and ALEJO (US). Next up: Nightclub 101, New York City on Thu 17 Dec.
 
@@ -26,4 +26,4 @@ DAY/DEM is a techno and house artist based in United States of America, with 25 
 
 Duality (US), True Vine, ALEJO (US)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/daydem/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daydem/)*

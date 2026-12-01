@@ -1,6 +1,6 @@
 # KONDO Mitsuo
 
-KONDO Mitsuo is a Deep House and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Noon + Cafe, Osaka on Fri, 4 Dec 2026.
+KONDO Mitsuo is a Deep House and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Noon + Cafe, Osaka on Fri, 4 Dec 2026.
 
 KONDO Mitsuo is a deep house and house artist based in Japan, with 109 gigs on soundcheck across Osaka and Tokyo. Often billed alongside yu-more, Junki Akutagawa and aqtagawa. Next up: Noon + Cafe, Osaka on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ KONDO Mitsuo is a deep house and house artist based in Japan, with 109 gigs on s
 
 yu-more, Junki Akutagawa, aqtagawa
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kondomitsuo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kondomitsuo/)*

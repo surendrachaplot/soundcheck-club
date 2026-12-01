@@ -1,14 +1,15 @@
 # Ariezzz
 
-Ariezzz is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Spook Club, Valencia on Mon, 7 Dec 2026.
+Ariezzz is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Spook Club, Valencia on Mon, 7 Dec 2026.
 
-Ariezzz is a tech house and house artist based in Spain, with 82 gigs on soundcheck across Barcelona, Berlin, Brussels and London and 3 more. Often billed alongside CAMMMMM, Ladrillovitz and Lucía Gea. Next up: Spook Club, Valencia on Mon 7 Dec.
+Ariezzz is a tech house and house artist based in Spain, with 83 gigs on soundcheck across Barcelona, Berlin, Brussels and London and 3 more. Often billed alongside CAMMMMM, Ladrillovitz and Lucía Gea. Next up: Spook Club, Valencia on Mon 7 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Mon, 7 Dec 2026 | Spook Club | Valencia |
+| Fri, 11 Dec 2026 | Oven Club | Valencia |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Ariezzz is a tech house and house artist based in Spain, with 82 gigs on soundch
 
 CAMMMMM, Ladrillovitz, Lucía Gea
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ariezzz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ariezzz/)*

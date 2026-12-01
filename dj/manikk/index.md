@@ -1,14 +1,15 @@
 # Manikk
 
-Manikk is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Unmute, Hanoi on Fri, 4 Dec 2026.
+Manikk is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Unmute, Hanoi on Fri, 4 Dec 2026.
 
-Manikk is a techno and house artist based in Vietnam, with 78 gigs on soundcheck across Bangkok, Beijing, Hanoi and Ho Chi Minh City and 3 more. Often billed alongside Di Linh, CONG and TaoFu. Next up: Unmute, Hanoi on Fri 4 Dec.
+Manikk is a techno and house artist based in Vietnam, with 79 gigs on soundcheck across Bangkok, Beijing, Hanoi and Ho Chi Minh City and 3 more. Often billed alongside Di Linh, CONG and Zwi. Next up: Unmute, Hanoi on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Unmute | Hanoi |
+| Sat, 2 Jan 2027 | Unmute | Hanoi |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Manikk is a techno and house artist based in Vietnam, with 78 gigs on soundcheck
 
 ## Shares bills with
 
-Di Linh, CONG, TaoFu
+Di Linh, CONG, Zwi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/manikk/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manikk/)*

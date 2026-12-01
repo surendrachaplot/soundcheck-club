@@ -1,6 +1,6 @@
 # 1800 Play x Helix Discs at Angel Music Bar
 
-1800 Play x Helix Discs at Angel Music Bar on Sat 19 Dec, Melbourne. 6 artists: cash, Data Flow, DJ Name and Dolly and 2 more. See the line-up on soundcheck.
+1800 Play x Helix Discs at Angel Music Bar on Sat 19 Dec, Melbourne. 7 artists: cash, Dashiell, Data Flow and DJ Name and 3 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,6 +11,7 @@
 ## Line-up
 
 - cash (2)
+- Dashiell
 - Data Flow
 - DJ Name
 - Dolly (2)

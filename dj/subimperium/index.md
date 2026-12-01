@@ -1,6 +1,6 @@
 # Sub Imperium
 
-Sub Imperium is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at DEX, Moscow on Fri, 11 Dec 2026.
+Sub Imperium is a electronic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at DEX, Moscow on Fri, 11 Dec 2026.
 
 Sub Imperium is an electronic artist based in Russia, with 2 gigs on soundcheck across Moscow and Saint Petersburg. Often billed alongside ALOD, Chain Damage and Gemüt. Next up: DEX, Moscow on Fri 11 Dec.
 
@@ -18,4 +18,4 @@ Sub Imperium is an electronic artist based in Russia, with 2 gigs on soundcheck 
 
 ALOD, Chain Damage, Gemüt
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/subimperium/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/subimperium/)*

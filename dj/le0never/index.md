@@ -1,13 +1,14 @@
 # le0never
 
-le0never is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
+le0never is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Golden Gate, Berlin on Thu, 3 Dec 2026.
 
-le0never is a techno and trance artist based in Germany, with 19 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Franziska Frizzante, Rittmus and freesi. Next up: Renate, Berlin on Thu 31 Dec.
+le0never is a techno and trance artist based in Germany, with 20 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Franziska Frizzante, Rittmus and freesi. Next up: Golden Gate, Berlin on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | Golden Gate | Berlin |
 | Thu, 31 Dec 2026 | Renate | Berlin |
 
 ## Recently played
@@ -25,4 +26,4 @@ le0never is a techno and trance artist based in Germany, with 19 gigs on soundch
 
 Franziska Frizzante, Rittmus, freesi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/le0never/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/le0never/)*

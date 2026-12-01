@@ -1,6 +1,6 @@
 # Marina Da Glória
 
-Marina Da Glória is a music venue in Rio de Janeiro with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "Cocada Boat Invites Cuscuz" on Sat, 5 Dec 2026.
+Marina Da Glória is a music venue in Rio de Janeiro with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Cocada Boat Invites Cuscuz" on Sat, 5 Dec 2026.
 
 Marina Da Glória is a music venue in Rio de Janeiro listed on soundcheck. 1 upcoming gig, with line-ups including Bernardo Campos and Leo Janeiro. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Marina Da Glória is a music venue in Rio de Janeiro listed on soundcheck. 1 upc
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Cocada Boat Invites Cuscuz | Bernardo Campos, Leo Janeiro |
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/riodejaneiro/club/marina-da-gl-ria/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/riodejaneiro/club/marina-da-gl-ria/)*

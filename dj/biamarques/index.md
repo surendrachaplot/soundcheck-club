@@ -1,6 +1,6 @@
 # Bia Marques
 
-Bia Marques is a Baile Funk and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Rio de Janeiro on Sat, 5 Dec 2026.
+Bia Marques is a Baile Funk and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Rio de Janeiro on Sat, 5 Dec 2026.
 
 Bia Marques is a baile funk and hip-hop artist based in Brazil, with 63 gigs on soundcheck across Leeds, London, Manchester and Milan and 3 more. Often billed alongside LETGABS, Daviaa and LOELASH. Next up: TBA, Rio de Janeiro on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Bia Marques is a baile funk and hip-hop artist based in Brazil, with 63 gigs on 
 
 LETGABS, Daviaa, LOELASH
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/biamarques/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/biamarques/)*

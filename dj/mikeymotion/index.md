@@ -1,6 +1,6 @@
 # Mikey Motion
 
-Mikey Motion is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Club 69, Glasgow on Sat, 27 Feb 2027.
+Mikey Motion is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club 69, Glasgow on Sat, 27 Feb 2027.
 
 Mikey Motion is a hardcore and gabber artist based in United Kingdom, with 13 gigs on soundcheck across Dundee and Glasgow. Often billed alongside Rob Da Rhythm, Cubensis and TWOCANNDANN. Next up: Club 69, Glasgow on Sat 27 Feb.
 
@@ -25,4 +25,4 @@ Mikey Motion is a hardcore and gabber artist based in United Kingdom, with 13 gi
 
 Rob Da Rhythm, Cubensis, TWOCANNDANN
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mikeymotion/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikeymotion/)*

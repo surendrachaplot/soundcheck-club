@@ -1,6 +1,6 @@
 # HAAi
 
-HAAi is a House and Techno artist with 14 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+HAAi is a House and Techno artist with 14 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 HAAi is a house and techno artist based in Australia, with 243 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 72 more. Often billed alongside salute, Chloé Caillet and DJ BORING. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -36,4 +36,4 @@ HAAi is a house and techno artist based in Australia, with 243 gigs on soundchec
 
 salute, Chloé Caillet, DJ BORING
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/haai/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/haai/)*

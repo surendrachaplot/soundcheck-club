@@ -1,6 +1,6 @@
 # Clem
 
-Clem is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Sydney on Fri, 4 Dec 2026.
+Clem is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Sydney on Fri, 4 Dec 2026.
 
 Clem is a house and progressive house artist based in Switzerland, with 3 gigs on soundcheck across Geneva and Sydney. Often billed alongside ALiNA, Ena and Gbar. Next up: TBA, Sydney on Fri 4 Dec.
 
@@ -19,4 +19,4 @@ Clem is a house and progressive house artist based in Switzerland, with 3 gigs o
 
 ALiNA, Ena, Gbar
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/clem/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clem/)*

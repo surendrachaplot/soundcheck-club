@@ -1,6 +1,6 @@
 # _nobinari= × disidnt= TAKEOVER Club GIRA at un club bonito
 
-_nobinari= × disidnt= TAKEOVER Club GIRA at un club bonito on Thu 3 Dec, Mexico City. 3 artists: Amapola Rose, Eliangel and Mikita. House and Club. See the line-up on soundcheck.
+_nobinari= × disidnt= TAKEOVER Club GIRA at un club bonito on Thu 3 Dec, Mexico City. 3 artists: Amapola Rose, Eliangel and MIKITA (MX). House and Club. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,6 +12,6 @@ _nobinari= × disidnt= TAKEOVER Club GIRA at un club bonito on Thu 3 Dec, Mexico
 
 - Amapola Rose
 - Eliangel
-- Mikita
+- MIKITA (MX)
 
 *Source: [soundcheck](https://soundcheck.club/e/2594522-nobinari-disidnt-takeover-club-gira-at-un-club-bonito/)*

@@ -1,6 +1,6 @@
 # mojo
 
-mojo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at 93 Feet East, London on Thu, 31 Dec 2026.
+mojo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 93 Feet East, London on Thu, 31 Dec 2026.
 
 mojo is a techno and house artist based in Germany, with 95 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Bratislava and 15 more. Often billed alongside Waldymoto, Ariel (DE) and Kribs. Next up: 93 Feet East, London on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ mojo is a techno and house artist based in Germany, with 95 gigs on soundcheck a
 
 Waldymoto, Ariel (DE), Kribs
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mojo-de/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mojo-de/)*

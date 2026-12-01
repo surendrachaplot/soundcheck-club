@@ -1,17 +1,19 @@
 # Sala Bar
 
-Sala Bar is a music venue in Sao Paulo with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. The next is "Sala recebe Los Protos" on Sat, 28 Nov 2026.
+Sala Bar is a music venue in Sao Paulo with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Sala recebe Thiago Rude" on Wed, 2 Dec 2026.
 
-Sala Bar is a music venue in Sao Paulo listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. Rua Fernão Dias, 767, Pinheiros, São Paulo, SP, 05427-011, Brazil.
+Sala Bar is a music venue in Sao Paulo listed on soundcheck. 3 upcoming gigs. See dates, start times and who's playing. Rua Fernão Dias, 767, Pinheiros, São Paulo, SP, 05427-011, Brazil.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Sala recebe Los Protos |  |
+| Wed, 2 Dec 2026 | Sala recebe Thiago Rude |  |
+| Fri, 4 Dec 2026 | Sala recebe Zero Macgaren |  |
+| Sat, 5 Dec 2026 | Sala recebe Lowiz |  |
 
 ## Address
 
 Rua Fernão Dias, 767, Pinheiros, São Paulo, SP, 05427-011, Brazil, Sao Paulo
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/saopaulo/club/sala-bar/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/saopaulo/club/sala-bar/)*

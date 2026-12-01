@@ -1,6 +1,6 @@
 # mikeyraps
 
-mikeyraps is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Overture Studios, Toronto on Fri, 11 Dec 2026.
+mikeyraps is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Overture Studios, Toronto on Fri, 11 Dec 2026.
 
 mikeyraps is a techno and hardcore artist based in Canada, with 4 gigs on soundcheck across Toronto. Often billed alongside A_C_E., Axel Esphinoza and MENACE.. Next up: Overture Studios, Toronto on Fri 11 Dec.
 
@@ -20,4 +20,4 @@ mikeyraps is a techno and hardcore artist based in Canada, with 4 gigs on soundc
 
 A_C_E., Axel Esphinoza, MENACE.
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mikeyraps/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikeyraps/)*

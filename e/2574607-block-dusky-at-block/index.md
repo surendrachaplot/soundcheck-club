@@ -1,6 +1,6 @@
-# Block. Dusky at block.
+# Block: Dusky at block.
 
-Block. Dusky at block. on Sat 5 Dec, Dublin. Electronica. See the line-up on soundcheck.
+Block: Dusky at block. on Sat 5 Dec, Dublin. Electronica. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

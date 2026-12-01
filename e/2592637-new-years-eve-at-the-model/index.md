@@ -1,6 +1,6 @@
 # New Years Eve at The Model
 
-New Years Eve at The Model on Thu 31 Dec, Nottingham. See the line-up on soundcheck.
+New Years Eve at The Model on Thu 31 Dec, Nottingham. Techno and Bass. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

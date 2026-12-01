@@ -1,6 +1,6 @@
 # Platt
 
-Platt is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kran Beograd, Belgrade on Fri, 4 Dec 2026.
+Platt is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kran Beograd, Belgrade on Fri, 4 Dec 2026.
 
 Platt is a house and tech house artist based in Serbia, with 3 gigs on soundcheck across Belgrade. Often billed alongside 011bpm, Darius Syrossian and Diggie. Next up: Kran Beograd, Belgrade on Fri 4 Dec.
 
@@ -19,4 +19,4 @@ Platt is a house and tech house artist based in Serbia, with 3 gigs on soundchec
 
 011bpm, Darius Syrossian, Diggie
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/platt-se/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/platt-se/)*

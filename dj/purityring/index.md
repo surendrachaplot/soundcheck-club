@@ -1,13 +1,14 @@
 # Purity Ring
 
-Purity Ring is a Techno and Electronica artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at It'll Do, Dallas/Fort Worth on Fri, 22 Jan 2027.
+Purity Ring is a Techno and Pop artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fortune Sound Club, Vancouver on Sat, 16 Jan 2027.
 
-Purity Ring is a techno and electronica artist based in Canada, with 7 gigs on soundcheck across Austin, Dallas/Fort Worth, Denver and Miami and 3 more. Often billed alongside 619!, 999999999 and AABEL. Next up: It'll Do, Dallas/Fort Worth on Fri 22 Jan.
+Purity Ring is a techno and pop artist based in Canada, with 8 gigs on soundcheck across Austin, Dallas/Fort Worth, Denver and Miami and 4 more. Often billed alongside 619!, 999999999 and AABEL. Next up: Fortune Sound Club, Vancouver on Sat 16 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 16 Jan 2027 | Fortune Sound Club | Vancouver |
 | Fri, 22 Jan 2027 | It'll Do | Dallas/Fort Worth |
 | Sat, 6 Feb 2027 | Public Works | San Francisco/Oakland |
 | Fri, 19 Feb 2027 | Elsewhere | New York City |
@@ -23,4 +24,4 @@ Purity Ring is a techno and electronica artist based in Canada, with 7 gigs on s
 
 619!, 999999999, AABEL
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/purityring/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/purityring/)*

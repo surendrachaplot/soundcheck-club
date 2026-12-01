@@ -1,6 +1,6 @@
 # Falkuz
 
-Falkuz is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Dumbo, Bologna on Fri, 18 Dec 2026.
+Falkuz is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Dumbo, Bologna on Fri, 18 Dec 2026.
 
 Falkuz is a techno and house artist based in Italy, with 8 gigs on soundcheck across Bologna. Often billed alongside A1R1N, Onokai (UTB) and Franz F. Next up: Dumbo, Bologna on Fri 18 Dec.
 
@@ -24,4 +24,4 @@ Falkuz is a techno and house artist based in Italy, with 8 gigs on soundcheck ac
 
 A1R1N, Onokai (UTB), Franz F
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/falkuz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/falkuz/)*

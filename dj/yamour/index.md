@@ -1,8 +1,8 @@
 # Yamour
 
-Yamour is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Sydney on Fri, 4 Dec 2026.
+Yamour is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Sydney on Fri, 4 Dec 2026.
 
-Yamour is a house and techno artist based in Germany, with 189 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Auckland and 46 more. Often billed alongside Konstantin, Edward and Leafar Legov. Next up: TBA, Sydney on Fri 4 Dec.
+Yamour is a house and techno artist based in Germany, with 190 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Auckland and 46 more. Often billed alongside Konstantin, Edward and Leafar Legov. Next up: TBA, Sydney on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Yamour is a house and techno artist based in Germany, with 189 gigs on soundchec
 | Sun, 6 Dec 2026 | OneSixOne | Melbourne |
 | Fri, 11 Dec 2026 | Giselle | Düsseldorf |
 | Sat, 19 Dec 2026 | Signal | New York City |
+| Fri, 1 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 | Sat, 15 May 2027 | Het Twiske | Amsterdam |
 | Thu, 19 Aug 2027 | The Garden Tisno | Croatia |
 | Thu, 26 Aug 2027 | The Garden Tisno | Croatia |
@@ -32,4 +33,4 @@ Yamour is a house and techno artist based in Germany, with 189 gigs on soundchec
 
 Konstantin, Edward, Leafar Legov
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yamour/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yamour/)*

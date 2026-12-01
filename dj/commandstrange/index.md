@@ -1,6 +1,6 @@
 # Command Strange
 
-Command Strange is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - OTA CLUB HOUSE | Hoi An | Da Nang, Ho Chi Minh City on Fri, 11 Dec 2026.
+Command Strange is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - OTA CLUB HOUSE | Hoi An | Da Nang, Ho Chi Minh City on Fri, 11 Dec 2026.
 
 Command Strange is a drum & bass and dubstep artist based in Kazakhstan, with 16 gigs on soundcheck across Amsterdam, Antwerp, Brighton and Bristol and 3 more. Often billed alongside Bryan Gee, Jumping Jack Frost and Bladerunner. Next up: TBA - OTA CLUB HOUSE | Hoi An | Da Nang, Ho Chi Minh City on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Command Strange is a drum & bass and dubstep artist based in Kazakhstan, with 16
 
 Bryan Gee, Jumping Jack Frost, Bladerunner
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/commandstrange/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/commandstrange/)*

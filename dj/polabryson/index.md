@@ -1,6 +1,6 @@
 # Pola & Bryson
 
-Pola & Bryson is a Drum & Bass and Bass artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at La Riviera, Madrid on Sat, 5 Dec 2026.
+Pola & Bryson is a Drum & Bass and Bass artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Riviera, Madrid on Sat, 5 Dec 2026.
 
 Pola & Bryson are a drum & bass and bass duo based in United Kingdom, with 90 gigs on soundcheck across Auckland, Baltimore, Barcelona and Berlin and 44 more. Often billed alongside Emily Makis, Hybrid Minds and K Motionz. Next up: La Riviera, Madrid on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ Pola & Bryson are a drum & bass and bass duo based in United Kingdom, with 90 gi
 
 Emily Makis, Hybrid Minds, K Motionz
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/polabryson/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/polabryson/)*

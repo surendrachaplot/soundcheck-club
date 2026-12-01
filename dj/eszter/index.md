@@ -1,6 +1,6 @@
 # Eszter
 
-Eszter is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at fi, Cologne on Sat, 12 Dec 2026.
+Eszter is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at fi, Cologne on Sat, 12 Dec 2026.
 
 Eszter is a techno and house artist, with 29 gigs on soundcheck across Berlin, Cologne and Düsseldorf. Often billed alongside AGNY, Leolo Lozone and Jeremy Reinhard. Next up: fi, Cologne on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Eszter is a techno and house artist, with 29 gigs on soundcheck across Berlin, C
 
 AGNY, Leolo Lozone, Jeremy Reinhard
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eszter/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eszter/)*

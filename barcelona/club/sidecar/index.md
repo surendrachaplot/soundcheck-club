@@ -1,6 +1,6 @@
 # Sidecar
 
-Sidecar is a music venue in Barcelona with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Electrostad: FREE PARTY with INOFF, Victor Hugo & friends" on Sun, 6 Dec 2026.
+Sidecar is a music venue in Barcelona with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Electrostad: FREE PARTY with INOFF, Victor Hugo & friends" on Sun, 6 Dec 2026.
 
 Sidecar is a music venue in Barcelona listed on soundcheck. 9 upcoming gigs, with line-ups including INOFF and Victor Hugo. See dates, start times and who's playing. Plaça Reial, 7; 08002 Barcelona; Spain.
 
@@ -22,4 +22,4 @@ Sidecar is a music venue in Barcelona listed on soundcheck. 9 upcoming gigs, wit
 
 Plaça Reial, 7; 08002 Barcelona; Spain, Barcelona
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/sidecar/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/sidecar/)*

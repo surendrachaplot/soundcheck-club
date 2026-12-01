@@ -1,6 +1,6 @@
 # Nikklaas
 
-Nikklaas is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Süss War Gestern, Berlin on Sat, 5 Dec 2026.
+Nikklaas is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Süss War Gestern, Berlin on Sat, 5 Dec 2026.
 
 Nikklaas is a house and club artist based in Germany, with 155 gigs on soundcheck across Berlin, Düsseldorf, Hannover and Zurich. Often billed alongside Better Call Paul, Anne Hou and MagDita. Next up: Süss War Gestern, Berlin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Nikklaas is a house and club artist based in Germany, with 155 gigs on soundchec
 
 Better Call Paul, Anne Hou, MagDita
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nikklaas/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikklaas/)*

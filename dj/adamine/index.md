@@ -1,6 +1,6 @@
 # adamine
 
-adamine is a Jungle and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Dome, Liverpool on Fri, 14 May 2027.
+adamine is a Jungle and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Dome, Liverpool on Fri, 14 May 2027.
 
 adamine is a jungle and drum & bass artist based in United Kingdom, with 16 gigs on soundcheck across Bristol, Liverpool, Manchester and Sheffield. Often billed alongside Hardcore Babes, Adam F and Harry Shotta. Next up: The Dome, Liverpool on Fri 14 May.
 
@@ -25,4 +25,4 @@ adamine is a jungle and drum & bass artist based in United Kingdom, with 16 gigs
 
 Hardcore Babes, Adam F, Harry Shotta
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/adamine/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adamine/)*

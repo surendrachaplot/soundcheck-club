@@ -1,6 +1,6 @@
 # Kiril Dimchev
 
-Kiril Dimchev is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Low Key Records, Sofia on Sun, 13 Dec 2026.
+Kiril Dimchev is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Low Key Records, Sofia on Sun, 13 Dec 2026.
 
 Kiril Dimchev is a house and techno artist based in Bulgaria, with 25 gigs on soundcheck across Ibiza and Sofia. Often billed alongside Ventsislav Gendov, Mario Milev and velibor. Next up: Low Key Records, Sofia on Sun 13 Dec.
 
@@ -25,4 +25,4 @@ Kiril Dimchev is a house and techno artist based in Bulgaria, with 25 gigs on so
 
 Ventsislav Gendov, Mario Milev, velibor
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kirildimchev/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kirildimchev/)*

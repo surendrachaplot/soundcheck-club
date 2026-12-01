@@ -1,6 +1,6 @@
 # Blå
 
-Blå is a music venue in Oslo with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Fakethias (DJ) + Onleash + sport7000" on Fri, 4 Dec 2026.
+Blå is a music venue in Oslo with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Fakethias (DJ) + Onleash + sport7000" on Fri, 4 Dec 2026.
 
 Blå is a music venue in Oslo listed on soundcheck. 2 upcoming gigs, with line-ups including Fakethias, Onleash, Posner and Prof. Stranger and 1 more. See dates, start times and who's playing. Brennerivn 9c; 0182 Oslo; Norway.
 
@@ -15,4 +15,4 @@ Blå is a music venue in Oslo listed on soundcheck. 2 upcoming gigs, with line-u
 
 Brennerivn 9c; 0182 Oslo; Norway, Oslo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/oslo/club/bl/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/oslo/club/bl/)*

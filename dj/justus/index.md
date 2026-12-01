@@ -1,8 +1,8 @@
 # justUS
 
-justUS is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Ritter Butzke, Berlin on Fri, 4 Dec 2026.
+justUS is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ritter Butzke, Berlin on Fri, 4 Dec 2026.
 
-justUS is a techno and house artist based in Germany, with 111 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Cologne and 11 more. Often billed alongside Katzengold, MILLA LOU and Chris Plettenberg. Next up: Ritter Butzke, Berlin on Fri 4 Dec.
+justUS is a techno and house artist based in Germany, with 112 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Cologne and 11 more. Often billed alongside Katzengold, MILLA LOU and Chris Plettenberg. Next up: Ritter Butzke, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ justUS is a techno and house artist based in Germany, with 111 gigs on soundchec
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Ritter Butzke | Berlin |
 | Sat, 5 Dec 2026 | Odonien | Cologne |
+| Fri, 18 Dec 2026 | Zur Klappe | Berlin |
 | Sat, 9 Jan 2027 | Ritter Butzke | Berlin |
 
 ## Recently played
@@ -27,4 +28,4 @@ justUS is a techno and house artist based in Germany, with 111 gigs on soundchec
 
 Katzengold, MILLA LOU, Chris Plettenberg
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/justus/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justus/)*

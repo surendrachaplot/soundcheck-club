@@ -1,6 +1,6 @@
 # Human Robot
 
-Human Robot is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Spkrbox, Detroit on Tue, 1 Dec 2026.
+Human Robot is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Spkrbox, Detroit on Tue, 1 Dec 2026.
 
 Human Robot is a techno and electronica artist based in Brazil, with 117 gigs on soundcheck across Detroit. Often billed alongside Gary Martin, Body Mechanic and DJ Krazy. Next up: Spkrbox, Detroit on Tue 1 Dec.
 
@@ -26,4 +26,4 @@ Human Robot is a techno and electronica artist based in Brazil, with 117 gigs on
 
 Gary Martin, Body Mechanic, DJ Krazy
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/humanrobot/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/humanrobot/)*

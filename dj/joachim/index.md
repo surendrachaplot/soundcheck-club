@@ -1,13 +1,14 @@
 # Joachim
 
-Joachim is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Ampere, Antwerp on Thu, 31 Dec 2026.
+Joachim is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ampere, Antwerp on Sun, 27 Dec 2026.
 
-Joachim is a house and techno artist based in Belgium, with 4 gigs on soundcheck across Antwerp. Often billed alongside Nico Morano, Pirrès and AJNA. Next up: Ampere, Antwerp on Thu 31 Dec.
+Joachim is a house and techno artist based in Belgium, with 5 gigs on soundcheck across Antwerp. Often billed alongside Calvache, Nico Morano and Pirrès. Next up: Ampere, Antwerp on Sun 27 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sun, 27 Dec 2026 | Ampere | Antwerp |
 | Thu, 31 Dec 2026 | Ampere | Antwerp |
 
 ## Recently played
@@ -18,6 +19,6 @@ Joachim is a house and techno artist based in Belgium, with 4 gigs on soundcheck
 
 ## Shares bills with
 
-Nico Morano, Pirrès, AJNA
+Calvache, Nico Morano, Pirrès
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/joachim/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joachim/)*

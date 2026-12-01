@@ -1,8 +1,8 @@
 # Botanique
 
-Botanique is a music venue in Brussels with 12 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Evanora Unlimited" on Tue, 1 Dec 2026.
+Botanique is a music venue in Brussels with 13 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Evanora Unlimited" on Tue, 1 Dec 2026.
 
-Botanique is a music venue in Brussels listed on soundcheck. 12 upcoming gigs, with line-ups including Baba Stiltz, Bona Léa, BOW and Evanora Unlimited and 2 more. See dates, start times and who's playing. Koningsstraat 236, 1210 Brussels, Belgium.
+Botanique is a music venue in Brussels listed on soundcheck. 13 upcoming gigs, with line-ups including Baba Stiltz, Bona Léa, BOW and Evanora Unlimited and 2 more. See dates, start times and who's playing. Koningsstraat 236, 1210 Brussels, Belgium.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Botanique is a music venue in Brussels listed on soundcheck. 12 upcoming gigs, w
 
 Koningsstraat 236, 1210 Brussels, Belgium, Brussels
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/brussels/club/botanique/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/brussels/club/botanique/)*

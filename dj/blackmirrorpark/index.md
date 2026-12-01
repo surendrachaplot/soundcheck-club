@@ -1,6 +1,6 @@
 # Black Mirror Park
 
-Black Mirror Park is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Jonny Knüppel, Berlin on Sat, 5 Dec 2026.
+Black Mirror Park is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Jonny Knüppel, Berlin on Sat, 5 Dec 2026.
 
 Black Mirror Park is a techno and house artist based in Germany, with 86 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Dresden and 8 more. Often billed alongside bb:fm, MASCHA and O/Y. Next up: Jonny Knüppel, Berlin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Black Mirror Park is a techno and house artist based in Germany, with 86 gigs on
 
 bb:fm, MASCHA, O/Y
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/blackmirrorpark/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blackmirrorpark/)*

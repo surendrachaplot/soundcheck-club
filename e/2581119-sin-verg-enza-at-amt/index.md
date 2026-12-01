@@ -1,6 +1,6 @@
 # SIN VERGÜENZA at AMT
 
-SIN VERGÜENZA at AMT on Sat 12 Dec, Berlin. 7 artists: Bamela Paywatch, FORTUNATA, HARRIS (DE) and Iguana and 3 more. Techno and Reggaeton. See the line-up on soundcheck.
+SIN VERGÜENZA at AMT on Sat 12 Dec, Berlin. 8 artists: Bamela Paywatch, FORTUNATA, HARRIS (DE) and Iguana and 4 more. Techno and Reggaeton. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -16,6 +16,7 @@ SIN VERGÜENZA at AMT on Sat 12 Dec, Berlin. 7 artists: Bamela Paywatch, FORTUNA
 - Iguana (2)
 - MYSS KETA
 - Ojos de miel
+- sellycious
 - SHOKI287
 
 *Source: [soundcheck](https://soundcheck.club/e/2581119-sin-verg-enza-at-amt/)*

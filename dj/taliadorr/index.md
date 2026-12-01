@@ -1,6 +1,6 @@
 # Talia Dorr
 
-Talia Dorr is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at OST, Berlin on Sat, 5 Dec 2026.
+Talia Dorr is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OST, Berlin on Sat, 5 Dec 2026.
 
 Talia Dorr is a house and techno artist based in Germany, with 101 gigs on soundcheck across Berlin, Cologne, Dresden and Frankfurt and 6 more. Often billed alongside Carl Bergé, DJ Babyblade and EliaHaze. Next up: OST, Berlin on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Talia Dorr is a house and techno artist based in Germany, with 101 gigs on sound
 
 Carl Bergé, DJ Babyblade, EliaHaze
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/taliadorr/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/taliadorr/)*

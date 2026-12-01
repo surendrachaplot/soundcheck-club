@@ -1,6 +1,6 @@
 # Hundred Tauro
 
-Hundred Tauro is a Hardcore and Reggaeton artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Sala Upload Barcelona, Barcelona on Fri, 4 Dec 2026.
+Hundred Tauro is a Hardcore and Reggaeton artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sala Upload Barcelona, Barcelona on Fri, 4 Dec 2026.
 
 Hundred Tauro is a hardcore and reggaeton artist based in Spain, with 24 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Naive Supreme, Virgen Maria and Alvva. Next up: Sala Upload Barcelona, Barcelona on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Hundred Tauro is a hardcore and reggaeton artist based in Spain, with 24 gigs on
 
 Naive Supreme, Virgen Maria, Alvva
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hundredtauro/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hundredtauro/)*

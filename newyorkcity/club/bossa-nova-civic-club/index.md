@@ -1,15 +1,14 @@
 # Bossa Nova Civic Club
 
-Bossa Nova Civic Club is a music venue in New York City with 26 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "NATALIA & FRiENDS" on Mon, 30 Nov 2026.
+Bossa Nova Civic Club is a music venue in New York City with 26 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "HARDSTYLE NIGHT" on Tue, 1 Dec 2026.
 
-Bossa Nova Civic Club is a music venue in New York City listed on soundcheck. 26 upcoming gigs, with line-ups including 8ULENTINA, AceMo, Babypufff and BASSBEAR!! and 2 more. See dates, start times and who's playing. 1271 Myrtle Ave; Brooklyn, NY 11221; United States.
+Bossa Nova Civic Club is a music venue in New York City listed on soundcheck. 26 upcoming gigs, with line-ups including 8ULENTINA, AceMo, Babypufff and Bimbo Hypnosis and 2 more. See dates, start times and who's playing. 1271 Myrtle Ave; Brooklyn, NY 11221; United States.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Mon, 30 Nov 2026 | NATALIA & FRiENDS | BASSBEAR!!, BEYBLADE SHAWTY, BOJAQ, DJ Freedem, DJHoliday, Syd (US) |
-| Tue, 1 Dec 2026 | The Hardest Techno 5 | Vyper |
+| Tue, 1 Dec 2026 | HARDSTYLE NIGHT | Lauren Valentine, Vyper |
 | Wed, 2 Dec 2026 | panatekk: Detroit Worldwide Legacy | LaFHomme, Saintclair |
 | Wed, 2 Dec 2026 | 1sqft present TRISTAN & Friends | Daizo, TRISTAN (3), duanna |
 | Thu, 3 Dec 2026 | Synthicide with The Muses, Daisy O'Dell, Andi | Andi, Daisy O'Dell |
@@ -18,9 +17,10 @@ Bossa Nova Civic Club is a music venue in New York City listed on soundcheck. 26
 | Sat, 5 Dec 2026 | Zap Outdoorz x Collective Memory ft Juana, Fabiola, Babypufff, Eshie b2b Preacher's Daughter | Babypufff, Chef Carl, Eshie, Fabiola, Juana, Preacher's Daughter, nataliepops |
 | Sun, 6 Dec 2026 | DJ THADZ, TONIC, & Honey Dip | DJ THADZ, Honey Dip, TONIC |
 | Tue, 8 Dec 2026 | Bender Extender | KOOB, King Virgo, Taaj Al Khaliq, Twaankalu |
+| Wed, 9 Dec 2026 | Tuckwild with Mpg, CHASE, MISS WOMAN the woman, DEDE-LITE, Robyn, Pisces prince | Piscesprince, Robyn DaBank |
 
 ## Address
 
 1271 Myrtle Ave; Brooklyn, NY 11221; United States, New York City
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/bossa-nova-civic-club/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/bossa-nova-civic-club/)*

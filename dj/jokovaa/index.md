@@ -1,6 +1,6 @@
 # Jo Kovaa
 
-Jo Kovaa is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Super7, Lyon on Sat, 5 Dec 2026.
+Jo Kovaa is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Super7, Lyon on Sat, 5 Dec 2026.
 
 Jo Kovaa is a techno and house artist based in France, with 9 gigs on soundcheck across Lyon and Paris. Often billed alongside Kirara, Amour Noir and Anfisa Letyago. Next up: Super7, Lyon on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Jo Kovaa is a techno and house artist based in France, with 9 gigs on soundcheck
 
 Kirara (2), Amour Noir, Anfisa Letyago
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jokovaa/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jokovaa/)*

@@ -1,6 +1,6 @@
 # Sin:port
 
-Sin:port is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Jonny Knüppel, Berlin on Fri, 11 Dec 2026.
+Sin:port is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Jonny Knüppel, Berlin on Fri, 11 Dec 2026.
 
 Sin:port is a techno and house artist based in Germany, with 138 gigs on soundcheck across Berlin, Budapest, Cologne and Frankfurt and 7 more. Often billed alongside Maurice Mino, Leon Licht and Sabura. Next up: Jonny Knüppel, Berlin on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Sin:port is a techno and house artist based in Germany, with 138 gigs on soundch
 
 Maurice Mino, Leon Licht, Sabura
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sinport/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sinport/)*

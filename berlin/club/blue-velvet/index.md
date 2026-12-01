@@ -1,8 +1,8 @@
 # Blue Velvet
 
-Blue Velvet is a music venue in Berlin with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "fast fun:ds #3" on Fri, 4 Dec 2026.
+Blue Velvet is a music venue in Berlin with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "fast fun:ds #3" on Fri, 4 Dec 2026.
 
-Blue Velvet is a music venue in Berlin listed on soundcheck. 3 upcoming gigs, with line-ups including Dr. Dickey, GI.O, Lithium and MIMI404 and 2 more. See dates, start times and who's playing. Sangerhauser Weg 3, 12349 Berlin.
+Blue Velvet is a music venue in Berlin listed on soundcheck. 3 upcoming gigs, with line-ups including Aleromaze, Ana Malo, Dr. Dickey and GI.O and 2 more. See dates, start times and who's playing. Sangerhauser Weg 3, 12349 Berlin.
 
 ## What's on
 
@@ -10,10 +10,10 @@ Blue Velvet is a music venue in Berlin listed on soundcheck. 3 upcoming gigs, wi
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | fast fun:ds #3 | Dr. Dickey, Lithium (2), Otto Vlotto |
 | Sun, 13 Dec 2026 | Digital Dance TV I Vol. 2 | GI.O, MIMI404, Sabu!, Sodabass |
-| Fri, 1 Jan 2027 | PSYCLE |  |
+| Fri, 1 Jan 2027 | PSYCLE | Aleromaze, Ana Malo, Intuition, micina |
 
 ## Address
 
 Sangerhauser Weg 3, 12349 Berlin, Berlin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/blue-velvet/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/blue-velvet/)*

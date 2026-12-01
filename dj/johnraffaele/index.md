@@ -1,14 +1,15 @@
 # John Raffaele
 
-John Raffaele is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Tigres de la Noche, Washington DC on Fri, 4 Dec 2026.
+John Raffaele is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tigres de la Noche, Washington DC on Fri, 4 Dec 2026.
 
-John Raffaele is a house and techno artist based in United States of America, with 83 gigs on soundcheck across Atlanta, Austin, Barcelona and Boston and 10 more. Often billed alongside Keen, Sweater and Rob Paine. Next up: Tigres de la Noche, Washington DC on Fri 4 Dec.
+John Raffaele is a house and techno artist based in United States of America, with 84 gigs on soundcheck across Atlanta, Austin, Barcelona and Boston and 10 more. Often billed alongside Keen, Sweater and Rob Paine. Next up: Tigres de la Noche, Washington DC on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Tigres de la Noche | Washington DC |
+| Thu, 31 Dec 2026 | Warehouse on Watts | Philadelphia |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ John Raffaele is a house and techno artist based in United States of America, wi
 
 Keen, Sweater, Rob Paine
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/johnraffaele/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johnraffaele/)*

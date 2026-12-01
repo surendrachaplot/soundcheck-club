@@ -1,14 +1,15 @@
 # PH00000NG
 
-PH00000NG is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Unmute, Hanoi on Sat, 26 Dec 2026.
+PH00000NG is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Unmute, Hanoi on Sat, 26 Dec 2026.
 
-PH00000NG is a techno and house artist based in Vietnam, with 14 gigs on soundcheck across Hanoi and Ho Chi Minh City. Often billed alongside Park:ING, CON.R and Kiki Raikkonen. Next up: Unmute, Hanoi on Sat 26 Dec.
+PH00000NG is a techno and house artist based in Vietnam, with 15 gigs on soundcheck across Hanoi and Ho Chi Minh City. Often billed alongside Park:ING, dMb (VN) and BongBongQuayQuay. Next up: Unmute, Hanoi on Sat 26 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 26 Dec 2026 | Unmute | Hanoi |
+| Thu, 31 Dec 2026 | Unmute | Hanoi |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ PH00000NG is a techno and house artist based in Vietnam, with 14 gigs on soundch
 
 ## Shares bills with
 
-Park:ING, CON.R, Kiki Raikkonen
+Park:ING, dMb (VN), BongBongQuayQuay
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ph00000ng/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ph00000ng/)*

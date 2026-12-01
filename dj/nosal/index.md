@@ -1,8 +1,8 @@
 # NOSAL
 
-NOSAL is a Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Mastak, Warsaw on Sat, 12 Dec 2026.
+NOSAL is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mastak, Warsaw on Sat, 12 Dec 2026.
 
-NOSAL is a techno artist based in Poland, with 1 gig on soundcheck across Warsaw. Often billed alongside Kacper Fronczak, koktelbel and zeroday. Next up: Mastak, Warsaw on Sat 12 Dec.
+NOSAL is a techno artist based in Poland, with 2 gigs on soundcheck across Warsaw. Often billed alongside Salat, koktelbel and Axis Operandi. Next up: Mastak, Warsaw on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -10,8 +10,12 @@ NOSAL is a techno artist based in Poland, with 1 gig on soundcheck across Warsaw
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Mastak | Warsaw |
 
+## Recently played
+
+- Mastak, Warsaw · Sat, 14 Nov 2026
+
 ## Shares bills with
 
-Kacper Fronczak, koktelbel, zeroday
+Salat, koktelbel, Axis Operandi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nosal/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nosal/)*

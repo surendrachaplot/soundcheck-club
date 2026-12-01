@@ -1,6 +1,6 @@
 # Octavian
 
-Octavian is a Bass and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Distillery N17, London on Sat, 27 Feb 2027.
+Octavian is a Bass and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Distillery N17, London on Sat, 27 Feb 2027.
 
 Octavian is a bass and hip-hop artist, with 3 gigs on soundcheck across London and Osaka. Often billed alongside DJ Krush, Ivy Lab and Sinjin Hawke. Next up: Distillery N17, London on Sat 27 Feb.
 
@@ -19,4 +19,4 @@ Octavian is a bass and hip-hop artist, with 3 gigs on soundcheck across London a
 
 DJ Krush, Ivy Lab, Sinjin Hawke
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/octavian/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/octavian/)*

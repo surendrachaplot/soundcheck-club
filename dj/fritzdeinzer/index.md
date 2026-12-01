@@ -1,6 +1,6 @@
 # Fritz Deinzer
 
-Fritz Deinzer is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Der Schwarze Hase, Cologne on Fri, 1 Jan 2027.
+Fritz Deinzer is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Der Schwarze Hase, Cologne on Fri, 1 Jan 2027.
 
 Fritz Deinzer is a house and tech house artist, with 3 gigs on soundcheck across Berlin and Cologne. Often billed alongside Anatoli [DE], C4RLOTTA and Eszter. Next up: Der Schwarze Hase, Cologne on Fri 1 Jan.
 
@@ -19,4 +19,4 @@ Fritz Deinzer is a house and tech house artist, with 3 gigs on soundcheck across
 
 Anatoli [DE], C4RLOTTA, Eszter
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/fritzdeinzer/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fritzdeinzer/)*

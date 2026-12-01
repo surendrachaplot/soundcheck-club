@@ -1,6 +1,6 @@
 # Pyrame
 
-Pyrame is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Minimal Bar, Berlin on Thu, 10 Dec 2026.
+Pyrame is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Minimal Bar, Berlin on Thu, 10 Dec 2026.
 
 Pyrame is a house and electro artist based in Switzerland, with 60 gigs on soundcheck across Barcelona, Berlin, Lausanne and Marseille. Often billed alongside Acid Washed, Bardamu and BonÏpso. Next up: Minimal Bar, Berlin on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Pyrame is a house and electro artist based in Switzerland, with 60 gigs on sound
 
 Acid Washed, Bardamu, BonÏpso
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pyrame/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pyrame/)*

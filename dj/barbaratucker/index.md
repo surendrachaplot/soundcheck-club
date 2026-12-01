@@ -1,13 +1,14 @@
 # Barbara Tucker
 
-Barbara Tucker is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Namba Hatch, Osaka on Thu, 24 Dec 2026.
+Barbara Tucker is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Namba Hatch, Osaka on Thu, 24 Dec 2026.
 
-Barbara Tucker is a house and disco artist based in United States of America, with 43 gigs on soundcheck across Amsterdam, Baltimore, Bucharest and Chicago and 18 more. Often billed alongside Bustin' Loose, Natasha Diggs and Sam Karlson. Next up: Namba Hatch, Osaka on Thu 24 Dec.
+Barbara Tucker is a house and disco artist based in United States of America, with 44 gigs on soundcheck across Amsterdam, Baltimore, Bucharest and Chicago and 18 more. Often billed alongside Bustin' Loose, Natasha Diggs and Sam Karlson. Next up: Namba Hatch, Osaka on Thu 24 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 24 Dec 2026 | Namba Hatch | Osaka |
 | Thu, 24 Dec 2026 | Namba Hatch | Osaka |
 | Sun, 27 Dec 2026 | or | Tokyo |
 | Thu, 11 Mar 2027 | Mantamar Beach Club | Puerto-vallarta |
@@ -27,4 +28,4 @@ Barbara Tucker is a house and disco artist based in United States of America, wi
 
 Bustin' Loose, Natasha Diggs, Sam Karlson
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/barbaratucker/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/barbaratucker/)*

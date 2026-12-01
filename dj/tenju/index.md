@@ -1,6 +1,6 @@
 # Tenju
 
-Tenju is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ZEROTOKYO, Tokyo on Sat, 12 Dec 2026.
+Tenju is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ZEROTOKYO, Tokyo on Sat, 12 Dec 2026.
 
 Tenju is a techno and house artist based in South Korea, with 11 gigs on soundcheck across Seoul and Tokyo. Often billed alongside Yetsuby, Moon Ki and ACHANORI. Next up: ZEROTOKYO, Tokyo on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Tenju is a techno and house artist based in South Korea, with 11 gigs on soundch
 
 Yetsuby, Moon Ki, ACHANORI
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tenju/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tenju/)*

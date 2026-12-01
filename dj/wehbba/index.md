@@ -1,6 +1,6 @@
 # Wehbba
 
-Wehbba is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at 131 Mccormack St, Toronto on Sat, 12 Dec 2026.
+Wehbba is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 131 Mccormack St, Toronto on Sat, 12 Dec 2026.
 
 Wehbba is a techno and tech house artist based in Brazil, with 52 gigs on soundcheck across Amsterdam, Austin, Barcelona and Berlin and 31 more. Often billed alongside Alex Stein, Ben Klock and Charles D (US). Next up: 131 Mccormack St, Toronto on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Wehbba is a techno and tech house artist based in Brazil, with 52 gigs on soundc
 
 Alex Stein, Ben Klock, Charles D (US)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/wehbba/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wehbba/)*

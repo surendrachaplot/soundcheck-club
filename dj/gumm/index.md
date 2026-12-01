@@ -1,6 +1,6 @@
 # Gumm
 
-Gumm is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at 7 Palmer Parade, Cremorne 3121, Melbourne on Fri, 1 Jan 2027.
+Gumm is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 7 Palmer Parade, Cremorne 3121, Melbourne on Fri, 1 Jan 2027.
 
 Gumm is a house and techno artist based in Australia, with 56 gigs on soundcheck across Brisbane, Melbourne and Sydney. Often billed alongside SNAXX, J-OK and Luke Alessi. Next up: 7 Palmer Parade, Cremorne 3121, Melbourne on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Gumm is a house and techno artist based in Australia, with 56 gigs on soundcheck
 
 SNAXX, J-OK, Luke Alessi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gumm/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gumm/)*

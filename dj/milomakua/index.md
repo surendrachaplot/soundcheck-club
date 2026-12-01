@@ -1,8 +1,8 @@
 # Milo Makua
 
-Milo Makua is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at MODULE, Copenhagen on Fri, 4 Dec 2026.
+Milo Makua is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at MODULE, Copenhagen on Fri, 4 Dec 2026.
 
-Milo Makua is a techno and trance artist based in Denmark, with 77 gigs on soundcheck across Berlin, Copenhagen, Malmo and Oslo. Often billed alongside Johannes Astrup, Elliott Taguchi and Tino. Next up: MODULE, Copenhagen on Fri 4 Dec.
+Milo Makua is a techno and trance artist based in Denmark, with 78 gigs on soundcheck across Berlin, Copenhagen, Malmo and Oslo. Often billed alongside Johannes Astrup, Elliott Taguchi and Tino. Next up: MODULE, Copenhagen on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Milo Makua is a techno and trance artist based in Denmark, with 77 gigs on sound
 | Fri, 4 Dec 2026 | MODULE | Copenhagen |
 | Fri, 18 Dec 2026 | Den Anden Side | Copenhagen |
 | Thu, 31 Dec 2026 | Den Anden Side | Copenhagen |
+| Wed, 28 Jul 2027 | Ungdomsøen | Copenhagen |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Milo Makua is a techno and trance artist based in Denmark, with 77 gigs on sound
 
 Johannes Astrup, Elliott Taguchi, Tino (3)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/milomakua/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milomakua/)*

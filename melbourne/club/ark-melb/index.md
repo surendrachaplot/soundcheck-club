@@ -1,6 +1,6 @@
 # ark (Melb)
 
-ark (Melb) is a music venue in Melbourne with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "[CANCELLED] ark // Smokey Bubblin' B [UK] - Special Guest - DJ Optimism" on Sat, 5 Dec 2026.
+ark (Melb) is a music venue in Melbourne with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "[CANCELLED] ark // Smokey Bubblin' B [UK] - Special Guest - DJ Optimism" on Sat, 5 Dec 2026.
 
 ark (Melb) is a music venue in Melbourne listed on soundcheck. 7 upcoming gigs, with line-ups including Cybernet, DJ Optimism, DJ Possum and Dusky and 2 more. See dates, start times and who's playing. 2 Geddes Lane, Melbourne, VIC.
 
@@ -20,4 +20,4 @@ ark (Melb) is a music venue in Melbourne listed on soundcheck. 7 upcoming gigs, 
 
 2 Geddes Lane, Melbourne, VIC, Melbourne
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/ark-melb/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/ark-melb/)*

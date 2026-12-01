@@ -1,6 +1,6 @@
 # Ken (2)
 
-Ken (2) is a Hip-Hop and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at SEL OCTAGON TOKYO, Tokyo on Sun, 13 Dec 2026.
+Ken (2) is a Hip-Hop and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at SEL OCTAGON TOKYO, Tokyo on Sun, 13 Dec 2026.
 
 Ken is a hip-hop and techno artist based in United States of America, with 21 gigs on soundcheck across Ghent, London, Melbourne and Tokyo. Often billed alongside Flex (Italy), Lemi and Cheshire Yums. Next up: SEL OCTAGON TOKYO, Tokyo on Sun 13 Dec.
 
@@ -26,4 +26,4 @@ Ken is a hip-hop and techno artist based in United States of America, with 21 gi
 
 Flex (Italy), Lemi, Cheshire Yums
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ken-2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ken-2/)*

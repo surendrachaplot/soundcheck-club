@@ -1,13 +1,14 @@
 # Rod Lee
 
-Rod Lee is a Club and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TRANSMISSION DC, Washington DC on Sat, 5 Dec 2026.
+Rod Lee is a Club and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TRANSMISSION DC, Washington DC on Sat, 5 Dec 2026.
 
-Rod Lee is a club and house artist based in United States of America, with 10 gigs on soundcheck across Baltimore, New York City, Philadelphia and Washington DC. Often billed alongside DJ Technics, cash.liss and Mighty Mark. Next up: TRANSMISSION DC, Washington DC on Sat 5 Dec.
+Rod Lee is a club and house artist based in United States of America, with 11 gigs on soundcheck across Baltimore, New York City, Philadelphia and Washington DC. Often billed alongside cash.liss, DJ Technics and Tromac. Next up: TRANSMISSION DC, Washington DC on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | TRANSMISSION DC | Washington DC |
 | Sat, 5 Dec 2026 | TRANSMISSION DC | Washington DC |
 
 ## Recently played
@@ -23,6 +24,6 @@ Rod Lee is a club and house artist based in United States of America, with 10 gi
 
 ## Shares bills with
 
-DJ Technics, cash.liss, Mighty Mark
+cash.liss, DJ Technics, Tromac
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rodlee/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rodlee/)*

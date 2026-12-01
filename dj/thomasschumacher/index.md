@@ -1,6 +1,6 @@
 # Thomas Schumacher
 
-Thomas Schumacher is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Parktheater Kempten, Bavaria on Fri, 4 Dec 2026.
+Thomas Schumacher is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Parktheater Kempten, Bavaria on Fri, 4 Dec 2026.
 
 Thomas Schumacher is a techno and house artist based in Germany, with 118 gigs on soundcheck across Adelaide, Amsterdam, Augsburg and Baden W Rttemberg and 47 more. Often billed alongside Anna Reusch, A.D.H.S. and Alex Stein. Next up: Parktheater Kempten, Bavaria on Fri 4 Dec.
 
@@ -32,4 +32,4 @@ Thomas Schumacher is a techno and house artist based in Germany, with 118 gigs o
 
 Anna Reusch, A.D.H.S., Alex Stein
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/thomasschumacher/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thomasschumacher/)*

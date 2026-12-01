@@ -1,6 +1,6 @@
 # Luke Alessi
 
-Luke Alessi is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
+Luke Alessi is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
 
 Luke Alessi is a house and techno artist based in Australia, with 135 gigs on soundcheck across Amsterdam, Austin, Australian Capital Territory and Bangkok and 45 more. Often billed alongside Jordan Brando, DJ Tennis and William Kiss. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
 
@@ -31,4 +31,4 @@ Luke Alessi is a house and techno artist based in Australia, with 135 gigs on so
 
 Jordan Brando, DJ Tennis, William Kiss
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lukealessi/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukealessi/)*

@@ -1,6 +1,6 @@
 # Maadraassoo
 
-Maadraassoo is a Pop and Electro artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - XL XtraLrge (Vlc), Valencia on Fri, 4 Dec 2026.
+Maadraassoo is a Pop and Electro artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - XL XtraLrge (Vlc), Valencia on Fri, 4 Dec 2026.
 
 Maadraassoo is a pop and electro artist based in Spain, with 228 gigs on soundcheck across Barcelona, East, Madrid and Mallorca and 1 more. Often billed alongside !!! (Chk Chk Chk), Baldman and Chica Acosta. Next up: TBA - XL XtraLrge (Vlc), Valencia on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Maadraassoo is a pop and electro artist based in Spain, with 228 gigs on soundch
 
 !!! (Chk Chk Chk), Baldman, Chica Acosta
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maadraassoo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maadraassoo/)*

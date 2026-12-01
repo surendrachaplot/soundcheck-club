@@ -1,13 +1,14 @@
 # EGE363
 
-EGE363 is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Lokschuppen Berlin, Berlin on Sat, 26 Dec 2026.
+EGE363 is a Trance and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
 
-EGE363 is a techno and trance artist based in Turkey, with 57 gigs on soundcheck across Ankara, Berlin, Bologna and Cologne and 4 more. Often billed alongside Orbi, Neoma and REEZN. Next up: Lokschuppen Berlin, Berlin on Sat 26 Dec.
+EGE363 is a trance and techno artist based in Turkey, with 58 gigs on soundcheck across Ankara, Berlin, Bologna and Cologne and 4 more. Often billed alongside Orbi, Neoma and REEZN. Next up: Lokschuppen Berlin, Berlin on Sun 13 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sun, 13 Dec 2026 | Lokschuppen Berlin | Berlin |
 | Sat, 26 Dec 2026 | Lokschuppen Berlin | Berlin |
 | Sat, 6 Feb 2027 | Kalt Izmir | Izmir |
 
@@ -26,4 +27,4 @@ EGE363 is a techno and trance artist based in Turkey, with 57 gigs on soundcheck
 
 Orbi, Neoma, REEZN
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ege363/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ege363/)*

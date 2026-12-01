@@ -1,14 +1,13 @@
 # Paige Tomlinson
 
-Paige Tomlinson is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at BASIS, Utrecht on Mon, 30 Nov 2026.
+Paige Tomlinson is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Index, Dublin on Fri, 4 Dec 2026.
 
-Paige Tomlinson is a house and techno artist based in United Kingdom, with 179 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Austin and 42 more. Often billed alongside Prunk, Kyle Starkey and L.P. Rhythm. Next up: BASIS, Utrecht on Mon 30 Nov.
+Paige Tomlinson is a house and techno artist based in United Kingdom, with 179 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Austin and 42 more. Often billed alongside Prunk, Kyle Starkey and L.P. Rhythm. Next up: Index, Dublin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Mon, 30 Nov 2026 | BASIS | Utrecht |
 | Fri, 4 Dec 2026 | Index | Dublin |
 | Fri, 29 Jan 2027 | Shelter Amsterdam | Amsterdam |
 | Sat, 30 Jan 2027 | Cruise Terminal Rotterdam | Rotterdam |
@@ -19,6 +18,7 @@ Paige Tomlinson is a house and techno artist based in United Kingdom, with 179 g
 
 ## Recently played
 
+- BASIS, Utrecht · Mon, 30 Nov 2026
 - Sparty, Budapest · Sun, 29 Nov 2026
 - Lijm & Cultuur, Netherlands · Sat, 28 Nov 2026
 - Complex Maastricht, Netherlands · Sat, 28 Nov 2026
@@ -26,10 +26,9 @@ Paige Tomlinson is a house and techno artist based in United Kingdom, with 179 g
 - SWG3, Glasgow · Sat, 21 Nov 2026
 - SWG3, Glasgow · Sat, 21 Nov 2026
 - The Liquid Room, Edinburgh · Fri, 20 Nov 2026
-- Maassilo, Rotterdam · Sat, 14 Nov 2026
 
 ## Shares bills with
 
 Prunk, Kyle Starkey, L.P. Rhythm
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/paigetomlinson/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paigetomlinson/)*

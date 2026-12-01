@@ -1,6 +1,6 @@
 # wAFF
 
-wAFF is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Sun, 20 Dec 2026.
+wAFF is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at fabric, London on Sun, 20 Dec 2026.
 
 wAFF is a tech house and house artist based in United Kingdom, with 146 gigs on soundcheck across Amsterdam, Bali, Barcelona and Belgrade and 41 more. Often billed alongside Jamie Jones, Max Dean and Richy Ahmed. Next up: fabric, London on Sun 20 Dec.
 
@@ -26,4 +26,4 @@ wAFF is a tech house and house artist based in United Kingdom, with 146 gigs on 
 
 Jamie Jones, Max Dean, Richy Ahmed
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/waff/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/waff/)*

@@ -1,6 +1,6 @@
 # París 15
 
-París 15 is a music venue in Malaga with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. The next is "ABSTRACT presents: Vieze Asbak " on Sun, 6 Dec 2026.
+París 15 is a music venue in Malaga with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "ABSTRACT presents: Vieze Asbak" on Sun, 6 Dec 2026.
 
 París 15 is a music venue in Malaga listed on soundcheck. 1 upcoming gig, with line-ups including GNRØ, KASTILO, Merimell and Vieze Asbak. See dates, start times and who's playing. Calle la Orotava 25, 29006 Malaga.
 
@@ -8,10 +8,10 @@ París 15 is a music venue in Malaga listed on soundcheck. 1 upcoming gig, with 
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 6 Dec 2026 | ABSTRACT presents: Vieze Asbak  | GNRØ, KASTILO, Merimell, Vieze Asbak |
+| Sun, 6 Dec 2026 | ABSTRACT presents: Vieze Asbak | GNRØ, KASTILO, Merimell, Vieze Asbak |
 
 ## Address
 
 Calle la Orotava 25, 29006 Malaga, Malaga
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/malaga/club/par-s-15/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/malaga/club/par-s-15/)*

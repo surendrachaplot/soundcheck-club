@@ -1,14 +1,14 @@
 # Big Ace
 
-Big Ace is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Boondocks, Houston on Fri, 27 Nov 2026.
+Big Ace is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mood Ring, New York City on Sat, 12 Dec 2026.
 
-Big Ace is a club and techno artist based in United States of America, with 14 gigs on soundcheck across Baltimore, Charlotte, Houston and Los Angeles and 3 more. Often billed alongside HYPERFEMME, Amarji King and DJ Slugo. Next up: Boondocks, Houston on Fri 27 Nov.
+Big Ace is a club and techno artist based in United States of America, with 15 gigs on soundcheck across Baltimore, Charlotte, Houston and Los Angeles and 4 more. Often billed alongside HYPERFEMME, ARCHANGEL (US) and Amarji King. Next up: Mood Ring, New York City on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Boondocks | Houston |
+| Sat, 12 Dec 2026 | Mood Ring | New York City |
 
 ## Recently played
 
@@ -23,6 +23,6 @@ Big Ace is a club and techno artist based in United States of America, with 14 g
 
 ## Shares bills with
 
-HYPERFEMME, Amarji King, DJ Slugo
+HYPERFEMME, ARCHANGEL (US), Amarji King
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bigace/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bigace/)*

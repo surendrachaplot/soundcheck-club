@@ -1,6 +1,6 @@
 # RSO.BERLIN
 
-RSO.BERLIN is a music venue in Berlin with 13 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Plasma: 6 Years Femme Bass Mafia with Introspekt, Logan, EMA, Kontronatura, Flore b2b Dangermami" on Fri, 4 Dec 2026.
+RSO.BERLIN is a music venue in Berlin with 13 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Plasma: 6 Years Femme Bass Mafia with Introspekt, Logan, EMA, Kontronatura, Flore b2b Dangermami" on Fri, 4 Dec 2026.
 
 RSO.BERLIN is a music venue in Berlin listed on soundcheck. 13 upcoming gigs, with line-ups including Justine Perry, ABADIR, Adiel and Akua and 2 more. See dates, start times and who's playing. Schnellerstrasse 137, 12439 Berlin.
 
@@ -17,10 +17,10 @@ RSO.BERLIN is a music venue in Berlin listed on soundcheck. 13 upcoming gigs, wi
 | Fri, 25 Dec 2026 | RSO.XMAS with Frederic., Echoes Of October, Tizian b2b Lukr Range | Cryptofauna, Echoes Of October, Frederic., Lukr Range, Tizian [GER] |
 | Sat, 26 Dec 2026 | WE ARE NOT ALONE | CRAVO, Dr. Rubinstein, Ellen Allien, Magda, OLHA, Quest, Roll Dann, Sons Of Hidden, Tom Peters, slin |
 | Thu, 31 Dec 2026 | RSO: NULL RESET — NYE 82HR WEEKENDER | AMORAL, Adiel, Akua, Alarico, Bae Blade, DINA, DJ AYA, DJ Spit, Daria Kolosova, Disguised, Elli Acula, Freddy K, Grace Dahl, Haruka, Henning Baer, Hervé, Ignez, JASSS, Josey Rebelle, KENZA, Kim She, LOVEFOXY, Lawrence Lee, MARRØN, MCMLXXXV, Miley Serious, NIKS, Nastia Reigel, Pariah, Phil Berg, Philipp Drube, Pureblast, RONI, Rebecca Delle Piane, SALOME, Schacke, Setaoc Mass, VEL (MA), Xiorro |
-| Sat, 23 Jan 2027 | CTM 2027: Transmuting | ABADIR, Bclip, DJ MELL G, Debit, Proc Fiskal, Rhyw, Spekki Webu, eid55558.55 |
+| Sat, 23 Jan 2027 | CTM 2027: Transmuting | ABADIR, Bclip, DJ MELL G, Debit, Proc Fiskal, Rhyw, Spekki Webu, Valfi, eid55558.55 |
 
 ## Address
 
 Schnellerstrasse 137, 12439 Berlin, Berlin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/rso-berlin/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/rso-berlin/)*

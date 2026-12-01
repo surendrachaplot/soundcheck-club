@@ -1,6 +1,6 @@
 # Sanguine
 
-Sanguine is a Club and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Studio 1111, Berlin on Thu, 10 Dec 2026.
+Sanguine is a Club and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Studio 1111, Berlin on Thu, 10 Dec 2026.
 
 Sanguine is a club and electronica artist based in Finland, with 5 gigs on soundcheck across Berlin, Helsinki and Sydney. Often billed alongside C4KE, Softmatter and Source01. Next up: Studio 1111, Berlin on Thu 10 Dec.
 
@@ -21,4 +21,4 @@ Sanguine is a club and electronica artist based in Finland, with 5 gigs on sound
 
 C4KE, Softmatter, Source01
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sanguine/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sanguine/)*

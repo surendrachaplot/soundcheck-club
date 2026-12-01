@@ -1,6 +1,6 @@
 # TRONIQ at Periodicals
 
-TRONIQ at Periodicals on Sat 5 Dec, Detroit. 1 artist: Scott Avery. Techno and House. See the line-up on soundcheck.
+TRONIQ at Periodicals on Sat 5 Dec, Detroit. 2 artists: Scott Avery and Versificator. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,5 +11,6 @@ TRONIQ at Periodicals on Sat 5 Dec, Detroit. 1 artist: Scott Avery. Techno and H
 ## Line-up
 
 - Scott Avery
+- Versificator
 
 *Source: [soundcheck](https://soundcheck.club/e/2592911-troniq-at-periodicals/)*

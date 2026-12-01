@@ -1,6 +1,6 @@
 # Gilly
 
-Gilly is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Jupiter Disco, New York City on Thu, 17 Dec 2026.
+Gilly is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Jupiter Disco, New York City on Thu, 17 Dec 2026.
 
 Gilly is a house and deep house artist based in United Kingdom, with 5 gigs on soundcheck across Leeds and New York City. Often billed alongside Bapari, D'Sean and DEBONAIR. Next up: Jupiter Disco, New York City on Thu 17 Dec.
 
@@ -21,4 +21,4 @@ Gilly is a house and deep house artist based in United Kingdom, with 5 gigs on s
 
 Bapari, D'Sean, DEBONAIR
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gilly/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gilly/)*

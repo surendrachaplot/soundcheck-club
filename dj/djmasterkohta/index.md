@@ -1,6 +1,6 @@
 # DJ Master Kohta
 
-DJ Master Kohta is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at West Harlem, Kyoto on Thu, 3 Dec 2026.
+DJ Master Kohta is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at West Harlem, Kyoto on Thu, 3 Dec 2026.
 
 DJ Master Kohta is a tech house and house artist based in Japan, with 75 gigs on soundcheck across Kyoto and Osaka. Often billed alongside Matthias Abe, Mannuma and BIG MATSUMURA. Next up: West Harlem, Kyoto on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ DJ Master Kohta is a tech house and house artist based in Japan, with 75 gigs on
 
 Matthias Abe, Mannuma, BIG MATSUMURA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djmasterkohta/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmasterkohta/)*

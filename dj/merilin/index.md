@@ -1,14 +1,15 @@
 # MERILIN
 
-MERILIN is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Eventhuset, Stockholm on Sat, 12 Dec 2026.
+MERILIN is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Eventhuset, Stockholm on Sat, 12 Dec 2026.
 
-MERILIN is a techno and house artist based in Sweden, with 41 gigs on soundcheck across Stockholm and Tallinn. Often billed alongside CC Luna, Marten Attling and DJ Alban. Next up: Eventhuset, Stockholm on Sat 12 Dec.
+MERILIN is a techno and house artist based in Sweden, with 42 gigs on soundcheck across Stockholm and Tallinn. Often billed alongside CC Luna, Marten Attling and DJ Alban. Next up: Eventhuset, Stockholm on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Eventhuset | Stockholm |
+| Fri, 26 Feb 2027 | Berns Salonger | Stockholm |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ MERILIN is a techno and house artist based in Sweden, with 41 gigs on soundcheck
 
 CC Luna, Marten Attling, DJ Alban
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/merilin/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/merilin/)*

@@ -1,6 +1,6 @@
 # Marco Bastone
 
-Marco Bastone is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Romantica, Stuttgart on Thu, 17 Dec 2026.
+Marco Bastone is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Romantica, Stuttgart on Thu, 17 Dec 2026.
 
 Marco Bastone is a house and techno artist based in Austria, with 97 gigs on soundcheck across Berlin and Stuttgart. Often billed alongside Femcat, Sibel and Alexander Maier. Next up: Romantica, Stuttgart on Thu 17 Dec.
 
@@ -26,4 +26,4 @@ Marco Bastone is a house and techno artist based in Austria, with 97 gigs on sou
 
 Femcat, Sibel, Alexander Maier
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marcobastone/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcobastone/)*

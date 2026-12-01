@@ -1,6 +1,6 @@
 # Gaffe
 
-Gaffe is a music venue in London with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "outransa 8th Anniversary" on Sat, 5 Dec 2026.
+Gaffe is a music venue in London with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "outransa 8th Anniversary" on Sat, 5 Dec 2026.
 
 Gaffe is a music venue in London listed on soundcheck. 6 upcoming gigs, with line-ups including 1morning, 3 Minds, Dig This and Dyslecta and 2 more. See dates, start times and who's playing. 1 Anthony Way, N18 3QT.
 
@@ -19,4 +19,4 @@ Gaffe is a music venue in London listed on soundcheck. 6 upcoming gigs, with lin
 
 1 Anthony Way, N18 3QT, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/gaffe/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/gaffe/)*

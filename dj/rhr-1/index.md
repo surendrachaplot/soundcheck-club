@@ -1,8 +1,8 @@
 # RHR
 
-RHR is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at MIDNIGHT EAST, Tokyo on Fri, 4 Dec 2026.
+RHR is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at MIDNIGHT EAST, Tokyo on Fri, 4 Dec 2026.
 
-RHR is a techno and house artist based in Brazil, with 139 gigs on soundcheck across Amsterdam, Athens, Atlanta and Bangkok and 45 more. Often billed alongside Cashu, Verraco and Nick León. Next up: MIDNIGHT EAST, Tokyo on Fri 4 Dec.
+RHR is a techno and house artist based in Brazil, with 140 gigs on soundcheck across Amsterdam, Athens, Atlanta and Bangkok and 46 more. Often billed alongside Cashu, Verraco and Nick León. Next up: MIDNIGHT EAST, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,8 +10,9 @@ RHR is a techno and house artist based in Brazil, with 139 gigs on soundcheck ac
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | MIDNIGHT EAST | Tokyo |
 | Sat, 5 Dec 2026 | Pawnshop | Taipei |
+| Fri, 18 Dec 2026 | Reactor Shanghai | Shanghai |
 | Thu, 31 Dec 2026 | 4th Floor, 161 Điện Biên Phủ, Gia Định, Hồ Chí Minh City | Ho-chi-minh-city |
-| Fri, 1 Jan 2027 | Unmute | Hanoi |
+| Thu, 31 Dec 2026 | Unmute | Hanoi |
 | Sat, 6 Feb 2027 | Palais | London |
 | Thu, 19 Aug 2027 | The Garden Tisno | Croatia |
 
@@ -30,4 +31,4 @@ RHR is a techno and house artist based in Brazil, with 139 gigs on soundcheck ac
 
 Cashu, Verraco, Nick León
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rhr-1/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rhr-1/)*

@@ -1,14 +1,15 @@
 # Dub Isotope
 
-Dub Isotope is a Bass and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - Private Venue, Berlin on Fri, 11 Dec 2026.
+Dub Isotope is a Bass and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Private Venue, Berlin on Fri, 11 Dec 2026.
 
-Dub Isotope is a bass and drum & bass artist based in Germany, with 55 gigs on soundcheck across Berlin. Often billed alongside Migz, Upzet and Agem. Next up: TBA - Private Venue, Berlin on Fri 11 Dec.
+Dub Isotope is a bass and drum & bass artist based in Germany, with 56 gigs on soundcheck across Berlin. Often billed alongside Migz, Upzet and Hovercat. Next up: TBA - Private Venue, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | TBA - Private Venue | Berlin |
+| Thu, 17 Dec 2026 | Crack Bellmer | Berlin |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Dub Isotope is a bass and drum & bass artist based in Germany, with 55 gigs on s
 
 ## Shares bills with
 
-Migz, Upzet, Agem
+Migz, Upzet, Hovercat
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dubisotope/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dubisotope/)*

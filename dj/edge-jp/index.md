@@ -1,6 +1,6 @@
 # edge
 
-edge is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Aoyama Hachi, Tokyo on Sat, 12 Dec 2026.
+edge is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Aoyama Hachi, Tokyo on Sat, 12 Dec 2026.
 
 edge is a house and techno artist based in Japan, with 65 gigs on soundcheck across London, Tbilisi and Tokyo. Often billed alongside 35DH-1, Kulage and Takami. Next up: Aoyama Hachi, Tokyo on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ edge is a house and techno artist based in Japan, with 65 gigs on soundcheck acr
 
 35DH-1, Kulage, Takami
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/edge-jp/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edge-jp/)*

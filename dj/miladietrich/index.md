@@ -1,6 +1,6 @@
 # Mila Dietrich
 
-Mila Dietrich is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at La Gare / Le Gore, Paris on Sun, 6 Dec 2026.
+Mila Dietrich is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Gare / Le Gore, Paris on Sun, 6 Dec 2026.
 
 Mila Dietrich is a techno and trance artist based in France, with 42 gigs on soundcheck across Berlin, Copenhagen, Geneva and Lausanne and 4 more. Often billed alongside 6thFloor, Abstraxion and Adexia. Next up: La Gare / Le Gore, Paris on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ Mila Dietrich is a techno and trance artist based in France, with 42 gigs on sou
 
 6thFloor, Abstraxion, Adexia
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/miladietrich/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miladietrich/)*

@@ -1,6 +1,6 @@
 # Kim April
 
-Kim April is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Shelter Amsterdam, Amsterdam on Sat, 5 Dec 2026.
+Kim April is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Shelter Amsterdam, Amsterdam on Sat, 5 Dec 2026.
 
 Kim April is a house and tech house artist based in Netherlands, with 98 gigs on soundcheck across Amsterdam, Barcelona, Dubai and Hannover and 8 more. Often billed alongside Sidney Charles, ELVI (SE) and Job de Jong. Next up: Shelter Amsterdam, Amsterdam on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Kim April is a house and tech house artist based in Netherlands, with 98 gigs on
 
 Sidney Charles, ELVI (SE), Job de Jong
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kimapril/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kimapril/)*

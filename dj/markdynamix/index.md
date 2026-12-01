@@ -1,6 +1,6 @@
 # Mark Dynamix
 
-Mark Dynamix is a House and Club artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at White Bay Power Station, Sydney on Fri, 2 Apr 2027.
+Mark Dynamix is a House and Club artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at White Bay Power Station, Sydney on Fri, 2 Apr 2027.
 
 Mark Dynamix is a house and club artist based in Australia, with 14 gigs on soundcheck across Adelaide, Bali, Brisbane and Canberra and 3 more. Often billed alongside John Course, Kid Kenobi and Tall Paul. Next up: White Bay Power Station, Sydney on Fri 2 Apr.
 
@@ -27,4 +27,4 @@ Mark Dynamix is a house and club artist based in Australia, with 14 gigs on soun
 
 John Course, Kid Kenobi, Tall Paul
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/markdynamix/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/markdynamix/)*

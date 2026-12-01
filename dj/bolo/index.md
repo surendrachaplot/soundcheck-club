@@ -1,14 +1,14 @@
 # bolo
 
-bolo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sun, 15 Nov 2026. Next at The Concourse Project, Austin on Fri, 13 Nov 2026.
+bolo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at K-Bar Powiśle, Warsaw on Fri, 4 Dec 2026.
 
-bolo is a techno and house artist based in Poland, with 49 gigs on soundcheck across Austin, Los Angeles, Medellin and Nashville and 2 more. Often billed alongside Abrew, Kobayashkn and PayoYayo. Next up: The Concourse Project, Austin on Fri 13 Nov.
+bolo is a techno and house artist based in Poland, with 50 gigs on soundcheck across Austin, Los Angeles, Medellin and Nashville and 2 more. Often billed alongside Abrew, Kobayashkn and PayoYayo. Next up: K-Bar Powiśle, Warsaw on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 13 Nov 2026 | The Concourse Project | Austin |
+| Fri, 4 Dec 2026 | K-Bar Powiśle | Warsaw |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ bolo is a techno and house artist based in Poland, with 49 gigs on soundcheck ac
 
 Abrew, Kobayashkn, PayoYayo
 
-*Updated Sun, 15 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bolo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bolo/)*

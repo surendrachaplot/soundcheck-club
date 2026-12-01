@@ -1,6 +1,6 @@
 # Rebolledo
 
-Rebolledo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
+Rebolledo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
 
 Rebolledo is a house and techno artist based in Mexico, with 86 gigs on soundcheck across Alicante, Austin, Baltimore and Barcelona and 21 more. Often billed alongside Daniel Weil, Metrika and Paulor. Next up: The Pickle, Miami on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Rebolledo is a house and techno artist based in Mexico, with 86 gigs on soundche
 
 Daniel Weil, Metrika, Paulor
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/rebolledo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rebolledo/)*

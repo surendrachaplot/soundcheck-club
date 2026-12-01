@@ -1,6 +1,6 @@
 # Mianda
 
-Mianda is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Platforma Wolff, Bucharest on Sat, 5 Dec 2026.
+Mianda is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Platforma Wolff, Bucharest on Sat, 5 Dec 2026.
 
 Mianda is a techno and electro artist based in Romania, with 36 gigs on soundcheck across Barcelona, Bucharest, London and Paris. Often billed alongside Teodor Ghita, Paul Popa and Obre. Next up: Platforma Wolff, Bucharest on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Mianda is a techno and electro artist based in Romania, with 36 gigs on soundche
 
 Teodor Ghita, Paul Popa, Obre
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mianda/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mianda/)*

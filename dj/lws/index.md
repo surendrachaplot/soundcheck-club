@@ -1,13 +1,14 @@
 # LWS
 
-LWS is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Pitt Market, Edinburgh on Sat, 29 May 2027.
+LWS is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Paradise Palms, Edinburgh on Sat, 5 Dec 2026.
 
-LWS is a techno and bass artist based in United Kingdom, with 77 gigs on soundcheck across Belfast, Bristol, Dundee and Edinburgh and 5 more. Often billed alongside Skillis, Gregor AM and Creep Woland. Next up: The Pitt Market, Edinburgh on Sat 29 May.
+LWS is a techno and bass artist based in United Kingdom, with 78 gigs on soundcheck across Belfast, Bristol, Dundee and Edinburgh and 5 more. Often billed alongside Skillis, Gregor AM and Creep Woland. Next up: Paradise Palms, Edinburgh on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Paradise Palms | Edinburgh |
 | Sat, 29 May 2027 | The Pitt Market | Edinburgh |
 
 ## Recently played
@@ -25,4 +26,4 @@ LWS is a techno and bass artist based in United Kingdom, with 77 gigs on soundch
 
 Skillis, Gregor AM, Creep Woland
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lws/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lws/)*

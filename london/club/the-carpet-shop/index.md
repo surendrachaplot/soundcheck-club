@@ -1,8 +1,8 @@
 # The Carpet Shop
 
-The Carpet Shop is a music venue in London with 16 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "plentyppl" on Fri, 4 Dec 2026.
+The Carpet Shop is a music venue in London with 17 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "plentyppl" on Fri, 4 Dec 2026.
 
-The Carpet Shop is a music venue in London listed on soundcheck. 16 upcoming gigs, with line-ups including 909 Hotline, Alexander Nut, Cam Joon and Dan Beaumont and 2 more. See dates, start times and who's playing. Arch 164, 115 Rye Lane, London SE15 4ST, United Kingdom.
+The Carpet Shop is a music venue in London listed on soundcheck. 17 upcoming gigs, with line-ups including 909 Hotline, Alexander Nut, Cam Joon and Dan Beaumont and 2 more. See dates, start times and who's playing. Arch 164, 115 Rye Lane, London SE15 4ST, United Kingdom.
 
 ## What's on
 
@@ -23,4 +23,4 @@ The Carpet Shop is a music venue in London listed on soundcheck. 16 upcoming gig
 
 Arch 164, 115 Rye Lane, London SE15 4ST, United Kingdom, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-carpet-shop/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-carpet-shop/)*

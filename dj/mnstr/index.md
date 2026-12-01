@@ -1,6 +1,6 @@
 # MNSTR
 
-MNSTR is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Culture Box, Copenhagen on Fri, 18 Dec 2026.
+MNSTR is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Culture Box, Copenhagen on Fri, 18 Dec 2026.
 
 MNSTR is a drum & bass and jungle artist based in Denmark, with 6 gigs on soundcheck across Copenhagen. Often billed alongside AMITTET, ASTA MARI and Deb Foam. Next up: Culture Box, Copenhagen on Fri 18 Dec.
 
@@ -22,4 +22,4 @@ MNSTR is a drum & bass and jungle artist based in Denmark, with 6 gigs on soundc
 
 AMITTET, ASTA MARI, Deb Foam
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mnstr/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mnstr/)*

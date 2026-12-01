@@ -1,6 +1,6 @@
 # Althoff
 
-Althoff is a Deep House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 12 Dec 2026.
+Althoff is a Deep House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 12 Dec 2026.
 
 Althoff is a deep house and afro house artist based in Brazil, with 76 gigs on soundcheck across Amsterdam, Barcelona, London and Milan and 2 more. Often billed alongside ERRANT, Last Set and Ivan Pugliares. Next up: Seaseaclub Barcelona, Barcelona on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Althoff is a deep house and afro house artist based in Brazil, with 76 gigs on s
 
 ERRANT, Last Set, Ivan Pugliares
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/althoff/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/althoff/)*

@@ -1,6 +1,6 @@
 # BRET
 
-BRET is a music venue in Amsterdam with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Kult Funktion" on Fri, 4 Dec 2026.
+BRET is a music venue in Amsterdam with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Kult Funktion" on Fri, 4 Dec 2026.
 
 BRET is a music venue in Amsterdam listed on soundcheck. 10 upcoming gigs, with line-ups including Maqossa, Carlos Valdes, Chico Rose and Cliffie Square and 2 more. See dates, start times and who's playing. Orlyplein 76, 1043 DP Amsterdam, Netherlands.
 
@@ -23,4 +23,4 @@ BRET is a music venue in Amsterdam listed on soundcheck. 10 upcoming gigs, with 
 
 Orlyplein 76, 1043 DP Amsterdam, Netherlands, Amsterdam
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/bret/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/bret/)*

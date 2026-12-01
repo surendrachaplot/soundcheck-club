@@ -1,6 +1,6 @@
 # Ground (1)
 
-Ground (1) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at BAR Inc, Osaka on Fri, 11 Dec 2026.
+Ground (1) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at BAR Inc, Osaka on Fri, 11 Dec 2026.
 
 Ground is a house and techno artist based in Japan, with 68 gigs on soundcheck across Bangkok, Berlin, Kyoto and Kyushu and 7 more. Often billed alongside SATICA, Thomash and YAMA(JP/OSK). Next up: BAR Inc, Osaka on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Ground is a house and techno artist based in Japan, with 68 gigs on soundcheck a
 
 SATICA, Thomash, YAMA(JP/OSK)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ground-1/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ground-1/)*

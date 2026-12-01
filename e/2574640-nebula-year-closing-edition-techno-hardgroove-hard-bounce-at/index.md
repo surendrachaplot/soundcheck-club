@@ -1,6 +1,6 @@
 # NEBULA: YEAR CLOSING EDITION | TECHNO · HARDGROOVE · HARD BOUNCE at TBA - Secret Location 
 
-NEBULA: YEAR CLOSING EDITION | TECHNO · HARDGROOVE · HARD BOUNCE at TBA - Secret Location  on Fri 11 Dec, Tokyo. 8 artists: Calavera, EMILIO, Ian Gouriet and LYOM and 4 more. Trance and Techno. See the line-up on soundcheck.
+NEBULA: YEAR CLOSING EDITION | TECHNO · HARDGROOVE · HARD BOUNCE at TBA - Secret Location  on Fri 11 Dec, Tokyo. 9 artists: Calavera, EMILIO, Ian Gouriet and LYOM and 5 more. Trance and Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -14,6 +14,7 @@ NEBULA: YEAR CLOSING EDITION | TECHNO · HARDGROOVE · HARD BOUNCE at TBA - Secr
 - EMILIO (3)
 - Ian Gouriet
 - LYOM
+- RÉ:ØN
 - Soluna
 - STRATAH
 - uuu7

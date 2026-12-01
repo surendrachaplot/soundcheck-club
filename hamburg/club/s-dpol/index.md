@@ -1,6 +1,6 @@
 # Südpol
 
-Südpol is a music venue in Hamburg with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "AOS 4 YEARS" on Fri, 4 Dec 2026.
+Südpol is a music venue in Hamburg with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "AOS 4 YEARS" on Fri, 4 Dec 2026.
 
 Südpol is a music venue in Hamburg listed on soundcheck. 3 upcoming gigs, with line-ups including ANDATA, Anton Jonathan, ATAVEM and Barmbold and 2 more. See dates, start times and who's playing. Süderstraße 112, 20537 Hamburg, Germany.
 
@@ -16,4 +16,4 @@ Südpol is a music venue in Hamburg listed on soundcheck. 3 upcoming gigs, with 
 
 Süderstraße 112, 20537 Hamburg, Germany, Hamburg
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/s-dpol/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/s-dpol/)*

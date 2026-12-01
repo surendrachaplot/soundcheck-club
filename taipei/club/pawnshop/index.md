@@ -1,6 +1,6 @@
 # Pawnshop
 
-Pawnshop is a music venue in Taipei with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Pawnshop Night" on Fri, 4 Dec 2026.
+Pawnshop is a music venue in Taipei with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Pawnshop Night" on Fri, 4 Dec 2026.
 
 Pawnshop is a music venue in Taipei listed on soundcheck. 9 upcoming gigs, with line-ups including LYDO, Al Burro, AP-C and Arthur Robert and 2 more. See dates, start times and who's playing. 279, Section 4, Xinyi Road, Da'an District Taipei City, 106 Taiwan.
 
@@ -22,4 +22,4 @@ Pawnshop is a music venue in Taipei listed on soundcheck. 9 upcoming gigs, with 
 
 279, Section 4, Xinyi Road, Da'an District Taipei City, 106 Taiwan, Taipei
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/taipei/club/pawnshop/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/taipei/club/pawnshop/)*

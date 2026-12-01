@@ -1,6 +1,6 @@
 # Jay L
 
-Jay L is a Disco and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Strange Brew, Bristol on Sat, 5 Dec 2026.
+Jay L is a Disco and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Strange Brew, Bristol on Sat, 5 Dec 2026.
 
 Jay L is a disco and deep house artist based in United Kingdom, with 9 gigs on soundcheck across Berlin, Bristol, Cork and London. Often billed alongside Andy Mac, Specter and Aqwea. Next up: Strange Brew, Bristol on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Jay L is a disco and deep house artist based in United Kingdom, with 9 gigs on s
 
 Andy Mac, Specter, Aqwea
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jayl/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jayl/)*

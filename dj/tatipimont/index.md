@@ -1,6 +1,6 @@
 # Tati Pimont
 
-Tati Pimont is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Rua Sacadura Cabral, 167, Rio de Janeiro on Sat, 5 Dec 2026.
+Tati Pimont is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Rua Sacadura Cabral, 167, Rio de Janeiro on Sat, 5 Dec 2026.
 
 Tati Pimont is a house and techno artist based in Brazil, with 32 gigs on soundcheck across Berlin, Brussels, Lisbon and London and 4 more. Often billed alongside Galvin, Hollanda and Javiera Meyer. Next up: Rua Sacadura Cabral, 167, Rio de Janeiro on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Tati Pimont is a house and techno artist based in Brazil, with 32 gigs on soundc
 
 Galvin, Hollanda (2), Javiera Meyer
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tatipimont/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tatipimont/)*

@@ -1,6 +1,6 @@
 # OneSixOne
 
-OneSixOne is a music venue in Melbourne with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Katie Pearson - onesixone" on Fri, 4 Dec 2026.
+OneSixOne is a music venue in Melbourne with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Katie Pearson - onesixone" on Fri, 4 Dec 2026.
 
 OneSixOne is a music venue in Melbourne listed on soundcheck. 4 upcoming gigs, with line-ups including Adam Trace, Amber Ferraro, au4r33y and bellxsxs and 2 more. See dates, start times and who's playing. 161 High St; Prahran, VIC 3181; Australia.
 
@@ -17,4 +17,4 @@ OneSixOne is a music venue in Melbourne listed on soundcheck. 4 upcoming gigs, w
 
 161 High St; Prahran, VIC 3181; Australia, Melbourne
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/onesixone/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/onesixone/)*

@@ -1,6 +1,6 @@
 # Oxygenic
 
-Oxygenic is a music venue in Newcastle with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "CANCELLED Hathor 07" on Sat, 19 Dec 2026.
+Oxygenic is a music venue in Newcastle with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "CANCELLED Hathor 07" on Sat, 19 Dec 2026.
 
 Oxygenic is a music venue in Newcastle listed on soundcheck. 3 upcoming gigs. See dates, start times and who's playing. 169/171 Whitley Road, Whitley Bay, NE25 4BJ. UK..
 
@@ -16,4 +16,4 @@ Oxygenic is a music venue in Newcastle listed on soundcheck. 3 upcoming gigs. Se
 
 169/171 Whitley Road, Whitley Bay, NE25 4BJ. UK., Newcastle
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newcastle/club/oxygenic/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/newcastle/club/oxygenic/)*

@@ -1,6 +1,6 @@
 # KETTAMA
 
-KETTAMA is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fair Park, Dallas-fort-worth on Wed, 30 Dec 2026.
+KETTAMA is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fair Park, Dallas-fort-worth on Wed, 30 Dec 2026.
 
 KETTAMA is a techno and house artist based in Ireland, with 276 gigs on soundcheck across Aberdeen, Adelaide, Amsterdam and Antwerp and 85 more. Often billed alongside Partiboi69, Ben Hemsley and Mall Grab. Next up: Fair Park, Dallas Fort Worth on Wed 30 Dec.
 
@@ -31,4 +31,4 @@ KETTAMA is a techno and house artist based in Ireland, with 276 gigs on soundche
 
 Partiboi69, Ben Hemsley, Mall Grab
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kettama/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kettama/)*

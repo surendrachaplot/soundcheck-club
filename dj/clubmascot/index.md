@@ -1,17 +1,18 @@
 # Club Mascot
 
-Club Mascot is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Sat, 14 Nov 2026. Next at Horn, Bangkok on Sat, 14 Nov 2026.
+Club Mascot is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Dual, Bangkok on Sat, 26 Dec 2026.
 
-Club Mascot is a techno and experimental artist based in Thailand, with 47 gigs on soundcheck across Bangkok and Hanoi. Often billed alongside Winkieb, DJ Sweed and Marmosets. Next up: Horn, Bangkok on Sat 14 Nov.
+Club Mascot is a techno and experimental artist based in Thailand, with 48 gigs on soundcheck across Bangkok and Hanoi. Often billed alongside Winkieb, DJ Sweed and Marmosets. Next up: Dual, Bangkok on Sat 26 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 14 Nov 2026 | Horn | Bangkok |
+| Sat, 26 Dec 2026 | Dual | Bangkok |
 
 ## Recently played
 
+- Horn, Bangkok · Sat, 14 Nov 2026
 - Cloud 11 Hall, Bangkok · Sat, 31 Oct 2026
 - Horn, Bangkok · Sat, 22 Aug 2026
 - Horn, Bangkok · Fri, 17 Jul 2026
@@ -19,10 +20,9 @@ Club Mascot is a techno and experimental artist based in Thailand, with 47 gigs 
 - TBA - BADWATER PROJECT ROOM, Bangkok · Sat, 16 May 2026
 - Goethe-Institut Bangkok, Bangkok · Sat, 9 May 2026
 - Horn, Bangkok · Sat, 2 May 2026
-- Unmute, Hanoi · Sat, 18 Apr 2026
 
 ## Shares bills with
 
 Winkieb, DJ Sweed, Marmosets
 
-*Updated Sat, 14 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/clubmascot/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clubmascot/)*

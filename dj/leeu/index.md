@@ -1,6 +1,6 @@
 # Leeu
 
-Leeu is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ColorBox Studios, Cape Town on Sat, 26 Dec 2026.
+Leeu is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ColorBox Studios, Cape Town on Sat, 26 Dec 2026.
 
 Leeu is a house and deep house artist, with 4 gigs on soundcheck across Cape Town, Frankfurt and Ghent. Often billed alongside David Foyh, Øscar and A.D.H.S.. Next up: ColorBox Studios, Cape Town on Sat 26 Dec.
 
@@ -20,4 +20,4 @@ Leeu is a house and deep house artist, with 4 gigs on soundcheck across Cape Tow
 
 David Foyh, Øscar, A.D.H.S.
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/leeu/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leeu/)*

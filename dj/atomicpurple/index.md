@@ -1,6 +1,6 @@
 # Atomic Purple
 
-Atomic Purple is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA - secret location - Berlin Lichtenberg, Berlin on Sat, 12 Dec 2026.
+Atomic Purple is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - secret location - Berlin Lichtenberg, Berlin on Sat, 12 Dec 2026.
 
 Atomic Purple is a techno and trance artist, with 4 gigs on soundcheck across Berlin, Hamburg and Hannover. Often billed alongside DJ HENNE, 1000kJulez and 5euroGoldi. Next up: TBA - secret location - Berlin Lichtenberg, Berlin on Sat 12 Dec.
 
@@ -20,4 +20,4 @@ Atomic Purple is a techno and trance artist, with 4 gigs on soundcheck across Be
 
 DJ HENNE, 1000kJulez, 5euroGoldi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/atomicpurple/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/atomicpurple/)*

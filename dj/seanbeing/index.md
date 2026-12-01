@@ -1,6 +1,6 @@
 # Sean Being
 
-Sean Being is a Experimental and Krautrock artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Autorimessa (7th Floor), Via Agnello 11, 20121 Milan, Milan on Wed, 2 Dec 2026.
+Sean Being is a Experimental and Krautrock artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Autorimessa (7th Floor), Via Agnello 11, 20121 Milan, Milan on Wed, 2 Dec 2026.
 
 Sean Being is an experimental and krautrock artist based in Portugal, with 10 gigs on soundcheck across Cork, Glasgow, London and Milan and 1 more. Often billed alongside Kenichi Iwasa, BJ Holy and Ben Vince. Next up: Autorimessa (7th Floor), Via Agnello 11, 20121 Milan, Milan on Wed 2 Dec.
 
@@ -26,4 +26,4 @@ Sean Being is an experimental and krautrock artist based in Portugal, with 10 gi
 
 Kenichi Iwasa, BJ Holy, Ben Vince
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/seanbeing/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/seanbeing/)*

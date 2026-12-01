@@ -1,6 +1,6 @@
 # Gỏi Cuốn
 
-Gỏi Cuốn is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Unmute, Hanoi on Fri, 11 Dec 2026.
+Gỏi Cuốn is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Unmute, Hanoi on Fri, 11 Dec 2026.
 
 Gỏi Cuốn is a house and techno artist based in Vietnam, with 58 gigs on soundcheck across Hanoi and Ho Chi Minh City. Often billed alongside Park:ING, Hibiya Line and Baobei.. Next up: Unmute, Hanoi on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Gỏi Cuốn is a house and techno artist based in Vietnam, with 58 gigs on soun
 
 Park:ING, Hibiya Line, Baobei.
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/goicuon/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/goicuon/)*

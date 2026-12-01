@@ -1,8 +1,8 @@
 # SWG3
 
-SWG3 is a music venue in Glasgow with 20 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Symmetrik x Colours presents Strictly Bangerz Indoor Festival" on Fri, 4 Dec 2026.
+SWG3 is a music venue in Glasgow with 23 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Symmetrik x Colours presents Strictly Bangerz Indoor Festival" on Fri, 4 Dec 2026.
 
-SWG3 is a music venue in Glasgow listed on soundcheck. 20 upcoming gigs, with line-ups including 4am Kru, A For Alpha, ALISHA and AMMARA and 2 more. See dates, start times and who's playing. 100 Eastvale Place, Glasgow, G3 8QG.
+SWG3 is a music venue in Glasgow listed on soundcheck. 23 upcoming gigs, with line-ups including 4am Kru, A For Alpha, ALISHA and AMMARA and 2 more. See dates, start times and who's playing. 100 Eastvale Place, Glasgow, G3 8QG.
 
 ## What's on
 
@@ -23,4 +23,4 @@ SWG3 is a music venue in Glasgow listed on soundcheck. 20 upcoming gigs, with li
 
 100 Eastvale Place, Glasgow, G3 8QG, Glasgow
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/swg3/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/swg3/)*

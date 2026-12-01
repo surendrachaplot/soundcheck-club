@@ -1,17 +1,18 @@
 # Zu Mir Oder Zu Dir
 
-Zu Mir Oder Zu Dir is a music venue in Berlin with 1 upcoming gig listed on soundcheck as of Thu, 26 Nov 2026. The next is "LAB NIGHTS – SESSION 16: Dana Anderson" on Thu, 26 Nov 2026.
+Zu Mir Oder Zu Dir is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "LAB NIGHTS – SESSION 017: Haschi Spice" on Thu, 3 Dec 2026.
 
-Zu Mir Oder Zu Dir is a music venue in Berlin listed on soundcheck. 1 upcoming gig, with line-ups including Dana Anderson. See dates, start times and who's playing. Lychener Str. 15, 10437 Berlin, Germany.
+Zu Mir Oder Zu Dir is a music venue in Berlin listed on soundcheck. 2 upcoming gigs, with line-ups including Fazee and Haschi Spice. See dates, start times and who's playing. Lychener Str. 15, 10437 Berlin, Germany.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Thu, 26 Nov 2026 | LAB NIGHTS – SESSION 16: Dana Anderson | Dana Anderson |
+| Thu, 3 Dec 2026 | LAB NIGHTS – SESSION 017: Haschi Spice | Haschi Spice |
+| Thu, 10 Dec 2026 | LAB NIGHTS – SESSION 018: Fazee | Fazee |
 
 ## Address
 
 Lychener Str. 15, 10437 Berlin, Germany, Berlin
 
-*Updated Thu, 26 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/zu-mir-oder-zu-dir/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/zu-mir-oder-zu-dir/)*

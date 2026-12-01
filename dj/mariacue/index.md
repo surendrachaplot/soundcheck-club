@@ -1,6 +1,6 @@
 # Maria Cue
 
-Maria Cue is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Doggy Klœb, Malaga on Sat, 5 Dec 2026.
+Maria Cue is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Doggy Klœb, Malaga on Sat, 5 Dec 2026.
 
 Maria Cue is a techno and house artist based in Netherlands, with 37 gigs on soundcheck across Amsterdam, Barcelona, Lisbon and Madrid and 3 more. Often billed alongside Valody, BIANKA and Serti. Next up: Doggy Klœb, Malaga on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Maria Cue is a techno and house artist based in Netherlands, with 37 gigs on sou
 
 Valody, BIANKA, Serti
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mariacue/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mariacue/)*

@@ -1,14 +1,15 @@
 # I-F
 
-I-F is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Melkweg, Amsterdam on Sat, 12 Dec 2026.
+I-F is a Disco and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Melkweg, Amsterdam on Sat, 12 Dec 2026.
 
-I-F is a disco and house artist based in Netherlands, with 95 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 19 more. Often billed alongside Intergalactic Gary, Esther Dune and Marsman. Next up: Melkweg, Amsterdam on Sat 12 Dec.
+I-F is a disco and house artist based in Netherlands, with 96 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 19 more. Often billed alongside Intergalactic Gary, Esther Dune and Marsman. Next up: Melkweg, Amsterdam on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Melkweg | Amsterdam |
+| Fri, 1 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 | Sat, 23 Jan 2027 | TBA | Cologne |
 
 ## Recently played
@@ -26,4 +27,4 @@ I-F is a disco and house artist based in Netherlands, with 95 gigs on soundcheck
 
 Intergalactic Gary, Esther Dune, Marsman
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/i-f/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/i-f/)*

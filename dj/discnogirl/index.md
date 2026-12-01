@@ -1,6 +1,6 @@
 # Discnogirl
 
-Discnogirl is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Public Works, San Francisco/Oakland on Thu, 31 Dec 2026.
+Discnogirl is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Public Works, San Francisco/Oakland on Thu, 31 Dec 2026.
 
 Discnogirl is a club and techno artist based in United States of America, with 160 gigs on soundcheck across Berlin, Los Angeles, New York City and San Francisco/Oakland. Often billed alongside DJ CARO, Tom Marsi and RITCHRD. Next up: Public Works, San Francisco/Oakland on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Discnogirl is a club and techno artist based in United States of America, with 1
 
 DJ CARO, Tom Marsi, RITCHRD
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/discnogirl/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/discnogirl/)*

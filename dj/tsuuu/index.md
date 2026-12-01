@@ -1,6 +1,6 @@
 # Tsuuu
 
-Tsuuu is a Bass and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Pawnshop, Taipei on Sat, 5 Dec 2026.
+Tsuuu is a Bass and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Pawnshop, Taipei on Sat, 5 Dec 2026.
 
 Tsuuu is a bass and house artist based in Taiwan, with 23 gigs on soundcheck across Taipei and Tokyo. Often billed alongside L-CC, miranda ku and Kerena. Next up: Pawnshop, Taipei on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Tsuuu is a bass and house artist based in Taiwan, with 23 gigs on soundcheck acr
 
 L-CC, miranda ku, Kerena
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tsuuu/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tsuuu/)*

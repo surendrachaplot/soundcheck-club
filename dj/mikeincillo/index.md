@@ -1,6 +1,6 @@
 # Mike Incillo
 
-Mike Incillo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Tisane, Connecticut on Fri, 4 Dec 2026.
+Mike Incillo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tisane, Connecticut on Fri, 4 Dec 2026.
 
 Mike Incillo is a house and techno artist based in United States of America, with 4 gigs on soundcheck across Boston, Connecticut and New York City. Often billed alongside Ryan Manta, A$HLEY and ANDROMEDA. Next up: Tisane, Connecticut on Fri 4 Dec.
 
@@ -20,4 +20,4 @@ Mike Incillo is a house and techno artist based in United States of America, wit
 
 Ryan Manta, A$HLEY, ANDROMEDA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mikeincillo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikeincillo/)*

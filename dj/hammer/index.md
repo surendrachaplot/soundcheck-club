@@ -1,6 +1,6 @@
 # Hammer
 
-Hammer is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Pygmalion, Dublin on Thu, 31 Dec 2026.
+Hammer is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Pygmalion, Dublin on Thu, 31 Dec 2026.
 
 Hammer is a house and techno artist based in United Kingdom, with 62 gigs on soundcheck across Barcelona, Belfast, Boston and Brisbane and 17 more. Often billed alongside Bicep, CAOIMHE and Colin Perkins. Next up: Pygmalion, Dublin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Hammer is a house and techno artist based in United Kingdom, with 62 gigs on sou
 
 Bicep, CAOIMHE, Colin Perkins
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/hammer/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hammer/)*

@@ -1,8 +1,8 @@
 # Bahnwärter Thiel
 
-Bahnwärter Thiel is a music venue in Munich with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "135+ mit Uhrwerk der Nacht & Vortex Underground" on Thu, 3 Dec 2026.
+Bahnwärter Thiel is a music venue in Munich with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "135+ mit Uhrwerk der Nacht & Vortex Underground" on Thu, 3 Dec 2026.
 
-Bahnwärter Thiel is a music venue in Munich listed on soundcheck. 11 upcoming gigs, with line-ups including 9LALEY, ÆNN, Alex Volta and ANASTASÍA and 2 more. See dates, start times and who's playing. Tumblingerstraße 29, 80333 München.
+Bahnwärter Thiel is a music venue in Munich listed on soundcheck. 12 upcoming gigs, with line-ups including 9LALEY, ÆNN, Alex Volta and ANASTASÍA and 2 more. See dates, start times and who's playing. Tumblingerstraße 29, 80333 München.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Bahnwärter Thiel is a music venue in Munich listed on soundcheck. 11 upcoming g
 
 Tumblingerstraße 29, 80333 München, Munich
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/munich/club/bahnw-rter-thiel/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/munich/club/bahnw-rter-thiel/)*

@@ -1,6 +1,6 @@
 # Ybsole
 
-Ybsole is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Rhiz, Vienna on Sat, 19 Dec 2026.
+Ybsole is a electronic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Rhiz, Vienna on Sat, 19 Dec 2026.
 
 Ybsole is an electronic artist based in Austria, with 6 gigs on soundcheck across Vienna. Often billed alongside Amblio, Antonia XM and ephemer. Next up: Rhiz, Vienna on Sat 19 Dec.
 
@@ -22,4 +22,4 @@ Ybsole is an electronic artist based in Austria, with 6 gigs on soundcheck acros
 
 Amblio, Antonia XM, ephemer (4)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ybsole/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ybsole/)*

@@ -1,6 +1,6 @@
 # The Timber Loft
 
-The Timber Loft is a music venue in London with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Makin' Moves Xmas Party" on Sat, 5 Dec 2026.
+The Timber Loft is a music venue in London with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Makin' Moves Xmas Party" on Sat, 5 Dec 2026.
 
 The Timber Loft is a music venue in London listed on soundcheck. 6 upcoming gigs, with line-ups including AMBRR, Bad Behli, Jamesey and Leigh Howlett and 2 more. See dates, start times and who's playing. 233 Shoreditch High St, London E1 6PJ.
 
@@ -19,4 +19,4 @@ The Timber Loft is a music venue in London listed on soundcheck. 6 upcoming gigs
 
 233 Shoreditch High St, London E1 6PJ, London
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-timber-loft/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-timber-loft/)*

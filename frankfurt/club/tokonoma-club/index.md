@@ -1,6 +1,6 @@
 # Tokonoma Club
 
-Tokonoma Club is a music venue in Frankfurt with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Circle x Die Orakel" on Fri, 4 Dec 2026.
+Tokonoma Club is a music venue in Frankfurt with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Circle x Die Orakel" on Fri, 4 Dec 2026.
 
 Tokonoma Club is a music venue in Frankfurt listed on soundcheck. 4 upcoming gigs, with line-ups including Anna Hjalmarsson, Diamin, DJ Fuckoff and DJ MELL G and 2 more. See dates, start times and who's playing. Gutleutstraße 320,60327 Frankfurt.
 
@@ -17,4 +17,4 @@ Tokonoma Club is a music venue in Frankfurt listed on soundcheck. 4 upcoming gig
 
 Gutleutstraße 320,60327 Frankfurt, Frankfurt
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/frankfurt/club/tokonoma-club/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/frankfurt/club/tokonoma-club/)*

@@ -1,6 +1,6 @@
 # Sloan Porter
 
-Sloan Porter is a Dubstep and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Le Red Room, Montreal on Thu, 10 Dec 2026.
+Sloan Porter is a Dubstep and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Le Red Room, Montreal on Thu, 10 Dec 2026.
 
 Sloan Porter is a dubstep and drum & bass artist based in Canada, with 4 gigs on soundcheck across Montreal and Toronto. Often billed alongside FlowHer, Adami and Gremlinz. Next up: Le Red Room, Montreal on Thu 10 Dec.
 
@@ -20,4 +20,4 @@ Sloan Porter is a dubstep and drum & bass artist based in Canada, with 4 gigs on
 
 FlowHer, Adami, Gremlinz
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sloanporter/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sloanporter/)*

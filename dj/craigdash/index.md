@@ -1,6 +1,6 @@
 # Craig Dash
 
-Craig Dash is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Philadelphia on Sat, 26 Dec 2026.
+Craig Dash is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Philadelphia on Sat, 26 Dec 2026.
 
 Craig Dash is a house and disco artist, with 3 gigs on soundcheck across Philadelphia. Often billed alongside Bruno Schmidt, Foxy Nora and Rasho. Next up: TBA, Philadelphia on Sat 26 Dec.
 
@@ -19,4 +19,4 @@ Craig Dash is a house and disco artist, with 3 gigs on soundcheck across Philade
 
 Bruno Schmidt, Foxy Nora, Rasho
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/craigdash/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/craigdash/)*

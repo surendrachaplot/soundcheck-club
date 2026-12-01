@@ -1,6 +1,6 @@
 # Diana May
 
-Diana May is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at KitKatClub, Berlin on Mon, 28 Dec 2026.
+Diana May is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at KitKatClub, Berlin on Mon, 28 Dec 2026.
 
 Diana May is a techno and psytrance artist based in Russia, with 72 gigs on soundcheck across Berlin and Lisbon. Often billed alongside Frankie Flowerz, Daniel Boon and Basstronauten. Next up: KitKatClub, Berlin on Mon 28 Dec.
 
@@ -25,4 +25,4 @@ Diana May is a techno and psytrance artist based in Russia, with 72 gigs on soun
 
 Frankie Flowerz, Daniel Boon, Basstronauten
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dianamay/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dianamay/)*

@@ -1,6 +1,6 @@
 # ciao ciao Bar
 
-ciao ciao Bar is a music venue in Berlin with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "OSZI #2 - Raw Signal" on Thu, 3 Dec 2026.
+ciao ciao Bar is a music venue in Berlin with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "OSZI #2 - Raw Signal" on Thu, 3 Dec 2026.
 
 ciao ciao Bar is a music venue in Berlin listed on soundcheck. 3 upcoming gigs, with line-ups including CFF.VALE, Champagner.Jannick, Chang Rodrigues and Frank Funke and 2 more. See dates, start times and who's playing. Falckensteinstr. 47 / 48, 10997 Berlin.
 
@@ -16,4 +16,4 @@ ciao ciao Bar is a music venue in Berlin listed on soundcheck. 3 upcoming gigs, 
 
 Falckensteinstr. 47 / 48, 10997 Berlin, Berlin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/ciao-ciao-bar/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/ciao-ciao-bar/)*

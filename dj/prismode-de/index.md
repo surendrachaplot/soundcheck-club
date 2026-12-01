@@ -1,6 +1,6 @@
 # Prismode
 
-Prismode is a Techno and Progressive House artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Ritter Butzke, Berlin on Sat, 5 Dec 2026.
+Prismode is a Techno and Progressive House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ritter Butzke, Berlin on Sat, 5 Dec 2026.
 
 Prismode is a techno and progressive house artist based in Germany, with 126 gigs on soundcheck across Amsterdam, Antwerp, Baden W Rttemberg and Barcelona and 22 more. Often billed alongside Solvane, Markus Klee and Super Flu. Next up: Ritter Butzke, Berlin on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Prismode is a techno and progressive house artist based in Germany, with 126 gig
 
 Solvane, Markus Klee, Super Flu
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/prismode-de/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prismode-de/)*

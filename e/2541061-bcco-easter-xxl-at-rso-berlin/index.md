@@ -1,6 +1,6 @@
 # BCCO Easter XXL at RSO.BERLIN
 
-BCCO Easter XXL at RSO.BERLIN on Sat 27 Mar, Berlin. 11 artists: Cirkle, FANK, FENIM0RE and FRESKO and 7 more. See the line-up on soundcheck.
+BCCO Easter XXL at RSO.BERLIN on Sat 27 Mar, Berlin. 13 artists: Cirkle, FANK, FENIM0RE and FRESKO and 9 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -15,8 +15,10 @@ BCCO Easter XXL at RSO.BERLIN on Sat 27 Mar, Berlin. 11 artists: Cirkle, FANK, F
 - FENIM0RE
 - FRESKO
 - future.666
+- Henning Baer
 - KUSS
 - Miss Kittin
+- Mython
 - Obscure Shape
 - Phil Berg
 - ÜBERKIKZ

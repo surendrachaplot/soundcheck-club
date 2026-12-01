@@ -1,6 +1,6 @@
 # Club 77
 
-Club 77 is a music venue in Sydney with 13 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Thursdays at 77: Deepchild" on Thu, 3 Dec 2026.
+Club 77 is a music venue in Sydney with 13 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Thursdays at 77: Deepchild" on Thu, 3 Dec 2026.
 
 Club 77 is a music venue in Sydney listed on soundcheck. 13 upcoming gigs, with line-ups including au4r33y, Ben Fester, CC:DISCO! and Deepchild and 2 more. See dates, start times and who's playing. 77 William St, Darlinghurst NSW 2010.
 
@@ -23,4 +23,4 @@ Club 77 is a music venue in Sydney listed on soundcheck. 13 upcoming gigs, with 
 
 77 William St, Darlinghurst NSW 2010, Sydney
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/club-77/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/club-77/)*

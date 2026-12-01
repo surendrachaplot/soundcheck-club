@@ -1,6 +1,6 @@
 # eijin
 
-eijin is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Circus Tokyo, Tokyo on Sat, 19 Dec 2026.
+eijin is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Circus Tokyo, Tokyo on Sat, 19 Dec 2026.
 
 eijin is a techno and electronica artist based in Japan, with 61 gigs on soundcheck across Kyoto, Okinawa, Osaka and Taipei and 1 more. Often billed alongside E.O.U, ast midori and rimi. Next up: Circus Tokyo, Tokyo on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ eijin is a techno and electronica artist based in Japan, with 61 gigs on soundch
 
 E.O.U, ast midori, rimi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/eijin/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eijin/)*

@@ -1,14 +1,15 @@
 # karete bu
 
-karete bu is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Amp, Münster on Sat, 12 Dec 2026.
+karete bu is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Amp, Münster on Sat, 12 Dec 2026.
 
-karete bu is a house and techno artist based in Germany, with 99 gigs on soundcheck across Amsterdam, Berlin, Brussels and Cologne and 10 more. Often billed alongside Jessamine, fr. JPLA and V:SONNTAG. Next up: Amp, Münster on Sat 12 Dec.
+karete bu is a house and techno artist based in Germany, with 100 gigs on soundcheck across Amsterdam, Berlin, Brussels and Cologne and 11 more. Often billed alongside Jessamine, fr. JPLA and V:SONNTAG. Next up: Amp, Münster on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Amp | Münster |
+| Fri, 25 Dec 2026 | Muna | Jena |
 | Thu, 31 Dec 2026 | Renate | Berlin |
 | Thu, 31 Dec 2026 | ://about blank | Berlin |
 | Thu, 31 Dec 2026 | Prince Charles | Berlin |
@@ -29,4 +30,4 @@ karete bu is a house and techno artist based in Germany, with 99 gigs on soundch
 
 Jessamine, fr. JPLA, V:SONNTAG
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/karetebu/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karetebu/)*

@@ -1,6 +1,6 @@
 # YRGS
 
-YRGS is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Spakoina, Athens on Fri, 4 Dec 2026.
+YRGS is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Spakoina, Athens on Fri, 4 Dec 2026.
 
 YRGS is a house and techno artist, with 2 gigs on soundcheck across Athens and Paris. Often billed alongside Baggymilziade. Next up: Spakoina, Athens on Fri 4 Dec.
 
@@ -18,4 +18,4 @@ YRGS is a house and techno artist, with 2 gigs on soundcheck across Athens and P
 
 Baggymilziade
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/yrgs/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yrgs/)*

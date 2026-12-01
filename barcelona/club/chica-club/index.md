@@ -1,6 +1,6 @@
 # Chica Club
 
-Chica Club is a music venue in Barcelona with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Electrostad: FREE PARTY with INOFF, Victor Hugo & friends" on Wed, 2 Dec 2026.
+Chica Club is a music venue in Barcelona with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Electrostad: FREE PARTY with INOFF, Victor Hugo & friends" on Wed, 2 Dec 2026.
 
 Chica Club is a music venue in Barcelona listed on soundcheck. 9 upcoming gigs, with line-ups including INOFF and Victor Hugo. See dates, start times and who's playing. Rosellón 217.
 
@@ -22,4 +22,4 @@ Chica Club is a music venue in Barcelona listed on soundcheck. 9 upcoming gigs, 
 
 Rosellón 217, Barcelona
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/chica-club/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/chica-club/)*

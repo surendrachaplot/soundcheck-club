@@ -1,13 +1,14 @@
 # Amulador
 
-Amulador is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Gare Porto, Porto on Fri, 18 Dec 2026.
+Amulador is a Techno and Electronica artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 5A, Lisbon on Fri, 4 Dec 2026.
 
-Amulador is a techno and electronica artist based in Portugal, with 214 gigs on soundcheck across Amsterdam, Barcelona, Belgrade and Berlin and 17 more. Often billed alongside Andre Cascais, Maria Callapez and Tiago Fragateiro. Next up: Gare Porto, Porto on Fri 18 Dec.
+Amulador is a techno and electronica artist based in Portugal, with 215 gigs on soundcheck across Amsterdam, Barcelona, Belgrade and Berlin and 17 more. Often billed alongside Andre Cascais, Maria Callapez and Tiago Fragateiro. Next up: 5A, Lisbon on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | 5A | Lisbon |
 | Fri, 18 Dec 2026 | Gare Porto | Porto |
 | Fri, 25 Dec 2026 | Gare Porto | Porto |
 
@@ -26,4 +27,4 @@ Amulador is a techno and electronica artist based in Portugal, with 214 gigs on 
 
 Andre Cascais, Maria Callapez, Tiago Fragateiro
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amulador/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amulador/)*

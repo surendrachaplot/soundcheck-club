@@ -1,14 +1,15 @@
 # JKS
 
-JKS is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at glimmer, Hamburg on Fri, 4 Dec 2026.
+JKS is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at glimmer, Hamburg on Fri, 4 Dec 2026.
 
-JKS is a techno and house artist based in France, with 174 gigs on soundcheck across Aberdeen, Amsterdam, Athens and Berlin and 64 more. Often billed alongside Bailey Ibbs, BENZA and François X. Next up: glimmer, Hamburg on Fri 4 Dec.
+JKS is a techno and house artist based in France, with 175 gigs on soundcheck across Aberdeen, Amsterdam, Athens and Berlin and 65 more. Often billed alongside Bailey Ibbs, BENZA and François X. Next up: glimmer, Hamburg on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | glimmer | Hamburg |
+| Sat, 5 Dec 2026 | Bunker Club | Schleswig-holstein |
 | Fri, 11 Dec 2026 | Tresor / Globus | Berlin |
 | Wed, 30 Dec 2026 | MUENZE | Berlin |
 | Thu, 31 Dec 2026 | Mergener Hof | Rhineland-palatinate |
@@ -29,4 +30,4 @@ JKS is a techno and house artist based in France, with 174 gigs on soundcheck ac
 
 Bailey Ibbs, BENZA, François X
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jks/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jks/)*

@@ -1,8 +1,8 @@
 # KURIOS(JP)
 
-KURIOS(JP) is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ZEROTOKYO, Tokyo on Sat, 12 Dec 2026.
+KURIOS(JP) is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ZEROTOKYO, Tokyo on Sat, 12 Dec 2026.
 
-KURIOS(JP) is a house and tech house artist based in Japan, with 6 gigs on soundcheck across Tokyo. Often billed alongside AY, Keigo (JP) and Onacity. Next up: ZEROTOKYO, Tokyo on Sat 12 Dec.
+KURIOS(JP) is a house and tech house artist based in Japan, with 6 gigs on soundcheck across Tokyo. Often billed alongside Keigo (JP), AY and Onacity. Next up: ZEROTOKYO, Tokyo on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ KURIOS(JP) is a house and tech house artist based in Japan, with 6 gigs on sound
 
 ## Shares bills with
 
-AY (10), Keigo (JP), Onacity
+Keigo (JP), AY (10), Onacity
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kuriosjp/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kuriosjp/)*

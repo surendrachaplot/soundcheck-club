@@ -1,6 +1,6 @@
 # Midge (UK)
 
-Midge (UK) is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Notting Hill Arts Club, London on Fri, 26 Feb 2027.
+Midge (UK) is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Notting Hill Arts Club, London on Fri, 26 Feb 2027.
 
 Midge (UK) is a deep house and house artist based in United Kingdom, with 3 gigs on soundcheck across London. Often billed alongside Clive From Accounts, Hifi Sean and Terry Farley. Next up: Notting Hill Arts Club, London on Fri 26 Feb.
 
@@ -19,4 +19,4 @@ Midge (UK) is a deep house and house artist based in United Kingdom, with 3 gigs
 
 Clive From Accounts, Hifi Sean, Terry Farley
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/midge-uk/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/midge-uk/)*

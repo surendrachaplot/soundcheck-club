@@ -1,6 +1,6 @@
 # RÊVE In the New Year at Bsmt 254
 
-RÊVE In the New Year at Bsmt 254 on Sat 2 Jan, Toronto. 2 artists: Burnin' Vernon and Miss Kleio. Techno. See the line-up on soundcheck.
+RÊVE In the New Year at Bsmt 254 on Sat 2 Jan, Toronto. 3 artists: Burnin' Vernon, Jamie Kidd and Jonnix. Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,6 +11,7 @@ RÊVE In the New Year at Bsmt 254 on Sat 2 Jan, Toronto. 2 artists: Burnin' Vern
 ## Line-up
 
 - Burnin' Vernon
-- Miss Kleio
+- Jamie Kidd
+- Jonnix
 
 *Source: [soundcheck](https://soundcheck.club/e/2331484-r-ve-in-the-new-year-at-bsmt-254/)*

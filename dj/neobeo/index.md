@@ -1,6 +1,6 @@
 # Neobeo
 
-Neobeo is a Deep House and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Crack Bellmer, Berlin on Fri, 4 Dec 2026.
+Neobeo is a Deep House and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Crack Bellmer, Berlin on Fri, 4 Dec 2026.
 
 Neobeo is a deep house and downtempo artist based in Germany, with 75 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Doron, James Rod and Lotte Ahoi. Next up: Crack Bellmer, Berlin on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Neobeo is a deep house and downtempo artist based in Germany, with 75 gigs on so
 
 Doron, James Rod, Lotte Ahoi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/neobeo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neobeo/)*

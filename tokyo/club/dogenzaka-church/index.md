@@ -1,14 +1,13 @@
 # Dogenzaka Church
 
-Dogenzaka Church is a music venue in Tokyo with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "SISTER's DJ NIGHT" on Mon, 30 Nov 2026.
+Dogenzaka Church is a music venue in Tokyo with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "MISH-MASH" on Wed, 2 Dec 2026.
 
-Dogenzaka Church is a music venue in Tokyo listed on soundcheck. 5 upcoming gigs, with line-ups including 35DH-1, Amélie, hidemi and Hironobu Jyounai and 2 more. See dates, start times and who's playing. Japan, 〒150-0043 Tokyo, Shibuya City, Dogenzaka, 2 Chome−16−5, Central Kyoritsu Building, 1階.
+Dogenzaka Church is a music venue in Tokyo listed on soundcheck. 4 upcoming gigs, with line-ups including 35DH-1, Amélie, hidemi and Hironobu Jyounai and 2 more. See dates, start times and who's playing. Japan, 〒150-0043 Tokyo, Shibuya City, Dogenzaka, 2 Chome−16−5, Central Kyoritsu Building, 1階.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Mon, 30 Nov 2026 | SISTER's DJ NIGHT |  |
 | Wed, 2 Dec 2026 | MISH-MASH | Amélie, MOTOKA |
 | Fri, 4 Dec 2026 | BASS CATHEDRAL – DRUM'N'BASS SHIBUYA | Hironobu Jyounai, vinylDJ Eiji Takehana |
 | Sun, 6 Dec 2026 | ReIncarnation | 35DH-1, hidemi |
@@ -18,4 +17,4 @@ Dogenzaka Church is a music venue in Tokyo listed on soundcheck. 5 upcoming gigs
 
 Japan, 〒150-0043 Tokyo, Shibuya City, Dogenzaka, 2 Chome−16−5, Central Kyoritsu Building, 1階, Tokyo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/dogenzaka-church/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/dogenzaka-church/)*

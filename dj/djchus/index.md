@@ -1,6 +1,6 @@
 # DJ Chus
 
-DJ Chus is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kimpton Epic Hotel, Miami on Thu, 31 Dec 2026.
+DJ Chus is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kimpton Epic Hotel, Miami on Thu, 31 Dec 2026.
 
 DJ Chus is a house and tech house artist based in Spain, with 85 gigs on soundcheck across Amsterdam, Atlanta, Bali and Barcelona and 24 more. Often billed alongside La Santa (ES), Patrick M and Joeski. Next up: Kimpton Epic Hotel, Miami on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ DJ Chus is a house and tech house artist based in Spain, with 85 gigs on soundch
 
 La Santa (ES), Patrick M, Joeski
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djchus/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djchus/)*

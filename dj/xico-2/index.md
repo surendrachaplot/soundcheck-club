@@ -1,6 +1,6 @@
 # XICO (2)
 
-XICO (2) is a Drum & Bass and Electronica artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Gare Porto, Porto on Sat, 26 Dec 2026.
+XICO (2) is a Drum & Bass and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Gare Porto, Porto on Sat, 26 Dec 2026.
 
 XICO is a drum & bass and electronica artist, with 5 gigs on soundcheck across Hamburg and Porto. Often billed alongside Juvenil Angústia, Alith Berndarn and CASH FROM HASH. Next up: Gare Porto, Porto on Sat 26 Dec.
 
@@ -21,4 +21,4 @@ XICO is a drum & bass and electronica artist, with 5 gigs on soundcheck across H
 
 Juvenil Angústia, Alith Berndarn, CASH FROM HASH
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/xico-2/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xico-2/)*

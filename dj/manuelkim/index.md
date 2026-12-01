@@ -1,0 +1,28 @@
+# Manuel Kim
+
+Manuel Kim is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Charlie, Munich on Sat, 12 Dec 2026.
+
+Manuel Kim is a house and disco artist based in Germany, with 28 gigs on soundcheck across Berlin, Munich and New York City. Often billed alongside Benjamin Roeder, Bogus Trumper and sianza. Next up: Charlie, Munich on Sat 12 Dec.
+
+## Upcoming shows
+
+| Date | Venue | City |
+| --- | --- | --- |
+| Sat, 12 Dec 2026 | Charlie | Munich |
+
+## Recently played
+
+- Charlie, Munich · Sat, 24 Oct 2026
+- Stuck Kantine, Munich · Thu, 25 Jun 2026
+- Charlie, Munich · Sat, 25 Apr 2026
+- Studio1111, Berlin · Fri, 3 Apr 2026
+- Charlie, Munich · Sat, 7 Mar 2026
+- Charlie, Munich · Sat, 25 Oct 2025
+- Charlie, Munich · Sat, 28 Jun 2025
+- Charlie, Munich · Sat, 7 Jun 2025
+
+## Shares bills with
+
+Benjamin Roeder, Bogus Trumper, sianza
+
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manuelkim/)*

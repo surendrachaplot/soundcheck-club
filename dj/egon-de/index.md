@@ -1,6 +1,6 @@
 # EGON
 
-EGON is a Garage and Pop artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Palazzo Permanens, Budapest on Fri, 4 Dec 2026.
+EGON is a Garage and Pop artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Palazzo Permanens, Budapest on Fri, 4 Dec 2026.
 
 EGON is a garage and pop artist based in Germany, with 2 gigs on soundcheck across Berlin and Budapest. Often billed alongside DarcSounds, David Delgado and Doma. Next up: Palazzo Permanens, Budapest on Fri 4 Dec.
 
@@ -18,4 +18,4 @@ EGON is a garage and pop artist based in Germany, with 2 gigs on soundcheck acro
 
 DarcSounds, David Delgado, Doma
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/egon-de/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/egon-de/)*

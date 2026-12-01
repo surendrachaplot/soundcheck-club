@@ -1,8 +1,8 @@
 # Sameheads
 
-Sameheads is a music venue in Berlin with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "A Cold Snap" on Thu, 3 Dec 2026.
+Sameheads is a music venue in Berlin with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "A Cold Snap" on Thu, 3 Dec 2026.
 
-Sameheads is a music venue in Berlin listed on soundcheck. 9 upcoming gigs, with line-ups including Amuleto Manuela, An-i, Andrea Zucca and Axelander and 2 more. See dates, start times and who's playing. Richardstrasse 10; Neukölln; 12043 Berlin; Germany.
+Sameheads is a music venue in Berlin listed on soundcheck. 11 upcoming gigs, with line-ups including Amuleto Manuela, An-i, Andrea Zucca and Axelander and 2 more. See dates, start times and who's playing. Richardstrasse 10; Neukölln; 12043 Berlin; Germany.
 
 ## What's on
 
@@ -16,10 +16,11 @@ Sameheads is a music venue in Berlin listed on soundcheck. 9 upcoming gigs, with
 | Sat, 12 Dec 2026 | NYAPI presents Tia Cousins & Chez de Milo | Chez de Milo, FFAN, Il Bosco, Tia Cousins |
 | Fri, 18 Dec 2026 | Confusion is Next to Happiness | Axelander, Kinzua, Lena Willikens |
 | Sat, 19 Dec 2026 | CTW Podcasts ✿ Luka Staem - Sanaz - Maï-Linh | Luka Staem, Maï-Linh, Sanaz |
-| Thu, 31 Dec 2026 | NYEEEEE | Hara Katsiki, HiTOMi, Richii |
+| Thu, 31 Dec 2026 | NYEEEEE | Hara Katsiki, HiTOMi, Paty Vapor, Richii |
+| Fri, 1 Jan 2027 | Mannequin x Libertine NYD |  |
 
 ## Address
 
 Richardstrasse 10; Neukölln; 12043 Berlin; Germany, Berlin
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/sameheads/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/sameheads/)*

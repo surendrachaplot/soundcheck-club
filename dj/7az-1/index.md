@@ -1,6 +1,6 @@
 # 7AZ (1)
 
-7AZ (1) is a Hardcore and Industrial artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at NWHR, Montreal on Thu, 31 Dec 2026.
+7AZ (1) is a Hardcore and Industrial artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at NWHR, Montreal on Thu, 31 Dec 2026.
 
 7AZ is a hardcore and industrial artist based in Canada, with 9 gigs on soundcheck across Amsterdam, Montreal and Toronto. Often billed alongside KRUELTY, 333CXT and Aegis. Next up: NWHR, Montreal on Thu 31 Dec.
 
@@ -14,7 +14,7 @@
 
 ## Recently played
 
-- Entrepôts Dominion, Les, Montreal · Fri, 6 Nov 2026
+- Entrepôts Dominion, Montreal · Fri, 6 Nov 2026
 - Le Red Room, Montreal · Wed, 9 Sept 2026
 - nachbar, Amsterdam · Wed, 12 Aug 2026
 - Le Red Room, Montreal · Fri, 26 Jun 2026
@@ -25,4 +25,4 @@
 
 KRUELTY, 333CXT, Aegis
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/7az-1/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/7az-1/)*

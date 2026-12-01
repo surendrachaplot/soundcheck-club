@@ -1,6 +1,6 @@
 # Smut
 
-Smut is a Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Funke, Ghent on Thu, 3 Dec 2026.
+Smut is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Funke, Ghent on Thu, 3 Dec 2026.
 
 Smut is a techno artist, with 3 gigs on soundcheck across Ghent. Often billed alongside SP1N, Unison and Wannes Lenaers. Next up: Funke, Ghent on Thu 3 Dec.
 
@@ -19,4 +19,4 @@ Smut is a techno artist, with 3 gigs on soundcheck across Ghent. Often billed al
 
 SP1N, Unison, Wannes Lenaers
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/smut/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/smut/)*

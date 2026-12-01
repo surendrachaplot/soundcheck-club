@@ -1,6 +1,6 @@
 # DJ MARIA.
 
-DJ MARIA. is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Rex Club, Paris on Fri, 4 Dec 2026.
+DJ MARIA. is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Rex Club, Paris on Fri, 4 Dec 2026.
 
 DJ MARIA. is a techno and house artist based in Japan, with 169 gigs on soundcheck across Adelaide, Amsterdam, Athens and Bali and 43 more. Often billed alongside DJ Nobu, DJ Yazi and Haruka. Next up: Rex Club, Paris on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ DJ MARIA. is a techno and house artist based in Japan, with 169 gigs on soundche
 
 DJ Nobu, DJ Yazi, Haruka
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djmaria./)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmaria./)*

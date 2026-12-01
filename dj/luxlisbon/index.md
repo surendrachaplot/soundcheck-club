@@ -1,6 +1,6 @@
 # Lux Lisbon
 
-Lux Lisbon is a electronic artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Razzmatazz, Barcelona on Sat, 12 Dec 2026.
+Lux Lisbon is a electronic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 12 Dec 2026.
 
 Lux Lisbon is an electronic artist based in Spain, with 2 gigs on soundcheck across Barcelona. Often billed alongside Christian AB, Memory Palace and 2ManyDJs. Next up: Razzmatazz, Barcelona on Sat 12 Dec.
 
@@ -18,4 +18,4 @@ Lux Lisbon is an electronic artist based in Spain, with 2 gigs on soundcheck acr
 
 Christian AB, Memory Palace, 2ManyDJs
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/luxlisbon/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luxlisbon/)*

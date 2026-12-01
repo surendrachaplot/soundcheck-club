@@ -1,6 +1,6 @@
 # Marc DePulse
 
-Marc DePulse is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at M.N.Roy, Mexico City on Thu, 3 Dec 2026.
+Marc DePulse is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at M.N.Roy, Mexico City on Thu, 3 Dec 2026.
 
 Marc DePulse is a techno and house artist based in Germany, with 42 gigs on soundcheck across Bali, Barcelona, Berlin and Brussels and 19 more. Often billed alongside Dirty Doering, Kamira and Robin Schellenberg. Next up: M.N.Roy, Mexico City on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Marc DePulse is a techno and house artist based in Germany, with 42 gigs on soun
 
 Dirty Doering, Kamira, Robin Schellenberg
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/marcdepulse/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcdepulse/)*

@@ -1,6 +1,6 @@
 # Nachtigaller
 
-Nachtigaller is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Nordstern, Basel on Fri, 15 Jan 2027.
+Nachtigaller is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Nordstern, Basel on Fri, 15 Jan 2027.
 
 Nachtigaller is a techno and trance artist based in Germany, with 34 gigs on soundcheck across Basel, Berlin, Cologne and Dortmund / Essen and 10 more. Often billed alongside In Furcht, Obscure Shape and A.N.I.. Next up: Nordstern, Basel on Fri 15 Jan.
 
@@ -26,4 +26,4 @@ Nachtigaller is a techno and trance artist based in Germany, with 34 gigs on sou
 
 In Furcht, Obscure Shape, A.N.I.
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nachtigaller/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nachtigaller/)*

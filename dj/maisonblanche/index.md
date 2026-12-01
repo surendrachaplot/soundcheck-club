@@ -1,14 +1,15 @@
 # Maison Blanche
 
-Maison Blanche is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at FVTVR, Paris on Fri, 4 Dec 2026.
+Maison Blanche is a House and Electro artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at FVTVR, Paris on Fri, 4 Dec 2026.
 
-Maison Blanche is a house and electro artist based in France, with 41 gigs on soundcheck across Berlin, Bordeaux, London and Paris. Often billed alongside Mira Ló, Blanche and Tour-Maubourg. Next up: FVTVR, Paris on Fri 4 Dec.
+Maison Blanche is a house and electro artist based in France, with 42 gigs on soundcheck across Berlin, Bordeaux, London and Paris. Often billed alongside Mira Ló, Blanche and Tour-Maubourg. Next up: FVTVR, Paris on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | FVTVR | Paris |
+| Wed, 9 Dec 2026 | Silencio | Paris |
 | Fri, 5 Feb 2027 | Cafe 1001 | London |
 
 ## Recently played
@@ -26,4 +27,4 @@ Maison Blanche is a house and electro artist based in France, with 41 gigs on so
 
 Mira Ló, Blanche, Tour-Maubourg
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/maisonblanche/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maisonblanche/)*

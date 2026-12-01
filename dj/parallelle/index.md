@@ -1,6 +1,6 @@
 # Parallelle
 
-Parallelle is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at BERHTA, Washington DC on Fri, 18 Dec 2026.
+Parallelle is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at BERHTA, Washington DC on Fri, 18 Dec 2026.
 
 Parallelle is a house and deep house artist based in Netherlands, with 121 gigs on soundcheck across Amsterdam, Austin, Barcelona and Basel and 29 more. Often billed alongside Jan Blomqvist, Bedouin and CamelPhat. Next up: BERHTA, Washington DC on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Parallelle is a house and deep house artist based in Netherlands, with 121 gigs 
 
 Jan Blomqvist, Bedouin, CamelPhat
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/parallelle/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/parallelle/)*

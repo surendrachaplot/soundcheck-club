@@ -1,8 +1,8 @@
 # lostbaggage
 
-lostbaggage is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at VENT, Tokyo on Fri, 4 Dec 2026.
+lostbaggage is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at VENT, Tokyo on Fri, 4 Dec 2026.
 
-lostbaggage is a house and techno artist based in Japan, with 170 gigs on soundcheck across Chubu, Kyoto, Osaka and Tokyo. Often billed alongside YELLOWUHURU, AKIRAM EN and arow. Next up: VENT, Tokyo on Fri 4 Dec.
+lostbaggage is a house and techno artist based in Japan, with 171 gigs on soundcheck across Chubu, Kyoto, Osaka and Tokyo. Often billed alongside YELLOWUHURU, AKIRAM EN and arow. Next up: VENT, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ lostbaggage is a house and techno artist based in Japan, with 170 gigs on soundc
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | VENT | Tokyo |
 | Sat, 5 Dec 2026 | Club Daphnia | Osaka |
+| Sat, 9 Jan 2027 | R Lounge | Tokyo |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ lostbaggage is a house and techno artist based in Japan, with 170 gigs on soundc
 
 YELLOWUHURU, AKIRAM EN, arow
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lostbaggage/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lostbaggage/)*

@@ -1,8 +1,8 @@
 # Henning Baer
 
-Henning Baer is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at RADION, Amsterdam on Sat, 5 Dec 2026.
+Henning Baer is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at RADION, Amsterdam on Sat, 5 Dec 2026.
 
-Henning Baer is a techno and house artist based in Germany, with 102 gigs on soundcheck across Amsterdam, Athens, Barcelona and Bergen and 43 more. Often billed alongside Alarico, Laure Croft and P.E.A.R.L.. Next up: RADION, Amsterdam on Sat 5 Dec.
+Henning Baer is a techno and house artist based in Germany, with 103 gigs on soundcheck across Amsterdam, Athens, Barcelona and Bergen and 43 more. Often billed alongside Alarico, Laure Croft and P.E.A.R.L.. Next up: RADION, Amsterdam on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Henning Baer is a techno and house artist based in Germany, with 102 gigs on sou
 | Sat, 5 Dec 2026 | RADION | Amsterdam |
 | Sat, 12 Dec 2026 | Oma Doris | Dortmund / Essen |
 | Thu, 31 Dec 2026 | RSO.BERLIN | Berlin |
+| Sat, 27 Mar 2027 | RSO.BERLIN | Berlin |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Henning Baer is a techno and house artist based in Germany, with 102 gigs on sou
 
 Alarico, Laure Croft, P.E.A.R.L.
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/henningbaer/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/henningbaer/)*

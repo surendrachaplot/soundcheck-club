@@ -1,14 +1,15 @@
 # Aimé You
 
-Aimé You is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Kater, Berlin on Fri, 11 Dec 2026.
+Aimé You is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kater, Berlin on Fri, 11 Dec 2026.
 
-Aimé You is a house and techno artist based in France, with 67 gigs on soundcheck across Berlin, Brussels, Copenhagen and Hamburg and 2 more. Often billed alongside _____.neo, Nikklaas and Daisy Weweh. Next up: Kater, Berlin on Fri 11 Dec.
+Aimé You is a house and techno artist based in France, with 68 gigs on soundcheck across Berlin, Brussels, Copenhagen and Hamburg and 2 more. Often billed alongside _____.neo, Nikklaas and Daisy Weweh. Next up: Kater, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Kater | Berlin |
+| Sat, 12 Dec 2026 | Humboldthain Club | Berlin |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Aimé You is a house and techno artist based in France, with 67 gigs on soundche
 
 _____.neo, Nikklaas, Daisy Weweh
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aimeyou/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aimeyou/)*

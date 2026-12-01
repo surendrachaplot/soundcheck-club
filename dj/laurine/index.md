@@ -1,6 +1,6 @@
 # Laurine
 
-Laurine is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Doggy Klœb, Malaga on Sat, 19 Dec 2026.
+Laurine is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Doggy Klœb, Malaga on Sat, 19 Dec 2026.
 
 Laurine is a house and techno artist based in Germany, with 125 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 28 more. Often billed alongside Cecilio, S.Moreira and Jorge Escribano. Next up: Doggy Klœb, Malaga on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Laurine is a house and techno artist based in Germany, with 125 gigs on soundche
 
 Cecilio, S.Moreira, Jorge Escribano
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/laurine/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laurine/)*

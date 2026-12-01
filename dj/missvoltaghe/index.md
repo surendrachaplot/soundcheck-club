@@ -1,6 +1,6 @@
 # Miss Voltaghe
 
-Miss Voltaghe is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at nueve cero nueve, Mexico City on Sat, 12 Dec 2026.
+Miss Voltaghe is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at nueve cero nueve, Mexico City on Sat, 12 Dec 2026.
 
 Miss Voltaghe is a house and disco artist based in Mexico, with 115 gigs on soundcheck across Guadalajara and Mexico City. Often billed alongside Duke Skylocker (Disco Dust), Lake Chalco and Pablo Miya. Next up: nueve cero nueve, Mexico City on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Miss Voltaghe is a house and disco artist based in Mexico, with 115 gigs on soun
 
 Duke Skylocker (Disco Dust), Lake Chalco, Pablo Miya
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/missvoltaghe/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/missvoltaghe/)*

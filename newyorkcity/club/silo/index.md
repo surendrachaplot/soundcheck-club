@@ -1,14 +1,13 @@
 # SILO
 
-SILO is a music venue in New York City with 31 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Open Decks with STEEN & LIFE AFTER TRANCE" on Mon, 30 Nov 2026.
+SILO is a music venue in New York City with 30 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Open Decks with STEEN & Clübsession x Nuisance" on Tue, 1 Dec 2026.
 
-SILO is a music venue in New York City listed on soundcheck. 31 upcoming gigs, with line-ups including Anthony Romano, Bella Hex, Broken Hill and ceviché and 2 more. See dates, start times and who's playing. 90 Scott Ave, East Williamsburg, Brooklyn.
+SILO is a music venue in New York City listed on soundcheck. 30 upcoming gigs, with line-ups including Anthony Romano, Bella Hex, Broken Hill and ceviché and 2 more. See dates, start times and who's playing. 90 Scott Ave, East Williamsburg, Brooklyn.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Mon, 30 Nov 2026 | Open Decks with STEEN & LIFE AFTER TRANCE | STEEN |
 | Tue, 1 Dec 2026 | Open Decks with STEEN & Clübsession x Nuisance | STEEN |
 | Wed, 2 Dec 2026 | BNYX presents ESC |  |
 | Thu, 3 Dec 2026 | Lounge Sessions (Main Room Event, Free with RSVP) | Anthony Romano, LEFTI |
@@ -18,9 +17,10 @@ SILO is a music venue in New York City listed on soundcheck. 31 upcoming gigs, w
 | Wed, 9 Dec 2026 | Open Decks with STEEN & SilkyBlack | STEEN, SilkyBlack |
 | Thu, 10 Dec 2026 | Nero (DJ Set) | Nero |
 | Fri, 11 Dec 2026 | Capochino |  |
+| Sat, 12 Dec 2026 | Locky | Locky |
 
 ## Address
 
 90 Scott Ave, East Williamsburg, Brooklyn, New York City
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/silo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/silo/)*

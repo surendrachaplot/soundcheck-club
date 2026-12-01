@@ -1,6 +1,6 @@
 # KALT
 
-KALT is a music venue in Strasbourg with 7 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Mac Declos (all night long)" on Sat, 5 Dec 2026.
+KALT is a music venue in Strasbourg with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Mac Declos (all night long)" on Sat, 5 Dec 2026.
 
 KALT is a music venue in Strasbourg listed on soundcheck. 7 upcoming gigs, with line-ups including Adiel, ANNUN, Antigone and Chill (FR) and 2 more. See dates, start times and who's playing. 1 Rue la Fayette, Strasbourg, France.
 
@@ -20,4 +20,4 @@ KALT is a music venue in Strasbourg listed on soundcheck. 7 upcoming gigs, with 
 
 1 Rue la Fayette, Strasbourg, France, Strasbourg
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/strasbourg/club/kalt/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/strasbourg/club/kalt/)*

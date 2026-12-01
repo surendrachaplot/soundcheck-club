@@ -1,17 +1,18 @@
 # Diome
 
-Diome is a House and Club artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Tendance, Prague on Sat, 28 Nov 2026.
+Diome is a House and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Groove Bar, Prague on Sat, 5 Dec 2026.
 
-Diome is a house and club artist based in Czech Republic, with 34 gigs on soundcheck across Prague. Often billed alongside Cubik, Da Moon and Pavel Aeling. Next up: Tendance, Prague on Sat 28 Nov.
+Diome is a house and club artist based in Czech Republic, with 35 gigs on soundcheck across Prague. Often billed alongside Cubik, Da Moon and Pavel Aeling. Next up: Groove Bar, Prague on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Tendance | Prague |
+| Sat, 5 Dec 2026 | Groove Bar | Prague |
 
 ## Recently played
 
+- Tendance, Prague · Sat, 28 Nov 2026
 - Tendance, Prague · Sat, 24 Oct 2026
 - Bar v Krymský, Prague · Sat, 10 Oct 2026
 - Groove Bar, Prague · Fri, 11 Sept 2026
@@ -19,10 +20,9 @@ Diome is a house and club artist based in Czech Republic, with 34 gigs on soundc
 - Tendance, Prague · Fri, 17 Jul 2026
 - Bar v Krymský, Prague · Sat, 13 Jun 2026
 - Groove Bar, Prague · Sat, 2 May 2026
-- Tendance, Prague · Fri, 3 Apr 2026
 
 ## Shares bills with
 
 Cubik, Da Moon, Pavel Aeling
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/diome/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diome/)*

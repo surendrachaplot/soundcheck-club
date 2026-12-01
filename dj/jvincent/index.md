@@ -1,6 +1,6 @@
 # JVINCENT
 
-JVINCENT is a Baile Funk and Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at The Greyhound, London on Fri, 11 Dec 2026.
+JVINCENT is a Baile Funk and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Greyhound, London on Fri, 11 Dec 2026.
 
 JVINCENT is a baile funk and bass artist based in United Kingdom, with 37 gigs on soundcheck across Copenhagen, Hong Kong, London and Paris. Often billed alongside ZEE-2, HARUNA and Tsunamy. Next up: The Greyhound, London on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ JVINCENT is a baile funk and bass artist based in United Kingdom, with 37 gigs o
 
 ZEE-2, HARUNA (2), Tsunamy
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jvincent/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jvincent/)*

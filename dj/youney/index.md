@@ -1,8 +1,8 @@
 # Youney
 
-Youney is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Club Daphnia, Osaka on Fri, 11 Dec 2026.
+Youney is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Daphnia, Osaka on Fri, 11 Dec 2026.
 
-Youney is a techno and minimal techno artist, with 7 gigs on soundcheck across Kyoto and Osaka. Often billed alongside 1OO1O, CHISE and Colyn. Next up: Club Daphnia, Osaka on Fri 11 Dec.
+Youney is a techno and minimal techno artist based in Japan, with 7 gigs on soundcheck across Kyoto and Osaka. Often billed alongside 1OO1O, CHISE and Colyn. Next up: Club Daphnia, Osaka on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Youney is a techno and minimal techno artist, with 7 gigs on soundcheck across K
 
 1OO1O, CHISE, Colyn
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/youney/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/youney/)*

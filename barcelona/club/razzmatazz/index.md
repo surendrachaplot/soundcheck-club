@@ -1,6 +1,6 @@
 # Razzmatazz
 
-Razzmatazz is a music venue in Barcelona with 11 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "FJAAK + Sylvia + Kenya Arakama / Disobey Sound System / João Lágrima De Ouro" on Fri, 4 Dec 2026.
+Razzmatazz is a music venue in Barcelona with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "FJAAK + Sylvia + Kenya Arakama / Disobey Sound System / João Lágrima De Ouro" on Fri, 4 Dec 2026.
 
 Razzmatazz is a music venue in Barcelona listed on soundcheck. 11 upcoming gigs, with line-ups including DJ Co.kr, Mutualism (DE), Akalex and Ana Alves and 2 more. See dates, start times and who's playing. C Almogavers 122 - C Pamplona 88; Barcelona; Spain.
 
@@ -23,4 +23,4 @@ Razzmatazz is a music venue in Barcelona listed on soundcheck. 11 upcoming gigs,
 
 C Almogavers 122 - C Pamplona 88; Barcelona; Spain, Barcelona
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/razzmatazz/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/razzmatazz/)*

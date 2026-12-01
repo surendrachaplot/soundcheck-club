@@ -1,8 +1,8 @@
 # Ryan Elliott
 
-Ryan Elliott is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Sat, 5 Dec 2026.
+Ryan Elliott is a House and Techno artist with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at fabric, London on Sat, 5 Dec 2026.
 
-Ryan Elliott is a house and techno artist based in United States of America, with 278 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 70 more. Often billed alongside Ogazón, Christian AB and PARAMIDA. Next up: fabric, London on Sat 5 Dec.
+Ryan Elliott is a house and techno artist based in United States of America, with 279 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 70 more. Often billed alongside Ogazón, Christian AB and PARAMIDA. Next up: fabric, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Ryan Elliott is a house and techno artist based in United States of America, wit
 | Sat, 12 Dec 2026 | Sub Club | Glasgow |
 | Sat, 19 Dec 2026 | Depot Mayfield | Manchester |
 | Fri, 1 Jan 2027 | Shelter Amsterdam | Amsterdam |
+| Sat, 2 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 | Sat, 15 May 2027 | Het Twiske | Amsterdam |
 | Fri, 28 May 2027 | Peckham Rye Park | London |
 | Wed, 7 Jul 2027 | The Garden Tisno | Croatia |
@@ -33,4 +34,4 @@ Ryan Elliott is a house and techno artist based in United States of America, wit
 
 Ogazón, Christian AB, PARAMIDA
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/ryanelliott/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryanelliott/)*

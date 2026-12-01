@@ -1,6 +1,6 @@
 # vurtnight F-on at vurt.
 
-vurtnight F-on at vurt. on Fri 11 Dec, Seoul. 1 artist: F-on. Techno. See the line-up on soundcheck.
+vurtnight F-on at vurt. on Fri 11 Dec, Seoul. 3 artists: F-on, Jama and SUNA. Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,5 +11,7 @@ vurtnight F-on at vurt. on Fri 11 Dec, Seoul. 1 artist: F-on. Techno. See the li
 ## Line-up
 
 - F-on
+- Jama (2)
+- SUNA
 
 *Source: [soundcheck](https://soundcheck.club/e/2591743-vurtnight-f-on-at-vurt/)*

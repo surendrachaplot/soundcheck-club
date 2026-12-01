@@ -1,6 +1,6 @@
 # Nuke
 
-Nuke is a Techno and Tech House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Fabrik, Madrid on Sat, 5 Dec 2026.
+Nuke is a Techno and Tech House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fabrik, Madrid on Sat, 5 Dec 2026.
 
 Nuke is a techno and tech house artist based in Spain, with 101 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cologne and 7 more. Often billed alongside CESAR ALMENA, Parsa Jafari and Raul Ortiz. Next up: Fabrik, Madrid on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Nuke is a techno and tech house artist based in Spain, with 101 gigs on soundche
 
 CESAR ALMENA, Parsa Jafari, Raul Ortiz
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nuke/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nuke/)*

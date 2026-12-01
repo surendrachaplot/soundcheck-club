@@ -1,6 +1,6 @@
 # Melicia
 
-Melicia is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at TCQ, Buenos Aires on Sat, 19 Dec 2026.
+Melicia is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TCQ, Buenos Aires on Sat, 19 Dec 2026.
 
 Melicia is a techno and minimal techno artist, with 2 gigs on soundcheck across Buenos Aires. Often billed alongside Josefina Muñoz, FIØRELLA and Fiama Molina. Next up: TCQ, Buenos Aires on Sat 19 Dec.
 
@@ -18,4 +18,4 @@ Melicia is a techno and minimal techno artist, with 2 gigs on soundcheck across 
 
 Josefina Muñoz, FIØRELLA, Fiama Molina
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/melicia/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/melicia/)*

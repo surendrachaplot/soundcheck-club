@@ -1,14 +1,15 @@
 # Batiste
 
-Batiste is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Reverie at the Park, Toronto on Sat, 5 Dec 2026.
+Batiste is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Reverie at the Park, Toronto on Sat, 5 Dec 2026.
 
-Batiste is a tech house and house artist, with 10 gigs on soundcheck across Toronto. Often billed alongside Naeten, 2SHAY and Bretty Boop. Next up: Reverie at the Park, Toronto on Sat 5 Dec.
+Batiste is a tech house and house artist, with 11 gigs on soundcheck across Toronto. Often billed alongside Naeten, 2SHAY and Bretty Boop. Next up: Reverie at the Park, Toronto on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Reverie at the Park | Toronto |
+| Sat, 13 Feb 2027 | Coda | Toronto |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Batiste is a tech house and house artist, with 10 gigs on soundcheck across Toro
 
 Naeten, 2SHAY, Bretty Boop
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/batiste/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/batiste/)*

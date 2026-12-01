@@ -1,6 +1,6 @@
 # Process PDX
 
-Process PDX is a music venue in Portland with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Slow Techno ft. Maude Vôs" on Thu, 3 Dec 2026.
+Process PDX is a music venue in Portland with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Slow Techno ft. Maude Vôs" on Thu, 3 Dec 2026.
 
 Process PDX is a music venue in Portland listed on soundcheck. 6 upcoming gigs, with line-ups including 8maos, Feu du Camp, Just Another Bitch and Maude Vôs and 2 more. See dates, start times and who's playing. 5040 SE Milwaukie Ave. Portland, OR, 97202.
 
@@ -19,4 +19,4 @@ Process PDX is a music venue in Portland listed on soundcheck. 6 upcoming gigs, 
 
 5040 SE Milwaukie Ave. Portland, OR, 97202, Portland
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/portland/club/process-pdx/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/portland/club/process-pdx/)*

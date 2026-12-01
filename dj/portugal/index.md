@@ -1,6 +1,6 @@
 # Portugal
 
-Portugal is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Guadalajara, Jalisco, Guadalajara on Sat, 5 Dec 2026.
+Portugal is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Guadalajara, Jalisco, Guadalajara on Sat, 5 Dec 2026.
 
 Portugal is a house and techno artist based in Mexico, with 94 gigs on soundcheck across Bali, Barcelona, Guadalajara and Lisbon and 3 more. Often billed alongside Duke Skylocker (Disco Dust), Enya Botello and Miss Voltaghe. Next up: Guadalajara, Jalisco, Guadalajara on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Portugal is a house and techno artist based in Mexico, with 94 gigs on soundchec
 
 Duke Skylocker (Disco Dust), Enya Botello, Miss Voltaghe
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/portugal/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/portugal/)*

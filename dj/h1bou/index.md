@@ -1,6 +1,6 @@
 # h1bou
 
-h1bou is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Stereo, Montreal on Sat, 5 Dec 2026.
+h1bou is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Stereo, Montreal on Sat, 5 Dec 2026.
 
 h1bou is a techno and house artist based in Canada, with 38 gigs on soundcheck across Montreal, Quebec City and Toronto. Often billed alongside Field Note, Dijipoune and zi!. Next up: Stereo, Montreal on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ h1bou is a techno and house artist based in Canada, with 38 gigs on soundcheck a
 
 Field Note, Dijipoune, zi!
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/h1bou/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/h1bou/)*

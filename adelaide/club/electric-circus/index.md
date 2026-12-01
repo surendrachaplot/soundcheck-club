@@ -1,6 +1,6 @@
 # Electric Circus
 
-Electric Circus is a music venue in Adelaide with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Love Design & Crown Ruler presents Marcellus Pittman (Detroit)" on Fri, 4 Dec 2026.
+Electric Circus is a music venue in Adelaide with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Love Design & Crown Ruler presents Marcellus Pittman (Detroit)" on Fri, 4 Dec 2026.
 
 Electric Circus is a music venue in Adelaide listed on soundcheck. 4 upcoming gigs, with line-ups including Marcellus Pittman, Romain Garcia and TOZE. See dates, start times and who's playing.
 
@@ -13,4 +13,4 @@ Electric Circus is a music venue in Adelaide listed on soundcheck. 4 upcoming gi
 | Fri, 18 Dec 2026 | Mellow Chronics |  |
 | Sat, 19 Dec 2026 | Underground Sound: 002 | TOZE |
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/adelaide/club/electric-circus/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/adelaide/club/electric-circus/)*

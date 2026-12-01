@@ -1,6 +1,6 @@
 # NORTH
 
-NORTH is a Trance and Pop artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Pisces, Atlanta on Thu, 17 Dec 2026.
+NORTH is a Trance and Pop artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Pisces, Atlanta on Thu, 17 Dec 2026.
 
 NORTH is a trance and pop artist based in Slovenia, with 3 gigs on soundcheck across Atlanta and Ljubljana. Often billed alongside LEANNE, Amo (IT) and Armin Hermann. Next up: Pisces, Atlanta on Thu 17 Dec.
 
@@ -19,4 +19,4 @@ NORTH is a trance and pop artist based in Slovenia, with 3 gigs on soundcheck ac
 
 LEANNE, Amo (IT), Armin Hermann
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/north/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/north/)*

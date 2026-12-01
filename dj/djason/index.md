@@ -1,6 +1,6 @@
 # DJason
 
-DJason is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at UTOPIA / DYSTOPIA, Tokyo on Wed, 2 Dec 2026.
+DJason is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at UTOPIA / DYSTOPIA, Tokyo on Wed, 2 Dec 2026.
 
 DJason is a house and techno artist based in Japan, with 50 gigs on soundcheck across Tokyo. Often billed alongside YOSHI KANOU, AiMii and Luke Hobbs. Next up: UTOPIA / DYSTOPIA, Tokyo on Wed 2 Dec.
 
@@ -25,4 +25,4 @@ DJason is a house and techno artist based in Japan, with 50 gigs on soundcheck a
 
 YOSHI KANOU, AiMii, Luke Hobbs
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djason/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djason/)*

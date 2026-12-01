@@ -1,13 +1,14 @@
 # Tony Humphries
 
-Tony Humphries is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Basic Club, Naples on Sat, 26 Dec 2026.
+Tony Humphries is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Le Bain, New York City on Sat, 5 Dec 2026.
 
-Tony Humphries is a house and disco artist based in United States of America, with 100 gigs on soundcheck across Berlin, Bologna, Chicago and Dallas/Fort Worth and 15 more. Often billed alongside G-HA, Olanskii and DJ Heather. Next up: Basic Club, Naples on Sat 26 Dec.
+Tony Humphries is a house and disco artist based in United States of America, with 101 gigs on soundcheck across Berlin, Bologna, Chicago and Dallas/Fort Worth and 15 more. Often billed alongside G-HA, Olanskii and DJ Heather. Next up: Le Bain, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Le Bain | New York City |
 | Sat, 26 Dec 2026 | Basic Club | Naples |
 
 ## Recently played
@@ -25,4 +26,4 @@ Tony Humphries is a house and disco artist based in United States of America, wi
 
 G-HA, Olanskii, DJ Heather
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tonyhumphries/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tonyhumphries/)*

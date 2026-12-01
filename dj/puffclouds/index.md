@@ -1,6 +1,6 @@
 # puffclouds
 
-puffclouds is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at White Space Lab, Tokyo on Fri, 11 Dec 2026.
+puffclouds is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at White Space Lab, Tokyo on Fri, 11 Dec 2026.
 
 puffclouds is a techno and house artist based in France, with 6 gigs on soundcheck across Tokyo. Often billed alongside TECSTONE, ALLY and SIGNAL (JP). Next up: White Space Lab, Tokyo on Fri 11 Dec.
 
@@ -22,4 +22,4 @@ puffclouds is a techno and house artist based in France, with 6 gigs on soundche
 
 TECSTONE, ALLY, SIGNAL (JP)
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/puffclouds/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/puffclouds/)*

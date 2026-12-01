@@ -1,8 +1,8 @@
 # Metrik
 
-Metrik is a Drum & Bass and Bass artist with 6 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at La Riviera, Madrid on Sat, 5 Dec 2026.
+Metrik is a Drum & Bass and Bass artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Riviera, Madrid on Sat, 5 Dec 2026.
 
-Metrik is a drum & bass and bass artist based in United Kingdom, with 69 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Barcelona and 29 more. Often billed alongside Degs, Camo & Krooked and Whiney. Next up: La Riviera, Madrid on Sat 5 Dec.
+Metrik is a drum & bass and bass artist based in United Kingdom, with 70 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Barcelona and 29 more. Often billed alongside Degs, Camo & Krooked and Whiney. Next up: La Riviera, Madrid on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Metrik is a drum & bass and bass artist based in United Kingdom, with 69 gigs on
 | Fri, 18 Dec 2026 | Doornroosje | Nijmegen |
 | Sat, 19 Dec 2026 | Akvárium Klub | Budapest |
 | Fri, 22 Jan 2027 | Sala Dresden | Barcelona |
+| Fri, 5 Mar 2027 | Sala Dresden | Barcelona |
 | Sat, 4 Dec 2027 | Brno Exhibition Centre | Brno |
 
 ## Recently played
@@ -30,4 +31,4 @@ Metrik is a drum & bass and bass artist based in United Kingdom, with 69 gigs on
 
 Degs, Camo & Krooked, Whiney
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/metrik/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/metrik/)*

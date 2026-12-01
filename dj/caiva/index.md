@@ -1,6 +1,6 @@
 # CAIVA
 
-CAIVA is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bahnwärter Thiel, Munich on Fri, 4 Dec 2026.
+CAIVA is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bahnwärter Thiel, Munich on Fri, 4 Dec 2026.
 
 CAIVA is a techno and trance artist based in Germany, with 200 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 49 more. Often billed alongside Frederic., Part Time Killer and Lacchesi. Next up: Bahnwärter Thiel, Munich on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ CAIVA is a techno and trance artist based in Germany, with 200 gigs on soundchec
 
 Frederic., Part Time Killer, Lacchesi
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/caiva/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caiva/)*

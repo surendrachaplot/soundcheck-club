@@ -1,14 +1,15 @@
 # renai
 
-renai is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Tigres de la Noche, Washington DC on Fri, 4 Dec 2026.
+renai is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tigres de la Noche, Washington DC on Fri, 4 Dec 2026.
 
-renai is a house and techno artist based in United States of America, with 27 gigs on soundcheck across Chicago, Detroit, New York City and Washington DC. Often billed alongside My Friend Jack, shanty mane and Jeny Michelle. Next up: Tigres de la Noche, Washington DC on Fri 4 Dec.
+renai is a house and techno artist based in United States of America, with 28 gigs on soundcheck across Chicago, Detroit, Los Angeles and New York City and 1 more. Often billed alongside shanty mane, My Friend Jack and Jeny Michelle. Next up: Tigres de la Noche, Washington DC on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Tigres de la Noche | Washington DC |
+| Fri, 7 May 2027 | Sequoia National Forest | Los-angeles |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ renai is a house and techno artist based in United States of America, with 27 gi
 
 ## Shares bills with
 
-My Friend Jack, shanty mane, Jeny Michelle
+shanty mane, My Friend Jack, Jeny Michelle
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/renai/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/renai/)*

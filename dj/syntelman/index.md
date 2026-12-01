@@ -1,6 +1,6 @@
 # Syntelman
 
-Syntelman is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Platforma Wolff, Bucharest on Fri, 1 Jan 2027.
+Syntelman is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Platforma Wolff, Bucharest on Fri, 1 Jan 2027.
 
 Syntelman is an electro and techno artist based in Romania, with 8 gigs on soundcheck across Brussels and Bucharest. Often billed alongside Paul Popa, Mianda and Teodor Ghita. Next up: Platforma Wolff, Bucharest on Fri 1 Jan.
 
@@ -24,4 +24,4 @@ Syntelman is an electro and techno artist based in Romania, with 8 gigs on sound
 
 Paul Popa, Mianda, Teodor Ghita
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/syntelman/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/syntelman/)*

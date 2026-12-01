@@ -1,6 +1,6 @@
 # Miller
 
-Miller is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Sun, 20 Dec 2026.
+Miller is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at fabric, London on Sun, 20 Dec 2026.
 
 Miller is a house and minimal artist based in United Kingdom, with 36 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 12 more. Often billed alongside Nicolau, Hugo Martinez and Ion Ludwig. Next up: fabric, London on Sun 20 Dec.
 
@@ -25,4 +25,4 @@ Miller is a house and minimal artist based in United Kingdom, with 36 gigs on so
 
 Nicolau, Hugo Martinez, Ion Ludwig
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/miller/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miller/)*

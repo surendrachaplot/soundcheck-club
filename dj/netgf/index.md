@@ -1,14 +1,15 @@
 # netgf
 
-netgf is a Trance and Dubstep artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Stereo, Glasgow on Fri, 11 Dec 2026.
+netgf is a Hardcore and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Stereo, Glasgow on Fri, 11 Dec 2026.
 
-netgf is a trance and dubstep artist based in United Kingdom, with 13 gigs on soundcheck across Glasgow. Often billed alongside zolf, leahgte and Hometown Sound. Next up: Stereo, Glasgow on Fri 11 Dec.
+netgf is a hardcore and trance artist based in United Kingdom, with 14 gigs on soundcheck across Glasgow. Often billed alongside zolf, leahgte and Hometown Sound. Next up: Stereo, Glasgow on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Stereo | Glasgow |
+| Mon, 28 Dec 2026 | The Berkeley Suite | Glasgow |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ netgf is a trance and dubstep artist based in United Kingdom, with 13 gigs on so
 
 zolf, leahgte, Hometown Sound
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/netgf/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/netgf/)*

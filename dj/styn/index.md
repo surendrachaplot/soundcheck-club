@@ -1,6 +1,6 @@
 # Styn
 
-Styn is a House and Bass artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Skatecafe, Amsterdam on Fri, 18 Dec 2026.
+Styn is a House and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Skatecafe, Amsterdam on Fri, 18 Dec 2026.
 
 Styn is a house and bass artist based in Netherlands, with 53 gigs on soundcheck across Amsterdam, Croatia, Edinburgh and London and 3 more. Often billed alongside T.NO, Kurashi Soundsystem and SAIDAH. Next up: Skatecafe, Amsterdam on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Styn is a house and bass artist based in Netherlands, with 53 gigs on soundcheck
 
 T.NO, Kurashi Soundsystem, SAIDAH
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/styn/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/styn/)*

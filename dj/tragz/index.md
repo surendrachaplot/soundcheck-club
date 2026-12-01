@@ -1,8 +1,8 @@
 # Tragz
 
-Tragz is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at ://about blank, Berlin on Fri, 22 Jan 2027.
+Tragz is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ://about blank, Berlin on Fri, 22 Jan 2027.
 
-Tragz is a techno and tech house artist based in Germany, with 2 gigs on soundcheck across Berlin. Next up: ://about blank, Berlin on Fri 22 Jan.
+Tragz is a techno and tech house artist based in Germany, with 2 gigs on soundcheck across Berlin. Often billed alongside Krokant. Next up: ://about blank, Berlin on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -14,4 +14,8 @@ Tragz is a techno and tech house artist based in Germany, with 2 gigs on soundch
 
 - ://about blank, Berlin · Fri, 13 Nov 2026
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/tragz/)*
+## Shares bills with
+
+Krokant
+
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tragz/)*

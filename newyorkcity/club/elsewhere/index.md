@@ -1,6 +1,6 @@
 # Elsewhere
 
-Elsewhere is a music venue in New York City with 21 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "DARIUS (DJ Set), Orson" on Thu, 3 Dec 2026.
+Elsewhere is a music venue in New York City with 21 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "DARIUS (DJ Set), Orson" on Thu, 3 Dec 2026.
 
 Elsewhere is a music venue in New York City listed on soundcheck. 21 upcoming gigs, with line-ups including anamē, Angel Money, ARINI and Arjun Shah and 2 more. See dates, start times and who's playing. 599 Johnson Ave, Brooklyn, NY 11237 USA.
 
@@ -23,4 +23,4 @@ Elsewhere is a music venue in New York City listed on soundcheck. 21 upcoming gi
 
 599 Johnson Ave, Brooklyn, NY 11237 USA, New York City
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/elsewhere/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/elsewhere/)*

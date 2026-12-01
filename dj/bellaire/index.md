@@ -1,6 +1,6 @@
 # Bellaire
 
-Bellaire is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at FVTVR, Paris on Fri, 4 Dec 2026.
+Bellaire is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at FVTVR, Paris on Fri, 4 Dec 2026.
 
 Bellaire is a house and disco artist based in France, with 60 gigs on soundcheck across Amsterdam, Antwerp, Bordeaux and Brighton and 23 more. Often billed alongside Contrecoeur, Armand Van Helden and Breakbot. Next up: FVTVR, Paris on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Bellaire is a house and disco artist based in France, with 60 gigs on soundcheck
 
 Contrecoeur, Armand Van Helden, Breakbot
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bellaire/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bellaire/)*

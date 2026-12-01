@@ -1,8 +1,8 @@
 # Toshiyuki Goto
 
-Toshiyuki Goto is a House and Techno artist with 10 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at DJ Bar Bridge Shinjuku, Tokyo on Tue, 1 Dec 2026.
+Toshiyuki Goto is a House and Techno artist with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at DJ Bar Bridge Shinjuku, Tokyo on Tue, 1 Dec 2026.
 
-Toshiyuki Goto is a house and techno artist based in Japan, with 368 gigs on soundcheck across Kyushu, Seoul and Tokyo. Often billed alongside Eitetsu Takamiya, Kengo and DJ SHIKISAI. Next up: DJ Bar Bridge Shinjuku, Tokyo on Tue 1 Dec.
+Toshiyuki Goto is a house and techno artist based in Japan, with 369 gigs on soundcheck across Kyushu, Seoul and Tokyo. Often billed alongside Eitetsu Takamiya, Kengo and DJ SHIKISAI. Next up: DJ Bar Bridge Shinjuku, Tokyo on Tue 1 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Toshiyuki Goto is a house and techno artist based in Japan, with 368 gigs on sou
 | Tue, 8 Dec 2026 | DJ Bar Bridge Shinjuku | Tokyo |
 | Tue, 15 Dec 2026 | DJ Bar Bridge Shinjuku | Tokyo |
 | Sat, 19 Dec 2026 | DJ Bar Bridge | Tokyo |
+| Sat, 26 Dec 2026 | DJ Bar Bridge Shinjuku | Tokyo |
 | Sat, 9 Jan 2027 | DJ Bar Bridge | Tokyo |
 | Tue, 12 Jan 2027 | DJ Bar Bridge Shinjuku | Tokyo |
 | Tue, 19 Jan 2027 | DJ Bar Bridge Shinjuku | Tokyo |
@@ -34,4 +35,4 @@ Toshiyuki Goto is a house and techno artist based in Japan, with 368 gigs on sou
 
 Eitetsu Takamiya, Kengo, DJ SHIKISAI
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/toshiyukigoto/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toshiyukigoto/)*

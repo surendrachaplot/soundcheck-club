@@ -1,6 +1,6 @@
 # Lee Burton
 
-Lee Burton is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Rūmu, Lisbon on Wed, 2 Dec 2026.
+Lee Burton is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Rūmu, Lisbon on Wed, 2 Dec 2026.
 
 Lee Burton is a house and techno artist based in Greece, with 34 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 10 more. Often billed alongside Nekes, Federico Molinari and Giuliano Lomonte. Next up: Rūmu, Lisbon on Wed 2 Dec.
 
@@ -25,4 +25,4 @@ Lee Burton is a house and techno artist based in Greece, with 34 gigs on soundch
 
 Nekes, Federico Molinari, Giuliano Lomonte
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/leeburton/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leeburton/)*

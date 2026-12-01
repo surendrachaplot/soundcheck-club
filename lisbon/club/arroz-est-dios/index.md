@@ -1,14 +1,15 @@
 # Arroz Estúdios
 
-Arroz Estúdios is a music venue in Lisbon with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "Dubwise Matiné #59" on Sun, 13 Dec 2026.
+Arroz Estúdios is a music venue in Lisbon with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "8 ANOS DE Arroz Estúdios" on Sat, 5 Dec 2026.
 
-Arroz Estúdios is a music venue in Lisbon listed on soundcheck. 2 upcoming gigs. See dates, start times and who's playing.
+Arroz Estúdios is a music venue in Lisbon listed on soundcheck. 3 upcoming gigs, with line-ups including Senhor Santos and Steven Rice. See dates, start times and who's playing.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | 8 ANOS DE Arroz Estúdios | Senhor Santos, Steven Rice |
 | Sun, 13 Dec 2026 | Dubwise Matiné #59 |  |
 | Thu, 31 Dec 2026 | What's New Year's Eve |  |
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/arroz-est-dios/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/arroz-est-dios/)*

@@ -1,6 +1,6 @@
 # Zohar
 
-Zohar is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at 09h30-05h30, Antwerp on Sat, 12 Dec 2026.
+Zohar is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 09h30-05h30, Antwerp on Sat, 12 Dec 2026.
 
 Zohar is a techno and experimental artist based in Netherlands, with 71 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Bordeaux and 18 more. Often billed alongside NVST, ojoo and Spekki Webu. Next up: 09h30-05h30, Antwerp on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Zohar is a techno and experimental artist based in Netherlands, with 71 gigs on 
 
 NVST, ojoo, Spekki Webu
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/zohar/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zohar/)*

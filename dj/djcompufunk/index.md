@@ -1,8 +1,8 @@
 # DJ Compufunk
 
-DJ Compufunk is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Mitsuki, Tokyo on Wed, 2 Dec 2026.
+DJ Compufunk is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mitsuki, Tokyo on Wed, 2 Dec 2026.
 
-DJ Compufunk is a techno and house artist based in Japan, with 103 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside Koichi (Koichiro Okada), Ryoma Sasaki and KA4U. Next up: Mitsuki, Tokyo on Wed 2 Dec.
+DJ Compufunk is a techno and house artist based in Japan, with 104 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside Koichi (Koichiro Okada), Ryoma Sasaki and KA4U. Next up: Mitsuki, Tokyo on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ DJ Compufunk is a techno and house artist based in Japan, with 103 gigs on sound
 | --- | --- | --- |
 | Wed, 2 Dec 2026 | Mitsuki | Tokyo |
 | Fri, 4 Dec 2026 | Socore Factory | Osaka |
+| Sat, 5 Dec 2026 | Compufunk Records | Osaka |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ DJ Compufunk is a techno and house artist based in Japan, with 103 gigs on sound
 
 Koichi (Koichiro Okada), Ryoma Sasaki, KA4U
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djcompufunk/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djcompufunk/)*

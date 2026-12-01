@@ -1,6 +1,6 @@
 # ALiNA
 
-ALiNA is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at TBA, Sydney on Fri, 4 Dec 2026.
+ALiNA is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Sydney on Fri, 4 Dec 2026.
 
 ALiNA is a house and techno artist based in Germany, with 19 gigs on soundcheck across Berlin, Copenhagen, Hamburg and Leipzig and 3 more. Often billed alongside Atree, Reece Walker and Sevensol. Next up: TBA, Sydney on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ ALiNA is a house and techno artist based in Germany, with 19 gigs on soundcheck 
 
 Atree, Reece Walker, Sevensol
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alina/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alina/)*

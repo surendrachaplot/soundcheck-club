@@ -1,6 +1,6 @@
 # PRYMARA
 
-PRYMARA is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at OIL Club, Shenzhen on Fri, 29 Jan 2027.
+PRYMARA is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at OIL Club, Shenzhen on Fri, 29 Jan 2027.
 
 PRYMARA is a techno and hardcore artist, with 98 gigs on soundcheck across Bali, Beijing, Berlin and Kuala Lumpur and 2 more. Often billed alongside DISCIPLINE, DJ GOGA and DJ EBP. Next up: OIL Club, Shenzhen on Fri 29 Jan.
 
@@ -25,4 +25,4 @@ PRYMARA is a techno and hardcore artist, with 98 gigs on soundcheck across Bali,
 
 DISCIPLINE, DJ GOGA, DJ EBP
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/prymara/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prymara/)*

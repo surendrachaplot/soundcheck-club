@@ -1,6 +1,6 @@
 # BCCO x future.666 All Day Long at Else
 
-BCCO x future.666 All Day Long at Else on Fri 30 Apr, Berlin. 9 artists: DJ ANGEL (fr), FENIM0RE, future.666 and Iman Janes and 5 more. See the line-up on soundcheck.
+BCCO x future.666 All Day Long at Else on Fri 30 Apr, Berlin. 10 artists: DJ ANGEL (fr), DJ Exit, FENIM0RE and future.666 and 6 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,6 +11,7 @@ BCCO x future.666 All Day Long at Else on Fri 30 Apr, Berlin. 9 artists: DJ ANGE
 ## Line-up
 
 - DJ ANGEL (fr)
+- DJ Exit
 - FENIM0RE
 - future.666
 - Iman Janes

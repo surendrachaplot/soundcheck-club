@@ -1,6 +1,6 @@
 # Dj Wifi (3)
 
-Dj Wifi (3) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Lokschuppen Berlin, Berlin on Sun, 27 Dec 2026.
+Dj Wifi (3) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 27 Dec 2026.
 
 Dj Wifi is a techno and trance artist based in Germany, with 65 gigs on soundcheck across Barcelona, Berlin and Vienna. Often billed alongside pinklotion, Trugbild and BLUDHOUND. Next up: Lokschuppen Berlin, Berlin on Sun 27 Dec.
 
@@ -25,4 +25,4 @@ Dj Wifi is a techno and trance artist based in Germany, with 65 gigs on soundche
 
 pinklotion, Trugbild, BLUDHOUND
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/djwifi-3/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djwifi-3/)*

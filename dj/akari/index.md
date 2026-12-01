@@ -1,6 +1,6 @@
 # AKARI
 
-AKARI is a House and Bass artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Bootshaus, Cologne on Fri, 11 Dec 2026.
+AKARI is a House and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bootshaus, Cologne on Fri, 11 Dec 2026.
 
 AKARI is a house and bass artist based in Japan, with 44 gigs on soundcheck across Cologne, Osaka, Paris and Seoul and 1 more. Often billed alongside M.I.O, Tada and MUNÉO. Next up: Bootshaus, Cologne on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ AKARI is a house and bass artist based in Japan, with 44 gigs on soundcheck acro
 
 M.I.O, Tada, MUNÉO
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/akari/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/akari/)*

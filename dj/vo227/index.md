@@ -1,8 +1,8 @@
 # VO227
 
-VO227 is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Madame Claude, Berlin on Fri, 11 Dec 2026.
+VO227 is a House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Madame Claude, Berlin on Fri, 11 Dec 2026.
 
-VO227 is a house and techno artist based in Germany, with 18 gigs on soundcheck across Berlin. Often billed alongside doctor doms, 4BLISS# and Rudy Zigliara. Next up: Madame Claude, Berlin on Fri 11 Dec.
+VO227 is a house artist based in Germany, with 18 gigs on soundcheck across Berlin. Often billed alongside doctor doms, 4BLISS# and Rudy Zigliara. Next up: Madame Claude, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ VO227 is a house and techno artist based in Germany, with 18 gigs on soundcheck 
 
 doctor doms, 4BLISS#, Rudy Zigliara
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vo227/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vo227/)*

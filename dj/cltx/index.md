@@ -1,6 +1,6 @@
 # CLTX
 
-CLTX is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at fabric, London on Sat, 2 Jan 2027.
+CLTX is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at fabric, London on Sat, 2 Jan 2027.
 
 CLTX is a techno and trance artist based in France, with 210 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 69 more. Often billed alongside DYEN, Alignment and Charlie Sparks. Next up: fabric, London on Sat 2 Jan.
 
@@ -25,4 +25,4 @@ CLTX is a techno and trance artist based in France, with 210 gigs on soundcheck 
 
 DYEN, Alignment, Charlie Sparks
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cltx/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cltx/)*

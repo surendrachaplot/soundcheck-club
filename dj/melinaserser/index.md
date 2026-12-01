@@ -1,6 +1,6 @@
 # Melina Serser
 
-Melina Serser is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Nitsa Club, Barcelona on Fri, 4 Dec 2026.
+Melina Serser is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Nitsa Club, Barcelona on Fri, 4 Dec 2026.
 
 Melina Serser is a techno and house artist based in Uruguay, with 58 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bucharest and 14 more. Often billed alongside Jane Fitz, DJ Koolt and e/tape. Next up: Nitsa Club, Barcelona on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Melina Serser is a techno and house artist based in Uruguay, with 58 gigs on sou
 
 Jane Fitz, DJ Koolt, e/tape
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/melinaserser/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/melinaserser/)*

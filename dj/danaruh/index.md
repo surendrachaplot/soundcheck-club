@@ -1,8 +1,8 @@
 # Dana Ruh
 
-Dana Ruh is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Silbergold, Frankfurt on Fri, 4 Dec 2026.
+Dana Ruh is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Silbergold, Frankfurt on Fri, 4 Dec 2026.
 
-Dana Ruh is a house and techno artist based in Germany, with 174 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 49 more. Often billed alongside Alessia Ceruti, Robert Drewek and Sven Vath. Next up: Silbergold, Frankfurt on Fri 4 Dec.
+Dana Ruh is a house and techno artist based in Germany, with 175 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 49 more. Often billed alongside Alessia Ceruti, Robert Drewek and Sven Vath. Next up: Silbergold, Frankfurt on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Dana Ruh is a house and techno artist based in Germany, with 174 gigs on soundch
 | Sat, 5 Dec 2026 | DRUMSHEDS | London |
 | Sat, 5 Dec 2026 | 303 Audiophile Bar | Barcelona |
 | Fri, 11 Dec 2026 | Kauz | Zurich |
+| Fri, 7 May 2027 | Sequoia National Forest | Los-angeles |
 
 ## Recently played
 
@@ -29,4 +30,4 @@ Dana Ruh is a house and techno artist based in Germany, with 174 gigs on soundch
 
 Alessia Ceruti, Robert Drewek, Sven Vath
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/danaruh/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danaruh/)*

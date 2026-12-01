@@ -1,6 +1,6 @@
 # JustMe
 
-JustMe is a Bass artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Skatecafe, Amsterdam on Fri, 18 Dec 2026.
+JustMe is a Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Skatecafe, Amsterdam on Fri, 18 Dec 2026.
 
 JustMe is a bass artist based in Bulgaria, with 2 gigs on soundcheck across Amsterdam and Berlin. Often billed alongside Amaliah, Bound Effect and Chad Andrew. Next up: Skatecafe, Amsterdam on Fri 18 Dec.
 
@@ -18,4 +18,4 @@ JustMe is a bass artist based in Bulgaria, with 2 gigs on soundcheck across Amst
 
 Amaliah, Bound Effect, Chad Andrew
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/justme/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justme/)*

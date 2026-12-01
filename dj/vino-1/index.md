@@ -1,6 +1,6 @@
 # Vino (1)
 
-Vino (1) is a House and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at or, Tokyo on Sat, 5 Dec 2026.
+Vino (1) is a House and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at or, Tokyo on Sat, 5 Dec 2026.
 
 Vino is a house and progressive house artist based in United States of America, with 7 gigs on soundcheck across Eindhoven, Portland and Tokyo. Often billed alongside Conures (DJ Tokunaga), Kamekawa and Kotatsu. Next up: or, Tokyo on Sat 5 Dec.
 
@@ -23,4 +23,4 @@ Vino is a house and progressive house artist based in United States of America, 
 
 Conures (DJ Tokunaga), Kamekawa, Kotatsu
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/vino-1/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vino-1/)*

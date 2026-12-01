@@ -1,6 +1,6 @@
 # Bartolome
 
-Bartolome is a Electronica and Experimental artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Maxim Gorki Theater, Berlin on Fri, 11 Dec 2026.
+Bartolome is a Electronica and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Maxim Gorki Theater, Berlin on Fri, 11 Dec 2026.
 
 Bartolome is an electronica and experimental artist, with 2 gigs on soundcheck across Berlin. Often billed alongside 300SkullsAndCounting, DJ FLUFFIE and Dat Politics. Next up: Maxim Gorki Theater, Berlin on Fri 11 Dec.
 
@@ -18,4 +18,4 @@ Bartolome is an electronica and experimental artist, with 2 gigs on soundcheck a
 
 300SkullsAndCounting, DJ FLUFFIE, Dat Politics
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bartolome/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bartolome/)*

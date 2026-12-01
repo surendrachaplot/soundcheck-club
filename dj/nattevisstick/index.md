@@ -1,6 +1,6 @@
 # Natte Visstick
 
-Natte Visstick is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
+Natte Visstick is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
 
 Natte Visstick is a techno and trance artist based in Germany, with 5 gigs on soundcheck across Eindhoven, Frankfurt, Munich and North and 1 more. Often billed alongside Onlynumbers, Vieze Asbak and Alarico. Next up: Zenith - Die Kulturhalle, Munich on Sat 5 Dec.
 
@@ -18,4 +18,4 @@ Natte Visstick is a techno and trance artist based in Germany, with 5 gigs on so
 
 Onlynumbers, Vieze Asbak, Alarico
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nattevisstick/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nattevisstick/)*

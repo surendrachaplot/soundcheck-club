@@ -1,6 +1,6 @@
 # Bonobo
 
-Bonobo is a music venue in Tokyo with 2 upcoming gigs listed on soundcheck as of Mon, 30 Nov 2026. The next is "IYASAKA TOUR in TYO" on Sat, 5 Dec 2026.
+Bonobo is a music venue in Tokyo with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "IYASAKA TOUR in TYO" on Sat, 5 Dec 2026.
 
 Bonobo is a music venue in Tokyo listed on soundcheck. 2 upcoming gigs, with line-ups including MAYUDEPTH. See dates, start times and who's playing. 2-23-4 Jingumae, Shibuya-ku, Tokyo, 150-0001 Japan.
 
@@ -15,4 +15,4 @@ Bonobo is a music venue in Tokyo listed on soundcheck. 2 upcoming gigs, with lin
 
 2-23-4 Jingumae, Shibuya-ku, Tokyo, 150-0001 Japan, Tokyo
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/bonobo/)*
+*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/bonobo/)*
