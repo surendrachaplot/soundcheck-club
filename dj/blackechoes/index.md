@@ -1,6 +1,6 @@
 # Black Echoes
 
-Black Echoes is a Minimal and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Lomas de Santa Anita, Guadalajara on Fri, 4 Dec 2026.
+Black Echoes is a Minimal and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lomas de Santa Anita, Guadalajara on Fri, 4 Dec 2026.
 
 Black Echoes is a minimal and dub techno artist based in Mexico, with 16 gigs on soundcheck across Guadalajara and Lisbon. Often billed alongside ANGUIANO, Franc Mamba and IBID J. Next up: TBA - Lomas de Santa Anita, Guadalajara on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Black Echoes is a minimal and dub techno artist based in Mexico, with 16 gigs on
 
 ANGUIANO, Franc Mamba, IBID J
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blackechoes/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blackechoes/)*

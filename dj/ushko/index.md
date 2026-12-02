@@ -1,6 +1,6 @@
 # Ushko
 
-Ushko is a Experimental and Club artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The White Hotel, Manchester on Sat, 5 Dec 2026.
+Ushko is a Experimental and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The White Hotel, Manchester on Sat, 5 Dec 2026.
 
 Ushko is an experimental and club artist based in United Kingdom, with 36 gigs on soundcheck across Brighton, Glasgow, London and Manchester. Often billed alongside Slayphex Twins, Moa Pillar and HIKIING. Next up: The White Hotel, Manchester on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Ushko is an experimental and club artist based in United Kingdom, with 36 gigs o
 
 Slayphex Twins, Moa Pillar, HIKIING
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ushko/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ushko/)*

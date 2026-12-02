@@ -1,6 +1,6 @@
 # WÖNDER GIRL
 
-WÖNDER GIRL is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Socore Factory, Osaka on Sat, 5 Dec 2026.
+WÖNDER GIRL is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Socore Factory, Osaka on Sat, 5 Dec 2026.
 
 WÖNDER GIRL is a techno and electro artist based in Japan, with 20 gigs on soundcheck across Kyoto and Osaka. Often billed alongside Chiaki Uehira, CAPTAIN HOOK Jr. and Lhinen. Next up: Socore Factory, Osaka on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ WÖNDER GIRL is a techno and electro artist based in Japan, with 20 gigs on soun
 
 Chiaki Uehira, CAPTAIN HOOK Jr., Lhinen
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wondergirl/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wondergirl/)*

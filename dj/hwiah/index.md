@@ -1,6 +1,6 @@
 # Hwiah
 
-Hwiah is a Minimal and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Volnost, Seoul on Thu, 3 Dec 2026.
+Hwiah is a Minimal and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Volnost, Seoul on Thu, 3 Dec 2026.
 
 Hwiah is a minimal and techno artist based in South Korea, with 40 gigs on soundcheck across Seoul. Often billed alongside Yeji, Hogun and KYVU. Next up: Volnost, Seoul on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Hwiah is a minimal and techno artist based in South Korea, with 40 gigs on sound
 
 Yeji, Hogun, KYVU
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hwiah/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hwiah/)*

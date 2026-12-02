@@ -1,6 +1,6 @@
 # Turbina
 
-Turbina is a music venue in Budapest with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "OFF GROUND - RESIDENTS NIGHT" on Thu, 3 Dec 2026.
+Turbina is a music venue in Budapest with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "OFF GROUND - RESIDENTS NIGHT" on Thu, 3 Dec 2026.
 
 Turbina is a music venue in Budapest listed on soundcheck. 5 upcoming gigs, with line-ups including Ignez, isu, Kaiten and Katamii and 2 more. See dates, start times and who's playing. Budapest, Vajdahunyad street 4., 1082.
 
@@ -18,4 +18,4 @@ Turbina is a music venue in Budapest listed on soundcheck. 5 upcoming gigs, with
 
 Budapest, Vajdahunyad street 4., 1082, Budapest
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/turbina/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/turbina/)*

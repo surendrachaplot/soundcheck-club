@@ -1,8 +1,8 @@
 # Makoto
 
-Makoto is a Drum & Bass and Jungle artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at KOKO, London on Sat, 5 Dec 2026.
+Makoto is a Drum & Bass and Jungle artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KOKO, London on Sat, 5 Dec 2026.
 
-Makoto is a drum & bass and jungle artist based in Japan, with 102 gigs on soundcheck across Amsterdam, Auckland, Austin and Belgrade and 38 more. Often billed alongside London Elektricity, DJ Marky and Fred V. Next up: KOKO, London on Sat 5 Dec.
+Makoto is a drum & bass and jungle artist based in Japan, with 103 gigs on soundcheck across Amsterdam, Auckland, Austin and Belgrade and 38 more. Often billed alongside London Elektricity, DJ Marky and Fred V. Next up: KOKO, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Makoto is a drum & bass and jungle artist based in Japan, with 102 gigs on sound
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | KOKO | London |
 | Sun, 27 Dec 2026 | Klokgebouw | Eindhoven |
+| Wed, 30 Dec 2026 | Namura Zosenjo Atochi / Creative Center Osaka | Osaka |
 | Thu, 31 Dec 2026 | Circus Tokyo | Tokyo |
 | Thu, 31 Dec 2026 | Saloon | Tokyo |
 
@@ -28,4 +29,4 @@ Makoto is a drum & bass and jungle artist based in Japan, with 102 gigs on sound
 
 London Elektricity, DJ Marky, Fred V
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/makoto/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/makoto/)*

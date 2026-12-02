@@ -1,6 +1,6 @@
 # J. Worra
 
-J. Worra is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bsmnt, Boston on Fri, 4 Dec 2026.
+J. Worra is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bsmnt, Boston on Fri, 4 Dec 2026.
 
 J. Worra is a house and tech house artist based in United States of America, with 71 gigs on soundcheck across Amsterdam, Arkansas, Austin and Boston and 19 more. Often billed alongside Matroda, Eli Brown and Dom Dolla. Next up: Bsmnt, Boston on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ J. Worra is a house and tech house artist based in United States of America, wit
 
 Matroda, Eli Brown, Dom Dolla
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jworra/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jworra/)*

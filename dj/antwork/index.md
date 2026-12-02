@@ -1,6 +1,6 @@
 # Antwork
 
-Antwork is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ring, Seoul on Sat, 5 Dec 2026.
+Antwork is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ring, Seoul on Sat, 5 Dec 2026.
 
 Antwork is a techno and electro artist based in South Korea, with 50 gigs on soundcheck across Bali, Bangkok, Barcelona and Berlin and 11 more. Often billed alongside KABUTO, Minkyu and Yeonjun. Next up: Ring, Seoul on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Antwork is a techno and electro artist based in South Korea, with 50 gigs on sou
 
 KABUTO, Minkyu, Yeonjun
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antwork/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antwork/)*

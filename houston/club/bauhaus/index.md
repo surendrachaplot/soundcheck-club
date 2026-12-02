@@ -1,6 +1,6 @@
 # Bauhaus
 
-Bauhaus is a music venue in Houston with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Gene Farris" on Fri, 4 Dec 2026.
+Bauhaus is a music venue in Houston with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Gene Farris" on Fri, 4 Dec 2026.
 
 Bauhaus is a music venue in Houston listed on soundcheck. 9 upcoming gigs, with line-ups including Ape Drums, Deeper Purpose, Ferry Corsten and Gene Farris and 2 more. See dates, start times and who's playing. 1803 Pease St, Houston, TX 77003, US.
 
@@ -22,4 +22,4 @@ Bauhaus is a music venue in Houston listed on soundcheck. 9 upcoming gigs, with 
 
 1803 Pease St, Houston, TX 77003, US, Houston
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/houston/club/bauhaus/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/houston/club/bauhaus/)*

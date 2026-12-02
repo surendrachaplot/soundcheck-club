@@ -1,6 +1,6 @@
 # The Botanist
 
-The Botanist is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Historic Virginia Key Beach Park, Miami on Thu, 3 Dec 2026.
+The Botanist is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Historic Virginia Key Beach Park, Miami on Thu, 3 Dec 2026.
 
 The Botanist is a house and tech house artist based in United States of America, with 12 gigs on soundcheck across Chicago, Los Angeles, Miami and New York City and 4 more. Often billed alongside Adam Ten, OMRI. and Yamagucci. Next up: Historic Virginia Key Beach Park, Miami on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ The Botanist is a house and tech house artist based in United States of America,
 
 Adam Ten, OMRI., Yamagucci
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thebotanist/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thebotanist/)*

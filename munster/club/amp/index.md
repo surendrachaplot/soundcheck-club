@@ -1,6 +1,6 @@
 # Amp
 
-Amp is a music venue in Münster with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "schick.standort" on Sat, 5 Dec 2026.
+Amp is a music venue in Münster with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "schick.standort" on Sat, 5 Dec 2026.
 
 Amp is a music venue in Münster listed on soundcheck. 11 upcoming gigs, with line-ups including BAUGRUPPE90, Joung Philip, karete bu and Limoncello and 2 more. See dates, start times and who's playing. Am Hawerkamp 1, 48155 Münster.
 
@@ -23,4 +23,4 @@ Amp is a music venue in Münster listed on soundcheck. 11 upcoming gigs, with li
 
 Am Hawerkamp 1, 48155 Münster, Münster
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/munster/club/amp/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/munster/club/amp/)*

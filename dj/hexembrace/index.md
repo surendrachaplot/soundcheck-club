@@ -1,14 +1,13 @@
 # Hex Embrace
 
-Hex Embrace is a EBM and Club artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Tue, 1 Dec 2026.
+Hex Embrace is a EBM and Club artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Tue, 8 Dec 2026.
 
-Hex Embrace is an ebm and club artist based in United States of America, with 137 gigs on soundcheck across San Francisco/Oakland. Often billed alongside ImpirumCrypt, Byter and Hopelesss. Next up: F8 1192 Folsom, San Francisco/Oakland on Tue 1 Dec.
+Hex Embrace is an ebm and club artist based in United States of America, with 137 gigs on soundcheck across San Francisco/Oakland. Often billed alongside ImpirumCrypt, Byter and Hopelesss. Next up: F8 1192 Folsom, San Francisco/Oakland on Tue 8 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Tue, 1 Dec 2026 | F8 1192 Folsom | San Francisco/Oakland |
 | Tue, 8 Dec 2026 | F8 1192 Folsom | San Francisco/Oakland |
 | Tue, 15 Dec 2026 | F8 1192 Folsom | San Francisco/Oakland |
 | Tue, 22 Dec 2026 | F8 1192 Folsom | San Francisco/Oakland |
@@ -17,6 +16,7 @@ Hex Embrace is an ebm and club artist based in United States of America, with 13
 
 ## Recently played
 
+- F8 1192 Folsom, San Francisco/Oakland · Tue, 1 Dec 2026
 - F8 1192 Folsom, San Francisco/Oakland · Tue, 24 Nov 2026
 - F8 1192 Folsom, San Francisco/Oakland · Tue, 17 Nov 2026
 - F8 1192 Folsom, San Francisco/Oakland · Tue, 3 Nov 2026
@@ -24,10 +24,9 @@ Hex Embrace is an ebm and club artist based in United States of America, with 13
 - F8 1192 Folsom, San Francisco/Oakland · Tue, 20 Oct 2026
 - F8 1192 Folsom, San Francisco/Oakland · Tue, 13 Oct 2026
 - F8 1192 Folsom, San Francisco/Oakland · Tue, 6 Oct 2026
-- F8 1192 Folsom, San Francisco/Oakland · Tue, 29 Sept 2026
 
 ## Shares bills with
 
 ImpirumCrypt, Byter, Hopelesss
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hexembrace/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hexembrace/)*

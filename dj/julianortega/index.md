@@ -1,6 +1,6 @@
 # Julian Ortega
 
-Julian Ortega is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sequoia National Forest, Los-angeles on Fri, 7 May 2027.
+Julian Ortega is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sequoia National Forest, Los-angeles on Fri, 7 May 2027.
 
 Julian Ortega is a house and deep house artist based in United States of America, with 9 gigs on soundcheck across Los Angeles and San Diego. Often billed alongside AMZEL, Adam Rose and Crypt Keepers. Next up: Sequoia National Forest, Los Angeles on Fri 7 May.
 
@@ -25,4 +25,4 @@ Julian Ortega is a house and deep house artist based in United States of America
 
 AMZEL, Adam Rose, Crypt Keepers
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julianortega/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julianortega/)*

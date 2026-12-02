@@ -1,6 +1,6 @@
 # Treavor Moontribe
 
-Treavor Moontribe is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Regal Rooms, Austin on Sat, 12 Dec 2026.
+Treavor Moontribe is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Regal Rooms, Austin on Sat, 12 Dec 2026.
 
 Treavor Moontribe is a techno and house artist based in United States of America, with 11 gigs on soundcheck across Amsterdam, Austin, Los Angeles and Melbourne. Often billed alongside Anton Tumas, dela Moon and Kroma. Next up: Regal Rooms, Austin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Treavor Moontribe is a techno and house artist based in United States of America
 
 Anton Tumas, dela Moon, Kroma
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/treavormoontribe/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/treavormoontribe/)*

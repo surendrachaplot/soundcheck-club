@@ -1,14 +1,14 @@
 # Jevon Jackson
 
-Jevon Jackson is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 26 Nov 2026. Next at Swig, Chicago on Wed, 25 Nov 2026.
+Jevon Jackson is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Chicago Eagle, Chicago on Fri, 18 Dec 2026.
 
-Jevon Jackson is a house and deep house artist based in United States of America, with 36 gigs on soundcheck across Chicago. Often billed alongside Duke Shin, Gene Hunt and Adorio. Next up: Swig, Chicago on Wed 25 Nov.
+Jevon Jackson is a house and deep house artist based in United States of America, with 37 gigs on soundcheck across Chicago. Often billed alongside Duke Shin, Gene Hunt and Adorio. Next up: Chicago Eagle, Chicago on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 25 Nov 2026 | Swig | Chicago |
+| Fri, 18 Dec 2026 | Chicago Eagle | Chicago |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Jevon Jackson is a house and deep house artist based in United States of America
 
 Duke Shin, Gene Hunt, Adorio
 
-*Updated Thu, 26 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jevonjackson/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jevonjackson/)*

@@ -1,17 +1,18 @@
 # GAYANCE
 
-GAYANCE is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Fri, 20 Nov 2026. Next at Lux Fragil, Lisbon on Fri, 20 Nov 2026.
+GAYANCE is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Capitão, Lisbon on Sat, 5 Dec 2026.
 
-GAYANCE is a house and techno artist based in Canada, with 70 gigs on soundcheck across Amsterdam, Berlin, Brussels and Leeds and 10 more. Often billed alongside Chima Isaaro, Deez and Passion DEEZ. Next up: Lux Fragil, Lisbon on Fri 20 Nov.
+GAYANCE is a house and techno artist based in Canada, with 71 gigs on soundcheck across Amsterdam, Berlin, Brussels and Leeds and 10 more. Often billed alongside Chima Isaaro, Deez and Passion DEEZ. Next up: Casa Capitão, Lisbon on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 20 Nov 2026 | Lux Fragil | Lisbon |
+| Sat, 5 Dec 2026 | Casa Capitão | Lisbon |
 
 ## Recently played
 
+- Lux Fragil, Lisbon · Fri, 20 Nov 2026
 - Arroz Estúdios, Lisbon · Wed, 11 Nov 2026
 - Bar Studios Factory, Milan · Sat, 31 Oct 2026
 - Beato 30, Lisbon · Fri, 30 Oct 2026
@@ -19,10 +20,9 @@ GAYANCE is a house and techno artist based in Canada, with 70 gigs on soundcheck
 - Duro de Matar, Lisbon · Fri, 25 Sept 2026
 - Lux Fragil, Lisbon · Fri, 14 Aug 2026
 - Quinta do Miratejo, Lisbon · Sat, 18 Jul 2026
-- SISSI'S Amsterdam, Amsterdam · Fri, 26 Jun 2026
 
 ## Shares bills with
 
 Chima Isaaro, Deez, Passion DEEZ
 
-*Updated Fri, 20 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gayance/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gayance/)*

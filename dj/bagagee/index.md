@@ -1,6 +1,6 @@
 # Bagagee Viphex13
 
-Bagagee Viphex13 is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lion Super Club, Seoul on Fri, 4 Dec 2026.
+Bagagee Viphex13 is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lion Super Club, Seoul on Fri, 4 Dec 2026.
 
 Bagagee Viphex13 is a techno and electro artist based in South Korea, with 53 gigs on soundcheck across Seoul and South Korea. Often billed alongside Honn, Better and Kataploks. Next up: Lion Super Club, Seoul on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Bagagee Viphex13 is a techno and electro artist based in South Korea, with 53 gi
 
 Honn, Better, Kataploks
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bagagee/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bagagee/)*

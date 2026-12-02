@@ -1,6 +1,6 @@
 # Danielle (UK)
 
-Danielle (UK) is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Loco Klub, Bristol on Fri, 4 Dec 2026.
+Danielle (UK) is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Loco Klub, Bristol on Fri, 4 Dec 2026.
 
 Danielle (UK) is a techno and house artist based in United Kingdom, with 166 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Beijing and 44 more. Often billed alongside Amaliah, Ryan Elliott and Ogazón. Next up: The Loco Klub, Bristol on Fri 4 Dec.
 
@@ -32,4 +32,4 @@ Danielle (UK) is a techno and house artist based in United Kingdom, with 166 gig
 
 Amaliah, Ryan Elliott, Ogazón
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danielle/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danielle/)*

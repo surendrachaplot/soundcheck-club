@@ -1,14 +1,15 @@
 # nextdimensional
 
-nextdimensional is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bossa Nova Civic Club, New York City on Thu, 10 Dec 2026.
+nextdimensional is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Thu, 10 Dec 2026.
 
-nextdimensional is a techno and club artist based in United States of America, with 101 gigs on soundcheck across Atlanta, Chicago, Los Angeles and Minneapolis St Paul and 9 more. Often billed alongside HONEY B, RITCHRD and DJ CARO. Next up: Bossa Nova Civic Club, New York City on Thu 10 Dec.
+nextdimensional is a techno and club artist based in United States of America, with 102 gigs on soundcheck across Atlanta, Chicago, Los Angeles and Minneapolis St Paul and 9 more. Often billed alongside HONEY B, RITCHRD and DJ CARO. Next up: Bossa Nova Civic Club, New York City on Thu 10 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 10 Dec 2026 | Bossa Nova Civic Club | New York City |
+| Fri, 22 Jan 2027 | Paragon | New York City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ nextdimensional is a techno and club artist based in United States of America, w
 
 HONEY B, RITCHRD, DJ CARO
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nextdimensional/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nextdimensional/)*

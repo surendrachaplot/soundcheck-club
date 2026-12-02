@@ -1,14 +1,15 @@
 # Demuja
 
-Demuja is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at FVTVR, Paris on Fri, 4 Dec 2026.
+Demuja is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FVTVR, Paris on Fri, 4 Dec 2026.
 
-Demuja is a house and disco artist based in Austria, with 119 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Barcelona and 45 more. Often billed alongside Black Loops, Cinthie and EG. Next up: FVTVR, Paris on Fri 4 Dec.
+Demuja is a house and disco artist based in Austria, with 120 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Barcelona and 45 more. Often billed alongside Black Loops, Cinthie and EG. Next up: FVTVR, Paris on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | FVTVR | Paris |
+| Sat, 5 Dec 2026 | Le Sucre | Lyon |
 | Thu, 31 Dec 2026 | OXI | Berlin |
 
 ## Recently played
@@ -26,4 +27,4 @@ Demuja is a house and disco artist based in Austria, with 119 gigs on soundcheck
 
 Black Loops, Cinthie, EG (1)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/demuja/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/demuja/)*

@@ -1,6 +1,6 @@
 # Nikkie
 
-Nikkie is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Haven, Byron Bay on Sat, 5 Dec 2026.
+Nikkie is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Haven, Byron Bay on Sat, 5 Dec 2026.
 
 Nikkie is a house and techno artist based in Italy, with 14 gigs on soundcheck across Berlin, Byron Bay, Milan and Naples and 3 more. Often billed alongside Alexia Glensy, Bakked and Munir Nadir. Next up: Haven, Byron Bay on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Nikkie is a house and techno artist based in Italy, with 14 gigs on soundcheck a
 
 Alexia Glensy, Bakked, Munir Nadir
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikkie/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikkie/)*

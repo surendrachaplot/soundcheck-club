@@ -1,6 +1,6 @@
 # Byron Yeates
 
-Byron Yeates is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Signal, New-york-city on Fri, 4 Dec 2026.
+Byron Yeates is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Signal, New-york-city on Fri, 4 Dec 2026.
 
 Byron Yeates is a techno and house artist, with 218 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 55 more. Often billed alongside THC, DHC and Angel D'lite. Next up: Signal, New York City on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Byron Yeates is a techno and house artist, with 218 gigs on soundcheck across Am
 
 THC, DHC, Angel D'lite
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/byronyeates/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/byronyeates/)*

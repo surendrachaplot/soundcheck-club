@@ -1,6 +1,6 @@
 # Tujiko Noriko
 
-Tujiko Noriko is a Experimental and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Botanique, Brussels on Sun, 28 Feb 2027.
+Tujiko Noriko is a Experimental and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Botanique, Brussels on Sun, 28 Feb 2027.
 
 Tujiko Noriko is an experimental and electronica artist based in France, with 14 gigs on soundcheck across Berlin, Brisbane, Brussels and Kyoto and 5 more. Often billed alongside Finlay Shakespeare, Grand River and Nik Colk Void. Next up: Botanique, Brussels on Sun 28 Feb.
 
@@ -25,4 +25,4 @@ Tujiko Noriko is an experimental and electronica artist based in France, with 14
 
 Finlay Shakespeare, Grand River, Nik Colk Void
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tujikonoriko/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tujikonoriko/)*

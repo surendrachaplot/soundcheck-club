@@ -1,6 +1,6 @@
 # Lark
 
-Lark is a music venue in Berlin with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Sodomland Album Release Party" on Thu, 3 Dec 2026.
+Lark is a music venue in Berlin with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Sodomland Album Release Party" on Thu, 3 Dec 2026.
 
 Lark is a music venue in Berlin listed on soundcheck. 7 upcoming gigs, with line-ups including ANTHEM, CHRANDY, Doctora Amor and Melvin Hein and 2 more. See dates, start times and who's playing. Holzmarktstrasse 15-18, 10179.
 
@@ -20,4 +20,4 @@ Lark is a music venue in Berlin listed on soundcheck. 7 upcoming gigs, with line
 
 Holzmarktstrasse 15-18, 10179, Berlin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/lark/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/lark/)*

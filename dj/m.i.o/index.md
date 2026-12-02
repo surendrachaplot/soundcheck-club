@@ -1,6 +1,6 @@
 # M.I.O
 
-M.I.O is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Circus Tokyo, Tokyo on Fri, 4 Dec 2026.
+M.I.O is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Circus Tokyo, Tokyo on Fri, 4 Dec 2026.
 
 M.I.O is a bass and techno artist, with 55 gigs on soundcheck across London and Tokyo. Often billed alongside akii, Aliceyuki and MUNÉO. Next up: Circus Tokyo, Tokyo on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ M.I.O is a bass and techno artist, with 55 gigs on soundcheck across London and 
 
 akii, Aliceyuki, MUNÉO
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/m.i.o/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/m.i.o/)*

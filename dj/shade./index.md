@@ -1,17 +1,18 @@
 # Shade.
 
-Shade. is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Fri, 27 Nov 2026. Next at DOM, Sofia on Fri, 27 Nov 2026.
+Shade. is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nutone Sofia, Sofia on Sat, 12 Dec 2026.
 
-Shade. is a techno and house artist based in Bulgaria, with 68 gigs on soundcheck across Sofia. Often billed alongside Miss Lidiya, Akela and VELLA. Next up: DOM, Sofia on Fri 27 Nov.
+Shade. is a techno and house artist based in Bulgaria, with 69 gigs on soundcheck across Sofia. Often billed alongside Miss Lidiya, Akela and VELLA. Next up: Nutone Sofia, Sofia on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | DOM | Sofia |
+| Sat, 12 Dec 2026 | Nutone Sofia | Sofia |
 
 ## Recently played
 
+- DOM, Sofia · Fri, 27 Nov 2026
 - Nutone Sofia, Sofia · Sat, 14 Nov 2026
 - Nutone Sofia, Sofia · Sat, 24 Oct 2026
 - Купе / Kupe, Sofia · Fri, 9 Oct 2026
@@ -19,10 +20,9 @@ Shade. is a techno and house artist based in Bulgaria, with 68 gigs on soundchec
 - Nutone Sofia, Sofia · Sat, 26 Sept 2026
 - Nutone Sofia, Sofia · Sat, 5 Sept 2026
 - Купе / Kupe, Sofia · Fri, 28 Aug 2026
-- Nutone Sofia, Sofia · Sat, 22 Aug 2026
 
 ## Shares bills with
 
 Miss Lidiya, Akela, VELLA
 
-*Updated Fri, 27 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/shade./)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shade./)*

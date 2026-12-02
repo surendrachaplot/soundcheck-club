@@ -1,10 +1,10 @@
 # BYAS Release Party: Private Pool Party at TBA
 
-BYAS Release Party: Private Pool Party at TBA on Sat 5 Dec, Bangkok. 1 artist: BYAS. See the line-up on soundcheck.
+BYAS Release Party: Private Pool Party at TBA on Sun 6 Dec, Bangkok. 1 artist: BYAS. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
-| Date | Sat, 5 Dec 2026 |
+| Date | Sun, 6 Dec 2026 |
 | Venue | TBA |
 | City | Bangkok |
 

@@ -1,6 +1,6 @@
 # Lianka
 
-Lianka is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Garagen, Cologne on Thu, 31 Dec 2026.
+Lianka is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Garagen, Cologne on Thu, 31 Dec 2026.
 
 Lianka is a techno and trance artist based in Germany, with 10 gigs on soundcheck across Berlin and Cologne. Often billed alongside LUZIA, OSKAMAXX and Elyante. Next up: Garagen, Cologne on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Lianka is a techno and trance artist based in Germany, with 10 gigs on soundchec
 
 LUZIA, OSKAMAXX, Elyante
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lianka/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lianka/)*

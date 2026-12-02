@@ -1,6 +1,6 @@
 # Village Hidden in Sound at Honey's
 
-Village Hidden in Sound at Honey's on Fri 4 Dec, New York City. 6 artists: ANICHE, Ash, ceviché and Choo Choo and 2 more. House and Dub. See the line-up on soundcheck.
+Village Hidden in Sound at Honey's on Fri 4 Dec, New York City. 6 artists: ANICHE, Ashley DuFour, ceviché and Choo Choo and 2 more. House and Dub. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,7 +11,7 @@ Village Hidden in Sound at Honey's on Fri 4 Dec, New York City. 6 artists: ANICH
 ## Line-up
 
 - ANICHE
-- Ash (14)
+- Ashley DuFour
 - ceviché
 - Choo Choo
 - Kettle

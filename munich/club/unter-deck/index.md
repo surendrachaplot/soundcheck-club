@@ -1,14 +1,13 @@
 # Unter Deck
 
-Unter Deck is a music venue in Munich with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Tuesday in Love: TEKTO und El Machete all night long" on Tue, 1 Dec 2026.
+Unter Deck is a music venue in Munich with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Tuesday in love mit DJ Freund und Die Tektonische Plattenverschiebung" on Tue, 15 Dec 2026.
 
-Unter Deck is a music venue in Munich listed on soundcheck. 3 upcoming gigs, with line-ups including Die Tektonische Plattenverschiebung, DJ FM & DJ FREUND, Fej:tal and Safahs. See dates, start times and who's playing. Oberanger 26, 80331 München.
+Unter Deck is a music venue in Munich listed on soundcheck. 2 upcoming gigs, with line-ups including Die Tektonische Plattenverschiebung, DJ FM & DJ FREUND, Fej:tal and Safahs. See dates, start times and who's playing. Oberanger 26, 80331 München.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Tue, 1 Dec 2026 | Tuesday in Love: TEKTO und El Machete all night long | Die Tektonische Plattenverschiebung |
 | Tue, 15 Dec 2026 | Tuesday in love mit DJ Freund und Die Tektonische Plattenverschiebung | DJ FM & DJ FREUND, Die Tektonische Plattenverschiebung |
 | Wed, 20 Jan 2027 | Electroamore im Unter Deck | DJ FM & DJ FREUND, Fej:tal, Safahs |
 
@@ -16,4 +15,4 @@ Unter Deck is a music venue in Munich listed on soundcheck. 3 upcoming gigs, wit
 
 Oberanger 26, 80331 München, Munich
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/munich/club/unter-deck/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/munich/club/unter-deck/)*

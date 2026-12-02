@@ -1,6 +1,6 @@
 # Mina Galán
 
-Mina Galán is a Techno and Neo Perreo artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at La Machine Du Moulin Rouge, Paris on Sat, 12 Dec 2026.
+Mina Galán is a Techno and Neo Perreo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Machine Du Moulin Rouge, Paris on Sat, 12 Dec 2026.
 
 Mina Galán is a techno and neo perreo artist based in Spain, with 32 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Copenhagen and 11 more. Often billed alongside LOVECAT, Manuka Honey and TEDESCO. Next up: La Machine Du Moulin Rouge, Paris on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Mina Galán is a techno and neo perreo artist based in Spain, with 32 gigs on so
 
 LOVECAT, Manuka Honey, TEDESCO
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/minagalan/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/minagalan/)*

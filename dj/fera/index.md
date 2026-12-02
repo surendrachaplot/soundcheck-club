@@ -1,6 +1,6 @@
 # Fera
 
-Fera is a Tech House and Reggaeton artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Gattaccio, Florence on Sat, 5 Dec 2026.
+Fera is a Tech House and Reggaeton artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gattaccio, Florence on Sat, 5 Dec 2026.
 
 Fera is a tech house and reggaeton artist based in Spain, with 4 gigs on soundcheck across Barcelona and Florence. Often billed alongside Cucumelo. Next up: Gattaccio, Florence on Sat 5 Dec.
 
@@ -20,4 +20,4 @@ Fera is a tech house and reggaeton artist based in Spain, with 4 gigs on soundch
 
 Cucumelo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fera/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fera/)*

@@ -1,6 +1,6 @@
 # Flashbaxx
 
-Flashbaxx is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tausend, Berlin on Wed, 2 Dec 2026.
+Flashbaxx is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tausend, Berlin on Wed, 2 Dec 2026.
 
 Flashbaxx is a house and disco artist based in Germany, with 11 gigs on soundcheck across Berlin, Düsseldorf, Ibiza and Jena and 1 more. Often billed alongside Allynx, Alma Linda and Andy Baxter. Next up: Tausend, Berlin on Wed 2 Dec.
 
@@ -26,4 +26,4 @@ Flashbaxx is a house and disco artist based in Germany, with 11 gigs on soundche
 
 Allynx, Alma Linda, Andy Baxter
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flashbaxx/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flashbaxx/)*

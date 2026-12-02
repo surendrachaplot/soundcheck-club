@@ -1,6 +1,6 @@
 # Rein (NL)
 
-Rein (NL) is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Paard, Netherlands on Fri, 12 Feb 2027.
+Rein (NL) is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paard, Netherlands on Fri, 12 Feb 2027.
 
 Rein (NL) is a techno artist based in Netherlands, with 7 gigs on soundcheck across Amsterdam, Netherlands, Rotterdam and The Hague and 1 more. Often billed alongside BALAI, DJ Perroz and RobertS (NL). Next up: Paard, Netherlands on Fri 12 Feb.
 
@@ -23,4 +23,4 @@ Rein (NL) is a techno artist based in Netherlands, with 7 gigs on soundcheck acr
 
 BALAI, DJ Perroz, RobertS (NL)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reinnl/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reinnl/)*

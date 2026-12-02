@@ -1,6 +1,6 @@
 # Navigator
 
-Navigator is a Drum & Bass and Jungle artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Electric Brixton, London on Sat, 5 Dec 2026.
+Navigator is a Drum & Bass and Jungle artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Electric Brixton, London on Sat, 5 Dec 2026.
 
 Navigator is a drum & bass and jungle artist based in United Kingdom, with 64 gigs on soundcheck across Amsterdam, Birmingham, Brighton and Bristol and 5 more. Often billed alongside Nicky Blackmarket, IC3 and Kenny Ken. Next up: Electric Brixton, London on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Navigator is a drum & bass and jungle artist based in United Kingdom, with 64 gi
 
 Nicky Blackmarket, IC3, Kenny Ken
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/navigator/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/navigator/)*

@@ -1,14 +1,15 @@
 # Stacey Hotwaxx Hale
 
-Stacey Hotwaxx Hale is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at HALO DETROIT, Detroit on Sat, 5 Dec 2026.
+Stacey Hotwaxx Hale is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at HALO DETROIT, Detroit on Sat, 5 Dec 2026.
 
-Stacey Hotwaxx Hale is a house and techno artist based in United States of America, with 153 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 12 more. Often billed alongside Darryl G, Rimarkable and Ashton Swinton. Next up: HALO DETROIT, Detroit on Sat 5 Dec.
+Stacey Hotwaxx Hale is a house and techno artist based in United States of America, with 154 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 12 more. Often billed alongside Darryl G, Rimarkable and Ashton Swinton. Next up: HALO DETROIT, Detroit on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | HALO DETROIT | Detroit |
+| Sun, 6 Dec 2026 | Moondog Cafe | Detroit |
 | Fri, 18 Dec 2026 | Nowadays | New York City |
 
 ## Recently played
@@ -26,4 +27,4 @@ Stacey Hotwaxx Hale is a house and techno artist based in United States of Ameri
 
 Darryl G, Rimarkable, Ashton Swinton
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/staceyhotwaxxhale/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/staceyhotwaxxhale/)*

@@ -1,6 +1,6 @@
 # MVRIA
 
-MVRIA is a Electronica and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Plano B, Porto on Sat, 5 Dec 2026.
+MVRIA is a Electronica and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Plano B, Porto on Sat, 5 Dec 2026.
 
 MVRIA is an electronica and techno artist based in Portugal, with 24 gigs on soundcheck across Barcelona, Lisbon, Porto and Warsaw. Often billed alongside Rui Vargas, Conny Frischauf and DJ Python. Next up: Plano B, Porto on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ MVRIA is an electronica and techno artist based in Portugal, with 24 gigs on sou
 
 Rui Vargas, Conny Frischauf, DJ Python
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mvria/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mvria/)*

@@ -1,0 +1,28 @@
+# ALDOX
+
+ALDOX is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at CHICO, Mexico City on Sat, 12 Dec 2026.
+
+ALDOX is a techno and electronica artist based in Mexico, with 9 gigs on soundcheck across Mexico City. Often billed alongside Cler., AAAA and Lyo XS. Next up: CHICO, Mexico City on Sat 12 Dec.
+
+## Upcoming shows
+
+| Date | Venue | City |
+| --- | --- | --- |
+| Sat, 12 Dec 2026 | CHICO | Mexico City |
+
+## Recently played
+
+- Bar Oriente, Mexico City · Fri, 9 Oct 2026
+- Drama Radio Bar, Mexico City · Wed, 9 Sept 2026
+- Brutal Mx, Mexico City · Sat, 8 Aug 2026
+- CHICO, Mexico City · Sat, 20 Jun 2026
+- TBA, Mexico City · Fri, 15 May 2026
+- Bar Oriente, Mexico City · Sat, 28 Feb 2026
+- Bajo Mundo, Mexico City · Fri, 17 Oct 2025
+- TBA - Boulevard Adolfo López Mateos 328 Col. Bellavista Del. Álvaro Obregón Mexico City, Mexico, Mexico City · Sat, 1 Mar 2025
+
+## Shares bills with
+
+Cler., AAAA, Lyo XS
+
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aldox/)*

@@ -1,14 +1,13 @@
 # MOTOKA
 
-MOTOKA is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Dogenzaka Church, Tokyo on Wed, 2 Dec 2026.
+MOTOKA is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Royal Lounge, Tokyo on Mon, 7 Dec 2026.
 
-MOTOKA is a techno and house artist based in Japan, with 147 gigs on soundcheck across Rio de Janeiro and Tokyo. Often billed alongside SIGNAL (JP), Junya and BERLINER KINDL. Next up: Dogenzaka Church, Tokyo on Wed 2 Dec.
+MOTOKA is a techno and house artist based in Japan, with 147 gigs on soundcheck across Rio de Janeiro and Tokyo. Often billed alongside SIGNAL (JP), Junya and BERLINER KINDL. Next up: Royal Lounge, Tokyo on Mon 7 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Dogenzaka Church | Tokyo |
 | Mon, 7 Dec 2026 | Royal Lounge | Tokyo |
 | Wed, 9 Dec 2026 | Azumaya | Tokyo |
 | Sat, 12 Dec 2026 | UTOPIA / DYSTOPIA | Tokyo |
@@ -30,4 +29,4 @@ MOTOKA is a techno and house artist based in Japan, with 147 gigs on soundcheck 
 
 SIGNAL (JP), Junya, BERLINER KINDL
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/motoka/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/motoka/)*

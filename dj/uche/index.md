@@ -1,6 +1,6 @@
 # Uche
 
-Uche is a Afrobeats and Afro House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Le Bain, New York City on Wed, 2 Dec 2026.
+Uche is a Afrobeats and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Bain, New York City on Wed, 2 Dec 2026.
 
 Uche is an afrobeats and afro house artist based in Nigeria, with 31 gigs on soundcheck across Brussels, Hamburg, Lausanne and Leipzig and 2 more. Often billed alongside DJ Moma, J-Cush and SAY3. Next up: Le Bain, New York City on Wed 2 Dec.
 
@@ -25,4 +25,4 @@ Uche is an afrobeats and afro house artist based in Nigeria, with 31 gigs on sou
 
 DJ Moma, J-Cush, SAY3
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uche/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uche/)*

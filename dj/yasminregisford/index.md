@@ -1,14 +1,15 @@
 # Yasmin Regisford
 
-Yasmin Regisford is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Palazzo San Lorenzo, Rome on Sat, 12 Dec 2026.
+Yasmin Regisford is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Palazzo San Lorenzo, Rome on Sat, 12 Dec 2026.
 
-Yasmin Regisford is a techno and trance artist based in France, with 76 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Bordeaux and 28 more. Often billed alongside 25EMEHEURE, Carla Schmitt and PRADA2000. Next up: Palazzo San Lorenzo, Rome on Sat 12 Dec.
+Yasmin Regisford is a techno and trance artist based in France, with 77 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Bordeaux and 28 more. Often billed alongside 25EMEHEURE, Carla Schmitt and DJ Hyperdrive. Next up: Palazzo San Lorenzo, Rome on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Palazzo San Lorenzo | Rome |
+| Fri, 15 Jan 2027 | fabric | London |
 | Sun, 28 Feb 2027 | Odonien | Cologne |
 
 ## Recently played
@@ -24,6 +25,6 @@ Yasmin Regisford is a techno and trance artist based in France, with 76 gigs on 
 
 ## Shares bills with
 
-25EMEHEURE, Carla Schmitt, PRADA2000
+25EMEHEURE, Carla Schmitt, DJ Hyperdrive
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yasminregisford/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yasminregisford/)*

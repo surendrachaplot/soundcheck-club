@@ -1,13 +1,14 @@
 # Vasya Saiko
 
-Vasya Saiko is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Numm, Tokyo on Sun, 20 Dec 2026.
+Vasya Saiko is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bonobo, Tokyo on Thu, 17 Dec 2026.
 
-Vasya Saiko is a techno and house artist based in Japan, with 4 gigs on soundcheck across Tokyo. Often billed alongside DSKE, FEIYI and KCT. Next up: Numm, Tokyo on Sun 20 Dec.
+Vasya Saiko is a techno and house artist based in Japan, with 5 gigs on soundcheck across Tokyo. Often billed alongside arow, DSKE and FEIYI. Next up: Bonobo, Tokyo on Thu 17 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 17 Dec 2026 | Bonobo | Tokyo |
 | Sun, 20 Dec 2026 | Numm | Tokyo |
 
 ## Recently played
@@ -18,6 +19,6 @@ Vasya Saiko is a techno and house artist based in Japan, with 4 gigs on soundche
 
 ## Shares bills with
 
-DSKE, FEIYI, KCT (1)
+arow, DSKE, FEIYI
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vasyasaiko/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vasyasaiko/)*

@@ -1,0 +1,28 @@
+# DJ MBq
+
+DJ MBq is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Coil, Melbourne on Fri, 4 Dec 2026.
+
+DJ MBq is a house and techno artist based in Australia, with 17 gigs on soundcheck across Melbourne. Often billed alongside DJ SWELLA, Mark Moon and Norm De Plume. Next up: Coil, Melbourne on Fri 4 Dec.
+
+## Upcoming shows
+
+| Date | Venue | City |
+| --- | --- | --- |
+| Fri, 4 Dec 2026 | Coil | Melbourne |
+
+## Recently played
+
+- Coil, Melbourne · Fri, 16 Oct 2026
+- Coil, Melbourne · Fri, 2 Oct 2026
+- Coil, Melbourne · Fri, 25 Sept 2026
+- Coil, Melbourne · Sat, 22 Aug 2026
+- Coil, Melbourne · Sat, 18 Jul 2026
+- Solace, Melbourne · Fri, 19 Jun 2026
+- Rumbler Bar, Melbourne · Sat, 4 Apr 2026
+- Rumbler Bar, Melbourne · Wed, 31 Dec 2025
+
+## Shares bills with
+
+DJ SWELLA, Mark Moon, Norm De Plume
+
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmbq/)*

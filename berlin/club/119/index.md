@@ -1,6 +1,6 @@
 # 119
 
-119 is a music venue in Berlin with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Silencer x Speedgasm" on Fri, 4 Dec 2026.
+119 is a music venue in Berlin with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Silencer x Speedgasm" on Fri, 4 Dec 2026.
 
 119 is a music venue in Berlin listed on soundcheck. 7 upcoming gigs, with line-ups including Act One, Adri Alibi, Afgang and Andy Pi and 2 more. See dates, start times and who's playing. Storkower Straße 119, 10407 Berlin.
 
@@ -20,4 +20,4 @@
 
 Storkower Straße 119, 10407 Berlin, Berlin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/119/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/119/)*

@@ -1,6 +1,6 @@
 # ALIVE999
 
-ALIVE999 is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Shelter, Seoul on Sat, 5 Dec 2026.
+ALIVE999 is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Shelter, Seoul on Sat, 5 Dec 2026.
 
 ALIVE999 is a techno and electro artist based in South Korea, with 35 gigs on soundcheck across Seoul. Often billed alongside Honn, AVALON and MOVIN.KR. Next up: Shelter, Seoul on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ ALIVE999 is a techno and electro artist based in South Korea, with 35 gigs on so
 
 Honn, AVALON, MOVIN.KR
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alive999-kr/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alive999-kr/)*

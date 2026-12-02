@@ -1,6 +1,6 @@
 # Helios (IT)
 
-Helios (IT) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Quartiere Intelligente, Naples on Mon, 7 Dec 2026.
+Helios (IT) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Quartiere Intelligente, Naples on Mon, 7 Dec 2026.
 
 Helios (IT) is a techno and house artist, with 7 gigs on soundcheck across Naples and Paris. Often billed alongside 42nd Avenue, Abajour and Acid Astrid. Next up: Quartiere Intelligente, Naples on Mon 7 Dec.
 
@@ -23,4 +23,4 @@ Helios (IT) is a techno and house artist, with 7 gigs on soundcheck across Naple
 
 42nd Avenue, Abajour, Acid Astrid
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/heliosit/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/heliosit/)*

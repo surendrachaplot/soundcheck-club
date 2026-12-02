@@ -1,14 +1,15 @@
 # ABSIS
 
-ABSIS is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at LAUT, Barcelona on Sat, 12 Dec 2026.
+ABSIS is a Techno and Dub Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at LAUT, Barcelona on Sat, 12 Dec 2026.
 
-ABSIS is a techno and dub techno artist based in Spain, with 65 gigs on soundcheck across Barcelona, Lisbon, New York City and Porto and 2 more. Often billed alongside Cyklos, Mod.1 and Patrick Russell. Next up: LAUT, Barcelona on Sat 12 Dec.
+ABSIS is a techno and dub techno artist based in Spain, with 66 gigs on soundcheck across Barcelona, Lisbon, New York City and Porto and 2 more. Often billed alongside Cyklos, Mod.1 and Patrick Russell. Next up: LAUT, Barcelona on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | LAUT | Barcelona |
+| Thu, 11 Mar 2027 | Casa Montjuïc & Vall d'Hebron Olympic Pavilion | Barcelona |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ ABSIS is a techno and dub techno artist based in Spain, with 65 gigs on soundche
 
 Cyklos, Mod.1, Patrick Russell
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/absis/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/absis/)*

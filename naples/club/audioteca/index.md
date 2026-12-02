@@ -1,6 +1,6 @@
 # Audioteca
 
-Audioteca is a music venue in Naples with 24 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Audioteca x Bit Radio • Obaga" on Wed, 2 Dec 2026.
+Audioteca is a music venue in Naples with 24 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Audioteca x Bit Radio • Obaga" on Wed, 2 Dec 2026.
 
 Audioteca is a music venue in Naples listed on soundcheck. 24 upcoming gigs, with line-ups including Amandla, Angelo Perna, Bijei and Genny G and 2 more. See dates, start times and who's playing. Via P. Togliatti 70c - S. Giorgio a Cremano, Napoli.
 
@@ -23,4 +23,4 @@ Audioteca is a music venue in Naples listed on soundcheck. 24 upcoming gigs, wit
 
 Via P. Togliatti 70c - S. Giorgio a Cremano, Napoli, Naples
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/naples/club/audioteca/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/naples/club/audioteca/)*

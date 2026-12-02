@@ -1,14 +1,15 @@
 # Sevda
 
-Sevda is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cafe-Gallery, Tbilisi on Sat, 5 Dec 2026.
+Sevda is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cafe-Gallery, Tbilisi on Sat, 5 Dec 2026.
 
-Sevda is a house and techno artist based in Georgia, with 140 gigs on soundcheck across Berlin, Georgia, Paris and Stockholm and 1 more. Often billed alongside Gio Shengelia, Vulkanski and Boyd Schidt. Next up: Cafe-Gallery, Tbilisi on Sat 5 Dec.
+Sevda is a house and techno artist based in Georgia, with 141 gigs on soundcheck across Berlin, Georgia, Paris and Stockholm and 1 more. Often billed alongside Gio Shengelia, Vulkanski and Boyd Schidt. Next up: Cafe-Gallery, Tbilisi on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Cafe-Gallery | Tbilisi |
+| Fri, 1 Jan 2027 | KHIDI | Tbilisi |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Sevda is a house and techno artist based in Georgia, with 140 gigs on soundcheck
 
 Gio Shengelia, Vulkanski, Boyd Schidt
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sevda/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sevda/)*

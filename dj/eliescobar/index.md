@@ -1,14 +1,17 @@
 # Eli Escobar
 
-Eli Escobar is a House and Electro artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at House of Yes, New York City on Fri, 4 Dec 2026.
+Eli Escobar is a House and Electro artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at House of Yes, New York City on Fri, 4 Dec 2026.
 
-Eli Escobar is a house and electro artist based in United States of America, with 586 gigs on soundcheck across Atlanta, Barcelona, Berlin and Bogotá and 28 more. Often billed alongside DJ Moma, Andi and The Carry Nation. Next up: House of Yes, New York City on Fri 4 Dec.
+Eli Escobar is a house and electro artist based in United States of America, with 589 gigs on soundcheck across Atlanta, Barcelona, Berlin and Bogotá and 28 more. Often billed alongside DJ Moma, Andi and The Carry Nation. Next up: House of Yes, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | House of Yes | New York City |
+| Thu, 10 Dec 2026 | Gabriela | New York City |
+| Fri, 11 Dec 2026 | TBA - Brooklyn | New York City |
+| Thu, 17 Dec 2026 | Gabriela | New York City |
 | Fri, 18 Dec 2026 | Signal | New York City |
 | Sat, 26 Dec 2026 | The Dolphin | Philadelphia |
 | Sun, 27 Dec 2026 | public records | New York City |
@@ -30,4 +33,4 @@ Eli Escobar is a house and electro artist based in United States of America, wit
 
 DJ Moma, Andi, The Carry Nation
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eliescobar/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eliescobar/)*

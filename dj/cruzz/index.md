@@ -1,14 +1,15 @@
 # Cruzz
 
-Cruzz is a Techno and Afro House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Międzymiastowa, Krakow on Sat, 5 Dec 2026.
+Cruzz is a Techno and Afro House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Międzymiastowa, Krakow on Sat, 5 Dec 2026.
 
-Cruzz is a techno and afro house artist based in Spain, with 17 gigs on soundcheck across Barcelona, Krakow, Lisbon and Prague. Often billed alongside Madson Carpenter, Ornella and SHIVAS. Next up: Międzymiastowa, Krakow on Sat 5 Dec.
+Cruzz is a techno and afro house artist based in Spain, with 18 gigs on soundcheck across Barcelona, Krakow, Lisbon and Prague. Often billed alongside Madson Carpenter, Ornella and SHIVAS. Next up: Międzymiastowa, Krakow on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Międzymiastowa | Krakow |
+| Thu, 17 Dec 2026 | Ministerium Club | Lisbon |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Cruzz is a techno and afro house artist based in Spain, with 17 gigs on soundche
 
 Madson Carpenter, Ornella, SHIVAS
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cruzz/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cruzz/)*

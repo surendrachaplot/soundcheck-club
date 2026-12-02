@@ -1,14 +1,16 @@
 # Chaos Techno.Berlin
 
-Chaos Techno.Berlin is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Prisma, Berlin on Thu, 10 Dec 2026.
+Chaos Techno.Berlin is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Prisma, Berlin on Thu, 10 Dec 2026.
 
-Chaos Techno.Berlin is a techno and house artist based in Germany, with 44 gigs on soundcheck across Berlin and Hamburg. Often billed alongside KEN (DE), FLEXTASY and Tobias Sommer. Next up: Prisma, Berlin on Thu 10 Dec.
+Chaos Techno.Berlin is a techno and house artist based in Germany, with 46 gigs on soundcheck across Berlin and Hamburg. Often billed alongside KEN (DE), FLEXTASY and Tobias Sommer. Next up: Prisma, Berlin on Thu 10 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 10 Dec 2026 | Prisma | Berlin |
+| Thu, 24 Dec 2026 | Der Weiße Hase | Berlin |
+| Thu, 31 Dec 2026 | Der Weiße Hase | Berlin |
 
 ## Recently played
 
@@ -25,4 +27,4 @@ Chaos Techno.Berlin is a techno and house artist based in Germany, with 44 gigs 
 
 KEN (DE), FLEXTASY, Tobias Sommer
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chaostechno.berlin/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chaostechno.berlin/)*

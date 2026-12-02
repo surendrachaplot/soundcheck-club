@@ -1,6 +1,6 @@
 # Saliah
 
-Saliah is a Electro and Pop artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Petit Bain, Paris on Fri, 4 Dec 2026.
+Saliah is a Electro and Pop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Petit Bain, Paris on Fri, 4 Dec 2026.
 
 Saliah is an electro and pop artist based in United Kingdom, with 47 gigs on soundcheck across Amsterdam, Berlin, Calgary and Dubai and 17 more. Often billed alongside MzRizk, Salam Kitty and Wake Island. Next up: Petit Bain, Paris on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Saliah is an electro and pop artist based in United Kingdom, with 47 gigs on sou
 
 MzRizk, Salam Kitty, Wake Island
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saliah/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saliah/)*

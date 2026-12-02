@@ -1,13 +1,15 @@
 # Taba Record Store
 
-Taba Record Store is a music venue in Sofia with 1 upcoming gig listed on soundcheck as of Sat, 14 Nov 2026. The next is "REB:RTH showcase with MILEN:OFF" on Sat, 14 Nov 2026.
+Taba Record Store is a music venue in Sofia with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "RadaR b2b Julieta Intergalactica [in-store session #405]" on Thu, 3 Dec 2026.
 
-Taba Record Store is a music venue in Sofia listed on soundcheck. 1 upcoming gig, with line-ups including MILEN:OFF. See dates, start times and who's playing.
+Taba Record Store is a music venue in Sofia listed on soundcheck. 3 upcoming gigs, with line-ups including Genda and Julieta Intergalactica. See dates, start times and who's playing.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 14 Nov 2026 | REB:RTH showcase with MILEN:OFF | MILEN:OFF |
+| Thu, 3 Dec 2026 | RadaR b2b Julieta Intergalactica [in-store session #405] | Julieta Intergalactica |
+| Fri, 4 Dec 2026 | Nikola Beshevliev [in-store session #406] |  |
+| Sat, 5 Dec 2026 | xDEx x Genda [live session #009] | Genda |
 
-*Updated Sat, 14 Nov 2026 · source: [soundcheck](https://soundcheck.club/sofia/club/taba-record-store/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/sofia/club/taba-record-store/)*

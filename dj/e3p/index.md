@@ -1,6 +1,6 @@
 # E3P
 
-E3P is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Sydney on Sat, 12 Dec 2026.
+E3P is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Sat, 12 Dec 2026.
 
 E3P is an experimental and techno artist based in Australia, with 23 gigs on soundcheck across Beijing, Brisbane, Canberra and Melbourne and 3 more. Often billed alongside ealing, Paramat and Paramat. Next up: TBA, Sydney on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ E3P is an experimental and techno artist based in Australia, with 23 gigs on sou
 
 ealing, Paramat, Paramat (2)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/e3p/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/e3p/)*

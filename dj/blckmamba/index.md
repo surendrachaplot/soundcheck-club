@@ -1,6 +1,6 @@
 # Blck Mamba
 
-Blck Mamba is a Amapiano and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 22 Jan 2027.
+Blck Mamba is a Amapiano and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 22 Jan 2027.
 
 Blck Mamba is an amapiano and house artist based in Belgium, with 60 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 15 more. Often billed alongside Bona Léa, Chinnamasta and DJ Polo. Next up: Berghain | Panorama Bar | Säule, Berlin on Fri 22 Jan.
 
@@ -26,4 +26,4 @@ Blck Mamba is an amapiano and house artist based in Belgium, with 60 gigs on sou
 
 Bona Léa, Chinnamasta, DJ Polo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blckmamba/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blckmamba/)*

@@ -1,6 +1,6 @@
 # Hep (CA)
 
-Hep (CA) is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Reverie at the Park, Toronto on Sat, 5 Dec 2026.
+Hep (CA) is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Reverie at the Park, Toronto on Sat, 5 Dec 2026.
 
 Hep (CA) is a house and disco artist, with 7 gigs on soundcheck across Toronto. Often billed alongside TESFAY, Blooma and AKWA. Next up: Reverie at the Park, Toronto on Sat 5 Dec.
 
@@ -23,4 +23,4 @@ Hep (CA) is a house and disco artist, with 7 gigs on soundcheck across Toronto. 
 
 TESFAY, Blooma, AKWA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hepca/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hepca/)*

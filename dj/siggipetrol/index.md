@@ -1,14 +1,15 @@
 # Siggi Petrol
 
-Siggi Petrol is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at elipamanoke, Leipzig on Sat, 12 Dec 2026.
+Siggi Petrol is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Sat, 12 Dec 2026.
 
-Siggi Petrol is a techno and trance artist based in Germany, with 35 gigs on soundcheck across Berlin and Leipzig. Often billed alongside SPLINTER, DJ STIMULA and Nienein. Next up: elipamanoke, Leipzig on Sat 12 Dec.
+Siggi Petrol is a techno and trance artist based in Germany, with 36 gigs on soundcheck across Berlin and Leipzig. Often billed alongside SPLINTER, Nienein and DJ STIMULA. Next up: elipamanoke, Leipzig on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | elipamanoke | Leipzig |
+| Thu, 31 Dec 2026 | elipamanoke | Leipzig |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Siggi Petrol is a techno and trance artist based in Germany, with 35 gigs on sou
 
 ## Shares bills with
 
-SPLINTER (2), DJ STIMULA, Nienein
+SPLINTER (2), Nienein, DJ STIMULA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/siggipetrol/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/siggipetrol/)*

@@ -1,6 +1,6 @@
 # Club NYX
 
-Club NYX is a music venue in Amsterdam with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "NYX & NEW: House of Chaos (NYE)" on Thu, 31 Dec 2026.
+Club NYX is a music venue in Amsterdam with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "NYX & NEW: House of Chaos (NYE)" on Thu, 31 Dec 2026.
 
 Club NYX is a music venue in Amsterdam listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. Reguliersdwarsstraat 42, 1017BM Amsterdam.
 
@@ -14,4 +14,4 @@ Club NYX is a music venue in Amsterdam listed on soundcheck. 1 upcoming gig. See
 
 Reguliersdwarsstraat 42, 1017BM Amsterdam, Amsterdam
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/club-nyx/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/club-nyx/)*

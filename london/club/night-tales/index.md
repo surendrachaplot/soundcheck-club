@@ -1,6 +1,6 @@
 # Night Tales
 
-Night Tales is a music venue in London with 31 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Night Tales: Carl Craig [All Night Long]" on Fri, 4 Dec 2026.
+Night Tales is a music venue in London with 31 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Night Tales: Carl Craig [All Night Long]" on Fri, 4 Dec 2026.
 
 Night Tales is a music venue in London listed on soundcheck. 31 upcoming gigs, with line-ups including A Guy Called Gerald, Andy Luff, Ant TC1 and Benji King and 2 more. See dates, start times and who's playing. 14 Bohemia Pl, London E8 1DU, United Kingdom.
 
@@ -23,4 +23,4 @@ Night Tales is a music venue in London listed on soundcheck. 31 upcoming gigs, w
 
 14 Bohemia Pl, London E8 1DU, United Kingdom, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/night-tales/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/night-tales/)*

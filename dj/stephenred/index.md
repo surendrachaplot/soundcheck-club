@@ -1,6 +1,6 @@
 # Stephen Red
 
-Stephen Red is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - INFO ON INSTAGRAM @RECOLLECTUNDERGROUND, Los Angeles on Thu, 10 Dec 2026.
+Stephen Red is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - INFO ON INSTAGRAM @RECOLLECTUNDERGROUND, Los Angeles on Thu, 10 Dec 2026.
 
 Stephen Red is a house and deep house artist, with 8 gigs on soundcheck across Los Angeles and Washington DC. Often billed alongside .Flag., Candywax and DJ Sexy Fresh. Next up: TBA - INFO ON INSTAGRAM @RECOLLECTUNDERGROUND, Los Angeles on Thu 10 Dec.
 
@@ -24,4 +24,4 @@ Stephen Red is a house and deep house artist, with 8 gigs on soundcheck across L
 
 .Flag., Candywax, DJ Sexy Fresh
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stephenred/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stephenred/)*

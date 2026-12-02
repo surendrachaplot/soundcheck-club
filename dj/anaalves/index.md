@@ -1,8 +1,8 @@
 # Ana Alves
 
-Ana Alves is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 5 Dec 2026.
+Ana Alves is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 5 Dec 2026.
 
-Ana Alves is a techno and house artist based in Spain, with 78 gigs on soundcheck across Barcelona, Berlin, Bucharest and London and 1 more. Often billed alongside Hayden F, Lola Kay and MRIYA. Next up: Razzmatazz, Barcelona on Sat 5 Dec.
+Ana Alves is a techno and house artist based in Spain, with 80 gigs on soundcheck across Barcelona, Berlin, Bucharest and London and 1 more. Often billed alongside Hayden F, Lola Kay and MRIYA. Next up: Razzmatazz, Barcelona on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,8 @@ Ana Alves is a techno and house artist based in Spain, with 78 gigs on soundchec
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Razzmatazz | Barcelona |
 | Fri, 11 Dec 2026 | The Bassement | Madrid |
+| Sat, 19 Dec 2026 | Seaseaclub Barcelona | Barcelona |
+| Fri, 15 Jan 2027 | INPUT High Fidelity Dance Club | Barcelona |
 
 ## Recently played
 
@@ -26,4 +28,4 @@ Ana Alves is a techno and house artist based in Spain, with 78 gigs on soundchec
 
 Hayden F, Lola Kay, MRIYA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anaalves/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anaalves/)*

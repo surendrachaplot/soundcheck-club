@@ -1,6 +1,6 @@
 # Punk Paradise
 
-Punk Paradise is a music venue in Paris with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "DISCO & RAW HOUSE" on Fri, 4 Dec 2026.
+Punk Paradise is a music venue in Paris with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "DISCO & RAW HOUSE" on Fri, 4 Dec 2026.
 
 Punk Paradise is a music venue in Paris listed on soundcheck. 2 upcoming gigs, with line-ups including DJ ASS TITS, Kriss (da-traxx recordings), Online Lipnem and Werfol. See dates, start times and who's playing. 44, rue de la Folie Méricourt, 75011 Paris, France.
 
@@ -15,4 +15,4 @@ Punk Paradise is a music venue in Paris listed on soundcheck. 2 upcoming gigs, w
 
 44, rue de la Folie Méricourt, 75011 Paris, France, Paris
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/punk-paradise/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/punk-paradise/)*

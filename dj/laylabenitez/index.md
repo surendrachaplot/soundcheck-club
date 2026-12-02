@@ -1,6 +1,6 @@
 # Layla Benitez
 
-Layla Benitez is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Brooklyn Pacha, New York City on Fri, 4 Dec 2026.
+Layla Benitez is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Brooklyn Pacha, New York City on Fri, 4 Dec 2026.
 
 Layla Benitez is a techno and house artist based in United States of America, with 169 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 37 more. Often billed alongside CamelPhat, Adriatique and Max Stern. Next up: Brooklyn Pacha, New York City on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Layla Benitez is a techno and house artist based in United States of America, wi
 
 CamelPhat, Adriatique, Max Stern
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laylabenitez/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laylabenitez/)*

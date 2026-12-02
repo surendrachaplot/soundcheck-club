@@ -1,6 +1,6 @@
 # Markus Suckut
 
-Markus Suckut is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at public records, New York City on Fri, 4 Dec 2026.
+Markus Suckut is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at public records, New York City on Fri, 4 Dec 2026.
 
 Markus Suckut is a techno and house artist based in Germany, with 25 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Boston and 9 more. Often billed alongside Temudo, Altinbas and Border One. Next up: public records, New York City on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Markus Suckut is a techno and house artist based in Germany, with 25 gigs on sou
 
 Temudo, Altinbas, Border One
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/markussuckut/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/markussuckut/)*

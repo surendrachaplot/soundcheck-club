@@ -1,6 +1,6 @@
 # AMORAL
 
-AMORAL is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at BASEMENT, New York City on Fri, 4 Dec 2026.
+AMORAL is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at BASEMENT, New York City on Fri, 4 Dec 2026.
 
 AMORAL is a techno and house artist based in Netherlands, with 184 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 47 more. Often billed alongside MARRØN, Rene Wise and Lobster (NL). Next up: BASEMENT, New York City on Fri 4 Dec.
 
@@ -32,4 +32,4 @@ AMORAL is a techno and house artist based in Netherlands, with 184 gigs on sound
 
 MARRØN, Rene Wise, Lobster (NL)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amoral/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amoral/)*

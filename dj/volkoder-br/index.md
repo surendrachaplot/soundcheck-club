@@ -1,6 +1,6 @@
 # Volkoder
 
-Volkoder is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Fri, 4 Dec 2026.
+Volkoder is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Fri, 4 Dec 2026.
 
 Volkoder is a house and tech house artist based in Brazil, with 28 gigs on soundcheck across Amsterdam, Austin, Belgium and Belgrade and 14 more. Often billed alongside Benwal, CamelPhat and KI/KI. Next up: Factory Town, Miami on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Volkoder is a house and tech house artist based in Brazil, with 28 gigs on sound
 
 Benwal, CamelPhat, KI/KI
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/volkoder-br/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/volkoder-br/)*

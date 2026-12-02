@@ -1,6 +1,6 @@
 # Platform Ronnie
 
-Platform Ronnie is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Solace, Melbourne on Thu, 3 Dec 2026.
+Platform Ronnie is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Solace, Melbourne on Thu, 3 Dec 2026.
 
 Platform Ronnie is a techno and house artist based in United Kingdom, with 4 gigs on soundcheck across Melbourne. Often billed alongside ADMINISTRATOR, Ana Teles and Ari (AU). Next up: Solace, Melbourne on Thu 3 Dec.
 
@@ -20,4 +20,4 @@ Platform Ronnie is a techno and house artist based in United Kingdom, with 4 gig
 
 ADMINISTRATOR, Ana Teles, Ari (AU)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/platformronnie/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/platformronnie/)*

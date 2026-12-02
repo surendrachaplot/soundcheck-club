@@ -1,8 +1,8 @@
 # THREECARDMONTY
 
-THREECARDMONTY is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Comfort Zone, Toronto on Fri, 4 Dec 2026.
+THREECARDMONTY is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Comfort Zone, Toronto on Fri, 4 Dec 2026.
 
-THREECARDMONTY is a techno and trance artist based in Canada, with 12 gigs on soundcheck across Toronto. Often billed alongside KILL 9 1, Maul and R4TS. Next up: The Comfort Zone, Toronto on Fri 4 Dec.
+THREECARDMONTY is a techno and trance artist based in Canada, with 13 gigs on soundcheck across Toronto. Often billed alongside KILL 9 1, Maul and R4TS. Next up: The Comfort Zone, Toronto on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ THREECARDMONTY is a techno and trance artist based in Canada, with 12 gigs on so
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | The Comfort Zone | Toronto |
 | Thu, 31 Dec 2026 | TBA | Toronto |
+| Sat, 6 Feb 2027 | TBA | Toronto |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ THREECARDMONTY is a techno and trance artist based in Canada, with 12 gigs on so
 
 KILL 9 1, Maul (2), R4TS
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/threecardmonty/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/threecardmonty/)*

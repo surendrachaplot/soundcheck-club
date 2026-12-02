@@ -1,8 +1,8 @@
 # QVEENS
 
-QVEENS is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Leighton's Farm, Auckland on Wed, 30 Dec 2026.
+QVEENS is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Leighton's Farm, Auckland on Wed, 30 Dec 2026.
 
-QVEENS is a house and tech house artist based in New Zealand, with 9 gigs on soundcheck across Auckland, Barcelona, Brighton and London. Often billed alongside Greg Churchill, James Foxx and Out Of Sorts. Next up: Leighton's Farm, Auckland on Wed 30 Dec.
+QVEENS is a house and techno artist based in New Zealand, with 9 gigs on soundcheck across Auckland, Barcelona, Brighton and London. Often billed alongside Greg Churchill, James Foxx and Out Of Sorts. Next up: Leighton's Farm, Auckland on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ QVEENS is a house and tech house artist based in New Zealand, with 9 gigs on sou
 
 Greg Churchill, James Foxx, Out Of Sorts
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/qveens/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/qveens/)*

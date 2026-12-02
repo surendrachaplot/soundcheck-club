@@ -1,6 +1,6 @@
 # COZi
 
-COZi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Haven, Byron Bay on Sat, 5 Dec 2026.
+COZi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Haven, Byron Bay on Sat, 5 Dec 2026.
 
 COZi is a house and techno artist based in Australia, with 45 gigs on soundcheck across Amsterdam, Barcelona, Belgrade and Berlin and 10 more. Often billed alongside Elijah Something, Sasha Milani and Aldonna. Next up: Haven, Byron Bay on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ COZi is a house and techno artist based in Australia, with 45 gigs on soundcheck
 
 Elijah Something, Sasha Milani, Aldonna
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cozi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cozi/)*

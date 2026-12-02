@@ -1,14 +1,13 @@
 # Andre McLeod
 
-Andre McLeod is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Débris, Tokyo on Wed, 2 Dec 2026.
+Andre McLeod is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Aoyama Tunnel, Tokyo on Thu, 3 Dec 2026.
 
-Andre McLeod is a house and techno artist based in Japan, with 114 gigs on soundcheck across Tokyo. Often billed alongside Aiko Inoue, Celter and Omar Santis. Next up: Débris, Tokyo on Wed 2 Dec.
+Andre McLeod is a house and techno artist based in Japan, with 114 gigs on soundcheck across Tokyo. Often billed alongside Aiko Inoue, Celter and Omar Santis. Next up: Aoyama Tunnel, Tokyo on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Débris | Tokyo |
 | Thu, 3 Dec 2026 | Aoyama Tunnel | Tokyo |
 
 ## Recently played
@@ -26,4 +25,4 @@ Andre McLeod is a house and techno artist based in Japan, with 114 gigs on sound
 
 Aiko Inoue, Celter, Omar Santis
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andremcleod/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andremcleod/)*

@@ -1,18 +1,17 @@
 # Uber Eats Music Hall
 
-Uber Eats Music Hall is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Nia Archives" on Tue, 1 Dec 2026.
+Uber Eats Music Hall is a music venue in Berlin with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Bonobo" on Thu, 11 Mar 2027.
 
-Uber Eats Music Hall is a music venue in Berlin listed on soundcheck. 2 upcoming gigs, with line-ups including Bonobo and Nia Archives. See dates, start times and who's playing. Uber Platz 2, 10243 Berlin.
+Uber Eats Music Hall is a music venue in Berlin listed on soundcheck. 1 upcoming gig, with line-ups including Bonobo. See dates, start times and who's playing. Uber Platz 2, 10243 Berlin.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Tue, 1 Dec 2026 | Nia Archives | Nia Archives |
 | Thu, 11 Mar 2027 | Bonobo | Bonobo |
 
 ## Address
 
 Uber Platz 2, 10243 Berlin, Berlin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/uber-eats-music-hall/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/uber-eats-music-hall/)*

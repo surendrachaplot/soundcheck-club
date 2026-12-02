@@ -1,6 +1,6 @@
 # Mar/us
 
-Mar/us is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at KREUZWERK, Berlin on Sat, 19 Dec 2026.
+Mar/us is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KREUZWERK, Berlin on Sat, 19 Dec 2026.
 
 Mar/us is a techno and house artist, with 112 gigs on soundcheck across Amsterdam, Athens, Bangkok and Beijing and 34 more. Often billed alongside Cristian Marras, BOYCA and Metaraph. Next up: KREUZWERK, Berlin on Sat 19 Dec.
 
@@ -27,4 +27,4 @@ Mar/us is a techno and house artist, with 112 gigs on soundcheck across Amsterda
 
 Cristian Marras, BOYCA, Metaraph
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marus/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marus/)*

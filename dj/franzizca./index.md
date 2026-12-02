@@ -1,6 +1,6 @@
 # Franzizca.
 
-Franzizca. is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at M.O.T, London on Fri, 4 Dec 2026.
+Franzizca. is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at M.O.T, London on Fri, 4 Dec 2026.
 
 Franzizca. is a techno and house artist based in Argentina, with 23 gigs on soundcheck across Barcelona, Berlin, Buenos Aires and London and 7 more. Often billed alongside Leena, tINI and Alarico. Next up: M.O.T, London on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Franzizca. is a techno and house artist based in Argentina, with 23 gigs on soun
 
 Leena, tINI, Alarico
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/franzizca./)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/franzizca./)*

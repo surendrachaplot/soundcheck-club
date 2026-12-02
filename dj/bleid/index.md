@@ -1,6 +1,6 @@
 # BLEID
 
-BLEID is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - ZABRA, Lisbon on Sat, 5 Dec 2026.
+BLEID is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - ZABRA, Lisbon on Sat, 5 Dec 2026.
 
 BLEID is a techno and house artist based in Portugal, with 44 gigs on soundcheck across Berlin, Leipzig, Lisbon and Munich and 2 more. Often billed alongside marum, Violet (PT) and Phoebe. Next up: TBA - ZABRA, Lisbon on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ BLEID is a techno and house artist based in Portugal, with 44 gigs on soundcheck
 
 marum, Violet (PT), Phoebe (1)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bleid/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bleid/)*

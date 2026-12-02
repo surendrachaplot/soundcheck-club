@@ -1,6 +1,6 @@
 # Victor Hugo
 
-Victor Hugo is a House and Electronica artist with 14 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Chica Club, Barcelona on Wed, 2 Dec 2026.
+Victor Hugo is a House and Electronica artist with 14 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Chica Club, Barcelona on Wed, 2 Dec 2026.
 
 Victor Hugo is a house and electronica artist based in Mexico, with 99 gigs on soundcheck across Barcelona, Ibiza, Madrid and Mexico City and 2 more. Often billed alongside INOFF, PINI and Eudald Selva. Next up: Chica Club, Barcelona on Wed 2 Dec.
 
@@ -36,4 +36,4 @@ Victor Hugo is a house and electronica artist based in Mexico, with 99 gigs on s
 
 INOFF, PINI, Eudald Selva
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/victorhugo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/victorhugo/)*

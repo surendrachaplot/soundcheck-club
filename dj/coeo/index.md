@@ -1,13 +1,14 @@
 # COEO
 
-COEO is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Paloma, Barcelona on Fri, 18 Dec 2026.
+COEO is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Fri, 4 Dec 2026.
 
-COEO is a house and disco artist based in Germany, with 114 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 31 more. Often billed alongside Kapote, Gee Lane and Athlete Whippet. Next up: La Paloma, Barcelona on Fri 18 Dec.
+COEO is a house and disco artist based in Germany, with 115 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 31 more. Often billed alongside Kapote, Gee Lane and Athlete Whippet. Next up: SISSI'S Amsterdam, Amsterdam on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | SISSI'S Amsterdam | Amsterdam |
 | Fri, 18 Dec 2026 | La Paloma | Barcelona |
 | Sat, 19 Dec 2026 | Sacré | Paris |
 
@@ -26,4 +27,4 @@ COEO is a house and disco artist based in Germany, with 114 gigs on soundcheck a
 
 Kapote, Gee Lane, Athlete Whippet
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/coeo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/coeo/)*

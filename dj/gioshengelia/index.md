@@ -1,14 +1,14 @@
 # Gio Shengelia
 
-Gio Shengelia is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 21 Nov 2026. Next at TBA, Los Angeles on Fri, 20 Nov 2026.
+Gio Shengelia is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mtkvarze, Tbilisi on Fri, 4 Dec 2026.
 
-Gio Shengelia is a house and techno artist based in Georgia, with 177 gigs on soundcheck across Berlin, Dubai, Los Angeles and New York City and 3 more. Often billed alongside Sevda, SUMO and Tomma. Next up: TBA, Los Angeles on Fri 20 Nov.
+Gio Shengelia is a house and techno artist based in Georgia, with 178 gigs on soundcheck across Berlin, Dubai, Los Angeles and New York City and 3 more. Often billed alongside Sevda, SUMO and Tomma. Next up: Mtkvarze, Tbilisi on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 20 Nov 2026 | TBA | Los Angeles |
+| Fri, 4 Dec 2026 | Mtkvarze | Tbilisi |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Gio Shengelia is a house and techno artist based in Georgia, with 177 gigs on so
 
 Sevda, SUMO, Tomma
 
-*Updated Sat, 21 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/gioshengelia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gioshengelia/)*

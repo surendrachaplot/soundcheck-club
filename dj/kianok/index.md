@@ -1,6 +1,6 @@
 # Kian OK
 
-Kian OK is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Cobalt Studios, Newcastle on Fri, 11 Dec 2026.
+Kian OK is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cobalt Studios, Newcastle on Fri, 11 Dec 2026.
 
 Kian OK is a house and techno artist based in United Kingdom, with 41 gigs on soundcheck across Amsterdam, Berlin, Ghent and London and 6 more. Often billed alongside Kyle Toole, Picasso and Bowyer. Next up: Cobalt Studios, Newcastle on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Kian OK is a house and techno artist based in United Kingdom, with 41 gigs on so
 
 Kyle Toole, Picasso, Bowyer
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kianok/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kianok/)*

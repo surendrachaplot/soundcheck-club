@@ -1,6 +1,6 @@
 # bart ender
 
-bart ender is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at MONKEY LOVE, Warsaw on Sat, 5 Dec 2026.
+bart ender is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at MONKEY LOVE, Warsaw on Sat, 5 Dec 2026.
 
 bart ender is a house and tech house artist based in Poland, with 52 gigs on soundcheck across Krakow, Poznan, Warsaw and Wroclaw. Often billed alongside Schmeltzer, bielak and Taan. Next up: MONKEY LOVE, Warsaw on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ bart ender is a house and tech house artist based in Poland, with 52 gigs on sou
 
 Schmeltzer, bielak, Taan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bartender/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bartender/)*

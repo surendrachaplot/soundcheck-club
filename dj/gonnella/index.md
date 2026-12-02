@@ -1,6 +1,6 @@
 # Gonnella
 
-Gonnella is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
+Gonnella is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
 
 Gonnella is a techno and acid artist based in Italy, with 11 gigs on soundcheck across Berlin and Florence. Often billed alongside Nik Gonnella, STIC and Amo (IT). Next up: Lokschuppen Berlin, Berlin on Sun 13 Dec.
 
@@ -25,4 +25,4 @@ Gonnella is a techno and acid artist based in Italy, with 11 gigs on soundcheck 
 
 Nik Gonnella, STIC, Amo (IT)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gonnella/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gonnella/)*

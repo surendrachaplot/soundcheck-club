@@ -1,6 +1,6 @@
 # Krokant
 
-Krokant is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at elipamanoke, Leipzig on Fri, 18 Dec 2026.
+Krokant is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Fri, 18 Dec 2026.
 
 Krokant is a house and techno artist based in Germany, with 10 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Lea Chuga, CosmiKat and Libra. Next up: elipamanoke, Leipzig on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Krokant is a house and techno artist based in Germany, with 10 gigs on soundchec
 
 Lea Chuga, CosmiKat, Libra
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krokant/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krokant/)*

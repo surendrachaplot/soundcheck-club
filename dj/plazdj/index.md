@@ -1,14 +1,13 @@
 # plazdj
 
-plazdj is a Minimal and Techno artist with 21 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Culture Cafe, Bangkok on Wed, 2 Dec 2026.
+plazdj is a Minimal and Techno artist with 20 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Culture Cafe, Bangkok on Mon, 7 Dec 2026.
 
-plazdj is a minimal and techno artist based in Thailand, with 440 gigs on soundcheck across Bangkok. Often billed alongside Funkpheno, Yoongying and Krit Su. Next up: Culture Cafe, Bangkok on Wed 2 Dec.
+plazdj is a minimal and techno artist based in Thailand, with 440 gigs on soundcheck across Bangkok. Often billed alongside Funkpheno, Yoongying and Krit Su. Next up: Culture Cafe, Bangkok on Mon 7 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Culture Cafe | Bangkok |
 | Mon, 7 Dec 2026 | Culture Cafe | Bangkok |
 | Wed, 9 Dec 2026 | Culture Cafe | Bangkok |
 | Sat, 12 Dec 2026 | Culture Cafe | Bangkok |
@@ -20,6 +19,7 @@ plazdj is a minimal and techno artist based in Thailand, with 440 gigs on soundc
 | Mon, 28 Dec 2026 | Culture Cafe | Bangkok |
 | Wed, 30 Dec 2026 | Culture Cafe | Bangkok |
 | Thu, 31 Dec 2026 | Culture Cafe | Bangkok |
+| Mon, 4 Jan 2027 | Culture Cafe | Bangkok |
 
 ## Recently played
 
@@ -36,4 +36,4 @@ plazdj is a minimal and techno artist based in Thailand, with 440 gigs on soundc
 
 Funkpheno, Yoongying, Krit Su
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/plazdj/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/plazdj/)*

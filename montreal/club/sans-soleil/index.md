@@ -1,6 +1,6 @@
 # Sans Soleil
 
-Sans Soleil is a music venue in Montreal with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "moodswings" on Sun, 6 Dec 2026.
+Sans Soleil is a music venue in Montreal with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "moodswings" on Sun, 6 Dec 2026.
 
 Sans Soleil is a music venue in Montreal listed on soundcheck. 2 upcoming gigs, with line-ups including CMD, Emil Paquin, Jean Pascal Groove and Lia Plutonic and 1 more. See dates, start times and who's playing. 1002 Rue Saint-Urbain (Basement), Montreal, Quebec H2Z 1K6.
 
@@ -15,4 +15,4 @@ Sans Soleil is a music venue in Montreal listed on soundcheck. 2 upcoming gigs, 
 
 1002 Rue Saint-Urbain (Basement), Montreal, Quebec H2Z 1K6, Montreal
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/sans-soleil/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/sans-soleil/)*

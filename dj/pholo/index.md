@@ -1,17 +1,19 @@
 # Pholo
 
-Pholo is a Bass and Grime artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at ILLUM, Shanghai on Sat, 28 Nov 2026.
+Pholo is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at M.O.T, London on Fri, 22 Jan 2027.
 
-Pholo is a bass and grime artist based in United Kingdom, with 21 gigs on soundcheck across Beijing, Birmingham, London and Los Angeles and 6 more. Often billed alongside Real Tears, illequal and .Cheka. Next up: ILLUM, Shanghai on Sat 28 Nov.
+Pholo is a bass and techno artist based in United Kingdom, with 23 gigs on soundcheck across Beijing, Birmingham, London and Los Angeles and 6 more. Often billed alongside 0akley, Jossy Mitsu and Kibo. Next up: M.O.T, London on Fri 22 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | ILLUM | Shanghai |
+| Fri, 22 Jan 2027 | M.O.T | London |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
+- ILLUM, Shanghai · Sat, 28 Nov 2026
 - Club Shaft, Tohoku · Wed, 25 Nov 2026
 - Saloon, Tokyo · Sun, 22 Nov 2026
 - Saloon, Tokyo · Sun, 22 Nov 2026
@@ -19,10 +21,9 @@ Pholo is a bass and grime artist based in United Kingdom, with 21 gigs on soundc
 - TBA, London · Fri, 5 Jun 2026
 - Hare & Hounds, Birmingham · Sat, 28 Mar 2026
 - XLR, Manchester · Fri, 6 Mar 2026
-- Movers, Nottingham · Thu, 6 Nov 2025
 
 ## Shares bills with
 
-Real Tears, illequal, .Cheka
+0akley, Jossy Mitsu, Kibo
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/pholo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pholo/)*

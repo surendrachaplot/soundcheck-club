@@ -1,6 +1,6 @@
 # Leo (2)
 
-Leo (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Roof 175, Frankfurt on Sat, 26 Dec 2026.
+Leo (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Roof 175, Frankfurt on Sat, 26 Dec 2026.
 
 Leo is a techno and house artist, with 25 gigs on soundcheck across Athens, Bali, Bucharest and Budapest and 14 more. Often billed alongside Daro, DeGuzman and Penelope. Next up: Roof 175, Frankfurt on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Leo is a techno and house artist, with 25 gigs on soundcheck across Athens, Bali
 
 Daro, DeGuzman, Penelope (2)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leo-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leo-2/)*

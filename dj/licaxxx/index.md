@@ -1,8 +1,8 @@
 # Licaxxx
 
-Licaxxx is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at club asia, Tokyo on Fri, 4 Dec 2026.
+Licaxxx is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at club asia, Tokyo on Fri, 4 Dec 2026.
 
-Licaxxx is a house and techno artist based in Japan, with 104 gigs on soundcheck across Chengdu, Hanoi, Hong Kong and Kyoto and 7 more. Often billed alongside kengotaki, FELINE (JP) and JUN INAGAWA. Next up: club asia, Tokyo on Fri 4 Dec.
+Licaxxx is a house and techno artist based in Japan, with 105 gigs on soundcheck across Chengdu, Hanoi, Hong Kong and Kyoto and 7 more. Often billed alongside JUN INAGAWA, kengotaki and FELINE (JP). Next up: club asia, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Licaxxx is a house and techno artist based in Japan, with 104 gigs on soundcheck
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | club asia | Tokyo |
 | Wed, 9 Dec 2026 | DJ Bar Bridge | Tokyo |
+| Thu, 10 Dec 2026 | MIDNIGHT EAST | Tokyo |
 | Sat, 12 Dec 2026 | WOMB | Tokyo |
 
 ## Recently played
@@ -25,6 +26,6 @@ Licaxxx is a house and techno artist based in Japan, with 104 gigs on soundcheck
 
 ## Shares bills with
 
-kengotaki, FELINE (JP), JUN INAGAWA
+JUN INAGAWA, kengotaki, FELINE (JP)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/licaxxx/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/licaxxx/)*

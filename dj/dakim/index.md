@@ -1,6 +1,6 @@
 # Dakim
 
-Dakim is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at teller, Seoul on Sat, 26 Dec 2026.
+Dakim is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at teller, Seoul on Sat, 26 Dec 2026.
 
 Dakim is a house and tech house artist based in South Korea, with 25 gigs on soundcheck across Seoul. Often billed alongside .2ndfloor, Jongho and Kibum. Next up: teller, Seoul on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Dakim is a house and tech house artist based in South Korea, with 25 gigs on sou
 
 .2ndfloor, Jongho, Kibum
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dakim/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dakim/)*

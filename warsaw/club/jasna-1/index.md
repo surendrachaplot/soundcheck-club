@@ -1,8 +1,8 @@
 # Jasna 1
 
-Jasna 1 is a music venue in Warsaw with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "J1 | Shadows: Andy Martin, Costanza, Feral LIVE, MKO" on Fri, 4 Dec 2026.
+Jasna 1 is a music venue in Warsaw with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "J1 | Shadows: Andy Martin, Costanza, Feral LIVE, MKO" on Fri, 4 Dec 2026.
 
-Jasna 1 is a music venue in Warsaw listed on soundcheck. 8 upcoming gigs, with line-ups including Andy Martin, Archypness, Contakt and Costanza and 2 more. See dates, start times and who's playing. Jasna 1, 00-013 Warszawa.
+Jasna 1 is a music venue in Warsaw listed on soundcheck. 9 upcoming gigs, with line-ups including Andy Martin, Archypness, Contakt and Costanza and 2 more. See dates, start times and who's playing. Jasna 1, 00-013 Warszawa.
 
 ## What's on
 
@@ -10,6 +10,7 @@ Jasna 1 is a music venue in Warsaw listed on soundcheck. 8 upcoming gigs, with l
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | J1 / Shadows: Andy Martin, Costanza, Feral LIVE, MKO | Andy Martin, Costanza, Feral, MKO (PL) |
 | Sat, 5 Dec 2026 | J1 - Solar Flare: Evian Christ | Evian Christ, Kilarska, dogheadsurigeri, yerbby |
+| Fri, 11 Dec 2026 | GENᴷ - Joanna Kuchta, DJ MARIA., Konduku | DJ MARIA., Joanna Kuchta, Kondrat, Konduku, Lucyd, Monster |
 | Sat, 12 Dec 2026 | J1 - weeeirdos x PAXXX: LOLSNAKE, Phase Fatale, PAWEL | LOLSNAKE, PAWEL (PL), Phase Fatale |
 | Fri, 18 Dec 2026 | J1 - HUMAN DYNAMICS x SWITCH | Contakt, Danté, Fadi Mohem, Humain, Lotus Reaction, Marcal, Milena Glowacka |
 | Sat, 19 Dec 2026 | J1 - Héctor Oaks, MAGDALENA MAY, MATRIX3K | Héctor Oaks, MAGDALENA MAY, MATRIX3K |
@@ -21,4 +22,4 @@ Jasna 1 is a music venue in Warsaw listed on soundcheck. 8 upcoming gigs, with l
 
 Jasna 1, 00-013 Warszawa, Warsaw
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/warsaw/club/jasna-1/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/warsaw/club/jasna-1/)*

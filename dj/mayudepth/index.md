@@ -1,8 +1,8 @@
 # MAYUDEPTH
 
-MAYUDEPTH is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bonobo, Tokyo on Sun, 13 Dec 2026.
+MAYUDEPTH is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bonobo, Tokyo on Sun, 13 Dec 2026.
 
-MAYUDEPTH is a techno and house artist based in Japan, with 130 gigs on soundcheck across Berlin, Hong Kong, Kanto and Kyoto and 7 more. Often billed alongside the2$, Mars89 and TEI TEI. Next up: Bonobo, Tokyo on Sun 13 Dec.
+MAYUDEPTH is a techno and house artist based in Japan, with 131 gigs on soundcheck across Berlin, Hong Kong, Kanto and Kyoto and 7 more. Often billed alongside the2$, Mars89 and TEI TEI. Next up: Bonobo, Tokyo on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ MAYUDEPTH is a techno and house artist based in Japan, with 130 gigs on soundche
 | --- | --- | --- |
 | Sun, 13 Dec 2026 | Bonobo | Tokyo |
 | Fri, 25 Dec 2026 | VENT | Tokyo |
+| Fri, 15 Jan 2027 | club asia | Tokyo |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ MAYUDEPTH is a techno and house artist based in Japan, with 130 gigs on soundche
 
 the2$, Mars89, TEI TEI
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mayudepth/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mayudepth/)*

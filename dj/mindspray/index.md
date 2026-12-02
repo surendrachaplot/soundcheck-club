@@ -1,6 +1,6 @@
 # Mindspray
 
-Mindspray is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bolero, Seoul on Sat, 5 Dec 2026.
+Mindspray is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bolero, Seoul on Sat, 5 Dec 2026.
 
 Mindspray is a club and bass artist based in South Korea, with 21 gigs on soundcheck across Seoul. Often billed alongside DJ Soulscape, ANDOW and DJ Co.kr. Next up: Bolero, Seoul on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Mindspray is a club and bass artist based in South Korea, with 21 gigs on soundc
 
 DJ Soulscape, ANDOW, DJ Co.kr
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mindspray/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mindspray/)*

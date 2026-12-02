@@ -1,13 +1,14 @@
 # Hito
 
-Hito is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Duel Club, Naples on Sat, 19 Dec 2026.
+Hito is a Tech House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Fri, 18 Dec 2026.
 
-Hito is a tech house and techno artist based in Japan, with 53 gigs on soundcheck across Barcelona, Berlin, Bologna and Frankfurt and 10 more. Often billed alongside Dub Tiger, Alex Bohemien and Artslaves. Next up: Duel Club, Naples on Sat 19 Dec.
+Hito is a tech house and techno artist based in Japan, with 54 gigs on soundcheck across Barcelona, Berlin, Bologna and Frankfurt and 10 more. Often billed alongside Dub Tiger, Alex Bohemien and Artslaves. Next up: WOMB, Tokyo on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 18 Dec 2026 | WOMB | Tokyo |
 | Sat, 19 Dec 2026 | Duel Club | Naples |
 
 ## Recently played
@@ -25,4 +26,4 @@ Hito is a tech house and techno artist based in Japan, with 53 gigs on soundchec
 
 Dub Tiger, Alex Bohemien, Artslaves
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hito/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hito/)*

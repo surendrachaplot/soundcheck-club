@@ -1,6 +1,6 @@
 # Magico.
 
-Magico. is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Department.en, Seoul on Sat, 5 Dec 2026.
+Magico. is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Department.en, Seoul on Sat, 5 Dec 2026.
 
 Magico. is a techno and house artist based in South Korea, with 60 gigs on soundcheck across Bali, Barcelona, Beijing and Berlin and 17 more. Often billed alongside Antwork, Minkyu and .2ndfloor. Next up: Department.en, Seoul on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Magico. is a techno and house artist based in South Korea, with 60 gigs on sound
 
 Antwork, Minkyu, .2ndfloor
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/magico-kr/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/magico-kr/)*

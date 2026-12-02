@@ -1,6 +1,6 @@
 # kengotaki
 
-kengotaki is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Circus Osaka, Osaka on Thu, 3 Dec 2026.
+kengotaki is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Circus Osaka, Osaka on Thu, 3 Dec 2026.
 
 kengotaki is a house and techno artist based in Japan, with 189 gigs on soundcheck across Kansai, Kyushu, Okinawa and Osaka and 2 more. Often billed alongside r1ku, SAMO (JP) and YUVIE. Next up: Circus Osaka, Osaka on Thu 3 Dec.
 
@@ -30,4 +30,4 @@ kengotaki is a house and techno artist based in Japan, with 189 gigs on soundche
 
 r1ku, SAMO (JP), YUVIE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kengotaki/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kengotaki/)*

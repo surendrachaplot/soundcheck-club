@@ -1,6 +1,6 @@
 # Nakano Heavysick Zero
 
-Nakano Heavysick Zero is a music venue in Tokyo with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "LABORATORY 368" on Fri, 4 Dec 2026.
+Nakano Heavysick Zero is a music venue in Tokyo with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "LABORATORY 368" on Fri, 4 Dec 2026.
 
 Nakano Heavysick Zero is a music venue in Tokyo listed on soundcheck. 4 upcoming gigs, with line-ups including Dev/Null, GATERROR, goreshit and Goth-Trad and 2 more. See dates, start times and who's playing. 5Chome-41-8,Nakano,Nakano-ku,Tokyo.
 
@@ -17,4 +17,4 @@ Nakano Heavysick Zero is a music venue in Tokyo listed on soundcheck. 4 upcoming
 
 5Chome-41-8,Nakano,Nakano-ku,Tokyo, Tokyo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/nakano-heavysick-zero/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/nakano-heavysick-zero/)*

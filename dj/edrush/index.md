@@ -1,13 +1,14 @@
 # Ed Rush
 
-Ed Rush is a Drum & Bass and Jungle artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Parque de las Ciencias, Puerto-rico on Sat, 5 Dec 2026.
+Ed Rush is a Drum & Bass and Jungle artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Rock Country MKE, Milwaukee on Fri, 4 Dec 2026.
 
-Ed Rush is a drum & bass and jungle artist based in United Kingdom, with 77 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Bali and 37 more. Often billed alongside Optical, Audio and Black Sun Empire. Next up: Parque de las Ciencias, Puerto Rico on Sat 5 Dec.
+Ed Rush is a drum & bass and jungle artist based in United Kingdom, with 78 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Bali and 38 more. Often billed alongside Optical, Audio and Black Sun Empire. Next up: Rock Country MKE, Milwaukee on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Rock Country MKE | Milwaukee |
 | Sat, 5 Dec 2026 | Parque de las Ciencias | Puerto-rico |
 | Fri, 11 Dec 2026 | TBA - B17 Art Complex | Bogotá |
 | Sat, 30 Jan 2027 | Moon Club | Bristol |
@@ -29,4 +30,4 @@ Ed Rush is a drum & bass and jungle artist based in United Kingdom, with 77 gigs
 
 Optical, Audio, Black Sun Empire
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edrush/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edrush/)*

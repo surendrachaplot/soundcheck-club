@@ -1,13 +1,14 @@
 # DANAE
 
-DANAE is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Hoppetosse, Berlin on Sat, 6 Feb 2027.
+DANAE is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Soul SKG, Thessaloniki on Sat, 5 Dec 2026.
 
-DANAE is a house and techno artist based in Italy, with 50 gigs on soundcheck across Amsterdam, Berlin, Bratislava and Buenos Aires and 10 more. Often billed alongside Fabrizio Sala, Dario Lem and Enrico Vivaldi. Next up: Hoppetosse, Berlin on Sat 6 Feb.
+DANAE is a house and techno artist based in Italy, with 51 gigs on soundcheck across Amsterdam, Berlin, Bratislava and Buenos Aires and 11 more. Often billed alongside Fabrizio Sala, Dario Lem and Enrico Vivaldi. Next up: Soul SKG, Thessaloniki on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Soul SKG | Thessaloniki |
 | Sat, 6 Feb 2027 | Hoppetosse | Berlin |
 
 ## Recently played
@@ -25,4 +26,4 @@ DANAE is a house and techno artist based in Italy, with 50 gigs on soundcheck ac
 
 Fabrizio Sala, Dario Lem, Enrico Vivaldi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danae-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danae-2/)*

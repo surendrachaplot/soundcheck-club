@@ -1,6 +1,6 @@
 # esile
 
-esile is a Ambient and Downtempo artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bar Datcha, Montreal on Fri, 18 Dec 2026.
+esile is a Ambient and Downtempo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Datcha, Montreal on Fri, 18 Dec 2026.
 
 esile is an ambient and downtempo artist based in Canada, with 13 gigs on soundcheck across Berlin, Montreal and Quebec City. Often billed alongside Gabrielle Rose, Macrosoft and Victoire. Next up: Bar Datcha, Montreal on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ esile is an ambient and downtempo artist based in Canada, with 13 gigs on soundc
 
 Gabrielle Rose, Macrosoft, Victoire
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/esile/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/esile/)*

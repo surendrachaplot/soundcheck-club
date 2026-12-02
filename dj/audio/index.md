@@ -1,16 +1,18 @@
 # Audio
 
-Audio is a Drum & Bass and Experimental artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Parque de las Ciencias, Puerto-rico on Sat, 5 Dec 2026.
+Audio is a Drum & Bass and Experimental artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Rock Country MKE, Milwaukee on Fri, 4 Dec 2026.
 
-Audio is a drum & bass and experimental artist based in United Kingdom, with 42 gigs on soundcheck across Amsterdam, Atlanta, Berlin and Bogotá and 22 more. Often billed alongside Ed Rush, Optical and Pythius. Next up: Parque de las Ciencias, Puerto Rico on Sat 5 Dec.
+Audio is a drum & bass and experimental artist based in United Kingdom, with 44 gigs on soundcheck across Amsterdam, Atlanta, Berlin and Bogotá and 24 more. Often billed alongside Ed Rush, Optical and Pythius. Next up: Rock Country MKE, Milwaukee on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Rock Country MKE | Milwaukee |
 | Sat, 5 Dec 2026 | Parque de las Ciencias | Puerto-rico |
 | Fri, 11 Dec 2026 | TBA - B17 Art Complex | Bogotá |
 | Sun, 13 Dec 2026 | Lunchbox | Atlanta |
+| Sat, 20 Mar 2027 | B90 | Gdansk |
 
 ## Recently played
 
@@ -27,4 +29,4 @@ Audio is a drum & bass and experimental artist based in United Kingdom, with 42 
 
 Ed Rush, Optical, Pythius
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/audio/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/audio/)*

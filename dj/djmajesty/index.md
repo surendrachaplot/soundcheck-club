@@ -1,6 +1,6 @@
 # DJ Majesty
 
-DJ Majesty is a Tech House and Afro House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Steel Yard, London on Sat, 26 Dec 2026.
+DJ Majesty is a Tech House and Afro House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Steel Yard, London on Sat, 26 Dec 2026.
 
 DJ Majesty is a tech house and afro house artist based in United Kingdom, with 89 gigs on soundcheck across London and Midlands. Often billed alongside Jerome Six, JAYDAA and Steven Cee. Next up: The Steel Yard, London on Sat 26 Dec.
 
@@ -28,4 +28,4 @@ DJ Majesty is a tech house and afro house artist based in United Kingdom, with 8
 
 Jerome Six, JAYDAA, Steven Cee
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmajesty/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmajesty/)*

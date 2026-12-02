@@ -1,8 +1,8 @@
 # Kyrist
 
-Kyrist is a Drum & Bass and Jungle artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fuchs2, Prague on Sat, 5 Dec 2026.
+Kyrist is a Drum & Bass and Jungle artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fuchs2, Prague on Sat, 5 Dec 2026.
 
-Kyrist is a drum & bass and jungle artist based in United Kingdom, with 56 gigs on soundcheck across Amsterdam, Auckland, Berlin and Brighton and 15 more. Often billed alongside Visionobi, SP:MC and Calyx. Next up: Fuchs2, Prague on Sat 5 Dec.
+Kyrist is a drum & bass and jungle artist based in United Kingdom, with 57 gigs on soundcheck across Amsterdam, Auckland, Berlin and Brighton and 15 more. Often billed alongside Visionobi, SP:MC and Calyx. Next up: Fuchs2, Prague on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Kyrist is a drum & bass and jungle artist based in United Kingdom, with 56 gigs 
 | Fri, 11 Dec 2026 | Onyx (E1) | London |
 | Sat, 12 Dec 2026 | SIX Feet Under | Cardiff |
 | Sat, 30 Jan 2027 | fabric | London |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
@@ -28,4 +29,4 @@ Kyrist is a drum & bass and jungle artist based in United Kingdom, with 56 gigs 
 
 Visionobi, SP:MC, Calyx
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kyrist/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kyrist/)*

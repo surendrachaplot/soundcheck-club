@@ -1,6 +1,6 @@
 # DJ Optimism
 
-DJ Optimism is a Garage and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ark (Melb), Melbourne on Sat, 5 Dec 2026.
+DJ Optimism is a Garage and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ark (Melb), Melbourne on Sat, 5 Dec 2026.
 
 DJ Optimism is a garage and house artist based in Australia, with 20 gigs on soundcheck across Melbourne. Often billed alongside dozie, Caleb Jay and Charlie Shell. Next up: ark (Melb), Melbourne on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ DJ Optimism is a garage and house artist based in Australia, with 20 gigs on sou
 
 dozie, Caleb Jay, Charlie Shell
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djoptimism/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djoptimism/)*

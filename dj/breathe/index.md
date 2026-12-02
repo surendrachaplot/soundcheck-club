@@ -1,6 +1,6 @@
 # Breathe
 
-Breathe is a House and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hillhead Bookclub, Glasgow on Sat, 26 Dec 2026.
+Breathe is a House and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hillhead Bookclub, Glasgow on Sat, 26 Dec 2026.
 
 Breathe is a house and bass artist based in United Kingdom, with 18 gigs on soundcheck across Edinburgh and Glasgow. Often billed alongside Jamie Gunn, Robbie and Carmen Baía. Next up: Hillhead Bookclub, Glasgow on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ Breathe is a house and bass artist based in United Kingdom, with 18 gigs on soun
 
 Jamie Gunn, Robbie, Carmen Baía
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/breathe/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/breathe/)*

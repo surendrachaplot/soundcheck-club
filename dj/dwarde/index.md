@@ -1,8 +1,8 @@
 # Dwarde
 
-Dwarde is a Jungle and Drum & Bass artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Under Bron, Stockholm on Sat, 5 Dec 2026.
+Dwarde is a Jungle and Drum & Bass artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Under Bron, Stockholm on Sat, 5 Dec 2026.
 
-Dwarde is a jungle and drum & bass artist based in United Kingdom, with 126 gigs on soundcheck across Amsterdam, Antwerp, Belgrade and Berlin and 28 more. Often billed alongside Tim Reaper, Coco Bryce and Sully. Next up: Under Bron, Stockholm on Sat 5 Dec.
+Dwarde is a jungle and drum & bass artist based in United Kingdom, with 127 gigs on soundcheck across Amsterdam, Antwerp, Belgrade and Berlin and 28 more. Often billed alongside Tim Reaper, Coco Bryce and Sully. Next up: Under Bron, Stockholm on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Dwarde is a jungle and drum & bass artist based in United Kingdom, with 126 gigs
 | Sat, 5 Dec 2026 | Under Bron | Stockholm |
 | Thu, 10 Dec 2026 | Planet Wax | London |
 | Fri, 29 Jan 2027 | The Cause | London |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Dwarde is a jungle and drum & bass artist based in United Kingdom, with 126 gigs
 
 Tim Reaper, Coco Bryce, Sully
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dwarde/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dwarde/)*

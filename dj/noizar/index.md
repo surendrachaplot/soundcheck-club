@@ -1,14 +1,13 @@
 # Noizar
 
-Noizar is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location, Washington DC on Sat, 5 Dec 2026.
+Noizar is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at UMI, Brussels on Sat, 12 Dec 2026.
 
-Noizar is a techno and house artist based in Ukraine, with 136 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 45 more. Often billed alongside Shakolin, Karine and Marie K. Next up: TBA - Secret Location, Washington DC on Sat 5 Dec.
+Noizar is a techno and house artist based in Ukraine, with 135 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 44 more. Often billed alongside Shakolin, Karine and Marie K. Next up: UMI, Brussels on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 5 Dec 2026 | TBA - Secret Location | Washington DC |
 | Sat, 12 Dec 2026 | UMI | Brussels |
 | Sat, 13 Feb 2027 | Palais | London |
 | Thu, 26 Aug 2027 | The Garden Tisno | Croatia |
@@ -28,4 +27,4 @@ Noizar is a techno and house artist based in Ukraine, with 136 gigs on soundchec
 
 Shakolin, Karine, Marie K (1)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noizar/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noizar/)*

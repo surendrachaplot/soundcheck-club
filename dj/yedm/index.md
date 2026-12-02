@@ -1,6 +1,6 @@
 # YËDM
 
-YËDM is a Trance and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lokschuppen Berlin, Berlin on Fri, 4 Dec 2026.
+YËDM is a Trance and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Fri, 4 Dec 2026.
 
 YËDM is a trance and techno artist based in Germany, with 73 gigs on soundcheck across Barcelona, Berlin, Cologne and Hannover and 5 more. Often billed alongside Amøn, Cobb Douglas and FEROTONINO. Next up: Lokschuppen Berlin, Berlin on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ YËDM is a trance and techno artist based in Germany, with 73 gigs on soundcheck
 
 Amøn, Cobb Douglas, FEROTONINO
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yedm/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yedm/)*

@@ -1,6 +1,6 @@
 # PAVEL__
 
-PAVEL__ is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Aaja Basement, London on Fri, 11 Dec 2026.
+PAVEL__ is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Aaja Basement, London on Fri, 11 Dec 2026.
 
 PAVEL__ is a techno and electro artist based in Romania, with 7 gigs on soundcheck across London. Often billed alongside DELARA, Jonas Lesitoc and Modlar. Next up: Aaja Basement, London on Fri 11 Dec.
 
@@ -23,4 +23,4 @@ PAVEL__ is a techno and electro artist based in Romania, with 7 gigs on soundche
 
 DELARA, Jonas Lesitoc, Modlar
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pavel__/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pavel__/)*

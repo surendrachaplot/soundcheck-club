@@ -1,14 +1,15 @@
 # LP Giobbi
 
-LP Giobbi is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ZeyZey, Miami on Wed, 2 Dec 2026.
+LP Giobbi is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ZeyZey, Miami on Wed, 2 Dec 2026.
 
-LP Giobbi is a house and techno artist based in United States of America, with 181 gigs on soundcheck across Amsterdam, Athens, Auckland and Austin and 54 more. Often billed alongside DJ Tennis, AMÉMÉ and Purple Disco Machine. Next up: ZeyZey, Miami on Wed 2 Dec.
+LP Giobbi is a house and techno artist based in United States of America, with 182 gigs on soundcheck across Amsterdam, Athens, Auckland and Austin and 54 more. Often billed alongside DJ Tennis, AMÉMÉ and Purple Disco Machine. Next up: ZeyZey, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 2 Dec 2026 | ZeyZey | Miami |
+| Wed, 2 Dec 2026 | Toejam Backlot | Miami |
 | Sun, 6 Dec 2026 | Factory Town | Miami |
 | Fri, 1 Jan 2027 | Radius | Chicago |
 | Wed, 31 Mar 2027 | Treefort Music Hall | Idaho |
@@ -28,4 +29,4 @@ LP Giobbi is a house and techno artist based in United States of America, with 1
 
 DJ Tennis, AMÉMÉ, Purple Disco Machine
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lpgiobbi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lpgiobbi/)*

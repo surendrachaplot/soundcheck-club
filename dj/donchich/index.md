@@ -1,6 +1,6 @@
 # Don Chich
 
-Don Chich is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at teller, Seoul on Fri, 11 Dec 2026.
+Don Chich is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at teller, Seoul on Fri, 11 Dec 2026.
 
 Don Chich is a techno and tech house artist based in Australia, with 18 gigs on soundcheck across Hong Kong, Lyon, Melbourne and Rome and 1 more. Often billed alongside Carl H, Hannah D and Lewba. Next up: teller, Seoul on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Don Chich is a techno and tech house artist based in Australia, with 18 gigs on 
 
 Carl H, Hannah D, Lewba
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donchich/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donchich/)*

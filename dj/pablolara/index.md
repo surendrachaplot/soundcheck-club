@@ -1,13 +1,14 @@
 # Pablo Lara
 
-Pablo Lara is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - La dirección de la fiesta será enviada a los correos electronicos asociados a la compra el 31/12 a las 11:00hrs., Mexico City on Thu, 31 Dec 2026.
+Pablo Lara is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Versalles 64, Mexico City on Sat, 5 Dec 2026.
 
-Pablo Lara is a techno and house artist based in Mexico, with 72 gigs on soundcheck across Madrid and Mexico City. Often billed alongside Eliel Capa, Enya Botello and Portugal. Next up: TBA - La dirección de la fiesta será enviada a los correos electronicos asociados a la compra el 31/12 a las 11:00hrs., Mexico City on Thu 31 Dec.
+Pablo Lara is a techno and house artist based in Mexico, with 73 gigs on soundcheck across Madrid and Mexico City. Often billed alongside Eliel Capa, Enya Botello and Portugal. Next up: Versalles 64, Mexico City on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Versalles 64 | Mexico City |
 | Thu, 31 Dec 2026 | TBA - La dirección de la fiesta será enviada a los correos electronicos asociados a la compra el 31/12 a las 11:00hrs. | Mexico City |
 
 ## Recently played
@@ -25,4 +26,4 @@ Pablo Lara is a techno and house artist based in Mexico, with 72 gigs on soundch
 
 Eliel Capa, Enya Botello, Portugal
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pablolara/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pablolara/)*

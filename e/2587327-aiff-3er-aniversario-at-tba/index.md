@@ -1,6 +1,6 @@
 # AIFF 3er Aniversario at TBA
 
-AIFF 3er Aniversario at TBA on Sat 16 Jan, Mexico City. 1 artist: deBasement. Experimental and Club. See the line-up on soundcheck.
+AIFF 3er Aniversario at TBA on Sat 16 Jan, Mexico City. 2 artists: deBasement and u.r.trax. Experimental and Club. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,5 +11,6 @@ AIFF 3er Aniversario at TBA on Sat 16 Jan, Mexico City. 1 artist: deBasement. Ex
 ## Line-up
 
 - deBasement
+- u.r.trax
 
 *Source: [soundcheck](https://soundcheck.club/e/2587327-aiff-3er-aniversario-at-tba/)*

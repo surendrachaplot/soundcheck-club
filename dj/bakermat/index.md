@@ -1,6 +1,6 @@
 # Bakermat
 
-Bakermat is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at New City Gas, Montreal on Thu, 31 Dec 2026.
+Bakermat is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at New City Gas, Montreal on Thu, 31 Dec 2026.
 
 Bakermat is a house and electro artist based in Netherlands, with 40 gigs on soundcheck across Amsterdam, Austin, Boston and Copenhagen and 12 more. Often billed alongside CASSIMM, Chromeo and Kaskade. Next up: New City Gas, Montreal on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Bakermat is a house and electro artist based in Netherlands, with 40 gigs on sou
 
 CASSIMM, Chromeo, Kaskade
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bakermat/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bakermat/)*

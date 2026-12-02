@@ -1,6 +1,6 @@
 # Casa Kobrae
 
-Casa Kobrae is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Blue Room, Montreal on Sat, 26 Dec 2026.
+Casa Kobrae is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Blue Room, Montreal on Sat, 26 Dec 2026.
 
 Casa Kobrae is a techno and bass artist based in Canada, with 60 gigs on soundcheck across Montreal, Quebec City and Toronto. Often billed alongside JASHIM, Katamina and nastygloss. Next up: Blue Room, Montreal on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Casa Kobrae is a techno and bass artist based in Canada, with 60 gigs on soundch
 
 JASHIM, Katamina, nastygloss
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/casakobrae/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/casakobrae/)*

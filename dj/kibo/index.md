@@ -1,14 +1,16 @@
 # Kibo
 
-Kibo is a Grime and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Pustervik, Gothenburg on Fri, 11 Dec 2026.
+Kibo is a Grime and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pustervik, Gothenburg on Fri, 11 Dec 2026.
 
-Kibo is a grime and electro artist based in United Kingdom, with 24 gigs on soundcheck across Brighton, Glasgow, Gothenburg and London and 5 more. Often billed alongside M.I.C (The Master of Inane Conversation), ISO YSO and CHAMBER45. Next up: Pustervik, Gothenburg on Fri 11 Dec.
+Kibo is a grime and techno artist based in United Kingdom, with 26 gigs on soundcheck across Brighton, Glasgow, Gothenburg and London and 5 more. Often billed alongside M.I.C (The Master of Inane Conversation), ISO YSO and Neffa-T. Next up: Pustervik, Gothenburg on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Pustervik | Gothenburg |
+| Fri, 22 Jan 2027 | M.O.T | London |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
@@ -23,6 +25,6 @@ Kibo is a grime and electro artist based in United Kingdom, with 24 gigs on soun
 
 ## Shares bills with
 
-M.I.C (The Master of Inane Conversation), ISO YSO, CHAMBER45
+M.I.C (The Master of Inane Conversation), ISO YSO, Neffa-T
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kibo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kibo/)*

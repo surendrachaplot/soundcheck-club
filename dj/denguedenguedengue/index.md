@@ -1,14 +1,15 @@
 # Dengue Dengue Dengue
 
-Dengue Dengue Dengue is a Latin Bass and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at BAR Inc, Osaka on Fri, 4 Dec 2026.
+Dengue Dengue Dengue is a Latin Bass and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at BAR Inc, Osaka on Fri, 4 Dec 2026.
 
-Dengue Dengue Dengue is a latin bass and bass artist based in Germany, with 63 gigs on soundcheck across Amsterdam, Barcelona, Bergen and Berlin and 22 more. Often billed alongside Florentino, Basy Tropikalne and Phran. Next up: BAR Inc, Osaka on Fri 4 Dec.
+Dengue Dengue Dengue is a latin bass and house artist based in Germany, with 64 gigs on soundcheck across Amsterdam, Barcelona, Bergen and Berlin and 22 more. Often billed alongside Florentino, Basy Tropikalne and Phran. Next up: BAR Inc, Osaka on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | BAR Inc | Osaka |
+| Sat, 5 Dec 2026 | club asia | Tokyo |
 | Sat, 27 Feb 2027 | ALICE | Copenhagen |
 
 ## Recently played
@@ -26,4 +27,4 @@ Dengue Dengue Dengue is a latin bass and bass artist based in Germany, with 63 g
 
 Florentino, Basy Tropikalne, Phran
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/denguedenguedengue/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/denguedenguedengue/)*

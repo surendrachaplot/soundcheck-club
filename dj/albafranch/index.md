@@ -1,6 +1,6 @@
 # Alba Franch
 
-Alba Franch is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Distillery, Leipzig on Fri, 4 Dec 2026.
+Alba Franch is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Distillery, Leipzig on Fri, 4 Dec 2026.
 
 Alba Franch is a techno and trance artist based in Spain, with 158 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 23 more. Often billed alongside davyboi, Gerardo Niva and Cleopard2000. Next up: Distillery, Leipzig on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Alba Franch is a techno and trance artist based in Spain, with 158 gigs on sound
 
 davyboi, Gerardo Niva, Cleopard2000
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/albafranch/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/albafranch/)*

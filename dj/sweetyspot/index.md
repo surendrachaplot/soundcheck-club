@@ -1,6 +1,6 @@
 # Sweetyspot
 
-Sweetyspot is a Electro and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sekta Selekta, Krakow on Fri, 11 Dec 2026.
+Sweetyspot is a Electro and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sekta Selekta, Krakow on Fri, 11 Dec 2026.
 
 Sweetyspot is an electro and minimal artist based in Ukraine, with 14 gigs on soundcheck across Krakow and Warsaw. Often billed alongside Nadezh No, Badalian and user228322. Next up: Sekta Selekta, Krakow on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Sweetyspot is an electro and minimal artist based in Ukraine, with 14 gigs on so
 
 Nadezh No, Badalian, user228322
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sweetyspot/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sweetyspot/)*

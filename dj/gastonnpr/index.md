@@ -1,6 +1,6 @@
 # Gaston Npr
 
-Gaston Npr is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Soul SKG, Thessaloniki on Fri, 18 Dec 2026.
+Gaston Npr is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Soul SKG, Thessaloniki on Fri, 18 Dec 2026.
 
 Gaston Npr is a techno and industrial artist based in Greece, with 23 gigs on soundcheck across Athens and Thessaloniki. Often billed alongside Bighi, Celestia and ANNĒ. Next up: Soul SKG, Thessaloniki on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Gaston Npr is a techno and industrial artist based in Greece, with 23 gigs on so
 
 Bighi, Celestia, ANNĒ
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gastonnpr/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gastonnpr/)*

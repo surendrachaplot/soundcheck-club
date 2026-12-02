@@ -1,6 +1,6 @@
 # Daniel Jaramillo
 
-Daniel Jaramillo is a Minimal and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Minimal Bar, Berlin on Sat, 5 Dec 2026.
+Daniel Jaramillo is a Minimal and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Minimal Bar, Berlin on Sat, 5 Dec 2026.
 
 Daniel Jaramillo is a minimal and deep house artist based in Ecuador, with 63 gigs on soundcheck across Berlin and Paris. Often billed alongside DAZA, Culo Sucio and Marko Cardona. Next up: Minimal Bar, Berlin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Daniel Jaramillo is a minimal and deep house artist based in Ecuador, with 63 gi
 
 DAZA, Culo Sucio, Marko Cardona
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danieljaramillo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danieljaramillo/)*

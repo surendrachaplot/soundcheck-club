@@ -1,13 +1,14 @@
 # Dr Banana
 
-Dr Banana is a House and Garage artist with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tramshed, Cardiff on Sat, 5 Dec 2026.
+Dr Banana is a House and Garage artist with 13 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tramshed, Cardiff on Sat, 5 Dec 2026.
 
-Dr Banana is a house and garage artist based in United Kingdom, with 278 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Belfast and 52 more. Often billed alongside Laidlaw, Melody RA+RE and The Ghost. Next up: Tramshed, Cardiff on Sat 5 Dec.
+Dr Banana is a house and garage artist based in United Kingdom, with 279 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Belfast and 52 more. Often billed alongside Laidlaw, Melody RA+RE and The Ghost. Next up: Tramshed, Cardiff on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Tramshed | Cardiff |
 | Sat, 5 Dec 2026 | Tramshed | Cardiff |
 | Fri, 11 Dec 2026 | Fidelity Studio | Dublin |
 | Sat, 19 Dec 2026 | Depot Mayfield | Manchester |
@@ -19,7 +20,6 @@ Dr Banana is a house and garage artist based in United Kingdom, with 278 gigs on
 | Fri, 5 Mar 2027 | Sub Club | Glasgow |
 | Sat, 6 Mar 2027 | The Biscuit Factory | Edinburgh |
 | Thu, 10 Jun 2027 | Carreglwyd Estate | West-wales |
-| Thu, 22 Jul 2027 | Great Fulford | West-wales |
 
 ## Recently played
 
@@ -36,4 +36,4 @@ Dr Banana is a house and garage artist based in United Kingdom, with 278 gigs on
 
 Laidlaw, Melody RA+RE, The Ghost
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drbanana/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drbanana/)*

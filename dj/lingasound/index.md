@@ -1,6 +1,6 @@
 # Linga Sound
 
-Linga Sound is a Jazz and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Grub Records, Sheffield on Fri, 4 Dec 2026.
+Linga Sound is a Jazz and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Grub Records, Sheffield on Fri, 4 Dec 2026.
 
 Linga Sound is a jazz and house artist based in United Kingdom, with 16 gigs on soundcheck across Sheffield. Often billed alongside Nonna Fab, Joi La Frique and Andrea Montalto. Next up: Grub Records, Sheffield on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Linga Sound is a jazz and house artist based in United Kingdom, with 16 gigs on 
 
 Nonna Fab, Joi La Frique, Andrea Montalto
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lingasound/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lingasound/)*

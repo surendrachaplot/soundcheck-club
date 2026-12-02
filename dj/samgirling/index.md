@@ -1,6 +1,6 @@
 # Sam Girling
 
-Sam Girling is a House and Garage artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Phonox, London on Thu, 10 Dec 2026.
+Sam Girling is a House and Garage artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Phonox, London on Thu, 10 Dec 2026.
 
 Sam Girling is a house and garage artist based in United Kingdom, with 52 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 17 more. Often billed alongside LAMMER, Y U QT and Angel D'lite. Next up: Phonox, London on Thu 10 Dec.
 
@@ -28,4 +28,4 @@ Sam Girling is a house and garage artist based in United Kingdom, with 52 gigs o
 
 LAMMER, Y U QT, Angel D'lite
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samgirling/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samgirling/)*

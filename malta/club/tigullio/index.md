@@ -1,18 +1,17 @@
 # Tigullio
 
-Tigullio is a music venue in Malta with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "BOUNCE Thibo Verbeke All Night Long" on Sat, 28 Nov 2026.
+Tigullio is a music venue in Malta with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "HIGHPHASE - LAST DANCE OF 2026" on Sat, 12 Dec 2026.
 
-Tigullio is a music venue in Malta listed on soundcheck. 2 upcoming gigs, with line-ups including Abdy, Adel dj and Thibo Verbeke. See dates, start times and who's playing. Spinola Bay, Stj1161 San Giljan.
+Tigullio is a music venue in Malta listed on soundcheck. 1 upcoming gig, with line-ups including 2B and Maya B. See dates, start times and who's playing. Spinola Bay, Stj1161 San Giljan.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | BOUNCE Thibo Verbeke All Night Long | Thibo Verbeke |
-| Sat, 28 Nov 2026 | ESCAPE THE MATRIX | Abdy, Adel dj |
+| Sat, 12 Dec 2026 | HIGHPHASE - LAST DANCE OF 2026 | 2B (1), Maya B |
 
 ## Address
 
 Spinola Bay, Stj1161 San Giljan, Malta
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/malta/club/tigullio/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/malta/club/tigullio/)*

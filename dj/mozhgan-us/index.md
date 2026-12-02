@@ -1,14 +1,15 @@
 # Mozhgan
 
-Mozhgan is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Pony, Seattle on Sat, 12 Dec 2026.
+Mozhgan is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pony, Seattle on Sat, 12 Dec 2026.
 
-Mozhgan is a techno and acid artist based in United States of America, with 100 gigs on soundcheck across Amsterdam, Austin, Bali and Baltimore and 24 more. Often billed alongside Solar, BMG and Carlos Souffront. Next up: Pony, Seattle on Sat 12 Dec.
+Mozhgan is a techno and acid artist based in United States of America, with 101 gigs on soundcheck across Amsterdam, Austin, Bali and Baltimore and 24 more. Often billed alongside Solar, BMG and Carlos Souffront. Next up: Pony, Seattle on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Pony | Seattle |
+| Thu, 24 Dec 2026 | F8 1192 Folsom | San Francisco/Oakland |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Mozhgan is a techno and acid artist based in United States of America, with 100 
 
 Solar, BMG, Carlos Souffront
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mozhgan-us/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mozhgan-us/)*

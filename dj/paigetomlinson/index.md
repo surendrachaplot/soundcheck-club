@@ -1,6 +1,6 @@
 # Paige Tomlinson
 
-Paige Tomlinson is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Index, Dublin on Fri, 4 Dec 2026.
+Paige Tomlinson is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Index, Dublin on Fri, 4 Dec 2026.
 
 Paige Tomlinson is a house and techno artist based in United Kingdom, with 179 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Austin and 42 more. Often billed alongside Prunk, Kyle Starkey and L.P. Rhythm. Next up: Index, Dublin on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Paige Tomlinson is a house and techno artist based in United Kingdom, with 179 g
 
 Prunk, Kyle Starkey, L.P. Rhythm
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paigetomlinson/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paigetomlinson/)*

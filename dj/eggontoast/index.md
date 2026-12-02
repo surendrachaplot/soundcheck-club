@@ -1,6 +1,6 @@
 # Egg On Toast
 
-Egg On Toast is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Electric Pizza Shop, Manchester on Sat, 19 Dec 2026.
+Egg On Toast is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Electric Pizza Shop, Manchester on Sat, 19 Dec 2026.
 
 Egg On Toast is a techno and house artist based in United Kingdom, with 38 gigs on soundcheck across London, Manchester and Sheffield. Often billed alongside MARACUYá, THT GRL and Aiden Francis. Next up: Electric Pizza Shop, Manchester on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Egg On Toast is a techno and house artist based in United Kingdom, with 38 gigs 
 
 MARACUYá, THT GRL, Aiden Francis
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eggontoast/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eggontoast/)*

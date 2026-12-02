@@ -1,6 +1,6 @@
 # Mia Mao
 
-Mia Mao is a music venue in Paris with 15 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Grand Theft Auto VI: A Night With Justice" on Thu, 3 Dec 2026.
+Mia Mao is a music venue in Paris with 15 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Grand Theft Auto VI: A Night With Justice" on Thu, 3 Dec 2026.
 
 Mia Mao is a music venue in Paris listed on soundcheck. 15 upcoming gigs, with line-ups including 999999999, ADB (FR), AEREA and Alex Nantaya and 2 more. See dates, start times and who's playing. 12a rue Ella Fitzgerald, 75019, Paris, FRANCE.
 
@@ -11,7 +11,7 @@ Mia Mao is a music venue in Paris listed on soundcheck. 15 upcoming gigs, with l
 | Thu, 3 Dec 2026 | Grand Theft Auto VI: A Night With Justice | Justice |
 | Fri, 4 Dec 2026 | Atw Showcase: Interplanetary Criminal & More | Camille Doe, Interplanetary Criminal, Lefblom, Main Phase |
 | Sat, 5 Dec 2026 | Get In Step X Critical: Mefjus, Simula, Enei B2b Kasra… | Enei, Kasra, Mefjus, SMG (UK), Simula, Waeys |
-| Thu, 10 Dec 2026 | 2222 // Dj Angel B2b KAMA, Mona, Goth Girls & More | Christie, DJ Angel (1), KAMA, M O N A (US) |
+| Thu, 10 Dec 2026 | 2222 // Dj Angel B2b KAMA, Mona, Goth Girls & More | Christie, DJ Angel (1), KAMA, Mona (2) |
 | Fri, 11 Dec 2026 | LYCANTHROPIE: Manu Le Malin, Ophidian, IN5OLENCE &MORE | Manu Le Malin, Ophidian, Stazma The Junglechrist |
 | Sat, 12 Dec 2026 | CONNECT: Carl Craig, DJ T-1000, Jacklyn & PARAMIDA | Carl Craig, DJ T-1000, Jacklyn, PARAMIDA |
 | Thu, 17 Dec 2026 | Orka: Alex Nantaya, VESPERA, UMBREE, | Alex Nantaya |
@@ -23,4 +23,4 @@ Mia Mao is a music venue in Paris listed on soundcheck. 15 upcoming gigs, with l
 
 12a rue Ella Fitzgerald, 75019, Paris, FRANCE, Paris
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/mia-mao/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/mia-mao/)*

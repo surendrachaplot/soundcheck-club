@@ -1,13 +1,14 @@
 # Claramonte
 
-Claramonte is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sensorium, Berlin on Wed, 16 Dec 2026.
+Claramonte is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at City Hall, Barcelona on Wed, 9 Dec 2026.
 
-Claramonte is a techno and tech house artist based in Spain, with 20 gigs on soundcheck across Barcelona, Berlin, Dublin and Mallorca and 1 more. Often billed alongside Leo Cotrozo, ARDZ. and Alex TB. Next up: Sensorium, Berlin on Wed 16 Dec.
+Claramonte is a techno and tech house artist based in Spain, with 21 gigs on soundcheck across Barcelona, Berlin, Dublin and Mallorca and 1 more. Often billed alongside Leo Cotrozo, ANDHRAY and ARDZ.. Next up: City Hall, Barcelona on Wed 9 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 9 Dec 2026 | City Hall | Barcelona |
 | Wed, 16 Dec 2026 | Sensorium | Berlin |
 
 ## Recently played
@@ -23,6 +24,6 @@ Claramonte is a techno and tech house artist based in Spain, with 20 gigs on sou
 
 ## Shares bills with
 
-Leo Cotrozo, ARDZ., Alex TB
+Leo Cotrozo, ANDHRAY, ARDZ.
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/claramonte/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/claramonte/)*

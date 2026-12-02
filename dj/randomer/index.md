@@ -1,6 +1,6 @@
 # Randomer
 
-Randomer is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Centrum Wystawienniczo Kongresowe, Poland on Sat, 5 Dec 2026.
+Randomer is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Centrum Wystawienniczo Kongresowe, Poland on Sat, 5 Dec 2026.
 
 Randomer is a techno and trance artist based in United Kingdom, with 102 gigs on soundcheck across Amsterdam, Atlanta, Austin and Barcelona and 53 more. Often billed alongside Perc, AADJA and Anetha. Next up: Centrum Wystawienniczo Kongresowe, Poland on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Randomer is a techno and trance artist based in United Kingdom, with 102 gigs on
 
 Perc, AADJA, Anetha
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/randomer/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/randomer/)*

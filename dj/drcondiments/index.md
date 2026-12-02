@@ -1,6 +1,6 @@
 # Dr. Condiments
 
-Dr. Condiments is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Capers Thornbury, Melbourne on Sat, 5 Dec 2026.
+Dr. Condiments is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Capers Thornbury, Melbourne on Sat, 5 Dec 2026.
 
 Dr. Condiments is a house and balearic artist based in Australia, with 25 gigs on soundcheck across Melbourne. Often billed alongside Floss Dogg, Kgomotso and Ones/Casual Dance. Next up: Capers Thornbury, Melbourne on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Dr. Condiments is a house and balearic artist based in Australia, with 25 gigs o
 
 Floss Dogg, Kgomotso, Ones/Casual Dance
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drcondiments/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drcondiments/)*

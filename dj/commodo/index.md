@@ -1,6 +1,6 @@
 # Commodo
 
-Commodo is a Dubstep and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Hidden, Manchester on Fri, 5 Feb 2027.
+Commodo is a Dubstep and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hidden, Manchester on Fri, 5 Feb 2027.
 
 Commodo is a dubstep and bass artist based in United Kingdom, with 59 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brighton and 24 more. Often billed alongside Kahn, Amy Kisnorbo and Neffa-T. Next up: Hidden, Manchester on Fri 5 Feb.
 
@@ -25,4 +25,4 @@ Commodo is a dubstep and bass artist based in United Kingdom, with 59 gigs on so
 
 Kahn, Amy Kisnorbo, Neffa-T
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/commodo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/commodo/)*

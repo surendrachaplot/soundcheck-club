@@ -1,6 +1,6 @@
 # Edward
 
-Edward is a House and Minimal artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
+Edward is a House and Minimal artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
 
 Edward is a house and minimal artist based in Germany, with 149 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 38 more. Often billed alongside Konstantin, Leafar Legov and Yamour. Next up: The Pickle, Miami on Thu 3 Dec.
 
@@ -32,4 +32,4 @@ Edward is a house and minimal artist based in Germany, with 149 gigs on soundche
 
 Konstantin, Leafar Legov, Yamour
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edward/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edward/)*

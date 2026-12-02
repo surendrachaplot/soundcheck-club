@@ -1,13 +1,14 @@
 # Bambi (FR)
 
-Bambi (FR) is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Macadam, Nantes on Sun, 6 Dec 2026.
+Bambi (FR) is a Techno and Trance artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location (near Frankfurter Allee), Berlin on Wed, 2 Dec 2026.
 
-Bambi (FR) is a techno and trance artist based in France, with 94 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 23 more. Often billed alongside Lastvuska, GTI and Jolly (FR). Next up: Macadam, Nantes on Sun 6 Dec.
+Bambi (FR) is a techno and trance artist based in France, with 95 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 23 more. Often billed alongside Lastvuska, GTI and Jolly (FR). Next up: TBA - Secret Location (near Frankfurter Allee), Berlin on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 2 Dec 2026 | TBA - Secret Location (near Frankfurter Allee) | Berlin |
 | Sun, 6 Dec 2026 | Macadam | Nantes |
 | Fri, 18 Dec 2026 | Cadavra | Madrid |
 | Thu, 31 Dec 2026 | The Loco Klub | Bristol |
@@ -31,4 +32,4 @@ Bambi (FR) is a techno and trance artist based in France, with 94 gigs on soundc
 
 Lastvuska, GTI, Jolly (FR)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bambi-fr/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bambi-fr/)*

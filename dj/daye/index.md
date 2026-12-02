@@ -1,6 +1,6 @@
 # DAYE.
 
-DAYE. is a Footwork and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mood Ring, New York City on Sat, 12 Dec 2026.
+DAYE. is a Footwork and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mood Ring, New York City on Sat, 12 Dec 2026.
 
 DAYE. is a footwork and house artist based in United States of America, with 12 gigs on soundcheck across New York City. Often billed alongside Arielle Lana, DJ Manny and GEOTHEORY. Next up: Mood Ring, New York City on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ DAYE. is a footwork and house artist based in United States of America, with 12 
 
 Arielle Lana, DJ Manny, GEOTHEORY
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daye/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daye/)*

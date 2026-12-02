@@ -1,6 +1,6 @@
 # Tear of Joy
 
-Tear of Joy is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Gallery, London on Thu, 10 Dec 2026.
+Tear of Joy is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gallery, London on Thu, 10 Dec 2026.
 
 Tear of Joy is a techno and house artist based in United Kingdom, with 37 gigs on soundcheck across Amsterdam, Budapest and London. Often billed alongside Nic Cammelli, STRAY SON and LUNÄTICO (IT). Next up: Gallery, London on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Tear of Joy is a techno and house artist based in United Kingdom, with 37 gigs o
 
 Nic Cammelli, STRAY SON, LUNÄTICO (IT)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tearofjoy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tearofjoy/)*

@@ -1,6 +1,6 @@
 # Lamaani
 
-Lamaani is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Delgalleria - Espa, Helsinki on Sat, 5 Dec 2026.
+Lamaani is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Delgalleria - Espa, Helsinki on Sat, 5 Dec 2026.
 
 Lamaani is a techno and house artist based in Finland, with 4 gigs on soundcheck across Helsinki. Often billed alongside P o B, Upi and Charlotte Lion. Next up: Delgalleria - Espa, Helsinki on Sat 5 Dec.
 
@@ -20,4 +20,4 @@ Lamaani is a techno and house artist based in Finland, with 4 gigs on soundcheck
 
 P o B, Upi, Charlotte Lion
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lamaani/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lamaani/)*

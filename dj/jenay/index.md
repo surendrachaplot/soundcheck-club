@@ -1,6 +1,6 @@
 # Jenay
 
-Jenay is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Beat Boutique, Hamburg on Sat, 5 Dec 2026.
+Jenay is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Beat Boutique, Hamburg on Sat, 5 Dec 2026.
 
 Jenay is a techno artist, with 11 gigs on soundcheck across Berlin and Hamburg. Often billed alongside DJ Blockflöte 2000, PASSA and SAIDEX. Next up: Beat Boutique, Hamburg on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Jenay is a techno artist, with 11 gigs on soundcheck across Berlin and Hamburg. 
 
 DJ Blockflöte 2000, PASSA, SAIDEX
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jenay/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jenay/)*

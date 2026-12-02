@@ -1,6 +1,6 @@
 # kimmah
 
-kimmah is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - JOLOKO, Kuala Lumpur on Sat, 12 Dec 2026.
+kimmah is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - JOLOKO, Kuala Lumpur on Sat, 12 Dec 2026.
 
 kimmah is a techno and electro artist based in Netherlands, with 97 gigs on soundcheck across Amsterdam, Beijing, Belgrade and Berlin and 19 more. Often billed alongside Faustin (NL), Marsman and Slimfit. Next up: TBA - JOLOKO, Kuala Lumpur on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ kimmah is a techno and electro artist based in Netherlands, with 97 gigs on soun
 
 Faustin (NL), Marsman, Slimfit
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kimmah/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kimmah/)*

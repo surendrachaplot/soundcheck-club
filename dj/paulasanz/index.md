@@ -1,6 +1,6 @@
 # Paula Sanz
 
-Paula Sanz is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Mon, 21 Dec 2026.
+Paula Sanz is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Mon, 21 Dec 2026.
 
 Paula Sanz is a techno and acid artist based in Spain, with 61 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Budapest and 3 more. Often billed alongside SOLE DOSI, Dolce Potente and Marthial. Next up: Tresor / Globus, Berlin on Mon 21 Dec.
 
@@ -26,4 +26,4 @@ Paula Sanz is a techno and acid artist based in Spain, with 61 gigs on soundchec
 
 SOLE DOSI, Dolce Potente, Marthial
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulasanz/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulasanz/)*

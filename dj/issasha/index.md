@@ -1,6 +1,6 @@
 # Issasha
 
-Issasha is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Dual, Bangkok on Sat, 26 Dec 2026.
+Issasha is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Dual, Bangkok on Sat, 26 Dec 2026.
 
 Issasha is an electro and house artist based in Thailand, with 78 gigs on soundcheck across Bangkok, Ho Chi Minh City and Hong Kong. Often billed alongside DJ Krit Morton, Yoongying and bunnyman.dogs. Next up: Dual, Bangkok on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Issasha is an electro and house artist based in Thailand, with 78 gigs on soundc
 
 DJ Krit Morton, Yoongying, bunnyman.dogs
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/issasha/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/issasha/)*

@@ -1,6 +1,6 @@
 # Vy Tran
 
-Vy Tran is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Distillery, Leipzig on Thu, 31 Dec 2026.
+Vy Tran is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Distillery, Leipzig on Thu, 31 Dec 2026.
 
 Vy Tran is a techno and house artist based in Germany, with 49 gigs on soundcheck across Berlin, Dresden, Düsseldorf and Hamburg and 5 more. Often billed alongside Black Mirror Park, Hanna Baertig and Reka Zalan. Next up: Distillery, Leipzig on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Vy Tran is a techno and house artist based in Germany, with 49 gigs on soundchec
 
 Black Mirror Park, Hanna Baertig, Reka Zalan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vytran/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vytran/)*

@@ -1,13 +1,14 @@
 # Dina Summer
 
-Dina Summer is a New Wave and EBM artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hole44, Berlin on Fri, 5 Feb 2027.
+Dina Summer is a New Wave and EBM artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Santiago on Sat, 5 Dec 2026.
 
-Dina Summer is a new wave and ebm artist based in Germany, with 21 gigs on soundcheck across Berlin, Bogotá, Bologna and Frankfurt and 9 more. Often billed alongside Local Suicide, Kalipo and Skelesys. Next up: Hole44, Berlin on Fri 5 Feb.
+Dina Summer is a new wave and ebm artist based in Germany, with 22 gigs on soundcheck across Berlin, Bogotá, Bologna and Frankfurt and 10 more. Often billed alongside Local Suicide, Kalipo and Skelesys. Next up: TBA, Santiago on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | TBA | Santiago |
 | Fri, 5 Feb 2027 | Hole44 | Berlin |
 | Fri, 12 Feb 2027 | Paard | Netherlands |
 
@@ -26,4 +27,4 @@ Dina Summer is a new wave and ebm artist based in Germany, with 21 gigs on sound
 
 Local Suicide, Kalipo, Skelesys
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dinasummer/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dinasummer/)*

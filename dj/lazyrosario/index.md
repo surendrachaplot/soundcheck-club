@@ -1,6 +1,6 @@
 # Lazy Rosario
 
-Lazy Rosario is a Guaracha and Reggaeton artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ÆDEN, Berlin on Fri, 4 Dec 2026.
+Lazy Rosario is a Guaracha and Reggaeton artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Fri, 4 Dec 2026.
 
 Lazy Rosario is a guaracha and reggaeton artist based in Spain, with 15 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Isa GT, MALAGÜERA and Linapary. Next up: ÆDEN, Berlin on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Lazy Rosario is a guaracha and reggaeton artist based in Spain, with 15 gigs on 
 
 Isa GT, MALAGÜERA, Linapary
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lazyrosario/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lazyrosario/)*

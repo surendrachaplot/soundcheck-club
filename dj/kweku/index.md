@@ -1,19 +1,19 @@
 # Kweku
 
-Kweku is a Club and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Trenta Formiche, Rome on Tue, 1 Dec 2026.
+Kweku is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mood Ring, New York City on Wed, 9 Dec 2026.
 
-Kweku is a club and techno artist based in United States of America, with 33 gigs on soundcheck across Milan, New York City and Rome. Often billed alongside Petal, Connector and Délé. Next up: Trenta Formiche, Rome on Tue 1 Dec.
+Kweku is a club and techno artist based in United States of America, with 33 gigs on soundcheck across Milan, New York City and Rome. Often billed alongside Petal, Connector and Délé. Next up: Mood Ring, New York City on Wed 9 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Tue, 1 Dec 2026 | Trenta Formiche | Rome |
 | Wed, 9 Dec 2026 | Mood Ring | New York City |
 | Fri, 18 Dec 2026 | Paragon | New York City |
 
 ## Recently played
 
+- Trenta Formiche, Rome · Tue, 1 Dec 2026
 - Bene Bene, Milan · Sat, 28 Nov 2026
 - Mood Ring, New York City · Wed, 4 Nov 2026
 - TBA - Brooklyn, New York City · Sat, 24 Oct 2026
@@ -21,10 +21,9 @@ Kweku is a club and techno artist based in United States of America, with 33 gig
 - ErF Studios, New York City · Sat, 29 Aug 2026
 - Bossa Nova Civic Club, New York City · Sat, 23 May 2026
 - Mood Ring, New York City · Wed, 8 Apr 2026
-- Mood Ring, New York City · Thu, 15 Jan 2026
 
 ## Shares bills with
 
 Petal, Connector, Délé
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kweku/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kweku/)*

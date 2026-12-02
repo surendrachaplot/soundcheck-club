@@ -1,6 +1,6 @@
 # The Ghost
 
-The Ghost is a House and Tech House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Distrikt, Leeds on Sat, 5 Dec 2026.
+The Ghost is a House and Tech House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Distrikt, Leeds on Sat, 5 Dec 2026.
 
 The Ghost is a house and tech house artist based in United Kingdom, with 191 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bordeaux and 45 more. Often billed alongside Gene On Earth, Dr Banana and Coast 2 Coast. Next up: Distrikt, Leeds on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ The Ghost is a house and tech house artist based in United Kingdom, with 191 gig
 
 Gene On Earth, Dr Banana, Coast 2 Coast
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theghost/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theghost/)*

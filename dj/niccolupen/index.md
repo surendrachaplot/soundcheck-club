@@ -1,6 +1,6 @@
 # Nicco Lupen
 
-Nicco Lupen is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bar v Krymský, Prague on Sat, 23 Jan 2027.
+Nicco Lupen is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar v Krymský, Prague on Sat, 23 Jan 2027.
 
 Nicco Lupen is a house and tech house artist based in Italy, with 43 gigs on soundcheck across Bogotá and Prague. Often billed alongside Sam Gittis, Romerlin and rockorosso. Next up: Bar v Krymský, Prague on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ Nicco Lupen is a house and tech house artist based in Italy, with 43 gigs on sou
 
 Sam Gittis, Romerlin, rockorosso
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/niccolupen/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/niccolupen/)*

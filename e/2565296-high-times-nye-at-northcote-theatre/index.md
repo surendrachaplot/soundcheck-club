@@ -1,6 +1,6 @@
 # High Times - NYE at Northcote Theatre
 
-High Times - NYE at Northcote Theatre on Thu 31 Dec, Melbourne. 16 artists: Aquenta, Deepa, John Ugalde and Jun Wan and 12 more. House and Club. See the line-up on soundcheck.
+High Times - NYE at Northcote Theatre on Thu 31 Dec, Melbourne. 16 artists: Aquenta, Deepa, Jun Wan and Marcellus Pittman and 12 more. House and Club. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,7 +12,6 @@ High Times - NYE at Northcote Theatre on Thu 31 Dec, Melbourne. 16 artists: Aque
 
 - Aquenta
 - Deepa
-- John Ugalde
 - Jun Wan
 - Marcellus Pittman
 - Mazzacles
@@ -22,6 +21,7 @@ High Times - NYE at Northcote Theatre on Thu 31 Dec, Melbourne. 16 artists: Aque
 - PITCHKA
 - Simon TK
 - Soichi Terada
+- Soju Gang
 - System Olympia
 - Umut
 - Zalina

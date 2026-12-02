@@ -1,14 +1,15 @@
 # Kontravoid
 
-Kontravoid is a EBM and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cassiopeia, Berlin on Thu, 10 Dec 2026.
+Kontravoid is a EBM and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cassiopeia, Berlin on Thu, 10 Dec 2026.
 
-Kontravoid is an ebm and industrial artist based in Canada, with 45 gigs on soundcheck across Austin, Baltimore, Berlin and Bogotá and 24 more. Often billed alongside Kris Baha, Andi and Semantix. Next up: Cassiopeia, Berlin on Thu 10 Dec.
+Kontravoid is an ebm and industrial artist based in Canada, with 46 gigs on soundcheck across Austin, Baltimore, Berlin and Bogotá and 25 more. Often billed alongside Kris Baha, Andi and Semantix. Next up: Cassiopeia, Berlin on Thu 10 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 10 Dec 2026 | Cassiopeia | Berlin |
+| Sat, 9 Jan 2027 | Bambi's | Toronto |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Kontravoid is an ebm and industrial artist based in Canada, with 45 gigs on soun
 
 Kris Baha, Andi, Semantix
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kontravoid/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kontravoid/)*

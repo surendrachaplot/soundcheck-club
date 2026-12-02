@@ -1,14 +1,15 @@
 # Amélie
 
-Amélie is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Dogenzaka Church, Tokyo on Wed, 2 Dec 2026.
+Amélie is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Azumaya, Tokyo on Tue, 8 Dec 2026.
 
-Amélie is a techno and house artist based in United Kingdom, with 6 gigs on soundcheck across Bristol and Tokyo. Often billed alongside ACID NAGATA, Ayana Pattra and Da Yama. Next up: Dogenzaka Church, Tokyo on Wed 2 Dec.
+Amélie is a techno and house artist based in United Kingdom, with 8 gigs on soundcheck across Bristol and Tokyo. Often billed alongside Shun Kurashima, ACID NAGATA and Ayana Pattra. Next up: Azumaya, Tokyo on Tue 8 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Dogenzaka Church | Tokyo |
+| Tue, 8 Dec 2026 | Azumaya | Tokyo |
+| Tue, 29 Dec 2026 | ZEROTOKYO | Tokyo |
 
 ## Recently played
 
@@ -20,6 +21,6 @@ Amélie is a techno and house artist based in United Kingdom, with 6 gigs on sou
 
 ## Shares bills with
 
-ACID NAGATA, Ayana Pattra, Da Yama
+Shun Kurashima, ACID NAGATA, Ayana Pattra
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amelie/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amelie/)*

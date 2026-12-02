@@ -1,6 +1,6 @@
 # Jake Mora
 
-Jake Mora is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sequoia National Forest, Los-angeles on Fri, 7 May 2027.
+Jake Mora is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sequoia National Forest, Los-angeles on Fri, 7 May 2027.
 
 Jake Mora is a house and minimal artist based in United States of America, with 28 gigs on soundcheck across Detroit, Los Angeles, Orange County and San Diego and 1 more. Often billed alongside Adam Rose, Dylan Payne and Franky A. Next up: Sequoia National Forest, Los Angeles on Fri 7 May.
 
@@ -25,4 +25,4 @@ Jake Mora is a house and minimal artist based in United States of America, with 
 
 Adam Rose, Dylan Payne, Franky A
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jakemora/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jakemora/)*

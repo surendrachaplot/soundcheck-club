@@ -1,6 +1,6 @@
 # Malika
 
-Malika is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Nido Marseille, Marseille on Sat, 12 Dec 2026.
+Malika is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Nido Marseille, Marseille on Sat, 12 Dec 2026.
 
 Malika is a house and techno artist based in Morocco, with 56 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 20 more. Often billed alongside Hamish & Toby, Adi (CO) and DJ Masda. Next up: Nido Marseille, Marseille on Sat 12 Dec.
 
@@ -29,4 +29,4 @@ Malika is a house and techno artist based in Morocco, with 56 gigs on soundcheck
 
 Hamish & Toby, Adi (CO), DJ Masda
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/malika/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/malika/)*

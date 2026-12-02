@@ -1,6 +1,6 @@
 # Yorsab
 
-Yorsab is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Dual, Bangkok on Fri, 11 Dec 2026.
+Yorsab is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Dual, Bangkok on Fri, 11 Dec 2026.
 
 Yorsab is a house and techno artist based in Thailand, with 28 gigs on soundcheck across Bangkok, Ho Chi Minh City and Shanghai. Often billed alongside PPOINT, UN!X and bunnyman.dogs. Next up: Dual, Bangkok on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Yorsab is a house and techno artist based in Thailand, with 28 gigs on soundchec
 
 PPOINT, UN!X, bunnyman.dogs
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yorsab/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yorsab/)*

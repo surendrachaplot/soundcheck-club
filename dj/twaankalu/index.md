@@ -1,6 +1,6 @@
 # Twaankalu
 
-Twaankalu is a Club and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bossa Nova Civic Club, New York City on Tue, 8 Dec 2026.
+Twaankalu is a Club and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Tue, 8 Dec 2026.
 
 Twaankalu is a club and house artist based in United States of America, with 19 gigs on soundcheck across Baltimore and New York City. Often billed alongside Petal, Daniro and Devin Hudson. Next up: Bossa Nova Civic Club, New York City on Tue 8 Dec.
 
@@ -26,4 +26,4 @@ Twaankalu is a club and house artist based in United States of America, with 19 
 
 Petal, Daniro, Devin Hudson
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/twaankalu/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/twaankalu/)*

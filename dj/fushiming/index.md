@@ -1,6 +1,6 @@
 # Fushiming
 
-Fushiming is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at DJ Bar Bridge Shinjuku, Tokyo on Thu, 3 Dec 2026.
+Fushiming is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DJ Bar Bridge Shinjuku, Tokyo on Thu, 3 Dec 2026.
 
 Fushiming is a house and techno artist based in Japan, with 37 gigs on soundcheck across Kyoto and Tokyo. Often billed alongside YO.AN, Haruka Katagata and Mamazu. Next up: DJ Bar Bridge Shinjuku, Tokyo on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Fushiming is a house and techno artist based in Japan, with 37 gigs on soundchec
 
 YO.AN, Haruka Katagata, Mamazu
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fushiming/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fushiming/)*

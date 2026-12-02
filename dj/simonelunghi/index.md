@@ -1,6 +1,6 @@
 # Simone Lunghi
 
-Simone Lunghi is a Electronica and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at CGM - Club Giovanile Milano, Milan on Fri, 4 Dec 2026.
+Simone Lunghi is a Electronica and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at CGM - Club Giovanile Milano, Milan on Fri, 4 Dec 2026.
 
 Simone Lunghi is an electronica and minimal artist, with 17 gigs on soundcheck across Milan. Often billed alongside MATTEOBRUNO (IT), Münch and Outburst Knobs. Next up: CGM - Club Giovanile Milano, Milan on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Simone Lunghi is an electronica and minimal artist, with 17 gigs on soundcheck a
 
 MATTEOBRUNO (IT), Münch, Outburst Knobs
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/simonelunghi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/simonelunghi/)*

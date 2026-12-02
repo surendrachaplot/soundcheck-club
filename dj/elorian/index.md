@@ -1,6 +1,6 @@
 # Ëlorian
 
-Ëlorian is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Topazdeluxe, Monterrey on Fri, 4 Dec 2026.
+Ëlorian is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Topazdeluxe, Monterrey on Fri, 4 Dec 2026.
 
 Ëlorian is a house and progressive house artist based in Italy, with 15 gigs on soundcheck across Berlin, Frankfurt, Guadalajara and Mexico City and 3 more. Often billed alongside MINÄ, Esther Silex and Soulfunk. Next up: Topazdeluxe, Monterrey on Fri 4 Dec.
 
@@ -25,4 +25,4 @@
 
 MINÄ, Esther Silex, Soulfunk
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elorian/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elorian/)*

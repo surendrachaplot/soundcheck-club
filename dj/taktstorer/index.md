@@ -1,6 +1,6 @@
 # TAKTSTÖRER
 
-TAKTSTÖRER is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sky Club, Leipzig on Sat, 12 Dec 2026.
+TAKTSTÖRER is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sky Club, Leipzig on Sat, 12 Dec 2026.
 
 TAKTSTÖRER is a techno and hardcore artist based in Germany, with 20 gigs on soundcheck across Berlin, Brandenburg, Cologne and Dresden and 2 more. Often billed alongside Tiefundton, Abzocka and Ave (DE). Next up: Sky Club, Leipzig on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ TAKTSTÖRER is a techno and hardcore artist based in Germany, with 20 gigs on so
 
 Tiefundton, Abzocka, Ave (DE)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/taktstorer/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/taktstorer/)*

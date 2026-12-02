@@ -1,6 +1,6 @@
 # Karolanne
 
-Karolanne is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sensorium, Berlin on Fri, 4 Dec 2026.
+Karolanne is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sensorium, Berlin on Fri, 4 Dec 2026.
 
 Karolanne is a techno and house artist based in Germany, with 7 gigs on soundcheck across Berlin. Often billed alongside VEGANICECREAM, Annakonda and DJ Hitwave. Next up: Sensorium, Berlin on Fri 4 Dec.
 
@@ -23,4 +23,4 @@ Karolanne is a techno and house artist based in Germany, with 7 gigs on soundche
 
 VEGANICECREAM, Annakonda, DJ Hitwave
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karolanne/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karolanne/)*

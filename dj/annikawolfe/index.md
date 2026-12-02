@@ -1,14 +1,13 @@
 # Annika Wolfe
 
-Annika Wolfe is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Tee Gee, Los Angeles on Thu, 3 Dec 2026.
+Annika Wolfe is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Los Angeles, Los Angeles on Sat, 19 Dec 2026.
 
-Annika Wolfe is a techno and electro artist based in United States of America, with 85 gigs on soundcheck across Chicago, Detroit, Los Angeles and Minneapolis/St Paul and 4 more. Often billed alongside Stacy Christine, Remy Marc and ALKMST. Next up: Club Tee Gee, Los Angeles on Thu 3 Dec.
+Annika Wolfe is a techno and electro artist based in United States of America, with 84 gigs on soundcheck across Chicago, Detroit, Los Angeles and Minneapolis/St Paul and 4 more. Often billed alongside Stacy Christine, Remy Marc and ALKMST. Next up: TBA - Los Angeles, Los Angeles on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Thu, 3 Dec 2026 | Club Tee Gee | Los Angeles |
 | Sat, 19 Dec 2026 | TBA - Los Angeles | Los Angeles |
 | Fri, 7 May 2027 | Sequoia National Forest | Los-angeles |
 
@@ -27,4 +26,4 @@ Annika Wolfe is a techno and electro artist based in United States of America, w
 
 Stacy Christine, Remy Marc, ALKMST
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/annikawolfe/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/annikawolfe/)*

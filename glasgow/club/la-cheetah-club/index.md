@@ -1,6 +1,6 @@
 # La Cheetah Club
 
-La Cheetah Club is a music venue in Glasgow with 24 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Sidechain Vol. VII: Johannes, Sloan of Lezure and Residents" on Thu, 3 Dec 2026.
+La Cheetah Club is a music venue in Glasgow with 24 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Sidechain Vol. VII: Johannes, Sloan of Lezure and Residents" on Thu, 3 Dec 2026.
 
 La Cheetah Club is a music venue in Glasgow listed on soundcheck. 24 upcoming gigs, with line-ups including Angel Negrin, Atomic Playboy, Bonzai Bonner and Call Super and 2 more. See dates, start times and who's playing. Basement, 73 Queen Street; Glasgow, G1 3BZ; Scotland; United Kingdom.
 
@@ -23,4 +23,4 @@ La Cheetah Club is a music venue in Glasgow listed on soundcheck. 24 upcoming gi
 
 Basement, 73 Queen Street; Glasgow, G1 3BZ; Scotland; United Kingdom, Glasgow
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/la-cheetah-club/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/la-cheetah-club/)*

@@ -1,6 +1,6 @@
 # Thomas James (2)
 
-Thomas James (2) is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Rhythm, Toronto on Wed, 2 Dec 2026.
+Thomas James (2) is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Rhythm, Toronto on Wed, 2 Dec 2026.
 
 Thomas James is a house and minimal artist based in Canada, with 31 gigs on soundcheck across Toronto. Often billed alongside Greg Burke, Fauren and Hair Gel. Next up: Rhythm, Toronto on Wed 2 Dec.
 
@@ -25,4 +25,4 @@ Thomas James is a house and minimal artist based in Canada, with 31 gigs on soun
 
 Greg Burke, Fauren, Hair Gel
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thomasjames-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thomasjames-2/)*

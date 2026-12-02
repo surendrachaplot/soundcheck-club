@@ -1,6 +1,6 @@
 # Rakim Under
 
-Rakim Under is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Gallery, London on Thu, 3 Dec 2026.
+Rakim Under is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gallery, London on Thu, 3 Dec 2026.
 
 Rakim Under is a house and techno artist based in United Kingdom, with 90 gigs on soundcheck across Bangkok, Barcelona, Berlin and Bucharest and 16 more. Often billed alongside David Triana, Der and Kenia. Next up: Gallery, London on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Rakim Under is a house and techno artist based in United Kingdom, with 90 gigs o
 
 David Triana, Der, Kenia
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rakimunder/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rakimunder/)*

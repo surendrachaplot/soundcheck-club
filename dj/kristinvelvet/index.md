@@ -1,6 +1,6 @@
 # Kristin Velvet
 
-Kristin Velvet is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kater, Berlin on Fri, 4 Dec 2026.
+Kristin Velvet is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kater, Berlin on Fri, 4 Dec 2026.
 
 Kristin Velvet is a house and techno artist based in Australia, with 65 gigs on soundcheck across Adelaide, Amsterdam, Austria and Bali and 19 more. Often billed alongside Daniel Steinberg, Damian Lazarus and Frankie Flowerz. Next up: Kater, Berlin on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Kristin Velvet is a house and techno artist based in Australia, with 65 gigs on 
 
 Daniel Steinberg, Damian Lazarus, Frankie Flowerz
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kristinvelvet/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kristinvelvet/)*

@@ -1,6 +1,6 @@
 # Filip Xavi
 
-Filip Xavi is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Drugstore Beograd, Belgrade on Fri, 11 Dec 2026.
+Filip Xavi is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Drugstore Beograd, Belgrade on Fri, 11 Dec 2026.
 
 Filip Xavi is a techno and electro artist based in Serbia, with 66 gigs on soundcheck across Beijing, Belgrade, Shanghai and Shenzhen and 2 more. Often billed alongside Lollipop Janosz, Impedance and .Paragon. Next up: Drugstore Beograd, Belgrade on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Filip Xavi is a techno and electro artist based in Serbia, with 66 gigs on sound
 
 Lollipop Janosz, Impedance, .Paragon
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/filipxavi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/filipxavi/)*

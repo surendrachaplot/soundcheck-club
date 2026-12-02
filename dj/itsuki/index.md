@@ -1,6 +1,6 @@
 # ITSUKI
 
-ITSUKI is a Bass and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at club asia, Tokyo on Sat, 19 Dec 2026.
+ITSUKI is a Bass and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at club asia, Tokyo on Sat, 19 Dec 2026.
 
 ITSUKI is a bass and drum & bass artist based in Japan, with 65 gigs on soundcheck across Tokyo. Often billed alongside MOOTOE, Ginji and ATAMI. Next up: club asia, Tokyo on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ ITSUKI is a bass and drum & bass artist based in Japan, with 65 gigs on soundche
 
 MOOTOE, Ginji, ATAMI
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/itsuki/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/itsuki/)*

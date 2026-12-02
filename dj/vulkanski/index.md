@@ -1,6 +1,6 @@
 # Vulkanski
 
-Vulkanski is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at KHIDI, Tbilisi on Thu, 31 Dec 2026.
+Vulkanski is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KHIDI, Tbilisi on Thu, 31 Dec 2026.
 
 Vulkanski is a techno and ebm artist based in Georgia, with 86 gigs on soundcheck across Amsterdam, Athens, Barcelona and Batumi and 13 more. Often billed alongside Frequency Shifter, Boyd Schidt and OTHR. Next up: KHIDI, Tbilisi on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Vulkanski is a techno and ebm artist based in Georgia, with 86 gigs on soundchec
 
 Frequency Shifter, Boyd Schidt, OTHR
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vulkanski/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vulkanski/)*

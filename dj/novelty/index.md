@@ -1,6 +1,6 @@
 # Novelty
 
-Novelty is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - HARRINGTON STREET, CBD, Cape Town on Thu, 31 Dec 2026.
+Novelty is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - HARRINGTON STREET, CBD, Cape Town on Thu, 31 Dec 2026.
 
 Novelty is a techno and house artist based in South Africa, with 15 gigs on soundcheck across Cape Town. Often billed alongside JED (ZA), Kyle Russouw and Daryn Steytler. Next up: TBA - HARRINGTON STREET, CBD, Cape Town on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Novelty is a techno and house artist based in South Africa, with 15 gigs on soun
 
 JED (ZA), Kyle Russouw, Daryn Steytler
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/novelty/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/novelty/)*

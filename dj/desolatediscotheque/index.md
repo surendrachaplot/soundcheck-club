@@ -1,6 +1,6 @@
 # Desolate Discotheque
 
-Desolate Discotheque is a EBM and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 8MM, Berlin on Sat, 12 Dec 2026.
+Desolate Discotheque is a EBM and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 8MM, Berlin on Sat, 12 Dec 2026.
 
 Desolate Discotheque is an ebm and italo disco artist based in Germany, with 60 gigs on soundcheck across Athens, Berlin, Budapest and Frankfurt and 5 more. Often billed alongside Xpresso Martina, Unhealed and Electric Visionary. Next up: 8MM, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Desolate Discotheque is an ebm and italo disco artist based in Germany, with 60 
 
 Xpresso Martina, Unhealed, Electric Visionary
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/desolatediscotheque/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/desolatediscotheque/)*

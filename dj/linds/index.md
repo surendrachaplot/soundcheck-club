@@ -1,6 +1,6 @@
 # Linds
 
-Linds is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sat, 29 May 2027.
+Linds is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sat, 29 May 2027.
 
 Linds is a techno and trance artist based in Poland, with 62 gigs on soundcheck across Amsterdam, Antwerp, Belgium and Bergen and 18 more. Often billed alongside Kichta, 2HOT2PLAY and GI.O. Next up: Lokschuppen Berlin, Berlin on Sat 29 May.
 
@@ -25,4 +25,4 @@ Linds is a techno and trance artist based in Poland, with 62 gigs on soundcheck 
 
 Kichta, 2HOT2PLAY, GI.O
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/linds/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/linds/)*

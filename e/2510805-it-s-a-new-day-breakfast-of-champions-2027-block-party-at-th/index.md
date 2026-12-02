@@ -53,7 +53,7 @@ It's A New DAY + Breakfast Of Champions 2027 Block Party at The Great Northern o
 - Lee Coombs
 - likeholywine
 - Mac Vaughn
-- Mira
+- MIRA 新伝統
 - Moheato
 - Mungo Sound Machine
 - nonsuit
@@ -65,9 +65,9 @@ It's A New DAY + Breakfast Of Champions 2027 Block Party at The Great Northern o
 - Priscilla
 - Rooz
 - Sacha Robotti
+- Sholim Eso
 - ShOOey
 - Shubostar
-- SkiiTour
 - Sol (HN)
 - Solar
 - starfari

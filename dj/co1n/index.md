@@ -1,6 +1,6 @@
 # CO1N
 
-CO1N is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at OIL Club, Shenzhen on Sun, 10 Jan 2027.
+CO1N is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OIL Club, Shenzhen on Sun, 10 Jan 2027.
 
 CO1N is a trance and techno artist, with 4 gigs on soundcheck across Shenzhen. Often billed alongside Lawn Jarre, Vvild and Artifishal. Next up: OIL Club, Shenzhen on Sun 10 Jan.
 
@@ -20,4 +20,4 @@ CO1N is a trance and techno artist, with 4 gigs on soundcheck across Shenzhen. O
 
 Lawn Jarre, Vvild, Artifishal
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/co1n/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/co1n/)*

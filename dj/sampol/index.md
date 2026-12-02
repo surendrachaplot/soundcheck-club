@@ -1,8 +1,8 @@
 # Sampol
 
-Sampol is a Electro and House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mood Ring, New York City on Thu, 3 Dec 2026.
+Sampol is a House and Electro artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mood Ring, New York City on Thu, 3 Dec 2026.
 
-Sampol is an electro and house artist based in Spain, with 126 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 22 more. Often billed alongside Alex (ES), Hitch and MARYO. Next up: Mood Ring, New York City on Thu 3 Dec.
+Sampol is a house and electro artist based in Spain, with 127 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 22 more. Often billed alongside Alex (ES), MARYO and Hitch. Next up: Mood Ring, New York City on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Sampol is an electro and house artist based in Spain, with 126 gigs on soundchec
 | Fri, 4 Dec 2026 | Sound Machine | Toronto |
 | Sat, 5 Dec 2026 | MAD Radio NYC | New York City |
 | Mon, 7 Dec 2026 | Les Enfants Brillants | Barcelona |
+| Sat, 19 Dec 2026 | Seaseaclub Barcelona | Barcelona |
 | Fri, 1 Jan 2027 | Bosc Tancat / Diverbosc | Barcelona |
 | Thu, 14 Jan 2027 | Retro Mountain Koh Phangan | Thailand |
 
@@ -28,6 +29,6 @@ Sampol is an electro and house artist based in Spain, with 126 gigs on soundchec
 
 ## Shares bills with
 
-Alex (ES), Hitch, MARYO
+Alex (ES), MARYO, Hitch
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sampol/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sampol/)*

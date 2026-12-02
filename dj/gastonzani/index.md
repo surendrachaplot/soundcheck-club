@@ -1,6 +1,6 @@
 # Gaston Zani
 
-Gaston Zani is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at City Hall, Barcelona on Thu, 31 Dec 2026.
+Gaston Zani is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at City Hall, Barcelona on Thu, 31 Dec 2026.
 
 Gaston Zani is a techno and industrial artist based in Spain, with 38 gigs on soundcheck across Barcelona, Berlin, Ibiza and Lisbon and 4 more. Often billed alongside Parsa Jafari, GNRØ and CESAR ALMENA. Next up: City Hall, Barcelona on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Gaston Zani is a techno and industrial artist based in Spain, with 38 gigs on so
 
 Parsa Jafari, GNRØ, CESAR ALMENA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gastonzani/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gastonzani/)*

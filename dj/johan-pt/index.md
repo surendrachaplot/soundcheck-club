@@ -1,6 +1,6 @@
 # Johan (PT)
 
-Johan (PT) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Collect LX Factory, Lisbon on Thu, 31 Dec 2026.
+Johan (PT) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Collect LX Factory, Lisbon on Thu, 31 Dec 2026.
 
 Johan (PT) is a techno and house artist based in Portugal, with 29 gigs on soundcheck across Berlin, Brussels, Cologne and Hamburg and 2 more. Often billed alongside Francisca Urbano, Cruz (PT) and Ze Salvador. Next up: Collect LX Factory, Lisbon on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Johan (PT) is a techno and house artist based in Portugal, with 29 gigs on sound
 
 Francisca Urbano, Cruz (PT), Ze Salvador
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johan-pt/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johan-pt/)*

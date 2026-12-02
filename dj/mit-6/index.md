@@ -1,6 +1,6 @@
 # MIT (6)
 
-MIT (6) is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Aquabest, Eindhoven on Sat, 5 Jun 2027.
+MIT (6) is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Aquabest, Eindhoven on Sat, 5 Jun 2027.
 
 MIT is a techno and industrial artist based in Netherlands, with 9 gigs on soundcheck across Antwerp, Copenhagen, Eindhoven and Rotterdam and 2 more. Often billed alongside BLNK, BØĘRY and Cynthia Spiering. Next up: Aquabest, Eindhoven on Sat 5 Jun.
 
@@ -25,4 +25,4 @@ MIT is a techno and industrial artist based in Netherlands, with 9 gigs on sound
 
 BLNK, BØĘRY, Cynthia Spiering
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mit-6/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mit-6/)*

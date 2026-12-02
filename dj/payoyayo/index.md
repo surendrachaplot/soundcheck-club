@@ -1,14 +1,15 @@
 # PayoYayo
 
-PayoYayo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at MONKEY LOVE, Warsaw on Sat, 5 Dec 2026.
+PayoYayo is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MONKEY LOVE, Warsaw on Sat, 5 Dec 2026.
 
-PayoYayo is a techno and house artist based in Poland, with 51 gigs on soundcheck across Krakow and Warsaw. Often billed alongside Abrew, bolo and Kobayashkn. Next up: MONKEY LOVE, Warsaw on Sat 5 Dec.
+PayoYayo is a techno and house artist based in Poland, with 52 gigs on soundcheck across Krakow and Warsaw. Often billed alongside Abrew, bolo and Kobayashkn. Next up: MONKEY LOVE, Warsaw on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | MONKEY LOVE | Warsaw |
+| Fri, 18 Dec 2026 | K-Bar Powiśle | Warsaw |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ PayoYayo is a techno and house artist based in Poland, with 51 gigs on soundchec
 
 Abrew, bolo, Kobayashkn
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/payoyayo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/payoyayo/)*

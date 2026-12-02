@@ -1,6 +1,6 @@
 # OMG.BLOG
 
-OMG.BLOG is a Electro and Club artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Cafeteria, Toronto on Fri, 4 Dec 2026.
+OMG.BLOG is a Electro and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cafeteria, Toronto on Fri, 4 Dec 2026.
 
 OMG.BLOG is an electro and club artist based in Canada, with 43 gigs on soundcheck across Toronto. Often billed alongside Marnigurl, Kuscheln and Rabzi. Next up: Cafeteria, Toronto on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ OMG.BLOG is an electro and club artist based in Canada, with 43 gigs on soundche
 
 Marnigurl, Kuscheln, Rabzi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/omg.blog/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/omg.blog/)*

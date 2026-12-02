@@ -1,6 +1,6 @@
 # Radius
 
-Radius is a music venue in Chicago with 36 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Kim Petras" on Tue, 1 Dec 2026.
+Radius is a music venue in Chicago with 36 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Sullivan King" on Fri, 4 Dec 2026.
 
 Radius is a music venue in Chicago listed on soundcheck. 36 upcoming gigs, with line-ups including ALT8, ALVES (PT), Amal Nemer and Armand Van Helden and 2 more. See dates, start times and who's playing. 640 West Cermak Road Chicago, Illinois 60616, USA.
 
@@ -8,7 +8,6 @@ Radius is a music venue in Chicago listed on soundcheck. 36 upcoming gigs, with 
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Tue, 1 Dec 2026 | Kim Petras |  |
 | Fri, 4 Dec 2026 | Sullivan King |  |
 | Sat, 5 Dec 2026 | Eric Prydz | Eric Prydz |
 | Fri, 11 Dec 2026 | Elrow Weekender | Armand Van Helden, Bastian Bux, Cam Stockman, Eats Everything, Gene Farris, Marco Faraone, Matt Sassari, Nic Fanciulli, Sonny Fodera, Tommy Phillips, Toni Varga |
@@ -18,9 +17,10 @@ Radius is a music venue in Chicago listed on soundcheck. 36 upcoming gigs, with 
 | Sat, 26 Dec 2026 | TECHQUAVIOUS: HiTech at Cermak Hall | DJ Slugo, HiTech |
 | Sun, 27 Dec 2026 | I Hate Models | Daria Kolosova, I Hate Models |
 | Sun, 27 Dec 2026 | Joe Kay at Cermak Hall | CTRLZORA, DJ Mochi, Joe Kay |
+| Mon, 28 Dec 2026 | Disco Dom | DJ Harvey, Disco Deli |
 
 ## Address
 
 640 West Cermak Road Chicago, Illinois 60616, USA, Chicago
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/chicago/club/radius/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/chicago/club/radius/)*

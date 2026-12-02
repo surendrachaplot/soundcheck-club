@@ -1,6 +1,6 @@
 # Lost Desert
 
-Lost Desert is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Do Not Sit On The Furniture, Miami on Fri, 15 Jan 2027.
+Lost Desert is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Do Not Sit On The Furniture, Miami on Fri, 15 Jan 2027.
 
 Lost Desert is a deep house and house artist based in Belgium, with 51 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Bucharest and 18 more. Often billed alongside Lee Burridge, Jim Rider and Tim Green. Next up: Do Not Sit On The Furniture, Miami on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ Lost Desert is a deep house and house artist based in Belgium, with 51 gigs on s
 
 Lee Burridge, Jim Rider, Tim Green
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lostdesert/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lostdesert/)*

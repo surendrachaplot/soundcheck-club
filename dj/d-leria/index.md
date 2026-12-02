@@ -1,14 +1,15 @@
 # D-Leria
 
-D-Leria is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at FOLD, London on Sat, 5 Dec 2026.
+D-Leria is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FOLD, London on Sat, 5 Dec 2026.
 
-D-Leria is a techno and house artist based in Italy, with 137 gigs on soundcheck across Amsterdam, Athens, Bali and Basel and 45 more. Often billed alongside Key Clef, Functional Disorder and Claudio PRC. Next up: FOLD, London on Sat 5 Dec.
+D-Leria is a techno and house artist based in Italy, with 138 gigs on soundcheck across Amsterdam, Athens, Bali and Basel and 45 more. Often billed alongside Key Clef, Functional Disorder and Claudio PRC. Next up: FOLD, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | FOLD | London |
+| Sat, 12 Dec 2026 | Lehmann Club | Stuttgart |
 | Fri, 1 Jan 2027 | ELYSIUM SEVILLA | South |
 | Fri, 2 Jul 2027 | TBA - Veta Festival, Barruelo de Santullán | North |
 
@@ -27,4 +28,4 @@ D-Leria is a techno and house artist based in Italy, with 137 gigs on soundcheck
 
 Key Clef, Functional Disorder, Claudio PRC
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/d-leria/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/d-leria/)*

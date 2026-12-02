@@ -1,6 +1,6 @@
 # Godski
 
-Godski is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at MODULE, Copenhagen on Fri, 11 Dec 2026.
+Godski is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at MODULE, Copenhagen on Fri, 11 Dec 2026.
 
 Godski is a trance and techno artist based in Denmark, with 6 gigs on soundcheck across Copenhagen. Often billed alongside ASTA MARI, babysquid and Cakebutcher. Next up: MODULE, Copenhagen on Fri 11 Dec.
 
@@ -22,4 +22,4 @@ Godski is a trance and techno artist based in Denmark, with 6 gigs on soundcheck
 
 ASTA MARI, babysquid, Cakebutcher
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/godski/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/godski/)*

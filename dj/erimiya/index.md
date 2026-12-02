@@ -1,13 +1,15 @@
 # ERIMIYA
 
-ERIMIYA is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at WOMB, Tokyo on Wed, 30 Dec 2026.
+ERIMIYA is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Wed, 23 Dec 2026.
 
-ERIMIYA is a techno and trance artist based in Japan, with 93 gigs on soundcheck across Okinawa, Osaka, Seoul and Tokyo. Often billed alongside RINALUCKY, Kojiro and DJ Yogurt. Next up: WOMB, Tokyo on Wed 30 Dec.
+ERIMIYA is a techno and trance artist based in Japan, with 95 gigs on soundcheck across Okinawa, Osaka, Seoul and Tokyo. Often billed alongside RINALUCKY, Kojiro and DJ Yogurt. Next up: WOMB, Tokyo on Wed 23 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 23 Dec 2026 | WOMB | Tokyo |
+| Wed, 23 Dec 2026 | WOMB | Tokyo |
 | Wed, 30 Dec 2026 | WOMB | Tokyo |
 | Wed, 30 Dec 2026 | WOMB | Tokyo |
 
@@ -26,4 +28,4 @@ ERIMIYA is a techno and trance artist based in Japan, with 93 gigs on soundcheck
 
 RINALUCKY, Kojiro, DJ Yogurt
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erimiya/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erimiya/)*

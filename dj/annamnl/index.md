@@ -1,6 +1,6 @@
 # AnnaM (NL)
 
-AnnaM (NL) is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at KABUL à GoGo, Utrecht on Sat, 5 Dec 2026.
+AnnaM (NL) is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KABUL à GoGo, Utrecht on Sat, 5 Dec 2026.
 
 AnnaM (NL) is a minimal and house artist based in Netherlands, with 7 gigs on soundcheck across Amsterdam and Utrecht. Often billed alongside Mission Architect, Be.a.son and Nicola Piva. Next up: KABUL à GoGo, Utrecht on Sat 5 Dec.
 
@@ -23,4 +23,4 @@ AnnaM (NL) is a minimal and house artist based in Netherlands, with 7 gigs on so
 
 Mission Architect, Be.a.son, Nicola Piva
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/annamnl/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/annamnl/)*

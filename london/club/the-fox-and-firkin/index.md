@@ -1,6 +1,6 @@
 # The Fox and Firkin
 
-The Fox and Firkin is a music venue in London with 18 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Noche de las Velitas" on Sat, 5 Dec 2026.
+The Fox and Firkin is a music venue in London with 18 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Noche de las Velitas" on Sat, 5 Dec 2026.
 
 The Fox and Firkin is a music venue in London listed on soundcheck. 18 upcoming gigs, with line-ups including Awesome Tapes From Africa, Beirut Groove Collective, Calm Stiege and DJ Storm and 2 more. See dates, start times and who's playing. 316 Lewisham High Street London SE136JZ.
 
@@ -17,10 +17,10 @@ The Fox and Firkin is a music venue in London listed on soundcheck. 18 upcoming 
 | Fri, 18 Dec 2026 | Das Brass Xmas Blowout |  |
 | Fri, 18 Dec 2026 | Two Step Beyond | Duncan Thomas |
 | Sat, 19 Dec 2026 | Crate Classics End of Year Party | Jamie Rodigan |
-| Thu, 31 Dec 2026 | NYE: Heartless Crew, Kele Le Roc, Oneman, DJ Storm, Ell Murphy, Hodge | Calm Stiege, DJ Storm, Ell Murphy, Hodge, Hughesee, Kele Le Roc, Louise Plus One, Lutsu |
+| Thu, 31 Dec 2026 | NYE: Heartless Crew, Kele Le Roc, Oneman, DJ Storm, Ell Murphy, Hodge | Calm Stiege, DJ Storm, Ell Murphy, Hodge, Hughesee, Kele Le Roc, Louise Plus One, Lutsu, Oneman |
 
 ## Address
 
 316 Lewisham High Street London SE136JZ, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-fox-and-firkin/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-fox-and-firkin/)*

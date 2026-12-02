@@ -1,6 +1,6 @@
 # Low E (2)
 
-Low E (2) is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Quebec City on Fri, 4 Dec 2026.
+Low E (2) is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Quebec City on Fri, 4 Dec 2026.
 
 Low E is a techno and trance artist based in Belgium, with 32 gigs on soundcheck across Antwerp, Berlin, Brussels and Ghent and 3 more. Often billed alongside Lena De Roose, MOKER and Vecna. Next up: TBA, Quebec City on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Low E is a techno and trance artist based in Belgium, with 32 gigs on soundcheck
 
 Lena De Roose, MOKER, Vecna
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lowe-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lowe-2/)*

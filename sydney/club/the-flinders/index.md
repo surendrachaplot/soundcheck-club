@@ -1,8 +1,8 @@
 # The Flinders
 
-The Flinders is a music venue in Sydney with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "BLACK NOIR presents: INDUSTRIALISM" on Fri, 4 Dec 2026.
+The Flinders is a music venue in Sydney with 16 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "BLACK NOIR presents: INDUSTRIALISM" on Fri, 4 Dec 2026.
 
-The Flinders is a music venue in Sydney listed on soundcheck. 6 upcoming gigs, with line-ups including <777>, 2LUX, Aggro and Almo and 2 more. See dates, start times and who's playing. 63-65 Flinders St; Darlinghurst, NSW 2010; Australia.
+The Flinders is a music venue in Sydney listed on soundcheck. 16 upcoming gigs, with line-ups including <777>, 2LUX, Aggro and Almo and 2 more. See dates, start times and who's playing. 63-65 Flinders St; Darlinghurst, NSW 2010; Australia.
 
 ## What's on
 
@@ -14,9 +14,13 @@ The Flinders is a music venue in Sydney listed on soundcheck. 6 upcoming gigs, w
 | Sat, 12 Dec 2026 | BLACK NOIR presents: Mark Blair | Kumara (PA), Mark Blair |
 | Fri, 18 Dec 2026 | BLACK NOIR presents: Almo | Almo, Arabesque, I-SO, Joehemian, Kit Kat, Slater (UK) |
 | Sat, 19 Dec 2026 | BLACK NOIR presents: JO3Y3T | MINÄ, Tori |
+| Fri, 25 Dec 2026 | BLACK NOIR presents: XMASS | LeStrange, ORKA |
+| Sat, 26 Dec 2026 | BLACK NOIR presents: FRONT FUSION 8 |  |
+| Thu, 31 Dec 2026 | BLACK NOIR presents: NYE AT BN | I-SO, Kit Kat, Kvrt, MIKEL (2) |
+| Fri, 1 Jan 2027 | BLACK NOIR presents: SIKOTI | I-SO, Kumara (PA), RIZAREKT, SIKOTI |
 
 ## Address
 
 63-65 Flinders St; Darlinghurst, NSW 2010; Australia, Sydney
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/the-flinders/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/the-flinders/)*

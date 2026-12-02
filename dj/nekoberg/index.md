@@ -1,6 +1,6 @@
 # Neko Berg
 
-Neko Berg is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Washington DC on Sat, 5 Dec 2026.
+Neko Berg is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Washington DC on Sat, 5 Dec 2026.
 
 Neko Berg is a house and techno artist based in United States of America, with 48 gigs on soundcheck across Washington DC. Often billed alongside SPCL.K, Rainier Rodriguez and Eric Yaz. Next up: TBA, Washington DC on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Neko Berg is a house and techno artist based in United States of America, with 4
 
 SPCL.K, Rainier Rodriguez, Eric Yaz
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nekoberg/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nekoberg/)*

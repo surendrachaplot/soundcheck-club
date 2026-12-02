@@ -1,13 +1,14 @@
 # Terence Tabeau
 
-Terence Tabeau is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
+Terence Tabeau is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at T Bag Records, Miami on Wed, 2 Dec 2026.
 
-Terence Tabeau is a house and disco artist based in United States of America, with 61 gigs on soundcheck across Austin, Miami, Osaka and Tokyo. Often billed alongside Will Renuart, Artime and Danny Daze. Next up: The Pickle, Miami on Thu 3 Dec.
+Terence Tabeau is a house and disco artist based in United States of America, with 62 gigs on soundcheck across Austin, Miami, Osaka and Tokyo. Often billed alongside Will Renuart, Artime and Danny Daze. Next up: T Bag Records, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 2 Dec 2026 | T Bag Records | Miami |
 | Thu, 3 Dec 2026 | The Pickle | Miami |
 
 ## Recently played
@@ -25,4 +26,4 @@ Terence Tabeau is a house and disco artist based in United States of America, wi
 
 Will Renuart, Artime, Danny Daze
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/terencetabeau/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/terencetabeau/)*

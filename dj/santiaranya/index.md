@@ -1,6 +1,6 @@
 # Santi Aranya
 
-Santi Aranya is a Techno and Gabber artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Imperial Private Club, Barcelona on Fri, 4 Dec 2026.
+Santi Aranya is a Techno and Gabber artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Imperial Private Club, Barcelona on Fri, 4 Dec 2026.
 
 Santi Aranya is a techno and gabber artist based in Spain, with 12 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Rowsi, Gigi D'Amico and Yeyo. Next up: Imperial Private Club, Barcelona on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Santi Aranya is a techno and gabber artist based in Spain, with 12 gigs on sound
 
 Rowsi, Gigi D'Amico, Yeyo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/santiaranya/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/santiaranya/)*

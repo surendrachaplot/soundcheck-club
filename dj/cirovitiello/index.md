@@ -1,6 +1,6 @@
 # Ciro Vitiello
 
-Ciro Vitiello is a Experimental and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Autorimessa (7th Floor), Via Agnello 11, 20121 Milan, Milan on Wed, 2 Dec 2026.
+Ciro Vitiello is a Experimental and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Autorimessa (7th Floor), Via Agnello 11, 20121 Milan, Milan on Wed, 2 Dec 2026.
 
 Ciro Vitiello is an experimental and electronica artist based in Italy, with 19 gigs on soundcheck across Barcelona, Berlin, Bologna and Brussels and 6 more. Often billed alongside Heith, Nocturnerror and Nosedrip. Next up: Autorimessa (7th Floor), Via Agnello 11, 20121 Milan, Milan on Wed 2 Dec.
 
@@ -8,7 +8,6 @@ Ciro Vitiello is an experimental and electronica artist based in Italy, with 19 
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Autorimessa (7th Floor), Via Agnello 11, 20121 Milan | Milan |
 | Wed, 2 Dec 2026 | Autorimessa (7th Floor), Via Agnello 11, 20121 Milan | Milan |
 
 ## Recently played
@@ -26,4 +25,4 @@ Ciro Vitiello is an experimental and electronica artist based in Italy, with 19 
 
 Heith, Nocturnerror, Nosedrip
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cirovitiello/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cirovitiello/)*

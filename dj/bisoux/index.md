@@ -1,6 +1,6 @@
 # BISOUX
 
-BISOUX is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Studio Citygate, Brussels on Fri, 11 Dec 2026.
+BISOUX is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio Citygate, Brussels on Fri, 11 Dec 2026.
 
 BISOUX is a trance and techno artist based in Belgium, with 31 gigs on soundcheck across Antwerp, Belgium, Berlin and Brussels and 2 more. Often billed alongside Jef Nice, John Gilliot and Niko Hoke. Next up: Studio Citygate, Brussels on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ BISOUX is a trance and techno artist based in Belgium, with 31 gigs on soundchec
 
 Jef Nice, John Gilliot, Niko Hoke
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bisoux/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bisoux/)*

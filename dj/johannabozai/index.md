@@ -1,6 +1,6 @@
 # Johanna Bozai
 
-Johanna Bozai is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kassa Boat, Budapest on Thu, 31 Dec 2026.
+Johanna Bozai is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kassa Boat, Budapest on Thu, 31 Dec 2026.
 
 Johanna Bozai is a techno and hardcore artist, with 24 gigs on soundcheck across Budapest and Sofia. Often billed alongside ädene, Sikztah and Akác. Next up: Kassa Boat, Budapest on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Johanna Bozai is a techno and hardcore artist, with 24 gigs on soundcheck across
 
 ädene, Sikztah, Akác
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johannabozai/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johannabozai/)*

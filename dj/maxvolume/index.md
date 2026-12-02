@@ -1,6 +1,6 @@
 # Max Volume
 
-Max Volume is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
+Max Volume is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
 
 Max Volume is a techno and house artist based in Germany, with 12 gigs on soundcheck across Berlin, Geneva, London and Paris and 1 more. Often billed alongside AGILY, DJ Regret and Onncor. Next up: Renate, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Max Volume is a techno and house artist based in Germany, with 12 gigs on soundc
 
 AGILY, DJ Regret, Onncor
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxvolume/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxvolume/)*

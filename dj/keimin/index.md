@@ -1,14 +1,15 @@
 # KEIMIN
 
-KEIMIN is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Joule, Osaka on Sat, 12 Dec 2026.
+KEIMIN is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Joule, Osaka on Sat, 12 Dec 2026.
 
-KEIMIN is a techno and house artist based in Japan, with 35 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside Nao Nomura, Sonny Vercetti and UNACHAN. Next up: Joule, Osaka on Sat 12 Dec.
+KEIMIN is a techno and house artist based in Japan, with 36 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside Nao Nomura, UNACHAN and Sonny Vercetti. Next up: Joule, Osaka on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Joule | Osaka |
+| Sun, 27 Dec 2026 | World Kyoto | Kyoto |
 | Sun, 27 Dec 2026 | World Kyoto | Kyoto |
 
 ## Recently played
@@ -24,6 +25,6 @@ KEIMIN is a techno and house artist based in Japan, with 35 gigs on soundcheck a
 
 ## Shares bills with
 
-Nao Nomura, Sonny Vercetti, UNACHAN
+Nao Nomura, UNACHAN, Sonny Vercetti
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keimin/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keimin/)*

@@ -1,6 +1,6 @@
 # Gadas (2)
 
-Gadas (2) is a Progressive House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at D-Edge RIO, Rio de Janeiro on Sat, 12 Dec 2026.
+Gadas (2) is a Progressive House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at D-Edge RIO, Rio de Janeiro on Sat, 12 Dec 2026.
 
 Gadas is a progressive house and deep house artist based in Brazil, with 15 gigs on soundcheck across Rio de Janeiro. Often billed alongside Beranger, HELOAH and Lorio. Next up: D-Edge RIO, Rio de Janeiro on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Gadas is a progressive house and deep house artist based in Brazil, with 15 gigs
 
 Beranger, HELOAH, Lorio
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gadas-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gadas-2/)*

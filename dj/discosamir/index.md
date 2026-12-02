@@ -1,6 +1,6 @@
 # Disco Samir
 
-Disco Samir is a Electronica and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Panke, Berlin on Wed, 30 Dec 2026.
+Disco Samir is a Electronica and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Panke, Berlin on Wed, 30 Dec 2026.
 
 Disco Samir is an electronica and club artist based in Lebanon, with 9 gigs on soundcheck across Berlin. Often billed alongside 80HDJ, DAEDE and Konstanthyme. Next up: Panke, Berlin on Wed 30 Dec.
 
@@ -25,4 +25,4 @@ Disco Samir is an electronica and club artist based in Lebanon, with 9 gigs on s
 
 80HDJ, DAEDE, Konstanthyme
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/discosamir/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/discosamir/)*

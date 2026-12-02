@@ -1,13 +1,14 @@
 # Nativesun
 
-Nativesun is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bastet, Philadelphia on Fri, 4 Dec 2026.
+Nativesun is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Bain, New York City on Wed, 2 Dec 2026.
 
-Nativesun is a house and techno artist based in United States of America, with 83 gigs on soundcheck across Amsterdam, Atlanta, Baltimore and Bangkok and 18 more. Often billed alongside James Bangura, Black Rave Culture and Amal. Next up: Bastet, Philadelphia on Fri 4 Dec.
+Nativesun is a house and techno artist based in United States of America, with 84 gigs on soundcheck across Amsterdam, Atlanta, Baltimore and Bangkok and 18 more. Often billed alongside James Bangura, Black Rave Culture and Amal. Next up: Le Bain, New York City on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 2 Dec 2026 | Le Bain | New York City |
 | Fri, 4 Dec 2026 | Bastet | Philadelphia |
 
 ## Recently played
@@ -25,4 +26,4 @@ Nativesun is a house and techno artist based in United States of America, with 8
 
 James Bangura, Black Rave Culture, Amal
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nativesun/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nativesun/)*

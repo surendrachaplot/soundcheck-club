@@ -1,13 +1,15 @@
 # Tucu (Tucu)
 
-Tucu (Tucu) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Specka, Madrid on Sat, 12 Dec 2026.
+Tucu (Tucu) is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at El Intruso, Madrid on Fri, 4 Dec 2026.
 
-Tucu (Tucu) is a house and techno artist based in Argentina, with 87 gigs on soundcheck across Madrid. Often billed alongside Brisa Then, Guidomik and TRIXXI. Next up: Specka, Madrid on Sat 12 Dec.
+Tucu (Tucu) is a house and techno artist based in Argentina, with 89 gigs on soundcheck across Madrid. Often billed alongside Brisa Then, Guidomik and TRIXXI. Next up: El Intruso, Madrid on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | El Intruso | Madrid |
+| Sat, 5 Dec 2026 | Barco Sound House | Madrid |
 | Sat, 12 Dec 2026 | Specka | Madrid |
 
 ## Recently played
@@ -25,4 +27,4 @@ Tucu (Tucu) is a house and techno artist based in Argentina, with 87 gigs on sou
 
 Brisa Then, Guidomik, TRIXXI
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tucutucu/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tucutucu/)*

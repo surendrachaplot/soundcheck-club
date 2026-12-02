@@ -1,6 +1,6 @@
 # Francesco Del Garda
 
-Francesco Del Garda is a House and Techno artist with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Robert Johnson, Hesse on Fri, 4 Dec 2026.
+Francesco Del Garda is a House and Techno artist with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Robert Johnson, Hesse on Fri, 4 Dec 2026.
 
 Francesco Del Garda is a house and techno artist based in Italy, with 238 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 48 more. Often billed alongside Christian AB, Craig Richards and Quest (IT). Next up: Robert Johnson, Hesse on Fri 4 Dec.
 
@@ -35,4 +35,4 @@ Francesco Del Garda is a house and techno artist based in Italy, with 238 gigs o
 
 Christian AB, Craig Richards, Quest (IT)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/francescodelgarda/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/francescodelgarda/)*

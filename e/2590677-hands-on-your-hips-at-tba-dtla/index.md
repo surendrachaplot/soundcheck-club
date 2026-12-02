@@ -1,6 +1,6 @@
 # HANDS ON YOUR HIPS at TBA - DTLA
 
-HANDS ON YOUR HIPS at TBA - DTLA on Sat 5 Dec, Los Angeles. 2 artists: SJAYY and VICTORIA MOURA. Hip-Hop and Club. See the line-up on soundcheck.
+HANDS ON YOUR HIPS at TBA - DTLA on Sat 5 Dec, Los Angeles. 3 artists: Justin Rose, SJAYY and VICTORIA MOURA. Hip-Hop and Club. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ HANDS ON YOUR HIPS at TBA - DTLA on Sat 5 Dec, Los Angeles. 2 artists: SJAYY and
 
 ## Line-up
 
+- Justin Rose
 - SJAYY
 - VICTORIA MOURA
 

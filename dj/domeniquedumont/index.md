@@ -1,6 +1,6 @@
 # Domenique Dumont
 
-Domenique Dumont is a New Wave and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Dailes Theatre, Latvia on Thu, 31 Dec 2026.
+Domenique Dumont is a New Wave and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Dailes Theatre, Latvia on Thu, 31 Dec 2026.
 
 Domenique Dumont is a new wave and electro artist based in France, with 7 gigs on soundcheck across Latvia, London, Paris and Vilnius and 1 more. Often billed alongside AJA, Courtney Bailey and Harri Pepper. Next up: TBA - Dailes Theatre, Latvia on Thu 31 Dec.
 
@@ -23,4 +23,4 @@ Domenique Dumont is a new wave and electro artist based in France, with 7 gigs o
 
 AJA, Courtney Bailey, Harri Pepper
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/domeniquedumont/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/domeniquedumont/)*

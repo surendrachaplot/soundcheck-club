@@ -1,6 +1,6 @@
 # Raysoo
 
-Raysoo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - JOLOKO, Kuala Lumpur on Sat, 12 Dec 2026.
+Raysoo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - JOLOKO, Kuala Lumpur on Sat, 12 Dec 2026.
 
 Raysoo is a house and techno artist based in Malaysia, with 79 gigs on soundcheck across Bali, Bangkok, Berlin and Hanoi and 4 more. Often billed alongside Biscuit (MY), Meliha and Obadius. Next up: TBA - JOLOKO, Kuala Lumpur on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Raysoo is a house and techno artist based in Malaysia, with 79 gigs on soundchec
 
 Biscuit (MY), Meliha, Obadius
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raysoo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raysoo/)*

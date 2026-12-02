@@ -1,6 +1,6 @@
 # Kuniyuki
 
-Kuniyuki is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+Kuniyuki is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
 Kuniyuki is a house and techno artist based in Japan, with 85 gigs on soundcheck across Adelaide, Amsterdam, Bali and Bangkok and 24 more. Often billed alongside Toshiya Kawasaki, Sleep D and Gonno. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
@@ -28,4 +28,4 @@ Kuniyuki is a house and techno artist based in Japan, with 85 gigs on soundcheck
 
 Toshiya Kawasaki, Sleep D, Gonno
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kuniyuki/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kuniyuki/)*

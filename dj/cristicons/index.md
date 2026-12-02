@@ -1,8 +1,8 @@
 # Cristi Cons
 
-Cristi Cons is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Casual, Hong Kong on Sat, 12 Dec 2026.
+Cristi Cons is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Casual, Hong Kong on Sat, 12 Dec 2026.
 
-Cristi Cons is a house and minimal artist based in Romania, with 126 gigs on soundcheck across Amsterdam, Antwerp, Austin and Barcelona and 40 more. Often billed alongside Vlad Caia, SIT Amphia and Sublee. Next up: Casual, Hong Kong on Sat 12 Dec.
+Cristi Cons is a house and minimal artist based in Romania, with 127 gigs on soundcheck across Amsterdam, Antwerp, Austin and Barcelona and 40 more. Often billed alongside Vlad Caia, SIT Amphia and Dan Andrei. Next up: Casual, Hong Kong on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Cristi Cons is a house and minimal artist based in Romania, with 126 gigs on sou
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Casual | Hong Kong |
 | Sun, 13 Dec 2026 | Casual | Hong Kong |
+| Thu, 31 Dec 2026 | Club Guesthouse | Bucharest |
 
 ## Recently played
 
@@ -24,6 +25,6 @@ Cristi Cons is a house and minimal artist based in Romania, with 126 gigs on sou
 
 ## Shares bills with
 
-Vlad Caia, SIT Amphia, Sublee
+Vlad Caia, SIT Amphia, Dan Andrei
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cristicons/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cristicons/)*

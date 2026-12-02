@@ -1,6 +1,6 @@
 # CHIDA
 
-CHIDA is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+CHIDA is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
 CHIDA is a house and techno artist based in Japan, with 218 gigs on soundcheck across Amsterdam, Beijing, Berlin and Bristol and 17 more. Often billed alongside YAMARCHY, FFAN and 5ive. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
@@ -29,4 +29,4 @@ CHIDA is a house and techno artist based in Japan, with 218 gigs on soundcheck a
 
 YAMARCHY, FFAN, 5ive
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chida/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chida/)*

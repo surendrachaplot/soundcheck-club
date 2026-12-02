@@ -1,6 +1,6 @@
 # Max Resonance
 
-Max Resonance is a Electro and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TivoliVredenburg, Utrecht on Thu, 31 Dec 2026.
+Max Resonance is a Electro and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TivoliVredenburg, Utrecht on Thu, 31 Dec 2026.
 
 Max Resonance is an electro and breakbeat artist based in Netherlands, with 5 gigs on soundcheck across Utrecht. Often billed alongside Ambu Bambu, DEROZAN and Dave Nunes. Next up: TivoliVredenburg, Utrecht on Thu 31 Dec.
 
@@ -21,4 +21,4 @@ Max Resonance is an electro and breakbeat artist based in Netherlands, with 5 gi
 
 Ambu Bambu, DEROZAN, Dave Nunes
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxresonance/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxresonance/)*

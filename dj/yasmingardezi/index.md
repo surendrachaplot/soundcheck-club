@@ -1,6 +1,6 @@
 # Yasmin Gardezi
 
-Yasmin Gardezi is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Timber Yard, Melbourne on Fri, 22 Jan 2027.
+Yasmin Gardezi is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Timber Yard, Melbourne on Fri, 22 Jan 2027.
 
 Yasmin Gardezi is a techno and trance artist based in Ireland, with 109 gigs on soundcheck across Aberdeen, Amsterdam, Athens and Barcelona and 37 more. Often billed alongside franck, Charlie Sparks and I Hate Models. Next up: The Timber Yard, Melbourne on Fri 22 Jan.
 
@@ -26,4 +26,4 @@ Yasmin Gardezi is a techno and trance artist based in Ireland, with 109 gigs on 
 
 franck, Charlie Sparks, I Hate Models
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yasmingardezi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yasmingardezi/)*

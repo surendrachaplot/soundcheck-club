@@ -1,6 +1,6 @@
 # Yomi
 
-Yomi is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Koenji Cave, Tokyo on Thu, 31 Dec 2026.
+Yomi is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Koenji Cave, Tokyo on Thu, 31 Dec 2026.
 
 Yomi is a techno and electro artist based in South Korea, with 87 gigs on soundcheck across Chubu, Manila, Mexico City and Okinawa and 4 more. Often billed alongside Honn, MOVIN.KR and rerekat. Next up: Koenji Cave, Tokyo on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Yomi is a techno and electro artist based in South Korea, with 87 gigs on soundc
 
 Honn, MOVIN.KR, rerekat
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yomi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yomi/)*

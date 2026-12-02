@@ -1,6 +1,6 @@
 # control
 
-control is a music venue in Bucharest with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "ctrl x Permanent Vacation: Benjamin Fröhlich [DE], Vio PRG [RO/DE], Walentin Pauer, Cliza & Nek" on Fri, 4 Dec 2026.
+control is a music venue in Bucharest with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "ctrl x Permanent Vacation: Benjamin Fröhlich [DE], Vio PRG [RO/DE], Walentin Pauer, Cliza & Nek" on Fri, 4 Dec 2026.
 
 control is a music venue in Bucharest listed on soundcheck. 6 upcoming gigs, with line-ups including Benjamin Fröhlich, DJ Nobu, DJ P€gga$u$ and FJAAK and 2 more. See dates, start times and who's playing. Str. Constantin Mille, nr. 4, 010142 Bucharest, Romania.
 
@@ -19,4 +19,4 @@ control is a music venue in Bucharest listed on soundcheck. 6 upcoming gigs, wit
 
 Str. Constantin Mille, nr. 4, 010142 Bucharest, Romania, Bucharest
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/bucharest/club/control/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/bucharest/club/control/)*

@@ -1,13 +1,14 @@
 # Gibbo
 
-Gibbo is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Melkweg, Amsterdam on Mon, 14 Dec 2026.
+Gibbo is a Drum & Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Toekomstmuziek, Amsterdam on Fri, 4 Dec 2026.
 
-Gibbo is a drum & bass and techno artist based in Netherlands, with 70 gigs on soundcheck across Amsterdam, Brighton and Cardiff. Often billed alongside Insom, Gino Lightner and Ant TC1. Next up: Melkweg, Amsterdam on Mon 14 Dec.
+Gibbo is a drum & bass and techno artist based in Netherlands, with 71 gigs on soundcheck across Amsterdam, Brighton and Cardiff. Often billed alongside Insom, Gino Lightner and Ant TC1. Next up: Toekomstmuziek, Amsterdam on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Toekomstmuziek | Amsterdam |
 | Mon, 14 Dec 2026 | Melkweg | Amsterdam |
 
 ## Recently played
@@ -25,4 +26,4 @@ Gibbo is a drum & bass and techno artist based in Netherlands, with 70 gigs on s
 
 Insom, Gino Lightner, Ant TC1
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gibbo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gibbo/)*

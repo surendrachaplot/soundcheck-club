@@ -1,13 +1,14 @@
 # Avraxas
 
-Avraxas is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at City Hall, Barcelona on Thu, 24 Dec 2026.
+Avraxas is a Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Discoteca Karma, Barcelona on Mon, 7 Dec 2026.
 
-Avraxas is a techno artist based in Spain, with 23 gigs on soundcheck across Barcelona. Often billed alongside Lucho (VE), Nordaze and Apokä. Next up: City Hall, Barcelona on Thu 24 Dec.
+Avraxas is a techno artist based in Spain, with 24 gigs on soundcheck across Barcelona. Often billed alongside Lucho (VE), Nordaze and Apokä. Next up: Discoteca Karma, Barcelona on Mon 7 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Mon, 7 Dec 2026 | Discoteca Karma | Barcelona |
 | Thu, 24 Dec 2026 | City Hall | Barcelona |
 
 ## Recently played
@@ -25,4 +26,4 @@ Avraxas is a techno artist based in Spain, with 23 gigs on soundcheck across Bar
 
 Lucho (VE), Nordaze, Apokä
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/avraxas/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/avraxas/)*

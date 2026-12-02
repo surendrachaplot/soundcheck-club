@@ -1,6 +1,6 @@
 # YABI (1)
 
-YABI (1) is a Afro Tech and Afrobeat artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Sugar Club, Dublin on Sat, 19 Dec 2026.
+YABI (1) is a Afro Tech and Afrobeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Sugar Club, Dublin on Sat, 19 Dec 2026.
 
 YABI is an afro tech and afrobeat artist based in Ireland, with 5 gigs on soundcheck across Boston and Dublin. Often billed alongside Conor L, DIEBYVEG and JWY. Next up: The Sugar Club, Dublin on Sat 19 Dec.
 
@@ -21,4 +21,4 @@ YABI is an afro tech and afrobeat artist based in Ireland, with 5 gigs on soundc
 
 Conor L, DIEBYVEG, JWY (1)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yabi-1/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yabi-1/)*

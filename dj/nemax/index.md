@@ -1,6 +1,6 @@
 # Nemax
 
-Nemax is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kult, Belgrade on Thu, 31 Dec 2026.
+Nemax is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kult, Belgrade on Thu, 31 Dec 2026.
 
 Nemax is a house and minimal artist based in Serbia, with 43 gigs on soundcheck across Belgrade. Often billed alongside Mene, Dakman and Cosmic G. Next up: Kult, Belgrade on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Nemax is a house and minimal artist based in Serbia, with 43 gigs on soundcheck 
 
 Mene, Dakman, Cosmic G
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nemax/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nemax/)*

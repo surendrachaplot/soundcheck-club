@@ -1,6 +1,6 @@
 # Rakjay
 
-Rakjay is a Dubstep and Grime artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kizuna, London on Fri, 18 Dec 2026.
+Rakjay is a Dubstep and Grime artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kizuna, London on Fri, 18 Dec 2026.
 
 Rakjay is a dubstep and grime artist based in United Kingdom, with 6 gigs on soundcheck across London, Manchester and Tallinn. Often billed alongside Tessa, Aura (UK) and Bisweed. Next up: Kizuna, London on Fri 18 Dec.
 
@@ -22,4 +22,4 @@ Rakjay is a dubstep and grime artist based in United Kingdom, with 6 gigs on sou
 
 Tessa, Aura (UK), Bisweed
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rakjay/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rakjay/)*

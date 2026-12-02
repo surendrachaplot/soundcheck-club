@@ -1,6 +1,6 @@
 # Techflex
 
-Techflex is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kramladen, Vienna on Fri, 18 Dec 2026.
+Techflex is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kramladen, Vienna on Fri, 18 Dec 2026.
 
 Techflex is a techno and industrial artist based in Austria, with 10 gigs on soundcheck across Vienna. Often billed alongside MIKE MYSTIK, chris deeper and CPR0. Next up: Kramladen, Vienna on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Techflex is a techno and industrial artist based in Austria, with 10 gigs on sou
 
 MIKE MYSTIK, chris deeper, CPR0
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/techflex/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/techflex/)*

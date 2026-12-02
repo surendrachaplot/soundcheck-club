@@ -1,6 +1,6 @@
 # X CLUB.
 
-X CLUB. is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Unit, Tokyo on Sat, 12 Dec 2026.
+X CLUB. is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Unit, Tokyo on Sat, 12 Dec 2026.
 
 X CLUB. is a techno and house artist based in Australia, with 249 gigs on soundcheck across Aberdeen, Adelaide, Amsterdam and Atlanta and 80 more. Often billed alongside VTSS, DJ Heartstring and KETTAMA. Next up: Unit, Tokyo on Sat 12 Dec.
 
@@ -30,4 +30,4 @@ X CLUB. is a techno and house artist based in Australia, with 249 gigs on soundc
 
 VTSS, DJ Heartstring, KETTAMA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xclub/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xclub/)*

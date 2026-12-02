@@ -1,6 +1,6 @@
 # Ramiro Puente
 
-Ramiro Puente is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Brutal Mx, Mexico City on Sat, 19 Dec 2026.
+Ramiro Puente is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Brutal Mx, Mexico City on Sat, 19 Dec 2026.
 
 Ramiro Puente is a techno and trance artist based in Mexico, with 26 gigs on soundcheck across Mexico City. Often billed alongside AAAA, Alan Palacios and Ursula Prawn. Next up: Brutal Mx, Mexico City on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Ramiro Puente is a techno and trance artist based in Mexico, with 26 gigs on sou
 
 AAAA, Alan Palacios, Ursula Prawn
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ramiropuente/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ramiropuente/)*

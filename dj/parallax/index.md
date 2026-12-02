@@ -1,6 +1,6 @@
 # Parallax
 
-Parallax is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sala Villanos, Madrid on Fri, 29 Jan 2027.
+Parallax is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Villanos, Madrid on Fri, 29 Jan 2027.
 
 Parallax is a techno and electro artist based in Spain, with 18 gigs on soundcheck across Barcelona, Detroit and Madrid. Often billed alongside Julia Pé, Diskoan and F. Vinuesa. Next up: Sala Villanos, Madrid on Fri 29 Jan.
 
@@ -25,4 +25,4 @@ Parallax is a techno and electro artist based in Spain, with 18 gigs on soundche
 
 Julia Pé, Diskoan, F. Vinuesa
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/parallax/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/parallax/)*

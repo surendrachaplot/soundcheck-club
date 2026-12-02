@@ -1,6 +1,6 @@
 # SEKTOR69
 
-SEKTOR69 is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
+SEKTOR69 is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
 
 SEKTOR69 is a techno and trance artist based in Germany, with 63 gigs on soundcheck across Berlin, Cologne, Hamburg and Hannover and 1 more. Often billed alongside Kø:lab, Anuuk and Cara Elizabeth. Next up: Lokschuppen Berlin, Berlin on Sun 13 Dec.
 
@@ -25,4 +25,4 @@ SEKTOR69 is a techno and trance artist based in Germany, with 63 gigs on soundch
 
 Kø:lab, Anuuk, Cara Elizabeth
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sektor69/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sektor69/)*

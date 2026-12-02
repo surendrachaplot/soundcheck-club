@@ -1,6 +1,6 @@
 # Josh Heywood
 
-Josh Heywood is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at WDM, Hannover on Fri, 4 Dec 2026.
+Josh Heywood is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WDM, Hannover on Fri, 4 Dec 2026.
 
 Josh Heywood is a techno and house artist based in Australia, with 66 gigs on soundcheck across Auckland, Berlin, Brisbane and Canberra and 6 more. Often billed alongside Etwas, HYBE and Matteo Freyrie. Next up: WDM, Hannover on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Josh Heywood is a techno and house artist based in Australia, with 66 gigs on so
 
 Etwas, HYBE, Matteo Freyrie
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joshheywood/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joshheywood/)*

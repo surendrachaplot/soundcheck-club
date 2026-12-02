@@ -1,13 +1,14 @@
 # MonochroME (2)
 
-MonochroME (2) is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - VELVET Lounge, Tokyo on Sat, 12 Dec 2026.
+MonochroME (2) is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Wed, 9 Dec 2026.
 
-MonochroME is a techno and tech house artist based in Japan, with 16 gigs on soundcheck across Seoul and Tokyo. Often billed alongside JURI HOSHINO, DANDAN and ERIMIYA. Next up: TBA - VELVET Lounge, Tokyo on Sat 12 Dec.
+MonochroME is a techno and tech house artist based in Japan, with 17 gigs on soundcheck across Seoul and Tokyo. Often billed alongside JURI HOSHINO, YUXI and DANDAN. Next up: WOMB, Tokyo on Wed 9 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 9 Dec 2026 | WOMB | Tokyo |
 | Sat, 12 Dec 2026 | TBA - VELVET Lounge | Tokyo |
 
 ## Recently played
@@ -23,6 +24,6 @@ MonochroME is a techno and tech house artist based in Japan, with 16 gigs on sou
 
 ## Shares bills with
 
-JURI HOSHINO, DANDAN, ERIMIYA
+JURI HOSHINO, YUXI, DANDAN
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/monochrome-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/monochrome-2/)*

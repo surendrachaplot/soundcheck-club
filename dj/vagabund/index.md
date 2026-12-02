@@ -1,8 +1,8 @@
 # Vagabund
 
-Vagabund is a Techno and Trance artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
+Vagabund is a Techno and Trance artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
 
-Vagabund is a techno and trance artist based in Germany, with 96 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 20 more. Often billed alongside KUKO, Cloudy and Johannes Schuster. Next up: MFCC Arena, Malta on Fri 4 Dec.
+Vagabund is a techno and trance artist based in Germany, with 97 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 21 more. Often billed alongside KUKO, Adrian Mills and Cloudy. Next up: MFCC Arena, Malta on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -15,6 +15,7 @@ Vagabund is a techno and trance artist based in Germany, with 96 gigs on soundch
 | Thu, 31 Dec 2026 | Studio Club Malaga | Malaga |
 | Fri, 1 Jan 2027 | Fabrik | Madrid |
 | Fri, 1 Jan 2027 | Bootshaus | Cologne |
+| Sat, 2 Jan 2027 | Cocoricò | North |
 | Sun, 28 Feb 2027 | Odonien | Cologne |
 
 ## Recently played
@@ -30,6 +31,6 @@ Vagabund is a techno and trance artist based in Germany, with 96 gigs on soundch
 
 ## Shares bills with
 
-KUKO, Cloudy, Johannes Schuster
+KUKO, Adrian Mills, Cloudy
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vagabund/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vagabund/)*

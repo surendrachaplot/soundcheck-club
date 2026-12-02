@@ -1,6 +1,6 @@
 # Esilise
 
-Esilise is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Rex Club, Paris on Wed, 3 Feb 2027.
+Esilise is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Rex Club, Paris on Wed, 3 Feb 2027.
 
 Esilise is a techno and industrial artist based in France, with 53 gigs on soundcheck across Barcelona, Basel, Berlin and Budapest and 12 more. Often billed alongside Krypton, NICE KEED and DYEN. Next up: Rex Club, Paris on Wed 3 Feb.
 
@@ -25,4 +25,4 @@ Esilise is a techno and industrial artist based in France, with 53 gigs on sound
 
 Krypton, NICE KEED, DYEN
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/esilise/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/esilise/)*

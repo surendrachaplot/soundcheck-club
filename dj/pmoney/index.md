@@ -1,6 +1,6 @@
 # P Money
 
-P Money is a Drum & Bass and Grime artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Komedia Bath, West-wales on Fri, 18 Dec 2026.
+P Money is a Drum & Bass and Grime artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Komedia Bath, West-wales on Fri, 18 Dec 2026.
 
 P Money is a drum & bass and grime artist based in United Kingdom, with 75 gigs on soundcheck across Amsterdam, Auckland, Birmingham and Brighton and 24 more. Often billed alongside Whiney, Flava D and Camo & Krooked. Next up: Komedia Bath, West Wales on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ P Money is a drum & bass and grime artist based in United Kingdom, with 75 gigs 
 
 Whiney, Flava D, Camo & Krooked
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pmoney/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pmoney/)*

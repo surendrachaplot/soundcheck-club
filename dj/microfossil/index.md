@@ -1,13 +1,14 @@
 # microfossil
 
-microfossil is a House and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bossa Nova Civic Club, New York City on Thu, 7 Jan 2027.
+microfossil is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Mon, 21 Dec 2026.
 
-microfossil is a house and club artist based in United States of America, with 14 gigs on soundcheck across New York City. Often billed alongside maenad, Elly DJ and Major Gruv. Next up: Bossa Nova Civic Club, New York City on Thu 7 Jan.
+microfossil is a house and club artist based in United States of America, with 15 gigs on soundcheck across New York City. Often billed alongside Major Gruv, maenad and Elly DJ. Next up: Bossa Nova Civic Club, New York City on Mon 21 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Mon, 21 Dec 2026 | Bossa Nova Civic Club | New York City |
 | Thu, 7 Jan 2027 | Bossa Nova Civic Club | New York City |
 
 ## Recently played
@@ -23,6 +24,6 @@ microfossil is a house and club artist based in United States of America, with 1
 
 ## Shares bills with
 
-maenad, Elly DJ, Major Gruv
+Major Gruv, maenad, Elly DJ
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/microfossil/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/microfossil/)*

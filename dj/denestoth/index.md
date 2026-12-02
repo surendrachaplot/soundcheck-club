@@ -1,6 +1,6 @@
 # Denes Toth
 
-Denes Toth is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Aldea Club, Bratislava on Fri, 11 Dec 2026.
+Denes Toth is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Aldea Club, Bratislava on Fri, 11 Dec 2026.
 
 Denes Toth is a house and techno artist based in Slovakia, with 67 gigs on soundcheck across Amsterdam, Berlin, Bratislava and Budapest and 3 more. Often billed alongside Konik (SK), Secret Factory and Baime. Next up: Aldea Club, Bratislava on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Denes Toth is a house and techno artist based in Slovakia, with 67 gigs on sound
 
 Konik (SK), Secret Factory, Baime
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/denestoth/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/denestoth/)*

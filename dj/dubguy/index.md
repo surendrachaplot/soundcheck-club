@@ -1,6 +1,6 @@
 # DubGuy
 
-DubGuy is a Bass and Electro artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Chika-Ikkai, Osaka on Fri, 11 Dec 2026.
+DubGuy is a Bass and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Chika-Ikkai, Osaka on Fri, 11 Dec 2026.
 
 DubGuy is a bass and electro artist based in Japan, with 5 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside Oyubi, sintaro fujita and 80KIDZ. Next up: Chika-Ikkai, Osaka on Fri 11 Dec.
 
@@ -21,4 +21,4 @@ DubGuy is a bass and electro artist based in Japan, with 5 gigs on soundcheck ac
 
 Oyubi, sintaro fujita (2), 80KIDZ
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dubguy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dubguy/)*

@@ -1,6 +1,6 @@
 # Tony Guerra
 
-Tony Guerra is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Edge Miami, Miami on Sun, 6 Dec 2026.
+Tony Guerra is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Edge Miami, Miami on Sun, 6 Dec 2026.
 
 Tony Guerra is a tech house and house artist based in Venezuela, with 54 gigs on soundcheck across Amsterdam, Austin, Barcelona and Bogotá and 11 more. Often billed alongside Mason Collective, Raul Ortiz and CESAR ALMENA. Next up: Edge Miami, Miami on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Tony Guerra is a tech house and house artist based in Venezuela, with 54 gigs on
 
 Mason Collective, Raul Ortiz, CESAR ALMENA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tonyguerra/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tonyguerra/)*

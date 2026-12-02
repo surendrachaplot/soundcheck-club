@@ -1,6 +1,6 @@
 # JGR (CH)
 
-JGR (CH) is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Subcero Club, Madrid on Sat, 19 Dec 2026.
+JGR (CH) is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Subcero Club, Madrid on Sat, 19 Dec 2026.
 
 JGR (CH) is an electronica and house artist based in Spain, with 23 gigs on soundcheck across Barcelona, Bogotá, Guadalajara and Madrid and 1 more. Often billed alongside Yahaira, DIGUES and Heinech. Next up: Subcero Club, Madrid on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ JGR (CH) is an electronica and house artist based in Spain, with 23 gigs on soun
 
 Yahaira, DIGUES, Heinech
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jgrch/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jgrch/)*

@@ -1,6 +1,6 @@
 # Edifício Martinelli
 
-Edifício Martinelli is a music venue in Sao Paulo with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "GOP TUN no Edifício Martinelli l 11.12" on Fri, 11 Dec 2026.
+Edifício Martinelli is a music venue in Sao Paulo with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "GOP TUN no Edifício Martinelli l 11.12" on Fri, 11 Dec 2026.
 
 Edifício Martinelli is a music venue in Sao Paulo listed on soundcheck. 5 upcoming gigs, with line-ups including Gop Tun DJs. See dates, start times and who's playing. R. São Bento, 405 - Centro Histórico de São Paulo, São Paulo - SP, 01011-100.
 
@@ -18,4 +18,4 @@ Edifício Martinelli is a music venue in Sao Paulo listed on soundcheck. 5 upcom
 
 R. São Bento, 405 - Centro Histórico de São Paulo, São Paulo - SP, 01011-100, Sao Paulo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/saopaulo/club/edif-cio-martinelli/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/saopaulo/club/edif-cio-martinelli/)*

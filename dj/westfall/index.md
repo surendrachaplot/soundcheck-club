@@ -1,13 +1,14 @@
 # Westfall
 
-Westfall is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mia Mao, Paris on Sat, 26 Dec 2026.
+Westfall is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at M7 Club, Barcelona on Sun, 13 Dec 2026.
 
-Westfall is a techno and trance artist based in France, with 24 gigs on soundcheck across Barcelona, Berlin, Hanoi and Paris. Often billed alongside HANÀ, Anji and BENNETT. Next up: Mia Mao, Paris on Sat 26 Dec.
+Westfall is a techno and trance artist based in France, with 25 gigs on soundcheck across Barcelona, Berlin, Hanoi and Paris. Often billed alongside HANÀ, Anji and BENNETT. Next up: M7 Club, Barcelona on Sun 13 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sun, 13 Dec 2026 | M7 Club | Barcelona |
 | Sat, 26 Dec 2026 | Mia Mao | Paris |
 
 ## Recently played
@@ -25,4 +26,4 @@ Westfall is a techno and trance artist based in France, with 24 gigs on soundche
 
 HANÀ, Anji (2), BENNETT
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/westfall/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/westfall/)*

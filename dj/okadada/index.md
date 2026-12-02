@@ -1,6 +1,6 @@
 # okadada
 
-okadada is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at MIDNIGHT EAST, Tokyo on Fri, 4 Dec 2026.
+okadada is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at MIDNIGHT EAST, Tokyo on Fri, 4 Dec 2026.
 
 okadada is a house and techno artist based in Japan, with 171 gigs on soundcheck across Kyoto, Osaka, Seoul and Tokyo. Often billed alongside FELINE (JP), Licaxxx and Sekitova. Next up: MIDNIGHT EAST, Tokyo on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ okadada is a house and techno artist based in Japan, with 171 gigs on soundcheck
 
 FELINE (JP), Licaxxx, Sekitova
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/okadada/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/okadada/)*

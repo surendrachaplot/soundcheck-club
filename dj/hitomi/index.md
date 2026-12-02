@@ -1,6 +1,6 @@
 # HiTOMi
 
-HiTOMi is a House and Bass artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at or, Tokyo on Sat, 19 Dec 2026.
+HiTOMi is a House and Bass artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at or, Tokyo on Sat, 19 Dec 2026.
 
 HiTOMi is a house and bass artist based in Japan, with 44 gigs on soundcheck across Berlin, Seoul and Tokyo. Often billed alongside Yamariki, PUNK N MATRIX and ANZU. Next up: or, Tokyo on Sat 19 Dec.
 
@@ -28,4 +28,4 @@ HiTOMi is a house and bass artist based in Japan, with 44 gigs on soundcheck acr
 
 Yamariki, PUNK N MATRIX, ANZU
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hitomi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hitomi/)*

@@ -1,8 +1,8 @@
 # Golf Clap
 
-Golf Clap is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Harbor Island, San Diego on Thu, 31 Dec 2026.
+Golf Clap is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Harbor Island, San Diego on Thu, 31 Dec 2026.
 
-Golf Clap is a house and tech house artist, with 22 gigs on soundcheck across Austin, Chicago, Denver and Detroit and 6 more. Often billed alongside Atish, Audiojack and Bendito. Next up: Harbor Island, San Diego on Thu 31 Dec.
+Golf Clap is a house and tech house artist, with 22 gigs on soundcheck across Austin, Chicago, Denver and Detroit and 6 more. Often billed alongside Ali Gria, Atish and Audiojack. Next up: Harbor Island, San Diego on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Golf Clap is a house and tech house artist, with 22 gigs on soundcheck across Au
 
 ## Shares bills with
 
-Atish, Audiojack, Bendito
+Ali Gria, Atish, Audiojack
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/golfclap/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/golfclap/)*

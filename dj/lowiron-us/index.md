@@ -1,6 +1,6 @@
 # low iron
 
-low iron is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Warehouse on Watts, Philadelphia on Thu, 31 Dec 2026.
+low iron is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Warehouse on Watts, Philadelphia on Thu, 31 Dec 2026.
 
 low iron is a techno and club artist, with 99 gigs on soundcheck across New York City, Philadelphia, Pittsburgh and Washington DC. Often billed alongside Phreakwency, Nail Salon and JEWELSSEA. Next up: Warehouse on Watts, Philadelphia on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ low iron is a techno and club artist, with 99 gigs on soundcheck across New York
 
 Phreakwency, Nail Salon (2), JEWELSSEA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lowiron-us/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lowiron-us/)*

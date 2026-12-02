@@ -1,6 +1,6 @@
 # Sterea
 
-Sterea is a Techno and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Turbina, Budapest on Tue, 29 Dec 2026.
+Sterea is a Techno and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Turbina, Budapest on Tue, 29 Dec 2026.
 
 Sterea is a techno and hip-hop artist based in Hungary, with 7 gigs on soundcheck across Budapest, London and The Hague. Often billed alongside DELARA, Engineer (Live) and Joseph Wood. Next up: Turbina, Budapest on Tue 29 Dec.
 
@@ -23,4 +23,4 @@ Sterea is a techno and hip-hop artist based in Hungary, with 7 gigs on soundchec
 
 DELARA, Engineer (Live), Joseph Wood
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sterea/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sterea/)*

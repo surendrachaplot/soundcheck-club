@@ -1,6 +1,6 @@
 # Arthus-music
 
-Arthus-music is a House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Madame Claude, Berlin on Fri, 11 Dec 2026.
+Arthus-music is a House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Madame Claude, Berlin on Fri, 11 Dec 2026.
 
 Arthus-music is a house artist based in Germany, with 9 gigs on soundcheck across Berlin. Often billed alongside doctor doms, Luminick and VO227. Next up: Madame Claude, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Arthus-music is a house artist based in Germany, with 9 gigs on soundcheck acros
 
 doctor doms, Luminick, VO227
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arthus-music/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arthus-music/)*

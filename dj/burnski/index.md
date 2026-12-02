@@ -1,14 +1,15 @@
 # Burnski
 
-Burnski is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Madam, Amsterdam on Sun, 6 Dec 2026.
+Burnski is a House and Garage artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Madam, Amsterdam on Sun, 6 Dec 2026.
 
-Burnski is a house and tech house artist based in United Kingdom, with 73 gigs on soundcheck across Amsterdam, Bali, Barcelona and Birmingham and 15 more. Often billed alongside Kepler, Locklead and Sidney Charles. Next up: Madam, Amsterdam on Sun 6 Dec.
+Burnski is a house and garage artist based in United Kingdom, with 74 gigs on soundcheck across Amsterdam, Bali, Barcelona and Birmingham and 15 more. Often billed alongside Kepler, Locklead and Sidney Charles. Next up: Madam, Amsterdam on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 6 Dec 2026 | Madam | Amsterdam |
+| Sun, 13 Dec 2026 | Collingwood Basement | Melbourne |
 | Sat, 30 Jan 2027 | Night Tales | London |
 
 ## Recently played
@@ -26,4 +27,4 @@ Burnski is a house and tech house artist based in United Kingdom, with 73 gigs o
 
 Kepler, Locklead, Sidney Charles
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/burnski/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/burnski/)*

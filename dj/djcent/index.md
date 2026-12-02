@@ -1,6 +1,6 @@
 # DJ Cent
 
-DJ Cent is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lincoln Factory, Detroit on Fri, 4 Dec 2026.
+DJ Cent is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lincoln Factory, Detroit on Fri, 4 Dec 2026.
 
 DJ Cent is a house and techno artist based in United States of America, with 42 gigs on soundcheck across Berlin, Detroit and Minneapolis/St Paul. Often billed alongside DJ RIGHTEOUS, DJ Etta (US) and Delano Smith. Next up: Lincoln Factory, Detroit on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ DJ Cent is a house and techno artist based in United States of America, with 42 
 
 DJ RIGHTEOUS, DJ Etta (US), Delano Smith
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djcent/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djcent/)*

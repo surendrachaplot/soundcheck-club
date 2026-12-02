@@ -1,6 +1,6 @@
 # NYE: Heartless Crew, Kele Le Roc, Oneman, DJ Storm, Ell Murphy, Hodge at The Fox and Firkin
 
-NYE: Heartless Crew, Kele Le Roc, Oneman, DJ Storm, Ell Murphy, Hodge at The Fox and Firkin on Thu 31 Dec, London. 8 artists: Calm Stiege, DJ Storm, Ell Murphy and Hodge and 4 more. Garage and Club. See the line-up on soundcheck.
+NYE: Heartless Crew, Kele Le Roc, Oneman, DJ Storm, Ell Murphy, Hodge at The Fox and Firkin on Thu 31 Dec, London. 9 artists: Calm Stiege, DJ Storm, Ell Murphy and Hodge and 5 more. Garage and Club. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -18,5 +18,6 @@ NYE: Heartless Crew, Kele Le Roc, Oneman, DJ Storm, Ell Murphy, Hodge at The Fox
 - Kele Le Roc
 - Louise Plus One
 - Lutsu
+- Oneman
 
 *Source: [soundcheck](https://soundcheck.club/e/2567581-nye-heartless-crew-kele-le-roc-oneman-dj-storm-ell-murphy-ho/)*

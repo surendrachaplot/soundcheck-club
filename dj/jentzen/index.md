@@ -1,13 +1,14 @@
 # Jentzen
 
-Jentzen is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at XOYO, London on Fri, 1 Jan 2027.
+Jentzen is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Digital, Newcastle on Sat, 12 Dec 2026.
 
-Jentzen is a house and tech house artist based in United Kingdom, with 40 gigs on soundcheck across Amsterdam, Bristol, Glasgow and Ibiza and 6 more. Often billed alongside Josh Baker, Local Dub and Paddy Lee. Next up: XOYO, London on Fri 1 Jan.
+Jentzen is a house and tech house artist based in United Kingdom, with 41 gigs on soundcheck across Amsterdam, Bristol, Glasgow and Ibiza and 6 more. Often billed alongside Josh Baker, Local Dub and Paddy Lee. Next up: Digital, Newcastle on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | Digital | Newcastle |
 | Fri, 1 Jan 2027 | XOYO | London |
 
 ## Recently played
@@ -25,4 +26,4 @@ Jentzen is a house and tech house artist based in United Kingdom, with 40 gigs o
 
 Josh Baker, Local Dub, Paddy Lee
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jentzen/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jentzen/)*

@@ -1,6 +1,6 @@
 # Zora Chan
 
-Zora Chan is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Casual, Hong Kong on Sat, 19 Dec 2026.
+Zora Chan is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Casual, Hong Kong on Sat, 19 Dec 2026.
 
 Zora Chan is a house and techno artist based in China, with 14 gigs on soundcheck across Hong Kong and Shanghai. Often billed alongside DJ Kirby, CASAMUSICA and Casey Anderson. Next up: Casual, Hong Kong on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Zora Chan is a house and techno artist based in China, with 14 gigs on soundchec
 
 DJ Kirby, CASAMUSICA, Casey Anderson
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zorachan/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zorachan/)*

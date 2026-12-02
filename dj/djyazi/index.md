@@ -1,14 +1,16 @@
 # DJ Yazi
 
-DJ Yazi is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mitsuki, Tokyo on Sat, 19 Dec 2026.
+DJ Yazi is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mitsuki, Tokyo on Sat, 19 Dec 2026.
 
-DJ Yazi is a techno and house artist based in Japan, with 101 gigs on soundcheck across Amsterdam, Athens, Beijing and Berlin and 14 more. Often billed alongside Mari Sakurai, DJ Nobu and YUTA. Next up: Mitsuki, Tokyo on Sat 19 Dec.
+DJ Yazi is a techno and house artist based in Japan, with 103 gigs on soundcheck across Amsterdam, Athens, Beijing and Berlin and 14 more. Often billed alongside Mari Sakurai, DJ Nobu and YUTA. Next up: Mitsuki, Tokyo on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Mitsuki | Tokyo |
+| Wed, 23 Dec 2026 | WOMB | Tokyo |
+| Wed, 23 Dec 2026 | WOMB | Tokyo |
 | Sat, 26 Dec 2026 | vurt. | Seoul |
 
 ## Recently played
@@ -26,4 +28,4 @@ DJ Yazi is a techno and house artist based in Japan, with 101 gigs on soundcheck
 
 Mari Sakurai, DJ Nobu, YUTA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djyazi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djyazi/)*

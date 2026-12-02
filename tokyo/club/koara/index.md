@@ -1,14 +1,13 @@
 # Koara
 
-Koara is a music venue in Tokyo with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "No Room For Squares" on Tue, 24 Nov 2026.
+Koara is a music venue in Tokyo with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "TEST PRESS TUESDAY" on Tue, 8 Dec 2026.
 
-Koara is a music venue in Tokyo listed on soundcheck. 4 upcoming gigs, with line-ups including Aoi Kurihara, DJ Strawberry, eurlica and FLEDtokyo and 2 more. See dates, start times and who's playing. 1-13-15 Jinnan, Shibuya-ku, Tokyo, 150-0041 Japan.
+Koara is a music venue in Tokyo listed on soundcheck. 3 upcoming gigs, with line-ups including Aoi Kurihara, DJ Strawberry, eurlica and FLEDtokyo and 2 more. See dates, start times and who's playing. 1-13-15 Jinnan, Shibuya-ku, Tokyo, 150-0041 Japan.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Tue, 24 Nov 2026 | No Room For Squares |  |
 | Tue, 8 Dec 2026 | TEST PRESS TUESDAY | Aoi Kurihara, FLEDtokyo, Incarnated Sound, kubo_ken_1_low |
 | Sat, 12 Dec 2026 | PRIMARY | Issyo |
 | Sun, 13 Dec 2026 | EMERGENCY EXIT | DJ Strawberry, eurlica |
@@ -17,4 +16,4 @@ Koara is a music venue in Tokyo listed on soundcheck. 4 upcoming gigs, with line
 
 1-13-15 Jinnan, Shibuya-ku, Tokyo, 150-0041 Japan, Tokyo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/koara/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/koara/)*

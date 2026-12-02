@@ -1,6 +1,6 @@
 # Free Zing
 
-Free Zing is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Cellar, London on Fri, 4 Dec 2026.
+Free Zing is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cellar, London on Fri, 4 Dec 2026.
 
 Free Zing is a techno and house artist based in Spain, with 70 gigs on soundcheck across Barcelona, Berlin, Birmingham and Bristol and 12 more. Often billed alongside Jos, KT and Alien Communications. Next up: Cellar, London on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Free Zing is a techno and house artist based in Spain, with 70 gigs on soundchec
 
 Jos, KT, Alien Communications
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/freezing/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/freezing/)*

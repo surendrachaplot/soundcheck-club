@@ -1,6 +1,6 @@
 # Neon Broadcast
 
-Neon Broadcast is a House and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kult, Belgrade on Wed, 9 Dec 2026.
+Neon Broadcast is a House and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kult, Belgrade on Wed, 9 Dec 2026.
 
 Neon Broadcast is a house and italo disco artist, with 5 gigs on soundcheck across Barcelona and Belgrade. Often billed alongside Alphanova, BrüneX and Dagger. Next up: Kult, Belgrade on Wed 9 Dec.
 
@@ -21,4 +21,4 @@ Neon Broadcast is a house and italo disco artist, with 5 gigs on soundcheck acro
 
 Alphanova, BrüneX, Dagger
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neonbroadcast/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neonbroadcast/)*

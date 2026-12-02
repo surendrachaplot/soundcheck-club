@@ -1,6 +1,6 @@
 # Ricardo Garduno
 
-Ricardo Garduno is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fünk, Mexico City on Thu, 31 Dec 2026.
+Ricardo Garduno is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fünk, Mexico City on Thu, 31 Dec 2026.
 
 Ricardo Garduno is a techno and house artist based in Mexico, with 40 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Bogotá and 8 more. Often billed alongside Marco Ramos, Celice Monnette and Chich. Next up: Fünk, Mexico City on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Ricardo Garduno is a techno and house artist based in Mexico, with 40 gigs on so
 
 Marco Ramos, Celice Monnette, Chich
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ricardogarduno/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ricardogarduno/)*

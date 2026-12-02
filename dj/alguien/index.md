@@ -1,6 +1,6 @@
 # alguien
 
-alguien is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Republik Club, Madrid on Fri, 4 Dec 2026.
+alguien is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Republik Club, Madrid on Fri, 4 Dec 2026.
 
 alguien is a techno and electro artist based in Spain, with 35 gigs on soundcheck across Madrid. Often billed alongside Vulker, Reitze and Epileptik. Next up: Republik Club, Madrid on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ alguien is a techno and electro artist based in Spain, with 35 gigs on soundchec
 
 Vulker, Reitze, Epileptik
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alguien/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alguien/)*

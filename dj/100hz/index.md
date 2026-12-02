@@ -1,8 +1,8 @@
 # 100hz
 
-100hz is a Minimal and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Starlane Pizza Bar, London on Fri, 11 Dec 2026.
+100hz is a Minimal and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Starlane Pizza Bar, London on Fri, 11 Dec 2026.
 
-100hz is a minimal and techno artist, with 15 gigs on soundcheck across Berlin, Brighton, Bucharest and Leeds and 2 more. Often billed alongside Audio Werner, Cap and Funk E. Next up: Starlane Pizza Bar, London on Fri 11 Dec.
+100hz is a minimal and techno artist based in United Kingdom, with 15 gigs on soundcheck across Berlin, Brighton, Bucharest and Leeds and 2 more. Often billed alongside Audio Werner, Cap and Funk E. Next up: Starlane Pizza Bar, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@
 
 Audio Werner, Cap, Funk E
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/100hz/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/100hz/)*

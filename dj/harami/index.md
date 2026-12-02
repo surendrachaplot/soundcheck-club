@@ -1,6 +1,6 @@
 # Harami
 
-Harami is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Stockholm on Thu, 31 Dec 2026.
+Harami is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Stockholm on Thu, 31 Dec 2026.
 
 Harami is a techno and house artist based in Sweden, with 51 gigs on soundcheck across Berlin, Copenhagen, Helsinki and Stockholm and 1 more. Often billed alongside Andemon, Ms. K and Billie Jo. Next up: TBA, Stockholm on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Harami is a techno and house artist based in Sweden, with 51 gigs on soundcheck 
 
 Andemon, Ms. K, Billie Jo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/harami/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/harami/)*

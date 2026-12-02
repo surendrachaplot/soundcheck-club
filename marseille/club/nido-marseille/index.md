@@ -1,6 +1,6 @@
 # Nido Marseille
 
-Nido Marseille is a music venue in Marseille with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Nido local - Prodo & Byche" on Fri, 4 Dec 2026.
+Nido Marseille is a music venue in Marseille with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Nido local - Prodo & Byche" on Fri, 4 Dec 2026.
 
 Nido Marseille is a music venue in Marseille listed on soundcheck. 6 upcoming gigs, with line-ups including Baptiste Coppel, Camu, IMA:R and Josépha and 2 more. See dates, start times and who's playing. 20 boulevard fifi turin.
 
@@ -19,4 +19,4 @@ Nido Marseille is a music venue in Marseille listed on soundcheck. 6 upcoming gi
 
 20 boulevard fifi turin, Marseille
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/marseille/club/nido-marseille/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/marseille/club/nido-marseille/)*

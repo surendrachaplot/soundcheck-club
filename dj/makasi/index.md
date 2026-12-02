@@ -1,6 +1,6 @@
 # Makasi
 
-Makasi is a Afro House and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Octave Rooftop Lounge & Bar, Bangkok on Fri, 18 Dec 2026.
+Makasi is a Afro House and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Octave Rooftop Lounge & Bar, Bangkok on Fri, 18 Dec 2026.
 
 Makasi is an afro house and house artist based in Belgium, with 12 gigs on soundcheck across Antwerp, Bangkok, Brussels and Ghent and 1 more. Often billed alongside Bastin., Belben and BYAS. Next up: Octave Rooftop Lounge & Bar, Bangkok on Fri 18 Dec.
 
@@ -28,4 +28,4 @@ Makasi is an afro house and house artist based in Belgium, with 12 gigs on sound
 
 Bastin., Belben, BYAS
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/makasi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/makasi/)*

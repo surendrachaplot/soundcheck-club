@@ -1,13 +1,14 @@
 # Lam Dao
 
-Lam Dao is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Unmute, Hanoi on Sat, 2 Jan 2027.
+Lam Dao is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Comma Listening Bar, Hanoi on Sat, 19 Dec 2026.
 
-Lam Dao is a techno and house artist based in Vietnam, with 82 gigs on soundcheck across Bangkok, Hanoi, Ho Chi Minh City and Shanghai and 1 more. Often billed alongside Viet Anh, Dusan Nikolic and Komga. Next up: Unmute, Hanoi on Sat 2 Jan.
+Lam Dao is a techno and house artist based in Vietnam, with 83 gigs on soundcheck across Bangkok, Hanoi, Ho Chi Minh City and Shanghai and 1 more. Often billed alongside Viet Anh, Komga and Dusan Nikolic. Next up: Comma Listening Bar, Hanoi on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Comma Listening Bar | Hanoi |
 | Sat, 2 Jan 2027 | Unmute | Hanoi |
 
 ## Recently played
@@ -23,6 +24,6 @@ Lam Dao is a techno and house artist based in Vietnam, with 82 gigs on soundchec
 
 ## Shares bills with
 
-Viet Anh, Dusan Nikolic, Komga
+Viet Anh, Komga, Dusan Nikolic
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lamdao-vn/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lamdao-vn/)*

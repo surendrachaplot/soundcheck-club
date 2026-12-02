@@ -1,6 +1,6 @@
 # Nxt Museum
 
-Nxt Museum is a music venue in Amsterdam with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Marko Undying: The Odyssey of the Black Sea Dolphin" on Wed, 9 Dec 2026.
+Nxt Museum is a music venue in Amsterdam with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Marko Undying: The Odyssey of the Black Sea Dolphin" on Wed, 9 Dec 2026.
 
 Nxt Museum is a music venue in Amsterdam listed on soundcheck. 1 upcoming gig, with line-ups including noorj. See dates, start times and who's playing. Asterweg 22, 1031 HP Amsterdam.
 
@@ -14,4 +14,4 @@ Nxt Museum is a music venue in Amsterdam listed on soundcheck. 1 upcoming gig, w
 
 Asterweg 22, 1031 HP Amsterdam, Amsterdam
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/nxt-museum/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/nxt-museum/)*

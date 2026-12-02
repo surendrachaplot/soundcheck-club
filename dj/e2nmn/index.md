@@ -1,6 +1,6 @@
 # E2NMN
 
-E2NMN is a Techno and Minimal Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lasociaciøn, Madrid on Thu, 24 Dec 2026.
+E2NMN is a Techno and Minimal Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lasociaciøn, Madrid on Thu, 24 Dec 2026.
 
 E2NMN is a techno and minimal techno artist, with 41 gigs on soundcheck across Berlin, Dresden, Edinburgh and Madrid and 7 more. Often billed alongside Jonas Xenon, APRS and Decoder. Next up: Lasociaciøn, Madrid on Thu 24 Dec.
 
@@ -26,4 +26,4 @@ E2NMN is a techno and minimal techno artist, with 41 gigs on soundcheck across B
 
 Jonas Xenon, APRS, Decoder
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/e2nmn/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/e2nmn/)*

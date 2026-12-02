@@ -1,6 +1,6 @@
 # SONKO
 
-SONKO is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Crack Bellmer, Berlin on Thu, 17 Dec 2026.
+SONKO is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Crack Bellmer, Berlin on Thu, 17 Dec 2026.
 
 SONKO is a house and acid artist based in United Kingdom, with 16 gigs on soundcheck across Berlin. Often billed alongside cowtome, Louis Largo and Triqi. Next up: Crack Bellmer, Berlin on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ SONKO is a house and acid artist based in United Kingdom, with 16 gigs on soundc
 
 cowtome, Louis Largo, Triqi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sonko/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sonko/)*

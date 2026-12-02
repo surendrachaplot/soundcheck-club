@@ -1,8 +1,8 @@
 # Tui (1)
 
-Tui (1) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Daphnia, Osaka on Sat, 5 Dec 2026.
+Tui (1) is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Daphnia, Osaka on Sat, 5 Dec 2026.
 
-Tui is a techno and house artist based in Japan, with 37 gigs on soundcheck across Kyoto, Osaka, Shanghai and Tokyo. Often billed alongside Eichi Abe, GAKUTO(TOKYO) and JUN INAGAWA. Next up: Club Daphnia, Osaka on Sat 5 Dec.
+Tui is a techno and house artist based in Japan, with 38 gigs on soundcheck across Kyoto, Osaka, Shanghai and Tokyo. Often billed alongside Eichi Abe, GAKUTO(TOKYO) and Ryogo. Next up: Club Daphnia, Osaka on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Tui is a techno and house artist based in Japan, with 37 gigs on soundcheck acro
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Club Daphnia | Osaka |
 | Fri, 11 Dec 2026 | Club Metro | Kyoto |
+| Fri, 25 Dec 2026 | Chika-Ikkai | Osaka |
 
 ## Recently played
 
@@ -24,6 +25,6 @@ Tui is a techno and house artist based in Japan, with 37 gigs on soundcheck acro
 
 ## Shares bills with
 
-Eichi Abe, GAKUTO(TOKYO), JUN INAGAWA
+Eichi Abe, GAKUTO(TOKYO), Ryogo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tui-1/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tui-1/)*

@@ -1,14 +1,15 @@
 # Sickmode
 
-Sickmode is a Hardcore and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Brussels Expo, Brussels on Wed, 30 Dec 2026.
+Sickmode is a Hardcore and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Brussels Expo, Brussels on Wed, 30 Dec 2026.
 
-Sickmode is a hardcore and techno artist based in Netherlands, with 20 gigs on soundcheck across Amsterdam, Bangkok, Brussels and Cologne and 12 more. Often billed alongside Angerfist, Dimitri K and Da Tweekaz. Next up: Brussels Expo, Brussels on Wed 30 Dec.
+Sickmode is a hardcore and techno artist based in Netherlands, with 21 gigs on soundcheck across Amsterdam, Bangkok, Brussels and Cologne and 12 more. Often billed alongside Angerfist, Dimitri K and Krowdexx. Next up: Brussels Expo, Brussels on Wed 30 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 30 Dec 2026 | Brussels Expo | Brussels |
+| Sat, 23 Jan 2027 | Fabrik | Madrid |
 | Fri, 29 Jan 2027 | O2 Academy | Glasgow |
 
 ## Recently played
@@ -24,6 +25,6 @@ Sickmode is a hardcore and techno artist based in Netherlands, with 20 gigs on s
 
 ## Shares bills with
 
-Angerfist, Dimitri K, Da Tweekaz
+Angerfist, Dimitri K, Krowdexx
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sickmode/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sickmode/)*

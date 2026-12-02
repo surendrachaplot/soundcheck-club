@@ -1,6 +1,6 @@
 # Riposte
 
-Riposte is a Deep House and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Robertas pizza, Riga on Fri, 4 Dec 2026.
+Riposte is a Deep House and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Robertas pizza, Riga on Fri, 4 Dec 2026.
 
 Riposte is a deep house and house artist based in Latvia, with 10 gigs on soundcheck across Riga. Often billed alongside zulfree, ANASI and DV8 (LV). Next up: TBA - Robertas pizza, Riga on Fri 4 Dec.
 
@@ -10,7 +10,7 @@ Riposte is a deep house and house artist based in Latvia, with 10 gigs on soundc
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | TBA - Robertas pizza | Riga |
 | Fri, 4 Dec 2026 | Robertas Pizzeria | Riga |
-| Fri, 11 Dec 2026 | TBA - Secret Location | Riga |
+| Fri, 11 Dec 2026 | TBA - Secret Location- GRĪZIŅKALNS | Riga |
 | Sat, 19 Dec 2026 | B2 Rīga | Riga |
 
 ## Recently played
@@ -26,4 +26,4 @@ Riposte is a deep house and house artist based in Latvia, with 10 gigs on soundc
 
 zulfree, ANASI, DV8 (LV)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/riposte/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/riposte/)*

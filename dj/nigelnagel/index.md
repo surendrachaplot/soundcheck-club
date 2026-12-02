@@ -1,6 +1,6 @@
 # Nigel Nagel
 
-Nigel Nagel is a Downtempo and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Crack Bellmer, Berlin on Fri, 4 Dec 2026.
+Nigel Nagel is a Downtempo and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Crack Bellmer, Berlin on Fri, 4 Dec 2026.
 
 Nigel Nagel is a downtempo and disco artist based in Germany, with 41 gigs on soundcheck across Berlin and Münster. Often billed alongside Lotte Ahoi, Neobeo and BurnTale. Next up: Crack Bellmer, Berlin on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Nigel Nagel is a downtempo and disco artist based in Germany, with 41 gigs on so
 
 Lotte Ahoi, Neobeo, BurnTale
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nigelnagel/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nigelnagel/)*

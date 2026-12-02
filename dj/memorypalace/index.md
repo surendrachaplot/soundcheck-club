@@ -1,14 +1,15 @@
 # Memory Palace
 
-Memory Palace is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 12 Dec 2026.
+Memory Palace is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 12 Dec 2026.
 
-Memory Palace is a techno and club artist based in Colombia, with 20 gigs on soundcheck across Barcelona and London. Often billed alongside Jhort, Breixo Martinez and Christian AB. Next up: Razzmatazz, Barcelona on Sat 12 Dec.
+Memory Palace is a techno and club artist based in Colombia, with 21 gigs on soundcheck across Barcelona and London. Often billed alongside Jhort, Breixo Martinez and Christian AB. Next up: Razzmatazz, Barcelona on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Razzmatazz | Barcelona |
+| Thu, 11 Mar 2027 | Casa Montjuïc & Vall d'Hebron Olympic Pavilion | Barcelona |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Memory Palace is a techno and club artist based in Colombia, with 20 gigs on sou
 
 Jhort, Breixo Martinez, Christian AB
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/memorypalace/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/memorypalace/)*

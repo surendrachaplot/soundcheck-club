@@ -1,6 +1,6 @@
 # Pierre-Estienne
 
-Pierre-Estienne is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Evol, Cape Town on Sat, 26 Dec 2026.
+Pierre-Estienne is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Evol, Cape Town on Sat, 26 Dec 2026.
 
 Pierre-Estienne is a house and deep house artist based in South Africa, with 15 gigs on soundcheck across Berlin and Cape Town. Often billed alongside Terrence Pearce, Esa and Phijos. Next up: Evol, Cape Town on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ Pierre-Estienne is a house and deep house artist based in South Africa, with 15 
 
 Terrence Pearce, Esa, Phijos
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pierre-estienne/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pierre-estienne/)*

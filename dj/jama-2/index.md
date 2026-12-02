@@ -1,6 +1,6 @@
 # Jama (2)
 
-Jama (2) is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Volnost, Seoul on Sat, 5 Dec 2026.
+Jama (2) is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Volnost, Seoul on Sat, 5 Dec 2026.
 
 Jama is a techno and electro artist based in South Korea, with 53 gigs on soundcheck across Seoul. Often billed alongside Zorba, Deekay and Xanexx. Next up: Volnost, Seoul on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Jama is a techno and electro artist based in South Korea, with 53 gigs on soundc
 
 Zorba, Deekay, Xanexx
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jama-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jama-2/)*

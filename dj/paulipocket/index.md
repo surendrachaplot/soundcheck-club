@@ -1,6 +1,6 @@
 # Pauli Pocket
 
-Pauli Pocket is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kater, Berlin on Sat, 12 Dec 2026.
+Pauli Pocket is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kater, Berlin on Sat, 12 Dec 2026.
 
 Pauli Pocket is a techno and house artist based in Germany, with 146 gigs on soundcheck across Amsterdam, Berlin, Cape Town and Cologne and 20 more. Often billed alongside Foolik, Sascha Cawa and Britta Arnold. Next up: Kater, Berlin on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Pauli Pocket is a techno and house artist based in Germany, with 146 gigs on sou
 
 Foolik, Sascha Cawa, Britta Arnold
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulipocket/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulipocket/)*

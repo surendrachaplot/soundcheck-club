@@ -1,6 +1,6 @@
 # Brennan
 
-Brennan is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Love Inn, Bristol on Wed, 2 Dec 2026.
+Brennan is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Love Inn, Bristol on Wed, 2 Dec 2026.
 
 Brennan is a house and tech house artist based in United Kingdom, with 26 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 7 more. Often billed alongside Ferg, James Andrew and Adam Rose. Next up: The Love Inn, Bristol on Wed 2 Dec.
 
@@ -27,4 +27,4 @@ Brennan is a house and tech house artist based in United Kingdom, with 26 gigs o
 
 Ferg, James Andrew, Adam Rose
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brennan/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brennan/)*

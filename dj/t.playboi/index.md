@@ -1,14 +1,15 @@
 # T.PLAYBOI
 
-T.PLAYBOI is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Südpol, Hamburg on Fri, 4 Dec 2026.
+T.PLAYBOI is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Südpol, Hamburg on Fri, 4 Dec 2026.
 
-T.PLAYBOI is a techno and house artist based in Germany, with 26 gigs on soundcheck across Amsterdam, Berlin, Hamburg and Hannover. Often billed alongside EliaHaze, DJ Babyblade and Anton Jonathan. Next up: Südpol, Hamburg on Fri 4 Dec.
+T.PLAYBOI is a techno and house artist based in Germany, with 27 gigs on soundcheck across Amsterdam, Berlin, Hamburg and Hannover. Often billed alongside EliaHaze, DJ Babyblade and Anton Jonathan. Next up: Südpol, Hamburg on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Südpol | Hamburg |
+| Sat, 20 Feb 2027 | TBA | Hamburg |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ T.PLAYBOI is a techno and house artist based in Germany, with 26 gigs on soundch
 
 EliaHaze, DJ Babyblade, Anton Jonathan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/t.playboi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/t.playboi/)*

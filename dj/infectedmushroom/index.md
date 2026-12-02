@@ -1,6 +1,6 @@
 # Infected Mushroom
 
-Infected Mushroom is a Psytrance and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Joule, Osaka on Sat, 26 Dec 2026.
+Infected Mushroom is a Psytrance and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Joule, Osaka on Sat, 26 Dec 2026.
 
 Infected Mushroom is a psytrance and trance artist based in Israel, with 54 gigs on soundcheck across Athens, Atlanta, Austin and Berlin and 28 more. Often billed alongside Angerfist, Astrix and Billy Gillies. Next up: Joule, Osaka on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ Infected Mushroom is a psytrance and trance artist based in Israel, with 54 gigs
 
 Angerfist, Astrix, Billy Gillies
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/infectedmushroom/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/infectedmushroom/)*

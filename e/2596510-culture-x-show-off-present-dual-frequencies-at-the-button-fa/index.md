@@ -1,6 +1,6 @@
 # Culture x Show Off present: Dual Frequencies at The Button Factory
 
-Culture x Show Off present: Dual Frequencies at The Button Factory on Sat 9 Jan, Auckland. 1 artist: QVEENS. Bass and Psytrance. See the line-up on soundcheck.
+Culture x Show Off present: Dual Frequencies at The Button Factory on Sat 9 Jan, Auckland. 1 artist: QVEENS. Techno and Bass. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

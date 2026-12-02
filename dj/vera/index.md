@@ -1,6 +1,6 @@
 # Vera
 
-Vera is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Rua Sacadura Cabral, 167, Rio de Janeiro on Sat, 5 Dec 2026.
+Vera is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Rua Sacadura Cabral, 167, Rio de Janeiro on Sat, 5 Dec 2026.
 
 Vera is a techno and house artist based in Germany, with 159 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 41 more. Often billed alongside Edward, Eli Verveine and Gwenan. Next up: Rua Sacadura Cabral, 167, Rio de Janeiro on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ Vera is a techno and house artist based in Germany, with 159 gigs on soundcheck 
 
 Edward, Eli Verveine, Gwenan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vera/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vera/)*

@@ -1,6 +1,6 @@
 # zacky
 
-zacky is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sequoia National Forest, Los-angeles on Fri, 7 May 2027.
+zacky is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sequoia National Forest, Los-angeles on Fri, 7 May 2027.
 
 zacky is a house and techno artist based in United States of America, with 30 gigs on soundcheck across Austin, Bangkok, Los Angeles and New York City and 2 more. Often billed alongside Louiv, Philco and Alvaro. Next up: Sequoia National Forest, Los Angeles on Fri 7 May.
 
@@ -25,4 +25,4 @@ zacky is a house and techno artist based in United States of America, with 30 gi
 
 Louiv, Philco, Alvaro
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zacky/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zacky/)*

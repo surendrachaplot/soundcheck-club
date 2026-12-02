@@ -1,6 +1,6 @@
 # HANÀ
 
-HANÀ is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at DSTRKT Club Berlin, Berlin on Wed, 30 Dec 2026.
+HANÀ is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DSTRKT Club Berlin, Berlin on Wed, 30 Dec 2026.
 
 HANÀ is a trance and techno artist based in United Kingdom, with 37 gigs on soundcheck across Amsterdam, Berlin, Cape Town and Dortmund / Essen and 7 more. Often billed alongside 3LEEZA, two girls one mom and Niotech. Next up: DSTRKT Club Berlin, Berlin on Wed 30 Dec.
 
@@ -26,4 +26,4 @@ HANÀ is a trance and techno artist based in United Kingdom, with 37 gigs on sou
 
 3LEEZA, two girls one mom, Niotech
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hanà/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hanà/)*

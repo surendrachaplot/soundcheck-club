@@ -1,14 +1,15 @@
 # Falcao
 
-Falcao is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kassa Boat, Budapest on Fri, 18 Dec 2026.
+Falcao is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kassa Boat, Budapest on Fri, 18 Dec 2026.
 
-Falcao is a house and techno artist based in Hungary, with 90 gigs on soundcheck across Amsterdam, Berlin, Budapest and Ibiza. Often billed alongside Tolo, Daniel Moritz and Maron. Next up: Kassa Boat, Budapest on Fri 18 Dec.
+Falcao is a house and techno artist based in Hungary, with 91 gigs on soundcheck across Amsterdam, Berlin, Budapest and Ibiza. Often billed alongside Tolo, Daniel Moritz and Maron. Next up: Kassa Boat, Budapest on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Kassa Boat | Budapest |
+| Sun, 27 Dec 2026 | Toldi Klub | Budapest |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Falcao is a house and techno artist based in Hungary, with 90 gigs on soundcheck
 
 Tolo, Daniel Moritz, Maron
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/falcao/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/falcao/)*

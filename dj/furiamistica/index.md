@@ -1,17 +1,18 @@
 # FURIA MISTICA
 
-FURIA MISTICA is a Hip-Hop and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Fri, 27 Nov 2026. Next at NUMBER 90 LONDON, London on Fri, 27 Nov 2026.
+FURIA MISTICA is a Hip-Hop and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Metamorphika Studio, London on Sat, 5 Dec 2026.
 
-FURIA MISTICA is a hip-hop and baile funk artist, with 7 gigs on soundcheck across Berlin, London, Milan and Rome. Often billed alongside Akua, Anti Ribeiro and Atoloi. Next up: NUMBER 90 LONDON, London on Fri 27 Nov.
+FURIA MISTICA is a hip-hop and baile funk artist, with 8 gigs on soundcheck across Berlin, London, Milan and Rome. Often billed alongside Akua, Anti Ribeiro and Aprigoat. Next up: Metamorphika Studio, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | NUMBER 90 LONDON | London |
+| Sat, 5 Dec 2026 | Metamorphika Studio | London |
 
 ## Recently played
 
+- NUMBER 90 LONDON, London · Fri, 27 Nov 2026
 - OHM, Berlin · Thu, 8 Oct 2026
 - Backsteinboot, Berlin · Sat, 20 Jun 2026
 - Studio Neue, Milan · Wed, 8 Apr 2026
@@ -21,6 +22,6 @@ FURIA MISTICA is a hip-hop and baile funk artist, with 7 gigs on soundcheck acro
 
 ## Shares bills with
 
-Akua, Anti Ribeiro, Atoloi
+Akua, Anti Ribeiro, Aprigoat
 
-*Updated Fri, 27 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/furiamistica/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/furiamistica/)*

@@ -1,6 +1,6 @@
 # MIKASO
 
-MIKASO is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at OCZKI, Warsaw on Sat, 23 Jan 2027.
+MIKASO is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OCZKI, Warsaw on Sat, 23 Jan 2027.
 
 MIKASO is a techno and industrial artist based in Poland, with 17 gigs on soundcheck across Bucharest and Warsaw. Often billed alongside STAF EV, Kate Loss and MERVH. Next up: OCZKI, Warsaw on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ MIKASO is a techno and industrial artist based in Poland, with 17 gigs on soundc
 
 STAF EV, Kate Loss, MERVH
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikaso/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikaso/)*

@@ -1,6 +1,6 @@
 # Tadan
 
-Tadan is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at gallery 1986, Vilnius on Fri, 19 Feb 2027.
+Tadan is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at gallery 1986, Vilnius on Fri, 19 Feb 2027.
 
 Tadan is a techno and trance artist based in Lithuania, with 37 gigs on soundcheck across Athens, Barcelona, Berlin and Brussels and 19 more. Often billed alongside Jan Swam, Pyramid of Knowledge and ensure. Next up: gallery 1986, Vilnius on Fri 19 Feb.
 
@@ -26,4 +26,4 @@ Tadan is a techno and trance artist based in Lithuania, with 37 gigs on soundche
 
 Jan Swam, Pyramid of Knowledge, ensure
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tadan/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tadan/)*

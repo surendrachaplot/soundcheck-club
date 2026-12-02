@@ -1,6 +1,6 @@
 # 25EMEHEURE
 
-25EMEHEURE is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Plage De Torcy, Paris on Sat, 15 May 2027.
+25EMEHEURE is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Plage De Torcy, Paris on Sat, 15 May 2027.
 
 25EMEHEURE is a techno and acid artist based in France, with 36 gigs on soundcheck across Amsterdam, Berlin, Geneva and Lisbon and 6 more. Often billed alongside ECZODIA, LESSSS and William Luck. Next up: Plage De Torcy, Paris on Sat 15 May.
 
@@ -25,4 +25,4 @@
 
 ECZODIA, LESSSS, William Luck
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/25emeheure/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/25emeheure/)*

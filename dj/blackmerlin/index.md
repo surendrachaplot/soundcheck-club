@@ -1,6 +1,6 @@
 # Black Merlin
 
-Black Merlin is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 5 Dec 2026.
+Black Merlin is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 5 Dec 2026.
 
 Black Merlin is a techno and acid artist based in United Kingdom, with 14 gigs on soundcheck across Barcelona, Belgrade, Berlin and Bristol and 8 more. Often billed alongside Aura Nox, GNMR and 30drop. Next up: Razzmatazz, Barcelona on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Black Merlin is a techno and acid artist based in United Kingdom, with 14 gigs o
 
 Aura Nox, GNMR, 30drop
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blackmerlin/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blackmerlin/)*

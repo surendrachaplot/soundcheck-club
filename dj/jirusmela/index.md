@@ -1,14 +1,13 @@
 # Jirus (MELA)
 
-Jirus (MELA) is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Æther BKK, Bangkok on Wed, 2 Dec 2026.
+Jirus (MELA) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Dual, Bangkok on Fri, 18 Dec 2026.
 
-Jirus (MELA) is a house and techno artist based in Thailand, with 110 gigs on soundcheck across Bali, Bangkok, Hanoi and Ho Chi Minh City and 4 more. Often billed alongside DOTT, Sarayu and Kova O' Sarin. Next up: Æther BKK, Bangkok on Wed 2 Dec.
+Jirus (MELA) is a house and techno artist based in Thailand, with 110 gigs on soundcheck across Bali, Bangkok, Hanoi and Ho Chi Minh City and 4 more. Often billed alongside DOTT, Sarayu and Kova O' Sarin. Next up: Dual, Bangkok on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Æther BKK | Bangkok |
 | Fri, 18 Dec 2026 | Dual | Bangkok |
 | Sat, 26 Dec 2026 | Elsewhere | Bangkok |
 
@@ -27,4 +26,4 @@ Jirus (MELA) is a house and techno artist based in Thailand, with 110 gigs on so
 
 DOTT, Sarayu, Kova O' Sarin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jirusmela/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jirusmela/)*

@@ -1,6 +1,6 @@
 # Squidge
 
-Squidge is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Groundless Factory, Beijing on Fri, 11 Dec 2026.
+Squidge is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Groundless Factory, Beijing on Fri, 11 Dec 2026.
 
 Squidge is a techno and house artist based in China, with 29 gigs on soundcheck across Bali, Beijing, Chengdu and Munich and 2 more. Often billed alongside Kashawar, 10000 (CN) and Nighttrain2000. Next up: Groundless Factory, Beijing on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Squidge is a techno and house artist based in China, with 29 gigs on soundcheck 
 
 Kashawar, 10000 (CN), Nighttrain2000
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/squidge/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/squidge/)*

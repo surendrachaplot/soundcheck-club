@@ -1,6 +1,6 @@
 # Josh Wuf
 
-Josh Wuf is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ernest, Newcastle on Fri, 4 Dec 2026.
+Josh Wuf is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ernest, Newcastle on Fri, 4 Dec 2026.
 
 Josh Wuf is a house and deep house artist based in United Kingdom, with 28 gigs on soundcheck across London, Newcastle and Paris. Often billed alongside PHJ.WAV, Molly Sinnott and DJ Shandy. Next up: Ernest, Newcastle on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Josh Wuf is a house and deep house artist based in United Kingdom, with 28 gigs 
 
 PHJ.WAV, Molly Sinnott, DJ Shandy
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joshwuf/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joshwuf/)*

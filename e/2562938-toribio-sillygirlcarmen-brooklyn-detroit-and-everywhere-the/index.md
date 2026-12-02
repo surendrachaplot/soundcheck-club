@@ -1,6 +1,6 @@
 # Toribio • sillygirlcarmen • BROOKLYN, DETROIT AND EVERYWHERE THE GROOVE TAKES YOU at TV Lounge
 
-Toribio • sillygirlcarmen • BROOKLYN, DETROIT AND EVERYWHERE THE GROOVE TAKES YOU at TV Lounge on Sat 5 Dec, Detroit. 3 artists: Meftah, sillygirlcarmen and Toribio. House. See the line-up on soundcheck.
+Toribio • sillygirlcarmen • BROOKLYN, DETROIT AND EVERYWHERE THE GROOVE TAKES YOU at TV Lounge on Sat 5 Dec, Detroit. 4 artists: JMT, Meftah, sillygirlcarmen and Toribio. House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ Toribio • sillygirlcarmen • BROOKLYN, DETROIT AND EVERYWHERE THE GROOVE TA
 
 ## Line-up
 
+- JMT (2)
 - Meftah
 - sillygirlcarmen
 - Toribio

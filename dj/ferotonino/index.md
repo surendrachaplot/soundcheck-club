@@ -1,6 +1,6 @@
 # FEROTONINO
 
-FEROTONINO is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sat, 12 Dec 2026.
+FEROTONINO is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sat, 12 Dec 2026.
 
 FEROTONINO is a trance and techno artist based in Germany, with 26 gigs on soundcheck across Berlin, Hannover, Leipzig and Münster. Often billed alongside Amøn, YËDM and Cobb Douglas. Next up: Lokschuppen Berlin, Berlin on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ FEROTONINO is a trance and techno artist based in Germany, with 26 gigs on sound
 
 Amøn, YËDM, Cobb Douglas
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ferotonino/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ferotonino/)*

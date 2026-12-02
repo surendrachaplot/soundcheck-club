@@ -1,6 +1,6 @@
 # Kings Arms E2
 
-Kings Arms E2 is a music venue in London with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Kings Turntable: Paul Cross [05.12.26]" on Sat, 5 Dec 2026.
+Kings Arms E2 is a music venue in London with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Kings Turntable: Paul Cross [05.12.26]" on Sat, 5 Dec 2026.
 
 Kings Arms E2 is a music venue in London listed on soundcheck. 7 upcoming gigs, with line-ups including MAÏS and NOYB. See dates, start times and who's playing. 11A Buckfast St, London, E2 6EY.
 
@@ -20,4 +20,4 @@ Kings Arms E2 is a music venue in London listed on soundcheck. 7 upcoming gigs, 
 
 11A Buckfast St, London, E2 6EY, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/kings-arms-e2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/kings-arms-e2/)*

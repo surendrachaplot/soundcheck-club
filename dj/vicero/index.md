@@ -1,6 +1,6 @@
 # VIĆERO
 
-VIĆERO is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Frau Holle, Hamburg on Sat, 5 Dec 2026.
+VIĆERO is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Frau Holle, Hamburg on Sat, 5 Dec 2026.
 
 VIĆERO is a tech house and techno artist based in Germany, with 29 gigs on soundcheck across Frankfurt and Hamburg. Often billed alongside Robert Brescan, Eva.nyx and rodmor. Next up: Club Frau Holle, Hamburg on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ VIĆERO is a tech house and techno artist based in Germany, with 29 gigs on soun
 
 Robert Brescan, Eva.nyx, rodmor
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vicero/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vicero/)*

@@ -1,6 +1,6 @@
 # Love Saves the Dancefloor 006 at TBA - ???
 
-Love Saves the Dancefloor 006 at TBA - ??? on Sat 12 Dec, Calgary. See the line-up on soundcheck.
+Love Saves the Dancefloor 006 at TBA - ??? on Sat 12 Dec, Calgary. Techno and Minimal. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

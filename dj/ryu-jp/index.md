@@ -1,6 +1,6 @@
 # Ryu (JP)
 
-Ryu (JP) is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at flo Soakin, Osaka on Sat, 12 Dec 2026.
+Ryu (JP) is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at flo Soakin, Osaka on Sat, 12 Dec 2026.
 
 Ryu (JP) is a house and disco artist based in Japan, with 11 gigs on soundcheck across Beijing, Manila, Osaka and Zagreb. Often billed alongside ANCHIN, Aliceyuki and Curumayoi. Next up: flo Soakin, Osaka on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Ryu (JP) is a house and disco artist based in Japan, with 11 gigs on soundcheck 
 
 ANCHIN, Aliceyuki, Curumayoi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryu-jp/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryu-jp/)*

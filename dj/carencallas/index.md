@@ -1,6 +1,6 @@
 # Caren Callas
 
-Caren Callas is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Golden Gate, Berlin on Fri, 11 Dec 2026.
+Caren Callas is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Gate, Berlin on Fri, 11 Dec 2026.
 
 Caren Callas is a house and techno artist, with 85 gigs on soundcheck across Berlin, Cologne, Dresden and Frankfurt and 8 more. Often billed alongside babxi, Naicet and Camea. Next up: Golden Gate, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Caren Callas is a house and techno artist, with 85 gigs on soundcheck across Ber
 
 babxi, Naicet, Camea
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carencallas/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carencallas/)*

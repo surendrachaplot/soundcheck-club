@@ -1,14 +1,15 @@
 # kimryo
 
-kimryo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Daphnia, Osaka on Sat, 19 Dec 2026.
+kimryo is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Daphnia, Osaka on Sat, 19 Dec 2026.
 
-kimryo is a techno and house artist based in Japan, with 35 gigs on soundcheck across Kyoto and Osaka. Often billed alongside kentaroshark, nap(JP) and rimi. Next up: Club Daphnia, Osaka on Sat 19 Dec.
+kimryo is a techno and house artist based in Japan, with 36 gigs on soundcheck across Kyoto and Osaka. Often billed alongside kentaroshark, nap(JP) and rimi. Next up: Club Daphnia, Osaka on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Club Daphnia | Osaka |
+| Fri, 25 Dec 2026 | Chika-Ikkai | Osaka |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ kimryo is a techno and house artist based in Japan, with 35 gigs on soundcheck a
 
 kentaroshark, nap(JP), rimi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kimryo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kimryo/)*

@@ -1,6 +1,6 @@
 # Masha Iva
 
-Masha Iva is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Das Zimmer, Mannheim on Fri, 8 Jan 2027.
+Masha Iva is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Das Zimmer, Mannheim on Fri, 8 Jan 2027.
 
 Masha Iva is a house and disco artist based in Germany, with 8 gigs on soundcheck across Heidelberg and Mannheim. Often billed alongside Chris Wo, Chris Gerber and Gerd Janson. Next up: Das Zimmer, Mannheim on Fri 8 Jan.
 
@@ -24,4 +24,4 @@ Masha Iva is a house and disco artist based in Germany, with 8 gigs on soundchec
 
 Chris Wo, Chris Gerber, Gerd Janson
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mashaiva/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mashaiva/)*

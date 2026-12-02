@@ -1,13 +1,14 @@
 # Stella Z
 
-Stella Z is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Village Underground, London on Sat, 30 Jan 2027.
+Stella Z is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
 
-Stella Z is a techno and house artist based in China, with 59 gigs on soundcheck across Bristol, Lisbon, London and Munich. Often billed alongside Deejay Nye, Megan Leo and Vince Lam. Next up: Village Underground, London on Sat 30 Jan.
+Stella Z is a techno and house artist based in China, with 60 gigs on soundcheck across Berlin, Bristol, Lisbon and London and 1 more. Often billed alongside Deejay Nye, Megan Leo and Vince Lam. Next up: Renate, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 31 Dec 2026 | Renate | Berlin |
 | Sat, 30 Jan 2027 | Village Underground | London |
 
 ## Recently played
@@ -25,4 +26,4 @@ Stella Z is a techno and house artist based in China, with 59 gigs on soundcheck
 
 Deejay Nye, Megan Leo, Vince Lam
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stellaz/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stellaz/)*

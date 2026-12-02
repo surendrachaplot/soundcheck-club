@@ -1,6 +1,6 @@
 # Grant Dell
 
-Grant Dell is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at nueve cero nueve, Mexico City on Fri, 4 Dec 2026.
+Grant Dell is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at nueve cero nueve, Mexico City on Fri, 4 Dec 2026.
 
 Grant Dell is a house and tech house artist based in United Kingdom, with 37 gigs on soundcheck across Amsterdam, Atlanta, Berlin and Boston and 15 more. Often billed alongside 3 Minds, Adam Collins and Laurence. Next up: nueve cero nueve, Mexico City on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Grant Dell is a house and tech house artist based in United Kingdom, with 37 gig
 
 3 Minds, Adam Collins, Laurence
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grantdell/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grantdell/)*

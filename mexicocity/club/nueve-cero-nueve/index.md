@@ -1,6 +1,6 @@
 # nueve cero nueve
 
-nueve cero nueve is a music venue in Mexico City with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Mixtlán pres: Grant Dell" on Fri, 4 Dec 2026.
+nueve cero nueve is a music venue in Mexico City with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Mixtlán pres: Grant Dell" on Fri, 4 Dec 2026.
 
 nueve cero nueve is a music venue in Mexico City listed on soundcheck. 10 upcoming gigs, with line-ups including Cabe, Dani Barbosa, Disorder44 and Duke Skylocker (Disco Dust) and 2 more. See dates, start times and who's playing. C. Versalles 94, Juárez, Cuauhtémoc, 06600 Ciudad de México, CDMX.
 
@@ -23,4 +23,4 @@ nueve cero nueve is a music venue in Mexico City listed on soundcheck. 10 upcomi
 
 C. Versalles 94, Juárez, Cuauhtémoc, 06600 Ciudad de México, CDMX, Mexico City
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/mexicocity/club/nueve-cero-nueve/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/mexicocity/club/nueve-cero-nueve/)*

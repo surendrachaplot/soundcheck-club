@@ -1,6 +1,6 @@
 # Mint XL
 
-Mint XL is a music venue in Leeds with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Mint XL presents Mall Grab + more" on Sat, 5 Dec 2026.
+Mint XL is a music venue in Leeds with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Mint XL presents Mall Grab + more" on Sat, 5 Dec 2026.
 
 Mint XL is a music venue in Leeds listed on soundcheck. 6 upcoming gigs, with line-ups including ADMNTi, ADR (UK), Annie Errez and B.Love and 2 more. See dates, start times and who's playing.
 
@@ -15,4 +15,4 @@ Mint XL is a music venue in Leeds listed on soundcheck. 6 upcoming gigs, with li
 | Thu, 31 Dec 2026 | NYE: Truly Madly, Captain Wallop b2b RTK Tarantino, Tristan da Cunha | Annie Errez, Captain Wallop, Charlotte Ord, D'Julz, Foehn & Jerome, RTK Tarantino, Ralph Lawson, Silverlining, Tino, Tristan da Cunha, Truly Madly, Wax Material |
 | Sat, 30 Jan 2027 | Dr Banana presents | Annie Errez, Bobby O'Donnell, Craig Richards, Dan Shake, Dr Banana, Dyed Soundorom, H-Foundation, Inland Knights, Kinso, Make A Dance, Ogazón, Papa Nugs, The Ghost |
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/leeds/club/mint-xl/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/leeds/club/mint-xl/)*

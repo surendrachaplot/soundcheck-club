@@ -1,8 +1,8 @@
 # DVS1
 
-DVS1 is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
+DVS1 is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
 
-DVS1 is a techno and house artist based in United States of America, with 370 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 91 more. Often billed alongside Ogazón, Freddy K and Helena Hauff. Next up: MFCC Arena, Malta on Fri 4 Dec.
+DVS1 is a techno and house artist based in United States of America, with 371 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 92 more. Often billed alongside Ogazón, Freddy K and Helena Hauff. Next up: MFCC Arena, Malta on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,7 @@ DVS1 is a techno and house artist based in United States of America, with 370 gi
 | Sat, 6 Feb 2027 | fabric | London |
 | Sat, 6 Feb 2027 | Lofi | Amsterdam |
 | Thu, 10 Jun 2027 | Kasteel De Berckt | Netherlands |
+| Fri, 2 Jul 2027 | TBA - Veta Festival, Barruelo de Santullán | North |
 
 ## Recently played
 
@@ -33,4 +34,4 @@ DVS1 is a techno and house artist based in United States of America, with 370 gi
 
 Ogazón, Freddy K, Helena Hauff
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dvs1/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dvs1/)*

@@ -1,6 +1,6 @@
 # Melania Wonder
 
-Melania Wonder is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Club 1, Santiago on Fri, 4 Dec 2026.
+Melania Wonder is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club 1, Santiago on Fri, 4 Dec 2026.
 
 Melania Wonder is a techno and house artist based in Argentina, with 56 gigs on soundcheck across Berlin, Buenos Aires, Mexico City and Santiago and 1 more. Often billed alongside Katalina Schwarz, NSPERGER and Elias Deepman. Next up: Club 1, Santiago on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Melania Wonder is a techno and house artist based in Argentina, with 56 gigs on 
 
 Katalina Schwarz, NSPERGER, Elias Deepman
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/melaniawonder/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/melaniawonder/)*

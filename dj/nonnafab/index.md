@@ -1,6 +1,6 @@
 # Nonna Fab
 
-Nonna Fab is a Funk / Soul and Jazz artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The System, Sheffield on Sat, 5 Dec 2026.
+Nonna Fab is a Funk / Soul and Jazz artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The System, Sheffield on Sat, 5 Dec 2026.
 
 Nonna Fab is a funk / soul and jazz artist based in United Kingdom, with 98 gigs on soundcheck across Birmingham, Cardiff, Leeds and Liverpool and 5 more. Often billed alongside Joi La Frique, Sirrey and Wow & Flutter. Next up: The System, Sheffield on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Nonna Fab is a funk / soul and jazz artist based in United Kingdom, with 98 gigs
 
 Joi La Frique, Sirrey, Wow & Flutter
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nonnafab/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nonnafab/)*

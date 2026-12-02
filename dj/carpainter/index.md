@@ -1,6 +1,6 @@
 # Carpainter
 
-Carpainter is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Circus Tokyo, Tokyo on Fri, 4 Dec 2026.
+Carpainter is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Circus Tokyo, Tokyo on Fri, 4 Dec 2026.
 
 Carpainter is a techno and bass artist based in Japan, with 57 gigs on soundcheck across Baltimore, Kanto, Kyoto and Los Angeles and 3 more. Often billed alongside Seimei, Andrew (TREKKIE TRAX) and Genick. Next up: Circus Tokyo, Tokyo on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Carpainter is a techno and bass artist based in Japan, with 57 gigs on soundchec
 
 Seimei, Andrew (TREKKIE TRAX), Genick
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carpainter/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carpainter/)*

@@ -1,14 +1,15 @@
 # OG Lotti
 
-OG Lotti is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Nordstern, Basel on Thu, 31 Dec 2026.
+OG Lotti is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Nordstern, Basel on Thu, 31 Dec 2026.
 
-OG Lotti is a techno and trance artist based in Switzerland, with 17 gigs on soundcheck across Basel and Zurich. Often billed alongside Kaleiko, Tanja Alison and Twenny5. Next up: Nordstern, Basel on Thu 31 Dec.
+OG Lotti is a techno and trance artist based in Switzerland, with 18 gigs on soundcheck across Basel and Zurich. Often billed alongside Galopp, Kaleiko and MARCISM. Next up: Nordstern, Basel on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 31 Dec 2026 | Nordstern | Basel |
+| Fri, 29 Jan 2027 | Hive Club | Zurich |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ OG Lotti is a techno and trance artist based in Switzerland, with 17 gigs on sou
 
 ## Shares bills with
 
-Kaleiko, Tanja Alison, Twenny5
+Galopp, Kaleiko, MARCISM
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oglotti/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oglotti/)*

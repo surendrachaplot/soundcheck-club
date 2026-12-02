@@ -1,14 +1,15 @@
 # Darcy OB
 
-Darcy OB is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Quadraphonic Club, Melbourne on Fri, 18 Dec 2026.
+Darcy OB is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Quadraphonic Club, Melbourne on Fri, 18 Dec 2026.
 
-Darcy OB is a house and disco artist, with 6 gigs on soundcheck across Melbourne. Often billed alongside Mothafunk, Tina Disco and DJ Luv You. Next up: The Quadraphonic Club, Melbourne on Fri 18 Dec.
+Darcy OB is a house and disco artist, with 7 gigs on soundcheck across Melbourne. Often billed alongside Mothafunk, Tina Disco and DJ Luv You. Next up: The Quadraphonic Club, Melbourne on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | The Quadraphonic Club | Melbourne |
+| Sun, 20 Dec 2026 | Capers Thornbury | Melbourne |
 
 ## Recently played
 
@@ -22,4 +23,4 @@ Darcy OB is a house and disco artist, with 6 gigs on soundcheck across Melbourne
 
 Mothafunk, Tina Disco, DJ Luv You
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/darcyob/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/darcyob/)*

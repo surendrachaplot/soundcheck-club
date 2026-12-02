@@ -1,6 +1,6 @@
 # Subdeck 3rd Anniversary at Subdeck
 
-Subdeck 3rd Anniversary on Sat 5 Dec, Bratislava. 7 artists: BALI G, BBK, BigFish and Helena Hauff and 3 more. Techno and Electro. See the line-up on soundcheck.
+Subdeck 3rd Anniversary on Sat 5 Dec, Bratislava. 8 artists: BALI G, BBK, BigFish and Helena Hauff and 4 more. Techno and Electro. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -14,6 +14,7 @@ Subdeck 3rd Anniversary on Sat 5 Dec, Bratislava. 7 artists: BALI G, BBK, BigFis
 - BBK
 - BigFish
 - Helena Hauff
+- KRIYA
 - Microchic
 - MIKLEI
 - Naďa

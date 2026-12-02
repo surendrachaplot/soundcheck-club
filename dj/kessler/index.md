@@ -1,14 +1,14 @@
 # Kessler
 
-Kessler is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at export, Rotterdam on Fri, 27 Nov 2026.
+Kessler is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at CLUB RAUM, Amsterdam on Sat, 23 Jan 2027.
 
-Kessler is a techno and breakbeat artist based in United Kingdom, with 90 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Belfast and 24 more. Often billed alongside Koboro, Sally C and DJ BORING. Next up: export, Rotterdam on Fri 27 Nov.
+Kessler is a techno and breakbeat artist based in United Kingdom, with 91 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Belfast and 24 more. Often billed alongside Koboro, Sally C and DJ BORING. Next up: CLUB RAUM, Amsterdam on Sat 23 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | export | Rotterdam |
+| Sat, 23 Jan 2027 | CLUB RAUM | Amsterdam |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Kessler is a techno and breakbeat artist based in United Kingdom, with 90 gigs o
 
 Koboro, Sally C, DJ BORING
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/kessler/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kessler/)*

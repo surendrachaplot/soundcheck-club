@@ -1,6 +1,6 @@
 # Amotik
 
-Amotik is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at RADION, Amsterdam on Sat, 5 Dec 2026.
+Amotik is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at RADION, Amsterdam on Sat, 5 Dec 2026.
 
 Amotik is a techno and house artist based in United Kingdom, with 158 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belgrade and 53 more. Often billed alongside Lea Occhi, AMORAL and Answer Code Request. Next up: RADION, Amsterdam on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Amotik is a techno and house artist based in United Kingdom, with 158 gigs on so
 
 Lea Occhi, AMORAL, Answer Code Request
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amotik/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amotik/)*

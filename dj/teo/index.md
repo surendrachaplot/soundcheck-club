@@ -1,6 +1,6 @@
 # TEO
 
-TEO is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Vertigo, Toronto on Fri, 4 Dec 2026.
+TEO is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Vertigo, Toronto on Fri, 4 Dec 2026.
 
 TEO is a house and tech house artist based in Italy, with 13 gigs on soundcheck across Amsterdam, Detroit, Ljubljana and Miami and 3 more. Often billed alongside IZZA (SI), Lakmi and Ranerro. Next up: Vertigo, Toronto on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ TEO is a house and tech house artist based in Italy, with 13 gigs on soundcheck 
 
 IZZA (SI), Lakmi, Ranerro
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teo/)*

@@ -1,6 +1,6 @@
 # ishka machina
 
-ishka machina is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bukanyr Boat, Prague on Sat, 12 Dec 2026.
+ishka machina is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bukanyr Boat, Prague on Sat, 12 Dec 2026.
 
 ishka machina is a techno and house artist based in India, with 79 gigs on soundcheck across Berlin, Bratislava, Munich and Prague and 2 more. Often billed alongside Takē, AVHD and zazitech. Next up: Bukanyr Boat, Prague on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ ishka machina is a techno and house artist based in India, with 79 gigs on sound
 
 Takē, AVHD, zazitech
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ishkamachina/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ishkamachina/)*

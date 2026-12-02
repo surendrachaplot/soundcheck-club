@@ -1,6 +1,6 @@
 # sp.ice
 
-sp.ice is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 19 Dec 2026.
+sp.ice is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 19 Dec 2026.
 
 sp.ice is an electronica and techno artist based in Spain, with 13 gigs on soundcheck across Barcelona. Often billed alongside Stacey Cute, CAPITANA and DJ2D2. Next up: Razzmatazz, Barcelona on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ sp.ice is an electronica and techno artist based in Spain, with 13 gigs on sound
 
 Stacey Cute, CAPITANA, DJ2D2
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sp.ice/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sp.ice/)*

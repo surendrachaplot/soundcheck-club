@@ -1,6 +1,6 @@
 # ANASI
 
-ANASI is a Tech House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Robertas pizza, Riga on Fri, 4 Dec 2026.
+ANASI is a Tech House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Robertas pizza, Riga on Fri, 4 Dec 2026.
 
 ANASI is a tech house and techno artist based in Latvia, with 9 gigs on soundcheck across Riga and Washington DC. Often billed alongside Riposte, zulfree and DV8 (LV). Next up: TBA - Robertas pizza, Riga on Fri 4 Dec.
 
@@ -10,7 +10,7 @@ ANASI is a tech house and techno artist based in Latvia, with 9 gigs on soundche
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | TBA - Robertas pizza | Riga |
 | Fri, 4 Dec 2026 | Robertas Pizzeria | Riga |
-| Fri, 11 Dec 2026 | TBA - Secret Location | Riga |
+| Fri, 11 Dec 2026 | TBA - Secret Location- GRĪZIŅKALNS | Riga |
 | Sat, 19 Dec 2026 | B2 Rīga | Riga |
 | Sat, 13 Feb 2027 | Echostage | Washington DC |
 
@@ -25,4 +25,4 @@ ANASI is a tech house and techno artist based in Latvia, with 9 gigs on soundche
 
 Riposte, zulfree, DV8 (LV)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anasi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anasi/)*

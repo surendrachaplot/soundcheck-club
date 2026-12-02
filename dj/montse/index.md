@@ -1,6 +1,6 @@
 # Montse
 
-Montse is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location Burgos (casco historico), North on Fri, 1 Jan 2027.
+Montse is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location Burgos (casco historico), North on Fri, 1 Jan 2027.
 
 Montse is a techno and house artist based in Spain, with 21 gigs on soundcheck across Amsterdam, Barcelona, Madrid and Netherlands and 2 more. Often billed alongside ARSA, Joya Astou and Mees Javois. Next up: TBA - Secret Location Burgos (casco historico), North on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Montse is a techno and house artist based in Spain, with 21 gigs on soundcheck a
 
 ARSA, Joya Astou, Mees Javois
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/montse/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/montse/)*

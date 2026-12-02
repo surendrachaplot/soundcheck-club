@@ -1,6 +1,6 @@
 # Olive Anguz
 
-Olive Anguz is a Trance and House artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Flanders Expo Centre, Ghent on Sat, 5 Dec 2026.
+Olive Anguz is a Trance and House artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Flanders Expo Centre, Ghent on Sat, 5 Dec 2026.
 
 Olive Anguz is a trance and house artist based in Netherlands, with 27 gigs on soundcheck across Amsterdam, Belgium, Bogotá and Dortmund / Essen and 10 more. Often billed alongside Benwal, NewTone and Alycia Bezgo. Next up: Flanders Expo Centre, Ghent on Sat 5 Dec.
 
@@ -33,4 +33,4 @@ Olive Anguz is a trance and house artist based in Netherlands, with 27 gigs on s
 
 Benwal, NewTone, Alycia Bezgo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oliveanguz/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oliveanguz/)*

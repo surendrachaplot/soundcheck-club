@@ -1,6 +1,6 @@
 # Syback
 
-Syback is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Hangar48 Club, Madrid on Fri, 18 Dec 2026.
+Syback is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hangar48 Club, Madrid on Fri, 18 Dec 2026.
 
 Syback is a techno artist based in United Kingdom, with 16 gigs on soundcheck across Athens, London and Madrid. Often billed alongside MILLI (IT), KRSDJ and Fgdj. Next up: Hangar48 Club, Madrid on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Syback is a techno artist based in United Kingdom, with 16 gigs on soundcheck ac
 
 MILLI (IT), KRSDJ, Fgdj
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/syback/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/syback/)*

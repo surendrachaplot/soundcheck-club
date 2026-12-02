@@ -1,6 +1,6 @@
 # Manumat
 
-Manumat is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lion's Den, Miami on Fri, 4 Dec 2026.
+Manumat is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lion's Den, Miami on Fri, 4 Dec 2026.
 
 Manumat is a deep house and house artist based in Colombia, with 39 gigs on soundcheck across Mexico City, Miami and New York City. Often billed alongside Fiin, Lemurian and Afterclapp. Next up: Lion's Den, Miami on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Manumat is a deep house and house artist based in Colombia, with 39 gigs on soun
 
 Fiin, Lemurian, Afterclapp
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manumat/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manumat/)*

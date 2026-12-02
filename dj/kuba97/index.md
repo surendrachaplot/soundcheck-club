@@ -1,14 +1,16 @@
 # Kuba'97
 
-Kuba'97 is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Buda BXL, Brussels on Sat, 19 Dec 2026.
+Kuba'97 is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Buda BXL, Brussels on Sat, 19 Dec 2026.
 
-Kuba'97 is a techno and house artist based in Belgium, with 84 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 25 more. Often billed alongside DJ Rino, Dana Kuehr and Ben Kamal. Next up: Buda BXL, Brussels on Sat 19 Dec.
+Kuba'97 is a techno and house artist based in Belgium, with 86 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 26 more. Often billed alongside DJ Rino, Dana Kuehr and Ben Kamal. Next up: Buda BXL, Brussels on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Buda BXL | Brussels |
+| Thu, 31 Dec 2026 | Buda BXL | Brussels |
+| Fri, 29 Jan 2027 | Les Enfants Brillants | Barcelona |
 | Thu, 26 Aug 2027 | The Garden Tisno | Croatia |
 
 ## Recently played
@@ -26,4 +28,4 @@ Kuba'97 is a techno and house artist based in Belgium, with 84 gigs on soundchec
 
 DJ Rino, Dana Kuehr, Ben Kamal
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kuba97/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kuba97/)*

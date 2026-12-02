@@ -1,17 +1,18 @@
 # AmyElle
 
-AmyElle is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Sat, 21 Nov 2026. Next at The Lower Third, London on Sat, 21 Nov 2026.
+AmyElle is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nola Bar, Dundee on Sat, 19 Dec 2026.
 
-AmyElle is a house and progressive house artist based in United Kingdom, with 7 gigs on soundcheck across Dundee and London. Often billed alongside Jesabel, Tommy Farrow and AVANTIME. Next up: The Lower Third, London on Sat 21 Nov.
+AmyElle is a house and progressive house artist based in United Kingdom, with 8 gigs on soundcheck across Dundee and London. Often billed alongside Jesabel, Tommy Farrow and AVANTIME. Next up: Nola Bar, Dundee on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 21 Nov 2026 | The Lower Third | London |
+| Sat, 19 Dec 2026 | Nola Bar | Dundee |
 
 ## Recently played
 
+- The Lower Third, London · Sat, 21 Nov 2026
 - The River Thames, London · Sat, 5 Sept 2026
 - Nola Bar, Dundee · Sat, 20 Dec 2025
 - The Social, London · Fri, 27 Jun 2025
@@ -23,4 +24,4 @@ AmyElle is a house and progressive house artist based in United Kingdom, with 7 
 
 Jesabel, Tommy Farrow, AVANTIME
 
-*Updated Sat, 21 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/amyelle/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amyelle/)*

@@ -1,13 +1,14 @@
 # 98dots
 
-98dots is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Signal, New York City on Fri, 25 Dec 2026.
+98dots is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 12 Dec 2026.
 
-98dots is a techno and house artist based in Georgia, with 77 gigs on soundcheck across Antwerp, Belgrade, Berlin and Boston and 12 more. Often billed alongside Amelia Holt, Zitto and Kancheli. Next up: Signal, New York City on Fri 25 Dec.
+98dots is a techno and house artist based in Georgia, with 78 gigs on soundcheck across Antwerp, Belgrade, Berlin and Boston and 12 more. Often billed alongside Amelia Holt, Zitto and Kancheli. Next up: Bossa Nova Civic Club, New York City on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | Bossa Nova Civic Club | New York City |
 | Fri, 25 Dec 2026 | Signal | New York City |
 | Thu, 31 Dec 2026 | Bassiani | Tbilisi |
 
@@ -26,4 +27,4 @@
 
 Amelia Holt, Zitto, Kancheli
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/98dots/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/98dots/)*

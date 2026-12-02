@@ -1,13 +1,14 @@
 # Ogasawara
 
-Ogasawara is a Garage and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at club asia, Tokyo on Sun, 27 Dec 2026.
+Ogasawara is a Garage and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FS., Tokyo on Sat, 12 Dec 2026.
 
-Ogasawara is a garage and bass artist based in Japan, with 44 gigs on soundcheck across Tokyo. Often billed alongside MOOTOE, VECSILLE and Genick. Next up: club asia, Tokyo on Sun 27 Dec.
+Ogasawara is a garage and bass artist based in Japan, with 45 gigs on soundcheck across Tokyo. Often billed alongside MOOTOE, VECSILLE and Genick. Next up: FS., Tokyo on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | FS. | Tokyo |
 | Sun, 27 Dec 2026 | club asia | Tokyo |
 
 ## Recently played
@@ -25,4 +26,4 @@ Ogasawara is a garage and bass artist based in Japan, with 44 gigs on soundcheck
 
 MOOTOE, VECSILLE, Genick
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ogasawara/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ogasawara/)*

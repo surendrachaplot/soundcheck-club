@@ -1,6 +1,6 @@
 # Lietzsche
 
-Lietzsche is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Paradise Palms, Edinburgh on Fri, 4 Dec 2026.
+Lietzsche is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Paradise Palms, Edinburgh on Fri, 4 Dec 2026.
 
 Lietzsche is a disco and house artist based in United Kingdom, with 33 gigs on soundcheck across Edinburgh. Often billed alongside discjocelyne, Ann Tweak and HAPOL. Next up: Paradise Palms, Edinburgh on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Lietzsche is a disco and house artist based in United Kingdom, with 33 gigs on s
 
 discjocelyne, Ann Tweak, HAPOL
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lietzsche/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lietzsche/)*

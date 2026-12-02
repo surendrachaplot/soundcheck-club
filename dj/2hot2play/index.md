@@ -1,8 +1,8 @@
 # 2HOT2PLAY
 
-2HOT2PLAY is a Techno and Trance artist with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at MÄX, Zurich on Fri, 4 Dec 2026.
+2HOT2PLAY is a Techno and Trance artist with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MÄX, Zurich on Fri, 4 Dec 2026.
 
-2HOT2PLAY is a techno and trance artist based in Germany, with 127 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Augsburg and 38 more. Often billed alongside L.zwo, Mika Heggemann and PRADA2000. Next up: MÄX, Zurich on Fri 4 Dec.
+2HOT2PLAY is a techno and trance artist based in Germany, with 128 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Augsburg and 39 more. Often billed alongside L.zwo, Mika Heggemann and PRADA2000. Next up: MÄX, Zurich on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@
 | Sat, 5 Dec 2026 | Zenith - Die Kulturhalle | Munich |
 | Fri, 11 Dec 2026 | Lakota | Bristol |
 | Sat, 12 Dec 2026 | WDM | Hannover |
+| Fri, 18 Dec 2026 | Refuge | New York City |
 | Wed, 30 Dec 2026 | DSTRKT Club Berlin | Berlin |
 | Wed, 30 Dec 2026 | Brussels Expo | Brussels |
 | Sat, 2 Jan 2027 | E1 | London |
@@ -34,4 +35,4 @@
 
 L.zwo, Mika Heggemann, PRADA2000
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/2hot2play/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/2hot2play/)*

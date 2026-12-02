@@ -1,6 +1,6 @@
 # Big Softy
 
-Big Softy is a Electro and UK Funky artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Seven Dials Market, London on Thu, 31 Dec 2026.
+Big Softy is a Electro and UK Funky artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Seven Dials Market, London on Thu, 31 Dec 2026.
 
 Big Softy is an electro and uk funky artist based in United Kingdom, with 8 gigs on soundcheck across Berlin, Bristol, London and Los Angeles. Often billed alongside ABSOLUTE., Areola Grande Latte and Bimini. Next up: Seven Dials Market, London on Thu 31 Dec.
 
@@ -24,4 +24,4 @@ Big Softy is an electro and uk funky artist based in United Kingdom, with 8 gigs
 
 ABSOLUTE., Areola Grande Latte, Bimini
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bigsofty/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bigsofty/)*

@@ -1,6 +1,6 @@
 # ya!ya?
 
-ya!ya? is a Drum & Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Triangle, Osaka on Wed, 9 Dec 2026.
+ya!ya? is a Drum & Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Triangle, Osaka on Wed, 9 Dec 2026.
 
 ya!ya? is a drum & bass and bass artist based in Japan, with 6 gigs on soundcheck across Osaka. Often billed alongside kakepon, matres and yu-more. Next up: Triangle, Osaka on Wed 9 Dec.
 
@@ -22,4 +22,4 @@ ya!ya? is a drum & bass and bass artist based in Japan, with 6 gigs on soundchec
 
 kakepon, matres, yu-more
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ya!ya/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ya!ya/)*

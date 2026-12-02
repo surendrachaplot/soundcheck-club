@@ -1,6 +1,6 @@
 # KERT (DE)
 
-KERT (DE) is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sensorium, Berlin on Wed, 27 Jan 2027.
+KERT (DE) is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sensorium, Berlin on Wed, 27 Jan 2027.
 
 KERT (DE) is a techno and tech house artist based in Germany, with 16 gigs on soundcheck across Berlin. Often billed alongside ZÖ, PHLOXO and Manrick Stapez. Next up: Sensorium, Berlin on Wed 27 Jan.
 
@@ -25,4 +25,4 @@ KERT (DE) is a techno and tech house artist based in Germany, with 16 gigs on so
 
 ZÖ (1), PHLOXO, Manrick Stapez
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kert-de/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kert-de/)*

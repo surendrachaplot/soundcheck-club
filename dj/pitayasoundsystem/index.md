@@ -1,14 +1,15 @@
 # Pitaya Soundsystem
 
-Pitaya Soundsystem is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Renate, Berlin on Fri, 18 Dec 2026.
+Pitaya Soundsystem is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Fri, 18 Dec 2026.
 
-Pitaya Soundsystem is a house and disco artist based in France, with 111 gigs on soundcheck across Bangkok, Barcelona, Beijing and Belgrade and 26 more. Often billed alongside Dirty Channels, Eternal Love and James Falco. Next up: Renate, Berlin on Fri 18 Dec.
+Pitaya Soundsystem is a house and disco artist based in France, with 112 gigs on soundcheck across Bangkok, Barcelona, Beijing and Belgrade and 26 more. Often billed alongside Dirty Channels, Eternal Love and James Falco. Next up: Renate, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Renate | Berlin |
+| Fri, 8 Jan 2027 | Rex Club | Paris |
 | Mon, 15 Mar 2027 | Leysin Ski Resort | Switzerland |
 
 ## Recently played
@@ -26,4 +27,4 @@ Pitaya Soundsystem is a house and disco artist based in France, with 111 gigs on
 
 Dirty Channels, Eternal Love, James Falco
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pitayasoundsystem/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pitayasoundsystem/)*

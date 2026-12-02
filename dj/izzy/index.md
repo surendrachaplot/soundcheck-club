@@ -1,13 +1,14 @@
 # Izzy
 
-Izzy is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Thu, 31 Dec 2026.
+Izzy is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 93 Feet East, London on Tue, 29 Dec 2026.
 
-Izzy is a house and tech house artist based in United States of America, with 23 gigs on soundcheck across Amsterdam, Barcelona, Budapest and London and 6 more. Often billed alongside Comrage, Daniel Morgenstern and A For Alpha. Next up: The Cause, London on Thu 31 Dec.
+Izzy is a house and tech house artist based in United States of America, with 24 gigs on soundcheck across Amsterdam, Barcelona, Budapest and London and 6 more. Often billed alongside Comrage, Daniel Morgenstern and A For Alpha. Next up: 93 Feet East, London on Tue 29 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Tue, 29 Dec 2026 | 93 Feet East | London |
 | Thu, 31 Dec 2026 | The Cause | London |
 | Fri, 1 Jan 2027 | All My Friends | London |
 
@@ -26,4 +27,4 @@ Izzy is a house and tech house artist based in United States of America, with 23
 
 Comrage, Daniel Morgenstern, A For Alpha
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/izzy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/izzy/)*

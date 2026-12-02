@@ -1,6 +1,6 @@
 # DJ GAY-Z
 
-DJ GAY-Z is a Club and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Supernatural Haus, Miami on Fri, 4 Dec 2026.
+DJ GAY-Z is a Club and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Supernatural Haus, Miami on Fri, 4 Dec 2026.
 
 DJ GAY-Z is a club and house artist based in United States of America, with 8 gigs on soundcheck across Atlanta, Charlotte, Miami and New York City and 1 more. Often billed alongside Brown Liquah, Kenni Javon and Litney. Next up: Supernatural Haus, Miami on Fri 4 Dec.
 
@@ -24,4 +24,4 @@ DJ GAY-Z is a club and house artist based in United States of America, with 8 gi
 
 Brown Liquah, Kenni Javon, Litney
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djgay-z/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djgay-z/)*

@@ -1,14 +1,14 @@
 # Martha - DJ
 
-Martha - DJ is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Not For Sale Gallery, London on Fri, 1 Jan 2027.
+Martha - DJ is a Techno and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
 
-Martha - DJ is a techno and drum & bass artist based in United Kingdom, with 15 gigs on soundcheck across London, Manchester and New York City. Often billed alongside Awedinary, Beatrice M. and Braden. Next up: Not For Sale Gallery, London on Fri 1 Jan.
+Martha - DJ is a techno and garage artist based in United Kingdom, with 15 gigs on soundcheck across London, Manchester and New York City. Often billed alongside Beatrice M., Sharnie and Soa420. Next up: The Garden Tisno, London on Thu 22 Jul.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 1 Jan 2027 | Not For Sale Gallery | London |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
@@ -23,6 +23,6 @@ Martha - DJ is a techno and drum & bass artist based in United Kingdom, with 15 
 
 ## Shares bills with
 
-Awedinary, Beatrice M., Braden
+Beatrice M., Sharnie, Soa420
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martha-dj/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martha-dj/)*

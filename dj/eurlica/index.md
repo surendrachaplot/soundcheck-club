@@ -1,14 +1,15 @@
 # eurlica
 
-eurlica is a Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Koara, Tokyo on Sun, 13 Dec 2026.
+eurlica is a Bass and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Koara, Tokyo on Sun, 13 Dec 2026.
 
-eurlica is a bass and dubstep artist based in Japan, with 41 gigs on soundcheck across Tokyo. Often billed alongside Dihi, Acrocanthosaurus and Kanse. Next up: Koara, Tokyo on Sun 13 Dec.
+eurlica is a bass and dubstep artist based in Japan, with 42 gigs on soundcheck across Tokyo. Often billed alongside Dihi, Acrocanthosaurus and Kanse. Next up: Koara, Tokyo on Sun 13 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 13 Dec 2026 | Koara | Tokyo |
+| Wed, 20 Jan 2027 | Numm | Tokyo |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ eurlica is a bass and dubstep artist based in Japan, with 41 gigs on soundcheck 
 
 Dihi, Acrocanthosaurus, Kanse
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eurlica/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eurlica/)*

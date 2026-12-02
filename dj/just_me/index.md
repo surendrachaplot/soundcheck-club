@@ -1,6 +1,6 @@
 # Just_Me
 
-Just_Me is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Golden Gate, Berlin on Thu, 10 Dec 2026.
+Just_Me is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Gate, Berlin on Thu, 10 Dec 2026.
 
 Just_Me is a house and tech house artist based in Slovakia, with 22 gigs on soundcheck across Amsterdam, Berlin, Bratislava and Chicago and 3 more. Often billed alongside Chad Andrew, Dimitri Monev and Brizman. Next up: Golden Gate, Berlin on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Just_Me is a house and tech house artist based in Slovakia, with 22 gigs on soun
 
 Chad Andrew, Dimitri Monev, Brizman
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/just_me/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/just_me/)*

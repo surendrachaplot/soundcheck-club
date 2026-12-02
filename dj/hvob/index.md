@@ -1,8 +1,8 @@
 # HVOB
 
-HVOB is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Gazarte, Athens on Thu, 3 Dec 2026.
+HVOB is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gazarte, Athens on Thu, 3 Dec 2026.
 
-HVOB is a house and techno artist, with 72 gigs on soundcheck across Amsterdam, Athens, Bangkok and Barcelona and 40 more. Often billed alongside Eris Drew, Paul Kalkbrenner and ANOTR. Next up: Gazarte, Athens on Thu 3 Dec.
+HVOB is a house and techno artist, with 73 gigs on soundcheck across Amsterdam, Athens, Bangkok and Barcelona and 41 more. Often billed alongside Eris Drew, Paul Kalkbrenner and ANOTR. Next up: Gazarte, Athens on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -14,6 +14,7 @@ HVOB is a house and techno artist, with 72 gigs on soundcheck across Amsterdam, 
 | Thu, 14 Jan 2027 | Moondog | Taipei |
 | Fri, 15 Jan 2027 | Portal | Hong Kong |
 | Tue, 19 Jan 2027 | GT CH8 Live | Shanghai |
+| Thu, 21 Jan 2027 | Yes24 Wanderloch Hall | Seoul |
 
 ## Recently played
 
@@ -30,4 +31,4 @@ HVOB is a house and techno artist, with 72 gigs on soundcheck across Amsterdam, 
 
 Eris Drew, Paul Kalkbrenner, ANOTR
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hvob/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hvob/)*

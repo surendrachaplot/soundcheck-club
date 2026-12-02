@@ -1,6 +1,6 @@
 # Forest Drive West
 
-Forest Drive West is a Techno and Jungle artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Magasins Généraux, Paris on Sat, 23 Jan 2027.
+Forest Drive West is a Techno and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Magasins Généraux, Paris on Sat, 23 Jan 2027.
 
 Forest Drive West is a techno and jungle artist based in United Kingdom, with 65 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Berlin and 23 more. Often billed alongside Azu Tiwaline, Rrose and Mantra. Next up: Magasins Généraux, Paris on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ Forest Drive West is a techno and jungle artist based in United Kingdom, with 65
 
 Azu Tiwaline, Rrose, Mantra
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/forestdrivewest/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/forestdrivewest/)*

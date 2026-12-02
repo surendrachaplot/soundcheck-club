@@ -1,8 +1,8 @@
 # Ministry Of Sound
 
-Ministry Of Sound is a music venue in London with 15 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "LAST DANCE SOCIETY: Jodie Harsh, Heidi, Jaguar + MORE" on Fri, 4 Dec 2026.
+Ministry Of Sound is a music venue in London with 20 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "LAST DANCE SOCIETY: Jodie Harsh, Heidi, Jaguar + MORE" on Fri, 4 Dec 2026.
 
-Ministry Of Sound is a music venue in London listed on soundcheck. 15 upcoming gigs, with line-ups including Afrobeat, Angela Rose, Billy Cocks and Cass and 2 more. See dates, start times and who's playing. 103 Gaunt St, London SE1 6DP.
+Ministry Of Sound is a music venue in London listed on soundcheck. 20 upcoming gigs, with line-ups including Afrobeat, Angela Rose, BARTELLA and Becking and 2 more. See dates, start times and who's playing. 103 Gaunt St, London SE1 6DP.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Ministry Of Sound is a music venue in London listed on soundcheck. 15 upcoming g
 
 103 Gaunt St, London SE1 6DP, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/ministry-of-sound/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/ministry-of-sound/)*

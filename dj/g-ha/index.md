@@ -1,8 +1,8 @@
 # G-HA
 
-G-HA is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Jaeger, Oslo on Fri, 4 Dec 2026.
+G-HA is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Jaeger, Oslo on Fri, 4 Dec 2026.
 
-G-HA is a house and techno artist based in Norway, with 267 gigs on soundcheck across Berlin and Oslo. Often billed alongside Olanskii, Øyvind Morken and Vinny Villbass. Next up: Jaeger, Oslo on Fri 4 Dec.
+G-HA is a house and techno artist based in Norway, with 268 gigs on soundcheck across Berlin and Oslo. Often billed alongside Olanskii, Øyvind Morken and Vinny Villbass. Next up: Jaeger, Oslo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ G-HA is a house and techno artist based in Norway, with 267 gigs on soundcheck a
 | Sat, 12 Dec 2026 | Jaeger | Oslo |
 | Fri, 18 Dec 2026 | Jaeger | Oslo |
 | Fri, 15 Jan 2027 | Jaeger | Oslo |
+| Fri, 22 Jan 2027 | Jaeger | Oslo |
 
 ## Recently played
 
@@ -29,4 +30,4 @@ G-HA is a house and techno artist based in Norway, with 267 gigs on soundcheck a
 
 Olanskii, Øyvind Morken, Vinny Villbass
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/g-ha/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/g-ha/)*

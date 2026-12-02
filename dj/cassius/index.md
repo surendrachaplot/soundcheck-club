@@ -1,14 +1,15 @@
 # Cassius
 
-Cassius is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
+Cassius is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
 
-Cassius is a house and electro artist based in France, with 55 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 25 more. Often billed alongside Myd, Busy P and LB aka LABAT. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
+Cassius is a house and electro artist based in France, with 56 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 25 more. Often billed alongside Myd, Busy P and LB aka LABAT. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 9 Dec 2026 | TBA - Lyon - Confluence | Lyon |
+| Sat, 12 Dec 2026 | La Sucrière | Lyon |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Cassius is a house and electro artist based in France, with 55 gigs on soundchec
 
 Myd, Busy P, LB aka LABAT
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cassius/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cassius/)*

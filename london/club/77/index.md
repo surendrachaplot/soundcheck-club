@@ -1,6 +1,6 @@
 # 77
 
-77 is a music venue in London with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "77: DEB FA" on Fri, 11 Dec 2026.
+77 is a music venue in London with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "77: DEB FA" on Fri, 11 Dec 2026.
 
 77 is a music venue in London listed on soundcheck. 7 upcoming gigs, with line-ups including Birds of Mind, Dan Shake, Deb FA and DOVnROBS and 2 more. See dates, start times and who's playing. 77 Welbeck Street, W1G 0BB.
 
@@ -20,4 +20,4 @@
 
 77 Welbeck Street, W1G 0BB, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/77/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/77/)*

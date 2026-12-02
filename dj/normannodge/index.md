@@ -1,6 +1,6 @@
 # Norman Nodge
 
-Norman Nodge is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 1 Jan 2027.
+Norman Nodge is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 1 Jan 2027.
 
 Norman Nodge is a techno and house artist based in Germany, with 14 gigs on soundcheck across Berlin, Leipzig, Malaga and Santiago and 5 more. Often billed alongside Amanda Mussi, André Galluzzi and Banu. Next up: Berghain | Panorama Bar | Säule, Berlin on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Norman Nodge is a techno and house artist based in Germany, with 14 gigs on soun
 
 Amanda Mussi, André Galluzzi, Banu
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/normannodge/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/normannodge/)*

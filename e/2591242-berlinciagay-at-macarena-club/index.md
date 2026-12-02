@@ -1,6 +1,6 @@
 # Berlinciagay at Macarena Club
 
-Berlinciagay at Macarena Club on Wed 30 Dec, Barcelona. 1 artist: Tom Peters. See the line-up on soundcheck.
+Berlinciagay at Macarena Club on Wed 30 Dec, Barcelona. 2 artists: Elwood and Tom Peters. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ Berlinciagay at Macarena Club on Wed 30 Dec, Barcelona. 1 artist: Tom Peters. Se
 
 ## Line-up
 
+- Elwood
 - Tom Peters
 
 *Source: [soundcheck](https://soundcheck.club/e/2591242-berlinciagay-at-macarena-club/)*

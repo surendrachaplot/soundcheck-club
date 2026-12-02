@@ -1,17 +1,18 @@
 # Angel Linde
 
-Angel Linde is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Sat, 21 Nov 2026. Next at Pacha Ibiza, Ibiza on Sat, 21 Nov 2026.
+Angel Linde is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pacha Ibiza, Ibiza on Sat, 5 Dec 2026.
 
-Angel Linde is a house and minimal artist based in Spain, with 19 gigs on soundcheck across Ibiza. Often billed alongside Carlos Vila, EUGEN1O and Ida Engberg. Next up: Pacha Ibiza, Ibiza on Sat 21 Nov.
+Angel Linde is a house and minimal artist based in Spain, with 20 gigs on soundcheck across Ibiza. Often billed alongside Carlos Vila, EUGEN1O and Ida Engberg. Next up: Pacha Ibiza, Ibiza on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 21 Nov 2026 | Pacha Ibiza | Ibiza |
+| Sat, 5 Dec 2026 | Pacha Ibiza | Ibiza |
 
 ## Recently played
 
+- Pacha Ibiza, Ibiza · Sat, 21 Nov 2026
 - Pacha Ibiza, Ibiza · Sat, 14 Nov 2026
 - Pacha Ibiza, Ibiza · Sat, 31 Oct 2026
 - Pacha Ibiza, Ibiza · Fri, 30 Oct 2026
@@ -19,10 +20,9 @@ Angel Linde is a house and minimal artist based in Spain, with 19 gigs on soundc
 - Tipic., Ibiza · Sat, 19 Sept 2026
 - Blue Summer Ibiza Boat, Ibiza · Sun, 14 Jun 2026
 - Pacha Ibiza, Ibiza · Sat, 25 Apr 2026
-- Eden, Ibiza · Thu, 21 Aug 2025
 
 ## Shares bills with
 
 Carlos Vila, EUGEN1O, Ida Engberg
 
-*Updated Sat, 21 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/angellinde/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/angellinde/)*

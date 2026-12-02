@@ -1,6 +1,6 @@
 # Lissy Lübeck
 
-Lissy Lübeck is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at UNLOCKED, London on Thu, 3 Dec 2026.
+Lissy Lübeck is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at UNLOCKED, London on Thu, 3 Dec 2026.
 
 Lissy Lübeck is a house and tech house artist based in United Kingdom, with 15 gigs on soundcheck across Amsterdam, Ibiza and London. Often billed alongside Danny Howard, Sonny Fodera and Late Replies. Next up: UNLOCKED, London on Thu 3 Dec.
 
@@ -27,4 +27,4 @@ Lissy Lübeck is a house and tech house artist based in United Kingdom, with 15 
 
 Danny Howard, Sonny Fodera, Late Replies
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lissylubeck/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lissylubeck/)*

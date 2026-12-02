@@ -1,8 +1,8 @@
 # Armen Miran
 
-Armen Miran is a Deep House and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Yuc-tan on Fri, 4 Dec 2026.
+Armen Miran is a Deep House and Progressive House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Yuc-tan on Fri, 4 Dec 2026.
 
-Armen Miran is a deep house and progressive house artist based in United States of America, with 88 gigs on soundcheck across Athens, Barcelona, Berlin and Budapest and 29 more. Often billed alongside Nick Warren, Borella and Caleesi. Next up: TBA, Yuc Tan on Fri 4 Dec.
+Armen Miran is a deep house and progressive house artist based in United States of America, with 89 gigs on soundcheck across Athens, Barcelona, Berlin and Budapest and 29 more. Often billed alongside Nick Warren, Borella and Caleesi. Next up: TBA, Yuc Tan on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Armen Miran is a deep house and progressive house artist based in United States 
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | TBA | Yuc-tan |
 | Sat, 9 Jan 2027 | Flash | Washington DC |
+| Sat, 16 Jan 2027 | ORIGIN | Los Angeles |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Armen Miran is a deep house and progressive house artist based in United States 
 
 Nick Warren, Borella, Caleesi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/armenmiran/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/armenmiran/)*

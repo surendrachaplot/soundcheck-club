@@ -1,8 +1,8 @@
 # Jerome Six
 
-Jerome Six is a Tech House and House artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Studio 338, London on Sat, 5 Dec 2026.
+Jerome Six is a Tech House and House artist with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio 338, London on Sat, 5 Dec 2026.
 
-Jerome Six is a tech house and house artist based in United Kingdom, with 172 gigs on soundcheck across Algarve, Amsterdam, Birmingham and Ibiza and 4 more. Often billed alongside JAYDAA, Shenin Amara and Brian Smith. Next up: Studio 338, London on Sat 5 Dec.
+Jerome Six is a tech house and house artist based in United Kingdom, with 173 gigs on soundcheck across Algarve, Amsterdam, Birmingham and Ibiza and 4 more. Often billed alongside JAYDAA, Shenin Amara and Brian Smith. Next up: Studio 338, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -16,6 +16,7 @@ Jerome Six is a tech house and house artist based in United Kingdom, with 172 gi
 | Sat, 26 Dec 2026 | The Steel Yard | London |
 | Thu, 31 Dec 2026 | Egg London | London |
 | Fri, 15 Jan 2027 | Brixton Jamm | London |
+| Fri, 15 Jan 2027 | Fire & Lightbox | London |
 | Fri, 29 Jan 2027 | fabric | London |
 
 ## Recently played
@@ -33,4 +34,4 @@ Jerome Six is a tech house and house artist based in United Kingdom, with 172 gi
 
 JAYDAA, Shenin Amara, Brian Smith
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeromesix/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeromesix/)*

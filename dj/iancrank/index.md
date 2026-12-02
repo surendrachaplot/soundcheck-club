@@ -1,6 +1,6 @@
 # Ian Crank
 
-Ian Crank is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Schrotty, Cologne on Sat, 12 Dec 2026.
+Ian Crank is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Schrotty, Cologne on Sat, 12 Dec 2026.
 
 Ian Crank is a techno and trance artist based in Germany, with 27 gigs on soundcheck across Berlin, Cologne, Dortmund / Essen and Düsseldorf and 2 more. Often billed alongside Bolster, Just a Name and Fr.Reichert. Next up: Schrotty, Cologne on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Ian Crank is a techno and trance artist based in Germany, with 27 gigs on soundc
 
 Bolster, Just a Name, Fr.Reichert
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iancrank/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iancrank/)*

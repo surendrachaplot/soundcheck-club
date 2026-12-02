@@ -1,14 +1,15 @@
 # SZG
 
-SZG is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cieloterra, Rome on Fri, 4 Dec 2026.
+SZG is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cieloterra, Rome on Fri, 4 Dec 2026.
 
-SZG is a techno and trance artist based in Germany, with 134 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 31 more. Often billed alongside Arman John, DJ GUESTLIST and Cara Elizabeth. Next up: Cieloterra, Rome on Fri 4 Dec.
+SZG is a techno and trance artist based in Germany, with 135 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 31 more. Often billed alongside Arman John, DJ GUESTLIST and Cara Elizabeth. Next up: Cieloterra, Rome on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Cieloterra | Rome |
+| Fri, 25 Dec 2026 | M7 Club | Barcelona |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ SZG is a techno and trance artist based in Germany, with 134 gigs on soundcheck 
 
 Arman John, DJ GUESTLIST, Cara Elizabeth
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/szg/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/szg/)*

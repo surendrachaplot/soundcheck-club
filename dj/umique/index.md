@@ -1,6 +1,6 @@
 # Umique
 
-Umique is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kult, Belgrade on Wed, 23 Dec 2026.
+Umique is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kult, Belgrade on Wed, 23 Dec 2026.
 
 Umique is a techno and house artist based in Serbia, with 5 gigs on soundcheck across Belgrade. Often billed alongside Lansky, Tom Bryder and 5AJAAK. Next up: Kult, Belgrade on Wed 23 Dec.
 
@@ -21,4 +21,4 @@ Umique is a techno and house artist based in Serbia, with 5 gigs on soundcheck a
 
 Lansky, Tom Bryder, 5AJAAK
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/umique/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/umique/)*

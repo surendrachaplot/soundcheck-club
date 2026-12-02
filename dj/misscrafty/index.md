@@ -1,6 +1,6 @@
 # Miss Crafty
 
-Miss Crafty is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Fri, 11 Dec 2026.
+Miss Crafty is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Fri, 11 Dec 2026.
 
 Miss Crafty is a techno and house artist based in United States of America, with 52 gigs on soundcheck across Los Angeles, San Diego and San Francisco/Oakland. Often billed alongside SNAQ, JustJovani and Romii. Next up: F8 1192 Folsom, San Francisco/Oakland on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Miss Crafty is a techno and house artist based in United States of America, with
 
 SNAQ, JustJovani, Romii
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/misscrafty/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/misscrafty/)*

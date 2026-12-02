@@ -1,6 +1,6 @@
 # Joy Orbison
 
-Joy Orbison is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Inner West Warehouse, New-south-wales on Thu, 31 Dec 2026.
+Joy Orbison is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Inner West Warehouse, New-south-wales on Thu, 31 Dec 2026.
 
 Joy Orbison is a house and techno artist based in United Kingdom, with 106 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belfast and 44 more. Often billed alongside Interplanetary Criminal, Overmono and Jyoty. Next up: TBA - Inner West Warehouse, New South Wales on Thu 31 Dec.
 
@@ -28,4 +28,4 @@ Joy Orbison is a house and techno artist based in United Kingdom, with 106 gigs 
 
 Interplanetary Criminal, Overmono, Jyoty
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joyorbison/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joyorbison/)*

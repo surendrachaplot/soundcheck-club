@@ -1,6 +1,6 @@
 # KR:KD K
 
-KR:KD K is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Купе / Kupe, Sofia on Thu, 31 Dec 2026.
+KR:KD K is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Купе / Kupe, Sofia on Thu, 31 Dec 2026.
 
 KR:KD K is a techno and hardcore artist based in Bulgaria, with 39 gigs on soundcheck across Amsterdam, Bulgaria, London and Sofia. Often billed alongside Royal Flush, Polith and KASSIS. Next up: Купе / Kupe, Sofia on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ KR:KD K is a techno and hardcore artist based in Bulgaria, with 39 gigs on sound
 
 Royal Flush, Polith, KASSIS
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krkdk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krkdk/)*

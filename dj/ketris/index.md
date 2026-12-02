@@ -1,6 +1,6 @@
 # Ketris
 
-Ketris is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Turbo422, Melbourne on Sat, 5 Dec 2026.
+Ketris is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Turbo422, Melbourne on Sat, 5 Dec 2026.
 
 Ketris is a techno and house artist based in Australia, with 22 gigs on soundcheck across Melbourne. Often billed alongside Ejeckt, Gus McKinna and Pvrtal. Next up: Turbo422, Melbourne on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Ketris is a techno and house artist based in Australia, with 22 gigs on soundche
 
 Ejeckt, Gus McKinna, Pvrtal
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ketris/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ketris/)*

@@ -1,6 +1,6 @@
 # MOOD HSM
 
-MOOD HSM is a House and Downtempo artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fünk, Mexico City on Fri, 18 Dec 2026.
+MOOD HSM is a House and Downtempo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fünk, Mexico City on Fri, 18 Dec 2026.
 
 MOOD HSM is a house and downtempo artist based in Mexico, with 76 gigs on soundcheck across Mexico City and Tokyo. Often billed alongside Bluecommand, Charles Moon and Alena Vox. Next up: Fünk, Mexico City on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ MOOD HSM is a house and downtempo artist based in Mexico, with 76 gigs on soundc
 
 Bluecommand, Charles Moon, Alena Vox
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moodhsm/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moodhsm/)*

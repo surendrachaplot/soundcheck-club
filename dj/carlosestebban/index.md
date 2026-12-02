@@ -1,14 +1,15 @@
 # Carlos Estebban
 
-Carlos Estebban is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bambi's, Toronto on Fri, 11 Dec 2026.
+Carlos Estebban is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bambi's, Toronto on Fri, 11 Dec 2026.
 
-Carlos Estebban is a house and deep house artist based in Canada, with 25 gigs on soundcheck across Toronto. Often billed alongside Nicholas Nothing, Underwaterhasa and Eddie Logix. Next up: Bambi's, Toronto on Fri 11 Dec.
+Carlos Estebban is a house and deep house artist based in Canada, with 26 gigs on soundcheck across Toronto. Often billed alongside Nicholas Nothing, Underwaterhasa and Eddie Logix. Next up: Bambi's, Toronto on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Bambi's | Toronto |
+| Thu, 17 Dec 2026 | Bambi's | Toronto |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Carlos Estebban is a house and deep house artist based in Canada, with 25 gigs o
 
 Nicholas Nothing, Underwaterhasa, Eddie Logix
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlosestebban/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlosestebban/)*

@@ -1,13 +1,14 @@
 # Fox (US)
 
-Fox (US) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Aoyama Hachi, Tokyo on Sun, 20 Dec 2026.
+Fox (US) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TRANSMISSION DC, Washington DC on Sat, 12 Dec 2026.
 
-Fox (US) is a house and techno artist based in United States of America, with 32 gigs on soundcheck across Barcelona, Bristol, Copenhagen and Leeds and 10 more. Often billed alongside CBS, PC (MX) and ROKU. Next up: Aoyama Hachi, Tokyo on Sun 20 Dec.
+Fox (US) is a house and techno artist based in United States of America, with 33 gigs on soundcheck across Barcelona, Bristol, Copenhagen and Leeds and 11 more. Often billed alongside CBS, PC (MX) and ROKU. Next up: TRANSMISSION DC, Washington DC on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | TRANSMISSION DC | Washington DC |
 | Sun, 20 Dec 2026 | Aoyama Hachi | Tokyo |
 
 ## Recently played
@@ -25,4 +26,4 @@ Fox (US) is a house and techno artist based in United States of America, with 32
 
 CBS, PC (MX), ROKU
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fox-us/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fox-us/)*

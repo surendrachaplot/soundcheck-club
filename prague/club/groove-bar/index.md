@@ -1,6 +1,6 @@
 # Groove Bar
 
-Groove Bar is a music venue in Prague with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Bebo" on Thu, 3 Dec 2026.
+Groove Bar is a music venue in Prague with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Bebo" on Thu, 3 Dec 2026.
 
 Groove Bar is a music venue in Prague listed on soundcheck. 3 upcoming gigs, with line-ups including Diome and Kosmic Skaut. See dates, start times and who's playing. Voršilská 6, Praha 1 / 110 00.
 
@@ -16,4 +16,4 @@ Groove Bar is a music venue in Prague listed on soundcheck. 3 upcoming gigs, wit
 
 Voršilská 6, Praha 1 / 110 00, Prague
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/prague/club/groove-bar/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/prague/club/groove-bar/)*

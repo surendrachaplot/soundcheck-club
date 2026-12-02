@@ -1,6 +1,6 @@
 # Secret Act
 
-Secret Act is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ://about blank, Berlin on Fri, 11 Dec 2026.
+Secret Act is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Fri, 11 Dec 2026.
 
 Secret Act is a techno and electro artist based in Germany, with 21 gigs on soundcheck across Berlin, Cologne, Dresden and Hamburg. Often billed alongside Newinfluenzer, Bailey Brown and Brauer. Next up: ://about blank, Berlin on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Secret Act is a techno and electro artist based in Germany, with 21 gigs on soun
 
 Newinfluenzer, Bailey Brown, Brauer
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/secretact/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/secretact/)*

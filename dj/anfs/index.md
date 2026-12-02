@@ -1,13 +1,14 @@
 # ANFS
 
-ANFS is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Astron Club, Athens on Thu, 31 Dec 2026.
+ANFS is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Astron Club, Athens on Sat, 12 Dec 2026.
 
-ANFS is a techno and industrial artist based in Greece, with 62 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 11 more. Often billed alongside 3.14, Sawf and JERM. Next up: Astron Club, Athens on Thu 31 Dec.
+ANFS is a techno and industrial artist based in Greece, with 63 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 11 more. Often billed alongside 3.14, Sawf and JERM. Next up: Astron Club, Athens on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | Astron Club | Athens |
 | Thu, 31 Dec 2026 | Astron Club | Athens |
 
 ## Recently played
@@ -25,4 +26,4 @@ ANFS is a techno and industrial artist based in Greece, with 62 gigs on soundche
 
 3.14, Sawf, JERM
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anfs/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anfs/)*

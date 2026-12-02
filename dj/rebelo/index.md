@@ -1,13 +1,14 @@
 # Rebelo
 
-Rebelo is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Zoo, Geneva on Fri, 25 Dec 2026.
+Rebelo is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Canal 54, Geneva on Fri, 11 Dec 2026.
 
-Rebelo is a techno and trance artist based in Switzerland, with 6 gigs on soundcheck across Geneva and Lausanne. Often billed alongside AIEAIEAIE, Bowmore and Ecar. Next up: Zoo, Geneva on Fri 25 Dec.
+Rebelo is a techno and trance artist based in Switzerland, with 7 gigs on soundcheck across Geneva and Lausanne. Often billed alongside AIEAIEAIE, Bowmore and Ecar. Next up: Canal 54, Geneva on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Canal 54 | Geneva |
 | Fri, 25 Dec 2026 | Zoo | Geneva |
 
 ## Recently played
@@ -22,4 +23,4 @@ Rebelo is a techno and trance artist based in Switzerland, with 6 gigs on soundc
 
 AIEAIEAIE, Bowmore, Ecar
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rebelo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rebelo/)*

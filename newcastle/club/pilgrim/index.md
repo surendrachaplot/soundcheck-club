@@ -1,6 +1,6 @@
 # Pilgrim
 
-Pilgrim is a music venue in Newcastle with 16 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "MAUVEY: REAL LIFE NO DIGITAL" on Wed, 2 Dec 2026.
+Pilgrim is a music venue in Newcastle with 16 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "MAUVEY: REAL LIFE NO DIGITAL" on Wed, 2 Dec 2026.
 
 Pilgrim is a music venue in Newcastle listed on soundcheck. 16 upcoming gigs. See dates, start times and who's playing. 54 Pilgrim Street, Newcastle upon Tyne, NE1 6SF.
 
@@ -23,4 +23,4 @@ Pilgrim is a music venue in Newcastle listed on soundcheck. 16 upcoming gigs. Se
 
 54 Pilgrim Street, Newcastle upon Tyne, NE1 6SF, Newcastle
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/newcastle/club/pilgrim/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/newcastle/club/pilgrim/)*

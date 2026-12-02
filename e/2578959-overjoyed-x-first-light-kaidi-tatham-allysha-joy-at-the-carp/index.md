@@ -1,6 +1,6 @@
 # Overjoyed x First Light: Kaidi Tatham & Allysha Joy at The Carpet Shop
 
-Overjoyed x First Light: Kaidi Tatham & Allysha Joy at The Carpet Shop on Sun 13 Dec, London. 6 artists: DJ Gilla, dOnüt, Kaidi Tatham and Rohan Rakhit and 2 more. Funk / Soul and Broken Beat. See the line-up on soundcheck.
+Overjoyed x First Light: Kaidi Tatham & Allysha Joy at The Carpet Shop on Sun 13 Dec, London. 7 artists: Allysha Joy, DJ Gilla, dOnüt and Kaidi Tatham and 3 more. Funk / Soul and Broken Beat. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ Overjoyed x First Light: Kaidi Tatham & Allysha Joy at The Carpet Shop on Sun 13
 
 ## Line-up
 
+- Allysha Joy
 - DJ Gilla
 - dOnüt
 - Kaidi Tatham

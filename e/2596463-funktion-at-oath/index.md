@@ -1,6 +1,6 @@
 # FUNKTION at Oath
 
-FUNKTION at Oath on Thu 3 Dec, Tokyo. 1 artist: Ren Yokoi. Techno and House. See the line-up on soundcheck.
+FUNKTION at Oath on Thu 3 Dec, Tokyo. 2 artists: HELKTRAM and Ren Yokoi. House and Hip-Hop. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ FUNKTION at Oath on Thu 3 Dec, Tokyo. 1 artist: Ren Yokoi. Techno and House. See
 
 ## Line-up
 
+- HELKTRAM
 - Ren Yokoi
 
 *Source: [soundcheck](https://soundcheck.club/e/2596463-funktion-at-oath/)*

@@ -1,8 +1,8 @@
 # Sakr (AU)
 
-Sakr (AU) is a IDM and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Vanguard, Sydney on Thu, 17 Dec 2026.
+Sakr (AU) is a Techno and IDM artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Vanguard, Sydney on Thu, 17 Dec 2026.
 
-Sakr (AU) is an idm and techno artist based in Australia, with 2 gigs on soundcheck across Sydney. Next up: The Vanguard, Sydney on Thu 17 Dec.
+Sakr (AU) is a techno and idm artist based in Australia, with 2 gigs on soundcheck across Sydney. Next up: The Vanguard, Sydney on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -11,4 +11,4 @@ Sakr (AU) is an idm and techno artist based in Australia, with 2 gigs on soundch
 | Thu, 17 Dec 2026 | The Vanguard | Sydney |
 | Thu, 17 Dec 2026 | The Vanguard | Sydney |
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sakr-au/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sakr-au/)*

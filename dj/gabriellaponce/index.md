@@ -1,6 +1,6 @@
 # Gabriella Ponce
 
-Gabriella Ponce is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Dr. Resin Social Club, Barcelona on Thu, 3 Dec 2026.
+Gabriella Ponce is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Dr. Resin Social Club, Barcelona on Thu, 3 Dec 2026.
 
 Gabriella Ponce is a techno and electronica artist based in Chile, with 39 gigs on soundcheck across Barcelona. Often billed alongside Nicolas Gazitua, XipNoize and Gabo Oliveira. Next up: Dr. Resin Social Club, Barcelona on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Gabriella Ponce is a techno and electronica artist based in Chile, with 39 gigs 
 
 Nicolas Gazitua, XipNoize, Gabo Oliveira
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabriellaponce/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabriellaponce/)*

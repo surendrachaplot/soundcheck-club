@@ -1,8 +1,8 @@
 # untorn
 
-untorn is a Techno and Minimal artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - East Vancouver, Vancouver on Fri, 4 Dec 2026.
+untorn is a Techno and Minimal artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - East Vancouver, Vancouver on Fri, 4 Dec 2026.
 
-untorn is a techno and minimal artist based in Canada, with 21 gigs on soundcheck across Vancouver. Often billed alongside kish, DJ Hockey and Bronsön. Next up: TBA - East Vancouver, Vancouver on Fri 4 Dec.
+untorn is a techno and minimal artist based in Canada, with 22 gigs on soundcheck across British Columbia and Vancouver. Often billed alongside kish, DJ Hockey and Bronsön. Next up: TBA - East Vancouver, Vancouver on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ untorn is a techno and minimal artist based in Canada, with 21 gigs on soundchec
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | TBA - East Vancouver | Vancouver |
 | Sat, 12 Dec 2026 | TBA | Vancouver |
+| Wed, 16 Dec 2026 | Maxx Fish | British-columbia |
 | Sat, 26 Dec 2026 | TBA | Vancouver |
 
 ## Recently played
@@ -27,4 +28,4 @@ untorn is a techno and minimal artist based in Canada, with 21 gigs on soundchec
 
 kish, DJ Hockey, Bronsön
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/untorn/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/untorn/)*

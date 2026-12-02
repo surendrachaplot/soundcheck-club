@@ -1,6 +1,6 @@
 # Divasi
 
-Divasi is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Turbinenhalle, North-rhine-westphalia on Sat, 13 Mar 2027.
+Divasi is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Turbinenhalle, North-rhine-westphalia on Sat, 13 Mar 2027.
 
 Divasi is a techno and tech house artist based in Netherlands, with 16 gigs on soundcheck across Amsterdam, Eindhoven, Ghent and North Rhine Westphalia and 2 more. Often billed alongside SANTØS, Ben Techy and KARAH. Next up: Turbinenhalle, North Rhine Westphalia on Sat 13 Mar.
 
@@ -26,4 +26,4 @@ Divasi is a techno and tech house artist based in Netherlands, with 16 gigs on s
 
 SANTØS, Ben Techy, KARAH
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/divasi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/divasi/)*

@@ -1,6 +1,6 @@
 # Meeshy
 
-Meeshy is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Sun, 13 Dec 2026.
+Meeshy is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Sun, 13 Dec 2026.
 
 Meeshy is a house and tech house artist based in United Kingdom, with 51 gigs on soundcheck across Amsterdam, Birmingham, Ibiza and London and 4 more. Often billed alongside hitty, Djammin and Shenin Amara. Next up: The Cause, London on Sun 13 Dec.
 
@@ -26,4 +26,4 @@ Meeshy is a house and tech house artist based in United Kingdom, with 51 gigs on
 
 hitty, Djammin, Shenin Amara
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meeshy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meeshy/)*

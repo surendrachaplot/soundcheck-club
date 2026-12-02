@@ -1,14 +1,15 @@
 # Asphodèle
 
-Asphodèle is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at El Cid, Los Angeles on Sat, 5 Dec 2026.
+Asphodèle is a Club and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at El Cid, Los Angeles on Sat, 5 Dec 2026.
 
-Asphodèle is a club and techno artist based in United States of America, with 61 gigs on soundcheck across Amsterdam, Atlanta, Berlin and Cologne and 10 more. Often billed alongside Daddy Kev, BAE BAE and Izella. Next up: El Cid, Los Angeles on Sat 5 Dec.
+Asphodèle is a club and techno artist based in United States of America, with 62 gigs on soundcheck across Amsterdam, Atlanta, Berlin and Cologne and 10 more. Often billed alongside Daddy Kev, BAE BAE and Izella. Next up: El Cid, Los Angeles on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | El Cid | Los Angeles |
+| Sat, 26 Dec 2026 | TBA - Los Angeles (Warehouse) | Los Angeles |
 | Sat, 16 Jan 2027 | Palais | London |
 
 ## Recently played
@@ -26,4 +27,4 @@ Asphodèle is a club and techno artist based in United States of America, with 6
 
 Daddy Kev, BAE BAE, Izella
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/asphodele/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/asphodele/)*

@@ -1,6 +1,6 @@
 # hoelub
 
-hoelub is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sigurdsgade 39, Copenhagen on Thu, 10 Dec 2026.
+hoelub is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sigurdsgade 39, Copenhagen on Thu, 10 Dec 2026.
 
 hoelub is a techno and house artist based in Slovakia, with 4 gigs on soundcheck across Bratislava and Copenhagen. Often billed alongside jamadam, Zayac and charlii. Next up: Sigurdsgade 39, Copenhagen on Thu 10 Dec.
 
@@ -20,4 +20,4 @@ hoelub is a techno and house artist based in Slovakia, with 4 gigs on soundcheck
 
 jamadam, Zayac, charlii
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hoelub/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hoelub/)*

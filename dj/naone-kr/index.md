@@ -1,6 +1,6 @@
 # Naone
 
-Naone is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Argyll Arcade, Glasgow, G2 8BA, Glasgow on Sat, 5 Dec 2026.
+Naone is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Argyll Arcade, Glasgow, G2 8BA, Glasgow on Sat, 5 Dec 2026.
 
 Naone is a techno and house artist based in South Korea, with 196 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bordeaux and 36 more. Often billed alongside mad miran, Doudou MD and Sansibar. Next up: Argyll Arcade, Glasgow, G2 8BA, Glasgow on Sat 5 Dec.
 
@@ -32,4 +32,4 @@ Naone is a techno and house artist based in South Korea, with 196 gigs on soundc
 
 mad miran, Doudou MD, Sansibar
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naone-kr/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naone-kr/)*

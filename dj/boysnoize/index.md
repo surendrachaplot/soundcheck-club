@@ -1,6 +1,6 @@
 # Boys Noize
 
-Boys Noize is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 18 Dec 2026.
+Boys Noize is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 18 Dec 2026.
 
 Boys Noize is a techno and house artist based in Germany, with 181 gigs on soundcheck across Amsterdam, Atlanta, Austin and Bangkok and 65 more. Often billed alongside VTSS, MCR-T and Patrick Mason. Next up: Berghain | Panorama Bar | Säule, Berlin on Fri 18 Dec.
 
@@ -30,4 +30,4 @@ Boys Noize is a techno and house artist based in Germany, with 181 gigs on sound
 
 VTSS, MCR-T, Patrick Mason
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boysnoize/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boysnoize/)*

@@ -1,6 +1,6 @@
 # Juandez
 
-Juandez is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Eleven Hoxton Square, London on Thu, 3 Dec 2026.
+Juandez is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Eleven Hoxton Square, London on Thu, 3 Dec 2026.
 
 Juandez is a tech house and house artist based in Colombia, with 9 gigs on soundcheck across London. Often billed alongside P2UYA, Nojan and Wellzee. Next up: Eleven Hoxton Square, London on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Juandez is a tech house and house artist based in Colombia, with 9 gigs on sound
 
 P2UYA, Nojan, Wellzee
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juandez/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juandez/)*

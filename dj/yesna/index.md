@@ -1,13 +1,14 @@
 # YESNA
 
-YESNA is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Bird, Perth on Mon, 28 Dec 2026.
+YESNA is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at boomroom, Perth on Sat, 26 Dec 2026.
 
-YESNA is a house and techno artist based in Australia, with 11 gigs on soundcheck across Melbourne and Perth. Often billed alongside Rok Riley, ATARANGI and Burna. Next up: The Bird, Perth on Mon 28 Dec.
+YESNA is a house and techno artist based in Australia, with 12 gigs on soundcheck across Melbourne and Perth. Often billed alongside Rok Riley, ATARANGI and Burna. Next up: boomroom, Perth on Sat 26 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 26 Dec 2026 | boomroom | Perth |
 | Mon, 28 Dec 2026 | The Bird | Perth |
 | Fri, 5 Mar 2027 | Moyston | Melbourne |
 
@@ -26,4 +27,4 @@ YESNA is a house and techno artist based in Australia, with 11 gigs on soundchec
 
 Rok Riley, ATARANGI, Burna
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yesna/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yesna/)*

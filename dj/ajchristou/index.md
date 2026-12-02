@@ -1,6 +1,6 @@
 # AJ Christou
 
-AJ Christou is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Shelter Amsterdam, Amsterdam on Sat, 12 Dec 2026.
+AJ Christou is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Shelter Amsterdam, Amsterdam on Sat, 12 Dec 2026.
 
 AJ Christou is a tech house and house artist based in United Kingdom, with 121 gigs on soundcheck across Amsterdam, Atlanta, Bali and Bangkok and 29 more. Often billed alongside Mason Collective, Fleur Shore and Jesse Calosso. Next up: Shelter Amsterdam, Amsterdam on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ AJ Christou is a tech house and house artist based in United Kingdom, with 121 g
 
 Mason Collective, Fleur Shore, Jesse Calosso
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ajchristou/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ajchristou/)*

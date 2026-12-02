@@ -1,8 +1,8 @@
 # Cley Rox
 
-Cley Rox is a House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Hangar48 Club, Madrid on Sat, 5 Dec 2026.
+Cley Rox is a House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hangar48 Club, Madrid on Sat, 5 Dec 2026.
 
-Cley Rox is a house artist, with 4 gigs on soundcheck across Madrid. Often billed alongside D. Cortés, Danjers and David Carro. Next up: Hangar48 Club, Madrid on Sat 5 Dec.
+Cley Rox is a house artist based in Spain, with 4 gigs on soundcheck across Madrid. Often billed alongside D. Cortés, Danjers and David Carro. Next up: Hangar48 Club, Madrid on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -20,4 +20,4 @@ Cley Rox is a house artist, with 4 gigs on soundcheck across Madrid. Often bille
 
 D. Cortés, Danjers, David Carro
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cleyrox/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cleyrox/)*

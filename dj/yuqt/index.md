@@ -1,14 +1,15 @@
 # Y U QT
 
-Y U QT is a Garage and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at New Century Locker, Manchester on Fri, 4 Dec 2026.
+Y U QT is a Garage and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at New Century Locker, Manchester on Fri, 4 Dec 2026.
 
-Y U QT is a garage and bass artist based in United Kingdom, with 119 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Bangkok and 30 more. Often billed alongside Dr Dubplate, Saint Ludo and Yung Singh. Next up: New Century Locker, Manchester on Fri 4 Dec.
+Y U QT is a garage and bass artist based in United Kingdom, with 120 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Bangkok and 30 more. Often billed alongside Dr Dubplate, Saint Ludo and Yung Singh. Next up: New Century Locker, Manchester on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | New Century Locker | Manchester |
+| Fri, 19 Mar 2027 | fabric | London |
 | Fri, 30 Apr 2027 | TBA - Otherways Site, Mallorca | Mallorca |
 
 ## Recently played
@@ -26,4 +27,4 @@ Y U QT is a garage and bass artist based in United Kingdom, with 119 gigs on sou
 
 Dr Dubplate, Saint Ludo, Yung Singh
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuqt/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuqt/)*

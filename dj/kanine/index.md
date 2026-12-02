@@ -1,6 +1,6 @@
 # Kanine
 
-Kanine is a Drum & Bass and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Vivo Beach Club, Puerto-rico on Fri, 19 Mar 2027.
+Kanine is a Drum & Bass and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Vivo Beach Club, Puerto-rico on Fri, 19 Mar 2027.
 
 Kanine is a drum & bass and house artist based in United Kingdom, with 102 gigs on soundcheck across Amsterdam, Auckland, Birmingham and Bratislava and 42 more. Often billed alongside Disrupta, Bou (UK) and Mozey. Next up: Vivo Beach Club, Puerto Rico on Fri 19 Mar.
 
@@ -25,4 +25,4 @@ Kanine is a drum & bass and house artist based in United Kingdom, with 102 gigs 
 
 Disrupta, Bou (UK), Mozey
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kanine/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kanine/)*

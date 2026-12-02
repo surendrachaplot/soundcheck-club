@@ -1,13 +1,14 @@
 # Karim Olen Ash
 
-Karim Olen Ash is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at BASEMENT, New York City on Sat, 19 Dec 2026.
+Karim Olen Ash is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Animal, New York City on Fri, 4 Dec 2026.
 
-Karim Olen Ash is a techno and house artist based in Canada, with 70 gigs on soundcheck across Leipzig, London, Mexico City and Miami and 3 more. Often billed alongside Chippy Nonstop, Phillippe and REDLINERS. Next up: BASEMENT, New York City on Sat 19 Dec.
+Karim Olen Ash is a techno and house artist based in Canada, with 71 gigs on soundcheck across Leipzig, London, Mexico City and Miami and 3 more. Often billed alongside Chippy Nonstop, Phillippe and REDLINERS. Next up: Animal, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Animal | New York City |
 | Sat, 19 Dec 2026 | BASEMENT | New York City |
 
 ## Recently played
@@ -25,4 +26,4 @@ Karim Olen Ash is a techno and house artist based in Canada, with 70 gigs on sou
 
 Chippy Nonstop, Phillippe, REDLINERS
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karimolenash/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karimolenash/)*

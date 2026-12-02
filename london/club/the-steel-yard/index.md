@@ -1,8 +1,8 @@
 # The Steel Yard
 
-The Steel Yard is a music venue in London with 14 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Modestep Live" on Fri, 4 Dec 2026.
+The Steel Yard is a music venue in London with 15 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Modestep Live" on Fri, 4 Dec 2026.
 
-The Steel Yard is a music venue in London listed on soundcheck. 14 upcoming gigs, with line-ups including CLEIDO, AfroKillerz, Arrosa and Ashley Knights and 2 more. See dates, start times and who's playing. 13-16 Allhallows Lane, London, EC4R 3UL.
+The Steel Yard is a music venue in London listed on soundcheck. 15 upcoming gigs, with line-ups including CLEIDO, AfroKillerz, Arrosa and Ashley Knights and 2 more. See dates, start times and who's playing. 13-16 Allhallows Lane, London, EC4R 3UL.
 
 ## What's on
 
@@ -11,7 +11,7 @@ The Steel Yard is a music venue in London listed on soundcheck. 14 upcoming gigs
 | Fri, 4 Dec 2026 | Modestep Live | Modestep |
 | Sat, 5 Dec 2026 | Crossy presents: The Breakthrough - London | Crossy |
 | Sat, 5 Dec 2026 | Housework presents Bad Santa 5 | Erik Hagleton, John Jones, K-Klass |
-| Sat, 12 Dec 2026 | Hip Hop & Rap All Night |  |
+| Sat, 12 Dec 2026 | Hip Hop All Night |  |
 | Thu, 17 Dec 2026 | Rizla presents DJ Mag's Best of British Awards 2026 | Captain Wallop, Eliza Rose, Gorgon City, Isaac Carter, Reeshy, Scarlett O'Malley, Silva Bumpa |
 | Sat, 19 Dec 2026 | Back 2 Back Sessions: Christmas Sessions (ladies free before midnight) | Ashley Knights, Iwizz, JAYDAA, K.Coleman |
 | Sat, 26 Dec 2026 | Inked Ldn • Warehouse Party | Beezo, DJ Majesty, Jerome Six, Shenin Amara |
@@ -23,4 +23,4 @@ The Steel Yard is a music venue in London listed on soundcheck. 14 upcoming gigs
 
 13-16 Allhallows Lane, London, EC4R 3UL, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-steel-yard/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-steel-yard/)*

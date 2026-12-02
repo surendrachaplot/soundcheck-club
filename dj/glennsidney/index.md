@@ -1,6 +1,6 @@
 # Glenn Sidney
 
-Glenn Sidney is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Spotlight - Broxbourne, London on Sat, 20 Mar 2027.
+Glenn Sidney is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Spotlight - Broxbourne, London on Sat, 20 Mar 2027.
 
 Glenn Sidney is a house and garage artist based in United Kingdom, with 4 gigs on soundcheck across London. Often billed alongside Brandon Block, BrockHouse and DJ Luck & MC Neat. Next up: The Spotlight - Broxbourne, London on Sat 20 Mar.
 
@@ -20,4 +20,4 @@ Glenn Sidney is a house and garage artist based in United Kingdom, with 4 gigs o
 
 Brandon Block, BrockHouse, DJ Luck & MC Neat
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/glennsidney/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/glennsidney/)*

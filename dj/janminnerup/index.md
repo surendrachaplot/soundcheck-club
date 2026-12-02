@@ -1,14 +1,15 @@
 # Jan Minnerup
 
-Jan Minnerup is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bahnwärter Thiel, Munich on Fri, 4 Dec 2026.
+Jan Minnerup is a Trance and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bahnwärter Thiel, Munich on Fri, 4 Dec 2026.
 
-Jan Minnerup is a trance and techno artist based in Germany, with 38 gigs on soundcheck across Augsburg, Berlin and Munich. Often billed alongside ANASTASÍA, Vaneska and Praun. Next up: Bahnwärter Thiel, Munich on Fri 4 Dec.
+Jan Minnerup is a trance and techno artist based in Germany, with 39 gigs on soundcheck across Augsburg, Berlin and Munich. Often billed alongside ANASTASÍA, Vaneska and Praun. Next up: Bahnwärter Thiel, Munich on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Bahnwärter Thiel | Munich |
+| Sat, 19 Dec 2026 | Rote Sonne | Munich |
 | Thu, 31 Dec 2026 | Lieberscholli | Munich |
 
 ## Recently played
@@ -26,4 +27,4 @@ Jan Minnerup is a trance and techno artist based in Germany, with 38 gigs on sou
 
 ANASTASÍA, Vaneska, Praun
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/janminnerup/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/janminnerup/)*

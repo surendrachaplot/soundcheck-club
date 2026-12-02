@@ -1,18 +1,18 @@
 # Left Bank
 
-Left Bank is a music venue in Tbilisi with 2 upcoming gigs listed on soundcheck as of Sat, 28 Nov 2026. The next is "Left Bank Clubnight: Bekuchi • Routes Not Roots • Dali" on Fri, 27 Nov 2026.
+Left Bank is a music venue in Tbilisi with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Left Bank Clubnight: HIGHLIMITER • Reshio • VFY" on Fri, 4 Dec 2026.
 
-Left Bank is a music venue in Tbilisi listed on soundcheck. 2 upcoming gigs, with line-ups including Bekuchi, Dali (GE), Gacha and Meyra and 2 more. See dates, start times and who's playing. 10 Dodo Abashidze St T''bilisi, Georgia.
+Left Bank is a music venue in Tbilisi listed on soundcheck. 2 upcoming gigs, with line-ups including Ash Scholem, Samuele Pagliai, Giamma Soren and Reshio and 2 more. See dates, start times and who's playing. 10 Dodo Abashidze St T''bilisi, Georgia.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Left Bank Clubnight: Bekuchi • Routes Not Roots • Dali | Bekuchi, Dali (GE), Routes Not Roots |
-| Sat, 28 Nov 2026 | Free Saturdays: Khvedeliani • Gacha • Meyra | Gacha, Meyra, Pas de quartier |
+| Fri, 4 Dec 2026 | Left Bank Clubnight: HIGHLIMITER • Reshio • VFY | Reshio, Samuele Pagliai, VFY (1) |
+| Sat, 5 Dec 2026 | Free Saturdays: Uabos b2b Giamma Soren • Ash Scholem | Ash Scholem, Giamma Soren, Uabos |
 
 ## Address
 
 10 Dodo Abashidze St T''bilisi, Georgia, Tbilisi
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/tbilisi/club/left-bank/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tbilisi/club/left-bank/)*

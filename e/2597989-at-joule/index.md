@@ -1,6 +1,6 @@
 # サイケデリック大暴年会 at Joule
 
-サイケデリック大暴年会 at Joule on Sat 26 Dec, Osaka. 1 artist: Infected Mushroom. Psytrance. See the line-up on soundcheck.
+サイケデリック大暴年会 at Joule on Sat 26 Dec, Osaka. 2 artists: Infected Mushroom and O-MAN. Psytrance. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,5 +11,6 @@
 ## Line-up
 
 - Infected Mushroom
+- O-MAN
 
 *Source: [soundcheck](https://soundcheck.club/e/2597989-at-joule/)*

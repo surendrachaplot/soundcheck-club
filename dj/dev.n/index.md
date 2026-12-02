@@ -1,6 +1,6 @@
 # dev.n
 
-dev.n is a Club and Ghetto Tech artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mood Ring, New York City on Fri, 11 Dec 2026.
+dev.n is a Club and Ghetto Tech artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mood Ring, New York City on Fri, 11 Dec 2026.
 
 dev.n is a club and ghetto tech artist based in United States of America, with 12 gigs on soundcheck across Baltimore, Chicago and New York City. Often billed alongside Mo Mami, NoahG and BRATATTACK. Next up: Mood Ring, New York City on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ dev.n is a club and ghetto tech artist based in United States of America, with 1
 
 Mo Mami, NoahG, BRATATTACK
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dev.n/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dev.n/)*

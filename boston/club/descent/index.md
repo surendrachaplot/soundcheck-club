@@ -1,6 +1,6 @@
 # Descent
 
-Descent is a music venue in Boston with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Club Culture: D.Dan & Kate Seo" on Fri, 4 Dec 2026.
+Descent is a music venue in Boston with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Club Culture: D.Dan & Kate Seo" on Fri, 4 Dec 2026.
 
 Descent is a music venue in Boston listed on soundcheck. 4 upcoming gigs, with line-ups including Cam Stockman, D.Dan, Fatzo and Oden and 2 more. See dates, start times and who's playing. 33 Dunster St, Camridge MA,02138.
 
@@ -17,4 +17,4 @@ Descent is a music venue in Boston listed on soundcheck. 4 upcoming gigs, with l
 
 33 Dunster St, Camridge MA,02138, Boston
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/boston/club/descent/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/boston/club/descent/)*

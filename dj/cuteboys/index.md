@@ -1,6 +1,6 @@
 # cute boys
 
-cute boys is a Pop and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Metropolitan Bar, New York City on Fri, 4 Dec 2026.
+cute boys is a Pop and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Metropolitan Bar, New York City on Fri, 4 Dec 2026.
 
 cute boys is a pop and house artist based in United States of America, with 17 gigs on soundcheck across New York City and Washington DC. Often billed alongside ASTER (DJ), Tasheff and Lilflower. Next up: Metropolitan Bar, New York City on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ cute boys is a pop and house artist based in United States of America, with 17 g
 
 ASTER (DJ), Tasheff, Lilflower
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cuteboys/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cuteboys/)*

@@ -1,6 +1,6 @@
 # Spiller
 
-Spiller is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Z Maruyama, Tokyo on Fri, 11 Dec 2026.
+Spiller is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Z Maruyama, Tokyo on Fri, 11 Dec 2026.
 
 Spiller is a house and disco artist based in Italy, with 25 gigs on soundcheck across Bangkok, Copenhagen, Dubai and Ibiza and 14 more. Often billed alongside Dave Lee, Mousse T. and Curcio. Next up: Z Maruyama, Tokyo on Fri 11 Dec.
 
@@ -30,4 +30,4 @@ Spiller is a house and disco artist based in Italy, with 25 gigs on soundcheck a
 
 Dave Lee, Mousse T., Curcio
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spiller/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spiller/)*

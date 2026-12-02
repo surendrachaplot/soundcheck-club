@@ -1,6 +1,6 @@
 # Slot
 
-Slot is a music venue in Hamburg with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "SyndiCats - Soli Rave" on Fri, 4 Dec 2026.
+Slot is a music venue in Hamburg with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "SyndiCats - Soli Rave" on Fri, 4 Dec 2026.
 
 Slot is a music venue in Hamburg listed on soundcheck. 4 upcoming gigs, with line-ups including ASEC, Danya (DE), DJ Dose and GRØMM and 2 more. See dates, start times and who's playing. Zeiseweg 9 / Bodenstedtstraße , 22765 Hamburg, Germany.
 
@@ -17,4 +17,4 @@ Slot is a music venue in Hamburg listed on soundcheck. 4 upcoming gigs, with lin
 
 Zeiseweg 9 / Bodenstedtstraße , 22765 Hamburg, Germany, Hamburg
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/slot/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/slot/)*

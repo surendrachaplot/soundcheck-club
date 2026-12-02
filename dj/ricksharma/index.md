@@ -1,14 +1,15 @@
 # Rick Sharma
 
-Rick Sharma is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Check Confirmation, Calgary on Fri, 4 Dec 2026.
+Rick Sharma is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Check Confirmation, Calgary on Fri, 4 Dec 2026.
 
-Rick Sharma is a techno and house artist based in Canada, with 29 gigs on soundcheck across Calgary, Los Angeles, Mexico City and Vancouver. Often billed alongside Angel Science, Bingsoo in the club and Jack Ryan. Next up: TBA - Check Confirmation, Calgary on Fri 4 Dec.
+Rick Sharma is a techno and house artist based in Canada, with 30 gigs on soundcheck across Calgary, Los Angeles, Mexico City and Vancouver. Often billed alongside Angel Science, Bingsoo in the club and Jack Ryan. Next up: TBA - Check Confirmation, Calgary on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | TBA - Check Confirmation | Calgary |
+| Fri, 18 Dec 2026 | TBA - Check Confirmation | Calgary |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Rick Sharma is a techno and house artist based in Canada, with 29 gigs on soundc
 
 Angel Science, Bingsoo in the club, Jack Ryan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ricksharma/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ricksharma/)*

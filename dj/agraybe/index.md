@@ -1,14 +1,15 @@
 # agraybé
 
-agraybé is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Airliner, Los Angeles on Sat, 12 Dec 2026.
+agraybé is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Airliner, Los Angeles on Sat, 12 Dec 2026.
 
-agraybé is a house and deep house artist based in United States of America, with 92 gigs on soundcheck across Chicago, Detroit, Los Angeles and San Diego and 1 more. Often billed alongside Akumen, Andy Oro and No Pressure. Next up: The Airliner, Los Angeles on Sat 12 Dec.
+agraybé is a house and deep house artist based in United States of America, with 93 gigs on soundcheck across Chicago, Detroit, Los Angeles and San Diego and 1 more. Often billed alongside Akumen, Andy Oro and No Pressure. Next up: The Airliner, Los Angeles on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | The Airliner | Los Angeles |
+| Fri, 18 Dec 2026 | Baby Battista @ Nico's | Los Angeles |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ agraybé is a house and deep house artist based in United States of America, wit
 
 Akumen, Andy Oro, No Pressure
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/agraybe/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/agraybe/)*

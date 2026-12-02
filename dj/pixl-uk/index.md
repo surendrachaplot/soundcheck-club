@@ -1,6 +1,6 @@
 # Pixl
 
-Pixl is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Wharf Chambers, Leeds on Fri, 15 Jan 2027.
+Pixl is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Wharf Chambers, Leeds on Fri, 15 Jan 2027.
 
 Pixl is a drum & bass and jungle artist based in United Kingdom, with 5 gigs on soundcheck across Bristol, Leeds and London. Often billed alongside Ben Repertoire, Blackeye MC and Chad Dubz. Next up: Wharf Chambers, Leeds on Fri 15 Jan.
 
@@ -21,4 +21,4 @@ Pixl is a drum & bass and jungle artist based in United Kingdom, with 5 gigs on 
 
 Ben Repertoire, Blackeye MC, Chad Dubz
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pixl-uk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pixl-uk/)*

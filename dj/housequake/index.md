@@ -1,8 +1,8 @@
 # Housequake
 
-Housequake is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Patronaat, Netherlands on Sat, 19 Dec 2026.
+Housequake is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Patronaat, Netherlands on Sat, 19 Dec 2026.
 
-Housequake is a house and tech house artist based in Netherlands, with 27 gigs on soundcheck across Amsterdam, Nashville, Netherlands and Nijmegen and 3 more. Often billed alongside Erick E, ROOG and Funkerman. Next up: Patronaat, Netherlands on Sat 19 Dec.
+Housequake is a house and tech house artist based in Netherlands, with 28 gigs on soundcheck across Amsterdam, Nashville, Netherlands and Nijmegen and 3 more. Often billed alongside Erick E, ROOG and Funkerman. Next up: Patronaat, Netherlands on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Housequake is a house and tech house artist based in Netherlands, with 27 gigs o
 | Sun, 27 Dec 2026 | Luxor Live | Netherlands |
 | Wed, 30 Dec 2026 | Brasserie Polderfabriek | Netherlands |
 | Sat, 6 Feb 2027 | Het Sieraad | Amsterdam |
+| Fri, 26 Feb 2027 | CLUB PAARD | The Hague |
 
 ## Recently played
 
@@ -29,4 +30,4 @@ Housequake is a house and tech house artist based in Netherlands, with 27 gigs o
 
 Erick E, ROOG, Funkerman
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/housequake/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/housequake/)*

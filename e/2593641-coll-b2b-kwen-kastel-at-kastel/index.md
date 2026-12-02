@@ -1,6 +1,6 @@
-# Collé B2B KWEN - Kastel at Kastel
+# Collé B2B KWEN  -  Kastel at Kastel
 
-Collé B2B KWEN - Kastel on Sat 5 Dec, Istanbul. 3 artists: Collé, FAITH and KWEN. House. See the line-up on soundcheck.
+Collé B2B KWEN  -  Kastel on Sat 5 Dec, Istanbul. 3 artists: Collé, FAITH and KWEN. House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

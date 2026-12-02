@@ -1,14 +1,15 @@
 # DJ Nah Care
 
-DJ Nah Care is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ALICE, Copenhagen on Thu, 3 Dec 2026.
+DJ Nah Care is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ALICE, Copenhagen on Thu, 3 Dec 2026.
 
-DJ Nah Care is a techno and trance artist based in Denmark, with 83 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Copenhagen and 9 more. Often billed alongside Ezy, Entree and Peachlyfe. Next up: ALICE, Copenhagen on Thu 3 Dec.
+DJ Nah Care is a techno and trance artist based in Denmark, with 84 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Copenhagen and 9 more. Often billed alongside Ezy, Entree and Peachlyfe. Next up: ALICE, Copenhagen on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | ALICE | Copenhagen |
+| Fri, 11 Dec 2026 | Basement Vesterbro | Copenhagen |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ DJ Nah Care is a techno and trance artist based in Denmark, with 83 gigs on soun
 
 Ezy, Entree, Peachlyfe
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djnahcare/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djnahcare/)*

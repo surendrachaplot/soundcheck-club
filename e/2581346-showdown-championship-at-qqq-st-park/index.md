@@ -1,6 +1,6 @@
 # Showdown Championship at QQQ ST. Park
 
-Showdown Championship at QQQ ST. Park on Sat 23 Jan, Melbourne. Bass. See the line-up on soundcheck.
+Showdown Championship at QQQ ST. Park on Sat 23 Jan, Melbourne. Drum & Bass and Bass. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

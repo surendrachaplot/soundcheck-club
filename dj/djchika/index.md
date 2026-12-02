@@ -1,14 +1,15 @@
 # DJ CHIKA
 
-DJ CHIKA is a Pop and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at WOMB, Tokyo on Sun, 13 Dec 2026.
+DJ CHIKA is a Pop and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Sun, 13 Dec 2026.
 
-DJ CHIKA is a pop and house artist based in Japan, with 2 gigs on soundcheck across Osaka and Tokyo. Often billed alongside JUNK.PARK. Next up: WOMB, Tokyo on Sun 13 Dec.
+DJ CHIKA is a pop and house artist based in Japan, with 3 gigs on soundcheck across Kyushu, Osaka and Tokyo. Often billed alongside JUNK.PARK. Next up: WOMB, Tokyo on Sun 13 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 13 Dec 2026 | WOMB | Tokyo |
+| Sat, 26 Dec 2026 | Side:K Fukuoka | Kyushu |
 
 ## Recently played
 
@@ -18,4 +19,4 @@ DJ CHIKA is a pop and house artist based in Japan, with 2 gigs on soundcheck acr
 
 JUNK.PARK
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djchika/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djchika/)*

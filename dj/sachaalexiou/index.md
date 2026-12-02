@@ -1,6 +1,6 @@
 # Sacha Alexiou
 
-Sacha Alexiou is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Old Habits, Perth on Sat, 19 Dec 2026.
+Sacha Alexiou is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Old Habits, Perth on Sat, 19 Dec 2026.
 
 Sacha Alexiou is a house and balearic artist based in Australia, with 5 gigs on soundcheck across Brisbane and Perth. Often billed alongside Bradley Zero, Cooper Cooper and EPHACY. Next up: Old Habits, Perth on Sat 19 Dec.
 
@@ -21,4 +21,4 @@ Sacha Alexiou is a house and balearic artist based in Australia, with 5 gigs on 
 
 Bradley Zero, Cooper Cooper, EPHACY
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sachaalexiou/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sachaalexiou/)*

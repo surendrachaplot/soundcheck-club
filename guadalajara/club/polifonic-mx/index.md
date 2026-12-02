@@ -1,6 +1,6 @@
 # Polifonic.MX
 
-Polifonic.MX is a music venue in Guadalajara with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Alinka X POLIFONIC.MX" on Fri, 4 Dec 2026.
+Polifonic.MX is a music venue in Guadalajara with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Alinka X POLIFONIC.MX" on Fri, 4 Dec 2026.
 
 Polifonic.MX is a music venue in Guadalajara listed on soundcheck. 3 upcoming gigs, with line-ups including Alinka, Isaac Carter, Mystery Affair and Patrice Bäumel. See dates, start times and who's playing. Av Mexico 2742,.
 
@@ -16,4 +16,4 @@ Polifonic.MX is a music venue in Guadalajara listed on soundcheck. 3 upcoming gi
 
 Av Mexico 2742,, Guadalajara
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/guadalajara/club/polifonic-mx/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/guadalajara/club/polifonic-mx/)*

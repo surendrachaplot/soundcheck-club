@@ -1,6 +1,6 @@
 # Paula Hilton
 
-Paula Hilton is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at KitKatClub, Berlin on Fri, 4 Dec 2026.
+Paula Hilton is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KitKatClub, Berlin on Fri, 4 Dec 2026.
 
 Paula Hilton is a techno and house artist based in Germany, with 100 gigs on soundcheck across Bangkok, Berlin, Cologne and Copenhagen and 6 more. Often billed alongside Ele Luz, Sabura and Leon Licht. Next up: KitKatClub, Berlin on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Paula Hilton is a techno and house artist based in Germany, with 100 gigs on sou
 
 Ele Luz, Sabura, Leon Licht
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulahilton/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulahilton/)*

@@ -1,14 +1,15 @@
 # Treble Gemini
 
-Treble Gemini is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Piccadilly Central, Manchester on Thu, 31 Dec 2026.
+Treble Gemini is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Piccadilly Central, Manchester on Thu, 31 Dec 2026.
 
-Treble Gemini is a house and disco artist based in United Kingdom, with 9 gigs on soundcheck across Manchester. Often billed alongside DJ Scissher, DJ Klitbait and Kate Meyher. Next up: Piccadilly Central, Manchester on Thu 31 Dec.
+Treble Gemini is a house and disco artist based in United Kingdom, with 10 gigs on soundcheck across Manchester. Often billed alongside DJ Scissher, DJ Klitbait and Kate Meyher. Next up: Piccadilly Central, Manchester on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 31 Dec 2026 | Piccadilly Central | Manchester |
+| Sat, 13 Feb 2027 | The Deaf Institute | Manchester |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Treble Gemini is a house and disco artist based in United Kingdom, with 9 gigs o
 
 DJ Scissher, DJ Klitbait, Kate Meyher
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/treblegemini/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/treblegemini/)*

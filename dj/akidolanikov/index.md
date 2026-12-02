@@ -1,6 +1,6 @@
 # Aki Dolanikov
 
-Aki Dolanikov is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Oath, Tokyo on Fri, 4 Dec 2026.
+Aki Dolanikov is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Oath, Tokyo on Fri, 4 Dec 2026.
 
 Aki Dolanikov is a house and techno artist based in Japan, with 76 gigs on soundcheck across Tokyo. Often billed alongside arow, okadada and K8 (TYO GQOM). Next up: Oath, Tokyo on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Aki Dolanikov is a house and techno artist based in Japan, with 76 gigs on sound
 
 arow, okadada, K8 (TYO GQOM)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/akidolanikov/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/akidolanikov/)*

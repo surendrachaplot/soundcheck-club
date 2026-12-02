@@ -1,6 +1,6 @@
 # Blawan
 
-Blawan is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Gate Milano, Milan on Fri, 11 Dec 2026.
+Blawan is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gate Milano, Milan on Fri, 11 Dec 2026.
 
 Blawan is a techno and house artist based in United Kingdom, with 179 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 67 more. Often billed alongside Helena Hauff, upsammy and JakoJako. Next up: Gate Milano, Milan on Fri 11 Dec.
 
@@ -32,4 +32,4 @@ Blawan is a techno and house artist based in United Kingdom, with 179 gigs on so
 
 Helena Hauff, upsammy, JakoJako
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blawan/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blawan/)*

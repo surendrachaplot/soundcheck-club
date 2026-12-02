@@ -1,6 +1,6 @@
 # ComaRobot
 
-ComaRobot is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Volnost, Seoul on Sat, 12 Dec 2026.
+ComaRobot is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Volnost, Seoul on Sat, 12 Dec 2026.
 
 ComaRobot is a techno and industrial artist based in South Korea, with 100 gigs on soundcheck across Hong Kong, Seoul and Tokyo. Often billed alongside Siot, SIJIN and Purusha. Next up: Volnost, Seoul on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ ComaRobot is a techno and industrial artist based in South Korea, with 100 gigs 
 
 Siot, SIJIN, Purusha
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/comarobot/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/comarobot/)*

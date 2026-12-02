@@ -1,13 +1,14 @@
 # Jaq Attaque
 
-Jaq Attaque is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The California Clipper, Chicago on Tue, 8 Dec 2026.
+Jaq Attaque is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at smartbar, Chicago on Sat, 5 Dec 2026.
 
-Jaq Attaque is a house and techno artist based in United States of America, with 38 gigs on soundcheck across Berlin, Boston, Chicago and Detroit and 3 more. Often billed alongside Dan B Hood, Olin and The Blessed Madonna. Next up: The California Clipper, Chicago on Tue 8 Dec.
+Jaq Attaque is a house and techno artist based in United States of America, with 39 gigs on soundcheck across Berlin, Boston, Chicago and Detroit and 3 more. Often billed alongside Dan B Hood, Olin and The Blessed Madonna. Next up: smartbar, Chicago on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | smartbar | Chicago |
 | Tue, 8 Dec 2026 | The California Clipper | Chicago |
 | Tue, 29 Dec 2026 | The California Clipper | Chicago |
 
@@ -26,4 +27,4 @@ Jaq Attaque is a house and techno artist based in United States of America, with
 
 Dan B Hood, Olin, The Blessed Madonna
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaqattaque/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaqattaque/)*

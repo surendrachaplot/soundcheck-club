@@ -1,13 +1,14 @@
 # Wanda Wild
 
-Wanda Wild is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bahnwärter Thiel, Munich on Fri, 25 Dec 2026.
+Wanda Wild is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zur Klappe, Berlin on Fri, 4 Dec 2026.
 
-Wanda Wild is a techno and tech house artist based in Germany, with 76 gigs on soundcheck across Berlin, Bordeaux, Freiburg and Hamburg and 4 more. Often billed alongside Moritz Butschek, Rad.Lez and Maurice Mino. Next up: Bahnwärter Thiel, Munich on Fri 25 Dec.
+Wanda Wild is a techno and tech house artist based in Germany, with 77 gigs on soundcheck across Berlin, Bordeaux, Freiburg and Hamburg and 4 more. Often billed alongside Moritz Butschek, Rad.Lez and Maurice Mino. Next up: Zur Klappe, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Zur Klappe | Berlin |
 | Fri, 25 Dec 2026 | Bahnwärter Thiel | Munich |
 
 ## Recently played
@@ -25,4 +26,4 @@ Wanda Wild is a techno and tech house artist based in Germany, with 76 gigs on s
 
 Moritz Butschek, Rad.Lez, Maurice Mino
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wandawild/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wandawild/)*

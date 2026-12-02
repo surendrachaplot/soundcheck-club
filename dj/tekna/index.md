@@ -1,8 +1,8 @@
 # TEKNA
 
-TEKNA is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Parallel, Amsterdam on Fri, 11 Dec 2026.
+TEKNA is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Parallel, Amsterdam on Fri, 11 Dec 2026.
 
-TEKNA is a techno and house artist based in Netherlands, with 47 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 10 more. Often billed alongside Cybersex, DIORA and Technoslave_69. Next up: Parallel, Amsterdam on Fri 11 Dec.
+TEKNA is a techno and house artist based in Netherlands, with 48 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 10 more. Often billed alongside Cybersex, DIORA and Technoslave_69. Next up: Parallel, Amsterdam on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ TEKNA is a techno and house artist based in Netherlands, with 47 gigs on soundch
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Parallel | Amsterdam |
 | Fri, 11 Dec 2026 | Toekomstmuziek | Amsterdam |
+| Sat, 12 Dec 2026 | nachbar | Amsterdam |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ TEKNA is a techno and house artist based in Netherlands, with 47 gigs on soundch
 
 Cybersex, DIORA, Technoslave_69
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tekna/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tekna/)*

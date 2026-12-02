@@ -1,13 +1,14 @@
 # Bailey (UK)
 
-Bailey (UK) is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Planet Wax, London on Thu, 17 Dec 2026.
+Bailey (UK) is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Notting Hill Arts Club, London on Fri, 4 Dec 2026.
 
-Bailey (UK) is a drum & bass and jungle artist based in United Kingdom, with 52 gigs on soundcheck across Adelaide, Barcelona, Berlin and Brighton and 15 more. Often billed alongside Grooverider, Ray Keith and Fabio. Next up: Planet Wax, London on Thu 17 Dec.
+Bailey (UK) is a drum & bass and jungle artist based in United Kingdom, with 53 gigs on soundcheck across Adelaide, Barcelona, Berlin and Brighton and 15 more. Often billed alongside Grooverider, Ray Keith and Fabio. Next up: Notting Hill Arts Club, London on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Notting Hill Arts Club | London |
 | Thu, 17 Dec 2026 | Planet Wax | London |
 
 ## Recently played
@@ -25,4 +26,4 @@ Bailey (UK) is a drum & bass and jungle artist based in United Kingdom, with 52 
 
 Grooverider, Ray Keith, Fabio
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baileyuk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baileyuk/)*

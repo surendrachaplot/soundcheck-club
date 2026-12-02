@@ -1,6 +1,6 @@
 # Nectax
 
-Nectax is a Jungle and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Fri, 18 Dec 2026.
+Nectax is a Jungle and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Fri, 18 Dec 2026.
 
 Nectax is a jungle and drum & bass artist based in United Kingdom, with 60 gigs on soundcheck across Amsterdam, Birmingham, Bologna and Brighton and 18 more. Often billed alongside melba, Sketchy Rida and DJ Flight. Next up: The Cause, London on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Nectax is a jungle and drum & bass artist based in United Kingdom, with 60 gigs 
 
 melba, Sketchy Rida, DJ Flight
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nectax/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nectax/)*

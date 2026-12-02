@@ -1,6 +1,6 @@
 # Hodgson_ale
 
-Hodgson_ale is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at VVOSK RECORDS, Warsaw on Sat, 12 Dec 2026.
+Hodgson_ale is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at VVOSK RECORDS, Warsaw on Sat, 12 Dec 2026.
 
 Hodgson_ale is a house and minimal artist based in Italy, with 19 gigs on soundcheck across Krakow and Warsaw. Often billed alongside Bartman, MRV and House Martin. Next up: VVOSK RECORDS, Warsaw on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Hodgson_ale is a house and minimal artist based in Italy, with 19 gigs on soundc
 
 Bartman, MRV (1), House Martin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hodgson_ale/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hodgson_ale/)*

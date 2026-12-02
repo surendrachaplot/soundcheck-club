@@ -1,8 +1,8 @@
 # Mia Cecille
 
-Mia Cecille is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Garage Noord, Amsterdam on Sun, 13 Dec 2026.
+Mia Cecille is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Garage Noord, Amsterdam on Sun, 13 Dec 2026.
 
-Mia Cecille is a house and techno artist based in Netherlands, with 99 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Berlin and 17 more. Often billed alongside Marie K, Daan Donk and Naone. Next up: Garage Noord, Amsterdam on Sun 13 Dec.
+Mia Cecille is a house and techno artist based in Netherlands, with 100 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Berlin and 17 more. Often billed alongside Marie K, Daan Donk and Naone. Next up: Garage Noord, Amsterdam on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Mia Cecille is a house and techno artist based in Netherlands, with 99 gigs on s
 | --- | --- | --- |
 | Sun, 13 Dec 2026 | Garage Noord | Amsterdam |
 | Sat, 19 Dec 2026 | TBA - Lisboa | Lisbon |
+| Sun, 10 Jan 2027 | CLUB RAUM | Amsterdam |
 | Sat, 15 May 2027 | Het Twiske | Amsterdam |
 
 ## Recently played
@@ -27,4 +28,4 @@ Mia Cecille is a house and techno artist based in Netherlands, with 99 gigs on s
 
 Marie K (1), Daan Donk, Naone
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miacecille/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miacecille/)*

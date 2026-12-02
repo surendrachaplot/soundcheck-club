@@ -1,8 +1,8 @@
 # Mx. Blaire
 
-Mx. Blaire is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Lilypad, Boston on Fri, 4 Dec 2026.
+Mx. Blaire is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Lilypad, Boston on Fri, 4 Dec 2026.
 
-Mx. Blaire is a house and techno artist based in United States of America, with 62 gigs on soundcheck across Amsterdam, Berlin, Boston and Chicago and 7 more. Often billed alongside Adam Unknown, Jordan Graham and Math3ca. Next up: The Lilypad, Boston on Fri 4 Dec.
+Mx. Blaire is a house and techno artist based in United States of America, with 63 gigs on soundcheck across Amsterdam, Berlin, Boston and Chicago and 8 more. Often billed alongside Adam Unknown, Jordan Graham and Math3ca. Next up: The Lilypad, Boston on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Mx. Blaire is a house and techno artist based in United States of America, with 
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | The Lilypad | Boston |
 | Sat, 5 Dec 2026 | BASEMENT | New York City |
+| Thu, 31 Dec 2026 | The Sound Lounge at Percy | Philadelphia |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Mx. Blaire is a house and techno artist based in United States of America, with 
 
 Adam Unknown, Jordan Graham, Math3ca
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mxblaire/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mxblaire/)*

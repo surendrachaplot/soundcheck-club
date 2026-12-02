@@ -1,13 +1,14 @@
 # Pariah
 
-Pariah is a Techno and Bass artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Pawnshop, Taipei on Fri, 11 Dec 2026.
+Pariah is a Techno and Bass artist with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Heim Shanghai, Shanghai on Fri, 4 Dec 2026.
 
-Pariah is a techno and bass artist based in United Kingdom, with 189 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 62 more. Often billed alongside mad miran, Verraco and Blawan. Next up: Pawnshop, Taipei on Fri 11 Dec.
+Pariah is a techno and bass artist based in United Kingdom, with 190 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 62 more. Often billed alongside mad miran, Verraco and Blawan. Next up: Heim Shanghai, Shanghai on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Heim Shanghai | Shanghai |
 | Fri, 11 Dec 2026 | Pawnshop | Taipei |
 | Sat, 12 Dec 2026 | Unmute | Hanoi |
 | Sat, 19 Dec 2026 | Karmakoma | Belgrade |
@@ -33,4 +34,4 @@ Pariah is a techno and bass artist based in United Kingdom, with 189 gigs on sou
 
 mad miran, Verraco, Blawan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pariah/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pariah/)*

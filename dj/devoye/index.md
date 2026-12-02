@@ -1,14 +1,15 @@
 # Devoye
 
-Devoye is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location, Baltimore on Sat, 5 Dec 2026.
+Devoye is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location, Baltimore on Sat, 5 Dec 2026.
 
-Devoye is a techno and house artist based in United States of America, with 171 gigs on soundcheck across Baltimore, Berlin, Boston and Detroit and 5 more. Often billed alongside Miss Parker, Rose Kourts and Shyboi. Next up: TBA - Secret Location, Baltimore on Sat 5 Dec.
+Devoye is a techno and house artist based in United States of America, with 172 gigs on soundcheck across Baltimore, Berlin, Boston and Detroit and 5 more. Often billed alongside Miss Parker, Rose Kourts and Shyboi. Next up: TBA - Secret Location, Baltimore on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | TBA - Secret Location | Baltimore |
+| Thu, 17 Dec 2026 | Good Room | New York City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Devoye is a techno and house artist based in United States of America, with 171 
 
 Miss Parker, Rose Kourts, Shyboi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/devoye/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/devoye/)*

@@ -1,6 +1,6 @@
 # Vino Disco
 
-Vino Disco is a music venue in Montreal with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "ANDIE & COOLDAD" on Fri, 4 Dec 2026.
+Vino Disco is a music venue in Montreal with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "ANDIE & COOLDAD" on Fri, 4 Dec 2026.
 
 Vino Disco is a music venue in Montreal listed on soundcheck. 8 upcoming gigs, with line-ups including Akpossoul, Atlas Heir, Benji and Don Barbarino and 2 more. See dates, start times and who's playing. 1192 Boul. St-Laurent, Montreal QC, H2X 2S6, Canada.
 
@@ -9,7 +9,7 @@ Vino Disco is a music venue in Montreal listed on soundcheck. 8 upcoming gigs, w
 | Date | Gig | Line-up |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | ANDIE & COOLDAD |  |
-| Sat, 5 Dec 2026 | Groovy Castle: JP Groove & Guests (EXTENDED 6AM) | Groovy Castle |
+| Sat, 5 Dec 2026 | Groovy Castle & Friends (EXTENDED 6AM) | Groovy Castle, Jean Pascal Groove, Lex Ferenda |
 | Fri, 11 Dec 2026 | Akpossoul & Don Barbarino | Akpossoul, Don Barbarino |
 | Sat, 12 Dec 2026 | Chrissando + Friends (EXTENDED 6AM) |  |
 | Thu, 17 Dec 2026 | DUROCHER DJ (ALL NIGHT) |  |
@@ -21,4 +21,4 @@ Vino Disco is a music venue in Montreal listed on soundcheck. 8 upcoming gigs, w
 
 1192 Boul. St-Laurent, Montreal QC, H2X 2S6, Canada, Montreal
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/vino-disco/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/vino-disco/)*

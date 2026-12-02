@@ -1,14 +1,15 @@
 # Maddix
 
-Maddix is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Marina Bay Sands, Singapore on Fri, 11 Dec 2026.
+Maddix is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Marina Bay Sands, Singapore on Fri, 11 Dec 2026.
 
-Maddix is a techno and trance artist based in Netherlands, with 201 gigs on soundcheck across Amsterdam, Arizona, Atlanta and Austin and 75 more. Often billed alongside The Rocketman, Billy Gillies and Lilly Palmer. Next up: Marina Bay Sands, Singapore on Fri 11 Dec.
+Maddix is a techno and trance artist based in Netherlands, with 202 gigs on soundcheck across Amsterdam, Arizona, Atlanta and Austin and 75 more. Often billed alongside The Rocketman, Billy Gillies and Lilly Palmer. Next up: Marina Bay Sands, Singapore on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Marina Bay Sands | Singapore |
+| Wed, 30 Dec 2026 | New City Gas | Montreal |
 | Fri, 22 Jan 2027 | Silo Dallas | Dallas/Fort Worth |
 | Sat, 23 Jan 2027 | 99 Scott Ave | New York City |
 | Sat, 30 Jan 2027 | Nova SD | San Diego |
@@ -29,4 +30,4 @@ Maddix is a techno and trance artist based in Netherlands, with 201 gigs on soun
 
 The Rocketman, Billy Gillies, Lilly Palmer
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maddix/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maddix/)*

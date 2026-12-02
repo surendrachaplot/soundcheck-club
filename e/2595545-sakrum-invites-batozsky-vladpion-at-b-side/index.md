@@ -1,6 +1,6 @@
 # Sakrum invites: Batozsky & Vladpion at B-SIDE
 
-Sakrum invites: Batozsky & Vladpion at B-SIDE on Fri 4 Dec, Warsaw. 2 artists: Batozsky and Sakrum. Electro and Minimal. See the line-up on soundcheck.
+Sakrum invites: Batozsky & Vladpion at B-SIDE on Fri 4 Dec, Warsaw. 3 artists: Batozsky, Sakrum and vladpion. Electro and Minimal. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,5 +12,6 @@ Sakrum invites: Batozsky & Vladpion at B-SIDE on Fri 4 Dec, Warsaw. 2 artists: B
 
 - Batozsky
 - Sakrum
+- vladpion
 
 *Source: [soundcheck](https://soundcheck.club/e/2595545-sakrum-invites-batozsky-vladpion-at-b-side/)*

@@ -1,14 +1,14 @@
 # Sunnysoposted
 
-Sunnysoposted is a House and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at export, Rotterdam on Fri, 27 Nov 2026.
+Sunnysoposted is a House and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at nachbar, Amsterdam on Sat, 5 Dec 2026.
 
-Sunnysoposted is a house and ghetto tech artist based in Netherlands, with 18 gigs on soundcheck across Amsterdam, Rotterdam and Utrecht. Often billed alongside Flansie, Ansjowvis and Franky Sticks. Next up: export, Rotterdam on Fri 27 Nov.
+Sunnysoposted is a house and ghetto tech artist based in Netherlands, with 19 gigs on soundcheck across Amsterdam, Rotterdam and Utrecht. Often billed alongside Flansie, Ansjowvis and Franky Sticks. Next up: nachbar, Amsterdam on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | export | Rotterdam |
+| Sat, 5 Dec 2026 | nachbar | Amsterdam |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Sunnysoposted is a house and ghetto tech artist based in Netherlands, with 18 gi
 
 Flansie, Ansjowvis, Franky Sticks
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/sunnysoposted/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sunnysoposted/)*

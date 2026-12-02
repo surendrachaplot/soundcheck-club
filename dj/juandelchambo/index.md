@@ -1,6 +1,6 @@
 # Juan Del Chambo
 
-Juan Del Chambo is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at KitKatClub, Berlin on Fri, 18 Dec 2026.
+Juan Del Chambo is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KitKatClub, Berlin on Fri, 18 Dec 2026.
 
 Juan Del Chambo is a techno and house artist based in Germany, with 67 gigs on soundcheck across Amsterdam, Berlin, Brussels and Cologne and 3 more. Often billed alongside KEN (DE), DJ PayPaul and Kos:mo. Next up: KitKatClub, Berlin on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Juan Del Chambo is a techno and house artist based in Germany, with 67 gigs on s
 
 KEN (DE), DJ PayPaul, Kos:mo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juandelchambo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juandelchambo/)*

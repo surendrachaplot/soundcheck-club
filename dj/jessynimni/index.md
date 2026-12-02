@@ -1,6 +1,6 @@
 # Jessy Nimni
 
-Jessy Nimni is a Deep House and House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Do Not Sit On The Furniture, Miami on Wed, 2 Dec 2026.
+Jessy Nimni is a Deep House and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Do Not Sit On The Furniture, Miami on Wed, 2 Dec 2026.
 
 Jessy Nimni is a deep house and house artist based in United States of America, with 133 gigs on soundcheck across Miami. Often billed alongside Kike Roldan, Surreal Flight and Alan Epps. Next up: Do Not Sit On The Furniture, Miami on Wed 2 Dec.
 
@@ -31,4 +31,4 @@ Jessy Nimni is a deep house and house artist based in United States of America, 
 
 Kike Roldan, Surreal Flight, Alan Epps
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jessynimni/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jessynimni/)*

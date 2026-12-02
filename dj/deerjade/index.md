@@ -1,13 +1,14 @@
 # Deer Jade
 
-Deer Jade is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at DRUMSHEDS, London on Sat, 5 Dec 2026.
+Deer Jade is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Toejam Backlot, Miami on Wed, 2 Dec 2026.
 
-Deer Jade is a house and techno artist based in Switzerland, with 127 gigs on soundcheck across Amsterdam, Antwerp, Austin and Bali and 37 more. Often billed alongside Adriatique, ANNA and Ben Böhmer. Next up: DRUMSHEDS, London on Sat 5 Dec.
+Deer Jade is a house and techno artist based in Switzerland, with 128 gigs on soundcheck across Amsterdam, Antwerp, Austin and Bali and 37 more. Often billed alongside Adriatique, LP Giobbi and ANNA. Next up: Toejam Backlot, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 2 Dec 2026 | Toejam Backlot | Miami |
 | Sat, 5 Dec 2026 | DRUMSHEDS | London |
 | Sat, 5 Dec 2026 | DRUMSHEDS | London |
 | Sat, 12 Dec 2026 | Amaze | Amsterdam |
@@ -26,6 +27,6 @@ Deer Jade is a house and techno artist based in Switzerland, with 127 gigs on so
 
 ## Shares bills with
 
-Adriatique, ANNA, Ben Böhmer
+Adriatique, LP Giobbi, ANNA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deerjade/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deerjade/)*

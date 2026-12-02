@@ -1,6 +1,6 @@
 # Tangent Gallery
 
-Tangent Gallery is a music venue in Detroit with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "CORRUPTION: Epilogue 2026" on Thu, 17 Dec 2026.
+Tangent Gallery is a music venue in Detroit with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "CORRUPTION: Epilogue 2026" on Thu, 17 Dec 2026.
 
 Tangent Gallery is a music venue in Detroit listed on soundcheck. 3 upcoming gigs, with line-ups including ANNĒ, CCL, Clarisa Kimskii and Craig Gonzalez and 2 more. See dates, start times and who's playing. 715 E Milwaukee St, Detroit, MI 48202.
 
@@ -16,4 +16,4 @@ Tangent Gallery is a music venue in Detroit listed on soundcheck. 3 upcoming gig
 
 715 E Milwaukee St, Detroit, MI 48202, Detroit
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/tangent-gallery/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/tangent-gallery/)*

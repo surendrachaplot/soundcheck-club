@@ -1,8 +1,8 @@
 # Kerrie
 
-Kerrie is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at RSO.BERLIN, Berlin on Sat, 5 Dec 2026.
+Kerrie is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at RSO.BERLIN, Berlin on Sat, 5 Dec 2026.
 
-Kerrie is a techno and house artist based in Ireland, with 144 gigs on soundcheck across Amsterdam, Armenia, Athens and Barcelona and 43 more. Often billed alongside Mareena, Neel and DJ Bone. Next up: RSO.BERLIN, Berlin on Sat 5 Dec.
+Kerrie is a techno and house artist based in Ireland, with 146 gigs on soundcheck across Amsterdam, Armenia, Athens and Barcelona and 43 more. Often billed alongside Mareena, Neel and DJ Bone. Next up: RSO.BERLIN, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,7 +10,9 @@ Kerrie is a techno and house artist based in Ireland, with 144 gigs on soundchec
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | RSO.BERLIN | Berlin |
 | Fri, 18 Dec 2026 | Mia Mao | Paris |
+| Sat, 26 Dec 2026 | Wigwam | Dublin |
 | Wed, 30 Dec 2026 | TBA | Minneapolis/St Paul |
+| Sat, 30 Jan 2027 | Tresor / Globus | Berlin |
 
 ## Recently played
 
@@ -27,4 +29,4 @@ Kerrie is a techno and house artist based in Ireland, with 144 gigs on soundchec
 
 Mareena, Neel, DJ Bone
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kerrie/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kerrie/)*

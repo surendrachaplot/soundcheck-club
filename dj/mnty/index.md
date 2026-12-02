@@ -1,6 +1,6 @@
 # MNTY
 
-MNTY is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Mexico City on Sat, 5 Dec 2026.
+MNTY is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Mexico City on Sat, 5 Dec 2026.
 
 MNTY is a house and techno artist based in Mexico, with 102 gigs on soundcheck across Amsterdam, Berlin, Guadalajara and Mexico City and 4 more. Often billed alongside Bluecommand, AAAA and Valeriana. Next up: TBA, Mexico City on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ MNTY is a house and techno artist based in Mexico, with 102 gigs on soundcheck a
 
 Bluecommand, AAAA, Valeriana
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mnty/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mnty/)*

@@ -1,6 +1,6 @@
 # Quitim
 
-Quitim is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Folklor, Lausanne on Thu, 3 Dec 2026.
+Quitim is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Folklor, Lausanne on Thu, 3 Dec 2026.
 
 Quitim is a techno artist based in Switzerland, with 4 gigs on soundcheck across Lausanne and Zurich. Often billed alongside PHIL HUNGER, Timo Maas and Adolpho & Franky. Next up: Folklor, Lausanne on Thu 3 Dec.
 
@@ -20,4 +20,4 @@ Quitim is a techno artist based in Switzerland, with 4 gigs on soundcheck across
 
 PHIL HUNGER, Timo Maas, Adolpho & Franky
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/quitim/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/quitim/)*

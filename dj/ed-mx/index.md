@@ -1,6 +1,6 @@
 # ED (MX)
 
-ED (MX) is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fünk, Mexico City on Sat, 26 Dec 2026.
+ED (MX) is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fünk, Mexico City on Sat, 26 Dec 2026.
 
 ED (MX) is a house and minimal artist based in Mexico, with 45 gigs on soundcheck across Auckland, Copenhagen, Mexico City and Miami and 1 more. Often billed alongside Itza Chacón, Mejia and Alo. Next up: Fünk, Mexico City on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ ED (MX) is a house and minimal artist based in Mexico, with 45 gigs on soundchec
 
 Itza Chacón, Mejia, Alo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ed-mx/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ed-mx/)*

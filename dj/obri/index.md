@@ -1,6 +1,6 @@
 # Obri
 
-Obri is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cafe-Gallery, Tbilisi on Sat, 19 Dec 2026.
+Obri is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cafe-Gallery, Tbilisi on Sat, 19 Dec 2026.
 
 Obri is a trance and techno artist based in Georgia, with 33 gigs on soundcheck across Berlin, Copenhagen and Tbilisi. Often billed alongside Elene, Holo (GE) and Mtvare. Next up: Cafe-Gallery, Tbilisi on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Obri is a trance and techno artist based in Georgia, with 33 gigs on soundcheck 
 
 Elene, Holo (GE), Mtvare
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/obri/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/obri/)*

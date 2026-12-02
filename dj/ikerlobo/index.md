@@ -1,6 +1,6 @@
 # Iker Lobo
 
-Iker Lobo is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Casa Amante Club, Madrid on Thu, 3 Dec 2026.
+Iker Lobo is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Amante Club, Madrid on Thu, 3 Dec 2026.
 
 Iker Lobo is a house and tech house artist based in Mexico, with 14 gigs on soundcheck across Madrid. Often billed alongside Daya Dadlani, Hugo Carter and Mica Wagner. Next up: Casa Amante Club, Madrid on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Iker Lobo is a house and tech house artist based in Mexico, with 14 gigs on soun
 
 Daya Dadlani, Hugo Carter, Mica Wagner
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ikerlobo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ikerlobo/)*

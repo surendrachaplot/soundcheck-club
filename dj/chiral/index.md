@@ -1,6 +1,6 @@
 # Chiral
 
-Chiral is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - SECRET LOCATION, Hannover on Fri, 25 Dec 2026.
+Chiral is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - SECRET LOCATION, Hannover on Fri, 25 Dec 2026.
 
 Chiral is a house and techno artist based in Germany, with 3 gigs on soundcheck across Berlin, Hannover and Stuttgart. Often billed alongside ANAMORPH_, Amanda Mussi and Ben Techy. Next up: TBA - SECRET LOCATION, Hannover on Fri 25 Dec.
 
@@ -19,4 +19,4 @@ Chiral is a house and techno artist based in Germany, with 3 gigs on soundcheck 
 
 ANAMORPH_, Amanda Mussi, Ben Techy
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chiral/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chiral/)*

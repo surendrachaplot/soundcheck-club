@@ -1,8 +1,8 @@
 # Cieloterra
 
-Cieloterra is a music venue in Rome with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Doctor Mücke Anl" on Fri, 4 Dec 2026.
+Cieloterra is a music venue in Rome with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Doctor Mücke Anl" on Fri, 4 Dec 2026.
 
-Cieloterra is a music venue in Rome listed on soundcheck. 6 upcoming gigs, with line-ups including DOCTOR MÜCKE, Ellen Allien, Gabbs and Gattonero and 2 more. See dates, start times and who's playing. Via Di Portonaccio 23/B - 00159 Roma (RM), Italy.
+Cieloterra is a music venue in Rome listed on soundcheck. 7 upcoming gigs, with line-ups including DOCTOR MÜCKE, Ellen Allien, Gabbs and Gattonero and 2 more. See dates, start times and who's playing. Via Di Portonaccio 23/B - 00159 Roma (RM), Italy.
 
 ## What's on
 
@@ -14,9 +14,10 @@ Cieloterra is a music venue in Rome listed on soundcheck. 6 upcoming gigs, with 
 | Sat, 12 Dec 2026 | NEON pres ØTTA | Trixie (2), ØTTA |
 | Sat, 19 Dec 2026 | NEON pres Ellen Allien | Ellen Allien |
 | Fri, 25 Dec 2026 | A techno Christmas with Philippa Pacho | Gattonero, Giorgio Gigli, LPLPLP, Philippa Pacho, Zerø |
+| Fri, 15 Jan 2027 | RR pres QUEST | Quest (IT) |
 
 ## Address
 
 Via Di Portonaccio 23/B - 00159 Roma (RM), Italy, Rome
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/rome/club/cieloterra/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/rome/club/cieloterra/)*

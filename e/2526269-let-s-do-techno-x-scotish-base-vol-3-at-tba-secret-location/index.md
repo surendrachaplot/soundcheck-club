@@ -1,11 +1,11 @@
-# Let's Do Techno X Scotish Base vol. 3 at TBA - Secret Location
+# Let's Do Techno X Scotish Base vol. 3 at TBA - Secret Location- GRĪZIŅKALNS
 
-Let's Do Techno X Scotish Base vol. 3 at TBA - Secret Location on Fri 11 Dec, Riga. 12 artists: ANASI, Existal, Kelvin and KOLE AUDRO and 8 more. Techno and Deep House. See the line-up on soundcheck.
+Let's Do Techno X Scotish Base vol. 3 at TBA - Secret Location- GRĪZIŅKALNS on Fri 11 Dec, Riga. 12 artists: ANASI, Existal, Kelvin and KOLE AUDRO and 8 more. Techno and Deep House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
 | Date | Fri, 11 Dec 2026 |
-| Venue | TBA - Secret Location |
+| Venue | TBA - Secret Location- GRĪZIŅKALNS |
 | City | Riga |
 
 ## Line-up

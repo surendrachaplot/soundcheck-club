@@ -1,6 +1,6 @@
 # Mars89
 
-Mars89 is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Enter Shibuya, Tokyo on Thu, 17 Dec 2026.
+Mars89 is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Enter Shibuya, Tokyo on Thu, 17 Dec 2026.
 
 Mars89 is a techno and bass artist based in Japan, with 125 gigs on soundcheck across Beijing, Berlin, Chengdu and Kanto and 9 more. Often billed alongside ykah, MAYUDEPTH and TEI TEI. Next up: Enter Shibuya, Tokyo on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ Mars89 is a techno and bass artist based in Japan, with 125 gigs on soundcheck a
 
 ykah, MAYUDEPTH, TEI TEI
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mars89/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mars89/)*

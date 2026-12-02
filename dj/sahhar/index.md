@@ -1,6 +1,6 @@
 # saHHar
 
-saHHar is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Marbrerie, Paris on Sat, 5 Dec 2026.
+saHHar is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at La Marbrerie, Paris on Sat, 5 Dec 2026.
 
 saHHar is a techno and house artist based in Germany, with 50 gigs on soundcheck across Berlin, Brussels, Munich and New York City and 2 more. Often billed alongside Omar.D, Meriem S and Al Aslan. Next up: La Marbrerie, Paris on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ saHHar is a techno and house artist based in Germany, with 50 gigs on soundcheck
 
 Omar.D, Meriem S, Al Aslan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sahhar/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sahhar/)*

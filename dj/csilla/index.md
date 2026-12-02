@@ -1,6 +1,6 @@
 # CSILLA
 
-CSILLA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at AMT, Berlin on Tue, 15 Dec 2026.
+CSILLA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at AMT, Berlin on Tue, 15 Dec 2026.
 
 CSILLA is a techno and house artist based in United States of America, with 87 gigs on soundcheck across Berlin, Boston, Detroit and Houston and 7 more. Often billed alongside KXAH, SSG_ and jay york. Next up: AMT, Berlin on Tue 15 Dec.
 
@@ -25,4 +25,4 @@ CSILLA is a techno and house artist based in United States of America, with 87 g
 
 KXAH, SSG_, jay york
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/csilla/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/csilla/)*

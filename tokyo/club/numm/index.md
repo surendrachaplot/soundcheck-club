@@ -1,14 +1,13 @@
 # Numm
 
-Numm is a music venue in Tokyo with 27 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "REDEMPTION" on Wed, 2 Dec 2026.
+Numm is a music venue in Tokyo with 27 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "On and On 1st Anniversary" on Fri, 4 Dec 2026.
 
-Numm is a music venue in Tokyo listed on soundcheck. 27 upcoming gigs, with line-ups including CHIDA, Dazzle Drums, DJ Sodeyama and DNG and 2 more. See dates, start times and who's playing. B1F AiiA ANEX bld 2-9-13 Shibuya, Shibuya-ku, Tokyo-to 150-0002 Japan.
+Numm is a music venue in Tokyo listed on soundcheck. 27 upcoming gigs, with line-ups including Kaibshr, akii, CHIDA and Dayzero and 2 more. See dates, start times and who's playing. B1F AiiA ANEX bld 2-9-13 Shibuya, Shibuya-ku, Tokyo-to 150-0002 Japan.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | REDEMPTION | TAT2K |
 | Fri, 4 Dec 2026 | On and On 1st Anniversary | DNG (1) |
 | Sat, 5 Dec 2026 | K.T.N.F | Kitano, NOONI NOBU |
 | Sat, 5 Dec 2026 | Rocco Universal / Sanshiro / Kantaro Hayashi / Teruu | Rocco Universal, Sanshiro (Deep Dance Music Page), Teruu |
@@ -18,9 +17,10 @@ Numm is a music venue in Tokyo listed on soundcheck. 27 upcoming gigs, with line
 | Thu, 10 Dec 2026 | 10%DISco | TOYO |
 | Fri, 11 Dec 2026 | Verandah |  |
 | Fri, 11 Dec 2026 | Verandah | Soichiro |
+| Sat, 12 Dec 2026 | RICEBALL 12th Anniversary |  |
 
 ## Address
 
 B1F AiiA ANEX bld 2-9-13 Shibuya, Shibuya-ku, Tokyo-to 150-0002 Japan, Tokyo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/numm/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/numm/)*

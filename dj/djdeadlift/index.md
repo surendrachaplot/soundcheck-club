@@ -1,6 +1,6 @@
 # DJ Deadlift
 
-DJ Deadlift is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at PRST, Vienna on Sat, 12 Dec 2026.
+DJ Deadlift is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at PRST, Vienna on Sat, 12 Dec 2026.
 
 DJ Deadlift is a techno and house artist based in Austria, with 38 gigs on soundcheck across Vienna. Often billed alongside TEZIBEL, DREYA and Apua. Next up: PRST, Vienna on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ DJ Deadlift is a techno and house artist based in Austria, with 38 gigs on sound
 
 TEZIBEL, DREYA, Apua
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdeadlift/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdeadlift/)*

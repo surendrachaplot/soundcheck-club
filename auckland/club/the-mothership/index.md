@@ -1,6 +1,6 @@
 # The Mothership
 
-The Mothership is a music venue in Auckland with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "tHE DOSE" on Sat, 12 Dec 2026.
+The Mothership is a music venue in Auckland with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "tHE DOSE" on Sat, 12 Dec 2026.
 
 The Mothership is a music venue in Auckland listed on soundcheck. 3 upcoming gigs, with line-ups including Guy J. See dates, start times and who's playing. 7 Shortland Street, Auckland CBD, Auckland 1010, New Zealand.
 
@@ -16,4 +16,4 @@ The Mothership is a music venue in Auckland listed on soundcheck. 3 upcoming gig
 
 7 Shortland Street, Auckland CBD, Auckland 1010, New Zealand, Auckland
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/auckland/club/the-mothership/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/auckland/club/the-mothership/)*

@@ -1,6 +1,6 @@
 # Akasha Las Dalias Club - Ibiza
 
-Akasha Las Dalias Club - Ibiza is a music venue in Ibiza with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Supernova x Happy Camper" on Sat, 5 Dec 2026.
+Akasha Las Dalias Club - Ibiza is a music venue in Ibiza with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Supernova x Happy Camper" on Sat, 5 Dec 2026.
 
 Akasha Las Dalias Club - Ibiza is a music venue in Ibiza listed on soundcheck. 9 upcoming gigs, with line-ups including Bruz, Claudio Ricci, Dj Ino and HADA and 2 more. See dates, start times and who's playing. Carretera San Carlos Km 12, Ibiza, Spain 07850..
 
@@ -22,4 +22,4 @@ Akasha Las Dalias Club - Ibiza is a music venue in Ibiza listed on soundcheck. 9
 
 Carretera San Carlos Km 12, Ibiza, Spain 07850., Ibiza
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/ibiza/club/akasha-las-dalias-club-ibiza/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/ibiza/club/akasha-las-dalias-club-ibiza/)*

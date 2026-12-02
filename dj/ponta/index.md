@@ -1,14 +1,15 @@
 # PONTA
 
-PONTA is a Trance and Psytrance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at WOMB, Tokyo on Fri, 11 Dec 2026.
+PONTA is a Trance and Psytrance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Fri, 11 Dec 2026.
 
-PONTA is a trance and psytrance artist based in Japan, with 34 gigs on soundcheck across Osaka, Rio de Janeiro and Tokyo. Often billed alongside WATARU, HK. and ayaka. Next up: WOMB, Tokyo on Fri 11 Dec.
+PONTA is a trance and psytrance artist based in Japan, with 35 gigs on soundcheck across Osaka, Rio de Janeiro and Tokyo. Often billed alongside WATARU, HK. and Drunken Kong. Next up: WOMB, Tokyo on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | WOMB | Tokyo |
+| Fri, 22 Jan 2027 | ZEROTOKYO | Tokyo |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ PONTA is a trance and psytrance artist based in Japan, with 34 gigs on soundchec
 
 ## Shares bills with
 
-WATARU, HK. (1), ayaka
+WATARU, HK. (1), Drunken Kong
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ponta/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ponta/)*

@@ -1,6 +1,6 @@
 # miss kookie
 
-miss kookie is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 1983, Riga on Sat, 5 Dec 2026.
+miss kookie is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 1983, Riga on Sat, 5 Dec 2026.
 
 miss kookie is a techno and electro artist based in Latvia, with 16 gigs on soundcheck across Helsinki and Riga. Often billed alongside Freiya March, Pulss and EKVA. Next up: 1983, Riga on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ miss kookie is a techno and electro artist based in Latvia, with 16 gigs on soun
 
 Freiya March, Pulss, EKVA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/misskookie/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/misskookie/)*

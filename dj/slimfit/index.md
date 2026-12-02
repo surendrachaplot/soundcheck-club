@@ -1,17 +1,18 @@
 # Slimfit
 
-Slimfit is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Parallel, Amsterdam on Sat, 28 Nov 2026.
+Slimfit is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
 
-Slimfit is a techno and house artist based in Netherlands, with 130 gigs on soundcheck across Amsterdam, Berlin, Helsinki and Lisbon and 5 more. Often billed alongside angelboy, DIORA and YoungWoman. Next up: Parallel, Amsterdam on Sat 28 Nov.
+Slimfit is a techno and house artist based in Netherlands, with 131 gigs on soundcheck across Amsterdam, Berlin, Helsinki and Lisbon and 5 more. Often billed alongside angelboy, DIORA and YoungWoman. Next up: Skatecafe, Amsterdam on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Parallel | Amsterdam |
+| Sat, 19 Dec 2026 | Skatecafe | Amsterdam |
 
 ## Recently played
 
+- Parallel, Amsterdam · Sat, 28 Nov 2026
 - Garage Noord, Amsterdam · Fri, 13 Nov 2026
 - export, Rotterdam · Sat, 7 Nov 2026
 - TILLATEC, Amsterdam · Fri, 6 Nov 2026
@@ -19,10 +20,9 @@ Slimfit is a techno and house artist based in Netherlands, with 130 gigs on soun
 - Huis van Iemand Anders, Amsterdam · Sat, 24 Oct 2026
 - RADION, Amsterdam · Fri, 16 Oct 2026
 - Mono, Rotterdam · Fri, 25 Sept 2026
-- Rotterdam Centre, Rotterdam · Fri, 11 Sept 2026
 
 ## Shares bills with
 
 angelboy, DIORA, YoungWoman
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/slimfit/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slimfit/)*

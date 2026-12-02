@@ -1,14 +1,15 @@
 # Schiela
 
-Schiela is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at OXI, Berlin on Tue, 15 Dec 2026.
+Schiela is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OXI, Berlin on Tue, 15 Dec 2026.
 
-Schiela is a techno and house artist based in Germany, with 27 gigs on soundcheck across Barcelona, Berlin, Dortmund / Essen and Istanbul and 2 more. Often billed alongside Christoph Faust, Power Squad and Alyssa & Gia. Next up: OXI, Berlin on Tue 15 Dec.
+Schiela is a techno and house artist based in Germany, with 28 gigs on soundcheck across Barcelona, Berlin, Dortmund / Essen and Istanbul and 2 more. Often billed alongside Christoph Faust, Dychromatic and Medea. Next up: OXI, Berlin on Tue 15 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Tue, 15 Dec 2026 | OXI | Berlin |
+| Sat, 19 Dec 2026 | Tresor.West | Dortmund / Essen |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Schiela is a techno and house artist based in Germany, with 27 gigs on soundchec
 
 ## Shares bills with
 
-Christoph Faust, Power Squad, Alyssa & Gia
+Christoph Faust, Dychromatic, Medea
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/schiela/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/schiela/)*

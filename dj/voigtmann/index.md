@@ -1,6 +1,6 @@
 # Voigtmann
 
-Voigtmann is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Clock Factory, Bristol on Fri, 11 Dec 2026.
+Voigtmann is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Clock Factory, Bristol on Fri, 11 Dec 2026.
 
 Voigtmann is a house and tech house artist based in United Kingdom, with 206 gigs on soundcheck across Adelaide, Amsterdam, Atlanta and Bangkok and 42 more. Often billed alongside Laidlaw, Julian Anthony and Enzo Siragusa. Next up: Clock Factory, Bristol on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Voigtmann is a house and tech house artist based in United Kingdom, with 206 gig
 
 Laidlaw, Julian Anthony, Enzo Siragusa
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/voigtmann/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/voigtmann/)*

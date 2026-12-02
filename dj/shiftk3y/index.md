@@ -1,6 +1,6 @@
 # SHIFT K3Y
 
-SHIFT K3Y is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Aaja Basement, London on Sat, 5 Dec 2026.
+SHIFT K3Y is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Aaja Basement, London on Sat, 5 Dec 2026.
 
 SHIFT K3Y is a house and garage artist based in United Kingdom, with 10 gigs on soundcheck across London, Los Angeles and Oslo. Often billed alongside Benteki, Drinks On Me and GEM (UK). Next up: Aaja Basement, London on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ SHIFT K3Y is a house and garage artist based in United Kingdom, with 10 gigs on 
 
 Benteki, Drinks On Me, GEM (UK)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shiftk3y/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shiftk3y/)*

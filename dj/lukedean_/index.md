@@ -1,6 +1,6 @@
 # Luke Dean_
 
-Luke Dean_ is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Luke Dean_ is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 Luke Dean_ is a house and tech house artist based in United Kingdom, with 123 gigs on soundcheck across Amsterdam, Barcelona, Belfast and Brighton and 35 more. Often billed alongside Max Dean, Locky and L.P. Rhythm. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -28,4 +28,4 @@ Luke Dean_ is a house and tech house artist based in United Kingdom, with 123 gi
 
 Max Dean, Locky, L.P. Rhythm
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukedean_/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukedean_/)*

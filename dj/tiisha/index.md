@@ -1,6 +1,6 @@
 # TIISHA
 
-TIISHA is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Loom Lounge, Sydney on Thu, 3 Dec 2026.
+TIISHA is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Loom Lounge, Sydney on Thu, 3 Dec 2026.
 
 TIISHA is a techno and house artist based in Australia, with 13 gigs on soundcheck across Sydney. Often billed alongside Lustwell, DAYZZI and Acacia. Next up: Loom Lounge, Sydney on Thu 3 Dec.
 
@@ -27,4 +27,4 @@ TIISHA is a techno and house artist based in Australia, with 13 gigs on soundche
 
 Lustwell, DAYZZI, Acacia
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiisha/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiisha/)*

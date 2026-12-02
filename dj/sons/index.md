@@ -1,6 +1,6 @@
 # S.O.N.S
 
-S.O.N.S is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Modeci, Seoul on Fri, 4 Dec 2026.
+S.O.N.S is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Modeci, Seoul on Fri, 4 Dec 2026.
 
 S.O.N.S is a techno and house artist based in France, with 98 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 27 more. Often billed alongside Yeonjun, Antwork and Hakim.. Next up: Modeci, Seoul on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ S.O.N.S is a techno and house artist based in France, with 98 gigs on soundcheck
 
 Yeonjun, Antwork, Hakim.
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sons/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sons/)*

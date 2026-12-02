@@ -1,6 +1,6 @@
 # WINTER MUSIC FESTIVAL at Castle Club
 
-WINTER MUSIC FESTIVAL at Castle Club on Fri 4 Dec, Cyprus. 15 artists: 5KILLZ, AEREA, Até. and DJ Hyperdrive and 11 more. See the line-up on soundcheck.
+WINTER MUSIC FESTIVAL at Castle Club on Fri 4 Dec, Cyprus. 16 artists: 5KILLZ, AEREA, Até. and DJ Hyperdrive and 12 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -25,5 +25,6 @@ WINTER MUSIC FESTIVAL at Castle Club on Fri 4 Dec, Cyprus. 15 artists: 5KILLZ, A
 - siasios
 - tomzy
 - WAVERÛNNER
+- Σalamandra
 
 *Source: [soundcheck](https://soundcheck.club/e/2556093-winter-music-festival-at-castle-club/)*

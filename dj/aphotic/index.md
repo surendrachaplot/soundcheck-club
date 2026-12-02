@@ -1,6 +1,6 @@
 # Aphøtic
 
-Aphøtic is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Grey Space In The Middle, The Hague on Sat, 19 Dec 2026.
+Aphøtic is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Grey Space In The Middle, The Hague on Sat, 19 Dec 2026.
 
 Aphøtic is a techno and industrial artist based in Netherlands, with 85 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 20 more. Often billed alongside Cynthia Spiering, XRTN and KARAH. Next up: The Grey Space In The Middle, The Hague on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Aphøtic is a techno and industrial artist based in Netherlands, with 85 gigs on
 
 Cynthia Spiering, XRTN, KARAH
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aphotic/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aphotic/)*

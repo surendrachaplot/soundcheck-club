@@ -1,6 +1,6 @@
 # F.HOLLOW
 
-F.HOLLOW is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Racket Space, Dublin on Fri, 15 Jan 2027.
+F.HOLLOW is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Racket Space, Dublin on Fri, 15 Jan 2027.
 
 F.HOLLOW is a techno and electro artist based in Portugal, with 5 gigs on soundcheck across Dublin. Often billed alongside DEVEGILI, ALPER SKR and BRANDI. Next up: The Racket Space, Dublin on Fri 15 Jan.
 
@@ -21,4 +21,4 @@ F.HOLLOW is a techno and electro artist based in Portugal, with 5 gigs on soundc
 
 DEVEGILI, ALPER SKR, BRANDI
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fhollow/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fhollow/)*

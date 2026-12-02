@@ -1,21 +1,24 @@
 # Henry Weekes
 
-Henry Weekes is a Hardcore and Downtempo artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Rollberg26, Berlin on Sun, 29 Nov 2026.
+Henry Weekes is a Ambient and Downtempo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sauna Social Club, London on Sat, 5 Dec 2026.
 
-Henry Weekes is a hardcore and downtempo artist based in United Kingdom, with 2 gigs on soundcheck across Berlin. Often billed alongside ( ether o ), DJ Bax and DJ FLUFFIE. Next up: Rollberg26, Berlin on Sun 29 Nov.
+Henry Weekes is an ambient and downtempo artist based in United Kingdom, with 5 gigs on soundcheck across Berlin and London. Often billed alongside ( ether o ), D'Monk and DJ Bax. Next up: Sauna Social Club, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Rollberg26 | Berlin |
+| Sat, 5 Dec 2026 | Sauna Social Club | London |
 
 ## Recently played
 
+- Rollberg26, Berlin · Sun, 29 Nov 2026
 - Fitzroy, Berlin · Fri, 27 Nov 2026
+- Atemporal, Berlin · Sun, 22 Nov 2026
+- TBA - Secret Location (U+S Jannowitzbrücke), Berlin · Sat, 21 Nov 2026
 
 ## Shares bills with
 
-( ether o ), DJ Bax, DJ FLUFFIE
+( ether o ), D'Monk, DJ Bax
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/henryweekes/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/henryweekes/)*

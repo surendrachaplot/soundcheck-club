@@ -1,6 +1,6 @@
 # Yung Prado
 
-Yung Prado is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Studio 1111, Berlin on Sat, 5 Dec 2026.
+Yung Prado is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio 1111, Berlin on Sat, 5 Dec 2026.
 
 Yung Prado is a house and techno artist based in Spain, with 45 gigs on soundcheck across Barcelona, Berlin, Guadalajara and Ibiza and 5 more. Often billed alongside John Heaven, Kean Farrar and Nile Fee. Next up: Studio 1111, Berlin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Yung Prado is a house and techno artist based in Spain, with 45 gigs on soundche
 
 John Heaven, Kean Farrar, Nile Fee
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yungprado/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yungprado/)*

@@ -1,14 +1,15 @@
 # Thyme
 
-Thyme is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tunnel Club, Pereira on Sat, 12 Dec 2026.
+Thyme is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tunnel Club, Pereira on Sat, 12 Dec 2026.
 
-Thyme is a techno and electro artist based in Colombia, with 11 gigs on soundcheck across Berlin, Bogotá, London and Medellin and 1 more. Often billed alongside Laurel, QV and Alejandro Franco. Next up: Tunnel Club, Pereira on Sat 12 Dec.
+Thyme is a techno and electronica artist based in Colombia, with 12 gigs on soundcheck across Berlin, Bogotá, London and Medellin and 1 more. Often billed alongside Laurel, QV and TAPIIA. Next up: Tunnel Club, Pereira on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Tunnel Club | Pereira |
+| Sat, 19 Dec 2026 | Radio Estrella | Bogotá |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Thyme is a techno and electro artist based in Colombia, with 11 gigs on soundche
 
 ## Shares bills with
 
-Laurel, QV (1), Alejandro Franco
+Laurel, QV (1), TAPIIA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thyme/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thyme/)*

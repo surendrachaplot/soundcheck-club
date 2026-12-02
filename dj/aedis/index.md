@@ -1,14 +1,15 @@
 # Aedis
 
-Aedis is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Berlin on Sat, 12 Dec 2026.
+Aedis is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Berlin on Sat, 12 Dec 2026.
 
-Aedis is a house and electronica artist based in Netherlands, with 15 gigs on soundcheck across Amsterdam, Berlin and Madrid. Often billed alongside Gala (ES), Glossy Mario and Hylke. Next up: TBA, Berlin on Sat 12 Dec.
+Aedis is a house and electronica artist based in Netherlands, with 16 gigs on soundcheck across Amsterdam, Berlin and Madrid. Often billed alongside Gala (ES), Glossy Mario and Hylke. Next up: TBA, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | TBA | Berlin |
+| Sun, 10 Jan 2027 | CLUB RAUM | Amsterdam |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Aedis is a house and electronica artist based in Netherlands, with 15 gigs on so
 
 Gala (ES), Glossy Mario, Hylke
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aedis/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aedis/)*

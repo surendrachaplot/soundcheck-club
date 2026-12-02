@@ -1,14 +1,14 @@
 # Razzmatazz
 
-Razzmatazz is a music venue in Barcelona with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "FJAAK + Sylvia + Kenya Arakama / Disobey Sound System / João Lágrima De Ouro" on Fri, 4 Dec 2026.
+Razzmatazz is a music venue in Barcelona with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "FJAAK + Sylvia + Kenya Arakama / Disobey Sound System / João Lágrima De Ouro" on Fri, 4 Dec 2026.
 
-Razzmatazz is a music venue in Barcelona listed on soundcheck. 11 upcoming gigs, with line-ups including DJ Co.kr, Mutualism (DE), Akalex and Ana Alves and 2 more. See dates, start times and who's playing. C Almogavers 122 - C Pamplona 88; Barcelona; Spain.
+Razzmatazz is a music venue in Barcelona listed on soundcheck. 12 upcoming gigs, with line-ups including DJ Co.kr, Mutualism (DE), Adriana Lopez and Akalex and 2 more. See dates, start times and who's playing. C Almogavers 122 - C Pamplona 88; Barcelona; Spain.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Fri, 4 Dec 2026 | FJAAK + Sylvia + Kenya Arakama / Disobey Sound System / João Lágrima De Ouro | FJAAK, Hi-Ki, Javier Carballo, João Lágrima De Ouro, Kenya Arakama, Linapary, ORFIGYAL, Sylvia (ES), Virtual Flavor |
+| Fri, 4 Dec 2026 | FJAAK + Sylvia + Kenya Arakama / Disobey Sound System / João Lágrima De Ouro | FJAAK, Hi-Ki, Javier Carballo, Kenya Arakama, ORFIGYAL, Sylvia (ES), Virtual Flavor |
 | Sat, 5 Dec 2026 | RAZZCLUB: Dismantle + Speedy J + Black Merlin | Ana Alves, Aura Nox, Black Merlin, Dismantle, Lowprofile, Non Punire, Ruiseñor, Rumbler, Speedy J |
 | Mon, 7 Dec 2026 | Fuego x Sudor: ANB SKUAD + Joana Dinamita + Yasita + Fresh Cobo + MEYD |  |
 | Fri, 11 Dec 2026 | RAZZCLUB: Mainline Club: PAURRO + Hello Sasy + Dj Babatr pesenta Venezuelan Groove  | Akalex, Andrea Arias, DJ2D2, Dj Babatr, Dj Deep RH, Hello Sasy, Hidden Memory, John Heaven, Kaidara, Kanti, LaBlackie, Maxvll, Nessa, Nile Fee, PAURRO, PethbUri |
@@ -23,4 +23,4 @@ Razzmatazz is a music venue in Barcelona listed on soundcheck. 11 upcoming gigs,
 
 C Almogavers 122 - C Pamplona 88; Barcelona; Spain, Barcelona
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/razzmatazz/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/razzmatazz/)*

@@ -1,13 +1,14 @@
 # KABUTO
 
-KABUTO is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ring, Seoul on Thu, 24 Dec 2026.
+KABUTO is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Oath, Tokyo on Fri, 18 Dec 2026.
 
-KABUTO is a techno and house artist based in Japan, with 123 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Berlin and 23 more. Often billed alongside Satoshi Otsuki, Antwork and levolant. Next up: Ring, Seoul on Thu 24 Dec.
+KABUTO is a techno and house artist based in Japan, with 124 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Berlin and 23 more. Often billed alongside Satoshi Otsuki, Antwork and levolant. Next up: Oath, Tokyo on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 18 Dec 2026 | Oath | Tokyo |
 | Thu, 24 Dec 2026 | Ring | Seoul |
 
 ## Recently played
@@ -25,4 +26,4 @@ KABUTO is a techno and house artist based in Japan, with 123 gigs on soundcheck 
 
 Satoshi Otsuki, Antwork, levolant
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kabuto/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kabuto/)*

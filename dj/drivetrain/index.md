@@ -1,6 +1,6 @@
 # Drivetrain
 
-Drivetrain is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Arch535, London on Sat, 5 Dec 2026.
+Drivetrain is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Arch535, London on Sat, 5 Dec 2026.
 
 Drivetrain is a techno and house artist based in United States of America, with 37 gigs on soundcheck across Barcelona, Cologne, Detroit and Dresden and 3 more. Often billed alongside Claus Bachor, Mike Agent X Clark and DJ Roach. Next up: Arch535, London on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Drivetrain is a techno and house artist based in United States of America, with 
 
 Claus Bachor, Mike Agent X Clark, DJ Roach
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drivetrain/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drivetrain/)*

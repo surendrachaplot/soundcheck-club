@@ -1,6 +1,6 @@
 # Ashton Swinton
 
-Ashton Swinton is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Golden Gate, Berlin on Sat, 5 Dec 2026.
+Ashton Swinton is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Gate, Berlin on Sat, 5 Dec 2026.
 
 Ashton Swinton is a techno and house artist based in United States of America, with 148 gigs on soundcheck across Berlin, Chicago, Cleveland and Detroit and 2 more. Often billed alongside Loren, Garrison XR and Kindle. Next up: Golden Gate, Berlin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Ashton Swinton is a techno and house artist based in United States of America, w
 
 Loren, Garrison XR, Kindle
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ashtonswinton/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ashtonswinton/)*

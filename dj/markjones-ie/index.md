@@ -1,6 +1,6 @@
 # Mark Jones (IE)
 
-Mark Jones (IE) is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Vertigo, Toronto on Fri, 4 Dec 2026.
+Mark Jones (IE) is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Vertigo, Toronto on Fri, 4 Dec 2026.
 
 Mark Jones (IE) is a tech house and house artist, with 6 gigs on soundcheck across Toronto. Often billed alongside Greg Gow, KIMVANITY and Maves. Next up: Vertigo, Toronto on Fri 4 Dec.
 
@@ -22,4 +22,4 @@ Mark Jones (IE) is a tech house and house artist, with 6 gigs on soundcheck acro
 
 Greg Gow, KIMVANITY, Maves
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/markjones-ie/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/markjones-ie/)*

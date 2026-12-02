@@ -1,6 +1,6 @@
 # Nofraje
 
-Nofraje is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bar Temp., Bangkok on Thu, 3 Dec 2026.
+Nofraje is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Temp., Bangkok on Thu, 3 Dec 2026.
 
 Nofraje is a house and disco artist based in France, with 24 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Ghent and 7 more. Often billed alongside Baume, Julie Desire and Lumbago. Next up: Bar Temp., Bangkok on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Nofraje is a house and disco artist based in France, with 24 gigs on soundcheck 
 
 Baume, Julie Desire, Lumbago
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nofraje/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nofraje/)*

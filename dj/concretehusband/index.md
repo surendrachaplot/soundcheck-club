@@ -1,14 +1,14 @@
 # Concrete Husband
 
-Concrete Husband is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 12 Nov 2026. Next at TBA - Downtown Manhattan Loft, New York City on Sat, 21 Nov 2026.
+Concrete Husband is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - 10 WILSON AVE, New York City on Sat, 12 Dec 2026.
 
-Concrete Husband is a techno and house artist based in United States of America, with 130 gigs on soundcheck across Amsterdam, Berlin, Boston and Copenhagen and 7 more. Often billed alongside ALL EXITS, Juana and VILE. Next up: TBA - Downtown Manhattan Loft, New York City on Sat 21 Nov.
+Concrete Husband is a techno and house artist based in United States of America, with 130 gigs on soundcheck across Amsterdam, Berlin, Boston and Copenhagen and 7 more. Often billed alongside ALL EXITS, Juana and KXAH. Next up: TBA - 10 WILSON AVE, New York City on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 21 Nov 2026 | TBA - Downtown Manhattan Loft | New York City |
+| Sat, 12 Dec 2026 | TBA - 10 WILSON AVE | New York City |
 
 ## Recently played
 
@@ -23,6 +23,6 @@ Concrete Husband is a techno and house artist based in United States of America,
 
 ## Shares bills with
 
-ALL EXITS, Juana, VILE
+ALL EXITS, Juana, KXAH
 
-*Updated Thu, 12 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/concretehusband/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/concretehusband/)*

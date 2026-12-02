@@ -1,13 +1,14 @@
 # Matriark
 
-Matriark is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hangaren, Copenhagen on Fri, 18 Dec 2026.
+Matriark is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Basement Vesterbro, Copenhagen on Fri, 11 Dec 2026.
 
-Matriark is a techno and trance artist based in Norway, with 149 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 22 more. Often billed alongside DJ IBON, ibon and Britney Speed. Next up: Hangaren, Copenhagen on Fri 18 Dec.
+Matriark is a techno and trance artist based in Norway, with 150 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 22 more. Often billed alongside DJ IBON, ibon and Britney Speed. Next up: Basement Vesterbro, Copenhagen on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Basement Vesterbro | Copenhagen |
 | Fri, 18 Dec 2026 | Hangaren | Copenhagen |
 | Sat, 26 Dec 2026 | Den Anden Side | Copenhagen |
 | Thu, 31 Dec 2026 | Renate | Berlin |
@@ -29,4 +30,4 @@ Matriark is a techno and trance artist based in Norway, with 149 gigs on soundch
 
 DJ IBON, ibon, Britney Speed
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matriark/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matriark/)*

@@ -1,6 +1,6 @@
 # Sepal
 
-Sepal is a House and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Safari Lounge, Edinburgh on Sat, 12 Dec 2026.
+Sepal is a House and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Safari Lounge, Edinburgh on Sat, 12 Dec 2026.
 
 Sepal is a house and experimental artist based in United Kingdom, with 13 gigs on soundcheck across Edinburgh and London. Often billed alongside Sepal Rye, Scaefa and Dan Jakson. Next up: The Safari Lounge, Edinburgh on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Sepal is a house and experimental artist based in United Kingdom, with 13 gigs o
 
 Sepal Rye, Scaefa, Dan Jakson
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sepal/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sepal/)*

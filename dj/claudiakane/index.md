@@ -1,6 +1,6 @@
 # Claudia Kane
 
-Claudia Kane is a EBM and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Electrowerkz, London on Fri, 11 Dec 2026.
+Claudia Kane is a EBM and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Electrowerkz, London on Fri, 11 Dec 2026.
 
 Claudia Kane is an ebm and techno artist based in United Kingdom, with 29 gigs on soundcheck across Berlin, Ljubljana and London. Often billed alongside Ricardo Castro, Arrosa and JON KRIEGER. Next up: Electrowerkz, London on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Claudia Kane is an ebm and techno artist based in United Kingdom, with 29 gigs o
 
 Ricardo Castro, Arrosa, JON KRIEGER
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/claudiakane/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/claudiakane/)*

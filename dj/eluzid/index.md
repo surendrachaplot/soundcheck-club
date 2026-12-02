@@ -1,13 +1,14 @@
 # Eluzid
 
-Eluzid is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at elipamanoke, Leipzig on Fri, 4 Dec 2026.
+Eluzid is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Berlin on Thu, 3 Dec 2026.
 
-Eluzid is a techno and house artist based in Germany, with 72 gigs on soundcheck across Bavaria, Berlin, Frankfurt and Hamburg and 2 more. Often billed alongside Amin Fallaha, Miran N and aitch. Next up: elipamanoke, Leipzig on Fri 4 Dec.
+Eluzid is a techno and house artist based in Germany, with 73 gigs on soundcheck across Bavaria, Berlin, Frankfurt and Hamburg and 2 more. Often billed alongside Amin Fallaha, Miran N and aitch. Next up: TBA, Berlin on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | TBA | Berlin |
 | Fri, 4 Dec 2026 | elipamanoke | Leipzig |
 | Thu, 31 Dec 2026 | Kater | Berlin |
 
@@ -26,4 +27,4 @@ Eluzid is a techno and house artist based in Germany, with 72 gigs on soundcheck
 
 Amin Fallaha, Miran N, aitch
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eluzid/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eluzid/)*

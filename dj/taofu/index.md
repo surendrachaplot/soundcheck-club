@@ -1,13 +1,14 @@
 # TaoFu
 
-TaoFu is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Unmute, Hanoi on Fri, 25 Dec 2026.
+TaoFu is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Comma Listening Bar, Hanoi on Sat, 19 Dec 2026.
 
-TaoFu is a techno and house artist based in Vietnam, with 81 gigs on soundcheck across Bangkok, Hanoi, Ho Chi Minh City and Seoul and 1 more. Often billed alongside Di Linh, AiLien and CONG. Next up: Unmute, Hanoi on Fri 25 Dec.
+TaoFu is a techno and house artist based in Vietnam, with 82 gigs on soundcheck across Bangkok, Hanoi, Ho Chi Minh City and Seoul and 1 more. Often billed alongside Di Linh, CONG and AiLien. Next up: Comma Listening Bar, Hanoi on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Comma Listening Bar | Hanoi |
 | Fri, 25 Dec 2026 | Unmute | Hanoi |
 
 ## Recently played
@@ -23,6 +24,6 @@ TaoFu is a techno and house artist based in Vietnam, with 81 gigs on soundcheck 
 
 ## Shares bills with
 
-Di Linh, AiLien, CONG
+Di Linh, CONG, AiLien
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/taofu/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/taofu/)*

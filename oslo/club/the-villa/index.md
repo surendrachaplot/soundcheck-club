@@ -1,8 +1,8 @@
 # The Villa
 
-The Villa is a music venue in Oslo with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Jartegn Aptr (Ritual 2)" on Fri, 4 Dec 2026.
+The Villa is a music venue in Oslo with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Jartegn Aptr (Ritual 2)" on Fri, 4 Dec 2026.
 
-The Villa is a music venue in Oslo listed on soundcheck. 8 upcoming gigs, with line-ups including Archypness, Finnebassen, Guild Navigator and Hubbabubbaklubb and 2 more. See dates, start times and who's playing. Møllergata 23; 0179 Oslo; Norway.
+The Villa is a music venue in Oslo listed on soundcheck. 9 upcoming gigs, with line-ups including Archypness, Finnebassen, Guild Navigator and Hubbabubbaklubb and 2 more. See dates, start times and who's playing. Møllergata 23; 0179 Oslo; Norway.
 
 ## What's on
 
@@ -11,6 +11,7 @@ The Villa is a music venue in Oslo listed on soundcheck. 8 upcoming gigs, with l
 | Fri, 4 Dec 2026 | Jartegn Aptr (Ritual 2) | Archypness, Guild Navigator, trillosta |
 | Sat, 5 Dec 2026 | Logic1000 (AU) | Logic1000 |
 | Fri, 11 Dec 2026 | MRD - All Night Long | MRD (NO) |
+| Sat, 12 Dec 2026 | Ost & Kjex (Live), Larus (Live), Trulz & Robin & Helene Richard  | Ost & Kjex |
 | Sat, 19 Dec 2026 | Finnebassen - All Night / SS: Nadda & Little Miss Lucifer | Finnebassen |
 | Sat, 26 Dec 2026 | Schmooze & Brus x-mas party |  |
 | Fri, 22 Jan 2027 | Hubbabubbaklubb - All Night | Hubbabubbaklubb |
@@ -21,4 +22,4 @@ The Villa is a music venue in Oslo listed on soundcheck. 8 upcoming gigs, with l
 
 Møllergata 23; 0179 Oslo; Norway, Oslo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/oslo/club/the-villa/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/oslo/club/the-villa/)*

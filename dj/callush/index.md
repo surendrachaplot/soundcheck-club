@@ -1,6 +1,6 @@
 # CALLUSH
 
-CALLUSH is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Audiodrome, Turin on Sat, 5 Dec 2026.
+CALLUSH is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Audiodrome, Turin on Sat, 5 Dec 2026.
 
 CALLUSH is a techno and trance artist based in Germany, with 158 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 59 more. Often billed alongside Neon Graveyard, DYEN and Johannes Schuster. Next up: Audiodrome, Turin on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ CALLUSH is a techno and trance artist based in Germany, with 158 gigs on soundch
 
 Neon Graveyard, DYEN, Johannes Schuster
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/callush/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/callush/)*

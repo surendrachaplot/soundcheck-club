@@ -1,14 +1,15 @@
 # dj fako
 
-dj fako is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Frappant, Hamburg on Fri, 11 Dec 2026.
+dj fako is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Frappant, Hamburg on Fri, 11 Dec 2026.
 
-dj fako is a techno and house artist based in Germany, with 52 gigs on soundcheck across Copenhagen and Hamburg. Often billed alongside ONLYLU, Shimmy Robin and DJ SOURCE. Next up: Frappant, Hamburg on Fri 11 Dec.
+dj fako is a techno and house artist based in Germany, with 53 gigs on soundcheck across Copenhagen and Hamburg. Often billed alongside ONLYLU, Shimmy Robin and DJ SOURCE. Next up: Frappant, Hamburg on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Frappant | Hamburg |
+| Fri, 22 Jan 2027 | Südpol | Hamburg |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ dj fako is a techno and house artist based in Germany, with 52 gigs on soundchec
 
 ONLYLU, Shimmy Robin, DJ SOURCE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djfako/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djfako/)*

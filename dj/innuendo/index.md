@@ -1,6 +1,6 @@
 # Innuendo
 
-Innuendo is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Buda BXL, Brussels on Sat, 19 Dec 2026.
+Innuendo is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Buda BXL, Brussels on Sat, 19 Dec 2026.
 
 Innuendo is a techno and electro artist based in Belgium, with 18 gigs on soundcheck across Basel, Belgium, Berlin and Brussels and 6 more. Often billed alongside DJ Rino, Exkursion and Sanctus Libido. Next up: Buda BXL, Brussels on Sat 19 Dec.
 
@@ -27,4 +27,4 @@ Innuendo is a techno and electro artist based in Belgium, with 18 gigs on soundc
 
 DJ Rino, Exkursion, Sanctus Libido
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/innuendo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/innuendo/)*

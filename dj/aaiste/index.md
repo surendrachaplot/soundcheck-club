@@ -1,13 +1,14 @@
 # Aaiste
 
-Aaiste is a Progressive House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cadman Cruises, Sydney on Sat, 12 Dec 2026.
+Aaiste is a Progressive House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Lucky Cat, Sydney on Fri, 4 Dec 2026.
 
-Aaiste is a progressive house and house artist based in Australia, with 22 gigs on soundcheck across Auckland, Melbourne and Sydney. Often billed alongside Asanga, Ben Nott and Covsky. Next up: Cadman Cruises, Sydney on Sat 12 Dec.
+Aaiste is a progressive house and house artist based in Australia, with 23 gigs on soundcheck across Auckland, Melbourne and Sydney. Often billed alongside Asanga, Nadine B and Ben Nott. Next up: The Lucky Cat, Sydney on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | The Lucky Cat | Sydney |
 | Sat, 12 Dec 2026 | Cadman Cruises | Sydney |
 
 ## Recently played
@@ -23,6 +24,6 @@ Aaiste is a progressive house and house artist based in Australia, with 22 gigs 
 
 ## Shares bills with
 
-Asanga, Ben Nott, Covsky
+Asanga, Nadine B, Ben Nott
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aaiste/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aaiste/)*

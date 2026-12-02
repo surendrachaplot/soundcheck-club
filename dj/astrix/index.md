@@ -1,6 +1,6 @@
 # Astrix
 
-Astrix is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Egg London, London on Sat, 20 Feb 2027.
+Astrix is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Egg London, London on Sat, 20 Feb 2027.
 
 Astrix is a trance and techno artist based in Israel, with 40 gigs on soundcheck across Athens, Basel, Bogotá and Bordeaux and 19 more. Often billed alongside Billy Gillies, Captain Hook and Infected Mushroom. Next up: Egg London, London on Sat 20 Feb.
 
@@ -25,4 +25,4 @@ Astrix is a trance and techno artist based in Israel, with 40 gigs on soundcheck
 
 Billy Gillies, Captain Hook, Infected Mushroom
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/astrix/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/astrix/)*

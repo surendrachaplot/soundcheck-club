@@ -1,8 +1,8 @@
 # Harri Pepper
 
-Harri Pepper is a House and Disco artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
+Harri Pepper is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
 
-Harri Pepper is a house and disco artist based in United Kingdom, with 77 gigs on soundcheck across Berlin, Bristol, Glasgow and Istanbul and 7 more. Often billed alongside Lukas Wigflex, Michelle Manetti and Millie McKee. Next up: The Cause, London on Sat 5 Dec.
+Harri Pepper is a house and disco artist based in United Kingdom, with 78 gigs on soundcheck across Berlin, Bristol, Glasgow and Istanbul and 7 more. Often billed alongside Lukas Wigflex, Michelle Manetti and Millie McKee. Next up: The Cause, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Harri Pepper is a house and disco artist based in United Kingdom, with 77 gigs o
 | Sat, 5 Dec 2026 | The Cause | London |
 | Sat, 5 Dec 2026 | Eastway Baths | London |
 | Sat, 19 Dec 2026 | NDR2 Red Room | London |
+| Sun, 20 Dec 2026 | Helm | London |
 | Thu, 31 Dec 2026 | TBA - Dailes Theatre | Latvia |
 | Sat, 16 Jan 2027 | The Greyhound | London |
 
@@ -29,4 +30,4 @@ Harri Pepper is a house and disco artist based in United Kingdom, with 77 gigs o
 
 Lukas Wigflex, Michelle Manetti, Millie McKee
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/harripepper/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/harripepper/)*

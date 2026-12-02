@@ -1,6 +1,6 @@
 # Juliet Mendoza
 
-Juliet Mendoza is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Sonder Bar, Portland on Fri, 18 Dec 2026.
+Juliet Mendoza is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Sonder Bar, Portland on Fri, 18 Dec 2026.
 
 Juliet Mendoza is a house and deep house artist based in United States of America, with 116 gigs on soundcheck across Amsterdam, Baltimore, Charlotte and Chicago and 17 more. Often billed alongside Heidi Lawden, DJ Sneak and Masha Mar. Next up: The Sonder Bar, Portland on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Juliet Mendoza is a house and deep house artist based in United States of Americ
 
 Heidi Lawden, DJ Sneak, Masha Mar
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julietmendoza/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julietmendoza/)*

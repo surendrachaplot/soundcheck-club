@@ -1,6 +1,6 @@
 # Nitefield
 
-Nitefield is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Apophis Club, Milan on Sat, 5 Dec 2026.
+Nitefield is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Apophis Club, Milan on Sat, 5 Dec 2026.
 
 Nitefield is a house and tech house artist based in Netherlands, with 18 gigs on soundcheck across Amsterdam and Milan. Often billed alongside Stephen William, andela and ADEZ. Next up: Apophis Club, Milan on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Nitefield is a house and tech house artist based in Netherlands, with 18 gigs on
 
 Stephen William, andela, ADEZ
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nitefield/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nitefield/)*

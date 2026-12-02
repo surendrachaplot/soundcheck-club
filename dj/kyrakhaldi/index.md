@@ -1,13 +1,14 @@
 # Kyra Khaldi
 
-Kyra Khaldi is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lofi, Amsterdam on Sat, 12 Dec 2026.
+Kyra Khaldi is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at nachbar, Amsterdam on Tue, 8 Dec 2026.
 
-Kyra Khaldi is a house and techno artist based in Netherlands, with 152 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 7 more. Often billed alongside Moody Mehran, Benny Rodrigues and Boris Coelman. Next up: Lofi, Amsterdam on Sat 12 Dec.
+Kyra Khaldi is a house and techno artist based in Netherlands, with 153 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 7 more. Often billed alongside Moody Mehran, Benny Rodrigues and Boris Coelman. Next up: nachbar, Amsterdam on Tue 8 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Tue, 8 Dec 2026 | nachbar | Amsterdam |
 | Sat, 12 Dec 2026 | Lofi | Amsterdam |
 | Fri, 25 Dec 2026 | Shelter Amsterdam | Amsterdam |
 | Sat, 2 Jan 2027 | Shelter Amsterdam | Amsterdam |
@@ -28,4 +29,4 @@ Kyra Khaldi is a house and techno artist based in Netherlands, with 152 gigs on 
 
 Moody Mehran, Benny Rodrigues, Boris Coelman
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kyrakhaldi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kyrakhaldi/)*

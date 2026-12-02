@@ -1,8 +1,8 @@
 # Anton Jonathan
 
-Anton Jonathan is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Südpol, Hamburg on Fri, 4 Dec 2026.
+Anton Jonathan is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Südpol, Hamburg on Fri, 4 Dec 2026.
 
-Anton Jonathan is a house and techno artist based in Germany, with 128 gigs on soundcheck across Amsterdam, Berlin, Dortmund / Essen and Frankfurt and 3 more. Often billed alongside EliaHaze, DJ Babyblade and DJ SOURCE. Next up: Südpol, Hamburg on Fri 4 Dec.
+Anton Jonathan is a house and techno artist based in Germany, with 129 gigs on soundcheck across Amsterdam, Berlin, Dortmund / Essen and Frankfurt and 3 more. Often billed alongside EliaHaze, DJ Babyblade and DJ SOURCE. Next up: Südpol, Hamburg on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Anton Jonathan is a house and techno artist based in Germany, with 128 gigs on s
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Südpol | Hamburg |
 | Fri, 4 Dec 2026 | Golden Gate | Berlin |
+| Sat, 20 Feb 2027 | TBA | Hamburg |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Anton Jonathan is a house and techno artist based in Germany, with 128 gigs on s
 
 EliaHaze, DJ Babyblade, DJ SOURCE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antonjonathan/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antonjonathan/)*

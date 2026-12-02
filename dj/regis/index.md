@@ -1,8 +1,8 @@
 # Regis
 
-Regis is a Techno and Experimental artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tunnel Club, Birmingham on Fri, 4 Dec 2026.
+Regis is a Techno and Experimental artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tunnel Club, Birmingham on Fri, 4 Dec 2026.
 
-Regis is a techno and experimental artist based in United Kingdom, with 128 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 36 more. Often billed alongside Sandwell District, Function and Samuel Kerridge. Next up: Tunnel Club, Birmingham on Fri 4 Dec.
+Regis is a techno and experimental artist based in United Kingdom, with 129 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 36 more. Often billed alongside Sandwell District, Function and Samuel Kerridge. Next up: Tunnel Club, Birmingham on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -16,6 +16,7 @@ Regis is a techno and experimental artist based in United Kingdom, with 128 gigs
 | Mon, 28 Dec 2026 | Tresor / Globus | Berlin |
 | Sat, 2 Jan 2027 | Tresor / Globus | Berlin |
 | Sat, 6 Mar 2027 | The Cause | London |
+| Fri, 2 Jul 2027 | TBA - Veta Festival, Barruelo de Santullán | North |
 
 ## Recently played
 
@@ -32,4 +33,4 @@ Regis is a techno and experimental artist based in United Kingdom, with 128 gigs
 
 Sandwell District, Function, Samuel Kerridge
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/regis/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/regis/)*

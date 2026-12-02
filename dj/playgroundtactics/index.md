@@ -1,6 +1,6 @@
 # playground tactics
 
-playground tactics is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sequoia National Forest, Los-angeles on Fri, 7 May 2027.
+playground tactics is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sequoia National Forest, Los-angeles on Fri, 7 May 2027.
 
 playground tactics is a house and acid artist based in United States of America, with 7 gigs on soundcheck across Los Angeles, Miami, New York City and San Francisco/Oakland. Often billed alongside shanty mane, Jackson Walker and EREZ.JPG. Next up: Sequoia National Forest, Los Angeles on Fri 7 May.
 
@@ -23,4 +23,4 @@ playground tactics is a house and acid artist based in United States of America,
 
 shanty mane, Jackson Walker, EREZ.JPG
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/playgroundtactics/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/playgroundtactics/)*

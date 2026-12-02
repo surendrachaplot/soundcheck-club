@@ -1,14 +1,13 @@
 # Nia Archives
 
-Nia Archives is a Jungle and Drum & Bass artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Uber Eats Music Hall, Berlin on Tue, 1 Dec 2026.
+Nia Archives is a Jungle and Drum & Bass artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 104 CENTQUATRE, Paris on Sat, 5 Dec 2026.
 
-Nia Archives is a jungle and drum & bass artist based in United Kingdom, with 111 gigs on soundcheck across Amsterdam, Auckland, Bangkok and Barcelona and 35 more. Often billed alongside Overmono, SHERELLE and Oppidan. Next up: Uber Eats Music Hall, Berlin on Tue 1 Dec.
+Nia Archives is a jungle and drum & bass artist based in United Kingdom, with 111 gigs on soundcheck across Amsterdam, Auckland, Bangkok and Barcelona and 35 more. Often billed alongside Overmono, SHERELLE and Oppidan. Next up: 104 CENTQUATRE, Paris on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Tue, 1 Dec 2026 | Uber Eats Music Hall | Berlin |
 | Sat, 5 Dec 2026 | 104 CENTQUATRE | Paris |
 | Mon, 28 Dec 2026 | Glenworth Valley | Sydney |
 | Mon, 28 Dec 2026 | Barunah Plains | Victoria |
@@ -18,6 +17,7 @@ Nia Archives is a jungle and drum & bass artist based in United Kingdom, with 11
 
 ## Recently played
 
+- Uber Eats Music Hall, Berlin · Tue, 1 Dec 2026
 - Opera House, Toronto · Wed, 11 Nov 2026
 - Société des arts technologiques, Montreal · Tue, 10 Nov 2026
 - The Regency Ballroom, San Francisco/Oakland · Sun, 8 Nov 2026
@@ -25,10 +25,9 @@ Nia Archives is a jungle and drum & bass artist based in United Kingdom, with 11
 - Brookside at the Rose Bowl, Los Angeles · Sat, 7 Nov 2026
 - Fonda Theatre, Los Angeles · Fri, 6 Nov 2026
 - FS., Tokyo · Fri, 18 Sept 2026
-- Unit, Tokyo · Sat, 12 Sept 2026
 
 ## Shares bills with
 
 Overmono, SHERELLE, Oppidan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/niaarchives/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/niaarchives/)*

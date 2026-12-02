@@ -1,6 +1,6 @@
 # Ancient World
 
-Ancient World is a music venue in Adelaide with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Andy Garvey" on Fri, 4 Dec 2026.
+Ancient World is a music venue in Adelaide with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Andy Garvey" on Fri, 4 Dec 2026.
 
 Ancient World is a music venue in Adelaide listed on soundcheck. 2 upcoming gigs, with line-ups including Andy Garvey and DJ Love (PHL). See dates, start times and who's playing.
 
@@ -11,4 +11,4 @@ Ancient World is a music venue in Adelaide listed on soundcheck. 2 upcoming gigs
 | Fri, 4 Dec 2026 | Andy Garvey | Andy Garvey |
 | Fri, 18 Dec 2026 | DJ LOVE aka THE KING OF BUDOTS | DJ Love (PHL) |
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/adelaide/club/ancient-world/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/adelaide/club/ancient-world/)*

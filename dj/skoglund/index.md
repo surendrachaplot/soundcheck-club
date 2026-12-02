@@ -1,14 +1,15 @@
 # skoglund
 
-skoglund is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mood Ring, New York City on Fri, 11 Dec 2026.
+skoglund is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mood Ring, New York City on Fri, 11 Dec 2026.
 
-skoglund is a techno and house artist based in United States of America, with 15 gigs on soundcheck across New York City. Often billed alongside Erik Braun, HNDRNC and Ron Like Hell. Next up: Mood Ring, New York City on Fri 11 Dec.
+skoglund is a techno and house artist based in United States of America, with 16 gigs on soundcheck across New York City. Often billed alongside Erik Braun, HNDRNC and Ron Like Hell. Next up: Mood Ring, New York City on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Mood Ring | New York City |
+| Thu, 17 Dec 2026 | Good Room | New York City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ skoglund is a techno and house artist based in United States of America, with 15
 
 Erik Braun, HNDRNC, Ron Like Hell
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skoglund/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skoglund/)*

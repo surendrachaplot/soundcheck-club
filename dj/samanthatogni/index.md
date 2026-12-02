@@ -1,6 +1,6 @@
 # Samantha Togni
 
-Samantha Togni is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lost Horizon, Bristol on Fri, 4 Dec 2026.
+Samantha Togni is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lost Horizon, Bristol on Fri, 4 Dec 2026.
 
 Samantha Togni is a techno and house artist based in United Kingdom, with 179 gigs on soundcheck across Amsterdam, Athens, Bangkok and Barcelona and 51 more. Often billed alongside Mar/us, Nanzhen Yang and Lewis G. Burton. Next up: Lost Horizon, Bristol on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Samantha Togni is a techno and house artist based in United Kingdom, with 179 gi
 
 Mar/us, Nanzhen Yang, Lewis G. Burton
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samanthatogni/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samanthatogni/)*

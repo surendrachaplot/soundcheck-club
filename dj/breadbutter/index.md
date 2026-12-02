@@ -1,8 +1,8 @@
 # Bread & Butter
 
-Bread & Butter is a Tech House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Union Club, Vauxhall, London on Fri, 4 Dec 2026.
+Bread & Butter is a Tech House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Union Club, Vauxhall, London on Fri, 4 Dec 2026.
 
-Bread & Butter are a tech house and techno duo based in United Kingdom, with 44 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and London and 2 more. Often billed alongside William Quintero, Enrico Chirchiello and Moonz. Next up: Union Club, Vauxhall, London on Fri 4 Dec.
+Bread & Butter are a tech house and techno duo based in United Kingdom, with 44 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and London and 2 more. Often billed alongside William Quintero, Moonz and Enrico Chirchiello. Next up: Union Club, Vauxhall, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Bread & Butter are a tech house and techno duo based in United Kingdom, with 44 
 
 ## Shares bills with
 
-William Quintero (2), Enrico Chirchiello, Moonz
+William Quintero (2), Moonz, Enrico Chirchiello
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/breadbutter/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/breadbutter/)*

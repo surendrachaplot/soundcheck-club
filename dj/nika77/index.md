@@ -1,14 +1,16 @@
 # Nika77
 
-Nika77 is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sektor Evolution, Dresden on Sat, 5 Dec 2026.
+Nika77 is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sektor Evolution, Dresden on Sat, 5 Dec 2026.
 
-Nika77 is a techno and acid artist based in Czech Republic, with 27 gigs on soundcheck across Dresden and Prague. Often billed alongside Elektrabel, Lillou and Axis Alpha. Next up: Sektor Evolution, Dresden on Sat 5 Dec.
+Nika77 is a techno and acid artist based in Czech Republic, with 29 gigs on soundcheck across Dresden and Prague. Often billed alongside Elektrabel, Lillou and Axis Alpha. Next up: Sektor Evolution, Dresden on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Sektor Evolution | Dresden |
+| Sat, 26 Dec 2026 | Cross Club | Prague |
+| Thu, 31 Dec 2026 | Cross Club | Prague |
 
 ## Recently played
 
@@ -25,4 +27,4 @@ Nika77 is a techno and acid artist based in Czech Republic, with 27 gigs on soun
 
 Elektrabel, Lillou, Axis Alpha
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nika77/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nika77/)*

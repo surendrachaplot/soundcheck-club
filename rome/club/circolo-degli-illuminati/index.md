@@ -1,6 +1,6 @@
 # Circolo degli Illuminati
 
-Circolo degli Illuminati is a music venue in Rome with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "MINÛ: Los Refrescos & Michele Preda" on Sat, 5 Dec 2026.
+Circolo degli Illuminati is a music venue in Rome with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "MINÛ: Los Refrescos & Michele Preda" on Sat, 5 Dec 2026.
 
 Circolo degli Illuminati is a music venue in Rome listed on soundcheck. 3 upcoming gigs, with line-ups including Alexander Skancke, Allegra De Angelis, Argenis Brito and Dandy Jack and 2 more. See dates, start times and who's playing. Via Giuseppe Libetta 1, 00154 Roma (RM), Italy.
 
@@ -16,4 +16,4 @@ Circolo degli Illuminati is a music venue in Rome listed on soundcheck. 3 upcomi
 
 Via Giuseppe Libetta 1, 00154 Roma (RM), Italy, Rome
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/rome/club/circolo-degli-illuminati/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/rome/club/circolo-degli-illuminati/)*

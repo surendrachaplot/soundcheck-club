@@ -1,6 +1,6 @@
 # HD (US)
 
-HD (US) is a Latin Bass and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bar  Milagro, New York City on Fri, 4 Dec 2026.
+HD (US) is a Latin Bass and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar  Milagro, New York City on Fri, 4 Dec 2026.
 
 HD (US) is a latin bass and club artist based in United States of America, with 9 gigs on soundcheck across Ljubljana and New York City. Often billed alongside BADSISTA, Brutkalt and Cisne. Next up: Bar  Milagro, New York City on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ HD (US) is a latin bass and club artist based in United States of America, with 
 
 BADSISTA, Brutkalt, Cisne
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hdus/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hdus/)*

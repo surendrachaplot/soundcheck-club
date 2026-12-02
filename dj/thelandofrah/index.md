@@ -1,6 +1,6 @@
 # The Land of Rah
 
-The Land of Rah is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Sydney on Sat, 19 Dec 2026.
+The Land of Rah is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Sat, 19 Dec 2026.
 
 The Land of Rah is a techno and trance artist based in Australia, with 9 gigs on soundcheck across New South Wales and Sydney. Often billed alongside E-File, JJ OKOCHA and Karani. Next up: TBA, Sydney on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ The Land of Rah is a techno and trance artist based in Australia, with 9 gigs on
 
 E-File, JJ OKOCHA, Karani
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thelandofrah/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thelandofrah/)*

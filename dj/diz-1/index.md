@@ -1,8 +1,8 @@
 # Diz (1)
 
-Diz (1) is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Masada, Chicago on Sat, 19 Dec 2026.
+Diz (1) is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Masada, Chicago on Sat, 19 Dec 2026.
 
-Diz is a house and deep house artist based in United States of America, with 24 gigs on soundcheck across Chicago, Detroit, Ibiza and Los Angeles. Often billed alongside DJ Heather, DJ Colette and Duke Shin. Next up: Masada, Chicago on Sat 19 Dec.
+Diz is a house and deep house artist based in United States of America, with 25 gigs on soundcheck across Chicago, Detroit, Ibiza and Los Angeles. Often billed alongside DJ Heather, DJ Colette and Striz. Next up: Masada, Chicago on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Diz is a house and deep house artist based in United States of America, with 24 
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Masada | Chicago |
 | Sat, 19 Dec 2026 | Masada | Chicago |
+| Thu, 31 Dec 2026 | Ramova Loft | Chicago |
 
 ## Recently played
 
@@ -24,6 +25,6 @@ Diz is a house and deep house artist based in United States of America, with 24 
 
 ## Shares bills with
 
-DJ Heather, DJ Colette, Duke Shin
+DJ Heather, DJ Colette, Striz
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diz-1/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diz-1/)*

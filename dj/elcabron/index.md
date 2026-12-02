@@ -1,6 +1,6 @@
 # elcabron
 
-elcabron is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Watt, Czech-republic on Fri, 18 Dec 2026.
+elcabron is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Watt, Czech-republic on Fri, 18 Dec 2026.
 
 elcabron is a techno and trance artist based in Czech Republic, with 14 gigs on soundcheck across Czech Republic and Prague. Often billed alongside Vihainen Kissa, EL!SE and KikiDontCry. Next up: Club Watt, Czech Republic on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ elcabron is a techno and trance artist based in Czech Republic, with 14 gigs on 
 
 Vihainen Kissa, EL!SE, KikiDontCry
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elcabron/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elcabron/)*

@@ -1,6 +1,6 @@
 # Pacha
 
-Pacha is a music venue in Munich with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "FreitagNacht x MAJA" on Fri, 4 Dec 2026.
+Pacha is a music venue in Munich with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "FreitagNacht x MAJA" on Fri, 4 Dec 2026.
 
 Pacha is a music venue in Munich listed on soundcheck. 6 upcoming gigs, with line-ups including Andhim, Deco (BE), Fritz Kalkbrenner and Jochen Pash and 2 more. See dates, start times and who's playing. Maximiliansplatz 5; 80333 Munich; Germany.
 
@@ -19,4 +19,4 @@ Pacha is a music venue in Munich listed on soundcheck. 6 upcoming gigs, with lin
 
 Maximiliansplatz 5; 80333 Munich; Germany, Munich
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/munich/club/pacha/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/munich/club/pacha/)*

@@ -1,6 +1,6 @@
 # FLUCC
 
-FLUCC is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at OXI, Berlin on Sat, 12 Dec 2026.
+FLUCC is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OXI, Berlin on Sat, 12 Dec 2026.
 
 FLUCC is a techno and hardcore artist based in Germany, with 66 gigs on soundcheck across Antwerp, Barcelona, Berlin and Bielefeld and 12 more. Often billed alongside LØUS, Olmatri and Der Schaffner. Next up: OXI, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ FLUCC is a techno and hardcore artist based in Germany, with 66 gigs on soundche
 
 LØUS, Olmatri, Der Schaffner
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flucc/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flucc/)*

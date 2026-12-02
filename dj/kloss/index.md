@@ -1,6 +1,6 @@
 # KLÖSS
 
-KLÖSS is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Rex Club, Paris on Wed, 9 Dec 2026.
+KLÖSS is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Rex Club, Paris on Wed, 9 Dec 2026.
 
 KLÖSS is a techno and trance artist based in Chile, with 6 gigs on soundcheck across Berlin, Paris and Vienna. Often billed alongside FC Kabagar, Amygdala and Annie. Next up: Rex Club, Paris on Wed 9 Dec.
 
@@ -22,4 +22,4 @@ KLÖSS is a techno and trance artist based in Chile, with 6 gigs on soundcheck a
 
 FC Kabagar, Amygdala, Annie
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kloss/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kloss/)*

@@ -1,8 +1,8 @@
 # Støffwechsel
 
-Støffwechsel is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at M-BIA, Berlin on Wed, 2 Dec 2026.
+Støffwechsel is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at M-BIA, Berlin on Wed, 2 Dec 2026.
 
-Støffwechsel is a techno and trance artist based in Germany, with 8 gigs on soundcheck across Berlin. Often billed alongside ALICA RØUGH, MØABEAT and Daora. Next up: M-BIA, Berlin on Wed 2 Dec.
+Støffwechsel is a techno and trance artist based in Germany, with 8 gigs on soundcheck across Berlin. Often billed alongside MØABEAT, ALICA RØUGH and Daora. Next up: M-BIA, Berlin on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Støffwechsel is a techno and trance artist based in Germany, with 8 gigs on sou
 
 ## Shares bills with
 
-ALICA RØUGH, MØABEAT, Daora
+MØABEAT, ALICA RØUGH, Daora
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stoffwechsel/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stoffwechsel/)*

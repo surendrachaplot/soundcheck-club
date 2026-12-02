@@ -1,6 +1,6 @@
 # Mazlika
 
-Mazlika is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Circus Tokyo, Tokyo on Sat, 12 Dec 2026.
+Mazlika is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Circus Tokyo, Tokyo on Sat, 12 Dec 2026.
 
 Mazlika is a house and techno artist based in Japan, with 30 gigs on soundcheck across Shanghai and Tokyo. Often billed alongside savezearth, Astma and HAYATO DELAROSSA. Next up: Circus Tokyo, Tokyo on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Mazlika is a house and techno artist based in Japan, with 30 gigs on soundcheck 
 
 savezearth, Astma, HAYATO DELAROSSA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mazlika/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mazlika/)*

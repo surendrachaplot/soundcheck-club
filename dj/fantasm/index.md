@@ -1,6 +1,6 @@
 # Fantasm
 
-Fantasm is a Techno and Hardcore artist with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hansemesse, Rostock, Mecklenburg-vorpommern on Fri, 4 Dec 2026.
+Fantasm is a Techno and Hardcore artist with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hansemesse, Rostock, Mecklenburg-vorpommern on Fri, 4 Dec 2026.
 
 Fantasm is a techno and hardcore artist based in United States of America, with 106 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 55 more. Often billed alongside KLOFAMA, Holy Priest and NOVAH. Next up: Hansemesse, Rostock, Mecklenburg Vorpommern on Fri 4 Dec.
 
@@ -35,4 +35,4 @@ Fantasm is a techno and hardcore artist based in United States of America, with 
 
 KLOFAMA, Holy Priest, NOVAH
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fantasm/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fantasm/)*

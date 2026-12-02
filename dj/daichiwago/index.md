@@ -1,14 +1,15 @@
 # Daichi Wago
 
-Daichi Wago is a Experimental and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Forestlimit, Tokyo on Fri, 18 Dec 2026.
+Daichi Wago is a Experimental and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Forestlimit, Tokyo on Fri, 18 Dec 2026.
 
-Daichi Wago is an experimental and electronica artist based in Japan, with 10 gigs on soundcheck across Kyoto and Tokyo. Often billed alongside Can, 478 and AKIRAM EN. Next up: Forestlimit, Tokyo on Fri 18 Dec.
+Daichi Wago is an experimental and electronica artist based in Japan, with 11 gigs on soundcheck across Kyoto and Tokyo. Often billed alongside Can, 478 and AKIRAM EN. Next up: Forestlimit, Tokyo on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Forestlimit | Tokyo |
+| Fri, 15 Jan 2027 | Club Metro | Kyoto |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Daichi Wago is an experimental and electronica artist based in Japan, with 10 gi
 
 Can (8), 478 (1), AKIRAM EN
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daichiwago/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daichiwago/)*

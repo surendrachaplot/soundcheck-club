@@ -1,6 +1,6 @@
 # Nocturna at TBA - DTLA
 
-Nocturna at TBA - DTLA on Fri 15 Jan, Los Angeles. 14 artists: Adam Rose, Adult Hits, Capes and DVViD and 10 more. See the line-up on soundcheck.
+Nocturna at TBA - DTLA on Fri 15 Jan, Los Angeles. 15 artists: Adam Rose, Adult Hits, Capes and DVViD and 11 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -14,6 +14,7 @@ Nocturna at TBA - DTLA on Fri 15 Jan, Los Angeles. 14 artists: Adam Rose, Adult 
 - Adult Hits
 - Capes
 - DVViD
+- H.U.D.L
 - Hazy
 - KOMLEV
 - Madeline (Chi)

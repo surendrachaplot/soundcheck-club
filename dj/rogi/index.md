@@ -1,6 +1,6 @@
 # Rogi
 
-Rogi is a Minimal and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Supermarket, Zurich on Sat, 9 Jan 2027.
+Rogi is a Minimal and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Supermarket, Zurich on Sat, 9 Jan 2027.
 
 Rogi is a minimal and tech house artist, with 5 gigs on soundcheck across Zurich. Often billed alongside ARWIN AZIZ, Nuri and A 7 A. Next up: Supermarket, Zurich on Sat 9 Jan.
 
@@ -21,4 +21,4 @@ Rogi is a minimal and tech house artist, with 5 gigs on soundcheck across Zurich
 
 ARWIN AZIZ, Nuri (2), A 7 A
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rogi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rogi/)*

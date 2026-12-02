@@ -1,6 +1,6 @@
 # Unicorn on K
 
-Unicorn on K is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Brussels Expo, Brussels on Wed, 30 Dec 2026.
+Unicorn on K is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Brussels Expo, Brussels on Wed, 30 Dec 2026.
 
 Unicorn on K is a hardcore and techno artist based in Spain, with 19 gigs on soundcheck across Barcelona, Bavaria, Berlin and Brussels and 11 more. Often billed alongside billx, Angerfist and The Dark Horror. Next up: Brussels Expo, Brussels on Wed 30 Dec.
 
@@ -25,4 +25,4 @@ Unicorn on K is a hardcore and techno artist based in Spain, with 19 gigs on sou
 
 billx, Angerfist, The Dark Horror
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unicornonketamine/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unicornonketamine/)*

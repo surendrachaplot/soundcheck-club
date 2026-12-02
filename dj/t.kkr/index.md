@@ -1,6 +1,6 @@
 # T.K (KR)
 
-T.K (KR) is a Club and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Shelter, Seoul on Fri, 4 Dec 2026.
+T.K (KR) is a Club and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Shelter, Seoul on Fri, 4 Dec 2026.
 
 T.K (KR) is a club and house artist based in South Korea, with 40 gigs on soundcheck across Seoul. Often billed alongside DJ Co.kr, Hyejin and ANDOW. Next up: Shelter, Seoul on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ T.K (KR) is a club and house artist based in South Korea, with 40 gigs on soundc
 
 DJ Co.kr, Hyejin, ANDOW
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/t.kkr/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/t.kkr/)*

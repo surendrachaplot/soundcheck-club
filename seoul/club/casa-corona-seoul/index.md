@@ -1,6 +1,6 @@
 # Casa Corona Seoul
 
-Casa Corona Seoul is a music venue in Seoul with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Selected vinyl sessions by Rubato & JUNG" on Thu, 3 Dec 2026.
+Casa Corona Seoul is a music venue in Seoul with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Selected vinyl sessions by Rubato & JUNG" on Thu, 3 Dec 2026.
 
 Casa Corona Seoul is a music venue in Seoul listed on soundcheck. 2 upcoming gigs, with line-ups including Better, EDGSND, PIERRE BLANCHE and Rubato. See dates, start times and who's playing. 7, Bogwang-ro 60-gil, Yongsan-gu, Seoul, Korea 04406.
 
@@ -15,4 +15,4 @@ Casa Corona Seoul is a music venue in Seoul listed on soundcheck. 2 upcoming gig
 
 7, Bogwang-ro 60-gil, Yongsan-gu, Seoul, Korea 04406, Seoul
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/casa-corona-seoul/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/casa-corona-seoul/)*

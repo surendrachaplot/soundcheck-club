@@ -1,6 +1,6 @@
 # Passion Mod
 
-Passion Mod is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Royal Lounge, Tokyo on Sun, 6 Dec 2026.
+Passion Mod is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Royal Lounge, Tokyo on Sun, 6 Dec 2026.
 
 Passion Mod is a tech house and house artist based in Japan, with 3 gigs on soundcheck across Tokyo. Often billed alongside AY, Keigo (JP) and TAKUTO. Next up: Royal Lounge, Tokyo on Sun 6 Dec.
 
@@ -19,4 +19,4 @@ Passion Mod is a tech house and house artist based in Japan, with 3 gigs on soun
 
 AY (10), Keigo (JP), TAKUTO (2)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/passionmod/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/passionmod/)*

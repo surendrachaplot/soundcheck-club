@@ -1,6 +1,6 @@
 # Basswell
 
-Basswell is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bora Bora Medellín, Medellin on Fri, 1 Jan 2027.
+Basswell is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bora Bora Medellín, Medellin on Fri, 1 Jan 2027.
 
 Basswell is a techno and trance artist based in France, with 186 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Atlanta and 64 more. Often billed alongside Shlømo, Alignment and DYEN. Next up: Bora Bora Medellín, Medellin on Fri 1 Jan.
 
@@ -26,4 +26,4 @@ Basswell is a techno and trance artist based in France, with 186 gigs on soundch
 
 Shlømo, Alignment, DYEN
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/basswell/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/basswell/)*

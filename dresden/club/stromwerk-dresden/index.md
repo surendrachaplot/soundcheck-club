@@ -1,6 +1,6 @@
 # Stromwerk Dresden
 
-Stromwerk Dresden is a music venue in Dresden with 14 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "ELECTRIC KINGDOM" on Sat, 5 Dec 2026.
+Stromwerk Dresden is a music venue in Dresden with 14 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "ELECTRIC KINGDOM" on Sat, 5 Dec 2026.
 
 Stromwerk Dresden is a music venue in Dresden listed on soundcheck. 14 upcoming gigs, with line-ups including Alfred Heinrichs, André Galluzzi, Anna Reusch and ATB and 2 more. See dates, start times and who's playing. Kraftwerk Mitte 28, 01067 Dresden.
 
@@ -23,4 +23,4 @@ Stromwerk Dresden is a music venue in Dresden listed on soundcheck. 14 upcoming 
 
 Kraftwerk Mitte 28, 01067 Dresden, Dresden
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dresden/club/stromwerk-dresden/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dresden/club/stromwerk-dresden/)*

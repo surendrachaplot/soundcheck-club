@@ -1,14 +1,15 @@
 # Tatyana Jane
 
-Tatyana Jane is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
+Tatyana Jane is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
 
-Tatyana Jane is a techno and house artist based in France, with 83 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bordeaux and 14 more. Often billed alongside Busy P, Greg and Skrillex. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
+Tatyana Jane is a techno and electro artist based in France, with 84 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bordeaux and 14 more. Often billed alongside Busy P, Greg and Skrillex. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 9 Dec 2026 | TBA - Lyon - Confluence | Lyon |
+| Sat, 12 Dec 2026 | Le Sucre | Lyon |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Tatyana Jane is a techno and house artist based in France, with 83 gigs on sound
 
 Busy P, Greg (2), Skrillex
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tatyanajane/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tatyanajane/)*

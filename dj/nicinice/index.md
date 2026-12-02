@@ -1,6 +1,6 @@
 # NICI NICE
 
-NICI NICE is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location, Cape Town on Sat, 5 Dec 2026.
+NICI NICE is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location, Cape Town on Sat, 5 Dec 2026.
 
 NICI NICE is a house and electro artist based in Germany, with 16 gigs on soundcheck across Amsterdam, Berlin, Cape Town and Munich. Often billed alongside André Dancekowski, Niklas Becher and Olli Rubber. Next up: TBA - Secret Location, Cape Town on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ NICI NICE is a house and electro artist based in Germany, with 16 gigs on soundc
 
 André Dancekowski, Niklas Becher, Olli Rubber
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nicinice/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nicinice/)*

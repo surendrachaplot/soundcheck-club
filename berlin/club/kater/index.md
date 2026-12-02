@@ -1,6 +1,6 @@
 # Kater
 
-Kater is a music venue in Berlin with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Hot Mess with Andreas Gessner" on Thu, 3 Dec 2026.
+Kater is a music venue in Berlin with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Hot Mess with Funky Chicken Club" on Thu, 3 Dec 2026.
 
 Kater is a music venue in Berlin listed on soundcheck. 10 upcoming gigs, with line-ups including Nadine Hennig, Aimé You, Aio and Alex Neri and 2 more. See dates, start times and who's playing. Holzmarktstrasse 25, 10243 Berlin.
 
@@ -8,7 +8,7 @@ Kater is a music venue in Berlin listed on soundcheck. 10 upcoming gigs, with li
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Thu, 3 Dec 2026 | Hot Mess with Andreas Gessner |  |
+| Thu, 3 Dec 2026 | Hot Mess with Funky Chicken Club | Eric D. Clark |
 | Fri, 4 Dec 2026 | Kater x 30 Years of Moodmusic | Amine K, Filippo Moscatello, Jepe, Kristin Velvet, Sasse, Stella Stellar, Wewerka, babxi, miAs |
 | Sat, 5 Dec 2026 | Katernacht with Lea Lisa, Monty Luke, Mike Shannon, Sabine Hoffmann + more | Balthazar Martinez, Karl Kobs, Lea Lisa, Manolo. (DE), Mike Shannon, Monty Luke, Sabine Hoffmann, Simml, Sinamin, Vanaenae |
 | Thu, 10 Dec 2026 | Shebanese à la Kater | HANNAHHANSEN, Steve Challier, der Ackermann |
@@ -23,4 +23,4 @@ Kater is a music venue in Berlin listed on soundcheck. 10 upcoming gigs, with li
 
 Holzmarktstrasse 25, 10243 Berlin, Berlin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/kater/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/kater/)*

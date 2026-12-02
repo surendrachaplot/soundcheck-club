@@ -1,6 +1,6 @@
 # YUNA阿尘
 
-YUNA阿尘 is a Experimental and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Yes, Manchester on Tue, 22 Dec 2026.
+YUNA阿尘 is a Experimental and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Yes, Manchester on Tue, 22 Dec 2026.
 
 YUNA阿尘 is an experimental and club artist based in China, with 7 gigs on soundcheck across London and Manchester. Often billed alongside DJ-FROGATTACK, DuoduoIsShine and Zinger. Next up: Yes, Manchester on Tue 22 Dec.
 
@@ -23,4 +23,4 @@ YUNA阿尘 is an experimental and club artist based in China, with 7 gigs on sou
 
 DJ-FROGATTACK, DuoduoIsShine, Zinger
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuna-ch/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuna-ch/)*

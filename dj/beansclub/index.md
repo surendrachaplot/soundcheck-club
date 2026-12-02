@@ -1,14 +1,13 @@
 # beansclub
 
-beansclub is a Breakcore and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Forestlimit, Tokyo on Wed, 2 Dec 2026.
+beansclub is a Breakcore and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tuff Club, Singapore on Fri, 11 Dec 2026.
 
-beansclub is a breakcore and bass artist based in Singapore, with 17 gigs on soundcheck across Birmingham, London, Manchester and Singapore and 1 more. Often billed alongside LUNAx3, dreamloader and Mervin Wong. Next up: Forestlimit, Tokyo on Wed 2 Dec.
+beansclub is a breakcore and bass artist based in Singapore, with 17 gigs on soundcheck across Birmingham, London, Manchester and Singapore and 1 more. Often billed alongside LUNAx3, dreamloader and Mervin Wong. Next up: Tuff Club, Singapore on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Forestlimit | Tokyo |
 | Fri, 11 Dec 2026 | Tuff Club | Singapore |
 
 ## Recently played
@@ -26,4 +25,4 @@ beansclub is a breakcore and bass artist based in Singapore, with 17 gigs on sou
 
 LUNAx3, dreamloader, Mervin Wong
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beansclub/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beansclub/)*

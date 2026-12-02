@@ -1,8 +1,8 @@
 # Hugel
 
-Hugel is a House and Afro House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - CASA NEOS, Miami on Sun, 6 Dec 2026.
+Hugel is a House and Afro House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - CASA NEOS, Miami on Sun, 6 Dec 2026.
 
-Hugel is a house and afro house artist based in France, with 157 gigs on soundcheck across Amsterdam, Athens, Atlanta and Auckland and 48 more. Often billed alongside Miss Monique, Juany Bravo and FISHER. Next up: TBA - CASA NEOS, Miami on Sun 6 Dec.
+Hugel is a house and afro house artist based in France, with 158 gigs on soundcheck across Amsterdam, Athens, Atlanta and Auckland and 48 more. Often billed alongside Miss Monique, Juany Bravo and FISHER. Next up: TBA - CASA NEOS, Miami on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Hugel is a house and afro house artist based in France, with 157 gigs on soundch
 | Sun, 6 Dec 2026 | TBA - CASA NEOS | Miami |
 | Fri, 18 Dec 2026 | District Arena at Terraform | Bangalore |
 | Sat, 30 Jan 2027 | Savaya Bali | Bali |
+| Wed, 3 Feb 2027 | Zumana Bali | Bali |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Hugel is a house and afro house artist based in France, with 157 gigs on soundch
 
 Miss Monique, Juany Bravo, FISHER
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hugel/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hugel/)*

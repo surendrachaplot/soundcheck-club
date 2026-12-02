@@ -1,6 +1,6 @@
 # BELLA (NL)
 
-BELLA (NL) is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at CLUB RAUM, Amsterdam on Sat, 5 Dec 2026.
+BELLA (NL) is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at CLUB RAUM, Amsterdam on Sat, 5 Dec 2026.
 
 BELLA (NL) is a house and techno artist based in Netherlands, with 160 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 20 more. Often billed alongside Boris Coelman, TINS and KALLE (NL). Next up: CLUB RAUM, Amsterdam on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ BELLA (NL) is a house and techno artist based in Netherlands, with 160 gigs on s
 
 Boris Coelman, TINS, KALLE (NL)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bella-nl/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bella-nl/)*

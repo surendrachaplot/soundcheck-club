@@ -1,6 +1,6 @@
 # Reydel
 
-Reydel is a Deep House and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Do Not Sit On The Furniture, Miami on Thu, 10 Dec 2026.
+Reydel is a Deep House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Do Not Sit On The Furniture, Miami on Thu, 10 Dec 2026.
 
 Reydel is a deep house and house artist based in United States of America, with 5 gigs on soundcheck across Miami. Often billed alongside Marco Neves, Meeshy and Patafunk. Next up: Do Not Sit On The Furniture, Miami on Thu 10 Dec.
 
@@ -21,4 +21,4 @@ Reydel is a deep house and house artist based in United States of America, with 
 
 Marco Neves, Meeshy, Patafunk
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reydel/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reydel/)*

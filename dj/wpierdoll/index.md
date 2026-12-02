@@ -1,14 +1,15 @@
 # WPIERDOLL
 
-WPIERDOLL is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Noce KRK, Krakow on Fri, 18 Dec 2026.
+WPIERDOLL is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Noce KRK, Krakow on Fri, 18 Dec 2026.
 
-WPIERDOLL is a techno and hardcore artist based in Poland, with 2 gigs on soundcheck across Krakow. Often billed alongside AB, Monica Gash and ROB NØX. Next up: Noce KRK, Krakow on Fri 18 Dec.
+WPIERDOLL is a techno and hardcore artist based in Poland, with 3 gigs on soundcheck across Krakow. Often billed alongside 2LAV, AB and Adnable. Next up: Noce KRK, Krakow on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Noce KRK | Krakow |
+| Thu, 31 Dec 2026 | Noce KRK | Krakow |
 
 ## Recently played
 
@@ -16,6 +17,6 @@ WPIERDOLL is a techno and hardcore artist based in Poland, with 2 gigs on soundc
 
 ## Shares bills with
 
-AB, Monica Gash, ROB NØX
+2LAV, AB, Adnable
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wpierdoll/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wpierdoll/)*

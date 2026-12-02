@@ -1,14 +1,15 @@
 # K-LONE
 
-K-LONE is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Carreglwyd Estate, West-wales on Thu, 10 Jun 2027.
+K-LONE is a House and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Carreglwyd Estate, West-wales on Thu, 10 Jun 2027.
 
-K-LONE is a house and bass artist based in United Kingdom, with 68 gigs on soundcheck across Amsterdam, Auckland, Berlin and Brighton and 17 more. Often billed alongside Facta, Jorg Kuning and Yushh. Next up: Carreglwyd Estate, West Wales on Thu 10 Jun.
+K-LONE is a house and bass artist based in United Kingdom, with 69 gigs on soundcheck across Amsterdam, Auckland, Berlin and Brighton and 17 more. Often billed alongside Facta, EMA and Jorg Kuning. Next up: Carreglwyd Estate, West Wales on Thu 10 Jun.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 10 Jun 2027 | Carreglwyd Estate | West-wales |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ K-LONE is a house and bass artist based in United Kingdom, with 68 gigs on sound
 
 ## Shares bills with
 
-Facta, Jorg Kuning, Yushh
+Facta, EMA (1), Jorg Kuning
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/k-lone-uk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/k-lone-uk/)*

@@ -1,6 +1,6 @@
 # Craig Gonzalez
 
-Craig Gonzalez is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tangent Gallery, Detroit on Thu, 31 Dec 2026.
+Craig Gonzalez is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tangent Gallery, Detroit on Thu, 31 Dec 2026.
 
 Craig Gonzalez is a techno and house artist based in United States of America, with 74 gigs on soundcheck across Berlin, Chicago, Cleveland and Detroit and 4 more. Often billed alongside DJ SPHiNX, Erika and Patrick Russell. Next up: Tangent Gallery, Detroit on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Craig Gonzalez is a techno and house artist based in United States of America, w
 
 DJ SPHiNX, Erika, Patrick Russell
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/craiggonzalez/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/craiggonzalez/)*

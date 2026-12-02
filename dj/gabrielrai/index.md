@@ -1,6 +1,6 @@
 # Gabriel Rai
 
-Gabriel Rai is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Starlane Pizza Bar, London on Sun, 6 Dec 2026.
+Gabriel Rai is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Starlane Pizza Bar, London on Sun, 6 Dec 2026.
 
 Gabriel Rai is a house and techno artist based in United Kingdom, with 42 gigs on soundcheck across Bangkok, Berlin, Ibiza and Leeds and 7 more. Often billed alongside Craig Richards, Olita (UK) and Bobby.. Next up: Starlane Pizza Bar, London on Sun 6 Dec.
 
@@ -27,4 +27,4 @@ Gabriel Rai is a house and techno artist based in United Kingdom, with 42 gigs o
 
 Craig Richards, Olita (UK), Bobby.
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabrielrai/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabrielrai/)*

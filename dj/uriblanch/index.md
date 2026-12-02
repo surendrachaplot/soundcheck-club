@@ -1,13 +1,14 @@
 # UriBlanch
 
-UriBlanch is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Yellow House, Amsterdam on Fri, 4 Dec 2026.
+UriBlanch is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Yellow House, Amsterdam on Fri, 4 Dec 2026.
 
-UriBlanch is a house and minimal artist based in Netherlands, with 10 gigs on soundcheck across Amsterdam and Barcelona. Often billed alongside Niklas Becher, ANNASNEL and Lidia Lo. Next up: Yellow House, Amsterdam on Fri 4 Dec.
+UriBlanch is a house and minimal artist based in Netherlands, with 11 gigs on soundcheck across Amsterdam and Barcelona. Often billed alongside Niklas Becher, ANNASNEL and Lidia Lo. Next up: Yellow House, Amsterdam on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Yellow House | Amsterdam |
 | Fri, 4 Dec 2026 | Yellow House | Amsterdam |
 
 ## Recently played
@@ -25,4 +26,4 @@ UriBlanch is a house and minimal artist based in Netherlands, with 10 gigs on so
 
 Niklas Becher, ANNASNEL, Lidia Lo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uriblanch/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uriblanch/)*

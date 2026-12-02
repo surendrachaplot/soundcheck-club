@@ -1,8 +1,8 @@
 # FOLD
 
-FOLD is a music venue in London with 22 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Cabin Fever: Sonja Moonear, XDB b2b PLO Man" on Fri, 4 Dec 2026.
+FOLD is a music venue in London with 24 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Cabin Fever: Sonja Moonear, XDB b2b PLO Man" on Fri, 4 Dec 2026.
 
-FOLD is a music venue in London listed on soundcheck. 22 upcoming gigs, with line-ups including Aaron Liberator, adobeprincess, Amelia Holt and Architectural and 2 more. See dates, start times and who's playing. Gillian House, Stephenson St, London E16 4SA, UK.
+FOLD is a music venue in London listed on soundcheck. 24 upcoming gigs, with line-ups including Aaron Liberator, adobeprincess, Amelia Holt and Architectural and 2 more. See dates, start times and who's playing. Gillian House, Stephenson St, London E16 4SA, UK.
 
 ## What's on
 
@@ -23,4 +23,4 @@ FOLD is a music venue in London listed on soundcheck. 22 upcoming gigs, with lin
 
 Gillian House, Stephenson St, London E16 4SA, UK, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/fold/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/fold/)*

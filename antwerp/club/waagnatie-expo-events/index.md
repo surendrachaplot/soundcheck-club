@@ -1,6 +1,6 @@
 # Waagnatie Expo & Events
 
-Waagnatie Expo & Events is a music venue in Antwerp with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Magnifik Waagnatie 2026" on Sat, 26 Dec 2026.
+Waagnatie Expo & Events is a music venue in Antwerp with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Magnifik Waagnatie 2026" on Sat, 26 Dec 2026.
 
 Waagnatie Expo & Events is a music venue in Antwerp listed on soundcheck. 1 upcoming gig, with line-ups including AJNA and Samm (BE). See dates, start times and who's playing. Rijnkaai 150, 2000 Antwerpen.
 
@@ -14,4 +14,4 @@ Waagnatie Expo & Events is a music venue in Antwerp listed on soundcheck. 1 upco
 
 Rijnkaai 150, 2000 Antwerpen, Antwerp
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/antwerp/club/waagnatie-expo-events/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/antwerp/club/waagnatie-expo-events/)*

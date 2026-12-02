@@ -1,6 +1,6 @@
 # Cakeshop
 
-Cakeshop is a music venue in Seoul with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Cakeshop PRESENTS: Cult Member" on Fri, 4 Dec 2026.
+Cakeshop is a music venue in Seoul with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Cakeshop PRESENTS: Cult Member" on Fri, 4 Dec 2026.
 
 Cakeshop is a music venue in Seoul listed on soundcheck. 7 upcoming gigs, with line-ups including 1OO1O, August, bojvck and Cult Member and 2 more. See dates, start times and who's playing. 34-16 Itaewon-dong (134 Itaewon-ro), Yongsan-gu, Seoul, South Korea ‎.
 
@@ -20,4 +20,4 @@ Cakeshop is a music venue in Seoul listed on soundcheck. 7 upcoming gigs, with l
 
 34-16 Itaewon-dong (134 Itaewon-ro), Yongsan-gu, Seoul, South Korea ‎, Seoul
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/cakeshop/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/cakeshop/)*

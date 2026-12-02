@@ -1,14 +1,15 @@
 # Greg Brockmann
 
-Greg Brockmann is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at NUMBER 90 LONDON, London on Sat, 5 Dec 2026.
+Greg Brockmann is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at NUMBER 90 LONDON, London on Sat, 5 Dec 2026.
 
-Greg Brockmann is a techno and house artist based in United Kingdom, with 42 gigs on soundcheck across Barcelona and London. Often billed alongside Sam Bangura, Jeneva and Katya. Next up: NUMBER 90 LONDON, London on Sat 5 Dec.
+Greg Brockmann is a techno and house artist based in United Kingdom, with 43 gigs on soundcheck across Barcelona and London. Often billed alongside Sam Bangura, Jeneva and Katya. Next up: NUMBER 90 LONDON, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | NUMBER 90 LONDON | London |
+| Sun, 27 Dec 2026 | Living Womb | London |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Greg Brockmann is a techno and house artist based in United Kingdom, with 42 gig
 
 Sam Bangura, Jeneva, Katya
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gregbrockmann/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gregbrockmann/)*

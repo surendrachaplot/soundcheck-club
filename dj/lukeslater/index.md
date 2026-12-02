@@ -1,6 +1,6 @@
 # Luke Slater
 
-Luke Slater is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at SWG3, Glasgow on Sun, 27 Dec 2026.
+Luke Slater is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SWG3, Glasgow on Sun, 27 Dec 2026.
 
 Luke Slater is a techno and house artist based in United Kingdom, with 133 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belgrade and 47 more. Often billed alongside JakoJako, Steffi and Fadi Mohem. Next up: SWG3, Glasgow on Sun 27 Dec.
 
@@ -28,4 +28,4 @@ Luke Slater is a techno and house artist based in United Kingdom, with 133 gigs 
 
 JakoJako, Steffi, Fadi Mohem
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukeslater/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukeslater/)*

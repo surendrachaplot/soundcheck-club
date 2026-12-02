@@ -1,6 +1,6 @@
 # RHAPSODIE
 
-RHAPSODIE is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Delgalleria - Espa, Helsinki on Sat, 5 Dec 2026.
+RHAPSODIE is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Delgalleria - Espa, Helsinki on Sat, 5 Dec 2026.
 
 RHAPSODIE is a techno and trance artist based in Germany, with 25 gigs on soundcheck across Amsterdam, Berlin, Geneva and Helsinki. Often billed alongside DJ Jordan, Charlotte Lion and Vero_. Next up: Delgalleria - Espa, Helsinki on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ RHAPSODIE is a techno and trance artist based in Germany, with 25 gigs on soundc
 
 DJ Jordan, Charlotte Lion, Vero_
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rhapsodie/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rhapsodie/)*

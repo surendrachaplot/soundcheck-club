@@ -1,6 +1,6 @@
 # Nari (2)
 
-Nari (2) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Enter Shibuya, Tokyo on Sat, 5 Dec 2026.
+Nari (2) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Enter Shibuya, Tokyo on Sat, 5 Dec 2026.
 
 Nari is a house and techno artist based in Japan, with 127 gigs on soundcheck across Amsterdam, Kyoto, New York City and Osaka and 3 more. Often billed alongside KOTSU, DNG and r1ku. Next up: Enter Shibuya, Tokyo on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Nari is a house and techno artist based in Japan, with 127 gigs on soundcheck ac
 
 KOTSU, DNG (1), r1ku
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nari-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nari-2/)*

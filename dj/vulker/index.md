@@ -1,6 +1,6 @@
 # Vulker
 
-Vulker is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Republik Club, Madrid on Fri, 4 Dec 2026.
+Vulker is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Republik Club, Madrid on Fri, 4 Dec 2026.
 
 Vulker is a techno and trance artist based in Spain, with 60 gigs on soundcheck across Madrid. Often billed alongside Gueparda, alguien and DJ2OYCE. Next up: Republik Club, Madrid on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Vulker is a techno and trance artist based in Spain, with 60 gigs on soundcheck 
 
 Gueparda, alguien, DJ2OYCE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vulker/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vulker/)*

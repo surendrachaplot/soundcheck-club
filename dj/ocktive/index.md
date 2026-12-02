@@ -1,6 +1,6 @@
 # OCKTIVE
 
-OCKTIVE is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 33/45 Club, Valencia on Sat, 19 Dec 2026.
+OCKTIVE is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 33/45 Club, Valencia on Sat, 19 Dec 2026.
 
 OCKTIVE is an electronica and techno artist based in Spain, with 24 gigs on soundcheck across Madrid and Valencia. Often billed alongside Gleezy, AlesaDJ and Nau Leone. Next up: 33/45 Club, Valencia on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ OCKTIVE is an electronica and techno artist based in Spain, with 24 gigs on soun
 
 Gleezy, AlesaDJ, Nau Leone
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ocktive/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ocktive/)*

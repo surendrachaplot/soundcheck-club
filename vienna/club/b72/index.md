@@ -1,6 +1,6 @@
 # B72
 
-B72 is a music venue in Vienna with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Shuttle Service by Non Funxion" on Fri, 11 Dec 2026.
+B72 is a music venue in Vienna with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Shuttle Service by Non Funxion" on Fri, 11 Dec 2026.
 
 B72 is a music venue in Vienna listed on soundcheck. 1 upcoming gig, with line-ups including DIM T. and Yanther. See dates, start times and who's playing. Hernalser Gürtel 72-73, 1080 Wien, Austria.
 
@@ -14,4 +14,4 @@ B72 is a music venue in Vienna listed on soundcheck. 1 upcoming gig, with line-u
 
 Hernalser Gürtel 72-73, 1080 Wien, Austria, Vienna
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/b72/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/b72/)*

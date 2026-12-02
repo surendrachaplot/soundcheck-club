@@ -1,6 +1,6 @@
 # Silverlining
 
-Silverlining is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at NUMBER 90 LONDON, London on Sat, 5 Dec 2026.
+Silverlining is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at NUMBER 90 LONDON, London on Sat, 5 Dec 2026.
 
 Silverlining is a house and tech house artist based in United Kingdom, with 112 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Barcelona and 27 more. Often billed alongside 3 Minds, Sueezo and Trixie (UK). Next up: NUMBER 90 LONDON, London on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Silverlining is a house and tech house artist based in United Kingdom, with 112 
 
 3 Minds, Sueezo, Trixie (UK)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/silverlining/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/silverlining/)*

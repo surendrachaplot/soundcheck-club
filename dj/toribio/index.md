@@ -1,13 +1,14 @@
 # Toribio
 
-Toribio is a House and Disco artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TV Lounge, Detroit on Sat, 5 Dec 2026.
+Toribio is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at UMA Lounge bar, Miami on Wed, 2 Dec 2026.
 
-Toribio is a house and disco artist based in United States of America, with 238 gigs on soundcheck across Amsterdam, Athens, Atlanta and Barcelona and 24 more. Often billed alongside Mickey Perez, Love Injection and Guthrie. Next up: TV Lounge, Detroit on Sat 5 Dec.
+Toribio is a house and disco artist based in United States of America, with 239 gigs on soundcheck across Amsterdam, Athens, Atlanta and Barcelona and 24 more. Often billed alongside Mickey Perez, Love Injection and Guthrie. Next up: UMA Lounge bar, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 2 Dec 2026 | UMA Lounge bar | Miami |
 | Sat, 5 Dec 2026 | TV Lounge | Detroit |
 | Sat, 12 Dec 2026 | H0L0 | New York City |
 | Sun, 20 Dec 2026 | Nowadays | New York City |
@@ -29,4 +30,4 @@ Toribio is a house and disco artist based in United States of America, with 238 
 
 Mickey Perez, Love Injection, Guthrie
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toribio/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toribio/)*

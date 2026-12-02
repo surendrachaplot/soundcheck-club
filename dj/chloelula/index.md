@@ -1,6 +1,6 @@
 # Chloe Lula
 
-Chloe Lula is a Techno and Experimental artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Renate, Berlin on Fri, 4 Dec 2026.
+Chloe Lula is a Techno and Experimental artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Fri, 4 Dec 2026.
 
 Chloe Lula is a techno and experimental artist based in Germany, with 17 gigs on soundcheck across Barcelona, Belgrade, Berlin and Bologna and 1 more. Often billed alongside Ireen Amnes, Barbara Preisinger and DAHRAXT. Next up: Renate, Berlin on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Chloe Lula is a techno and experimental artist based in Germany, with 17 gigs on
 
 Ireen Amnes, Barbara Preisinger, DAHRAXT
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chloelula/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chloelula/)*

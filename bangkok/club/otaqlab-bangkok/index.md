@@ -1,17 +1,17 @@
 # Otaqlab Bangkok
 
-Otaqlab Bangkok is a music venue in Bangkok with 1 upcoming gig listed on soundcheck as of Sat, 21 Nov 2026. The next is "Ukemi Records presents: DOJO 道場" on Sat, 21 Nov 2026.
+Otaqlab Bangkok is a music venue in Bangkok with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "ye5ye5 FNORD" on Fri, 4 Dec 2026.
 
-Otaqlab Bangkok is a music venue in Bangkok listed on soundcheck. 1 upcoming gig, with line-ups including DJ Dragon and Gishiyama. See dates, start times and who's playing. 490/2 Phahoyothin Road Samsen Subdistrict Phaya Thai District, Bangkok 10400.
+Otaqlab Bangkok is a music venue in Bangkok listed on soundcheck. 1 upcoming gig, with line-ups including DukeDumb, Dysnomia Tinkers and Krokakai. See dates, start times and who's playing. 490/2 Phahoyothin Road Samsen Subdistrict Phaya Thai District, Bangkok 10400.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 21 Nov 2026 | Ukemi Records presents: DOJO 道場 | DJ Dragon, Gishiyama |
+| Fri, 4 Dec 2026 | ye5ye5 FNORD | DukeDumb, Dysnomia Tinkers, Krokakai |
 
 ## Address
 
 490/2 Phahoyothin Road Samsen Subdistrict Phaya Thai District, Bangkok 10400, Bangkok
 
-*Updated Sat, 21 Nov 2026 · source: [soundcheck](https://soundcheck.club/bangkok/club/otaqlab-bangkok/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/bangkok/club/otaqlab-bangkok/)*

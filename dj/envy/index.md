@@ -1,8 +1,8 @@
 # EN:VY
 
-EN:VY is a Drum & Bass and Dubstep artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Grelle Forelle, Vienna on Sat, 12 Dec 2026.
+EN:VY is a Drum & Bass and Dubstep artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Grelle Forelle, Vienna on Sat, 12 Dec 2026.
 
-EN:VY is a drum & bass and dubstep artist based in Ukraine, with 34 gigs on soundcheck across Auckland, Bristol, Ghent and London and 12 more. Often billed alongside Enei, Kasra and Kyrist. Next up: Grelle Forelle, Vienna on Sat 12 Dec.
+EN:VY is a drum & bass and dubstep artist based in Ukraine, with 35 gigs on soundcheck across Auckland, Bristol, Ghent and London and 12 more. Often billed alongside Enei, Kasra and Kyrist. Next up: Grelle Forelle, Vienna on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ EN:VY is a drum & bass and dubstep artist based in Ukraine, with 34 gigs on soun
 | Sat, 12 Dec 2026 | Grelle Forelle | Vienna |
 | Sat, 6 Feb 2027 | Clock Factory | Bristol |
 | Sat, 6 Feb 2027 | The Cause | London |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ EN:VY is a drum & bass and dubstep artist based in Ukraine, with 34 gigs on soun
 
 Enei, Kasra, Kyrist
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/envy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/envy/)*

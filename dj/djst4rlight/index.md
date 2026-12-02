@@ -1,6 +1,6 @@
 # djst4rlight
 
-djst4rlight is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mikropol, Berlin on Sat, 16 Jan 2027.
+djst4rlight is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mikropol, Berlin on Sat, 16 Jan 2027.
 
 djst4rlight is a trance and techno artist based in Germany, with 20 gigs on soundcheck across Berlin and Brandenburg. Often billed alongside maedchenballern, 4NOUK and Ace9. Next up: Mikropol, Berlin on Sat 16 Jan.
 
@@ -25,4 +25,4 @@ djst4rlight is a trance and techno artist based in Germany, with 20 gigs on soun
 
 maedchenballern, 4NOUK, Ace9
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djst4rlight/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djst4rlight/)*

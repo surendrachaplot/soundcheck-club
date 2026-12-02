@@ -1,6 +1,6 @@
 # FrEaKyNoRiKy
 
-FrEaKyNoRiKy is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at R Lounge, Tokyo on Sat, 9 Jan 2027.
+FrEaKyNoRiKy is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at R Lounge, Tokyo on Sat, 9 Jan 2027.
 
 FrEaKyNoRiKy is a techno and breakbeat artist based in Japan, with 60 gigs on soundcheck across Edinburgh, Frankfurt, London and Montreal and 4 more. Often billed alongside VÏVÏ, M.I.O and 7e. Next up: R Lounge, Tokyo on Sat 9 Jan.
 
@@ -25,4 +25,4 @@ FrEaKyNoRiKy is a techno and breakbeat artist based in Japan, with 60 gigs on so
 
 VÏVÏ, M.I.O, 7e
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/freakynoriky/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/freakynoriky/)*

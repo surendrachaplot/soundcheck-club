@@ -1,6 +1,6 @@
 # Interval - Milion [NL] (3 Hours) at Glamorama
 
-Interval - Milion [NL] (3 Hours) at Glamorama on Fri 4 Dec, Melbourne. 1 artist: Milion. Progressive House and Garage. See the line-up on soundcheck.
+Interval - Milion [NL] (3 Hours) at Glamorama on Fri 4 Dec, Melbourne. 2 artists: Milion and Vynes. Progressive House and Garage. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,5 +11,6 @@ Interval - Milion [NL] (3 Hours) at Glamorama on Fri 4 Dec, Melbourne. 1 artist:
 ## Line-up
 
 - Milion
+- Vynes
 
 *Source: [soundcheck](https://soundcheck.club/e/2584495-interval-milion-nl-3-hours-at-glamorama/)*

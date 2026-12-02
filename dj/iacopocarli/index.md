@@ -1,6 +1,6 @@
 # Iacopo Carli
 
-Iacopo Carli is a electronic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tempio del Futuro Perduto, Milan on Sat, 26 Dec 2026.
+Iacopo Carli is a electronic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tempio del Futuro Perduto, Milan on Sat, 26 Dec 2026.
 
 Iacopo Carli is an electronic artist based in Italy, with 24 gigs on soundcheck across Milan. Often billed alongside Marthial, Kora Lyssa and cccre. Next up: Tempio del Futuro Perduto, Milan on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Iacopo Carli is an electronic artist based in Italy, with 24 gigs on soundcheck 
 
 Marthial, Kora Lyssa, cccre
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iacopocarli/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iacopocarli/)*

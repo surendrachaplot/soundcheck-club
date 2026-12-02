@@ -1,14 +1,15 @@
 # Lorna Clarkson
 
-Lorna Clarkson is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Sydney on Sat, 12 Dec 2026.
+Lorna Clarkson is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Sat, 12 Dec 2026.
 
-Lorna Clarkson is a house and techno artist based in Australia, with 27 gigs on soundcheck across Sydney. Often billed alongside Kato, Simon Caldwell and Annabelle Gaspar. Next up: TBA, Sydney on Sat 12 Dec.
+Lorna Clarkson is a house and techno artist based in Australia, with 28 gigs on soundcheck across Sydney. Often billed alongside Kato, Simon Caldwell and Annabelle Gaspar. Next up: TBA, Sydney on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | TBA | Sydney |
+| Fri, 1 Jan 2027 | Oxford Art Factory | Sydney |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Lorna Clarkson is a house and techno artist based in Australia, with 27 gigs on 
 
 Kato, Simon Caldwell, Annabelle Gaspar
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lornaclarkson/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lornaclarkson/)*

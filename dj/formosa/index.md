@@ -1,8 +1,8 @@
 # Formosa
 
-Formosa is a Techno and Italo Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Spirit, Pittsburgh on Fri, 18 Dec 2026.
+Formosa is a Techno and Italo Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Spirit, Pittsburgh on Fri, 18 Dec 2026.
 
-Formosa is a techno and italo disco artist based in United States of America, with 8 gigs on soundcheck across New York City and Pittsburgh. Often billed alongside Jellyfish, Ricky Mawzlin and Veronica Vasicka. Next up: Spirit, Pittsburgh on Fri 18 Dec.
+Formosa is a techno and italo disco artist based in United States of America, with 9 gigs on soundcheck across New York City and Pittsburgh. Often billed alongside Jellyfish, Ricky Mawzlin and Veronica Vasicka. Next up: Spirit, Pittsburgh on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Formosa is a techno and italo disco artist based in United States of America, wi
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Spirit | Pittsburgh |
 | Sat, 19 Dec 2026 | Collapse | Pittsburgh |
+| Fri, 1 Jan 2027 | Hot Mass | Pittsburgh |
 
 ## Recently played
 
@@ -24,4 +25,4 @@ Formosa is a techno and italo disco artist based in United States of America, wi
 
 Jellyfish, Ricky Mawzlin, Veronica Vasicka
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/formosa/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/formosa/)*

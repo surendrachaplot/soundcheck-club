@@ -1,14 +1,15 @@
 # P errine
 
-P errine is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
+P errine is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
 
-P errine is a techno and house artist based in France, with 46 gigs on soundcheck across Berlin, Hamburg, Lyon and Marseille and 2 more. Often billed alongside Axel Blanc, IMA:R and Pablo Valentino. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
+P errine is a techno and house artist based in France, with 47 gigs on soundcheck across Berlin, Hamburg, Lyon and Marseille and 2 more. Often billed alongside Axel Blanc, IMA:R and MALUGI. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 9 Dec 2026 | TBA - Lyon - Confluence | Lyon |
+| Sat, 12 Dec 2026 | La Sucrière | Lyon |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ P errine is a techno and house artist based in France, with 46 gigs on soundchec
 
 ## Shares bills with
 
-Axel Blanc, IMA:R, Pablo Valentino
+Axel Blanc, IMA:R, MALUGI
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/perrine-fr/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/perrine-fr/)*

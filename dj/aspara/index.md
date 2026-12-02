@@ -1,14 +1,15 @@
 # Aspara
 
-Aspara is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at West Harlem, Kyoto on Sat, 12 Dec 2026.
+Aspara is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at West Harlem, Kyoto on Sat, 12 Dec 2026.
 
-Aspara is a techno and house artist based in Japan, with 41 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside imazutsubasa, Ryogo and ntank. Next up: West Harlem, Kyoto on Sat 12 Dec.
+Aspara is a techno and house artist based in Japan, with 42 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside Ryogo, imazutsubasa and E.O.U. Next up: West Harlem, Kyoto on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | West Harlem | Kyoto |
+| Fri, 25 Dec 2026 | Chika-Ikkai | Osaka |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Aspara is a techno and house artist based in Japan, with 41 gigs on soundcheck a
 
 ## Shares bills with
 
-imazutsubasa, Ryogo, ntank
+Ryogo, imazutsubasa, E.O.U
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aspara/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aspara/)*

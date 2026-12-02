@@ -1,13 +1,14 @@
 # TRIXXI
 
-TRIXXI is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hangar48 Club, Madrid on Thu, 31 Dec 2026.
+TRIXXI is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Under Bridge Madrid, Madrid on Sat, 12 Dec 2026.
 
-TRIXXI is a techno and house artist based in Argentina, with 25 gigs on soundcheck across Madrid. Often billed alongside Tucu (Tucu), Alexis mayer and Brisa Then. Next up: Hangar48 Club, Madrid on Thu 31 Dec.
+TRIXXI is a techno and house artist based in Argentina, with 26 gigs on soundcheck across Madrid. Often billed alongside Tucu (Tucu), Brisa Then and Alexis mayer. Next up: Under Bridge Madrid, Madrid on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | Under Bridge Madrid | Madrid |
 | Thu, 31 Dec 2026 | Hangar48 Club | Madrid |
 | Fri, 1 Jan 2027 | Hangar48 Club | Madrid |
 
@@ -24,6 +25,6 @@ TRIXXI is a techno and house artist based in Argentina, with 25 gigs on soundche
 
 ## Shares bills with
 
-Tucu (Tucu), Alexis mayer, Brisa Then
+Tucu (Tucu), Brisa Then, Alexis mayer
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trixxi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trixxi/)*

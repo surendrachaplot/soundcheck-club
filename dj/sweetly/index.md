@@ -1,6 +1,6 @@
 # Sweetly
 
-Sweetly is a Jungle and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Amber's, Manchester on Fri, 29 Jan 2027.
+Sweetly is a Jungle and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Amber's, Manchester on Fri, 29 Jan 2027.
 
 Sweetly is a jungle and drum & bass artist based in United Kingdom, with 29 gigs on soundcheck across Bristol, Leeds, Liverpool and London and 1 more. Often billed alongside Amelia Leigh, Simmo. and Betsy Mae. Next up: Amber's, Manchester on Fri 29 Jan.
 
@@ -26,4 +26,4 @@ Sweetly is a jungle and drum & bass artist based in United Kingdom, with 29 gigs
 
 Amelia Leigh, Simmo., Betsy Mae
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sweetly/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sweetly/)*

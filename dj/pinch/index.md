@@ -1,13 +1,14 @@
 # Pinch
 
-Pinch is a Dubstep and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Strange Brew, Bristol on Sat, 12 Dec 2026.
+Pinch is a Dubstep and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cu, London on Wed, 9 Dec 2026.
 
-Pinch is a dubstep and techno artist based in United Kingdom, with 58 gigs on soundcheck across Amsterdam, Berlin, Bristol and Bucharest and 15 more. Often billed alongside SGT Pokes, Beatrice M. and Yushh. Next up: Strange Brew, Bristol on Sat 12 Dec.
+Pinch is a dubstep and techno artist based in United Kingdom, with 59 gigs on soundcheck across Amsterdam, Berlin, Bristol and Bucharest and 15 more. Often billed alongside SGT Pokes, Beatrice M. and Yushh. Next up: Cu, London on Wed 9 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 9 Dec 2026 | Cu | London |
 | Sat, 12 Dec 2026 | Strange Brew | Bristol |
 | Fri, 29 Jan 2027 | Tresor / Globus | Berlin |
 
@@ -26,4 +27,4 @@ Pinch is a dubstep and techno artist based in United Kingdom, with 58 gigs on so
 
 SGT Pokes, Beatrice M., Yushh
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pinch/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pinch/)*

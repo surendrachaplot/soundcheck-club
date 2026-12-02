@@ -1,6 +1,6 @@
 # MINITEL //////////////// at Republik Club
 
-MINITEL //////////////// at Republik Club on Fri 4 Dec, Madrid. 2 artists: alguien and Vulker. Techno. See the line-up on soundcheck.
+MINITEL //////////////// at Republik Club on Fri 4 Dec, Madrid. 3 artists: alguien, ROBERTINOC and Vulker. Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,6 +11,7 @@ MINITEL //////////////// at Republik Club on Fri 4 Dec, Madrid. 2 artists: algui
 ## Line-up
 
 - alguien
+- ROBERTINOC
 - Vulker
 
 *Source: [soundcheck](https://soundcheck.club/e/2597405-minitel-at-republik-club/)*

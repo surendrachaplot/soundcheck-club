@@ -1,6 +1,6 @@
 # SØA (1)
 
-SØA (1) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at OIL Club, Shenzhen on Fri, 15 Jan 2027.
+SØA (1) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OIL Club, Shenzhen on Fri, 15 Jan 2027.
 
 SØA is a techno and trance artist based in China, with 88 gigs on soundcheck across Beijing, Shanghai and Shenzhen. Often billed alongside W.X.M, Skögul and S.M.S.H. Next up: OIL Club, Shenzhen on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ SØA is a techno and trance artist based in China, with 88 gigs on soundcheck ac
 
 W.X.M, Skögul, S.M.S.H
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soa-1/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soa-1/)*

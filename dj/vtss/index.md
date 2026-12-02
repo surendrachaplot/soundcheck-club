@@ -1,6 +1,6 @@
 # VTSS
 
-VTSS is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Preston Warehouse, Melbourne on Fri, 4 Dec 2026.
+VTSS is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Preston Warehouse, Melbourne on Fri, 4 Dec 2026.
 
 VTSS is a techno and house artist based in Poland, with 205 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 70 more. Often billed alongside I Hate Models, Patrick Mason and KI/KI. Next up: Preston Warehouse, Melbourne on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ VTSS is a techno and house artist based in Poland, with 205 gigs on soundcheck a
 
 I Hate Models, Patrick Mason, KI/KI
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vtss/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vtss/)*

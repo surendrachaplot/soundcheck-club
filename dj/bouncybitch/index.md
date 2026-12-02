@@ -1,14 +1,15 @@
 # Bouncy Bitch
 
-Bouncy Bitch is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Schrotty, Cologne on Sat, 5 Dec 2026.
+Bouncy Bitch is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Schrotty, Cologne on Sat, 5 Dec 2026.
 
-Bouncy Bitch is a techno and trance artist based in Germany, with 26 gigs on soundcheck across Berlin, Cologne, Hamburg and London. Often billed alongside Pamela Rave, Ferrand and SUITSIDE. Next up: Schrotty, Cologne on Sat 5 Dec.
+Bouncy Bitch is a techno and trance artist based in Germany, with 27 gigs on soundcheck across Barcelona, Berlin, Cologne and Hamburg and 1 more. Often billed alongside Pamela Rave, Ferrand and SUITSIDE. Next up: Schrotty, Cologne on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Schrotty | Cologne |
+| Sat, 5 Dec 2026 | Parc del Fòrum | Barcelona |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Bouncy Bitch is a techno and trance artist based in Germany, with 26 gigs on sou
 
 Pamela Rave, Ferrand, SUITSIDE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bouncybitch/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bouncybitch/)*

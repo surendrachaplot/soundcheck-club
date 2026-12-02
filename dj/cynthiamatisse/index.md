@@ -1,6 +1,6 @@
 # Cynthia Matisse
 
-Cynthia Matisse is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 2 Dec 2026.
+Cynthia Matisse is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 2 Dec 2026.
 
 Cynthia Matisse is a techno and house artist, with 23 gigs on soundcheck across Berlin, Bremen, Dortmund / Essen and Hamburg and 4 more. Often billed alongside Submod, Traxx Jr and BIGALKE. Next up: Tresor / Globus, Berlin on Wed 2 Dec.
 
@@ -27,4 +27,4 @@ Cynthia Matisse is a techno and house artist, with 23 gigs on soundcheck across 
 
 Submod, Traxx Jr, BIGALKE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cynthiamatisse/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cynthiamatisse/)*

@@ -1,6 +1,6 @@
 # CGM - Club Giovanile Milano
 
-CGM - Club Giovanile Milano is a music venue in Milan with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "CGM presenta: Club Giovedì" on Thu, 3 Dec 2026.
+CGM - Club Giovanile Milano is a music venue in Milan with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "CGM presenta: Club Giovedì" on Thu, 3 Dec 2026.
 
 CGM - Club Giovanile Milano is a music venue in Milan listed on soundcheck. 6 upcoming gigs, with line-ups including Bordello Soundsystem, CRHERZ, Dalila (ES) and Daniele Umore and 2 more. See dates, start times and who's playing. Via Antonio Raimondi, 15, 20156 Milano MI, Italy.
 
@@ -19,4 +19,4 @@ CGM - Club Giovanile Milano is a music venue in Milan listed on soundcheck. 6 up
 
 Via Antonio Raimondi, 15, 20156 Milano MI, Italy, Milan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/milan/club/cgm-club-giovanile-milano/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/milan/club/cgm-club-giovanile-milano/)*

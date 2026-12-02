@@ -1,14 +1,13 @@
 # TAT2K
 
-TAT2K is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Numm, Tokyo on Wed, 2 Dec 2026.
+TAT2K is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Numm, Tokyo on Sun, 6 Dec 2026.
 
-TAT2K is a house and techno artist based in Japan, with 138 gigs on soundcheck across Seoul and Tokyo. Often billed alongside TKS1T, Da Yama and Issyo. Next up: Numm, Tokyo on Wed 2 Dec.
+TAT2K is a house and techno artist based in Japan, with 138 gigs on soundcheck across Seoul and Tokyo. Often billed alongside TKS1T, Da Yama and Issyo. Next up: Numm, Tokyo on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Numm | Tokyo |
 | Sun, 6 Dec 2026 | Numm | Tokyo |
 
 ## Recently played
@@ -26,4 +25,4 @@ TAT2K is a house and techno artist based in Japan, with 138 gigs on soundcheck a
 
 TKS1T, Da Yama, Issyo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tat2k/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tat2k/)*

@@ -1,6 +1,6 @@
 # Peggy Gou
 
-Peggy Gou is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The National Hotel, Miami on Sat, 5 Dec 2026.
+Peggy Gou is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The National Hotel, Miami on Sat, 5 Dec 2026.
 
 Peggy Gou is a house and techno artist based in Germany, with 119 gigs on soundcheck across Adelaide, Amsterdam, Austin and Bali and 51 more. Often billed alongside ANOTR, Chloé Caillet and Mochakk. Next up: The National Hotel, Miami on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Peggy Gou is a house and techno artist based in Germany, with 119 gigs on soundc
 
 ANOTR, Chloé Caillet, Mochakk
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/peggygou/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/peggygou/)*

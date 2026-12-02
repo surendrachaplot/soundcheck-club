@@ -1,6 +1,6 @@
 # Better
 
-Better is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Casa Corona Seoul, Seoul on Fri, 4 Dec 2026.
+Better is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Corona Seoul, Seoul on Fri, 4 Dec 2026.
 
 Better is a house and tech house artist based in South Korea, with 198 gigs on soundcheck across Amsterdam, Seoul, South Korea and Taipei and 1 more. Often billed alongside Ruta, Beejay and Grace Kim. Next up: Casa Corona Seoul, Seoul on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Better is a house and tech house artist based in South Korea, with 198 gigs on s
 
 Ruta (2), Beejay, Grace Kim
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/better/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/better/)*

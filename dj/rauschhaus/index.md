@@ -1,6 +1,6 @@
 # Rauschhaus
 
-Rauschhaus is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Shelter Antwerp, Antwerp on Fri, 26 Feb 2027.
+Rauschhaus is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Shelter Antwerp, Antwerp on Fri, 26 Feb 2027.
 
 Rauschhaus is a techno and progressive house artist based in Germany, with 46 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Cologne and 7 more. Often billed alongside Markus Klee, Around Us and Callecat. Next up: Shelter Antwerp, Antwerp on Fri 26 Feb.
 
@@ -25,4 +25,4 @@ Rauschhaus is a techno and progressive house artist based in Germany, with 46 gi
 
 Markus Klee, Around Us, Callecat
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rauschhaus/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rauschhaus/)*

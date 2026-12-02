@@ -1,6 +1,6 @@
 # Clarisa Kimskii
 
-Clarisa Kimskii is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Downtown Albuquerque, New-mexico on Sat, 19 Dec 2026.
+Clarisa Kimskii is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Downtown Albuquerque, New-mexico on Sat, 19 Dec 2026.
 
 Clarisa Kimskii is a techno and house artist based in United States of America, with 183 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 43 more. Often billed alongside Ne/Re/A, Mike Servito and Wata Igarashi. Next up: TBA - Downtown Albuquerque, New Mexico on Sat 19 Dec.
 
@@ -28,4 +28,4 @@ Clarisa Kimskii is a techno and house artist based in United States of America, 
 
 Ne/Re/A, Mike Servito, Wata Igarashi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clarisakimskii/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clarisakimskii/)*

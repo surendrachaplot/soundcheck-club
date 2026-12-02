@@ -1,6 +1,6 @@
 # Sol (KR)
 
-Sol (KR) is a electronic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Faust, Seoul on Fri, 18 Dec 2026.
+Sol (KR) is a electronic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Faust, Seoul on Fri, 18 Dec 2026.
 
 Sol (KR) is an electronic artist based in South Korea, with 29 gigs on soundcheck across Seoul. Often billed alongside Suman, Kim Bo Yeon and Mars Parck. Next up: Faust, Seoul on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Sol (KR) is an electronic artist based in South Korea, with 29 gigs on soundchec
 
 Suman, Kim Bo Yeon, Mars Parck
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sol-kr/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sol-kr/)*

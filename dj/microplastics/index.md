@@ -1,8 +1,8 @@
 # Microplastics
 
-Microplastics is a Experimental and Club artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The White Hotel, Manchester on Fri, 11 Dec 2026.
+Microplastics is a Experimental and Club artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The White Hotel, Manchester on Fri, 11 Dec 2026.
 
-Microplastics is an experimental and club artist based in United Kingdom, with 16 gigs on soundcheck across Berlin, Central, London and Manchester and 4 more. Often billed alongside 96 Back, aya and Jennifer Walton. Next up: The White Hotel, Manchester on Fri 11 Dec.
+Microplastics is an experimental and club artist based in United Kingdom, with 17 gigs on soundcheck across Berlin, Central, London and Manchester and 5 more. Often billed alongside 96 Back, aya and Jennifer Walton. Next up: The White Hotel, Manchester on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Microplastics is an experimental and club artist based in United Kingdom, with 1
 | Fri, 11 Dec 2026 | The White Hotel | Manchester |
 | Fri, 22 Jan 2027 | TBA | Berlin |
 | Wed, 27 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
+| Fri, 5 Feb 2027 | Lafayette Anticipations | Paris |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Microplastics is an experimental and club artist based in United Kingdom, with 1
 
 96 Back, aya, Jennifer Walton
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/microplastics/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/microplastics/)*

@@ -1,13 +1,14 @@
 # Mia Bergmann
 
-Mia Bergmann is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ://about blank, Berlin on Sun, 6 Dec 2026.
+Mia Bergmann is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Prisma, Berlin on Sat, 5 Dec 2026.
 
-Mia Bergmann is a house and techno artist based in Germany, with 13 gigs on soundcheck across Berlin. Often billed alongside Felix Herrmann, Andrew Xas and MAIROS. Next up: ://about blank, Berlin on Sun 6 Dec.
+Mia Bergmann is a techno and house artist based in Germany, with 14 gigs on soundcheck across Berlin. Often billed alongside Felix Herrmann, Andrew Xas and MAIROS. Next up: Prisma, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Prisma | Berlin |
 | Sun, 6 Dec 2026 | ://about blank | Berlin |
 
 ## Recently played
@@ -25,4 +26,4 @@ Mia Bergmann is a house and techno artist based in Germany, with 13 gigs on soun
 
 Felix Herrmann, Andrew Xas, MAIROS
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miabergmann/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miabergmann/)*

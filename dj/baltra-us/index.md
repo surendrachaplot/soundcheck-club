@@ -1,6 +1,6 @@
 # Baltra
 
-Baltra is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Paragon, New York City on Fri, 4 Dec 2026.
+Baltra is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Paragon, New York City on Fri, 4 Dec 2026.
 
 Baltra is a house and techno artist based in United States of America, with 94 gigs on soundcheck across Amsterdam, Austin, Barcelona and Berlin and 32 more. Often billed alongside dj poolboi, DJ Cinéma Quartier Latin and Shaolin Cowboy. Next up: Paragon, New York City on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Baltra is a house and techno artist based in United States of America, with 94 g
 
 dj poolboi, DJ Cinéma Quartier Latin, Shaolin Cowboy
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baltra-us/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baltra-us/)*

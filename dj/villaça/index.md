@@ -1,13 +1,14 @@
 # Villaça
 
-Villaça is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Macarena Club, Barcelona on Sun, 6 Dec 2026.
+Villaça is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Switch Bar, Barcelona on Thu, 3 Dec 2026.
 
-Villaça is a house and techno artist based in Brazil, with 53 gigs on soundcheck across Barcelona, London, Los Angeles and Madrid and 1 more. Often billed alongside TRAJANO, Reizko and Flo Massé. Next up: Macarena Club, Barcelona on Sun 6 Dec.
+Villaça is a house and techno artist based in Brazil, with 54 gigs on soundcheck across Barcelona, London, Los Angeles and Madrid and 1 more. Often billed alongside TRAJANO, Reizko and Flo Massé. Next up: Switch Bar, Barcelona on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | Switch Bar | Barcelona |
 | Sun, 6 Dec 2026 | Macarena Club | Barcelona |
 | Sat, 19 Dec 2026 | Vespers Club | London |
 
@@ -26,4 +27,4 @@ Villaça is a house and techno artist based in Brazil, with 53 gigs on soundchec
 
 TRAJANO, Reizko, Flo Massé
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/villaça/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/villaça/)*

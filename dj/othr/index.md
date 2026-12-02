@@ -1,6 +1,6 @@
 # OTHR
 
-OTHR is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at KHIDI, Tbilisi on Thu, 31 Dec 2026.
+OTHR is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KHIDI, Tbilisi on Thu, 31 Dec 2026.
 
 OTHR is a techno and industrial artist based in Georgia, with 70 gigs on soundcheck across Barcelona, Berlin, Bratislava and Madrid and 4 more. Often billed alongside Ancient Methods, Vulkanski and Frequency Shifter. Next up: KHIDI, Tbilisi on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ OTHR is a techno and industrial artist based in Georgia, with 70 gigs on soundch
 
 Ancient Methods, Vulkanski, Frequency Shifter
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/othr/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/othr/)*

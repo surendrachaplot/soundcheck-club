@@ -1,13 +1,14 @@
 # C-Star
 
-C-Star is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Skylight Warehouse, Vancouver on Fri, 11 Dec 2026.
+C-Star is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gorg-O-Mish, Vancouver on Sun, 6 Dec 2026.
 
-C-Star is a techno and house artist based in Canada, with 94 gigs on soundcheck across Calgary, Cleveland, Toronto and Vancouver. Often billed alongside DK PAU, Behrad Tehrani and Fizch. Next up: Skylight Warehouse, Vancouver on Fri 11 Dec.
+C-Star is a techno and house artist based in Canada, with 95 gigs on soundcheck across Calgary, Cleveland, Toronto and Vancouver. Often billed alongside DK PAU, Behrad Tehrani and Fizch. Next up: Gorg-O-Mish, Vancouver on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sun, 6 Dec 2026 | Gorg-O-Mish | Vancouver |
 | Fri, 11 Dec 2026 | Skylight Warehouse | Vancouver |
 | Sat, 26 Dec 2026 | TBA | Vancouver |
 
@@ -26,4 +27,4 @@ C-Star is a techno and house artist based in Canada, with 94 gigs on soundcheck 
 
 DK PAU, Behrad Tehrani, Fizch
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/c-star/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/c-star/)*

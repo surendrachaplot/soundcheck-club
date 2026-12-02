@@ -1,6 +1,6 @@
 # O.BEE
 
-O.BEE is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+O.BEE is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
 O.BEE is a house and techno artist based in Turkey, with 232 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Berlin and 37 more. Often billed alongside Tomas Station, Jonny Rock and Konstantin. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
@@ -28,4 +28,4 @@ O.BEE is a house and techno artist based in Turkey, with 232 gigs on soundcheck 
 
 Tomas Station, Jonny Rock, Konstantin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/o.bee/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/o.bee/)*

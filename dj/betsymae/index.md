@@ -1,6 +1,6 @@
 # Betsy Mae
 
-Betsy Mae is a Jungle and Garage artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Fri, 18 Dec 2026.
+Betsy Mae is a Jungle and Garage artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Fri, 18 Dec 2026.
 
 Betsy Mae is a jungle and garage artist based in United Kingdom, with 64 gigs on soundcheck across Barcelona, Brighton, Bristol and Cardiff and 4 more. Often billed alongside Sexy Lady Massive, ASIAN BRAT and Janaway. Next up: The Cause, London on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Betsy Mae is a jungle and garage artist based in United Kingdom, with 64 gigs on
 
 Sexy Lady Massive, ASIAN BRAT, Janaway
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/betsymae/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/betsymae/)*

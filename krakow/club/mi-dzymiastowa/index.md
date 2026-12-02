@@ -1,6 +1,6 @@
 # Międzymiastowa
 
-Międzymiastowa is a music venue in Krakow with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "MM: Amazonica" on Sat, 5 Dec 2026.
+Międzymiastowa is a music venue in Krakow with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "MM: Amazonica" on Sat, 5 Dec 2026.
 
 Międzymiastowa is a music venue in Krakow listed on soundcheck. 5 upcoming gigs, with line-ups including Cruzz and Sincz. See dates, start times and who's playing. Rynek Główny 34, Kraków, Polska.
 
@@ -18,4 +18,4 @@ Międzymiastowa is a music venue in Krakow listed on soundcheck. 5 upcoming gigs
 
 Rynek Główny 34, Kraków, Polska, Krakow
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/krakow/club/mi-dzymiastowa/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/krakow/club/mi-dzymiastowa/)*

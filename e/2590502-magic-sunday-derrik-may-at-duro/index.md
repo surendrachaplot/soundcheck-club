@@ -1,6 +1,6 @@
 # MAGIC SUNDAY - Derrik May at DURO
 
-MAGIC SUNDAY - Derrik May at DURO on Sun 20 Dec, Milan. 1 artist: Derrick May. House. See the line-up on soundcheck.
+MAGIC SUNDAY - Derrik May at DURO on Sun 20 Dec, Milan. 2 artists: Derrick May and The Robinson. House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,5 +11,6 @@ MAGIC SUNDAY - Derrik May at DURO on Sun 20 Dec, Milan. 1 artist: Derrick May. H
 ## Line-up
 
 - Derrick May
+- The Robinson
 
 *Source: [soundcheck](https://soundcheck.club/e/2590502-magic-sunday-derrik-may-at-duro/)*

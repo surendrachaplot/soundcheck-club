@@ -1,6 +1,6 @@
 # RTK Tarantino
 
-RTK Tarantino is a Garage and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Abercrombie Hotel, Sydney on Sat, 5 Dec 2026.
+RTK Tarantino is a Garage and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Abercrombie Hotel, Sydney on Sat, 5 Dec 2026.
 
 RTK Tarantino is a garage and house artist based in United Kingdom, with 43 gigs on soundcheck across Amsterdam, Auckland, Barcelona and Birmingham and 17 more. Often billed alongside Captain Wallop, Jamback and Locky. Next up: Abercrombie Hotel, Sydney on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ RTK Tarantino is a garage and house artist based in United Kingdom, with 43 gigs
 
 Captain Wallop, Jamback, Locky
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rtktarantino/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rtktarantino/)*

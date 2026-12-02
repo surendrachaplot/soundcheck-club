@@ -1,6 +1,6 @@
 # Ondrej Husak
 
-Ondrej Husak is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bar v Krymský, Prague on Thu, 3 Dec 2026.
+Ondrej Husak is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar v Krymský, Prague on Thu, 3 Dec 2026.
 
 Ondrej Husak is a house and tech house artist based in Czech Republic, with 6 gigs on soundcheck across Brno and Prague. Often billed alongside Roman Rai, Täino and ANĪC. Next up: Bar v Krymský, Prague on Thu 3 Dec.
 
@@ -22,4 +22,4 @@ Ondrej Husak is a house and tech house artist based in Czech Republic, with 6 gi
 
 Roman Rai, Täino, ANĪC
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ondrejhusak/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ondrejhusak/)*

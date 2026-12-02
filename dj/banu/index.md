@@ -1,6 +1,6 @@
 # Banu
 
-Banu is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 1 Jan 2027.
+Banu is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 1 Jan 2027.
 
 Banu is a techno and bass artist based in Germany, with 26 gigs on soundcheck across Bergen, Berlin, Istanbul and Lisbon and 3 more. Often billed alongside André Galluzzi, Saint Caboclo and THIRTEEN DOZE. Next up: Berghain | Panorama Bar | Säule, Berlin on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Banu is a techno and bass artist based in Germany, with 26 gigs on soundcheck ac
 
 André Galluzzi, Saint Caboclo, THIRTEEN DOZE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/banu/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/banu/)*

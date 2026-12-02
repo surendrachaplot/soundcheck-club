@@ -1,6 +1,6 @@
 # Atiké
 
-Atiké is a Baile Funk and Reggaeton artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at renae, Manchester on Thu, 3 Dec 2026.
+Atiké is a Baile Funk and Reggaeton artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at renae, Manchester on Thu, 3 Dec 2026.
 
 Atiké is a baile funk and reggaeton artist based in United Kingdom, with 71 gigs on soundcheck across London, Manchester and Sheffield. Often billed alongside Obeka, Adele Tondu and Zuri. Next up: renae, Manchester on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Atiké is a baile funk and reggaeton artist based in United Kingdom, with 71 gig
 
 Obeka, Adele Tondu, Zuri
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/atike/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/atike/)*

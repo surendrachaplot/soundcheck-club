@@ -1,6 +1,6 @@
 # Lichtblick-Kino
 
-Lichtblick-Kino is a music venue in Berlin with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "PUNK STATE" on Mon, 7 Dec 2026.
+Lichtblick-Kino is a music venue in Berlin with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "PUNK STATE" on Mon, 7 Dec 2026.
 
 Lichtblick-Kino is a music venue in Berlin listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Lichtblick-Kino is a music venue in Berlin listed on soundcheck. 1 upcoming gig.
 | --- | --- | --- |
 | Mon, 7 Dec 2026 | PUNK STATE |  |
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/lichtblick-kino/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/lichtblick-kino/)*

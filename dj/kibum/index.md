@@ -1,6 +1,6 @@
 # Kibum
 
-Kibum is a Minimal and Minimal Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at teller, Seoul on Sat, 12 Dec 2026.
+Kibum is a Minimal and Minimal Techno artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at teller, Seoul on Sat, 12 Dec 2026.
 
 Kibum is a minimal and minimal techno artist based in South Korea, with 117 gigs on soundcheck across Bali, Seoul and South Korea. Often billed alongside Jongho, Mihak and Nomal. Next up: teller, Seoul on Sat 12 Dec.
 
@@ -30,4 +30,4 @@ Kibum is a minimal and minimal techno artist based in South Korea, with 117 gigs
 
 Jongho, Mihak, Nomal
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kibum/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kibum/)*

@@ -1,13 +1,14 @@
 # GAAAS
 
-GAAAS is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mobilat Club, Stuttgart on Sat, 30 Jan 2027.
+GAAAS is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lehmann Club, Stuttgart on Sat, 5 Dec 2026.
 
-GAAAS is a techno and trance artist based in Germany, with 42 gigs on soundcheck across Berlin, Frankfurt, Karlsruhe and Lisbon and 5 more. Often billed alongside Kacy, Bvffes and Daniela Monroe. Next up: Mobilat Club, Stuttgart on Sat 30 Jan.
+GAAAS is a techno and trance artist based in Germany, with 43 gigs on soundcheck across Berlin, Frankfurt, Karlsruhe and Lisbon and 5 more. Often billed alongside Kacy, Bvffes and Daniela Monroe. Next up: Lehmann Club, Stuttgart on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Lehmann Club | Stuttgart |
 | Sat, 30 Jan 2027 | Mobilat Club | Stuttgart |
 
 ## Recently played
@@ -25,4 +26,4 @@ GAAAS is a techno and trance artist based in Germany, with 42 gigs on soundcheck
 
 Kacy, Bvffes, Daniela Monroe
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gaaas/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gaaas/)*

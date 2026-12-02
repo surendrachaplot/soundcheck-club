@@ -1,6 +1,6 @@
 # Café Soda NYE Gathering at Island Eventspace
 
-Café Soda NYE Gathering at Island Eventspace on Thu 31 Dec, Hamburg. House. See the line-up on soundcheck.
+Café Soda NYE Gathering at Island Eventspace on Thu 31 Dec, Hamburg. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

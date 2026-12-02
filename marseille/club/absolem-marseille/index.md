@@ -1,6 +1,6 @@
 # Absolem Marseille
 
-Absolem Marseille is a music venue in Marseille with 1 upcoming gig listed on soundcheck as of Sat, 21 Nov 2026. The next is "Thermostat9 présente Entropy #1" on Sat, 21 Nov 2026.
+Absolem Marseille is a music venue in Marseille with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "L'AFTER II ELEPHANTZ" on Sun, 6 Dec 2026.
 
 Absolem Marseille is a music venue in Marseille listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. 40 Boulevard Jacques Saadé, 13002 Marseille, France.
 
@@ -8,10 +8,10 @@ Absolem Marseille is a music venue in Marseille listed on soundcheck. 1 upcoming
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 21 Nov 2026 | Thermostat9 présente Entropy #1 |  |
+| Sun, 6 Dec 2026 | L'AFTER II ELEPHANTZ |  |
 
 ## Address
 
 40 Boulevard Jacques Saadé, 13002 Marseille, France, Marseille
 
-*Updated Sat, 21 Nov 2026 · source: [soundcheck](https://soundcheck.club/marseille/club/absolem-marseille/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/marseille/club/absolem-marseille/)*

@@ -1,6 +1,6 @@
 # Nekes
 
-Nekes is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Malasaña, Madrid on Sat, 19 Dec 2026.
+Nekes is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Malasaña, Madrid on Sat, 19 Dec 2026.
 
 Nekes is a house and minimal artist based in Germany, with 57 gigs on soundcheck across Athens, Barcelona, Berlin and Budapest and 6 more. Often billed alongside Federico Molinari, Alvaro Medina and Lee Burton. Next up: Club Malasaña, Madrid on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Nekes is a house and minimal artist based in Germany, with 57 gigs on soundcheck
 
 Federico Molinari, Alvaro Medina, Lee Burton
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nekes/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nekes/)*

@@ -1,6 +1,6 @@
 # Jonah K
 
-Jonah K is a Drum & Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Toronto on Sun, 20 Dec 2026.
+Jonah K is a Drum & Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Toronto on Sun, 20 Dec 2026.
 
 Jonah K is a drum & bass and bass artist based in Canada, with 15 gigs on soundcheck across Toronto and Vancouver. Often billed alongside Miss Kleio, Rhombi and Feliciana Silvestre. Next up: TBA, Toronto on Sun 20 Dec.
 
@@ -25,4 +25,4 @@ Jonah K is a drum & bass and bass artist based in Canada, with 15 gigs on soundc
 
 Miss Kleio, Rhombi, Feliciana Silvestre
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jonahk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jonahk/)*

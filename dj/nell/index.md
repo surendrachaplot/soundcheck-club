@@ -1,13 +1,14 @@
 # Nell
 
-Nell is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Jupiter Disco, New York City on Thu, 10 Dec 2026.
+Nell is a House and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lullaby, New York City on Sat, 5 Dec 2026.
 
-Nell is a house and techno artist based in United Kingdom, with 2 gigs on soundcheck across New York City. Often billed alongside Barris Fishman, CAMILLA and Hyphen. Next up: Jupiter Disco, New York City on Thu 10 Dec.
+Nell is a house and progressive house artist based in United Kingdom, with 3 gigs on soundcheck across New York City. Often billed alongside Barris Fishman, CAMILLA and Hyphen. Next up: Lullaby, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Lullaby | New York City |
 | Thu, 10 Dec 2026 | Jupiter Disco | New York City |
 
 ## Recently played
@@ -18,4 +19,4 @@ Nell is a house and techno artist based in United Kingdom, with 2 gigs on soundc
 
 Barris Fishman, CAMILLA, Hyphen
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nell/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nell/)*

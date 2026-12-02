@@ -1,6 +1,6 @@
 # SOICHI
 
-SOICHI is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at or, Tokyo on Sat, 19 Dec 2026.
+SOICHI is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at or, Tokyo on Sat, 19 Dec 2026.
 
 SOICHI is a house and minimal artist based in Japan, with 19 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside Akemi Hino, Ebo and Kensuke Fukushima. Next up: or, Tokyo on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ SOICHI is a house and minimal artist based in Japan, with 19 gigs on soundcheck 
 
 Akemi Hino, Ebo, Kensuke Fukushima
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soichi-jp/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soichi-jp/)*

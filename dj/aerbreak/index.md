@@ -1,6 +1,6 @@
 # Aerbreak
 
-Aerbreak is a Hardcore and Jungle artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Crown, Bristol on Thu, 3 Dec 2026.
+Aerbreak is a Hardcore and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Crown, Bristol on Thu, 3 Dec 2026.
 
 Aerbreak is a hardcore and jungle artist based in United Kingdom, with 25 gigs on soundcheck across Bristol, Leeds, London and Manchester and 1 more. Often billed alongside Krash Dubs, 50CAL and D-Luc-D. Next up: The Crown, Bristol on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Aerbreak is a hardcore and jungle artist based in United Kingdom, with 25 gigs o
 
 Krash Dubs, 50CAL, D-Luc-D
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aerbreak/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aerbreak/)*

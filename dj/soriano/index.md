@@ -1,17 +1,18 @@
 # SORIANO
 
-SORIANO is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Garage 442, Barcelona on Sat, 28 Nov 2026.
+SORIANO is a House and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Freedonia, Barcelona on Fri, 8 Jan 2027.
 
-SORIANO is a house and electro artist based in Spain, with 21 gigs on soundcheck across Bangkok, Barcelona, Frankfurt and Mexico City and 3 more. Often billed alongside Alphanova, Jo Kazan and ALTRAX. Next up: Garage 442, Barcelona on Sat 28 Nov.
+SORIANO is a house and italo disco artist based in Spain, with 22 gigs on soundcheck across Bangkok, Barcelona, Frankfurt and Mexico City and 3 more. Often billed alongside Alphanova, Jo Kazan and ALTRAX. Next up: Freedonia, Barcelona on Fri 8 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Garage 442 | Barcelona |
+| Fri, 8 Jan 2027 | Freedonia | Barcelona |
 
 ## Recently played
 
+- Garage 442, Barcelona · Sat, 28 Nov 2026
 - Freedonia, Barcelona · Fri, 13 Nov 2026
 - City Hall, Barcelona · Thu, 24 Sept 2026
 - Azul Rooftop Barceloneta, Barcelona · Fri, 18 Sept 2026
@@ -19,10 +20,9 @@ SORIANO is a house and electro artist based in Spain, with 21 gigs on soundcheck
 - City Hall, Barcelona · Thu, 27 Aug 2026
 - Almar Beach Club, Barcelona · Fri, 31 Jul 2026
 - Freedonia, Barcelona · Fri, 6 Feb 2026
-- Freedonia, Barcelona · Fri, 14 Nov 2025
 
 ## Shares bills with
 
 Alphanova, Jo Kazan, ALTRAX
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/soriano/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soriano/)*

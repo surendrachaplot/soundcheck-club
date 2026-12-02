@@ -1,6 +1,6 @@
 # Nastia Reigel
 
-Nastia Reigel is a Techno and Electro artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor.West, Dortmund / Essen on Sat, 5 Dec 2026.
+Nastia Reigel is a Techno and Electro artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor.West, Dortmund / Essen on Sat, 5 Dec 2026.
 
 Nastia Reigel is a techno and electro artist, with 68 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 19 more. Often billed alongside Inox Traxx, Oscar Mulero and Rene Wise. Next up: Tresor.West, Dortmund / Essen on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Nastia Reigel is a techno and electro artist, with 68 gigs on soundcheck across 
 
 Inox Traxx, Oscar Mulero, Rene Wise
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nastiareigel/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nastiareigel/)*

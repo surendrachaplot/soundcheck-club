@@ -1,14 +1,15 @@
 # Jammer
 
-Jammer is a House and Grime artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Studio 338, London on Sat, 5 Dec 2026.
+Jammer is a House and Grime artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio 338, London on Sat, 5 Dec 2026.
 
-Jammer is a house and grime artist based in United Kingdom, with 25 gigs on soundcheck across Ibiza, London, Malaga and Malta and 5 more. Often billed alongside Skepta, Meeshy and Djammin. Next up: Studio 338, London on Sat 5 Dec.
+Jammer is a house and grime artist based in United Kingdom, with 26 gigs on soundcheck across Ibiza, London, Malaga and Malta and 5 more. Often billed alongside Skepta, Meeshy and Djammin. Next up: Studio 338, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Studio 338 | London |
+| Fri, 11 Dec 2026 | Basing House | London |
 | Sat, 19 Dec 2026 | Ministry Of Sound | London |
 
 ## Recently played
@@ -26,4 +27,4 @@ Jammer is a house and grime artist based in United Kingdom, with 25 gigs on soun
 
 Skepta, Meeshy, Djammin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jammer/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jammer/)*

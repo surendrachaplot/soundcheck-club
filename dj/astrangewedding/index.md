@@ -1,6 +1,6 @@
 # A Strange Wedding
 
-A Strange Wedding is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at CLUB RAUM, Amsterdam on Fri, 18 Dec 2026.
+A Strange Wedding is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at CLUB RAUM, Amsterdam on Fri, 18 Dec 2026.
 
 A Strange Wedding is a techno and bass artist based in France, with 80 gigs on soundcheck across Amsterdam, Athens, Berlin and Bordeaux and 26 more. Often billed alongside VEL (MA), Anetha and Spekki Webu. Next up: CLUB RAUM, Amsterdam on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ A Strange Wedding is a techno and bass artist based in France, with 80 gigs on s
 
 VEL (MA), Anetha, Spekki Webu
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/astrangewedding/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/astrangewedding/)*

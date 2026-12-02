@@ -1,6 +1,6 @@
 # Demi Riquisimo
 
-Demi Riquisimo is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Floyd, Miami on Wed, 2 Dec 2026.
+Demi Riquisimo is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Floyd, Miami on Wed, 2 Dec 2026.
 
 Demi Riquisimo is a house and techno artist based in United Kingdom, with 201 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Austin and 59 more. Often billed alongside Lulah Francs, DJ Tennis and Enzo Siragusa. Next up: Floyd, Miami on Wed 2 Dec.
 
@@ -31,4 +31,4 @@ Demi Riquisimo is a house and techno artist based in United Kingdom, with 201 gi
 
 Lulah Francs, DJ Tennis, Enzo Siragusa
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/demiriquisimo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/demiriquisimo/)*

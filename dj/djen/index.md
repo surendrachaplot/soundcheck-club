@@ -1,6 +1,6 @@
 # Djen
 
-Djen is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sala Siroco, Madrid on Sat, 5 Dec 2026.
+Djen is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Siroco, Madrid on Sat, 5 Dec 2026.
 
 Djen is a techno and house artist based in Spain, with 51 gigs on soundcheck across Lisbon, Madrid and Miami. Often billed alongside Reitze, Tucu (Tucu) and Belkan. Next up: Sala Siroco, Madrid on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Djen is a techno and house artist based in Spain, with 51 gigs on soundcheck acr
 
 Reitze, Tucu (Tucu), Belkan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djen/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djen/)*

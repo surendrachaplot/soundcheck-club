@@ -1,10 +1,10 @@
 # Dangerous Goods XXL Festival - Adelaide 2027 at Morphettville Racecourse
 
-Dangerous Goods XXL Festival - Adelaide 2027 at Morphettville Racecourse on Sat 23 Jan, Adelaide. 9 artists: 6EJOU, Adam Bartas, ASLO and Darude and 5 more. Techno and Psytrance. See the line-up on soundcheck.
+Dangerous Goods XXL Festival - Adelaide 2027 at Morphettville Racecourse on Sun 24 Jan, Adelaide. 9 artists: 6EJOU, Adam Bartas, ASLO and Darude and 5 more. Techno and Psytrance. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
-| Date | Sat, 23 Jan 2027 |
+| Date | Sun, 24 Jan 2027 |
 | Venue | Morphettville Racecourse |
 | City | Adelaide |
 

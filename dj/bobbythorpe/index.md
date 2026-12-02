@@ -1,6 +1,6 @@
 # Bobby Thorpe
 
-Bobby Thorpe is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at renae, Manchester on Sun, 6 Dec 2026.
+Bobby Thorpe is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at renae, Manchester on Sun, 6 Dec 2026.
 
 Bobby Thorpe is a house and balearic artist based in United Kingdom, with 55 gigs on soundcheck across Amsterdam, Berlin, Glasgow and Liverpool and 2 more. Often billed alongside Bijon, Kickin Pigeon and Royal Male. Next up: renae, Manchester on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Bobby Thorpe is a house and balearic artist based in United Kingdom, with 55 gig
 
 Bijon, Kickin Pigeon, Royal Male
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bobbythorpe/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bobbythorpe/)*

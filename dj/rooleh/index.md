@@ -1,6 +1,6 @@
 # Rooléh
 
-Rooléh is a House and Tech House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Rooléh is a House and Tech House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 Rooléh is a house and tech house artist based in Netherlands, with 99 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Chicago and 21 more. Often billed alongside Easttown, Prunk and Benny Rodrigues. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -31,4 +31,4 @@ Rooléh is a house and tech house artist based in Netherlands, with 99 gigs on s
 
 Easttown, Prunk, Benny Rodrigues
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rooleh/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rooleh/)*

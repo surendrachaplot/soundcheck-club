@@ -1,6 +1,6 @@
 # Illuminati_Techno
 
-Illuminati_Techno is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at KitKatClub, Berlin on Fri, 18 Dec 2026.
+Illuminati_Techno is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KitKatClub, Berlin on Fri, 18 Dec 2026.
 
 Illuminati_Techno is a techno and house artist based in Germany, with 15 gigs on soundcheck across Berlin and Münster. Often billed alongside FLEXTASY, KEN (DE) and DJ PayPaul. Next up: KitKatClub, Berlin on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Illuminati_Techno is a techno and house artist based in Germany, with 15 gigs on
 
 FLEXTASY, KEN (DE), DJ PayPaul
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/illuminati_techno/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/illuminati_techno/)*

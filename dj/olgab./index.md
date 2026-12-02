@@ -1,6 +1,6 @@
 # OLGA B.
 
-OLGA B. is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Magasins Généraux, Paris on Sat, 23 Jan 2027.
+OLGA B. is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Magasins Généraux, Paris on Sat, 23 Jan 2027.
 
 OLGA B. is a techno and bass artist based in France, with 23 gigs on soundcheck across Amsterdam, Brussels, London and Nantes and 2 more. Often billed alongside Jacky Jeane, Sarcus Soundsystem and Ubik (Fr). Next up: Magasins Généraux, Paris on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ OLGA B. is a techno and bass artist based in France, with 23 gigs on soundcheck 
 
 Jacky Jeane, Sarcus Soundsystem, Ubik (Fr)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olgab./)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olgab./)*

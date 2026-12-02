@@ -1,14 +1,16 @@
 # Kaminka Merel
 
-Kaminka Merel is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 4 Dec 2026.
+Kaminka Merel is a Techno and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 4 Dec 2026.
 
-Kaminka Merel is a techno and tech house artist based in Germany, with 93 gigs on soundcheck across Berlin, Brandenburg, Dresden and Hannover. Often billed alongside Felix Reichelt, Cat Vermillion and DarK LiZZ. Next up: Der Weiße Hase, Berlin on Fri 4 Dec.
+Kaminka Merel is a techno and tech house artist based in Germany, with 95 gigs on soundcheck across Berlin, Brandenburg, Dresden and Hannover. Often billed alongside Felix Reichelt, Cat Vermillion and Ronny Luft. Next up: Der Weiße Hase, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Der Weiße Hase | Berlin |
+| Thu, 10 Dec 2026 | Der Weiße Hase | Berlin |
+| Thu, 31 Dec 2026 | Der Weiße Hase | Berlin |
 | Sat, 26 Jun 2027 | Bernsteinsee Velten | Brandenburg |
 
 ## Recently played
@@ -24,6 +26,6 @@ Kaminka Merel is a techno and tech house artist based in Germany, with 93 gigs o
 
 ## Shares bills with
 
-Felix Reichelt, Cat Vermillion, DarK LiZZ
+Felix Reichelt, Cat Vermillion, Ronny Luft
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaminkamerel/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaminkamerel/)*

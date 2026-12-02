@@ -1,6 +1,6 @@
 # Aidan
 
-Aidan is a House and Italo Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Garage Noord, Amsterdam on Sat, 5 Dec 2026.
+Aidan is a House and Italo Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Garage Noord, Amsterdam on Sat, 5 Dec 2026.
 
 Aidan is a house and italo disco artist based in Ireland, with 39 gigs on soundcheck across Amsterdam, Berlin and Dublin. Often billed alongside Bella Festa, David Diamond and Matteo Gamba. Next up: Garage Noord, Amsterdam on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Aidan is a house and italo disco artist based in Ireland, with 39 gigs on soundc
 
 Bella Festa, David Diamond, Matteo Gamba
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aidan/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aidan/)*

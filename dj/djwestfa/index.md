@@ -1,6 +1,6 @@
 # DJ Westfa
 
-DJ Westfa is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
+DJ Westfa is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
 
 DJ Westfa is a house and techno artist based in Germany, with 74 gigs on soundcheck across Amsterdam, Berlin, Leipzig and Lisbon and 3 more. Often billed alongside Wendel Sield, JAXX TMS and Garnett. Next up: Tresor / Globus, Berlin on Mon 28 Dec.
 
@@ -27,4 +27,4 @@ DJ Westfa is a house and techno artist based in Germany, with 74 gigs on soundch
 
 Wendel Sield, JAXX TMS, Garnett
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djwestfa/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djwestfa/)*

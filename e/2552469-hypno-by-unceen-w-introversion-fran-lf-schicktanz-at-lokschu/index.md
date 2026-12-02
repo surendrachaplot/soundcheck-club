@@ -18,7 +18,7 @@ HYPNO by unceen w/ Introversion, Fran LF & Schicktanz at Lokschuppen Berlin on S
 - LAURIX (DE)
 - Mython
 - Pontcho
+- SASHKA.
 - Schicktanz
-- SSXXCH
 
 *Source: [soundcheck](https://soundcheck.club/e/2552469-hypno-by-unceen-w-introversion-fran-lf-schicktanz-at-lokschu/)*

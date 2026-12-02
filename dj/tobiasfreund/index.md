@@ -1,6 +1,6 @@
 # Tobias.
 
-Tobias. is a Techno and Minimal artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bassiani, Tbilisi on Thu, 31 Dec 2026.
+Tobias. is a Techno and Minimal artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bassiani, Tbilisi on Thu, 31 Dec 2026.
 
 Tobias. is a techno and minimal artist based in Germany, with 60 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 22 more. Often billed alongside Konstantin, Edward and Yamour. Next up: Bassiani, Tbilisi on Thu 31 Dec.
 
@@ -27,4 +27,4 @@ Tobias. is a techno and minimal artist based in Germany, with 60 gigs on soundch
 
 Konstantin, Edward, Yamour
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tobiasfreund/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tobiasfreund/)*

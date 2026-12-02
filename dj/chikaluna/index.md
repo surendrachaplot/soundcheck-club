@@ -1,6 +1,6 @@
 # Chika Luna
 
-Chika Luna is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at or, Tokyo on Sun, 27 Dec 2026.
+Chika Luna is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at or, Tokyo on Sun, 27 Dec 2026.
 
 Chika Luna is a house and techno artist based in Japan, with 95 gigs on soundcheck across Okinawa and Tokyo. Often billed alongside Yamariki, PUNK N MATRIX and SUETSUGU. Next up: or, Tokyo on Sun 27 Dec.
 
@@ -25,4 +25,4 @@ Chika Luna is a house and techno artist based in Japan, with 95 gigs on soundche
 
 Yamariki, PUNK N MATRIX, SUETSUGU
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chikaluna/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chikaluna/)*

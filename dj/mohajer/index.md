@@ -1,6 +1,6 @@
 # Mohajer
 
-Mohajer is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at KREUZWERK, Berlin on Fri, 4 Dec 2026.
+Mohajer is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KREUZWERK, Berlin on Fri, 4 Dec 2026.
 
 Mohajer is a techno and house artist based in Sweden, with 118 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 30 more. Often billed alongside Rachel Noon, Schacke and Yazzus. Next up: KREUZWERK, Berlin on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Mohajer is a techno and house artist based in Sweden, with 118 gigs on soundchec
 
 Rachel Noon, Schacke, Yazzus
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mohajer/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mohajer/)*

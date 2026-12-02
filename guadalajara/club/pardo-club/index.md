@@ -1,13 +1,13 @@
 # Pardo Club
 
-Pardo Club is a music venue in Guadalajara with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "Pardo Noviembre 2026" on Wed, 25 Nov 2026.
+Pardo Club is a music venue in Guadalajara with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Super Spicy Records Takeover en Pardo Club" on Fri, 18 Dec 2026.
 
-Pardo Club is a music venue in Guadalajara listed on soundcheck. 1 upcoming gig, with line-ups including Juan Soto, LENPHANT and Ynfynyt Scroll. See dates, start times and who's playing.
+Pardo Club is a music venue in Guadalajara listed on soundcheck. 1 upcoming gig, with line-ups including Hotmood and Monsieur Van Pratt. See dates, start times and who's playing.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Wed, 25 Nov 2026 | Pardo Noviembre 2026 | Juan Soto, LENPHANT, Ynfynyt Scroll |
+| Fri, 18 Dec 2026 | Super Spicy Records Takeover en Pardo Club | Hotmood, Monsieur Van Pratt |
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/guadalajara/club/pardo-club/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/guadalajara/club/pardo-club/)*

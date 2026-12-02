@@ -1,6 +1,6 @@
 # Hotel Steyne
 
-Hotel Steyne is a music venue in Sydney with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Weiss: New Year's Day at Miami Rice, Manly" on Fri, 1 Jan 2027.
+Hotel Steyne is a music venue in Sydney with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Weiss: New Year's Day at Miami Rice, Manly" on Fri, 1 Jan 2027.
 
 Hotel Steyne is a music venue in Sydney listed on soundcheck. 3 upcoming gigs, with line-ups including Chicane, Nick Warren, Robbie Lowe and Weiss. See dates, start times and who's playing. 75 The Corso, Manly NSW 2095.
 
@@ -16,4 +16,4 @@ Hotel Steyne is a music venue in Sydney listed on soundcheck. 3 upcoming gigs, w
 
 75 The Corso, Manly NSW 2095, Sydney
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/hotel-steyne/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/hotel-steyne/)*

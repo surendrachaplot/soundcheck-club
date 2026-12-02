@@ -1,6 +1,6 @@
 # Dalston Den
 
-Dalston Den is a music venue in London with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "EYG x D2S: Baltimore 2 Jersey 2 Dalston " on Fri, 4 Dec 2026.
+Dalston Den is a music venue in London with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "EYG x D2S: Baltimore 2 Jersey 2 Dalston " on Fri, 4 Dec 2026.
 
 Dalston Den is a music venue in London listed on soundcheck. 8 upcoming gigs, with line-ups including Agility, Amy Kisnorbo, Blake (UK) and Bryn Brax and 2 more. See dates, start times and who's playing. 91-93 Kingsland High Street.
 
@@ -15,10 +15,10 @@ Dalston Den is a music venue in London listed on soundcheck. 8 upcoming gigs, wi
 | Thu, 17 Dec 2026 | PULSE |  |
 | Fri, 18 Dec 2026 | Work It |  |
 | Tue, 22 Dec 2026 | Bess' B day Bash |  |
-| Thu, 31 Dec 2026 | Breakaway: New Year's Eve - Breaks / Hardcore / Jungle / Drum & Bass | Agility, Blake (UK), Bryn Brax, Dave Zhu, INSECT CRUSHA, OS:MAN, Whatsname, karishma, zoneSL |
+| Thu, 31 Dec 2026 | Breakaway: New Year's Eve - Jungle / Drum & Bass / Hardcore / Breakbeat | Agility, Blake (UK), Bryn Brax, Dave Zhu, INSECT CRUSHA, OS:MAN, Whatsname, karishma, zoneSL |
 
 ## Address
 
 91-93 Kingsland High Street, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/dalston-den/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/dalston-den/)*

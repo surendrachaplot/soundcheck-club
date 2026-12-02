@@ -1,6 +1,6 @@
 # Komatsu
 
-Komatsu is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 工gong, Chengdu on Sat, 5 Dec 2026.
+Komatsu is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 工gong, Chengdu on Sat, 5 Dec 2026.
 
 Komatsu is a techno and house artist based in Japan, with 62 gigs on soundcheck across Amsterdam, Berlin, Chengdu and Chongqing and 1 more. Often billed alongside Takami, Shu Okuyama and Q'hey. Next up: 工gong, Chengdu on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Komatsu is a techno and house artist based in Japan, with 62 gigs on soundcheck 
 
 Takami, Shu Okuyama, Q'hey
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/komatsu/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/komatsu/)*

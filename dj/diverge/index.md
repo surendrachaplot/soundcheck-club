@@ -1,6 +1,6 @@
 # Diverge
 
-Diverge is a Jungle and Drum & Bass artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Joshua Brooks, Manchester on Fri, 4 Dec 2026.
+Diverge is a Jungle and Drum & Bass artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Joshua Brooks, Manchester on Fri, 4 Dec 2026.
 
 Diverge is a jungle and drum & bass artist based in United Kingdom, with 78 gigs on soundcheck across Berlin, Brighton, Bristol and Dallas Fort Worth and 9 more. Often billed alongside LD50, Solo and Goldie. Next up: Joshua Brooks, Manchester on Fri 4 Dec.
 
@@ -32,4 +32,4 @@ Diverge is a jungle and drum & bass artist based in United Kingdom, with 78 gigs
 
 LD50, Solo (3), Goldie
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diverge/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diverge/)*

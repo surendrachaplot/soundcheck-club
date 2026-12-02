@@ -1,13 +1,14 @@
 # Chris NG
 
-Chris NG is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Dr Morse, Melbourne on Sun, 6 Dec 2026.
+Chris NG is a Deep House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OneSixOne, Melbourne on Sat, 5 Dec 2026.
 
-Chris NG is a house and deep house artist based in Australia, with 75 gigs on soundcheck across Melbourne. Often billed alongside Zepherin Saint, Colette and Kgomotso. Next up: Dr Morse, Melbourne on Sun 6 Dec.
+Chris NG is a deep house and house artist based in Australia, with 76 gigs on soundcheck across Melbourne. Often billed alongside Zepherin Saint, Agent 86 and Cara Murphy. Next up: OneSixOne, Melbourne on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | OneSixOne | Melbourne |
 | Sun, 6 Dec 2026 | Dr Morse | Melbourne |
 
 ## Recently played
@@ -23,6 +24,6 @@ Chris NG is a house and deep house artist based in Australia, with 75 gigs on so
 
 ## Shares bills with
 
-Zepherin Saint, Colette, Kgomotso
+Zepherin Saint, Agent 86, Cara Murphy
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisng/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisng/)*

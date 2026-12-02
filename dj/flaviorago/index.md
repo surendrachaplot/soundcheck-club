@@ -1,13 +1,14 @@
 # Flavio Rago
 
-Flavio Rago is a House and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at NEO CLUB ROMA, Rome on Thu, 31 Dec 2026.
+Flavio Rago is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at NEO CLUB ROMA, Rome on Sat, 5 Dec 2026.
 
-Flavio Rago is a house and club artist based in Italy, with 49 gigs on soundcheck across Rome. Often billed alongside Max Beat, Marco Rea and Kikko. Next up: NEO CLUB ROMA, Rome on Thu 31 Dec.
+Flavio Rago is a house and club artist based in Italy, with 50 gigs on soundcheck across Rome. Often billed alongside Max Beat, Marco Rea and Kikko. Next up: NEO CLUB ROMA, Rome on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | NEO CLUB ROMA | Rome |
 | Thu, 31 Dec 2026 | NEO CLUB ROMA | Rome |
 
 ## Recently played
@@ -25,4 +26,4 @@ Flavio Rago is a house and club artist based in Italy, with 49 gigs on soundchec
 
 Max Beat, Marco Rea, Kikko
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flaviorago/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flaviorago/)*

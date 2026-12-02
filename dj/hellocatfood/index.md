@@ -1,6 +1,6 @@
 # hellocatfood
 
-hellocatfood is a Experimental and IDM artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at King Alfred Phoenix Theatre, London on Sat, 12 Dec 2026.
+hellocatfood is a Experimental and IDM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at King Alfred Phoenix Theatre, London on Sat, 12 Dec 2026.
 
 hellocatfood is an experimental and idm artist based in United Kingdom, with 14 gigs on soundcheck across Leeds, London, Manchester and Sheffield. Often billed alongside #pastagang, Yaxu and 2xAA. Next up: King Alfred Phoenix Theatre, London on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ hellocatfood is an experimental and idm artist based in United Kingdom, with 14 
 
 #pastagang, Yaxu, 2xAA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hellocatfood/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hellocatfood/)*

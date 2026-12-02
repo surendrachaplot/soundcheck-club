@@ -1,6 +1,6 @@
 # MOONICE
 
-MOONICE is a Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cakeshop, Seoul on Sat, 19 Dec 2026.
+MOONICE is a Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cakeshop, Seoul on Sat, 19 Dec 2026.
 
 MOONICE is a bass and jungle artist based in South Korea, with 25 gigs on soundcheck across Bangkok and Seoul. Often billed alongside RAFA (KR), untitled and DJ Co.kr. Next up: Cakeshop, Seoul on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ MOONICE is a bass and jungle artist based in South Korea, with 25 gigs on soundc
 
 RAFA (KR), untitled (2), DJ Co.kr
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moonice/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moonice/)*

@@ -1,6 +1,6 @@
 # Inja
 
-Inja is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Vespers Club, London on Sun, 27 Dec 2026.
+Inja is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Vespers Club, London on Sun, 27 Dec 2026.
 
 Inja is a drum & bass and jungle artist based in United Kingdom, with 95 gigs on soundcheck across Antwerp, Atlanta, Auckland and Bangkok and 20 more. Often billed alongside Bladerunner, Kings of the Rollers and Carasel. Next up: Vespers Club, London on Sun 27 Dec.
 
@@ -26,4 +26,4 @@ Inja is a drum & bass and jungle artist based in United Kingdom, with 95 gigs on
 
 Bladerunner, Kings of the Rollers, Carasel
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inja/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inja/)*

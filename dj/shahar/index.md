@@ -1,6 +1,6 @@
 # Shahar
 
-Shahar is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 99 Scott Ave, New York City on Sat, 12 Dec 2026.
+Shahar is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 99 Scott Ave, New York City on Sat, 12 Dec 2026.
 
 Shahar is a house and tech house artist based in United States of America, with 64 gigs on soundcheck across Austin, Boston, London and Los Angeles and 2 more. Often billed alongside Motum, Luquez and James Wyler. Next up: 99 Scott Ave, New York City on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Shahar is a house and tech house artist based in United States of America, with 
 
 Motum, Luquez, James Wyler
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shahar/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shahar/)*

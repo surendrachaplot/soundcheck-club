@@ -1,6 +1,6 @@
 # krawallin
 
-krawallin is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Prisma, Berlin on Tue, 8 Dec 2026.
+krawallin is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Prisma, Berlin on Tue, 8 Dec 2026.
 
 krawallin is a techno and house artist based in Austria, with 4 gigs on soundcheck across Berlin. Often billed alongside Roots., ALLES ATZIG and AR Keetman. Next up: Prisma, Berlin on Tue 8 Dec.
 
@@ -20,4 +20,4 @@ krawallin is a techno and house artist based in Austria, with 4 gigs on soundche
 
 Roots., ALLES ATZIG, AR Keetman
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krawallin/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krawallin/)*

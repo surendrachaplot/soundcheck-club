@@ -1,6 +1,6 @@
 # Aann Hopp
 
-Aann Hopp is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kindergarten Club, Bologna on Sat, 12 Dec 2026.
+Aann Hopp is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kindergarten Club, Bologna on Sat, 12 Dec 2026.
 
 Aann Hopp is a techno and tech house artist based in Italy, with 7 gigs on soundcheck across Bologna and Milan. Often billed alongside ATTA__DJ, EZEDIEL and Lady Maru. Next up: Kindergarten Club, Bologna on Sat 12 Dec.
 
@@ -23,4 +23,4 @@ Aann Hopp is a techno and tech house artist based in Italy, with 7 gigs on sound
 
 ATTA__DJ, EZEDIEL, Lady Maru
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aannhopp/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aannhopp/)*

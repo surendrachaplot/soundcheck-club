@@ -1,6 +1,6 @@
 # AIDEL
 
-AIDEL is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Spkrbox, Detroit on Wed, 2 Dec 2026.
+AIDEL is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Spkrbox, Detroit on Wed, 2 Dec 2026.
 
 AIDEL is a techno and house artist based in United States of America, with 45 gigs on soundcheck across Detroit. Often billed alongside Amino, Wax Assassin and Earlll. Next up: Spkrbox, Detroit on Wed 2 Dec.
 
@@ -26,4 +26,4 @@ AIDEL is a techno and house artist based in United States of America, with 45 gi
 
 Amino, Wax Assassin, Earlll
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aidel/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aidel/)*

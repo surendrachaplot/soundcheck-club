@@ -1,6 +1,6 @@
 # Fabri Es
 
-Fabri Es is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Air Conditioned Lounge, San Diego on Fri, 4 Dec 2026.
+Fabri Es is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Air Conditioned Lounge, San Diego on Fri, 4 Dec 2026.
 
 Fabri Es is a house and minimal artist based in Italy, with 18 gigs on soundcheck across Los Angeles and San Diego. Often billed alongside Lopale, WHITT and AMIRA. Next up: The Air Conditioned Lounge, San Diego on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Fabri Es is a house and minimal artist based in Italy, with 18 gigs on soundchec
 
 Lopale, WHITT, AMIRA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fabries/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fabries/)*

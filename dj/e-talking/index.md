@@ -1,6 +1,6 @@
 # E-Talking
 
-E-Talking is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location, Berlin on Fri, 11 Dec 2026.
+E-Talking is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location, Berlin on Fri, 11 Dec 2026.
 
 E-Talking is a house and techno artist based in France, with 43 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bordeaux and 4 more. Often billed alongside DJ TEETH, TPR (DE) and Alicia Carrera. Next up: TBA - Secret Location, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ E-Talking is a house and techno artist based in France, with 43 gigs on soundche
 
 DJ TEETH, TPR (DE), Alicia Carrera
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/e-talking/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/e-talking/)*

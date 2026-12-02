@@ -1,6 +1,6 @@
 # Subgate
 
-Subgate is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at John Doe, Amsterdam on Sat, 5 Dec 2026.
+Subgate is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at John Doe, Amsterdam on Sat, 5 Dec 2026.
 
 Subgate is a techno and tech house artist based in Czech Republic, with 31 gigs on soundcheck across Amsterdam, Bratislava, Monterrey and Prague. Often billed alongside Tømas Sinn, Orbith and Broken Robot. Next up: John Doe, Amsterdam on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Subgate is a techno and tech house artist based in Czech Republic, with 31 gigs 
 
 Tømas Sinn, Orbith, Broken Robot
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/subgate/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/subgate/)*

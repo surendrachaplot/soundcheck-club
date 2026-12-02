@@ -1,13 +1,14 @@
 # Soup snakeS
 
-Soup snakeS is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Speakerbox, Bangkok on Fri, 18 Dec 2026.
+Soup snakeS is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Horn, Bangkok on Sat, 5 Dec 2026.
 
-Soup snakeS is a techno and experimental artist based in Thailand, with 47 gigs on soundcheck across Bangkok, Beijing, Berlin and Ho Chi Minh City and 2 more. Often billed alongside Sriracha Czaddy, Club Mascot and Mae Happyair. Next up: Speakerbox, Bangkok on Fri 18 Dec.
+Soup snakeS is a techno and experimental artist based in Thailand, with 48 gigs on soundcheck across Bangkok, Beijing, Berlin and Ho Chi Minh City and 2 more. Often billed alongside Sriracha Czaddy, Club Mascot and MJMA. Next up: Horn, Bangkok on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Horn | Bangkok |
 | Fri, 18 Dec 2026 | Speakerbox | Bangkok |
 
 ## Recently played
@@ -23,6 +24,6 @@ Soup snakeS is a techno and experimental artist based in Thailand, with 47 gigs 
 
 ## Shares bills with
 
-Sriracha Czaddy, Club Mascot, Mae Happyair
+Sriracha Czaddy, Club Mascot, MJMA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soupsnakes/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soupsnakes/)*

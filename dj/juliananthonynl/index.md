@@ -1,14 +1,15 @@
 # Julian Anthony
 
-Julian Anthony is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Ulster Sports Club, Belfast on Fri, 4 Dec 2026.
+Julian Anthony is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Ulster Sports Club, Belfast on Fri, 4 Dec 2026.
 
-Julian Anthony is a house and tech house artist based in Netherlands, with 164 gigs on soundcheck across Amsterdam, Austin, Barcelona and Belfast and 35 more. Often billed alongside Laidlaw, Voigtmann and Reeshy. Next up: The Ulster Sports Club, Belfast on Fri 4 Dec.
+Julian Anthony is a house and tech house artist based in Netherlands, with 165 gigs on soundcheck across Amsterdam, Austin, Barcelona and Belfast and 35 more. Often billed alongside Laidlaw, Voigtmann and Reeshy. Next up: The Ulster Sports Club, Belfast on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | The Ulster Sports Club | Belfast |
+| Tue, 29 Dec 2026 | 93 Feet East | London |
 | Fri, 1 Jan 2027 | Distrikt | Leeds |
 
 ## Recently played
@@ -26,4 +27,4 @@ Julian Anthony is a house and tech house artist based in Netherlands, with 164 g
 
 Laidlaw, Voigtmann, Reeshy
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juliananthonynl/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juliananthonynl/)*

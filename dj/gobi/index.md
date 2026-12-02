@@ -1,6 +1,6 @@
 # GOBI
 
-GOBI is a Techno and Experimental artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at vurt., Seoul on Sat, 12 Dec 2026.
+GOBI is a Techno and Experimental artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at vurt., Seoul on Sat, 12 Dec 2026.
 
 GOBI is a techno and experimental artist based in South Korea, with 22 gigs on soundcheck across Kyushu and Seoul. Often billed alongside SUNA, SJK and Inger. Next up: vurt., Seoul on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ GOBI is a techno and experimental artist based in South Korea, with 22 gigs on s
 
 SUNA, SJK (1), Inger
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gobi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gobi/)*

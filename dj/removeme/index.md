@@ -1,6 +1,6 @@
 # Remove Me
 
-Remove Me is a Techno and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ErF Studios, New York City on Thu, 17 Dec 2026.
+Remove Me is a Techno and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ErF Studios, New York City on Thu, 17 Dec 2026.
 
 Remove Me is a techno and progressive house artist based in United Kingdom, with 23 gigs on soundcheck across Berlin, Brussels, Croatia and London and 3 more. Often billed alongside Carl H, Vass and DJ Masda. Next up: ErF Studios, New York City on Thu 17 Dec.
 
@@ -26,4 +26,4 @@ Remove Me is a techno and progressive house artist based in United Kingdom, with
 
 Carl H, Vass, DJ Masda
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/removeme/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/removeme/)*

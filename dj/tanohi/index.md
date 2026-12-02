@@ -1,6 +1,6 @@
 # Tanohi
 
-Tanohi is a Techno and Club artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Casa Italia, Hanoi on Sat, 5 Dec 2026.
+Tanohi is a Techno and Club artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Italia, Hanoi on Sat, 5 Dec 2026.
 
 Tanohi is a techno and club artist based in Vietnam, with 25 gigs on soundcheck across Hanoi. Often billed alongside AiLien, Marco Yanes and Canicule. Next up: Casa Italia, Hanoi on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Tanohi is a techno and club artist based in Vietnam, with 25 gigs on soundcheck 
 
 AiLien, Marco Yanes, Canicule
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tanohi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tanohi/)*

@@ -1,8 +1,8 @@
 # LILLIVEE
 
-LILLIVEE is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Airport Würzburg, Nürnberg on Fri, 4 Dec 2026.
+LILLIVEE is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Airport Würzburg, Nürnberg on Fri, 4 Dec 2026.
 
-LILLIVEE is a techno and trance artist based in Germany, with 45 gigs on soundcheck across Berlin, Cologne, Frankfurt and Karlsruhe and 3 more. Often billed alongside Cassa Cristano, FAROUT and Mantraa. Next up: Airport Würzburg, Nürnberg on Fri 4 Dec.
+LILLIVEE is a techno and trance artist based in Germany, with 46 gigs on soundcheck across Berlin, Cologne, Frankfurt and Karlsruhe and 3 more. Often billed alongside Cassa Cristano, FAROUT and Mantraa. Next up: Airport Würzburg, Nürnberg on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ LILLIVEE is a techno and trance artist based in Germany, with 45 gigs on soundch
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Airport Würzburg | Nürnberg |
 | Fri, 11 Dec 2026 | Airport Würzburg | Nürnberg |
+| Fri, 11 Dec 2026 | Lehmann Club | Stuttgart |
 | Sat, 19 Dec 2026 | Airport Würzburg | Nürnberg |
 | Sat, 26 Dec 2026 | TBA - SONDER | Nürnberg |
 | Sat, 23 Jan 2027 | E-Werk Kulturzentrum | Nürnberg |
@@ -29,4 +30,4 @@ LILLIVEE is a techno and trance artist based in Germany, with 45 gigs on soundch
 
 Cassa Cristano, FAROUT, Mantraa
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lillivee/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lillivee/)*

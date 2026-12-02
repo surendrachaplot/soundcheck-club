@@ -1,14 +1,15 @@
 # REIKS
 
-REIKS is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Dual, Bangkok on Fri, 18 Dec 2026.
+REIKS is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Dual, Bangkok on Fri, 18 Dec 2026.
 
-REIKS is a techno and industrial artist based in Thailand, with 58 gigs on soundcheck across Bangkok, Ho Chi Minh City and Tokyo. Often billed alongside The3RD, NØSYNC and POKOLENIE MIKROZAYMOV. Next up: Dual, Bangkok on Fri 18 Dec.
+REIKS is a techno and industrial artist based in Thailand, with 59 gigs on soundcheck across Bangkok, Ho Chi Minh City and Tokyo. Often billed alongside The3RD, POKOLENIE MIKROZAYMOV and NØSYNC. Next up: Dual, Bangkok on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Dual | Bangkok |
+| Thu, 31 Dec 2026 | TBA - 36th Floor · SKYY9, Rama 9, Bangkok | Bangkok |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ REIKS is a techno and industrial artist based in Thailand, with 58 gigs on sound
 
 ## Shares bills with
 
-The3RD, NØSYNC, POKOLENIE MIKROZAYMOV
+The3RD, POKOLENIE MIKROZAYMOV, NØSYNC
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reiks/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reiks/)*

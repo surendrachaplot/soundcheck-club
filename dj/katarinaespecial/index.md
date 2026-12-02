@@ -1,6 +1,6 @@
 # Katarina Especial
 
-Katarina Especial is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 618 DC, Washington DC on Fri, 11 Dec 2026.
+Katarina Especial is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 618 DC, Washington DC on Fri, 11 Dec 2026.
 
 Katarina Especial is a house and techno artist based in Portugal, with 32 gigs on soundcheck across New Orleans, New York City, Philadelphia and Porto and 2 more. Often billed alongside Nave Mãe, lady lavender and Jandro. Next up: 618 DC, Washington DC on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Katarina Especial is a house and techno artist based in Portugal, with 32 gigs o
 
 Nave Mãe, lady lavender, Jandro
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katarinaespecial/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katarinaespecial/)*

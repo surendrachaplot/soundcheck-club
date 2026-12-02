@@ -1,8 +1,8 @@
 # ROOG
 
-ROOG is a House and Tech House artist with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Thuishaven, Amsterdam on Sat, 12 Dec 2026.
+ROOG is a House and Tech House artist with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Thuishaven, Amsterdam on Sat, 12 Dec 2026.
 
-ROOG is a house and tech house artist based in Netherlands, with 93 gigs on soundcheck across Amsterdam, Ibiza, Liverpool and Netherlands and 4 more. Often billed alongside Erick E, Alexander Koning and Lucien Foort. Next up: Thuishaven, Amsterdam on Sat 12 Dec.
+ROOG is a house and tech house artist based in Netherlands, with 94 gigs on soundcheck across Amsterdam, Ibiza, Liverpool and Netherlands and 4 more. Often billed alongside Erick E, Alexander Koning and Lucien Foort. Next up: Thuishaven, Amsterdam on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,7 @@ ROOG is a house and tech house artist based in Netherlands, with 93 gigs on soun
 | Sat, 2 Jan 2027 | De Helling | Utrecht |
 | Sat, 9 Jan 2027 | Thuishaven | Amsterdam |
 | Sat, 13 Feb 2027 | Jimmy Woo | Amsterdam |
+| Fri, 26 Feb 2027 | CLUB PAARD | The Hague |
 | Sat, 6 Mar 2027 | Thuishaven | Amsterdam |
 
 ## Recently played
@@ -34,4 +35,4 @@ ROOG is a house and tech house artist based in Netherlands, with 93 gigs on soun
 
 Erick E, Alexander Koning, Lucien Foort
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roog/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roog/)*

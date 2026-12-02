@@ -1,6 +1,6 @@
 # Hex Hector
 
-Hex Hector is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Good Room, New York City on Fri, 1 Jan 2027.
+Hex Hector is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Good Room, New York City on Fri, 1 Jan 2027.
 
 Hex Hector is a house and disco artist based in United States of America, with 29 gigs on soundcheck across Montreal and New York City. Often billed alongside Danny Krivit, The Carry Nation and Benny Soto. Next up: Good Room, New York City on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Hex Hector is a house and disco artist based in United States of America, with 2
 
 Danny Krivit, The Carry Nation, Benny Soto
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hexhector/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hexhector/)*

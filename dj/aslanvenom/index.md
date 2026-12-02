@@ -1,6 +1,6 @@
 # Aslan Venom
 
-Aslan Venom is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Roderich, Berlin on Sun, 6 Dec 2026.
+Aslan Venom is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Roderich, Berlin on Sun, 6 Dec 2026.
 
 Aslan Venom is a techno and house artist based in Germany, with 14 gigs on soundcheck across Amsterdam, Berlin and London. Often billed alongside Einfach Taffo, Marc Eisenberg and Better Call Paul. Next up: Roderich, Berlin on Sun 6 Dec.
 
@@ -27,4 +27,4 @@ Aslan Venom is a techno and house artist based in Germany, with 14 gigs on sound
 
 Einfach Taffo, Marc Eisenberg, Better Call Paul
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aslanvenom/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aslanvenom/)*

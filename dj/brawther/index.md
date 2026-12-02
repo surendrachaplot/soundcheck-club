@@ -1,6 +1,6 @@
 # Brawther
 
-Brawther is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Zanzibar - Various Venues, Tanzania on Thu, 14 Jan 2027.
+Brawther is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zanzibar - Various Venues, Tanzania on Thu, 14 Jan 2027.
 
 Brawther is a house and deep house artist based in France, with 78 gigs on soundcheck across Amsterdam, Athens, Baltimore and Barcelona and 29 more. Often billed alongside Tristan da Cunha, Dungeon Meat and Samuel Deep. Next up: Zanzibar - Various Venues, Tanzania on Thu 14 Jan.
 
@@ -27,4 +27,4 @@ Brawther is a house and deep house artist based in France, with 78 gigs on sound
 
 Tristan da Cunha, Dungeon Meat, Samuel Deep
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brawther/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brawther/)*

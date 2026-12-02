@@ -1,6 +1,6 @@
 # Cristian Sarde
 
-Cristian Sarde is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at teller, Seoul on Fri, 4 Dec 2026.
+Cristian Sarde is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at teller, Seoul on Fri, 4 Dec 2026.
 
 Cristian Sarde is a house and techno artist based in Italy, with 90 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Berlin and 30 more. Often billed alongside Alex Dima, Lorenzo Aribone and Munir Nadir. Next up: teller, Seoul on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Cristian Sarde is a house and techno artist based in Italy, with 90 gigs on soun
 
 Alex Dima, Lorenzo Aribone, Munir Nadir
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cristiansarde/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cristiansarde/)*

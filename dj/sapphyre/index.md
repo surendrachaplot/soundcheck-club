@@ -1,6 +1,6 @@
 # Sapphyre
 
-Sapphyre is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Paris Bar, Detroit on Sat, 13 Feb 2027.
+Sapphyre is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paris Bar, Detroit on Sat, 13 Feb 2027.
 
 Sapphyre is a techno and electro artist based in United States of America, with 47 gigs on soundcheck across Adelaide, Baltimore, Detroit and New York City. Often billed alongside Auntie Chanel, Cherriel and Duck Trash. Next up: Paris Bar, Detroit on Sat 13 Feb.
 
@@ -25,4 +25,4 @@ Sapphyre is a techno and electro artist based in United States of America, with 
 
 Auntie Chanel, Cherriel, Duck Trash
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sapphyre/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sapphyre/)*

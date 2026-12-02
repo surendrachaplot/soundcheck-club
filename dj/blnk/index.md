@@ -1,6 +1,6 @@
 # BLNK
 
-BLNK is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Pavilhão Carlos Lopes, Lisbon on Sat, 19 Dec 2026.
+BLNK is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pavilhão Carlos Lopes, Lisbon on Sat, 19 Dec 2026.
 
 BLNK is a techno and industrial artist based in Netherlands, with 55 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 23 more. Often billed alongside TiTi, LIEKS and KRUELTY. Next up: Pavilhão Carlos Lopes, Lisbon on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ BLNK is a techno and industrial artist based in Netherlands, with 55 gigs on sou
 
 TiTi, LIEKS, KRUELTY
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blnk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blnk/)*

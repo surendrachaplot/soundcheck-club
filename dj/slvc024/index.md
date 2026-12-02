@@ -1,6 +1,6 @@
 # SLVC024
 
-SLVC024 is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Drugstore Beograd, Belgrade on Thu, 31 Dec 2026.
+SLVC024 is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Drugstore Beograd, Belgrade on Thu, 31 Dec 2026.
 
 SLVC024 is a techno and electro artist based in Serbia, with 11 gigs on soundcheck across Belgrade and Ljubljana. Often billed alongside AM Hi, Mamavitae and Aneri. Next up: Drugstore Beograd, Belgrade on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ SLVC024 is a techno and electro artist based in Serbia, with 11 gigs on soundche
 
 AM Hi, Mamavitae, Aneri
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slvc024/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slvc024/)*

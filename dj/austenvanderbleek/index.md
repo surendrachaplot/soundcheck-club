@@ -1,6 +1,6 @@
 # Austen van der Bleek
 
-Austen van der Bleek is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Easy Tiger Hifi, Tampa Bay on Thu, 3 Dec 2026.
+Austen van der Bleek is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Easy Tiger Hifi, Tampa Bay on Thu, 3 Dec 2026.
 
 Austen van der Bleek is a house and deep house artist based in United States of America, with 110 gigs on soundcheck across Atlanta, Detroit, Jacksonville and Miami and 3 more. Often billed alongside Jask, Brian Busto and Christian Parchuke. Next up: Easy Tiger Hifi, Tampa Bay on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Austen van der Bleek is a house and deep house artist based in United States of 
 
 Jask, Brian Busto, Christian Parchuke
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/austenvanderbleek/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/austenvanderbleek/)*

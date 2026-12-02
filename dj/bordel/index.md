@@ -1,6 +1,6 @@
 # BORDEL!
 
-BORDEL! is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at China Star Restaurant, Antwerp on Thu, 31 Dec 2026.
+BORDEL! is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at China Star Restaurant, Antwerp on Thu, 31 Dec 2026.
 
 BORDEL! is a house and disco artist based in Belgium, with 15 gigs on soundcheck across Antwerp. Often billed alongside John Noseda, Oko Stellar and Thang. Next up: China Star Restaurant, Antwerp on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ BORDEL! is a house and disco artist based in Belgium, with 15 gigs on soundcheck
 
 John Noseda, Oko Stellar, Thang
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bordel/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bordel/)*

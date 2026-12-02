@@ -1,6 +1,6 @@
 # 69DB
 
-69DB is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Le 211, Paris on Sat, 5 Dec 2026.
+69DB is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le 211, Paris on Sat, 5 Dec 2026.
 
 69DB is a techno and acid artist based in France, with 25 gigs on soundcheck across Amsterdam, Berlin, Central and Geneva and 11 more. Often billed alongside Ixindamix, Crystal Distortion and Jeff23. Next up: Le 211, Paris on Sat 5 Dec.
 
@@ -25,4 +25,4 @@
 
 Ixindamix, Crystal Distortion, Jeff23
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/69db/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/69db/)*

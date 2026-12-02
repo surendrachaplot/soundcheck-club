@@ -1,6 +1,6 @@
 # Slayphex Twins
 
-Slayphex Twins is a Hardcore and Club artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hootananny Brixton, London on Fri, 4 Dec 2026.
+Slayphex Twins is a Hardcore and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hootananny Brixton, London on Fri, 4 Dec 2026.
 
 Slayphex Twins is a hardcore and club artist based in United Kingdom, with 53 gigs on soundcheck across Amsterdam, Bristol, Budapest and Leeds and 4 more. Often billed alongside Peggy Viennetta, RQuality and Ushko. Next up: Hootananny Brixton, London on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Slayphex Twins is a hardcore and club artist based in United Kingdom, with 53 gi
 
 Peggy Viennetta, RQuality, Ushko
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slayphextwins/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slayphextwins/)*

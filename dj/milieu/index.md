@@ -1,6 +1,6 @@
 # Milieu
 
-Milieu is a Ambient and Acid artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Chicago on Fri, 18 Dec 2026.
+Milieu is a Ambient and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Chicago on Fri, 18 Dec 2026.
 
 Milieu is an ambient and acid artist based in United States of America, with 11 gigs on soundcheck across Chicago and Detroit. Often billed alongside m50, Sinner DC and Adriel Fantastique!. Next up: TBA, Chicago on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Milieu is an ambient and acid artist based in United States of America, with 11 
 
 m50, Sinner DC, Adriel Fantastique!
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milieu/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milieu/)*

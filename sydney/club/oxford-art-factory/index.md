@@ -1,8 +1,8 @@
 # Oxford Art Factory
 
-Oxford Art Factory is a music venue in Sydney with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "CLUBHAUS x The Door List: The Factory Party" on Fri, 4 Dec 2026.
+Oxford Art Factory is a music venue in Sydney with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "CLUBHAUS x The Door List: The Factory Party" on Fri, 4 Dec 2026.
 
-Oxford Art Factory is a music venue in Sydney listed on soundcheck. 8 upcoming gigs, with line-ups including 4am Kru, Animistic Beliefs, Bambii and Bellaire and 2 more. See dates, start times and who's playing. 38-46 Oxford St; Darlinghurst NSW 2010.
+Oxford Art Factory is a music venue in Sydney listed on soundcheck. 10 upcoming gigs, with line-ups including 4am Kru, Animistic Beliefs, Annabelle Gaspar and Bambii and 2 more. See dates, start times and who's playing. 38-46 Oxford St; Darlinghurst NSW 2010.
 
 ## What's on
 
@@ -12,6 +12,8 @@ Oxford Art Factory is a music venue in Sydney listed on soundcheck. 8 upcoming g
 | Sat, 5 Dec 2026 | LF SYSTEM - SYDNEY | LF SYSTEM |
 | Fri, 11 Dec 2026 | Rukus Presents: Laura King | Bambii, Clifford, Laura King, Miss Sunshine |
 | Sat, 12 Dec 2026 | Basshaven presents, Cotto, All night long |  |
+| Fri, 18 Dec 2026 | #BEENWASTED SYDNEY |  |
+| Fri, 1 Jan 2027 | Loose Ends NYD | Annabelle Gaspar, Lorna Clarkson, Matt Vaughan, Unprotected Success, ketia |
 | Fri, 8 Jan 2027 | Run The Numbers presents 4am Kru | 4am Kru, Fashionably Late, Ninyo (AU), swisherman |
 | Fri, 22 Jan 2027 | DANIEL ALLAN |  |
 | Fri, 29 Jan 2027 | Yasmin Gardezi All Night Long | Yasmin Gardezi |
@@ -21,4 +23,4 @@ Oxford Art Factory is a music venue in Sydney listed on soundcheck. 8 upcoming g
 
 38-46 Oxford St; Darlinghurst NSW 2010, Sydney
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/oxford-art-factory/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/oxford-art-factory/)*

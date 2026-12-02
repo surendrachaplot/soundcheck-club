@@ -1,6 +1,6 @@
 # Barbu
 
-Barbu is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Platforma Wolff, Bucharest on Thu, 31 Dec 2026.
+Barbu is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Platforma Wolff, Bucharest on Thu, 31 Dec 2026.
 
 Barbu is a house and techno artist, with 33 gigs on soundcheck across Bucharest and Lisbon. Often billed alongside Twodoor, oddist and Evan Baggs. Next up: Platforma Wolff, Bucharest on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Barbu is a house and techno artist, with 33 gigs on soundcheck across Bucharest 
 
 Twodoor, oddist, Evan Baggs
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/barbu/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/barbu/)*

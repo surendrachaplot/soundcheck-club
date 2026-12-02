@@ -1,8 +1,8 @@
 # AEREA
 
-AEREA is a Techno and Trance artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Castle Club, Cyprus on Fri, 4 Dec 2026.
+AEREA is a Techno and Trance artist with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Castle Club, Cyprus on Fri, 4 Dec 2026.
 
-AEREA is a techno and trance artist based in Spain, with 88 gigs on soundcheck across Amsterdam, Antwerp, Athens and Azerbaijan and 53 more. Often billed alongside future.666, DJ Hyperdrive and ÜBERKIKZ. Next up: Castle Club, Cyprus on Fri 4 Dec.
+AEREA is a techno and trance artist based in Spain, with 90 gigs on soundcheck across Amsterdam, Antwerp, Athens and Azerbaijan and 55 more. Often billed alongside future.666, DJ Hyperdrive and ÜBERKIKZ. Next up: Castle Club, Cyprus on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -15,8 +15,10 @@ AEREA is a techno and trance artist based in Spain, with 88 gigs on soundcheck a
 | Sat, 19 Dec 2026 | Soul SKG | Thessaloniki |
 | Sun, 20 Dec 2026 | Mia Mao | Paris |
 | Wed, 30 Dec 2026 | MUENZE | Berlin |
+| Sat, 2 Jan 2027 | Cocoricò | North |
 | Sat, 30 Jan 2027 | WDM | Hannover |
 | Fri, 5 Feb 2027 | Gate Milano | Milan |
+| Fri, 5 Mar 2027 | Art Club | Houston |
 
 ## Recently played
 
@@ -33,4 +35,4 @@ AEREA is a techno and trance artist based in Spain, with 88 gigs on soundcheck a
 
 future.666, DJ Hyperdrive, ÜBERKIKZ
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aerea/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aerea/)*

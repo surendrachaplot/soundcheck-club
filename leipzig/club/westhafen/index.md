@@ -1,6 +1,6 @@
 # Westhafen
 
-Westhafen is a music venue in Leipzig with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "David Löhlein ALL NIGHT LONG + Toybois" on Sat, 5 Dec 2026.
+Westhafen is a music venue in Leipzig with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "David Löhlein ALL NIGHT LONG + Toybois" on Sat, 5 Dec 2026.
 
 Westhafen is a music venue in Leipzig listed on soundcheck. 5 upcoming gigs, with line-ups including CAMPA, Charleen Herzig, David Löhlein and Ezio Aguiar and 2 more. See dates, start times and who's playing. Ernst Keil Straße 17, 04179 Leipzig, Germany.
 
@@ -18,4 +18,4 @@ Westhafen is a music venue in Leipzig listed on soundcheck. 5 upcoming gigs, wit
 
 Ernst Keil Straße 17, 04179 Leipzig, Germany, Leipzig
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/leipzig/club/westhafen/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/leipzig/club/westhafen/)*

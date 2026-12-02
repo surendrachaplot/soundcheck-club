@@ -1,6 +1,6 @@
 # Meibi
 
-Meibi is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Gare Porto, Porto on Mon, 7 Dec 2026.
+Meibi is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gare Porto, Porto on Mon, 7 Dec 2026.
 
 Meibi is a techno and electro artist based in Portugal, with 47 gigs on soundcheck across Berlin, Hamburg, Lisbon and London and 1 more. Often billed alongside Catarina Silva, Dexter Lux and Afonso Peixoto. Next up: Gare Porto, Porto on Mon 7 Dec.
 
@@ -26,4 +26,4 @@ Meibi is a techno and electro artist based in Portugal, with 47 gigs on soundche
 
 Catarina Silva, Dexter Lux, Afonso Peixoto
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meibi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meibi/)*

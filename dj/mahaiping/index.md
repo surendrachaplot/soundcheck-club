@@ -1,13 +1,14 @@
 # Ma Haiping
 
-Ma Haiping is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Reactor Shanghai, Shanghai on Sat, 19 Dec 2026.
+Ma Haiping is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Goethe Institute. Shanghai, Shanghai on Thu, 3 Dec 2026.
 
-Ma Haiping is a techno and house artist based in China, with 54 gigs on soundcheck across Bangkok, Beijing, Belgrade and Denver and 8 more. Often billed alongside NAXIN, Shanghai Ultra and LIUYANG. Next up: Reactor Shanghai, Shanghai on Sat 19 Dec.
+Ma Haiping is a techno and house artist based in China, with 55 gigs on soundcheck across Bangkok, Beijing, Belgrade and Denver and 8 more. Often billed alongside NAXIN, Shanghai Ultra and LIUYANG. Next up: Goethe Institute. Shanghai, Shanghai on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | Goethe Institute. Shanghai | Shanghai |
 | Sat, 19 Dec 2026 | Reactor Shanghai | Shanghai |
 
 ## Recently played
@@ -25,4 +26,4 @@ Ma Haiping is a techno and house artist based in China, with 54 gigs on soundche
 
 NAXIN, Shanghai Ultra, LIUYANG
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mahaiping/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mahaiping/)*

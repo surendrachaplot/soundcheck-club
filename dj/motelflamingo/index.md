@@ -1,6 +1,6 @@
 # Motel Flamingo
 
-Motel Flamingo is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bar Oriente, Mexico City on Wed, 2 Dec 2026.
+Motel Flamingo is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Oriente, Mexico City on Wed, 2 Dec 2026.
 
 Motel Flamingo is a house and disco artist based in Mexico, with 13 gigs on soundcheck across Mexico City. Often billed alongside Blanco, Boogaloo Jones and Chema Diaz. Next up: Bar Oriente, Mexico City on Wed 2 Dec.
 
@@ -25,4 +25,4 @@ Motel Flamingo is a house and disco artist based in Mexico, with 13 gigs on soun
 
 Blanco, Boogaloo Jones, Chema Diaz
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/motelflamingo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/motelflamingo/)*

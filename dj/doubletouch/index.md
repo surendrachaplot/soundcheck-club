@@ -1,6 +1,6 @@
 # Double Touch
 
-Double Touch is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The River Hotel, Perth on Sun, 24 Jan 2027.
+Double Touch is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The River Hotel, Perth on Sun, 24 Jan 2027.
 
 Double Touch is a deep house and house artist based in Australia, with 52 gigs on soundcheck across Bali, Barcelona, Byron Bay and Chicago and 16 more. Often billed alongside Lee Burridge, Lost Desert and Tim Green. Next up: The River Hotel, Perth on Sun 24 Jan.
 
@@ -25,4 +25,4 @@ Double Touch is a deep house and house artist based in Australia, with 52 gigs o
 
 Lee Burridge, Lost Desert, Tim Green
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/doubletouch/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/doubletouch/)*

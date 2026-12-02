@@ -1,6 +1,6 @@
 # Tausend
 
-Tausend is a music venue in Berlin with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Tausend Live: Flashbaxx (Live) & Daniel Paul (DJ Set)" on Wed, 2 Dec 2026.
+Tausend is a music venue in Berlin with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Tausend Live: Flashbaxx (Live) & Daniel Paul (DJ Set)" on Wed, 2 Dec 2026.
 
 Tausend is a music venue in Berlin listed on soundcheck. 5 upcoming gigs, with line-ups including afrodisiac, Daniel Paul, Flashbaxx and KC Wray and 2 more. See dates, start times and who's playing. Schiffbauerdamm 11; Mitte; 10117 Berlin; Germany.
 
@@ -18,4 +18,4 @@ Tausend is a music venue in Berlin listed on soundcheck. 5 upcoming gigs, with l
 
 Schiffbauerdamm 11; Mitte; 10117 Berlin; Germany, Berlin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/tausend/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/tausend/)*

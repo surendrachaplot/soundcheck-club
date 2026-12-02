@@ -1,14 +1,13 @@
 # J. Conley
 
-J. Conley is a Ambient and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Kiku , Liverpool on Wed, 2 Dec 2026.
+J. Conley is a Ambient and Downtempo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Commune, Liverpool on Thu, 3 Dec 2026.
 
-J. Conley is an ambient and downtempo artist, with 15 gigs on soundcheck across Liverpool. Often billed alongside Binyamin, Cult Rosa and Dj Streaks. Next up: TBA - Kiku , Liverpool on Wed 2 Dec.
+J. Conley is an ambient and downtempo artist, with 15 gigs on soundcheck across Liverpool. Often billed alongside Binyamin, Cult Rosa and Dj Streaks. Next up: Commune, Liverpool on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | TBA - Kiku  | Liverpool |
 | Thu, 3 Dec 2026 | Commune | Liverpool |
 
 ## Recently played
@@ -26,4 +25,4 @@ J. Conley is an ambient and downtempo artist, with 15 gigs on soundcheck across 
 
 Binyamin, Cult Rosa, Dj Streaks
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/j.conley/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/j.conley/)*

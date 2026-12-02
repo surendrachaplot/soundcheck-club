@@ -1,14 +1,15 @@
 # Louden
 
-Louden is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Madam, Amsterdam on Sun, 6 Dec 2026.
+Louden is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Madam, Amsterdam on Sun, 6 Dec 2026.
 
-Louden is a house and tech house artist based in Italy, with 29 gigs on soundcheck across Amsterdam, Barcelona, Ibiza and Leeds and 7 more. Often billed alongside DXNBY, Candidate and Chopper (UK). Next up: Madam, Amsterdam on Sun 6 Dec.
+Louden is a tech house and house artist based in Italy, with 30 gigs on soundcheck across Amsterdam, Barcelona, Ibiza and Leeds and 8 more. Often billed alongside DXNBY, Candidate and Chopper (UK). Next up: Madam, Amsterdam on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 6 Dec 2026 | Madam | Amsterdam |
+| Sat, 26 Dec 2026 | Main Club | Milan |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Louden is a house and tech house artist based in Italy, with 29 gigs on soundche
 
 DXNBY, Candidate, Chopper (UK)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/louden/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/louden/)*

@@ -1,14 +1,15 @@
 # Civic Grief
 
-Civic Grief is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Macarena Club, Barcelona on Sun, 27 Dec 2026.
+Civic Grief is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Macarena Club, Barcelona on Sun, 27 Dec 2026.
 
-Civic Grief is a house and techno artist based in United Kingdom, with 51 gigs on soundcheck across Barcelona, Berlin, Edinburgh and London. Often billed alongside caro.aki, K A I and Sloan. Next up: Macarena Club, Barcelona on Sun 27 Dec.
+Civic Grief is a house and techno artist based in United Kingdom, with 52 gigs on soundcheck across Barcelona, Berlin, Edinburgh and London. Often billed alongside caro.aki, K A I and Sloan. Next up: Macarena Club, Barcelona on Sun 27 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 27 Dec 2026 | Macarena Club | Barcelona |
+| Thu, 31 Dec 2026 | 303 Audiophile Bar | Barcelona |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Civic Grief is a house and techno artist based in United Kingdom, with 51 gigs o
 
 caro.aki, K A I, Sloan (2)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/civicgrief/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/civicgrief/)*

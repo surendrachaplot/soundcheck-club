@@ -1,6 +1,6 @@
 # Toxido Mask
 
-Toxido Mask is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 23 Jan 2027.
+Toxido Mask is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 23 Jan 2027.
 
 Toxido Mask is a techno and ambient artist based in Germany, with 58 gigs on soundcheck across Bangkok, Barcelona, Berlin and Leipzig and 4 more. Often billed alongside MAEDON, Ario and CONCEPTUAL. Next up: Tresor / Globus, Berlin on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ Toxido Mask is a techno and ambient artist based in Germany, with 58 gigs on sou
 
 MAEDON, Ario, CONCEPTUAL
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toxidomask/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toxidomask/)*

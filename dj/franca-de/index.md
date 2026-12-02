@@ -1,6 +1,6 @@
 # Franca
 
-Franca is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Zimmermanns, Cologne on Thu, 3 Dec 2026.
+Franca is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Zimmermanns, Cologne on Thu, 3 Dec 2026.
 
 Franca is a house and techno artist based in Germany, with 103 gigs on soundcheck across Amsterdam, Berlin, Byron Bay and Cape Town and 23 more. Often billed alongside Mimi Love, Britta Arnold and Mira. Next up: Club Zimmermanns, Cologne on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Franca is a house and techno artist based in Germany, with 103 gigs on soundchec
 
 Mimi Love, Britta Arnold, Mira
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/franca-de/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/franca-de/)*

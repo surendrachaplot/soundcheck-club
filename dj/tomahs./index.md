@@ -1,6 +1,6 @@
 # Tomahs.
 
-Tomahs. is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Altrove, Milan on Sun, 20 Dec 2026.
+Tomahs. is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Altrove, Milan on Sun, 20 Dec 2026.
 
 Tomahs. is an electronica and house artist based in Italy, with 25 gigs on soundcheck across Athens, Barcelona and Milan. Often billed alongside STOZ, Zehn. and Alessio Barletta. Next up: Altrove, Milan on Sun 20 Dec.
 
@@ -25,4 +25,4 @@ Tomahs. is an electronica and house artist based in Italy, with 25 gigs on sound
 
 STOZ, Zehn., Alessio Barletta
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tomahs./)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tomahs./)*

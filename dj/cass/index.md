@@ -1,6 +1,6 @@
 # Cass
 
-Cass is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ministry Of Sound, London on Sat, 26 Dec 2026.
+Cass is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Sat, 26 Dec 2026.
 
 Cass is a house and tech house artist based in United Kingdom, with 18 gigs on soundcheck across Bogotá, Brighton, Detroit and London and 4 more. Often billed alongside DJ MELEJ, Camilo Sanchez and Confidential Recipe. Next up: Ministry Of Sound, London on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Cass is a house and tech house artist based in United Kingdom, with 18 gigs on s
 
 DJ MELEJ, Camilo Sanchez, Confidential Recipe
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cass/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cass/)*

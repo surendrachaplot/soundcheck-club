@@ -1,6 +1,6 @@
 # LASK (2)
 
-LASK (2) is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 12 Dec 2026.
+LASK (2) is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 12 Dec 2026.
 
 LASK is a house and electronica artist based in Greece, with 31 gigs on soundcheck across Athens and Barcelona. Often billed alongside Alexxx, PAZ WAZ HERE and Rele. Next up: Seaseaclub Barcelona, Barcelona on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ LASK is a house and electronica artist based in Greece, with 31 gigs on soundche
 
 Alexxx, PAZ WAZ HERE, Rele
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lask-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lask-2/)*

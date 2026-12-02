@@ -1,6 +1,6 @@
 # The Spy
 
-The Spy is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kasteel De Berckt, Netherlands on Thu, 10 Jun 2027.
+The Spy is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kasteel De Berckt, Netherlands on Thu, 10 Jun 2027.
 
 The Spy is a techno and electro artist based in Netherlands, with 10 gigs on soundcheck across Amsterdam, Barcelona, Belgrade and Brussels and 5 more. Often billed alongside L.F.T., VOLPEVOLPE and Garçon Taupe. Next up: Kasteel De Berckt, Netherlands on Thu 10 Jun.
 
@@ -25,4 +25,4 @@ The Spy is a techno and electro artist based in Netherlands, with 10 gigs on sou
 
 L.F.T., VOLPEVOLPE, Garçon Taupe
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thespy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thespy/)*

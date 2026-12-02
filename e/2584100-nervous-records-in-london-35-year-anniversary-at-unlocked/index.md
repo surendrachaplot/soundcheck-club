@@ -1,6 +1,6 @@
 # Nervous Records In London: 35 Year Anniversary at UNLOCKED
 
-Nervous Records In London: 35 Year Anniversary at UNLOCKED on Thu 3 Dec, London. 5 artists: ACID HARRY, Djammin, Lissy Lübeck and Mike Nervous and 1 more. House. See the line-up on soundcheck.
+Nervous Records In London: 35 Year Anniversary at UNLOCKED on Thu 3 Dec, London. 6 artists: ACID HARRY, CJ Mackintosh, Djammin and Lissy Lübeck and 2 more. House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,6 +11,7 @@ Nervous Records In London: 35 Year Anniversary at UNLOCKED on Thu 3 Dec, London.
 ## Line-up
 
 - ACID HARRY
+- CJ Mackintosh
 - Djammin
 - Lissy Lübeck
 - Mike Nervous

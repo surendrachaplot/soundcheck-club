@@ -1,6 +1,6 @@
 # Phil Evans
 
-Phil Evans is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Toplocentrala, Sofia on Sat, 19 Dec 2026.
+Phil Evans is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Toplocentrala, Sofia on Sat, 19 Dec 2026.
 
 Phil Evans is a house and techno artist based in Germany, with 32 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bucharest and 9 more. Often billed alongside Markus Sommer, Tiago Walter and Dana Ruh. Next up: Toplocentrala, Sofia on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Phil Evans is a house and techno artist based in Germany, with 32 gigs on soundc
 
 Markus Sommer, Tiago Walter, Dana Ruh
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philevans-de/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philevans-de/)*

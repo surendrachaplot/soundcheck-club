@@ -1,13 +1,14 @@
 # Musumeci
 
-Musumeci is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Weekend, Berlin on Fri, 18 Dec 2026.
+Musumeci is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Society, Brussels on Sat, 5 Dec 2026.
 
-Musumeci is a house and techno artist based in Italy, with 104 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 35 more. Often billed alongside Lehar, Frankey & Sandrino and Phunkadelica. Next up: Weekend, Berlin on Fri 18 Dec.
+Musumeci is a house and techno artist based in Italy, with 105 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 35 more. Often billed alongside Lehar, Frankey & Sandrino and Phunkadelica. Next up: Society, Brussels on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Society | Brussels |
 | Fri, 18 Dec 2026 | Weekend | Berlin |
 | Fri, 18 Jun 2027 | BORIS CLUB | Barcelona |
 
@@ -26,4 +27,4 @@ Musumeci is a house and techno artist based in Italy, with 104 gigs on soundchec
 
 Lehar, Frankey & Sandrino, Phunkadelica
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/musumeci/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/musumeci/)*

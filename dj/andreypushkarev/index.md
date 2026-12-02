@@ -1,6 +1,6 @@
 # Andrey Pushkarev
 
-Andrey Pushkarev is a House and Minimal artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Peti Kupe, Zagreb on Sat, 5 Dec 2026.
+Andrey Pushkarev is a House and Minimal artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Peti Kupe, Zagreb on Sat, 5 Dec 2026.
 
 Andrey Pushkarev is a house and minimal artist, with 115 gigs on soundcheck across Amsterdam, Atlanta, Austin and Bali and 49 more. Often billed alongside Lola Palmer, Mihai Popoviciu and Priku. Next up: Peti Kupe, Zagreb on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Andrey Pushkarev is a house and minimal artist, with 115 gigs on soundcheck acro
 
 Lola Palmer, Mihai Popoviciu, Priku
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andreypushkarev/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andreypushkarev/)*

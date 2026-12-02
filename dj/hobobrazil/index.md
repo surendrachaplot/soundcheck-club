@@ -1,6 +1,6 @@
 # HOBOBRAZIL
 
-HOBOBRAZIL is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Area_osaka, Osaka on Fri, 11 Dec 2026.
+HOBOBRAZIL is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Area_osaka, Osaka on Fri, 11 Dec 2026.
 
 HOBOBRAZIL is a techno and house artist based in Japan, with 25 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside KA4U, MDMC and bungo. Next up: Area_osaka, Osaka on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ HOBOBRAZIL is a techno and house artist based in Japan, with 25 gigs on soundche
 
 KA4U, MDMC, bungo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hobobrazil/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hobobrazil/)*

@@ -1,6 +1,6 @@
 # Wonderboi
 
-Wonderboi is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Harbour Event Centre, Vancouver on Sat, 19 Dec 2026.
+Wonderboi is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Harbour Event Centre, Vancouver on Sat, 19 Dec 2026.
 
 Wonderboi is a techno and hardcore artist based in Canada, with 12 gigs on soundcheck across Vancouver. Often billed alongside Bÿständer, NIMAHA and Sam AK. Next up: Harbour Event Centre, Vancouver on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Wonderboi is a techno and hardcore artist based in Canada, with 12 gigs on sound
 
 Bÿständer, NIMAHA, Sam AK
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wonderboi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wonderboi/)*

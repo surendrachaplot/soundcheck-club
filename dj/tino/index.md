@@ -1,6 +1,6 @@
 # Tino
 
-Tino is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Joshua Brooks, Manchester on Fri, 11 Dec 2026.
+Tino is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Joshua Brooks, Manchester on Fri, 11 Dec 2026.
 
 Tino is a house and techno artist based in United Kingdom, with 51 gigs on soundcheck across Berlin, Birmingham, Bristol and Cardiff and 14 more. Often billed alongside ADR (UK), Garrett David and LILI. Next up: Joshua Brooks, Manchester on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Tino is a house and techno artist based in United Kingdom, with 51 gigs on sound
 
 ADR (UK), Garrett David, LILI
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tino/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tino/)*

@@ -1,6 +1,6 @@
 # Afra
 
-Afra is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at CLUB RAUM, Amsterdam on Sat, 26 Dec 2026.
+Afra is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at CLUB RAUM, Amsterdam on Sat, 26 Dec 2026.
 
 Afra is a techno and house artist based in Netherlands, with 126 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 18 more. Often billed alongside Serge, Mary Lake and TWIENA. Next up: CLUB RAUM, Amsterdam on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Afra is a techno and house artist based in Netherlands, with 126 gigs on soundch
 
 Serge, Mary Lake, TWIENA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afra/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afra/)*

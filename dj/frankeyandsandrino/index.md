@@ -1,6 +1,6 @@
 # Frankey & Sandrino
 
-Frankey & Sandrino is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at BORIS CLUB, Barcelona on Fri, 18 Jun 2027.
+Frankey & Sandrino is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at BORIS CLUB, Barcelona on Fri, 18 Jun 2027.
 
 Frankey & Sandrino are a techno and house duo based in Germany, with 82 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 36 more. Often billed alongside Musumeci, Britta Arnold and Echonomist. Next up: BORIS CLUB, Barcelona on Fri 18 Jun.
 
@@ -25,4 +25,4 @@ Frankey & Sandrino are a techno and house duo based in Germany, with 82 gigs on 
 
 Musumeci, Britta Arnold, Echonomist
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frankeyandsandrino/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frankeyandsandrino/)*

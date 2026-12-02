@@ -1,6 +1,6 @@
 # SILVERWINGKILLER
 
-SILVERWINGKILLER is a Electronica and Post-Punk artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Belgrave Music Hall, Leeds on Thu, 4 Feb 2027.
+SILVERWINGKILLER is a Electronica and Post-Punk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Belgrave Music Hall, Leeds on Thu, 4 Feb 2027.
 
 SILVERWINGKILLER is an electronica and post-punk artist based in United Kingdom, with 15 gigs on soundcheck across Bristol, Leeds, Liverpool and London and 3 more. Often billed alongside 96 Back, A Good Year and AJA. Next up: Belgrave Music Hall, Leeds on Thu 4 Feb.
 
@@ -25,4 +25,4 @@ SILVERWINGKILLER is an electronica and post-punk artist based in United Kingdom,
 
 96 Back, A Good Year, AJA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/silverwingkiller/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/silverwingkiller/)*

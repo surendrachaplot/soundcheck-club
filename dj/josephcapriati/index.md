@@ -1,6 +1,6 @@
 # Joseph Capriati
 
-Joseph Capriati is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Plaza Mayor Medellin, Medellin on Sat, 12 Dec 2026.
+Joseph Capriati is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Plaza Mayor Medellin, Medellin on Sat, 12 Dec 2026.
 
 Joseph Capriati is a techno and house artist based in Italy, with 248 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 54 more. Often billed alongside Jamie Jones, Indira Paganotto and Dennis Cruz. Next up: Plaza Mayor Medellin, Medellin on Sat 12 Dec.
 
@@ -31,4 +31,4 @@ Joseph Capriati is a techno and house artist based in Italy, with 248 gigs on so
 
 Jamie Jones, Indira Paganotto, Dennis Cruz
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/josephcapriati/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/josephcapriati/)*

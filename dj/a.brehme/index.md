@@ -1,6 +1,6 @@
 # A. Brehme
 
-A. Brehme is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Circolo Amelia, Milan on Sat, 9 Jan 2027.
+A. Brehme is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Circolo Amelia, Milan on Sat, 9 Jan 2027.
 
 A. Brehme is a techno and house artist based in Belgium, with 42 gigs on soundcheck across Antwerp, Berlin, Brussels and Ghent and 5 more. Often billed alongside DJ Rino, Clara D and Sonhan. Next up: Circolo Amelia, Milan on Sat 9 Jan.
 
@@ -25,4 +25,4 @@ A. Brehme is a techno and house artist based in Belgium, with 42 gigs on soundch
 
 DJ Rino, Clara D, Sonhan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/a.brehme/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/a.brehme/)*

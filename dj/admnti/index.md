@@ -1,8 +1,8 @@
 # ADMNTi
 
-ADMNTi is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at After Dark, Bristol on Sat, 5 Dec 2026.
+ADMNTi is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at After Dark, Bristol on Sat, 5 Dec 2026.
 
-ADMNTi is a house and tech house artist based in United Kingdom, with 67 gigs on soundcheck across Amsterdam, Barcelona, Birmingham and Bristol and 11 more. Often billed alongside Just Jam, Laidlaw and PACH. Next up: After Dark, Bristol on Sat 5 Dec.
+ADMNTi is a house and tech house artist based in United Kingdom, with 68 gigs on soundcheck across Amsterdam, Barcelona, Birmingham and Bristol and 11 more. Often billed alongside Just Jam, Laidlaw and Julian Anthony. Next up: After Dark, Bristol on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ ADMNTi is a house and tech house artist based in United Kingdom, with 67 gigs on
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | After Dark | Bristol |
 | Fri, 11 Dec 2026 | Mint XL | Leeds |
+| Tue, 29 Dec 2026 | 93 Feet East | London |
 
 ## Recently played
 
@@ -24,6 +25,6 @@ ADMNTi is a house and tech house artist based in United Kingdom, with 67 gigs on
 
 ## Shares bills with
 
-Just Jam, Laidlaw, PACH
+Just Jam, Laidlaw, Julian Anthony
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/admnti/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/admnti/)*

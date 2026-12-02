@@ -1,6 +1,6 @@
 # Jay Tripwire
 
-Jay Tripwire is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Folklor, Lausanne on Fri, 4 Dec 2026.
+Jay Tripwire is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Folklor, Lausanne on Fri, 4 Dec 2026.
 
 Jay Tripwire is a house and minimal artist based in Canada, with 102 gigs on soundcheck across Adelaide, Amsterdam, Atlanta and Auckland and 38 more. Often billed alongside Tyler Stadius, Maher Daniel and Danyelino. Next up: Folklor, Lausanne on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Jay Tripwire is a house and minimal artist based in Canada, with 102 gigs on sou
 
 Tyler Stadius, Maher Daniel, Danyelino
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaytripwire/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaytripwire/)*

@@ -1,6 +1,6 @@
 # INMIXXED #003 l City Hall BARCELONA l WINTER CLUB SESSIONS at City Hall
 
-INMIXXED #003 l City Hall BARCELONA l WINTER CLUB SESSIONS on Thu 17 Dec, Barcelona. 2 artists: Marc Monton and Sergio Blema. Electronica. See the line-up on soundcheck.
+INMIXXED #003 l City Hall BARCELONA l WINTER CLUB SESSIONS on Thu 17 Dec, Barcelona. 3 artists: DEIVIT, Marc Monton and Sergio Blema. Electronica. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ INMIXXED #003 l City Hall BARCELONA l WINTER CLUB SESSIONS on Thu 17 Dec, Barcel
 
 ## Line-up
 
+- DEIVIT
 - Marc Monton
 - Sergio Blema
 

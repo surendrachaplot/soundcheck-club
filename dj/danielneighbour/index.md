@@ -1,13 +1,14 @@
 # Daniel Neighbour
 
-Daniel Neighbour is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Chapeau Rouge, Prague on Fri, 11 Dec 2026.
+Daniel Neighbour is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cross Club, Prague on Sat, 5 Dec 2026.
 
-Daniel Neighbour is a house and deep house artist based in Czech Republic, with 77 gigs on soundcheck across Berlin, Bratislava, Istanbul and Prague. Often billed alongside Oliver Raumklang, Anton Kubikov and Cubik. Next up: Chapeau Rouge, Prague on Fri 11 Dec.
+Daniel Neighbour is a house and deep house artist based in Czech Republic, with 78 gigs on soundcheck across Berlin, Bratislava, Istanbul and Prague. Often billed alongside Oliver Raumklang, Anton Kubikov and Cubik. Next up: Cross Club, Prague on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Cross Club | Prague |
 | Fri, 11 Dec 2026 | Chapeau Rouge | Prague |
 
 ## Recently played
@@ -25,4 +26,4 @@ Daniel Neighbour is a house and deep house artist based in Czech Republic, with 
 
 Oliver Raumklang, Anton Kubikov, Cubik
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danielneighbour/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danielneighbour/)*

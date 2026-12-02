@@ -1,6 +1,6 @@
 # Astrid Gnosis
 
-Astrid Gnosis is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at OXI, Berlin on Sat, 12 Dec 2026.
+Astrid Gnosis is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OXI, Berlin on Sat, 12 Dec 2026.
 
 Astrid Gnosis is a techno and trance artist, with 14 gigs on soundcheck across Berlin, London and Vienna. Often billed alongside Becky Stroke, CLTX and Charlie Sparks. Next up: OXI, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Astrid Gnosis is a techno and trance artist, with 14 gigs on soundcheck across B
 
 Becky Stroke, CLTX, Charlie Sparks
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/astridgnosis/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/astridgnosis/)*

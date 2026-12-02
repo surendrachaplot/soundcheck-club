@@ -1,8 +1,8 @@
 # OST Fox
 
-OST Fox is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kazimier Stockroom, Liverpool on Fri, 18 Dec 2026.
+OST Fox is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kazimier Stockroom, Liverpool on Fri, 18 Dec 2026.
 
-OST Fox is a house and techno artist, with 5 gigs on soundcheck across Berlin, Liverpool and London. Often billed alongside Aly P, Annina and April (UK). Next up: Kazimier Stockroom, Liverpool on Fri 18 Dec.
+OST Fox is a house and techno artist based in Germany, with 5 gigs on soundcheck across Berlin, Liverpool and London. Often billed alongside Aly P, Annina and April (UK). Next up: Kazimier Stockroom, Liverpool on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ OST Fox is a house and techno artist, with 5 gigs on soundcheck across Berlin, L
 
 Aly P, Annina, April (UK)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ostfox/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ostfox/)*

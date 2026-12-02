@@ -1,6 +1,6 @@
 # NRG Trax
 
-NRG Trax is a Trance and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Vienna's, Glasgow on Sat, 26 Dec 2026.
+NRG Trax is a Trance and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Vienna's, Glasgow on Sat, 26 Dec 2026.
 
 NRG Trax is a trance and tech house artist based in United Kingdom, with 15 gigs on soundcheck across Edinburgh, Glasgow, Madrid and Newcastle. Often billed alongside Andy Whitby, George Bowie and Klubfiller. Next up: Vienna's, Glasgow on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ NRG Trax is a trance and tech house artist based in United Kingdom, with 15 gigs
 
 Andy Whitby, George Bowie, Klubfiller
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nrgtrax/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nrgtrax/)*

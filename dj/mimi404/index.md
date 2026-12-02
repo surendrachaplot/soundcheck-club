@@ -1,13 +1,14 @@
 # MIMI404
 
-MIMI404 is a Trance and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
+MIMI404 is a Trance and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Parc del Fòrum, Barcelona on Sat, 5 Dec 2026.
 
-MIMI404 is a trance and techno artist based in Germany, with 77 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dresden and 6 more. Often billed alongside e.leptic, E.T. and bbymeister. Next up: ÆDEN, Berlin on Fri 11 Dec.
+MIMI404 is a trance and techno artist based in Germany, with 78 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cologne and 7 more. Often billed alongside e.leptic, E.T. and bbymeister. Next up: Parc del Fòrum, Barcelona on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Parc del Fòrum | Barcelona |
 | Fri, 11 Dec 2026 | ÆDEN | Berlin |
 | Sun, 13 Dec 2026 | Blue Velvet | Berlin |
 | Sat, 19 Dec 2026 | Insomnia | Berlin |
@@ -27,4 +28,4 @@ MIMI404 is a trance and techno artist based in Germany, with 77 gigs on soundche
 
 e.leptic, E.T., bbymeister
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mimi404/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mimi404/)*

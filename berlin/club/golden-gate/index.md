@@ -1,6 +1,6 @@
 # Golden Gate
 
-Golden Gate is a music venue in Berlin with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Smāland" on Thu, 3 Dec 2026.
+Golden Gate is a music venue in Berlin with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Smāland" on Thu, 3 Dec 2026.
 
 Golden Gate is a music venue in Berlin listed on soundcheck. 9 upcoming gigs, with line-ups including ALiNA, Anton Jonathan, Arthemii and Ashton Swinton and 2 more. See dates, start times and who's playing. Dircksenstrasse 78; Mitte; 10178 Berlin; Germany.
 
@@ -22,4 +22,4 @@ Golden Gate is a music venue in Berlin listed on soundcheck. 9 upcoming gigs, wi
 
 Dircksenstrasse 78; Mitte; 10178 Berlin; Germany, Berlin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/golden-gate/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/golden-gate/)*

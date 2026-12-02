@@ -1,8 +1,8 @@
 # Clicklounge
 
-Clicklounge is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at gallery 1986, Vilnius on Fri, 11 Dec 2026.
+Clicklounge is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at gallery 1986, Vilnius on Fri, 11 Dec 2026.
 
-Clicklounge is a house and techno artist based in Lithuania, with 54 gigs on soundcheck across Berlin, Budapest, Lisbon and London and 6 more. Often billed alongside Aiste Regina, Donatas Chipak and Roe Deers. Next up: gallery 1986, Vilnius on Fri 11 Dec.
+Clicklounge is a house and techno artist based in Lithuania, with 55 gigs on soundcheck across Berlin, Budapest, Lisbon and London and 6 more. Often billed alongside Aiste Regina, Donatas Chipak and Roe Deers. Next up: gallery 1986, Vilnius on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Clicklounge is a house and techno artist based in Lithuania, with 54 gigs on sou
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | gallery 1986 | Vilnius |
 | Thu, 31 Dec 2026 | gallery 1986 | Vilnius |
+| Fri, 29 Jan 2027 | gallery 1986 | Vilnius |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Clicklounge is a house and techno artist based in Lithuania, with 54 gigs on sou
 
 Aiste Regina, Donatas Chipak, Roe Deers
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clicklounge/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clicklounge/)*

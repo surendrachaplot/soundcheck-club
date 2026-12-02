@@ -1,6 +1,6 @@
 # CHI WOW WAH CITY - St Kilda Street Party 5.0 at St Kilda Bowling Club
 
-CHI WOW WAH CITY - St Kilda Street Party 5.0 at St Kilda Bowling Club on Sun 21 Feb, Melbourne. 2 artists: Sabo and Uone. Deep House. See the line-up on soundcheck.
+CHI WOW WAH CITY - St Kilda Street Party 5.0 at St Kilda Bowling Club on Sun 21 Feb, Melbourne. 4 artists: Geju, Izhevski, Sabo and Uone. Deep House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,8 @@ CHI WOW WAH CITY - St Kilda Street Party 5.0 at St Kilda Bowling Club on Sun 21 
 
 ## Line-up
 
+- Geju
+- Izhevski
 - Sabo
 - Uone
 

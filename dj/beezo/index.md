@@ -1,8 +1,8 @@
 # Beezo
 
-Beezo is a Afro House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Studio 338, London on Sat, 5 Dec 2026.
+Beezo is a Tech House and Afro House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio 338, London on Sat, 5 Dec 2026.
 
-Beezo is an afro house and tech house artist based in United Kingdom, with 145 gigs on soundcheck across Algarve, Ibiza, London and Manchester. Often billed alongside JAYDAA, Shenin Amara and Supa D. Next up: Studio 338, London on Sat 5 Dec.
+Beezo is a tech house and afro house artist based in United Kingdom, with 146 gigs on soundcheck across Algarve, Ibiza, London and Manchester. Often billed alongside JAYDAA, Shenin Amara and Supa D. Next up: Studio 338, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -14,6 +14,7 @@ Beezo is an afro house and tech house artist based in United Kingdom, with 145 g
 | Sat, 26 Dec 2026 | The Steel Yard | London |
 | Thu, 31 Dec 2026 | Egg London | London |
 | Fri, 15 Jan 2027 | Brixton Jamm | London |
+| Fri, 15 Jan 2027 | Fire & Lightbox | London |
 
 ## Recently played
 
@@ -30,4 +31,4 @@ Beezo is an afro house and tech house artist based in United Kingdom, with 145 g
 
 JAYDAA, Shenin Amara, Supa D
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beezo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beezo/)*

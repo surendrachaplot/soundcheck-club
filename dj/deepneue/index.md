@@ -1,6 +1,6 @@
 # Deepneue
 
-Deepneue is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 23 Jan 2027.
+Deepneue is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 23 Jan 2027.
 
 Deepneue is a techno and house artist based in Germany, with 74 gigs on soundcheck across Amsterdam, Athens, Berlin and Brussels and 18 more. Often billed alongside Rakans, Projekt Gestalten and Rachel Noon. Next up: Tresor / Globus, Berlin on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ Deepneue is a techno and house artist based in Germany, with 74 gigs on soundche
 
 Rakans, Projekt Gestalten, Rachel Noon
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deepneue/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deepneue/)*

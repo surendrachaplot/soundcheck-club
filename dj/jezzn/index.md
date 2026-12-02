@@ -1,6 +1,6 @@
 # JEZZN
 
-JEZZN is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Freiburg on Thu, 24 Dec 2026.
+JEZZN is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Freiburg on Thu, 24 Dec 2026.
 
 JEZZN is a techno and drum & bass artist based in Germany, with 12 gigs on soundcheck across Berlin, Freiburg and Mannheim. Often billed alongside Seimen Dexter, Chiara Fucci and Cosmic Rush. Next up: TBA, Freiburg on Thu 24 Dec.
 
@@ -25,4 +25,4 @@ JEZZN is a techno and drum & bass artist based in Germany, with 12 gigs on sound
 
 Seimen Dexter, Chiara Fucci, Cosmic Rush
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jezzn/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jezzn/)*

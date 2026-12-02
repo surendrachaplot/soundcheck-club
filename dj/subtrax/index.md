@@ -1,6 +1,6 @@
 # Subtrax
 
-Subtrax is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Points, Belfast on Thu, 31 Dec 2026.
+Subtrax is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Points, Belfast on Thu, 31 Dec 2026.
 
 Subtrax is a techno and trance artist based in United Kingdom, with 18 gigs on soundcheck across Belfast, Berlin, Cork and Dublin and 3 more. Often billed alongside Headstorm, Faster Horses and Lisek. Next up: The Points, Belfast on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Subtrax is a techno and trance artist based in United Kingdom, with 18 gigs on s
 
 Headstorm, Faster Horses, Lisek
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/subtrax/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/subtrax/)*

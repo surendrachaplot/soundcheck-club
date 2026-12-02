@@ -1,14 +1,15 @@
 # SUE SIX
 
-SUE SIX is a Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Den Anden Side, Copenhagen on Fri, 4 Dec 2026.
+SUE SIX is a Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Den Anden Side, Copenhagen on Fri, 4 Dec 2026.
 
-SUE SIX is a bass artist based in Denmark, with 19 gigs on soundcheck across Copenhagen. Often billed alongside øre snu, Følsom and DJ Lukey. Next up: Den Anden Side, Copenhagen on Fri 4 Dec.
+SUE SIX is a bass artist based in Denmark, with 20 gigs on soundcheck across Copenhagen. Often billed alongside øre snu, DJ Lukey and Følsom. Next up: Den Anden Side, Copenhagen on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Den Anden Side | Copenhagen |
+| Fri, 15 Jan 2027 | H15 Scene & Studio | Copenhagen |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ SUE SIX is a bass artist based in Denmark, with 19 gigs on soundcheck across Cop
 
 ## Shares bills with
 
-øre snu, Følsom, DJ Lukey
+øre snu, DJ Lukey, Følsom
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/suesix/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/suesix/)*

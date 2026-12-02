@@ -1,14 +1,15 @@
 # Krimska
 
-Krimska is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
+Krimska is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
 
-Krimska is a techno and bass artist based in France, with 30 gigs on soundcheck across Brussels, Cologne, Lyon and Paris and 1 more. Often billed alongside SUERTE (FR), Kirara and Selected Dream Memories. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
+Krimska is a techno and bass artist based in France, with 31 gigs on soundcheck across Brussels, Cologne, Lyon and Paris and 1 more. Often billed alongside SUERTE (FR), Kirara and Selected Dream Memories. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 9 Dec 2026 | TBA - Lyon - Confluence | Lyon |
+| Sun, 13 Dec 2026 | La Sucrière | Lyon |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Krimska is a techno and bass artist based in France, with 30 gigs on soundcheck 
 
 SUERTE (FR), Kirara (2), Selected Dream Memories
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krimska/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krimska/)*

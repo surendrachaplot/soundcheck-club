@@ -1,8 +1,8 @@
 # Les Enfants Brillants
 
-Les Enfants Brillants is a music venue in Barcelona with 20 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Noizer pres. Temudo + Valentina Cordido" on Thu, 3 Dec 2026.
+Les Enfants Brillants is a music venue in Barcelona with 21 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Noizer pres. Temudo + Valentina Cordido" on Thu, 3 Dec 2026.
 
-Les Enfants Brillants is a music venue in Barcelona listed on soundcheck. 20 upcoming gigs, with line-ups including Aaryon, Alex Pott, Anah and Angel D'lite and 2 more. See dates, start times and who's playing. Carrer de Guàrdia, 3, 08001 Barcelona.
+Les Enfants Brillants is a music venue in Barcelona listed on soundcheck. 21 upcoming gigs, with line-ups including Aaryon, Alex Pott, Anah and Angel D'lite and 2 more. See dates, start times and who's playing. Carrer de Guàrdia, 3, 08001 Barcelona.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Les Enfants Brillants is a music venue in Barcelona listed on soundcheck. 20 upc
 
 Carrer de Guàrdia, 3, 08001 Barcelona, Barcelona
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/les-enfants-brillants/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/les-enfants-brillants/)*

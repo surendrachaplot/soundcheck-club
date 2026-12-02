@@ -1,6 +1,6 @@
 # Sikztah
 
-Sikztah is a Techno and Acid artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Arzenal, Budapest on Sat, 5 Dec 2026.
+Sikztah is a Techno and Acid artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Arzenal, Budapest on Sat, 5 Dec 2026.
 
 Sikztah is a techno and acid artist based in Hungary, with 69 gigs on soundcheck across Bratislava, Budapest, Munich and Vienna. Often billed alongside Detective Kelly, Paralich and THIRD 2HIFT. Next up: Arzenal, Budapest on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Sikztah is a techno and acid artist based in Hungary, with 69 gigs on soundcheck
 
 Detective Kelly, Paralich, THIRD 2HIFT
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sikztah/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sikztah/)*

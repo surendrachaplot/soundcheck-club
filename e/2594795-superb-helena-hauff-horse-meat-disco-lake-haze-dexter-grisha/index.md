@@ -1,6 +1,6 @@
 # Superb: Helena Hauff, Horse Meat Disco, Lake Haze, Dexter, Grishagreg at Lux Fragil
 
-Superb: Helena Hauff, Horse Meat Disco, Lake Haze, Dexter, Grishagreg at Lux Fragil on Sat 26 Dec, Lisbon. 6 artists: Dexter Lux, Helena Hauff, Horse Meat Disco and Lake Haze and 2 more. See the line-up on soundcheck.
+Superb: Helena Hauff, Horse Meat Disco, Lake Haze, Dexter, Grishagreg at Lux Fragil on Sat 26 Dec, Lisbon. 4 artists: Dexter Lux, Helena Hauff, Horse Meat Disco and Lake Haze. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -14,7 +14,5 @@ Superb: Helena Hauff, Horse Meat Disco, Lake Haze, Dexter, Grishagreg at Lux Fra
 - Helena Hauff
 - Horse Meat Disco
 - Lake Haze
-- Luke Howard
-- Severino
 
 *Source: [soundcheck](https://soundcheck.club/e/2594795-superb-helena-hauff-horse-meat-disco-lake-haze-dexter-grisha/)*

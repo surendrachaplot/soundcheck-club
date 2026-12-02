@@ -1,6 +1,6 @@
 # ANOTR
 
-ANOTR is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - CASA NEOS, Miami on Sat, 5 Dec 2026.
+ANOTR is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - CASA NEOS, Miami on Sat, 5 Dec 2026.
 
 ANOTR is a house and tech house artist based in Netherlands, with 164 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 38 more. Often billed alongside Seth Troxler, Dennis Cruz and Toman. Next up: TBA - CASA NEOS, Miami on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ ANOTR is a house and tech house artist based in Netherlands, with 164 gigs on so
 
 Seth Troxler, Dennis Cruz, Toman
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anotr/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anotr/)*

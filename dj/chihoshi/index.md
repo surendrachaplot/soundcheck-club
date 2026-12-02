@@ -1,14 +1,15 @@
 # Chihoshi
 
-Chihoshi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Z Maruyama, Tokyo on Thu, 3 Dec 2026.
+Chihoshi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Z Maruyama, Tokyo on Thu, 3 Dec 2026.
 
-Chihoshi is a house and techno artist based in Japan, with 45 gigs on soundcheck across Bangkok, Osaka and Tokyo. Often billed alongside Kengo Groove, YOYOHEI and kRs. Next up: Z Maruyama, Tokyo on Thu 3 Dec.
+Chihoshi is a house and techno artist based in Japan, with 46 gigs on soundcheck across Bangkok, Osaka and Tokyo. Often billed alongside Kengo Groove, YOYOHEI and kRs. Next up: Z Maruyama, Tokyo on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | Z Maruyama | Tokyo |
+| Fri, 18 Dec 2026 | Oath | Tokyo |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Chihoshi is a house and techno artist based in Japan, with 45 gigs on soundcheck
 
 Kengo Groove, YOYOHEI, kRs (2)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chihoshi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chihoshi/)*

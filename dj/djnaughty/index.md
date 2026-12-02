@@ -1,6 +1,6 @@
 # Dj Naughty
 
-Dj Naughty is a Jungle and Afro House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at XOYO, London on Sun, 27 Dec 2026.
+Dj Naughty is a Jungle and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at XOYO, London on Sun, 27 Dec 2026.
 
 Dj Naughty is a jungle and afro house artist based in United Kingdom, with 12 gigs on soundcheck across Bristol, London and Manchester. Often billed alongside Joey G, MC Creed and Marc Ryder. Next up: XOYO, London on Sun 27 Dec.
 
@@ -25,4 +25,4 @@ Dj Naughty is a jungle and afro house artist based in United Kingdom, with 12 gi
 
 Joey G, MC Creed, Marc Ryder
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djnaughty/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djnaughty/)*

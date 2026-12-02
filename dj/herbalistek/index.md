@@ -1,8 +1,8 @@
 # Herbalistek
 
-Herbalistek is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at VENT, Tokyo on Fri, 4 Dec 2026.
+Herbalistek is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at VENT, Tokyo on Fri, 4 Dec 2026.
 
-Herbalistek is a techno and bass artist based in Japan, with 45 gigs on soundcheck across Barcelona, Chengdu, Madrid and Osaka and 1 more. Often billed alongside comm, Allen Mock and Dayzero. Next up: VENT, Tokyo on Fri 4 Dec.
+Herbalistek is a techno and bass artist based in Japan, with 46 gigs on soundcheck across Barcelona, Chengdu, Madrid and Osaka and 1 more. Often billed alongside comm, Allen Mock and Dayzero. Next up: VENT, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Herbalistek is a techno and bass artist based in Japan, with 45 gigs on soundche
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | VENT | Tokyo |
 | Sat, 19 Dec 2026 | Saloon | Tokyo |
+| Fri, 15 Jan 2027 | club asia | Tokyo |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Herbalistek is a techno and bass artist based in Japan, with 45 gigs on soundche
 
 comm, Allen Mock, Dayzero
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/herbalistek/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/herbalistek/)*

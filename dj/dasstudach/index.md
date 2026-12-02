@@ -1,14 +1,15 @@
 # dasstudach
 
-dasstudach is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Druckerei Solothurn, Bern on Sat, 12 Dec 2026.
+dasstudach is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Druckerei Solothurn, Bern on Sat, 12 Dec 2026.
 
-dasstudach is a techno and trance artist based in Switzerland, with 160 gigs on soundcheck across Amsterdam, Basel, Berlin and Bern and 28 more. Often billed alongside Megix, Lola Cerise and Kander. Next up: Druckerei Solothurn, Bern on Sat 12 Dec.
+dasstudach is a techno and trance artist based in Switzerland, with 161 gigs on soundcheck across Amsterdam, Basel, Berlin and Bern and 28 more. Often billed alongside Megix, Lola Cerise and Kander. Next up: Druckerei Solothurn, Bern on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Druckerei Solothurn | Bern |
+| Wed, 30 Dec 2026 | Lehmann Club | Stuttgart |
 | Sat, 2 Jan 2027 | OST | Berlin |
 
 ## Recently played
@@ -26,4 +27,4 @@ dasstudach is a techno and trance artist based in Switzerland, with 160 gigs on 
 
 Megix, Lola Cerise, Kander
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dasstudach/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dasstudach/)*

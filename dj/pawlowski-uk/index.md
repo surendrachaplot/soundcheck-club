@@ -1,13 +1,14 @@
 # Pawlowski (UK)
 
-Pawlowski (UK) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Panther Island Pavilion, Dallas-fort-worth on Fri, 23 Apr 2027.
+Pawlowski (UK) is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Phantom, Paris, Paris on Sat, 30 Jan 2027.
 
-Pawlowski (UK) is a techno and trance artist based in Poland, with 35 gigs on soundcheck across Amsterdam, Antwerp, Basel and Berlin and 20 more. Often billed alongside Alignment, NOVAH and Nico Moreno. Next up: Panther Island Pavilion, Dallas Fort Worth on Fri 23 Apr.
+Pawlowski (UK) is a techno and trance artist based in Poland, with 36 gigs on soundcheck across Amsterdam, Antwerp, Basel and Berlin and 20 more. Often billed alongside Alignment, NOVAH and Nico Moreno. Next up: Phantom, Paris, Paris on Sat 30 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 30 Jan 2027 | Phantom, Paris | Paris |
 | Fri, 23 Apr 2027 | Panther Island Pavilion | Dallas-fort-worth |
 
 ## Recently played
@@ -25,4 +26,4 @@ Pawlowski (UK) is a techno and trance artist based in Poland, with 35 gigs on so
 
 Alignment, NOVAH, Nico Moreno
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pawlowski-uk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pawlowski-uk/)*

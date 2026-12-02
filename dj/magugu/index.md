@@ -1,8 +1,8 @@
 # Magugu
 
-Magugu is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
+Magugu is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
 
-Magugu is a bass and techno artist, with 25 gigs on soundcheck across Barcelona, Berlin, Bristol and Brussels and 13 more. Often billed alongside Le Motel, Jan Loup and Sam Binga. Next up: The Garden Tisno, London on Thu 22 Jul.
+Magugu is a bass and techno artist, with 25 gigs on soundcheck across Barcelona, Berlin, Bristol and Brussels and 13 more. Often billed alongside Le Motel, EMA and Jan Loup. Next up: The Garden Tisno, London on Thu 22 Jul.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Magugu is a bass and techno artist, with 25 gigs on soundcheck across Barcelona,
 
 ## Shares bills with
 
-Le Motel, Jan Loup, Sam Binga
+Le Motel, EMA (1), Jan Loup
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/magugu/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/magugu/)*

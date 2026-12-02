@@ -1,6 +1,6 @@
 # DJ Dings
 
-DJ Dings is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at PKH Warehouse, Berlin on Fri, 18 Dec 2026.
+DJ Dings is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at PKH Warehouse, Berlin on Fri, 18 Dec 2026.
 
 DJ Dings is a trance and techno artist based in Germany, with 15 gigs on soundcheck across Berlin, Budapest, Dresden and Hamburg and 2 more. Often billed alongside Tim Rausch, Palastoni and DJ Henk. Next up: PKH Warehouse, Berlin on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ DJ Dings is a trance and techno artist based in Germany, with 15 gigs on soundch
 
 Tim Rausch, Palastoni, DJ Henk
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdings/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdings/)*

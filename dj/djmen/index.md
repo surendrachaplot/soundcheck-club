@@ -1,20 +1,20 @@
 # DJ MEN
 
-DJ MEN is a Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Moog Club, Barcelona on Tue, 1 Dec 2026.
+DJ MEN is a Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Moog Club, Barcelona on Wed, 9 Dec 2026.
 
-DJ MEN is a techno artist based in Spain, with 92 gigs on soundcheck across Barcelona. Often billed alongside Deckard, BACO and MOTA. Next up: Moog Club, Barcelona on Tue 1 Dec.
+DJ MEN is a techno artist based in Spain, with 92 gigs on soundcheck across Barcelona. Often billed alongside Deckard, BACO and MOTA. Next up: Moog Club, Barcelona on Wed 9 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Tue, 1 Dec 2026 | Moog Club | Barcelona |
 | Wed, 9 Dec 2026 | Moog Club | Barcelona |
 | Tue, 15 Dec 2026 | Moog Club | Barcelona |
 | Tue, 22 Dec 2026 | Moog Club | Barcelona |
 
 ## Recently played
 
+- Moog Club, Barcelona · Tue, 1 Dec 2026
 - Moog Club, Barcelona · Wed, 25 Nov 2026
 - Moog Club, Barcelona · Fri, 20 Nov 2026
 - Moog Club, Barcelona · Tue, 10 Nov 2026
@@ -22,10 +22,9 @@ DJ MEN is a techno artist based in Spain, with 92 gigs on soundcheck across Barc
 - Moog Club, Barcelona · Wed, 21 Oct 2026
 - Moog Club, Barcelona · Wed, 7 Oct 2026
 - Moog Club, Barcelona · Wed, 30 Sept 2026
-- Moog Club, Barcelona · Fri, 18 Sept 2026
 
 ## Shares bills with
 
 Deckard, BACO, MOTA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmen/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmen/)*

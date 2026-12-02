@@ -1,14 +1,16 @@
 # Big Ang
 
-Big Ang is a Bass and Garage artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The White Hotel, Manchester on Sun, 27 Dec 2026.
+Big Ang is a Bass and Garage artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Network, Sheffield on Sat, 5 Dec 2026.
 
-Big Ang is a bass and garage artist based in United Kingdom, with 54 gigs on soundcheck across Bristol, Leeds, London and Manchester and 4 more. Often billed alongside Jamie Duggan, Silva Bumpa and Phatworld. Next up: The White Hotel, Manchester on Sun 27 Dec.
+Big Ang is a bass and garage artist based in United Kingdom, with 56 gigs on soundcheck across Bristol, Leeds, London and Manchester and 4 more. Often billed alongside Jamie Duggan, Silva Bumpa and Phatworld. Next up: Network, Sheffield on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Network | Sheffield |
 | Sun, 27 Dec 2026 | The White Hotel | Manchester |
+| Sun, 27 Dec 2026 | FORGE | Sheffield |
 | Sat, 27 Mar 2027 | Heide Museum of Modern Art Sculpture Park | Melbourne |
 
 ## Recently played
@@ -26,4 +28,4 @@ Big Ang is a bass and garage artist based in United Kingdom, with 54 gigs on sou
 
 Jamie Duggan, Silva Bumpa, Phatworld
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bigang/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bigang/)*

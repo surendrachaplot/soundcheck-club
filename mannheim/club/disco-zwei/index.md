@@ -1,8 +1,8 @@
 # Disco Zwei
 
-Disco Zwei is a music venue in Mannheim with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Drift" on Fri, 4 Dec 2026.
+Disco Zwei is a music venue in Mannheim with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Drift" on Fri, 4 Dec 2026.
 
-Disco Zwei is a music venue in Mannheim listed on soundcheck. 4 upcoming gigs, with line-ups including Baby B (DE), Lizzle, Main Phase and NRG Krew. See dates, start times and who's playing. T6, 14; 68161 Mannheim; Germany.
+Disco Zwei is a music venue in Mannheim listed on soundcheck. 5 upcoming gigs, with line-ups including Baby B (DE), Lizzle, Main Phase and NRG Krew. See dates, start times and who's playing. T6, 14; 68161 Mannheim; Germany.
 
 ## What's on
 
@@ -11,10 +11,11 @@ Disco Zwei is a music venue in Mannheim listed on soundcheck. 4 upcoming gigs, w
 | Fri, 4 Dec 2026 | Drift | Baby B (DE) |
 | Sat, 5 Dec 2026 | Blank presents: Main Phase | Lizzle, Main Phase, NRG Krew |
 | Fri, 11 Dec 2026 | PLEA[S]SURE |  |
+| Sat, 12 Dec 2026 | Queerlactica Winter Fever |  |
 | Fri, 18 Dec 2026 | Hoch die Demokratie – DGB Jugendparty |  |
 
 ## Address
 
 T6, 14; 68161 Mannheim; Germany, Mannheim
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/mannheim/club/disco-zwei/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/mannheim/club/disco-zwei/)*

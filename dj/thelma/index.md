@@ -1,6 +1,6 @@
 # THELMA
 
-THELMA is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hangaren, Copenhagen on Thu, 31 Dec 2026.
+THELMA is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hangaren, Copenhagen on Thu, 31 Dec 2026.
 
 THELMA is a techno and house artist based in Switzerland, with 109 gigs on soundcheck across Aberdeen, Adelaide, Amsterdam and Antwerp and 40 more. Often billed alongside Faster Horses, Helena Lauwaert and Skin On Skin. Next up: Hangaren, Copenhagen on Thu 31 Dec.
 
@@ -30,4 +30,4 @@ THELMA is a techno and house artist based in Switzerland, with 109 gigs on sound
 
 Faster Horses, Helena Lauwaert, Skin On Skin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thelma/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thelma/)*

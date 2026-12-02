@@ -1,6 +1,6 @@
 # Suman
 
-Suman is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Faust, Seoul on Sat, 5 Dec 2026.
+Suman is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Faust, Seoul on Sat, 5 Dec 2026.
 
 Suman is a techno and house artist based in South Korea, with 128 gigs on soundcheck across Amsterdam, Seoul, Shanghai and South Korea. Often billed alongside Marcus L, Stann Lumo and Joon Kwak. Next up: Faust, Seoul on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Suman is a techno and house artist based in South Korea, with 128 gigs on soundc
 
 Marcus L, Stann Lumo, Joon Kwak
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/suman/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/suman/)*

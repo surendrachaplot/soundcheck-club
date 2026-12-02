@@ -1,14 +1,15 @@
 # Alan Fitzpatrick
 
-Alan Fitzpatrick is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Warehouse, Leeds on Sat, 12 Dec 2026.
+Alan Fitzpatrick is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Warehouse, Leeds on Sat, 12 Dec 2026.
 
-Alan Fitzpatrick is a techno and house artist based in United Kingdom, with 127 gigs on soundcheck across Amsterdam, Barcelona, Belfast and Belgrade and 42 more. Often billed alongside Jamie Jones, Marco Faraone and Ben Hemsley. Next up: The Warehouse, Leeds on Sat 12 Dec.
+Alan Fitzpatrick is a techno and house artist based in United Kingdom, with 128 gigs on soundcheck across Amsterdam, Barcelona, Belfast and Belgrade and 43 more. Often billed alongside Jamie Jones, Marco Faraone and Ben Hemsley. Next up: The Warehouse, Leeds on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | The Warehouse | Leeds |
+| Sat, 19 Dec 2026 | Lehmann Club | Stuttgart |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Alan Fitzpatrick is a techno and house artist based in United Kingdom, with 127 
 
 Jamie Jones, Marco Faraone, Ben Hemsley
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alanfitzpatrick/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alanfitzpatrick/)*

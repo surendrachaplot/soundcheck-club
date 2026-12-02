@@ -1,6 +1,6 @@
 # Mr Palomar
 
-Mr Palomar is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Los Angeles on Sun, 13 Dec 2026.
+Mr Palomar is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Los Angeles on Sun, 13 Dec 2026.
 
 Mr Palomar is a house and balearic artist based in United States of America, with 8 gigs on soundcheck across Los Angeles, New York City, San Diego and San Francisco/Oakland. Often billed alongside Miss Frizzle, Blackpaw and Erik Vehmeyer. Next up: TBA, Los Angeles on Sun 13 Dec.
 
@@ -24,4 +24,4 @@ Mr Palomar is a house and balearic artist based in United States of America, wit
 
 Miss Frizzle, Blackpaw, Erik Vehmeyer
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrpalomar/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrpalomar/)*

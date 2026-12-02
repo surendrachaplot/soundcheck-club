@@ -1,6 +1,6 @@
 # unceen with DJ Sonnenbrand, DJ SPORTSCHUH, Nettta & BNZN at Indiego Glocksee
 
-unceen with DJ Sonnenbrand, DJ SPORTSCHUH, Nettta & BNZN at Indiego Glocksee on Sat 19 Dec, Hannover. 4 artists: BNZN, DJ SPORTSCHUH, Justin Jay and Nettta. Trance and House. See the line-up on soundcheck.
+unceen with DJ Sonnenbrand, DJ SPORTSCHUH, Nettta & BNZN at Indiego Glocksee on Sat 19 Dec, Hannover. 4 artists: BNZN, DJ Sonnenbrand, DJ SPORTSCHUH and Nettta. Trance and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,8 +11,8 @@ unceen with DJ Sonnenbrand, DJ SPORTSCHUH, Nettta & BNZN at Indiego Glocksee on 
 ## Line-up
 
 - BNZN
+- DJ Sonnenbrand
 - DJ SPORTSCHUH
-- Justin Jay
 - Nettta
 
 *Source: [soundcheck](https://soundcheck.club/e/2562978-unceen-with-dj-sonnenbrand-dj-sportschuh-nettta-bnzn-at-indi/)*

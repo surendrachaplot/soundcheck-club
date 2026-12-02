@@ -1,14 +1,15 @@
 # MBREKK
 
-MBREKK is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bahnwärter Thiel, Munich on Fri, 4 Dec 2026.
+MBREKK is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bahnwärter Thiel, Munich on Fri, 4 Dec 2026.
 
-MBREKK is a techno and trance artist based in Germany, with 20 gigs on soundcheck across Amsterdam, Augsburg, Berlin and Hannover and 1 more. Often billed alongside 9LALEY, NAGINI and Praun. Next up: Bahnwärter Thiel, Munich on Fri 4 Dec.
+MBREKK is a techno and trance artist based in Germany, with 21 gigs on soundcheck across Amsterdam, Augsburg, Berlin and Hannover and 1 more. Often billed alongside 9LALEY, NAGINI and Praun. Next up: Bahnwärter Thiel, Munich on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Bahnwärter Thiel | Munich |
+| Sat, 12 Dec 2026 | Rote Sonne | Munich |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ MBREKK is a techno and trance artist based in Germany, with 20 gigs on soundchec
 
 9LALEY, NAGINI, Praun
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mbrekk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mbrekk/)*

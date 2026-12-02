@@ -1,6 +1,6 @@
 # PHÏA
 
-PHÏA is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Saints of Ingram, Glasgow on Tue, 29 Dec 2026.
+PHÏA is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Saints of Ingram, Glasgow on Tue, 29 Dec 2026.
 
 PHÏA is a techno and house artist based in United Kingdom, with 4 gigs on soundcheck across Glasgow. Often billed alongside Ru6y, Atomic Playboy and Babyccino. Next up: Saints of Ingram, Glasgow on Tue 29 Dec.
 
@@ -20,4 +20,4 @@ PHÏA is a techno and house artist based in United Kingdom, with 4 gigs on sound
 
 Ru6y, Atomic Playboy, Babyccino
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phïa/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phïa/)*

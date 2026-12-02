@@ -1,6 +1,6 @@
 # Spicy Sofi
 
-Spicy Sofi is a Progressive House and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Gare / Le Gore, Paris on Wed, 2 Dec 2026.
+Spicy Sofi is a Progressive House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at La Gare / Le Gore, Paris on Wed, 2 Dec 2026.
 
 Spicy Sofi is a progressive house and house artist based in France, with 25 gigs on soundcheck across Miami, Paris and Tokyo. Often billed alongside Ploum, Chtak. and Daly. Next up: La Gare / Le Gore, Paris on Wed 2 Dec.
 
@@ -26,4 +26,4 @@ Spicy Sofi is a progressive house and house artist based in France, with 25 gigs
 
 Ploum, Chtak., Daly
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spicysofi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spicysofi/)*

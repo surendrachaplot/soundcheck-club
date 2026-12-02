@@ -1,6 +1,6 @@
 # RÄK
 
-RÄK is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Prisma, Berlin on Thu, 3 Dec 2026.
+RÄK is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Prisma, Berlin on Thu, 3 Dec 2026.
 
 RÄK is a house and techno artist based in Germany, with 18 gigs on soundcheck across Berlin, Bogotá and Medellin. Often billed alongside Pornbugs, Rodrigue Denzer and Vantavision. Next up: Prisma, Berlin on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ RÄK is a house and techno artist based in Germany, with 18 gigs on soundcheck a
 
 Pornbugs, Rodrigue Denzer, Vantavision
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rak-1/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rak-1/)*

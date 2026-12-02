@@ -32,7 +32,7 @@ Rio Hostel presents: Bonanza Festival 2027 at El Rio Hostel on Wed 3 Mar, Colomb
 - DJ Travella
 - DORA
 - Ectomorph
-- Eddy Lover
+- EDDY LOVER XO
 - Edward
 - Erika
 - Eversines
@@ -42,7 +42,6 @@ Rio Hostel presents: Bonanza Festival 2027 at El Rio Hostel on Wed 3 Mar, Colomb
 - Inmorales
 - Intergalactic Gary
 - Iris Leidenschaft
-- John Ugalde
 - Julio Garcés
 - Jyoty
 - Kampire
@@ -72,6 +71,7 @@ Rio Hostel presents: Bonanza Festival 2027 at El Rio Hostel on Wed 3 Mar, Colomb
 - Shanti Celeste
 - Shjva
 - Silkie
+- Soju Gang
 - Tama Sumo
 - Taylor Shockley
 - theories

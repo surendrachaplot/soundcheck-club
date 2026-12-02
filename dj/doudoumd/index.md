@@ -1,6 +1,6 @@
 # Doudou MD
 
-Doudou MD is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at PRST, Vienna on Fri, 4 Dec 2026.
+Doudou MD is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at PRST, Vienna on Fri, 4 Dec 2026.
 
 Doudou MD is a house and techno artist based in Netherlands, with 246 gigs on soundcheck across Amsterdam, Atlanta, Austin and Bali and 60 more. Often billed alongside Samuel Deep, DJ Senc and Cap. Next up: PRST, Vienna on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Doudou MD is a house and techno artist based in Netherlands, with 246 gigs on so
 
 Samuel Deep, DJ Senc, Cap
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/doudoumd/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/doudoumd/)*

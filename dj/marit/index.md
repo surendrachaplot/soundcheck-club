@@ -1,6 +1,6 @@
 # Marit
 
-Marit is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bulbul Berlin, Berlin on Fri, 4 Dec 2026.
+Marit is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bulbul Berlin, Berlin on Fri, 4 Dec 2026.
 
 Marit is a house and techno artist based in Germany, with 43 gigs on soundcheck across Berlin and Mexico City. Often billed alongside Habibi Grooves, Jana Falcon and maxim_jl. Next up: Bulbul Berlin, Berlin on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Marit is a house and techno artist based in Germany, with 43 gigs on soundcheck 
 
 Habibi Grooves, Jana Falcon, maxim_jl
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marit/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marit/)*

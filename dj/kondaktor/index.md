@@ -1,6 +1,6 @@
 # Kondaktor
 
-Kondaktor is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - ATHarea, Athens on Sat, 5 Dec 2026.
+Kondaktor is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - ATHarea, Athens on Sat, 5 Dec 2026.
 
 Kondaktor is a techno and experimental artist based in Greece, with 16 gigs on soundcheck across Athens, Brussels and The Hague. Often billed alongside 3.14, Zorz and Bekha Mujiri. Next up: TBA - ATHarea, Athens on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Kondaktor is a techno and experimental artist based in Greece, with 16 gigs on s
 
 3.14, Zorz, Bekha Mujiri
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kondaktor/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kondaktor/)*

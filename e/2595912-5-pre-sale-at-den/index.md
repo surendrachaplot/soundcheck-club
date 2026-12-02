@@ -1,6 +1,6 @@
 # ＬＩＬＩＴＨ ✦ 5€ PRE-SALE ✦ at ÆDEN
 
-ＬＩＬＩＴＨ ✦ 5€ PRE-SALE ✦ at ÆDEN on Wed 2 Dec, Berlin. 2 artists: Rachel de Moncuit and Varanasi. Techno and House. See the line-up on soundcheck.
+ＬＩＬＩＴＨ ✦ 5€ PRE-SALE ✦ at ÆDEN on Wed 2 Dec, Berlin. 4 artists: Ayham, Rachel de Moncuit, Tinco and Varanasi. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,7 +10,9 @@
 
 ## Line-up
 
+- Ayham
 - Rachel de Moncuit
+- Tinco
 - Varanasi
 
 *Source: [soundcheck](https://soundcheck.club/e/2595912-5-pre-sale-at-den/)*

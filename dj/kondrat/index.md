@@ -1,8 +1,8 @@
 # Kondrat
 
-Kondrat is a Electro and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sekta Selekta, Krakow on Sat, 5 Dec 2026.
+Kondrat is a Electro and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sekta Selekta, Krakow on Sat, 5 Dec 2026.
 
-Kondrat is an electro and techno artist based in Poland, with 162 gigs on soundcheck across Krakow, Poznan, Warsaw and Wroclaw. Often billed alongside Meke, Badalian and Wagary. Next up: Sekta Selekta, Krakow on Sat 5 Dec.
+Kondrat is an electro and techno artist based in Poland, with 163 gigs on soundcheck across Krakow, Poznan, Warsaw and Wroclaw. Often billed alongside Meke, Badalian and Wagary. Next up: Sekta Selekta, Krakow on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Kondrat is an electro and techno artist based in Poland, with 162 gigs on soundc
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Sekta Selekta | Krakow |
 | Fri, 11 Dec 2026 | Sekta Selekta | Krakow |
+| Fri, 11 Dec 2026 | Jasna 1 | Warsaw |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Kondrat is an electro and techno artist based in Poland, with 162 gigs on soundc
 
 Meke, Badalian, Wagary
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kondrat/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kondrat/)*

@@ -1,8 +1,8 @@
 # C!AO
 
-C!AO is a Psytrance and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at UNDERCITY, Seoul on Fri, 18 Dec 2026.
+C!AO is a Psytrance and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at UNDERCITY, Seoul on Fri, 18 Dec 2026.
 
-C!AO is a psytrance and techno artist based in Japan, with 39 gigs on soundcheck across Bangkok, Osaka and Seoul. Often billed alongside MARIHO, Tom Monkey and MASOI. Next up: UNDERCITY, Seoul on Fri 18 Dec.
+C!AO is a psytrance and techno artist based in Japan, with 40 gigs on soundcheck across Bangkok, Osaka and Seoul. Often billed alongside MARIHO, Tom Monkey and MASOI. Next up: UNDERCITY, Seoul on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ C!AO is a psytrance and techno artist based in Japan, with 39 gigs on soundcheck
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | UNDERCITY | Seoul |
 | Wed, 30 Dec 2026 | Triangle | Osaka |
+| Sat, 2 Jan 2027 | Club Daphnia | Osaka |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ C!AO is a psytrance and techno artist based in Japan, with 39 gigs on soundcheck
 
 MARIHO, Tom Monkey, MASOI
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/c!ao/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/c!ao/)*

@@ -1,14 +1,15 @@
 # Ryota
 
-Ryota is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
+Ryota is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
 
-Ryota is a techno and house artist based in Japan, with 93 gigs on soundcheck across Amsterdam, Bali, Barcelona and Brighton and 20 more. Often billed alongside ryota dj, Yung Singh and Ryota (JP). Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
+Ryota is a techno and house artist based in Japan, with 94 gigs on soundcheck across Amsterdam, Bali, Barcelona and Brighton and 20 more. Often billed alongside ryota dj, Yung Singh and Ryota (JP). Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 9 Dec 2026 | TBA - Lyon - Confluence | Lyon |
+| Sat, 12 Dec 2026 | Le Sucre | Lyon |
 | Fri, 5 Feb 2027 | Circus Osaka | Osaka |
 | Sat, 6 Feb 2027 | Circus Tokyo | Tokyo |
 
@@ -27,4 +28,4 @@ Ryota is a techno and house artist based in Japan, with 93 gigs on soundcheck ac
 
 ryota dj, Yung Singh, Ryota (JP)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryota/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryota/)*

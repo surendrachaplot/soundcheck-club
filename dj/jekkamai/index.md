@@ -1,6 +1,6 @@
 # JEKKAMAÏ
 
-JEKKAMAÏ is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at C12, Brussels on Sat, 5 Dec 2026.
+JEKKAMAÏ is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at C12, Brussels on Sat, 5 Dec 2026.
 
 JEKKAMAÏ is a techno and trance artist based in Belgium, with 41 gigs on soundcheck across Antwerp, Brussels, Ghent and Paris. Often billed alongside Hysope, ATARAXY and Oxtazz. Next up: C12, Brussels on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ JEKKAMAÏ is a techno and trance artist based in Belgium, with 41 gigs on soundc
 
 Hysope, ATARAXY, Oxtazz
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jekkamai/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jekkamai/)*

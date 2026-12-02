@@ -1,6 +1,6 @@
 # Lidia Lo
 
-Lidia Lo is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Toekomstmuziek, Amsterdam on Sat, 23 Jan 2027.
+Lidia Lo is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Toekomstmuziek, Amsterdam on Sat, 23 Jan 2027.
 
 Lidia Lo is a tech house and house artist based in Spain, with 39 gigs on soundcheck across Amsterdam. Often billed alongside Sanne Dammers, Kirilski and Snooz. Next up: Toekomstmuziek, Amsterdam on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ Lidia Lo is a tech house and house artist based in Spain, with 39 gigs on soundc
 
 Sanne Dammers, Kirilski, Snooz
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lidialo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lidialo/)*

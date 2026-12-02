@@ -1,6 +1,6 @@
 # FIFI FORTE
 
-FIFI FORTE is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Dear Darling, London on Fri, 4 Dec 2026.
+FIFI FORTE is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Dear Darling, London on Fri, 4 Dec 2026.
 
 FIFI FORTE is a tech house and house artist based in United Kingdom, with 33 gigs on soundcheck across Amsterdam, Dublin, Ibiza and Liverpool and 7 more. Often billed alongside Jamie Jones, Mike Morrisey and Manda Moor. Next up: Dear Darling, London on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ FIFI FORTE is a tech house and house artist based in United Kingdom, with 33 gig
 
 Jamie Jones, Mike Morrisey, Manda Moor
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fififorte/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fififorte/)*

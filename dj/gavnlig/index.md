@@ -1,8 +1,8 @@
 # Gavnlig
 
-Gavnlig is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sigurd CPH, Copenhagen on Sat, 19 Dec 2026.
+Gavnlig is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sigurd CPH, Copenhagen on Sat, 19 Dec 2026.
 
-Gavnlig is a house and techno artist based in Denmark, with 85 gigs on soundcheck across Berlin and Copenhagen. Often billed alongside Dgeral, HAKEEM and N.E.GIRL. Next up: Sigurd CPH, Copenhagen on Sat 19 Dec.
+Gavnlig is a house and techno artist based in Denmark, with 86 gigs on soundcheck across Berlin, Copenhagen and London. Often billed alongside Dgeral, HAKEEM and N.E.GIRL. Next up: Sigurd CPH, Copenhagen on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Gavnlig is a house and techno artist based in Denmark, with 85 gigs on soundchec
 | Sat, 19 Dec 2026 | Sigurd CPH | Copenhagen |
 | Thu, 31 Dec 2026 | Den Anden Side | Copenhagen |
 | Fri, 5 Feb 2027 | Pumpehuset | Copenhagen |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Gavnlig is a house and techno artist based in Denmark, with 85 gigs on soundchec
 
 Dgeral, HAKEEM (2), N.E.GIRL
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gavnlig/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gavnlig/)*

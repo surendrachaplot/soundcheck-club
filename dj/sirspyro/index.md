@@ -1,8 +1,8 @@
 # Sir Spyro
 
-Sir Spyro is a Grime and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Otherways Site, Mallorca, Mallorca on Fri, 30 Apr 2027.
+Sir Spyro is a Grime and Dubstep artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Otherways Site, Mallorca, Mallorca on Fri, 30 Apr 2027.
 
-Sir Spyro is a grime and dubstep artist based in United Kingdom, with 77 gigs on soundcheck across Amsterdam, Berlin, Birmingham and Brighton and 18 more. Often billed alongside Footsie, Kahn and Killa P. Next up: TBA - Otherways Site, Mallorca, Mallorca on Fri 30 Apr.
+Sir Spyro is a grime and dubstep artist based in United Kingdom, with 78 gigs on soundcheck across Amsterdam, Berlin, Birmingham and Brighton and 18 more. Often billed alongside Footsie, Killa P and Joker. Next up: TBA - Otherways Site, Mallorca, Mallorca on Fri 30 Apr.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Sir Spyro is a grime and dubstep artist based in United Kingdom, with 77 gigs on
 | --- | --- | --- |
 | Fri, 30 Apr 2027 | TBA - Otherways Site, Mallorca | Mallorca |
 | Sat, 15 May 2027 | Het Twiske | Amsterdam |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
@@ -24,6 +25,6 @@ Sir Spyro is a grime and dubstep artist based in United Kingdom, with 77 gigs on
 
 ## Shares bills with
 
-Footsie, Kahn, Killa P
+Footsie, Killa P, Joker
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sirspyro/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sirspyro/)*

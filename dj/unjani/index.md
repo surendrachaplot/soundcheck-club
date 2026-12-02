@@ -1,6 +1,6 @@
 # unjani
 
-unjani is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tranzit, Hamburg on Fri, 4 Dec 2026.
+unjani is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tranzit, Hamburg on Fri, 4 Dec 2026.
 
 unjani is a techno and trance artist based in Germany, with 23 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Alibi, dannycookin and LAURIX (DE). Next up: Tranzit, Hamburg on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ unjani is a techno and trance artist based in Germany, with 23 gigs on soundchec
 
 Alibi (5), dannycookin, LAURIX (DE)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unjani/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unjani/)*

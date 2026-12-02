@@ -1,6 +1,6 @@
 # Sammy B - deviate
 
-Sammy B - deviate is a Breakbeat and Dubstep artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Crack Bellmer, Berlin on Thu, 17 Dec 2026.
+Sammy B - deviate is a Breakbeat and Dubstep artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Crack Bellmer, Berlin on Thu, 17 Dec 2026.
 
 Sammy B - deviate is a breakbeat and dubstep artist based in Germany, with 4 gigs on soundcheck across Berlin. Often billed alongside Dub Isotope, Mc Jamie White and Amit. Next up: Crack Bellmer, Berlin on Thu 17 Dec.
 
@@ -20,4 +20,4 @@ Sammy B - deviate is a breakbeat and dubstep artist based in Germany, with 4 gig
 
 Dub Isotope, Mc Jamie White, Amit
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sammyb-deviate/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sammyb-deviate/)*

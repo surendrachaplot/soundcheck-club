@@ -1,6 +1,6 @@
 # Micky Loose
 
-Micky Loose is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Toekomstmuziek, Amsterdam on Sat, 23 Jan 2027.
+Micky Loose is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Toekomstmuziek, Amsterdam on Sat, 23 Jan 2027.
 
 Micky Loose is a techno and house artist, with 5 gigs on soundcheck across Amsterdam. Often billed alongside Federico Patafi, Vale.T and Banglasesh. Next up: Toekomstmuziek, Amsterdam on Sat 23 Jan.
 
@@ -21,4 +21,4 @@ Micky Loose is a techno and house artist, with 5 gigs on soundcheck across Amste
 
 Federico Patafi, Vale.T, Banglasesh
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mickyloose/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mickyloose/)*

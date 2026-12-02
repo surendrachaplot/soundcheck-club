@@ -1,14 +1,14 @@
 # Haseeb Iqbal
 
-Haseeb Iqbal is a Dub and Jazz artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mason and Fifth, Westbourne Park, London on Wed, 2 Dec 2026.
+Haseeb Iqbal is a Dub and Jazz artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mason and Fifth, Westbourne Park, London on Sat, 5 Dec 2026.
 
-Haseeb Iqbal is a dub and jazz artist based in United Kingdom, with 119 gigs on soundcheck across Berlin, Brighton, Bristol and Copenhagen and 17 more. Often billed alongside Novelist, Donna Leake and Mark Quinn. Next up: Mason and Fifth, Westbourne Park, London on Wed 2 Dec.
+Haseeb Iqbal is a dub and jazz artist based in United Kingdom, with 120 gigs on soundcheck across Berlin, Brighton, Bristol and Copenhagen and 17 more. Often billed alongside Novelist, Donna Leake and Mark Quinn. Next up: Mason and Fifth, Westbourne Park, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Mason and Fifth, Westbourne Park | London |
+| Sat, 5 Dec 2026 | Mason and Fifth, Westbourne Park | London |
 | Sun, 6 Dec 2026 | Bunker Club | London |
 | Thu, 31 Dec 2026 | Bunker Club | London |
 
@@ -27,4 +27,4 @@ Haseeb Iqbal is a dub and jazz artist based in United Kingdom, with 119 gigs on 
 
 Novelist, Donna Leake, Mark Quinn
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/haseebiqbal/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/haseebiqbal/)*

@@ -1,8 +1,8 @@
 # CADZOW
 
-CADZOW is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lokschuppen Berlin, Berlin on Fri, 4 Dec 2026.
+CADZOW is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Fri, 4 Dec 2026.
 
-CADZOW is a techno and trance artist based in United Kingdom, with 62 gigs on soundcheck across Aberdeen, Amsterdam, Belfast and Berlin and 15 more. Often billed alongside Alex Farell, Jezza & Jod and Black Traffic. Next up: Lokschuppen Berlin, Berlin on Fri 4 Dec.
+CADZOW is a techno and trance artist based in United Kingdom, with 63 gigs on soundcheck across Aberdeen, Amsterdam, Belfast and Berlin and 15 more. Often billed alongside Alex Farell, Black Traffic and Jezza & Jod. Next up: Lokschuppen Berlin, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ CADZOW is a techno and trance artist based in United Kingdom, with 62 gigs on so
 | Fri, 4 Dec 2026 | Lokschuppen Berlin | Berlin |
 | Sat, 12 Dec 2026 | The Limelight | Belfast |
 | Sat, 19 Dec 2026 | The Bramley Social | Liverpool |
+| Thu, 31 Dec 2026 | NX Newcastle | Newcastle |
 | Sat, 16 Jan 2027 | SEC Glasgow | Glasgow |
 
 ## Recently played
@@ -26,6 +27,6 @@ CADZOW is a techno and trance artist based in United Kingdom, with 62 gigs on so
 
 ## Shares bills with
 
-Alex Farell, Jezza & Jod, Black Traffic
+Alex Farell, Black Traffic, Jezza & Jod
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cadzow/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cadzow/)*

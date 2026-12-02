@@ -1,6 +1,6 @@
 # TASSERY
 
-TASSERY is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tama, Poznan on Fri, 18 Dec 2026.
+TASSERY is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tama, Poznan on Fri, 18 Dec 2026.
 
 TASSERY is a techno and trance artist based in France, with 71 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Cologne and 23 more. Often billed alongside Ben Techy, KARAH and CALLUSH. Next up: Tama, Poznan on Fri 18 Dec.
 
@@ -28,4 +28,4 @@ TASSERY is a techno and trance artist based in France, with 71 gigs on soundchec
 
 Ben Techy, KARAH, CALLUSH
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tassery/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tassery/)*

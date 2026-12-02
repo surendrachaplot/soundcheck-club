@@ -1,6 +1,6 @@
 # EXPORT2MP3
 
-EXPORT2MP3 is a Techno and Gabber artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Skylight Warehouse, Vancouver on Fri, 11 Dec 2026.
+EXPORT2MP3 is a Techno and Gabber artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Skylight Warehouse, Vancouver on Fri, 11 Dec 2026.
 
 EXPORT2MP3 is a techno and gabber artist based in Canada, with 7 gigs on soundcheck across Vancouver. Often billed alongside DJ TRANCERIGHTS, Daniel Lin and BOBSY!. Next up: Skylight Warehouse, Vancouver on Fri 11 Dec.
 
@@ -23,4 +23,4 @@ EXPORT2MP3 is a techno and gabber artist based in Canada, with 7 gigs on soundch
 
 DJ TRANCERIGHTS, Daniel Lin, BOBSY!
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/export2mp3/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/export2mp3/)*

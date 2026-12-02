@@ -1,6 +1,6 @@
 # CallBackSami
 
-CallBackSami is a Trance and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - SECRET PLACE, Lyon on Sat, 6 Feb 2027.
+CallBackSami is a Trance and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - SECRET PLACE, Lyon on Sat, 6 Feb 2027.
 
 CallBackSami is a trance and progressive house artist based in France, with 38 gigs on soundcheck across Berlin, Copenhagen, Hamburg and Lausanne and 2 more. Often billed alongside RIGO, Ramtarr and Axel Blanc. Next up: TBA - SECRET PLACE, Lyon on Sat 6 Feb.
 
@@ -25,4 +25,4 @@ CallBackSami is a trance and progressive house artist based in France, with 38 g
 
 RIGO, Ramtarr, Axel Blanc
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/callbacksami/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/callbacksami/)*

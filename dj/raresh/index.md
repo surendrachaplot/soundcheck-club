@@ -1,8 +1,8 @@
 # Raresh
 
-Raresh is a House and Minimal artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at NEU, Stockholm on Fri, 4 Dec 2026.
+Raresh is a House and Minimal artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at NEU, Stockholm on Fri, 4 Dec 2026.
 
-Raresh is a house and minimal artist based in Romania, with 220 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 52 more. Often billed alongside Petre Inspirescu, Rhadoo and Ricardo Villalobos. Next up: NEU, Stockholm on Fri 4 Dec.
+Raresh is a house and minimal artist based in Romania, with 221 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 52 more. Often billed alongside Petre Inspirescu, Rhadoo and Ricardo Villalobos. Next up: NEU, Stockholm on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -14,6 +14,7 @@ Raresh is a house and minimal artist based in Romania, with 220 gigs on soundche
 | Sat, 12 Dec 2026 | fabric | London |
 | Sat, 12 Dec 2026 | Ampere | Antwerp |
 | Sat, 19 Dec 2026 | Club Guesthouse | Bucharest |
+| Thu, 31 Dec 2026 | Club Guesthouse | Bucharest |
 | Sat, 13 Mar 2027 | fabric | London |
 | Sat, 15 May 2027 | Het Twiske | Amsterdam |
 
@@ -32,4 +33,4 @@ Raresh is a house and minimal artist based in Romania, with 220 gigs on soundche
 
 Petre Inspirescu, Rhadoo, Ricardo Villalobos
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raresh/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raresh/)*

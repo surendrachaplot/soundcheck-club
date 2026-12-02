@@ -1,6 +1,6 @@
 # Tony (LV)
 
-Tony (LV) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Monkey Club, Riga on Fri, 18 Dec 2026.
+Tony (LV) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Monkey Club, Riga on Fri, 18 Dec 2026.
 
 Tony (LV) is a house and techno artist based in Latvia, with 17 gigs on soundcheck across Brussels, Frankfurt, Istanbul and Prague and 3 more. Often billed alongside Kapusta, Rexton and Nicolas Barnes. Next up: Monkey Club, Riga on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Tony (LV) is a house and techno artist based in Latvia, with 17 gigs on soundche
 
 Kapusta, Rexton, Nicolas Barnes
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tony-lv/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tony-lv/)*

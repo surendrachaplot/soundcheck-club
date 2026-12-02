@@ -1,6 +1,6 @@
 # Massano
 
-Massano is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Drip KL, Kuala Lumpur on Thu, 10 Dec 2026.
+Massano is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Drip KL, Kuala Lumpur on Thu, 10 Dec 2026.
 
 Massano is a techno and house artist based in United Kingdom, with 183 gigs on soundcheck across Amsterdam, Argentina, Athens and Austin and 61 more. Often billed alongside Adam Beyer, CamelPhat and Chris Avantgarde. Next up: Drip KL, Kuala Lumpur on Thu 10 Dec.
 
@@ -26,4 +26,4 @@ Massano is a techno and house artist based in United Kingdom, with 183 gigs on s
 
 Adam Beyer, CamelPhat, Chris Avantgarde
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/massano/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/massano/)*

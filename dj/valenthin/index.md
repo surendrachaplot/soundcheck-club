@@ -1,17 +1,18 @@
 # Valenthin
 
-Valenthin is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at Das Werk, Vienna on Sat, 28 Nov 2026.
+Valenthin is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Palazzo Permanens, Budapest on Sat, 19 Dec 2026.
 
-Valenthin is a techno and trance artist based in Hungary, with 71 gigs on soundcheck across Berlin, Budapest, Rotterdam and Vienna. Often billed alongside Paralich, THIRD 2HIFT and schraeder. Next up: Das Werk, Vienna on Sat 28 Nov.
+Valenthin is a techno and trance artist based in Hungary, with 72 gigs on soundcheck across Berlin, Budapest, Rotterdam and Vienna. Often billed alongside Paralich, THIRD 2HIFT and schraeder. Next up: Palazzo Permanens, Budapest on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Das Werk | Vienna |
+| Sat, 19 Dec 2026 | Palazzo Permanens | Budapest |
 
 ## Recently played
 
+- Das Werk, Vienna · Sat, 28 Nov 2026
 - Arzenal, Budapest · Sat, 14 Nov 2026
 - Vektor - The Klub, Budapest · Sat, 17 Oct 2026
 - Turbina, Budapest · Sat, 3 Oct 2026
@@ -19,10 +20,9 @@ Valenthin is a techno and trance artist based in Hungary, with 71 gigs on soundc
 - Aether Club Budapest, Budapest · Fri, 24 Jul 2026
 - Palazzo Permanens, Budapest · Sat, 11 Jul 2026
 - Turbina, Budapest · Fri, 10 Jul 2026
-- Das Werk, Vienna · Fri, 3 Jul 2026
 
 ## Shares bills with
 
 Paralich, THIRD 2HIFT, schraeder
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/valenthin/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/valenthin/)*

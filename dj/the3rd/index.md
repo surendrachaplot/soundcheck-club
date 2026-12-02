@@ -1,8 +1,8 @@
 # The3RD
 
-The3RD is a Techno and Industrial artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Culture Cafe, Bangkok on Fri, 4 Dec 2026.
+The3RD is a Techno and Industrial artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Culture Cafe, Bangkok on Fri, 4 Dec 2026.
 
-The3RD is a techno and industrial artist based in Thailand, with 163 gigs on soundcheck across Bangkok. Often billed alongside Gunya, Damon Rider and REIKS. Next up: Culture Cafe, Bangkok on Fri 4 Dec.
+The3RD is a techno and industrial artist based in Thailand, with 164 gigs on soundcheck across Bangkok. Often billed alongside Gunya, Damon Rider and REIKS. Next up: Culture Cafe, Bangkok on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ The3RD is a techno and industrial artist based in Thailand, with 163 gigs on sou
 | Fri, 11 Dec 2026 | Culture Cafe | Bangkok |
 | Fri, 18 Dec 2026 | Culture Cafe | Bangkok |
 | Sat, 19 Dec 2026 | Begrüntes Haus | Bangkok |
+| Thu, 31 Dec 2026 | TBA - 36th Floor · SKYY9, Rama 9, Bangkok | Bangkok |
 | Fri, 8 Jan 2027 | Culture Cafe | Bangkok |
 | Fri, 15 Jan 2027 | Culture Cafe | Bangkok |
 | Fri, 22 Jan 2027 | Culture Cafe | Bangkok |
@@ -31,4 +32,4 @@ The3RD is a techno and industrial artist based in Thailand, with 163 gigs on sou
 
 Gunya, Damon Rider, REIKS
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/the3rd/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/the3rd/)*

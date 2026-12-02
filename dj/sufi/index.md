@@ -1,6 +1,6 @@
 # SUFI
 
-SUFI is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Exchange, Bristol on Sat, 5 Dec 2026.
+SUFI is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Exchange, Bristol on Sat, 5 Dec 2026.
 
 SUFI is a house and garage artist based in United Kingdom, with 27 gigs on soundcheck across Berlin, Bristol, Cardiff and Liverpool and 4 more. Often billed alongside Lolli, Azumei and Deselecta. Next up: Exchange, Bristol on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ SUFI is a house and garage artist based in United Kingdom, with 27 gigs on sound
 
 Lolli, Azumei, Deselecta
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sufi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sufi/)*

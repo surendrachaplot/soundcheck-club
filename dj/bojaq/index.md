@@ -1,17 +1,18 @@
 # BOJAQ
 
-BOJAQ is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Bossa Nova Civic Club, New York City on Mon, 30 Nov 2026.
+BOJAQ is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hart Bar, New York City on Fri, 11 Dec 2026.
 
-BOJAQ is a techno and house artist based in United States of America, with 29 gigs on soundcheck across New York City. Often billed alongside DJ HOLIDAY, Amen the Producer and cry$cross. Next up: Bossa Nova Civic Club, New York City on Mon 30 Nov.
+BOJAQ is a techno and club artist based in United States of America, with 30 gigs on soundcheck across New York City. Often billed alongside DJ HOLIDAY, Amen the Producer and cry$cross. Next up: Hart Bar, New York City on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Mon, 30 Nov 2026 | Bossa Nova Civic Club | New York City |
+| Fri, 11 Dec 2026 | Hart Bar | New York City |
 
 ## Recently played
 
+- Bossa Nova Civic Club, New York City · Mon, 30 Nov 2026
 - Jupiter Disco, New York City · Sat, 28 Nov 2026
 - SILO, New York City · Wed, 4 Nov 2026
 - Walnut Bar & Grill, New York City · Fri, 25 Sept 2026
@@ -19,10 +20,9 @@ BOJAQ is a techno and house artist based in United States of America, with 29 gi
 - TBA - Walnut Bar & Grill - 883 E 134th St, Bronx, NY 10454, New York City · Sat, 7 Mar 2026
 - TBA - WALNUT BAR BX - 883 E 134th St, Bronx, NY 10454, New York City · Sat, 14 Feb 2026
 - The Bronx Brewery, New York City · Fri, 6 Feb 2026
-- SILO, New York City · Tue, 25 Nov 2025
 
 ## Shares bills with
 
 DJ HOLIDAY, Amen the Producer, cry$cross
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bojaq/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bojaq/)*

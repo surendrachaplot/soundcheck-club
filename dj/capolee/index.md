@@ -1,6 +1,6 @@
 # Capo Lee
 
-Capo Lee is a Garage and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Headrow House, Leeds on Sat, 5 Dec 2026.
+Capo Lee is a Garage and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Headrow House, Leeds on Sat, 5 Dec 2026.
 
 Capo Lee is a garage and bass artist based in United Kingdom, with 103 gigs on soundcheck across Amsterdam, Auckland, Barcelona and Birmingham and 25 more. Often billed alongside Bakey, Izco and bullet tooth. Next up: Headrow House, Leeds on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Capo Lee is a garage and bass artist based in United Kingdom, with 103 gigs on s
 
 Bakey, Izco, bullet tooth
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/capolee/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/capolee/)*

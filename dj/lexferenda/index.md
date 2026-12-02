@@ -1,13 +1,14 @@
 # Lex Ferenda
 
-Lex Ferenda is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Système, Montreal on Sat, 12 Dec 2026.
+Lex Ferenda is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Vino Disco, Montreal on Sat, 5 Dec 2026.
 
-Lex Ferenda is a house and techno artist based in Canada, with 40 gigs on soundcheck across Montreal, New York City and Quebec City. Often billed alongside Donotstealmyname, Jadd and MIC ROB!. Next up: Système, Montreal on Sat 12 Dec.
+Lex Ferenda is a house and techno artist based in Canada, with 41 gigs on soundcheck across Montreal, New York City and Quebec City. Often billed alongside Donotstealmyname, Jadd and MIC ROB!. Next up: Vino Disco, Montreal on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Vino Disco | Montreal |
 | Sat, 12 Dec 2026 | Système | Montreal |
 | Fri, 15 Jan 2027 | Vino Disco | Montreal |
 
@@ -26,4 +27,4 @@ Lex Ferenda is a house and techno artist based in Canada, with 40 gigs on soundc
 
 Donotstealmyname, Jadd (2), MIC ROB!
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lexferenda/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lexferenda/)*

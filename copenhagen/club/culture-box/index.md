@@ -1,8 +1,8 @@
 # Culture Box
 
-Culture Box is a music venue in Copenhagen with 16 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "MARC WERNER / El Mundo / Aja Gulris / Amiraku / inesse" on Fri, 4 Dec 2026.
+Culture Box is a music venue in Copenhagen with 17 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "MARC WERNER / El Mundo / Aja Gulris / Amiraku / inesse" on Fri, 4 Dec 2026.
 
-Culture Box is a music venue in Copenhagen listed on soundcheck. 16 upcoming gigs, with line-ups including Aerocell, Aja Gulris, Ama Lien and Amiraku and 2 more. See dates, start times and who's playing. Kronprinsessegade 54; Copenhagen K. 1306; Denmark.
+Culture Box is a music venue in Copenhagen listed on soundcheck. 17 upcoming gigs, with line-ups including Aerocell, Aja Gulris, Ama Lien and Amiraku and 2 more. See dates, start times and who's playing. Kronprinsessegade 54; Copenhagen K. 1306; Denmark.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Culture Box is a music venue in Copenhagen listed on soundcheck. 16 upcoming gig
 
 Kronprinsessegade 54; Copenhagen K. 1306; Denmark, Copenhagen
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/culture-box/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/culture-box/)*

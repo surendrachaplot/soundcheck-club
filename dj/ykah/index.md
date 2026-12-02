@@ -1,6 +1,6 @@
 # ykah
 
-ykah is a Dub and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Enter Shibuya, Tokyo on Thu, 17 Dec 2026.
+ykah is a Dub and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Enter Shibuya, Tokyo on Thu, 17 Dec 2026.
 
 ykah is a dub and techno artist based in Japan, with 81 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside Mars89, Ryogo and Vís. Next up: Enter Shibuya, Tokyo on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ ykah is a dub and techno artist based in Japan, with 81 gigs on soundcheck acros
 
 Mars89, Ryogo, Vís (1)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ykah/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ykah/)*

@@ -1,8 +1,8 @@
 # Tonn Piper
 
-Tonn Piper is a Drum & Bass and Jungle artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Cupra City Garage Manchester, Manchester on Fri, 4 Dec 2026.
+Tonn Piper is a Drum & Bass and Jungle artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cupra City Garage Manchester, Manchester on Fri, 4 Dec 2026.
 
-Tonn Piper is a drum & bass and jungle artist based in United Kingdom, with 56 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Austin and 28 more. Often billed alongside Andy C, IC3 and Mozey. Next up: Cupra City Garage Manchester, Manchester on Fri 4 Dec.
+Tonn Piper is a drum & bass and jungle artist based in United Kingdom, with 57 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Austin and 29 more. Often billed alongside Andy C, IC3 and Mozey. Next up: Cupra City Garage Manchester, Manchester on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Tonn Piper is a drum & bass and jungle artist based in United Kingdom, with 56 g
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Cupra City Garage Manchester | Manchester |
 | Wed, 30 Dec 2026 | TBA - 433 Settlement Road , Kaiwaka, New Zealand 0573 | North-island |
+| Sat, 20 Mar 2027 | B90 | Gdansk |
 | Fri, 26 Mar 2027 | Kultuurikatel | Tallinn |
 
 ## Recently played
@@ -27,4 +28,4 @@ Tonn Piper is a drum & bass and jungle artist based in United Kingdom, with 56 g
 
 Andy C, IC3, Mozey
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tonnpiper/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tonnpiper/)*

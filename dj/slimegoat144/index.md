@@ -1,6 +1,6 @@
 # Slimegoat144
 
-Slimegoat144 is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Paloma, Berlin on Thu, 3 Dec 2026.
+Slimegoat144 is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paloma, Berlin on Thu, 3 Dec 2026.
 
 Slimegoat144 is a techno and tech house artist based in Germany, with 14 gigs on soundcheck across Berlin. Often billed alongside cell1, 4NOUK and Sievert Serviert. Next up: Paloma, Berlin on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Slimegoat144 is a techno and tech house artist based in Germany, with 14 gigs on
 
 cell1, 4NOUK, Sievert Serviert
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slimegoat144/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slimegoat144/)*

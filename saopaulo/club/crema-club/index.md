@@ -1,8 +1,8 @@
 # Crema Club
 
-Crema Club is a music venue in Sao Paulo with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Crema Club - 04.12" on Fri, 4 Dec 2026.
+Crema Club is a music venue in Sao Paulo with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Crema Club - 04.12" on Fri, 4 Dec 2026.
 
-Crema Club is a music venue in Sao Paulo listed on soundcheck. 6 upcoming gigs, with line-ups including Annëto, Chediak and ERAM (BR). See dates, start times and who's playing. R. Cristóvão Gonçalves, 84 - Pinheiros, São Paulo - SP, 05426-050.
+Crema Club is a music venue in Sao Paulo listed on soundcheck. 8 upcoming gigs, with line-ups including Annëto, Chediak and ERAM (BR). See dates, start times and who's playing. R. Cristóvão Gonçalves, 84 - Pinheiros, São Paulo - SP, 05426-050.
 
 ## What's on
 
@@ -13,10 +13,12 @@ Crema Club is a music venue in Sao Paulo listed on soundcheck. 6 upcoming gigs, 
 | Fri, 11 Dec 2026 | Crema Club presents: SQUAD LABEL - 11.12 |  |
 | Sat, 12 Dec 2026 | Crema Club - 12.12 |  |
 | Sat, 12 Dec 2026 | Crema Club presents: ERRADA - 18.12 | Chediak, ERAM (BR) |
+| Sat, 12 Dec 2026 | Era House Que Me Faltava |  |
+| Sat, 19 Dec 2026 | Crema Club - 19.12 |  |
 | Thu, 31 Dec 2026 | Crema Club presents: RÉVEILLON PANTAI III - 31.12 |  |
 
 ## Address
 
 R. Cristóvão Gonçalves, 84 - Pinheiros, São Paulo - SP, 05426-050, Sao Paulo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/saopaulo/club/crema-club/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/saopaulo/club/crema-club/)*

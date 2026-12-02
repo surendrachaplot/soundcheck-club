@@ -1,6 +1,6 @@
 # WUK
 
-WUK is a music venue in Vienna with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Palazzo Festival" on Sat, 5 Dec 2026.
+WUK is a music venue in Vienna with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Palazzo Festival" on Sat, 5 Dec 2026.
 
 WUK is a music venue in Vienna listed on soundcheck. 2 upcoming gigs, with line-ups including Catu Diosis, Elektro Guzzi, Fingers Of God and NHOAH and 1 more. See dates, start times and who's playing. Währingerstrasse 59; 1090 Vienna; Austria.
 
@@ -15,4 +15,4 @@ WUK is a music venue in Vienna listed on soundcheck. 2 upcoming gigs, with line-
 
 Währingerstrasse 59; 1090 Vienna; Austria, Vienna
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/wuk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/wuk/)*

@@ -1,6 +1,6 @@
 # Colours Hoxton
 
-Colours Hoxton is a music venue in London with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "saiming live" on Sun, 6 Dec 2026.
+Colours Hoxton is a music venue in London with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "saiming live" on Sun, 6 Dec 2026.
 
 Colours Hoxton is a music venue in London listed on soundcheck. 3 upcoming gigs, with line-ups including Arrosa, Brother of Set, Claudia Kane and Evil Dust and 2 more. See dates, start times and who's playing. 2-4 Hoxton Square, London N1 6NU, United Kingdom.
 
@@ -16,4 +16,4 @@ Colours Hoxton is a music venue in London listed on soundcheck. 3 upcoming gigs,
 
 2-4 Hoxton Square, London N1 6NU, United Kingdom, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/colours-hoxton/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/colours-hoxton/)*

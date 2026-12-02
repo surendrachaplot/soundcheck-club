@@ -1,8 +1,8 @@
 # nachbar
 
-nachbar is a music venue in Amsterdam with 15 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "RAVING CHARLIE: Hard Techno / Rave w/ FL!M [TH] / PURE2 / ROBBY" on Wed, 2 Dec 2026.
+nachbar is a music venue in Amsterdam with 30 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "RAVING CHARLIE: Hard Techno / Rave w/ FL!M [TH] / PURE2 / ROBBY" on Wed, 2 Dec 2026.
 
-nachbar is a music venue in Amsterdam listed on soundcheck. 15 upcoming gigs, with line-ups including DJ Crystal Bitch, Fischmonger, FL!M and Hagelslag and 2 more. See dates, start times and who's playing. Nieuwezijds Voorburgwal 169a.
+nachbar is a music venue in Amsterdam listed on soundcheck. 30 upcoming gigs, with line-ups including Carlos Valdes, Cinnaman, Cristel Ball and Cybersex and 2 more. See dates, start times and who's playing. Nieuwezijds Voorburgwal 169a.
 
 ## What's on
 
@@ -10,17 +10,17 @@ nachbar is a music venue in Amsterdam listed on soundcheck. 15 upcoming gigs, wi
 | --- | --- | --- |
 | Wed, 2 Dec 2026 | RAVING CHARLIE: Hard Techno / Rave w/ FL!M [TH] / PURE2 / ROBBY | FL!M |
 | Thu, 3 Dec 2026 | Sweetlips with Simon Kidzoo & Hagelslag | Hagelslag, Simon Kidzoo |
+| Fri, 4 Dec 2026 | Doran & Nothing Toulouse | Doran |
+| Sat, 5 Dec 2026 | Sunnysoposted & TWIENA | Sunnysoposted, TWIENA |
+| Tue, 8 Dec 2026 | 4am network & Got Drip community night | Kyra Khaldi, SAMEFACES |
 | Wed, 9 Dec 2026 | RAVING CHARLIE: Hard Techno / Rave w/ CRYSTAL BITCH / KATSUKI / SAINTY | DJ Crystal Bitch |
+| Thu, 10 Dec 2026 | Sandor Dayala All Night |  |
+| Fri, 11 Dec 2026 | DJ Westfa All night long |  |
+| Sat, 12 Dec 2026 | TEKNA All night long | TEKNA |
 | Tue, 15 Dec 2026 | Prisma | monosaic, no:ne |
-| Wed, 16 Dec 2026 | RAVING CHARLIE: Hard Techno / Rave w/ Fischmonger [CN] / XuLü / Krøvø / Inskyi | Fischmonger, XuLü |
-| Wed, 23 Dec 2026 | RAVING CHARLIE: Hard Techno / Rave w/ Daisimønd / Rini Berlini / Nøizy | Rini Berlini |
-| Wed, 30 Dec 2026 | RAVING CHARLIE: Hard Techno / Rave w/ Zeyvers / ENVISION / CITO | Zeyvers |
-| Wed, 6 Jan 2027 | RAVING CHARLIE: Hard Techno / Rave |  |
-| Wed, 13 Jan 2027 | RAVING CHARLIE: Hard Techno / Rave |  |
-| Wed, 20 Jan 2027 | RAVING CHARLIE: Hard Techno / Rave |  |
 
 ## Address
 
 Nieuwezijds Voorburgwal 169a, Amsterdam
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/nachbar/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/nachbar/)*

@@ -1,6 +1,6 @@
 # People's Park Tavern
 
-People's Park Tavern is a music venue in London with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "The Final Countdown - the last NYE at People's Tavern" on Thu, 31 Dec 2026.
+People's Park Tavern is a music venue in London with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "The Final Countdown - the last NYE at People's Tavern" on Thu, 31 Dec 2026.
 
 People's Park Tavern is a music venue in London listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ People's Park Tavern is a music venue in London listed on soundcheck. 1 upcoming
 | --- | --- | --- |
 | Thu, 31 Dec 2026 | The Final Countdown - the last NYE at People's Tavern |  |
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/people-s-park-tavern/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/people-s-park-tavern/)*

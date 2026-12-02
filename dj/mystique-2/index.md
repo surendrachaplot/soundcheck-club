@@ -1,6 +1,6 @@
 # Mystique (2)
 
-Mystique (2) is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mains D'œuvres, Paris on Sat, 12 Dec 2026.
+Mystique (2) is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mains D'œuvres, Paris on Sat, 12 Dec 2026.
 
 Mystique is a techno and club artist based in France, with 30 gigs on soundcheck across Basel, Berlin, Marseille and Paris and 1 more. Often billed alongside Vanda Forte, GLITTER55 and guerre maladie famine. Next up: Mains D'œuvres, Paris on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Mystique is a techno and club artist based in France, with 30 gigs on soundcheck
 
 Vanda Forte, GLITTER55, guerre maladie famine
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mystique-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mystique-2/)*

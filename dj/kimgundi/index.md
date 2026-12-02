@@ -1,6 +1,6 @@
 # Kimgundi
 
-Kimgundi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Paper, Seoul on Sun, 6 Dec 2026.
+Kimgundi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Paper, Seoul on Sun, 6 Dec 2026.
 
 Kimgundi is a house and techno artist based in South Korea, with 78 gigs on soundcheck across Barcelona, Beijing, Berlin and Munich and 2 more. Often billed alongside Haemin Kim, JNS and Gyusco. Next up: Paper, Seoul on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ Kimgundi is a house and techno artist based in South Korea, with 78 gigs on soun
 
 Haemin Kim, JNS, Gyusco
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kimgundi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kimgundi/)*

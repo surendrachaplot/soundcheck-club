@@ -1,6 +1,6 @@
 # FØSS
 
-FØSS is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fame Club, Finland on Sat, 5 Dec 2026.
+FØSS is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fame Club, Finland on Sat, 5 Dec 2026.
 
 FØSS is a techno and hardcore artist based in Canada, with 46 gigs on soundcheck across Antwerp, Barcelona, Bergen and Berlin and 14 more. Often billed alongside Dark Matter, Fenrick and B2. Next up: Fame Club, Finland on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ FØSS is a techno and hardcore artist based in Canada, with 46 gigs on soundchec
 
 Dark Matter, Fenrick, B2 (1)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/foss-ca/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/foss-ca/)*

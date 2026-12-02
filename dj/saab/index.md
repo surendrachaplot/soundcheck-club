@@ -1,6 +1,6 @@
 # SAAB
 
-SAAB is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bar v Krymský, Prague on Fri, 8 Jan 2027.
+SAAB is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar v Krymský, Prague on Fri, 8 Jan 2027.
 
 SAAB is a house and minimal artist based in Czech Republic, with 41 gigs on soundcheck across Amsterdam, Barcelona, Paris and Prague. Often billed alongside Chris Rosewarne, Dona and Lucas Hulan. Next up: Bar v Krymský, Prague on Fri 8 Jan.
 
@@ -25,4 +25,4 @@ SAAB is a house and minimal artist based in Czech Republic, with 41 gigs on soun
 
 Chris Rosewarne, Dona, Lucas Hulan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saab/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saab/)*

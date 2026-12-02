@@ -1,6 +1,6 @@
 # Litney
 
-Litney is a Club and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cafeteria, Toronto on Fri, 4 Dec 2026.
+Litney is a Club and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cafeteria, Toronto on Fri, 4 Dec 2026.
 
 Litney is a club and baile funk artist based in Canada, with 94 gigs on soundcheck across Berlin, Calgary, Chicago and Houston and 7 more. Often billed alongside Ard1n, HVN and myst milano.. Next up: Cafeteria, Toronto on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Litney is a club and baile funk artist based in Canada, with 94 gigs on soundche
 
 Ard1n, HVN (1), myst milano.
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/litney/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/litney/)*

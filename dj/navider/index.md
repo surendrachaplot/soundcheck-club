@@ -1,8 +1,8 @@
 # Navider
 
-Navider is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Slow Club, Barcelona on Thu, 3 Dec 2026.
+Navider is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Slow Club, Barcelona on Thu, 3 Dec 2026.
 
-Navider is a house and techno artist based in Spain, with 291 gigs on soundcheck across Barcelona, Budapest, Ibiza and Madrid and 1 more. Often billed alongside D.T.H., Hermes Disco Eterno and Frankie G. Next up: Slow Club, Barcelona on Thu 3 Dec.
+Navider is a house and techno artist based in Spain, with 292 gigs on soundcheck across Barcelona, Budapest, Ibiza and Madrid and 1 more. Often billed alongside D.T.H., Hermes Disco Eterno and Frankie G. Next up: Slow Club, Barcelona on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -16,6 +16,7 @@ Navider is a house and techno artist based in Spain, with 291 gigs on soundcheck
 | Thu, 17 Dec 2026 | Slow Club | Barcelona |
 | Fri, 18 Dec 2026 | Slow Club | Barcelona |
 | Fri, 25 Dec 2026 | Slow Club | Barcelona |
+| Sat, 26 Dec 2026 | Slow Club | Barcelona |
 
 ## Recently played
 
@@ -32,4 +33,4 @@ Navider is a house and techno artist based in Spain, with 291 gigs on soundcheck
 
 D.T.H., Hermes Disco Eterno, Frankie G
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/navider/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/navider/)*

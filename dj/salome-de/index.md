@@ -1,6 +1,6 @@
 # SALOME
 
-SALOME is a Techno and Electro artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lofi, Amsterdam on Sat, 12 Dec 2026.
+SALOME is a Techno and Electro artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lofi, Amsterdam on Sat, 12 Dec 2026.
 
 SALOME is a techno and electro artist based in Georgia, with 239 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 77 more. Often billed alongside MCMLXXXV, CEM and SPFDJ. Next up: Lofi, Amsterdam on Sat 12 Dec.
 
@@ -29,4 +29,4 @@ SALOME is a techno and electro artist based in Georgia, with 239 gigs on soundch
 
 MCMLXXXV, CEM, SPFDJ
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salome-de/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salome-de/)*

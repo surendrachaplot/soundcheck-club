@@ -1,6 +1,6 @@
 # Emerald
 
-Emerald is a House and Garage artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Umusic Shop Camden, London on Thu, 10 Dec 2026.
+Emerald is a House and Garage artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Umusic Shop Camden, London on Thu, 10 Dec 2026.
 
 Emerald is a house and garage artist based in United Kingdom, with 78 gigs on soundcheck across Amsterdam, Barcelona, Brighton and Bristol and 14 more. Often billed alongside Special Request, Aletha and Amaliah. Next up: Umusic Shop Camden, London on Thu 10 Dec.
 
@@ -29,4 +29,4 @@ Emerald is a house and garage artist based in United Kingdom, with 78 gigs on so
 
 Special Request, Aletha, Amaliah
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emerald/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emerald/)*

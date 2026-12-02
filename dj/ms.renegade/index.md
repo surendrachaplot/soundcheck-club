@@ -1,6 +1,6 @@
 # Ms. Renegade
 
-Ms. Renegade is a Bass and Garage artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 1100011, Stockholm on Fri, 4 Dec 2026.
+Ms. Renegade is a Bass and Garage artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 1100011, Stockholm on Fri, 4 Dec 2026.
 
 Ms. Renegade is a bass and garage artist based in Sweden, with 18 gigs on soundcheck across Gothenburg, London and Stockholm. Often billed alongside FANNY (SE), Marble and Namasenda. Next up: 1100011, Stockholm on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Ms. Renegade is a bass and garage artist based in Sweden, with 18 gigs on soundc
 
 FANNY (SE), Marble, Namasenda
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ms.renegade/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ms.renegade/)*

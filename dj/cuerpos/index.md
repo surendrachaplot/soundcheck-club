@@ -1,6 +1,6 @@
 # CUERPOS
 
-CUERPOS is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Stereo, Montreal on Sat, 5 Dec 2026.
+CUERPOS is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Stereo, Montreal on Sat, 5 Dec 2026.
 
 CUERPOS is a techno and house artist based in Canada, with 22 gigs on soundcheck across Athens, Lyon, Montreal and Norway and 1 more. Often billed alongside Dj Hermano, Maara and Alina (MTL). Next up: Stereo, Montreal on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ CUERPOS is a techno and house artist based in Canada, with 22 gigs on soundcheck
 
 Dj Hermano, Maara, Alina (MTL)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cuerpos/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cuerpos/)*

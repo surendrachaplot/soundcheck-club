@@ -1,6 +1,6 @@
 # Sugar
 
-Sugar is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Odiseja BTC Ljubljana, Slovenia on Fri, 18 Dec 2026.
+Sugar is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Odiseja BTC Ljubljana, Slovenia on Fri, 18 Dec 2026.
 
 Sugar is a techno and trance artist based in Denmark, with 52 gigs on soundcheck across Antwerp, Barcelona, Basel and Berlin and 17 more. Often billed alongside Schacke, Ezy and Mohajer. Next up: Odiseja BTC Ljubljana, Slovenia on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Sugar is a techno and trance artist based in Denmark, with 52 gigs on soundcheck
 
 Schacke, Ezy, Mohajer
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sugar/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sugar/)*

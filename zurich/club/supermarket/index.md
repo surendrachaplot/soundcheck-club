@@ -1,6 +1,6 @@
 # Supermarket
 
-Supermarket is a music venue in Zurich with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "MYSTIKA with Kitty Amor" on Fri, 4 Dec 2026.
+Supermarket is a music venue in Zurich with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "MYSTIKA with Kitty Amor" on Fri, 4 Dec 2026.
 
 Supermarket is a music venue in Zurich listed on soundcheck. 12 upcoming gigs, with line-ups including CEZAR, And Hazel, Andrea Ferlin and Andri and 2 more. See dates, start times and who's playing. Geroldstrasse 17; 8005, Zürich; Switzerland.
 
@@ -23,4 +23,4 @@ Supermarket is a music venue in Zurich listed on soundcheck. 12 upcoming gigs, w
 
 Geroldstrasse 17; 8005, Zürich; Switzerland, Zurich
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/zurich/club/supermarket/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/zurich/club/supermarket/)*

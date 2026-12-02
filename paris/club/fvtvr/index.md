@@ -1,6 +1,6 @@
 # FVTVR
 
-FVTVR is a music venue in Paris with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "PONT NEUF 10 YEARS XXL CLOSING" on Fri, 4 Dec 2026.
+FVTVR is a music venue in Paris with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "PONT NEUF 10 YEARS XXL CLOSING" on Fri, 4 Dec 2026.
 
 FVTVR is a music venue in Paris listed on soundcheck. 7 upcoming gigs, with line-ups including Alba Franch, Bellaire, Black Loops and Blasha & Allatt and 2 more. See dates, start times and who's playing. 34 quai d'Austerlitz, 75013 Paris.
 
@@ -20,4 +20,4 @@ FVTVR is a music venue in Paris listed on soundcheck. 7 upcoming gigs, with line
 
 34 quai d'Austerlitz, 75013 Paris, Paris
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/fvtvr/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/fvtvr/)*

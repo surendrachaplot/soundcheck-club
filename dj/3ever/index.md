@@ -1,6 +1,6 @@
 # 3ever
 
-3ever is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fuchs2, Prague on Thu, 31 Dec 2026.
+3ever is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fuchs2, Prague on Thu, 31 Dec 2026.
 
 3ever is a techno and electro artist based in Slovakia, with 74 gigs on soundcheck across Bratislava and Prague. Often billed alongside Nina Farrina, SJ yellow and yo haan. Next up: Fuchs2, Prague on Thu 31 Dec.
 
@@ -25,4 +25,4 @@
 
 Nina Farrina, SJ yellow, yo haan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/3ever/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/3ever/)*

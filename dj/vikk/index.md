@@ -1,6 +1,6 @@
 # VIKk
 
-VIKk is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 5 Dec 2026.
+VIKk is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 5 Dec 2026.
 
 VIKk is a house and techno artist based in Spain, with 80 gigs on soundcheck across Barcelona, Berlin, Brussels and Budapest and 8 more. Often billed alongside Perro Jimbo, MATT.. and DJ Service. Next up: Seaseaclub Barcelona, Barcelona on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ VIKk is a house and techno artist based in Spain, with 80 gigs on soundcheck acr
 
 Perro Jimbo, MATT.., DJ Service
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vikk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vikk/)*

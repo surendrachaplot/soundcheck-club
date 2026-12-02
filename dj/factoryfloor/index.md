@@ -1,6 +1,6 @@
 # Factory Floor
 
-Factory Floor is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The White Hotel, Manchester on Thu, 28 Jan 2027.
+Factory Floor is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The White Hotel, Manchester on Thu, 28 Jan 2027.
 
 Factory Floor is a house and techno artist based in United Kingdom, with 20 gigs on soundcheck across Berlin, Bristol, Glasgow and Leeds and 5 more. Often billed alongside Decius, Axel Boman and Bikini Body. Next up: The White Hotel, Manchester on Thu 28 Jan.
 
@@ -27,4 +27,4 @@ Factory Floor is a house and techno artist based in United Kingdom, with 20 gigs
 
 Decius, Axel Boman, Bikini Body
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/factoryfloor/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/factoryfloor/)*

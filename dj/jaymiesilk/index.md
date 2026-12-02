@@ -1,6 +1,6 @@
 # Jaymie Silk
 
-Jaymie Silk is a Electronica and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at control, Bucharest on Sat, 19 Dec 2026.
+Jaymie Silk is a Electronica and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at control, Bucharest on Sat, 19 Dec 2026.
 
 Jaymie Silk is an electronica and experimental artist based in France, with 10 gigs on soundcheck across Berlin, Bucharest, Lisbon and Paris. Often billed alongside Aalia Iraki, Ahadadream and Aleksandir. Next up: control, Bucharest on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Jaymie Silk is an electronica and experimental artist based in France, with 10 g
 
 Aalia Iraki, Ahadadream, Aleksandir
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaymiesilk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaymiesilk/)*

@@ -1,6 +1,6 @@
 # Yetsuby
 
-Yetsuby is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Cakeshop, Seoul on Sat, 5 Dec 2026.
+Yetsuby is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cakeshop, Seoul on Sat, 5 Dec 2026.
 
 Yetsuby is a bass and techno artist based in South Korea, with 102 gigs on soundcheck across Beijing, Berlin, Chengdu and Hong Kong and 7 more. Often billed alongside Arexibo, KISEWA and Hyejin. Next up: Cakeshop, Seoul on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Yetsuby is a bass and techno artist based in South Korea, with 102 gigs on sound
 
 Arexibo, KISEWA, Hyejin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yetsuby/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yetsuby/)*

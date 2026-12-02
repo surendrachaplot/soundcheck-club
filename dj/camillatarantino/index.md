@@ -1,6 +1,6 @@
 # Camilla Tarantino
 
-Camilla Tarantino is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kantine am Berghain, Berlin on Thu, 4 Mar 2027.
+Camilla Tarantino is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kantine am Berghain, Berlin on Thu, 4 Mar 2027.
 
 Camilla Tarantino is a techno and tech house artist based in Italy, with 37 gigs on soundcheck across Berlin. Often billed alongside Viktor Kampf, Ilyas S and Francesca Kazka. Next up: Kantine am Berghain, Berlin on Thu 4 Mar.
 
@@ -25,4 +25,4 @@ Camilla Tarantino is a techno and tech house artist based in Italy, with 37 gigs
 
 Viktor Kampf, Ilyas S, Francesca Kazka
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/camillatarantino/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/camillatarantino/)*

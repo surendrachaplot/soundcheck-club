@@ -1,6 +1,6 @@
 # Q Nightclub
 
-Q Nightclub is a music venue in Seattle with 13 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "FUQIT: GABSS" on Thu, 3 Dec 2026.
+Q Nightclub is a music venue in Seattle with 13 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "FUQIT: GABSS" on Thu, 3 Dec 2026.
 
 Q Nightclub is a music venue in Seattle listed on soundcheck. 13 upcoming gigs, with line-ups including anamē, Caspa, luci. and Markus Schulz and 1 more. See dates, start times and who's playing. 1426 Broadway, Seattle, WA..
 
@@ -23,4 +23,4 @@ Q Nightclub is a music venue in Seattle listed on soundcheck. 13 upcoming gigs, 
 
 1426 Broadway, Seattle, WA., Seattle
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/seattle/club/q-nightclub/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/seattle/club/q-nightclub/)*

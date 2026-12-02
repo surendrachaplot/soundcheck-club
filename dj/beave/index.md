@@ -1,6 +1,6 @@
 # Beave
 
-Beave is a House and Minimal artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Thuishaven, Amsterdam on Sun, 6 Dec 2026.
+Beave is a House and Minimal artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Thuishaven, Amsterdam on Sun, 6 Dec 2026.
 
 Beave is a house and minimal artist based in United Kingdom, with 8 gigs on soundcheck across Amsterdam, Birmingham, London and Paris and 2 more. Often billed alongside Benji King, Job de Jong and Joss Dean. Next up: Thuishaven, Amsterdam on Sun 6 Dec.
 
@@ -24,4 +24,4 @@ Beave is a house and minimal artist based in United Kingdom, with 8 gigs on soun
 
 Benji King, Job de Jong, Joss Dean
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beave/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beave/)*

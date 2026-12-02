@@ -1,6 +1,6 @@
 # Carl Craig
 
-Carl Craig is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Night Tales, London on Fri, 4 Dec 2026.
+Carl Craig is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Night Tales, London on Fri, 4 Dec 2026.
 
 Carl Craig is a house and techno artist based in United States of America, with 308 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 64 more. Often billed alongside Moodymann, DJ Holographic and Seth Troxler. Next up: Night Tales, London on Fri 4 Dec.
 
@@ -33,4 +33,4 @@ Carl Craig is a house and techno artist based in United States of America, with 
 
 Moodymann, DJ Holographic, Seth Troxler
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlcraig/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlcraig/)*

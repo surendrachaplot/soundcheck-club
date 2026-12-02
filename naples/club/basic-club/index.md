@@ -1,6 +1,6 @@
 # Basic Club
 
-Basic Club is a music venue in Naples with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "BASIC • Gigi Testa + Fabrizio Fattore live" on Sat, 5 Dec 2026.
+Basic Club is a music venue in Naples with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "BASIC • Gigi Testa + Fabrizio Fattore live" on Sat, 5 Dec 2026.
 
 Basic Club is a music venue in Naples listed on soundcheck. 12 upcoming gigs, with line-ups including Mariiin, Aldo Rosati, Arianna Ferrara and Aton and 2 more. See dates, start times and who's playing. Viale Giovanni Boccaccio 9, 80040, Cercola, Napoli.
 
@@ -23,4 +23,4 @@ Basic Club is a music venue in Naples listed on soundcheck. 12 upcoming gigs, wi
 
 Viale Giovanni Boccaccio 9, 80040, Cercola, Napoli, Naples
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/naples/club/basic-club/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/naples/club/basic-club/)*

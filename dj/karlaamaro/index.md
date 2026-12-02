@@ -1,6 +1,6 @@
 # Karla Amaro
 
-Karla Amaro is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Vybe Department Ibiza, Ibiza on Fri, 11 Dec 2026.
+Karla Amaro is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Vybe Department Ibiza, Ibiza on Fri, 11 Dec 2026.
 
 Karla Amaro is a house and techno artist based in Spain, with 24 gigs on soundcheck across Barcelona, Ibiza, Malaga and Santiago. Often billed alongside André Butano, ATMEN and Jean Pierre. Next up: Vybe Department Ibiza, Ibiza on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Karla Amaro is a house and techno artist based in Spain, with 24 gigs on soundch
 
 André Butano, ATMEN, Jean Pierre
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karlaamaro/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karlaamaro/)*

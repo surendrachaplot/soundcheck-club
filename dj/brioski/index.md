@@ -1,6 +1,6 @@
 # Brioski
 
-Brioski is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at DURO, Milan on Fri, 18 Dec 2026.
+Brioski is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at DURO, Milan on Fri, 18 Dec 2026.
 
 Brioski is a techno and house artist, with 4 gigs on soundcheck across Milan. Often billed alongside Marcello, Abstract (IT) and Cristian Croce. Next up: DURO, Milan on Fri 18 Dec.
 
@@ -20,4 +20,4 @@ Brioski is a techno and house artist, with 4 gigs on soundcheck across Milan. Of
 
 Marcello (2), Abstract (IT), Cristian Croce
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brioski/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brioski/)*

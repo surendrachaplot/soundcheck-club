@@ -1,6 +1,6 @@
 # DJ ASS TITS
 
-DJ ASS TITS is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at JAKI, Cologne on Fri, 4 Dec 2026.
+DJ ASS TITS is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at JAKI, Cologne on Fri, 4 Dec 2026.
 
 DJ ASS TITS is a techno and house artist based in Germany, with 73 gigs on soundcheck across Berlin, Cologne, Dortmund / Essen and Düsseldorf and 7 more. Often billed alongside HiHat, DJ Palga and paaradoxx. Next up: JAKI, Cologne on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ DJ ASS TITS is a techno and house artist based in Germany, with 73 gigs on sound
 
 HiHat, DJ Palga, paaradoxx
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djasstits/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djasstits/)*

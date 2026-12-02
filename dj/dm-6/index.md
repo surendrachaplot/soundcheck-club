@@ -1,6 +1,6 @@
 # DM (6)
 
-DM (6) is a Pop and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sakhelosno BAR, Tbilisi on Sat, 5 Dec 2026.
+DM (6) is a Pop and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sakhelosno BAR, Tbilisi on Sat, 5 Dec 2026.
 
 DM is a pop and house artist based in Georgia, with 4 gigs on soundcheck across Tbilisi. Often billed alongside LEON and QEBA. Next up: Sakhelosno BAR, Tbilisi on Sat 5 Dec.
 
@@ -20,4 +20,4 @@ DM is a pop and house artist based in Georgia, with 4 gigs on soundcheck across 
 
 LEON (11), QEBA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dm-6/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dm-6/)*

@@ -1,13 +1,15 @@
 # SENDA FATAL
 
-SENDA FATAL is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Paraje Natural de la Ermita de los Tres Juanes, South on Fri, 28 May 2027.
+SENDA FATAL is a Electronica and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Malasaña, Madrid on Sat, 5 Dec 2026.
 
-SENDA FATAL is an electronica and techno artist based in Spain, with 11 gigs on soundcheck across Madrid and South. Often billed alongside Nachine, Axis Mundi and BOUNCE BRIGADE. Next up: Paraje Natural de la Ermita de los Tres Juanes, South on Fri 28 May.
+SENDA FATAL is an electronica and techno artist based in Spain, with 13 gigs on soundcheck across Barcelona, Madrid and South. Often billed alongside Manfredas, Nachine and AKA Juan. Next up: Club Malasaña, Madrid on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Club Malasaña | Madrid |
+| Sat, 30 Jan 2027 | LAUT | Barcelona |
 | Fri, 28 May 2027 | Paraje Natural de la Ermita de los Tres Juanes | South |
 
 ## Recently played
@@ -23,6 +25,6 @@ SENDA FATAL is an electronica and techno artist based in Spain, with 11 gigs on 
 
 ## Shares bills with
 
-Nachine, Axis Mundi, BOUNCE BRIGADE
+Manfredas, Nachine, AKA Juan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sendafatal/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sendafatal/)*

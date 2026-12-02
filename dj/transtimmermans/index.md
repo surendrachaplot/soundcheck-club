@@ -1,13 +1,14 @@
 # Trans Timmermans
 
-Trans Timmermans is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ciało, Wroclaw on Fri, 18 Dec 2026.
+Trans Timmermans is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sikalafą Freaky Neon bar, Wroclaw on Sat, 5 Dec 2026.
 
-Trans Timmermans is a techno and house artist based in Poland, with 72 gigs on soundcheck across Berlin, Krakow, Poznan and Warsaw and 1 more. Often billed alongside Pan JJ, kEczuP and Glassz. Next up: Ciało, Wroclaw on Fri 18 Dec.
+Trans Timmermans is a techno and house artist based in Poland, with 73 gigs on soundcheck across Berlin, Krakow, Poznan and Warsaw and 1 more. Often billed alongside Pan JJ, kEczuP and Glassz. Next up: Sikalafą Freaky Neon bar, Wroclaw on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Sikalafą Freaky Neon bar | Wroclaw |
 | Fri, 18 Dec 2026 | Ciało | Wroclaw |
 
 ## Recently played
@@ -25,4 +26,4 @@ Trans Timmermans is a techno and house artist based in Poland, with 72 gigs on s
 
 Pan JJ, kEczuP, Glassz
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/transtimmermans/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/transtimmermans/)*

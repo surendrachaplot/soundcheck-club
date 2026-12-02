@@ -1,6 +1,6 @@
 # DJ Tjizza
 
-DJ Tjizza is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - East Williamsburg, New York City on Sat, 5 Dec 2026.
+DJ Tjizza is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - East Williamsburg, New York City on Sat, 5 Dec 2026.
 
 DJ Tjizza is a house and tech house artist based in Germany, with 89 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Beijing and 29 more. Often billed alongside Helly, SHAQUE and Velasco. Next up: TBA - East Williamsburg, New York City on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ DJ Tjizza is a house and tech house artist based in Germany, with 89 gigs on sou
 
 Helly, SHAQUE, Velasco
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djtjizza/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djtjizza/)*

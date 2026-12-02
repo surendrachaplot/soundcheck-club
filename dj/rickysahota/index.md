@@ -1,6 +1,6 @@
 # Ricky Sahota
 
-Ricky Sahota is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at HWK, London on Sat, 5 Dec 2026.
+Ricky Sahota is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at HWK, London on Sat, 5 Dec 2026.
 
 Ricky Sahota is a house and tech house artist based in United Kingdom, with 79 gigs on soundcheck across Amsterdam, Ibiza and London. Often billed alongside Beezo, JAYDAA and Shenin Amara. Next up: HWK, London on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Ricky Sahota is a house and tech house artist based in United Kingdom, with 79 g
 
 Beezo, JAYDAA, Shenin Amara
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rickysahota/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rickysahota/)*

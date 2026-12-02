@@ -1,13 +1,14 @@
 # People Like Us (3)
 
-People Like Us (3) is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Zorlu Performans Sanatları Merkezi, Istanbul on Wed, 9 Dec 2026.
+People Like Us (3) is a House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Klein Phönix, Istanbul on Fri, 4 Dec 2026.
 
-People Like Us is a house and afro house artist based in Turkey, with 25 gigs on soundcheck across Amsterdam, Belgrade, Düsseldorf and Ibiza and 4 more. Often billed alongside Mahmut Orhan, Charmeine and Black Batu. Next up: Zorlu Performans Sanatları Merkezi, Istanbul on Wed 9 Dec.
+People Like Us is a house and afro house artist based in Turkey, with 26 gigs on soundcheck across Amsterdam, Belgrade, Düsseldorf and Ibiza and 4 more. Often billed alongside Mahmut Orhan, Charmeine and Black Batu. Next up: Klein Phönix, Istanbul on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Klein Phönix | Istanbul |
 | Wed, 9 Dec 2026 | Zorlu Performans Sanatları Merkezi | Istanbul |
 
 ## Recently played
@@ -25,4 +26,4 @@ People Like Us is a house and afro house artist based in Turkey, with 25 gigs on
 
 Mahmut Orhan, Charmeine, Black Batu
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/peoplelikeus-3/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/peoplelikeus-3/)*

@@ -1,8 +1,8 @@
 # With Ess
 
-With Ess is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Night Cat, Melbourne on Thu, 3 Dec 2026.
+With Ess is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Night Cat, Melbourne on Thu, 3 Dec 2026.
 
-With Ess is a house and techno artist based in Australia, with 22 gigs on soundcheck across Melbourne. Often billed alongside Ruby Lou, Amraks and Champagnemuma. Next up: The Night Cat, Melbourne on Thu 3 Dec.
+With Ess is a house and techno artist based in Australia, with 23 gigs on soundcheck across Melbourne. Often billed alongside Ruby Lou, Amraks and Champagnemuma. Next up: The Night Cat, Melbourne on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ With Ess is a house and techno artist based in Australia, with 22 gigs on soundc
 | Thu, 3 Dec 2026 | The Night Cat | Melbourne |
 | Fri, 4 Dec 2026 | Revolver Upstairs | Melbourne |
 | Sat, 5 Dec 2026 | Solace | Melbourne |
+| Sun, 6 Dec 2026 | Smith St Hotel | Melbourne |
 | Fri, 11 Dec 2026 | Solace | Melbourne |
 | Sun, 13 Dec 2026 | Dr Morse | Melbourne |
 
@@ -29,4 +30,4 @@ With Ess is a house and techno artist based in Australia, with 22 gigs on soundc
 
 Ruby Lou, Amraks, Champagnemuma
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/withess/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/withess/)*

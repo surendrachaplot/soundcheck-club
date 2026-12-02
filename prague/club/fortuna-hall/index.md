@@ -1,6 +1,6 @@
 # Fortuna Hall
 
-Fortuna Hall is a music venue in Prague with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Ministry of Rave Prague" on Sat, 5 Dec 2026.
+Fortuna Hall is a music venue in Prague with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Ministry of Rave Prague" on Sat, 5 Dec 2026.
 
 Fortuna Hall is a music venue in Prague listed on soundcheck. 4 upcoming gigs, with line-ups including ALT8, Chase & Status, Golpe and KLOFAMA and 2 more. See dates, start times and who's playing. Za Elektrárnou 419/1, 17000, Prague, CZ.
 
@@ -17,4 +17,4 @@ Fortuna Hall is a music venue in Prague listed on soundcheck. 4 upcoming gigs, w
 
 Za Elektrárnou 419/1, 17000, Prague, CZ, Prague
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/prague/club/fortuna-hall/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/prague/club/fortuna-hall/)*

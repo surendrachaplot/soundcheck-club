@@ -1,6 +1,6 @@
 # SIJIN
 
-SIJIN is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Nulab Chengdu, Chengdu on Thu, 3 Dec 2026.
+SIJIN is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nulab Chengdu, Chengdu on Thu, 3 Dec 2026.
 
 SIJIN is a techno and ebm artist based in South Korea, with 93 gigs on soundcheck across Bangkok, Chengdu, Seoul and Tbilisi and 1 more. Often billed alongside DJ SIN, Purusha and ComaRobot. Next up: Nulab Chengdu, Chengdu on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ SIJIN is a techno and ebm artist based in South Korea, with 93 gigs on soundchec
 
 DJ SIN, Purusha, ComaRobot
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sijin/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sijin/)*

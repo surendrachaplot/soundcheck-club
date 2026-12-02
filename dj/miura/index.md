@@ -1,6 +1,6 @@
 # Miura
 
-Miura is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Silencio, Paris on Sat, 5 Dec 2026.
+Miura is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Silencio, Paris on Sat, 5 Dec 2026.
 
 Miura is a house and techno artist based in Ukraine, with 90 gigs on soundcheck across Amsterdam, Antwerp, Bali and Berlin and 26 more. Often billed alongside CAPTNNN', Eva Selezneva and Kollektiv Turmstrasse. Next up: Silencio, Paris on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Miura is a house and techno artist based in Ukraine, with 90 gigs on soundcheck 
 
 CAPTNNN', Eva Selezneva, Kollektiv Turmstrasse
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miura/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miura/)*

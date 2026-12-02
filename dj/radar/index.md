@@ -1,6 +1,6 @@
 # Radar
 
-Radar is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
+Radar is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
 
 Radar is a techno and minimal artist based in United States of America, with 52 gigs on soundcheck across Berlin, Boston, Lyon and Miami and 4 more. Often billed alongside Mr. Tron, Low Earth Orbit and SHYDA. Next up: The Pickle, Miami on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Radar is a techno and minimal artist based in United States of America, with 52 
 
 Mr. Tron, Low Earth Orbit, SHYDA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/radar/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/radar/)*

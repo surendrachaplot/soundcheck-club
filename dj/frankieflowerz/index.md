@@ -1,6 +1,6 @@
 # Frankie Flowerz
 
-Frankie Flowerz is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at KitKatClub, Berlin on Mon, 7 Dec 2026.
+Frankie Flowerz is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KitKatClub, Berlin on Mon, 7 Dec 2026.
 
 Frankie Flowerz is a techno and house artist based in Germany, with 217 gigs on soundcheck across Barcelona, Berlin, Frankfurt and Madrid and 2 more. Often billed alongside Diego Montiel, Ricardo Rodriguez and Norman Weber. Next up: KitKatClub, Berlin on Mon 7 Dec.
 
@@ -28,4 +28,4 @@ Frankie Flowerz is a techno and house artist based in Germany, with 217 gigs on 
 
 Diego Montiel, Ricardo Rodriguez, Norman Weber
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frankieflowerz/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frankieflowerz/)*

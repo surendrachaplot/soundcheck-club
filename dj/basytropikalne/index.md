@@ -1,6 +1,6 @@
 # Basy Tropikalne
 
-Basy Tropikalne is a Latin Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fitzroy, Berlin on Thu, 3 Dec 2026.
+Basy Tropikalne is a Latin Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fitzroy, Berlin on Thu, 3 Dec 2026.
 
 Basy Tropikalne is a latin bass and bass artist based in Poland, with 19 gigs on soundcheck across Berlin and Warsaw. Often billed alongside Dengue Dengue Dengue, Some Guest and iffi. Next up: Fitzroy, Berlin on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Basy Tropikalne is a latin bass and bass artist based in Poland, with 19 gigs on
 
 Dengue Dengue Dengue, Some Guest, iffi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/basytropikalne/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/basytropikalne/)*

@@ -1,13 +1,14 @@
 # DORA
 
-DORA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at El Rio Hostel, Colombia on Wed, 3 Mar 2027.
+DORA is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Fri, 11 Dec 2026.
 
-DORA is a techno and house artist based in Romania, with 27 gigs on soundcheck across Amsterdam, Athens, Barcelona and Budapest and 7 more. Often billed alongside 96zen, CRIME and Noodleprince. Next up: El Rio Hostel, Colombia on Wed 3 Mar.
+DORA is a house and techno artist based in Romania, with 28 gigs on soundcheck across Amsterdam, Athens, Barcelona and Budapest and 7 more. Often billed alongside 96zen, CRIME and Noodleprince. Next up: SISSI'S Amsterdam, Amsterdam on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | SISSI'S Amsterdam | Amsterdam |
 | Wed, 3 Mar 2027 | El Rio Hostel | Colombia |
 
 ## Recently played
@@ -25,4 +26,4 @@ DORA is a techno and house artist based in Romania, with 27 gigs on soundcheck a
 
 96zen, CRIME, Noodleprince
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dora/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dora/)*

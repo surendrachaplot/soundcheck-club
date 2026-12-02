@@ -1,14 +1,15 @@
 # MARYO
 
-MARYO is a House and Electro artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Les Enfants Brillants, Barcelona on Mon, 7 Dec 2026.
+MARYO is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Les Enfants Brillants, Barcelona on Mon, 7 Dec 2026.
 
-MARYO is a house and electro artist based in Spain, with 82 gigs on soundcheck across Barcelona, Berlin, Dubai and Madrid and 5 more. Often billed alongside Lisandro Mustapic, Sampol and Alvaro Medina. Next up: Les Enfants Brillants, Barcelona on Mon 7 Dec.
+MARYO is a house and techno artist based in Spain, with 83 gigs on soundcheck across Barcelona, Berlin, Dubai and Madrid and 5 more. Often billed alongside Lisandro Mustapic, Sampol and Alvaro Medina. Next up: Les Enfants Brillants, Barcelona on Mon 7 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Mon, 7 Dec 2026 | Les Enfants Brillants | Barcelona |
+| Sat, 19 Dec 2026 | Seaseaclub Barcelona | Barcelona |
 | Sun, 20 Dec 2026 | 303 Audiophile Bar | Barcelona |
 | Thu, 31 Dec 2026 | TBA | Barcelona |
 
@@ -27,4 +28,4 @@ MARYO is a house and electro artist based in Spain, with 82 gigs on soundcheck a
 
 Lisandro Mustapic, Sampol, Alvaro Medina
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maryo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maryo/)*

@@ -1,6 +1,6 @@
 # Orla Halligan
 
-Orla Halligan is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Berkeley Suite, Glasgow on Thu, 3 Dec 2026.
+Orla Halligan is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Berkeley Suite, Glasgow on Thu, 3 Dec 2026.
 
 Orla Halligan is a house and techno artist based in United Kingdom, with 46 gigs on soundcheck across Edinburgh and Glasgow. Often billed alongside Loose E, Et Al and Jenn Gunn. Next up: The Berkeley Suite, Glasgow on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Orla Halligan is a house and techno artist based in United Kingdom, with 46 gigs
 
 Loose E, Et Al (1), Jenn Gunn (2)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/orlahalligan/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/orlahalligan/)*

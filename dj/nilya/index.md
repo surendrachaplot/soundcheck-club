@@ -1,6 +1,6 @@
 # Nilya
 
-Nilya is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 20 Jan 2027.
+Nilya is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 20 Jan 2027.
 
 Nilya is a techno and house artist based in Austria, with 6 gigs on soundcheck across Berlin, Bucharest, Munich and Vienna. Often billed alongside Mischa Beton, RENIA and 1022. Next up: Tresor / Globus, Berlin on Wed 20 Jan.
 
@@ -22,4 +22,4 @@ Nilya is a techno and house artist based in Austria, with 6 gigs on soundcheck a
 
 Mischa Beton, RENIA, 1022
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nilya/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nilya/)*

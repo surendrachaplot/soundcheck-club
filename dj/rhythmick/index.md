@@ -1,6 +1,6 @@
 # RHYTHMICK
 
-RHYTHMICK is a Progressive House and Bass artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kyodai, Dublin on Sat, 5 Dec 2026.
+RHYTHMICK is a Progressive House and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kyodai, Dublin on Sat, 5 Dec 2026.
 
 RHYTHMICK is a progressive house and bass artist based in Ireland, with 15 gigs on soundcheck across Dublin. Often billed alongside Surka, ACKERMAN and Collie. Next up: Kyodai, Dublin on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ RHYTHMICK is a progressive house and bass artist based in Ireland, with 15 gigs 
 
 Surka (1), ACKERMAN, Collie (1)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rhythmick/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rhythmick/)*

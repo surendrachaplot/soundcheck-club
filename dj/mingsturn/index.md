@@ -1,13 +1,14 @@
 # Mingsturn
 
-Mingsturn is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Atdge Seoul, Seoul on Sat, 26 Dec 2026.
+Mingsturn is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Nué Seoul, Seoul on Sat, 5 Dec 2026.
 
-Mingsturn is a house and techno artist based in South Korea, with 14 gigs on soundcheck across Barcelona and Seoul. Often billed alongside GUMGO, Aiden Lee and Hyunsung. Next up: Atdge Seoul, Seoul on Sat 26 Dec.
+Mingsturn is a house and techno artist based in South Korea, with 15 gigs on soundcheck across Barcelona and Seoul. Often billed alongside GUMGO, Aiden Lee and Hyunsung. Next up: Nué Seoul, Seoul on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Nué Seoul | Seoul |
 | Sat, 26 Dec 2026 | Atdge Seoul | Seoul |
 
 ## Recently played
@@ -25,4 +26,4 @@ Mingsturn is a house and techno artist based in South Korea, with 14 gigs on sou
 
 GUMGO, Aiden Lee, Hyunsung
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mingsturn/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mingsturn/)*

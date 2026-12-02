@@ -1,17 +1,18 @@
 # The Street
 
-The Street is a music venue in Edinburgh with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. The next is "Streetlife" on Sun, 29 Nov 2026.
+The Street is a music venue in Edinburgh with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "MFSB: Brix & Mortar / Lil' Mark" on Sat, 5 Dec 2026.
 
-The Street is a music venue in Edinburgh listed on soundcheck. 1 upcoming gig, with line-ups including Reuben Lowe. See dates, start times and who's playing. 2 Picardy Place, Edinburgh, EH1 3JT.
+The Street is a music venue in Edinburgh listed on soundcheck. 2 upcoming gigs, with line-ups including Yogi Haughton. See dates, start times and who's playing. 2 Picardy Place, Edinburgh, EH1 3JT.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sun, 29 Nov 2026 | Streetlife | Reuben Lowe |
+| Sat, 5 Dec 2026 | MFSB: Brix & Mortar / Lil' Mark |  |
+| Sat, 19 Dec 2026 | MFSB: Caroline Desykes (Crème de la Femme) | Yogi Haughton |
 
 ## Address
 
 2 Picardy Place, Edinburgh, EH1 3JT, Edinburgh
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/edinburgh/club/the-street/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/edinburgh/club/the-street/)*

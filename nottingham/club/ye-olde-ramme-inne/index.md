@@ -1,6 +1,6 @@
 # Ye Olde Ramme Inne
 
-Ye Olde Ramme Inne is a music venue in Nottingham with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "RUFFGROOVE Boxing Day" on Sat, 26 Dec 2026.
+Ye Olde Ramme Inne is a music venue in Nottingham with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "RUFFGROOVE Boxing Day" on Sat, 26 Dec 2026.
 
 Ye Olde Ramme Inne is a music venue in Nottingham listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Ye Olde Ramme Inne is a music venue in Nottingham listed on soundcheck. 1 upcomi
 | --- | --- | --- |
 | Sat, 26 Dec 2026 | RUFFGROOVE Boxing Day |  |
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/nottingham/club/ye-olde-ramme-inne/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/nottingham/club/ye-olde-ramme-inne/)*

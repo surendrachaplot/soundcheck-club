@@ -1,13 +1,14 @@
 # Zurkin
 
-Zurkin is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bassiani, Tbilisi on Fri, 25 Dec 2026.
+Zurkin is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mtkvarze, Tbilisi on Sat, 12 Dec 2026.
 
-Zurkin is a house and techno artist based in Georgia, with 120 gigs on soundcheck across Barcelona, Batumi, Bergen and Berlin and 11 more. Often billed alongside Zitto, Gio Shengelia and Vakho. Next up: Bassiani, Tbilisi on Fri 25 Dec.
+Zurkin is a house and techno artist based in Georgia, with 121 gigs on soundcheck across Barcelona, Batumi, Bergen and Berlin and 11 more. Often billed alongside Zitto, Gio Shengelia and Vakho. Next up: Mtkvarze, Tbilisi on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | Mtkvarze | Tbilisi |
 | Fri, 25 Dec 2026 | Bassiani | Tbilisi |
 
 ## Recently played
@@ -25,4 +26,4 @@ Zurkin is a house and techno artist based in Georgia, with 120 gigs on soundchec
 
 Zitto, Gio Shengelia, Vakho
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zurkin-ge/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zurkin-ge/)*

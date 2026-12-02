@@ -1,13 +1,14 @@
 # Takkyu Ishino
 
-Takkyu Ishino is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Metro, Kyoto on Sat, 12 Dec 2026.
+Takkyu Ishino is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MIDNIGHT EAST, Tokyo on Thu, 10 Dec 2026.
 
-Takkyu Ishino is a techno and house artist based in Japan, with 40 gigs on soundcheck across Berlin, Kyoto, Osaka and Tokyo. Often billed alongside Shinichi Osawa, Ririko and JUN INAGAWA. Next up: Club Metro, Kyoto on Sat 12 Dec.
+Takkyu Ishino is a techno and house artist based in Japan, with 41 gigs on soundcheck across Berlin, Kyoto, Osaka and Tokyo. Often billed alongside Shinichi Osawa, JUN INAGAWA and Ririko. Next up: MIDNIGHT EAST, Tokyo on Thu 10 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 10 Dec 2026 | MIDNIGHT EAST | Tokyo |
 | Sat, 12 Dec 2026 | Club Metro | Kyoto |
 | Tue, 29 Dec 2026 | Joule | Osaka |
 
@@ -24,6 +25,6 @@ Takkyu Ishino is a techno and house artist based in Japan, with 40 gigs on sound
 
 ## Shares bills with
 
-Shinichi Osawa, Ririko, JUN INAGAWA
+Shinichi Osawa, JUN INAGAWA, Ririko
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/takkyuishino/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/takkyuishino/)*

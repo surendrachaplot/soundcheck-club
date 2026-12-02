@@ -1,8 +1,8 @@
 # Yoel
 
-Yoel is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Sydney on Sat, 5 Dec 2026.
+Yoel is a Techno and Electro artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Sat, 5 Dec 2026.
 
-Yoel is a techno and electro artist based in South Korea, with 53 gigs on soundcheck across Bangkok, Hong Kong, Melbourne and Seoul and 1 more. Often billed alongside Kyuchan, chani and Minkyu. Next up: TBA, Sydney on Sat 5 Dec.
+Yoel is a techno and electro artist based in South Korea, with 54 gigs on soundcheck across Bangkok, Hong Kong, Melbourne and Seoul and 1 more. Often billed alongside Kyuchan, chani and Minkyu. Next up: TBA, Sydney on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Yoel is a techno and electro artist based in South Korea, with 53 gigs on soundc
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | TBA | Sydney |
 | Sun, 6 Dec 2026 | OneSixOne | Melbourne |
+| Fri, 11 Dec 2026 | Modeci | Seoul |
 | Fri, 18 Dec 2026 | teller | Seoul |
 
 ## Recently played
@@ -27,4 +28,4 @@ Yoel is a techno and electro artist based in South Korea, with 53 gigs on soundc
 
 Kyuchan, chani, Minkyu
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoel/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoel/)*

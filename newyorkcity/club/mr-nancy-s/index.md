@@ -1,17 +1,18 @@
 # Mr. Nancy’s
 
-Mr. Nancy’s is a music venue in New York City with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Oscil All Night" on Fri, 11 Dec 2026.
+Mr. Nancy’s is a music venue in New York City with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Mr Nancy's Disco" on Sat, 5 Dec 2026.
 
-Mr. Nancy’s is a music venue in New York City listed on soundcheck. 1 upcoming gig, with line-ups including Oscil. See dates, start times and who's playing. 7-02 Seneca Ave, Ridgewood, NY 11385.
+Mr. Nancy’s is a music venue in New York City listed on soundcheck. 2 upcoming gigs, with line-ups including Bella De León, cazadory and Oscil. See dates, start times and who's playing. 7-02 Seneca Ave, Ridgewood, NY 11385.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Mr Nancy's Disco | Bella De León, cazadory |
 | Fri, 11 Dec 2026 | Oscil All Night | Oscil |
 
 ## Address
 
 7-02 Seneca Ave, Ridgewood, NY 11385, New York City
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/mr-nancy-s/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/mr-nancy-s/)*

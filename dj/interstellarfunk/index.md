@@ -1,6 +1,6 @@
 # Interstellar Funk
 
-Interstellar Funk is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Minimüzikhol, Istanbul on Fri, 11 Dec 2026.
+Interstellar Funk is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Minimüzikhol, Istanbul on Fri, 11 Dec 2026.
 
 Interstellar Funk is a techno and house artist based in Netherlands, with 131 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 45 more. Often billed alongside Casper Tielrooij, Marcel Dettmann and Dekmantel Soundsystem. Next up: Minimüzikhol, Istanbul on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Interstellar Funk is a techno and house artist based in Netherlands, with 131 gi
 
 Casper Tielrooij, Marcel Dettmann, Dekmantel Soundsystem
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/interstellarfunk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/interstellarfunk/)*

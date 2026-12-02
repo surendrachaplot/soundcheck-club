@@ -1,6 +1,6 @@
 # TYPE-O RISK SYSTEM
 
-TYPE-O RISK SYSTEM is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cube, Tokyo on Fri, 4 Dec 2026.
+TYPE-O RISK SYSTEM is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cube, Tokyo on Fri, 4 Dec 2026.
 
 TYPE-O RISK SYSTEM is a techno and industrial artist based in Japan, with 49 gigs on soundcheck across Osaka and Tokyo. Often billed alongside EVE, KAMIKAZE and YPF. Next up: Cube, Tokyo on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ TYPE-O RISK SYSTEM is a techno and industrial artist based in Japan, with 49 gig
 
 EVE (1), KAMIKAZE, YPF
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/type-orisksystem/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/type-orisksystem/)*

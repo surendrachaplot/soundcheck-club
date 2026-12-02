@@ -1,6 +1,6 @@
 # KRUELTY
 
-KRUELTY is a Techno and Hardcore artist with 15 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
+KRUELTY is a Techno and Hardcore artist with 15 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
 
 KRUELTY is a techno and hardcore artist based in Netherlands, with 101 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 41 more. Often billed alongside KLOFAMA, SLVL and KARAH. Next up: Zenith - Die Kulturhalle, Munich on Fri 4 Dec.
 
@@ -36,4 +36,4 @@ KRUELTY is a techno and hardcore artist based in Netherlands, with 101 gigs on s
 
 KLOFAMA, SLVL, KARAH
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kruelty/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kruelty/)*

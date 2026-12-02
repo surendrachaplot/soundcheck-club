@@ -1,6 +1,6 @@
 # Madame Claude
 
-Madame Claude is a music venue in Berlin with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "STOMP" on Thu, 3 Dec 2026.
+Madame Claude is a music venue in Berlin with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "STOMP" on Thu, 3 Dec 2026.
 
 Madame Claude is a music venue in Berlin listed on soundcheck. 9 upcoming gigs, with line-ups including __iwana__, Arthus-music, Corrado Maria De Santis and doctor doms and 2 more. See dates, start times and who's playing. Lübbener Str. 19, 10997 Berlin, Germany.
 
@@ -22,4 +22,4 @@ Madame Claude is a music venue in Berlin listed on soundcheck. 9 upcoming gigs, 
 
 Lübbener Str. 19, 10997 Berlin, Germany, Berlin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/madame-claude/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/madame-claude/)*

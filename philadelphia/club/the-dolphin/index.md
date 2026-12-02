@@ -1,6 +1,6 @@
 # The Dolphin
 
-The Dolphin is a music venue in Philadelphia with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "RHYTHM OF THE NIGHT [90'S HOUSE/UKG/TRANCE]" on Fri, 4 Dec 2026.
+The Dolphin is a music venue in Philadelphia with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "RHYTHM OF THE NIGHT [90'S HOUSE/UKG/TRANCE]" on Fri, 4 Dec 2026.
 
 The Dolphin is a music venue in Philadelphia listed on soundcheck. 7 upcoming gigs, with line-ups including Brad Scott, Eli Escobar, G I N A and Mike Textbeak and 2 more. See dates, start times and who's playing. 1539 S Broad St, Philadelphia, PA 19147.
 
@@ -20,4 +20,4 @@ The Dolphin is a music venue in Philadelphia listed on soundcheck. 7 upcoming gi
 
 1539 S Broad St, Philadelphia, PA 19147, Philadelphia
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/philadelphia/club/the-dolphin/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/philadelphia/club/the-dolphin/)*

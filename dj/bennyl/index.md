@@ -1,8 +1,8 @@
 # Benny L
 
-Benny L is a Drum & Bass and Jungle artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Joshua Brooks, Manchester on Fri, 4 Dec 2026.
+Benny L is a Drum & Bass and Jungle artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Joshua Brooks, Manchester on Fri, 4 Dec 2026.
 
-Benny L is a drum & bass and jungle artist based in United Kingdom, with 92 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Birmingham and 27 more. Often billed alongside Bladerunner, BassLayerz and Carasel. Next up: Joshua Brooks, Manchester on Fri 4 Dec.
+Benny L is a drum & bass and jungle artist based in United Kingdom, with 93 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Birmingham and 28 more. Often billed alongside Bladerunner, BassLayerz and Carasel. Next up: Joshua Brooks, Manchester on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Benny L is a drum & bass and jungle artist based in United Kingdom, with 92 gigs
 | Fri, 4 Dec 2026 | Joshua Brooks | Manchester |
 | Sat, 5 Dec 2026 | Volks | Brighton |
 | Fri, 18 Dec 2026 | Komedia Bath | West-wales |
+| Wed, 30 Dec 2026 | Namura Zosenjo Atochi / Creative Center Osaka | Osaka |
 | Thu, 31 Dec 2026 | Circus Tokyo | Tokyo |
 | Thu, 31 Dec 2026 | Saloon | Tokyo |
 | Fri, 30 Apr 2027 | TBA - Otherways Site, Mallorca | Mallorca |
@@ -31,4 +32,4 @@ Benny L is a drum & bass and jungle artist based in United Kingdom, with 92 gigs
 
 Bladerunner, BassLayerz, Carasel
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bennyl/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bennyl/)*

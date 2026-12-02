@@ -1,6 +1,6 @@
-# Moxie, Shanti Celeste / Frank & Tony / A lana at public records
+# Moxie & Shanti Celeste / Frank & Tony / A lana at public records
 
-Moxie, Shanti Celeste / Frank & Tony / A lana at public records on Sat 12 Dec, New York City. 4 artists: A lana, Frank & Tony, Moxie and Shanti Celeste. See the line-up on soundcheck.
+Moxie & Shanti Celeste / Frank & Tony / A lana at public records on Sat 12 Dec, New York City. 4 artists: A lana, Frank & Tony, Moxie and Shanti Celeste. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

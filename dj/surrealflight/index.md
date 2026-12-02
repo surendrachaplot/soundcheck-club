@@ -1,6 +1,6 @@
 # Surreal Flight
 
-Surreal Flight is a Deep House and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Do Not Sit On The Furniture, Miami on Sat, 5 Dec 2026.
+Surreal Flight is a Deep House and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Do Not Sit On The Furniture, Miami on Sat, 5 Dec 2026.
 
 Surreal Flight is a deep house and house artist based in United States of America, with 96 gigs on soundcheck across Miami. Often billed alongside Jessy Nimni, Facundo Mohrr and Monkey Safari. Next up: Do Not Sit On The Furniture, Miami on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Surreal Flight is a deep house and house artist based in United States of Americ
 
 Jessy Nimni, Facundo Mohrr, Monkey Safari
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/surrealflight/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/surrealflight/)*

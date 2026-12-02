@@ -1,6 +1,6 @@
-# SARRADA x |sic|: Vermelho Navidad at Versalles 64
+# SARRADA x [sic]: Vermelho Navidad at Versalles 64
 
-SARRADA x |sic|: Vermelho Navidad at Versalles 64 on Sat 12 Dec, Mexico City. 2 artists: DU'DU (MX) and Katarra. Baile Funk and Afro House. See the line-up on soundcheck.
+SARRADA x [sic]: Vermelho Navidad at Versalles 64 on Sat 12 Dec, Mexico City. 2 artists: DU'DU (MX) and Katarra. Baile Funk and Afro House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

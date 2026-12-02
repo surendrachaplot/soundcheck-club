@@ -1,8 +1,8 @@
 # Port Beach Brewery
 
-Port Beach Brewery is a music venue in Perth with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Defected Perth 2026" on Sat, 5 Dec 2026.
+Port Beach Brewery is a music venue in Perth with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Defected Perth 2026" on Sat, 5 Dec 2026.
 
-Port Beach Brewery is a music venue in Perth listed on soundcheck. 7 upcoming gigs, with line-ups including Aline Rocha, Chicane, David Penn and Dr Packer and 2 more. See dates, start times and who's playing. Port Beach Brewery, 44 Tydeman Road, Fremantle, WA 6169, Australia.
+Port Beach Brewery is a music venue in Perth listed on soundcheck. 8 upcoming gigs, with line-ups including Adam Pits, Aline Rocha, Chicane and David Penn and 2 more. See dates, start times and who's playing. Port Beach Brewery, 44 Tydeman Road, Fremantle, WA 6169, Australia.
 
 ## What's on
 
@@ -10,6 +10,7 @@ Port Beach Brewery is a music venue in Perth listed on soundcheck. 7 upcoming gi
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Defected Perth 2026 | David Penn, Murphy's Law, Nick Curly, Sam Divine |
 | Fri, 18 Dec 2026 | TRYBE & LGD Pres: Marten Lou | Marten Lou |
+| Sat, 26 Dec 2026 | Unbound x Boombastic ~ Ft. Adam Pits (UK) & Mike Midnight | Adam Pits, Kailyn Crabbe, Mike Midnight, Mintox |
 | Sun, 27 Dec 2026 | High Tide Low Ride | EPHACY, Marcellus Pittman, Mia Koden, Montana, Rok Riley, Soichi Terada, System Olympia |
 | Sun, 31 Jan 2027 | BRIGHTER DAZE PERTH | Dave Lee, Mousse T., Spiller |
 | Fri, 5 Mar 2027 | Kenny Dope - Masters At Work (NYC) | Kenny Dope |
@@ -20,4 +21,4 @@ Port Beach Brewery is a music venue in Perth listed on soundcheck. 7 upcoming gi
 
 Port Beach Brewery, 44 Tydeman Road, Fremantle, WA 6169, Australia, Perth
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/perth/club/port-beach-brewery/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/perth/club/port-beach-brewery/)*

@@ -1,6 +1,6 @@
 # Sweet Philly
 
-Sweet Philly is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sneaky Pete's, Edinburgh on Sat, 5 Dec 2026.
+Sweet Philly is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sneaky Pete's, Edinburgh on Sat, 5 Dec 2026.
 
 Sweet Philly is a club and techno artist based in Ireland, with 78 gigs on soundcheck across Edinburgh, Glasgow and London. Often billed alongside Katelate, Buckfast Barbie and DV60. Next up: Sneaky Pete's, Edinburgh on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Sweet Philly is a club and techno artist based in Ireland, with 78 gigs on sound
 
 Katelate, Buckfast Barbie, DV60
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sweetphilly/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sweetphilly/)*

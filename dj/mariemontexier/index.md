@@ -1,14 +1,15 @@
 # Marie Montexier
 
-Marie Montexier is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at FVTVR, Paris on Fri, 11 Dec 2026.
+Marie Montexier is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FVTVR, Paris on Fri, 11 Dec 2026.
 
-Marie Montexier is a techno and house artist based in Germany, with 244 gigs on soundcheck across Amsterdam, Antwerp, Athens and Baden W Rttemberg and 72 more. Often billed alongside BASHKKA, DVS1 and Gabrielle Kwarteng. Next up: FVTVR, Paris on Fri 11 Dec.
+Marie Montexier is a techno and house artist based in Germany, with 245 gigs on soundcheck across Amsterdam, Antwerp, Athens and Baden W Rttemberg and 72 more. Often billed alongside BASHKKA, DVS1 and Gabrielle Kwarteng. Next up: FVTVR, Paris on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | FVTVR | Paris |
+| Fri, 11 Dec 2026 | Tokonoma Club | Frankfurt |
 | Fri, 1 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 | Fri, 1 Jan 2027 | TBA - Off Location | Nürnberg |
 | Fri, 28 May 2027 | Paraje Natural de la Ermita de los Tres Juanes | South |
@@ -30,4 +31,4 @@ Marie Montexier is a techno and house artist based in Germany, with 244 gigs on 
 
 BASHKKA, DVS1, Gabrielle Kwarteng
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mariemontexier/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mariemontexier/)*

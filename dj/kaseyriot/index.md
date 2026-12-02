@@ -1,6 +1,6 @@
 # Kasey Riot
 
-Kasey Riot is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Astoria, Vancouver on Fri, 4 Dec 2026.
+Kasey Riot is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Astoria, Vancouver on Fri, 4 Dec 2026.
 
 Kasey Riot is a techno and industrial artist based in Canada, with 64 gigs on soundcheck across Montreal, Toronto and Vancouver. Often billed alongside DJ Hockey, Fisher Bryce and Sam Steele. Next up: The Astoria, Vancouver on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Kasey Riot is a techno and industrial artist based in Canada, with 64 gigs on so
 
 DJ Hockey, Fisher Bryce, Sam Steele
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaseyriot/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaseyriot/)*

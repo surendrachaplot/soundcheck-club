@@ -1,6 +1,6 @@
 # SALTARUS with Svetec & In Verruf at Uebel & Gefährlich
 
-SALTARUS with Svetec & In Verruf at Uebel & Gefährlich on Fri 4 Dec, Hamburg. 5 artists: Coco, In Verruf, Natta and Staszko and 1 more. See the line-up on soundcheck.
+SALTARUS with Svetec & In Verruf at Uebel & Gefährlich on Fri 4 Dec, Hamburg. 5 artists: Coco, In Verruf, NATTA (DE) and Staszko and 1 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,7 +12,7 @@ SALTARUS with Svetec & In Verruf at Uebel & Gefährlich on Fri 4 Dec, Hamburg. 5
 
 - Coco
 - In Verruf
-- Natta
+- NATTA (DE)
 - Staszko
 - Svetec
 

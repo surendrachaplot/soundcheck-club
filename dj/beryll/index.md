@@ -1,6 +1,6 @@
 # Beryll
 
-Beryll is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 20 Jan 2027.
+Beryll is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 20 Jan 2027.
 
 Beryll is a techno and house artist based in Germany, with 34 gigs on soundcheck across Belgrade and Berlin. Often billed alongside DJ Speed, Freigeist and Npoint_O. Next up: Tresor / Globus, Berlin on Wed 20 Jan.
 
@@ -25,4 +25,4 @@ Beryll is a techno and house artist based in Germany, with 34 gigs on soundcheck
 
 DJ Speed, Freigeist, Npoint_O
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beryll/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beryll/)*

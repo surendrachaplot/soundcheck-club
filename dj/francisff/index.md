@@ -1,6 +1,6 @@
 # Francis FF
 
-Francis FF is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Golden Gate, Berlin on Fri, 11 Dec 2026.
+Francis FF is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Gate, Berlin on Fri, 11 Dec 2026.
 
 Francis FF is a house and techno artist based in Germany, with 26 gigs on soundcheck across Berlin, Frankfurt and Munich. Often billed alongside Ciao 3lla, TraumaMia and Carlo Bonanza. Next up: Golden Gate, Berlin on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Francis FF is a house and techno artist based in Germany, with 26 gigs on soundc
 
 Ciao 3lla, TraumaMia, Carlo Bonanza
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/francisff/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/francisff/)*

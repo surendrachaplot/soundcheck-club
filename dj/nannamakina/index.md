@@ -1,6 +1,6 @@
 # Nanna Makina
 
-Nanna Makina is a Trance and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Classic Grand, Glasgow on Fri, 4 Dec 2026.
+Nanna Makina is a Trance and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Classic Grand, Glasgow on Fri, 4 Dec 2026.
 
 Nanna Makina is a trance and hardcore artist based in United Kingdom, with 8 gigs on soundcheck across Glasgow, Liverpool and Manchester. Often billed alongside DJ Zitkus, MC Tazo and 2 Sick Puppiez. Next up: The Classic Grand, Glasgow on Fri 4 Dec.
 
@@ -24,4 +24,4 @@ Nanna Makina is a trance and hardcore artist based in United Kingdom, with 8 gig
 
 DJ Zitkus, MC Tazo, 2 Sick Puppiez
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nannamakina/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nannamakina/)*

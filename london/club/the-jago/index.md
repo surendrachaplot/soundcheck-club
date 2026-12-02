@@ -1,6 +1,6 @@
 # The Jago
 
-The Jago is a music venue in London with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "The Beirut Groove Collective Club-night" on Fri, 4 Dec 2026.
+The Jago is a music venue in London with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "The Beirut Groove Collective Club-night" on Fri, 4 Dec 2026.
 
 The Jago is a music venue in London listed on soundcheck. 7 upcoming gigs, with line-ups including Belle Bette, chrs apula, DEUCES and Ernesto Chahoud and 2 more. See dates, start times and who's playing. 440 Kingsland Road, E8 4AA London, United Kingdom.
 
@@ -20,4 +20,4 @@ The Jago is a music venue in London listed on soundcheck. 7 upcoming gigs, with 
 
 440 Kingsland Road, E8 4AA London, United Kingdom, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-jago/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-jago/)*

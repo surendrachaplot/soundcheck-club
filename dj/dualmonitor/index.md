@@ -1,14 +1,15 @@
 # Dual Monitor
 
-Dual Monitor is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Phonox, London on Thu, 10 Dec 2026.
+Dual Monitor is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Phonox, London on Thu, 10 Dec 2026.
 
-Dual Monitor is a bass and techno artist based in United Kingdom, with 56 gigs on soundcheck across Bristol, Cardiff, Chicago and Copenhagen and 14 more. Often billed alongside Pluralist (UK), BLUMITSU and Frazer Ray. Next up: Phonox, London on Thu 10 Dec.
+Dual Monitor is a bass and techno artist based in United Kingdom, with 57 gigs on soundcheck across Bristol, Cardiff, Chicago and Copenhagen and 14 more. Often billed alongside Pluralist (UK), BLUMITSU and Hodge. Next up: Phonox, London on Thu 10 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 10 Dec 2026 | Phonox | London |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Dual Monitor is a bass and techno artist based in United Kingdom, with 56 gigs o
 
 ## Shares bills with
 
-Pluralist (UK), BLUMITSU, Frazer Ray
+Pluralist (UK), BLUMITSU, Hodge
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dualmonitor/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dualmonitor/)*

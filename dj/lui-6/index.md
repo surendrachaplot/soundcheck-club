@@ -1,14 +1,13 @@
 # Lui (6)
 
-Lui (6) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at WOMB, Tokyo on Wed, 2 Dec 2026.
+Lui (6) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at club asia, Tokyo on Fri, 4 Dec 2026.
 
-Lui is a house and techno artist based in Japan, with 15 gigs on soundcheck across Tokyo. Often billed alongside Samo, Kasumisty and kengotaki. Next up: WOMB, Tokyo on Wed 2 Dec.
+Lui is a house and techno artist based in Japan, with 15 gigs on soundcheck across Tokyo. Often billed alongside Samo, Kasumisty and kengotaki. Next up: club asia, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | WOMB | Tokyo |
 | Fri, 4 Dec 2026 | club asia | Tokyo |
 
 ## Recently played
@@ -26,4 +25,4 @@ Lui is a house and techno artist based in Japan, with 15 gigs on soundcheck acro
 
 Samo, Kasumisty, kengotaki
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lui-6/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lui-6/)*

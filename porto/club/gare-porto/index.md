@@ -1,6 +1,6 @@
 # Gare Porto
 
-Gare Porto is a music venue in Porto with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Wipeout with Turno (uk), Dogz United, Sobass, Zero Degrees, Johnny Lee, NevesWP, Nu:nes" on Fri, 4 Dec 2026.
+Gare Porto is a music venue in Porto with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Wipeout with Turno (uk), Dogz United, Sobass, Zero Degrees, Johnny Lee, NevesWP, Nu:nes" on Fri, 4 Dec 2026.
 
 Gare Porto is a music venue in Porto listed on soundcheck. 10 upcoming gigs, with line-ups including Amulador, Backbone, CASH FROM HASH and DjRUM and 2 more. See dates, start times and who's playing. Rua da Madeira 182, 4000 Porto, Portugal.
 
@@ -23,4 +23,4 @@ Gare Porto is a music venue in Porto listed on soundcheck. 10 upcoming gigs, wit
 
 Rua da Madeira 182, 4000 Porto, Portugal, Porto
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/porto/club/gare-porto/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/porto/club/gare-porto/)*

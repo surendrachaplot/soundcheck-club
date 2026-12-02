@@ -1,6 +1,6 @@
 # Fiedel
 
-Fiedel is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 5 Dec 2026.
+Fiedel is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 5 Dec 2026.
 
 Fiedel is a techno and house artist based in Germany, with 77 gigs on soundcheck across Amsterdam, Athens, Bali and Berlin and 19 more. Often billed alongside Fadi Mohem, Luke Slater and Phase Fatale. Next up: Berghain | Panorama Bar | Säule, Berlin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Fiedel is a techno and house artist based in Germany, with 77 gigs on soundcheck
 
 Fadi Mohem, Luke Slater, Phase Fatale
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fiedel/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fiedel/)*

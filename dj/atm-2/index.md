@@ -1,6 +1,6 @@
 # ATM
 
-ATM is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Shibuya Oiran, Tokyo on Fri, 18 Dec 2026.
+ATM is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Shibuya Oiran, Tokyo on Fri, 18 Dec 2026.
 
 ATM is a house and techno artist based in United States of America, with 23 gigs on soundcheck across Chicago, Detroit, Hamburg and Tokyo. Often billed alongside MEGURO, Kajitsu and Revoxx. Next up: Shibuya Oiran, Tokyo on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ ATM is a house and techno artist based in United States of America, with 23 gigs
 
 MEGURO, Kajitsu, Revoxx
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/atm-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/atm-2/)*

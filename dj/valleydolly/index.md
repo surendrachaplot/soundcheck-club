@@ -1,6 +1,6 @@
 # Valley Dolly
 
-Valley Dolly is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ankali & Planeta Za, Prague on Fri, 4 Dec 2026.
+Valley Dolly is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ankali & Planeta Za, Prague on Fri, 4 Dec 2026.
 
 Valley Dolly is a house and techno artist based in Georgia, with 71 gigs on soundcheck across Berlin, Brussels, Dresden and Hamburg and 7 more. Often billed alongside Kvanchi, Sophie Phare and Hamatsuki. Next up: Ankali & Planeta Za, Prague on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Valley Dolly is a house and techno artist based in Georgia, with 71 gigs on soun
 
 Kvanchi, Sophie Phare, Hamatsuki
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/valleydolly/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/valleydolly/)*

@@ -1,13 +1,14 @@
 # CALIFANO
 
-CALIFANO is a Drum & Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Culture Box, Copenhagen on Fri, 29 Jan 2027.
+CALIFANO is a Drum & Bass and Garage artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at H15 Scene & Studio, Copenhagen on Fri, 15 Jan 2027.
 
-CALIFANO is a drum & bass and garage artist based in Denmark, with 23 gigs on soundcheck across Copenhagen. Often billed alongside Dwonji, ASTA MARI and DJ Dopamina. Next up: Culture Box, Copenhagen on Fri 29 Jan.
+CALIFANO is a drum & bass and garage artist based in Denmark, with 24 gigs on soundcheck across Copenhagen. Often billed alongside Dwonji, ASTA MARI and DJ Dopamina. Next up: H15 Scene & Studio, Copenhagen on Fri 15 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 15 Jan 2027 | H15 Scene & Studio | Copenhagen |
 | Fri, 29 Jan 2027 | Culture Box | Copenhagen |
 
 ## Recently played
@@ -25,4 +26,4 @@ CALIFANO is a drum & bass and garage artist based in Denmark, with 23 gigs on so
 
 Dwonji, ASTA MARI, DJ Dopamina
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/califano/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/califano/)*

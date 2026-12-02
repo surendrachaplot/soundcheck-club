@@ -1,6 +1,6 @@
 # Q NANi
 
-Q NANi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Jonny Knüppel, Berlin on Sat, 5 Dec 2026.
+Q NANi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Jonny Knüppel, Berlin on Sat, 5 Dec 2026.
 
 Q NANi is a house and techno artist based in Germany, with 21 gigs on soundcheck across Berlin, Frankfurt, Leipzig and Mannheim and 3 more. Often billed alongside NANI, HighT and Black Mirror Park. Next up: Jonny Knüppel, Berlin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Q NANi is a house and techno artist based in Germany, with 21 gigs on soundcheck
 
 NANI, HighT (2), Black Mirror Park
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/qnani/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/qnani/)*

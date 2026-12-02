@@ -1,13 +1,14 @@
 # Bushbby
 
-Bushbby is a Reggaeton and Latin Bass artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Lubber Fiend, Newcastle on Fri, 11 Dec 2026.
+Bushbby is a Reggaeton and Latin Bass artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Good Landing, London on Sat, 5 Dec 2026.
 
-Bushbby is a reggaeton and latin bass artist, with 104 gigs on soundcheck across Barcelona, Bogotá, Bristol and Brussels and 11 more. Often billed alongside Papaoul, Arthi and CXLI. Next up: The Lubber Fiend, Newcastle on Fri 11 Dec.
+Bushbby is a reggaeton and latin bass artist, with 105 gigs on soundcheck across Barcelona, Bogotá, Bristol and Brussels and 11 more. Often billed alongside Papaoul, Arthi and CXLI. Next up: The Good Landing, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | The Good Landing | London |
 | Fri, 11 Dec 2026 | The Lubber Fiend | Newcastle |
 | Sat, 12 Dec 2026 | Motel Campo | Geneva |
 | Thu, 22 Jul 2027 | The Garden Tisno | London |
@@ -27,4 +28,4 @@ Bushbby is a reggaeton and latin bass artist, with 104 gigs on soundcheck across
 
 Papaoul, Arthi, CXLI
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bushbby/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bushbby/)*

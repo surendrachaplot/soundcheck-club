@@ -1,6 +1,6 @@
 # Chris Astrojazz
 
-Chris Astrojazz is a Disco and Afro House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Mash House, Edinburgh on Sat, 5 Dec 2026.
+Chris Astrojazz is a Disco and Afro House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Mash House, Edinburgh on Sat, 5 Dec 2026.
 
 Chris Astrojazz is a disco and afro house artist based in United Kingdom, with 79 gigs on soundcheck across Dundee, Edinburgh and Glasgow. Often billed alongside Samedia Shebeen, Geez Wax and Marti-Time!. Next up: The Mash House, Edinburgh on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Chris Astrojazz is a disco and afro house artist based in United Kingdom, with 7
 
 Samedia Shebeen, Geez Wax, Marti-Time!
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisastrojazz/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisastrojazz/)*

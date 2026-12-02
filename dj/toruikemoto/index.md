@@ -1,8 +1,8 @@
 # Toru Ikemoto
 
-Toru Ikemoto is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Astoria, Turin on Fri, 4 Dec 2026.
+Toru Ikemoto is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Astoria, Turin on Fri, 4 Dec 2026.
 
-Toru Ikemoto is a techno and house artist based in Japan, with 37 gigs on soundcheck across Amsterdam, Berlin, Brisbane and Dortmund / Essen and 12 more. Often billed alongside DJ HI-C, TENO and DJ MARIA.. Next up: Astoria, Turin on Fri 4 Dec.
+Toru Ikemoto is a techno and house artist based in Japan, with 38 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Brisbane and 13 more. Often billed alongside DJ HI-C, TENO and DJ MARIA.. Next up: Astoria, Turin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Toru Ikemoto is a techno and house artist based in Japan, with 37 gigs on soundc
 | Fri, 4 Dec 2026 | Astoria | Turin |
 | Sat, 5 Dec 2026 | The Grand Social | Dublin |
 | Sat, 12 Dec 2026 | Circolo Amelia | Milan |
+| Sat, 30 Jan 2027 | Bonanza Community Park | Bangkok |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Toru Ikemoto is a techno and house artist based in Japan, with 37 gigs on soundc
 
 DJ HI-C, TENO, DJ MARIA.
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toruikemoto/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toruikemoto/)*

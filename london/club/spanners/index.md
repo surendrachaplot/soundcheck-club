@@ -1,6 +1,6 @@
 # Spanners
 
-Spanners is a music venue in London with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "no idea: Chris SSG, Kate Carr, Yewen Jin" on Thu, 3 Dec 2026.
+Spanners is a music venue in London with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "no idea: Chris SSG, Kate Carr, Yewen Jin" on Thu, 3 Dec 2026.
 
 Spanners is a music venue in London listed on soundcheck. 3 upcoming gigs, with line-ups including Chris SSG, Joe Hart, Scott Fraser and Yewen Jin. See dates, start times and who's playing. SPANNERS, arch 504, Loughborough Junction, SW9 7EX.
 
@@ -16,4 +16,4 @@ Spanners is a music venue in London listed on soundcheck. 3 upcoming gigs, with 
 
 SPANNERS, arch 504, Loughborough Junction, SW9 7EX, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/spanners/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/spanners/)*

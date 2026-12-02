@@ -1,6 +1,6 @@
 # Pancratio
 
-Pancratio is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Phonox, London on Sat, 5 Dec 2026.
+Pancratio is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Phonox, London on Sat, 5 Dec 2026.
 
 Pancratio is a house and techno artist based in Italy, with 73 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 25 more. Often billed alongside Dante (H501), Fabrizio Sala and Leo Benassi. Next up: Phonox, London on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ Pancratio is a house and techno artist based in Italy, with 73 gigs on soundchec
 
 Dante (H501), Fabrizio Sala, Leo Benassi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pancratio/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pancratio/)*

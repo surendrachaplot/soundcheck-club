@@ -1,6 +1,6 @@
 # SIMULATE NATURE Pres. SIJIN - 類比自然 at Nulab Chengdu
 
-SIMULATE NATURE Pres. SIJIN - 類比自然 at Nulab Chengdu on Thu 3 Dec, Chengdu. 3 artists: Inner, seko (HK) and SIJIN. Breakbeat and Bass. See the line-up on soundcheck.
+SIMULATE NATURE Pres. SIJIN - 類比自然 at Nulab Chengdu on Thu 3 Dec, Chengdu. 2 artists: seko (HK) and SIJIN. Breakbeat and Bass. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,7 +10,6 @@ SIMULATE NATURE Pres. SIJIN - 類比自然 at Nulab Chengdu on Thu 3 Dec, Chengd
 
 ## Line-up
 
-- Inner
 - seko (HK)
 - SIJIN
 

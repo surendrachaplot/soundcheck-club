@@ -1,6 +1,6 @@
 # q|LAB pres PlastiQ Dreams at Q Club
 
-q|LAB pres PlastiQ Dreams at Q Club on Fri 11 Dec, Milan. 1 artist: MarcoDs. Techno and House. See the line-up on soundcheck.
+q|LAB pres PlastiQ Dreams at Q Club on Fri 11 Dec, Milan. 2 artists: MarcoDs and STYLOPHONIC. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,5 +11,6 @@ q|LAB pres PlastiQ Dreams at Q Club on Fri 11 Dec, Milan. 1 artist: MarcoDs. Tec
 ## Line-up
 
 - MarcoDs
+- STYLOPHONIC
 
 *Source: [soundcheck](https://soundcheck.club/e/2594567-q-lab-pres-plastiq-dreams-at-q-club/)*

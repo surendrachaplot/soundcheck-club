@@ -1,6 +1,6 @@
 # The Jama
 
-The Jama is a music venue in Toronto with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is " VOLTAGE " on Fri, 4 Dec 2026.
+The Jama is a music venue in Toronto with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is " VOLTAGE " on Fri, 4 Dec 2026.
 
 The Jama is a music venue in Toronto listed on soundcheck. 4 upcoming gigs, with line-ups including 999ADJ, UNITYISEVERYWHERE, Burn Baby and DANTE (CA) and 2 more. See dates, start times and who's playing. 961 College Street.
 
@@ -17,4 +17,4 @@ The Jama is a music venue in Toronto listed on soundcheck. 4 upcoming gigs, with
 
 961 College Street, Toronto
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/the-jama/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/the-jama/)*

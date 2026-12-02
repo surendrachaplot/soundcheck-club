@@ -1,8 +1,8 @@
 # M Eleven
 
-M Eleven is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Basement 45, Bristol on Wed, 2 Dec 2026.
+M Eleven is a Trance and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Basement 45, Bristol on Wed, 2 Dec 2026.
 
-M Eleven is a trance and techno artist based in United Kingdom, with 8 gigs on soundcheck across Bristol, London and Manchester. Often billed alongside 0akley, s0lais and DJ Bowlplate. Next up: Basement 45, Bristol on Wed 2 Dec.
+M Eleven is a trance and techno artist based in United Kingdom, with 9 gigs on soundcheck across Bristol, London and Manchester. Often billed alongside 0akley, s0lais and DJ Bowlplate. Next up: Basement 45, Bristol on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ M Eleven is a trance and techno artist based in United Kingdom, with 8 gigs on s
 | --- | --- | --- |
 | Wed, 2 Dec 2026 | Basement 45 | Bristol |
 | Thu, 10 Dec 2026 | Vittoria Wharf Studio | London |
+| Fri, 22 Jan 2027 | M.O.T | London |
 
 ## Recently played
 
@@ -24,4 +25,4 @@ M Eleven is a trance and techno artist based in United Kingdom, with 8 gigs on s
 
 0akley, s0lais, DJ Bowlplate
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meleven/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meleven/)*

@@ -1,13 +1,14 @@
 # Millim
 
-Millim is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Nué Seoul, Seoul on Sat, 12 Dec 2026.
+Millim is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Nué Seoul, Seoul on Fri, 4 Dec 2026.
 
-Millim is a house and techno artist based in South Korea, with 37 gigs on soundcheck across Seoul. Often billed alongside KYVU, Seo Youngcha and FOI (SK). Next up: Nué Seoul, Seoul on Sat 12 Dec.
+Millim is a house and techno artist based in South Korea, with 38 gigs on soundcheck across Seoul. Often billed alongside KYVU, Seo Youngcha and FOI (SK). Next up: Nué Seoul, Seoul on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Nué Seoul | Seoul |
 | Sat, 12 Dec 2026 | Nué Seoul | Seoul |
 | Fri, 25 Dec 2026 | Ring | Seoul |
 
@@ -26,4 +27,4 @@ Millim is a house and techno artist based in South Korea, with 37 gigs on soundc
 
 KYVU, Seo Youngcha, FOI (SK)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/millim/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/millim/)*

@@ -1,6 +1,6 @@
 # Denis Horvat
 
-Denis Horvat is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Edison, Monterrey on Sat, 12 Dec 2026.
+Denis Horvat is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Edison, Monterrey on Sat, 12 Dec 2026.
 
 Denis Horvat is a techno and house artist based in Denmark, with 115 gigs on soundcheck across Amsterdam, Athens, Austin and Barcelona and 34 more. Often billed alongside Lehar, Colyn and Echonomist. Next up: Club Edison, Monterrey on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Denis Horvat is a techno and house artist based in Denmark, with 115 gigs on sou
 
 Lehar, Colyn, Echonomist
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/denishorvat/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/denishorvat/)*

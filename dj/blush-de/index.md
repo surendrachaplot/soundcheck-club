@@ -1,6 +1,6 @@
 # Blu:sh
 
-Blu:sh is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OHM, Berlin on Sat, 5 Dec 2026.
+Blu:sh is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OHM, Berlin on Sat, 5 Dec 2026.
 
 Blu:sh is a techno and trance artist based in France, with 61 gigs on soundcheck across Athens, Barcelona, Berlin and Brussels and 21 more. Often billed alongside Georgia Bird, Zeynep and Diva DJ. Next up: OHM, Berlin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Blu:sh is a techno and trance artist based in France, with 61 gigs on soundcheck
 
 Georgia Bird, Zeynep, Diva DJ
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blush-de/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blush-de/)*

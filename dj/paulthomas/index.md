@@ -1,6 +1,6 @@
 # Paul Thomas
 
-Paul Thomas is a Progressive House and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Story Toronto, Toronto on Sat, 5 Dec 2026.
+Paul Thomas is a Progressive House and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Story Toronto, Toronto on Sat, 5 Dec 2026.
 
 Paul Thomas is a progressive house and trance artist based in United Kingdom, with 28 gigs on soundcheck across Amsterdam, Birmingham, Buenos Aires and Chicago and 11 more. Often billed alongside Aly & Fila, Alex O'Rion and John O'Callaghan. Next up: Story Toronto, Toronto on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Paul Thomas is a progressive house and trance artist based in United Kingdom, wi
 
 Aly & Fila, Alex O'Rion, John O'Callaghan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulthomas/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulthomas/)*

@@ -1,17 +1,18 @@
 # jay york
 
-jay york is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Fri, 20 Nov 2026. Next at public records, New York City on Fri, 20 Nov 2026.
+jay york is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 12 Dec 2026.
 
-jay york is a techno and minimal techno artist based in United States of America, with 71 gigs on soundcheck across Berlin, Boston, Chicago and Denver and 9 more. Often billed alongside Barbosa, Decoder and Adrian Hex. Next up: public records, New York City on Fri 20 Nov.
+jay york is a techno and minimal techno artist based in United States of America, with 72 gigs on soundcheck across Berlin, Boston, Chicago and Denver and 9 more. Often billed alongside Barbosa, Decoder and Adrian Hex. Next up: Bossa Nova Civic Club, New York City on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 20 Nov 2026 | public records | New York City |
+| Sat, 12 Dec 2026 | Bossa Nova Civic Club | New York City |
 
 ## Recently played
 
+- public records, New York City · Fri, 20 Nov 2026
 - TBA - East Williamsburg, New York City · Sat, 31 Oct 2026
 - TBA - 16915 Darnestown Road, Boyds, Maryland 20841, Washington DC · Sat, 17 Oct 2026
 - Mansions, New York City · Thu, 10 Sept 2026
@@ -19,10 +20,9 @@ jay york is a techno and minimal techno artist based in United States of America
 - TBA, Denver · Fri, 4 Sept 2026
 - The Ground at Club Space, Miami · Sat, 22 Aug 2026
 - Bossa Nova Civic Club, New York City · Sat, 25 Jul 2026
-- Eden NYC, New York City · Sun, 12 Jul 2026
 
 ## Shares bills with
 
 Barbosa, Decoder, Adrian Hex
 
-*Updated Fri, 20 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jayyork/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jayyork/)*

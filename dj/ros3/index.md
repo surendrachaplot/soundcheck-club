@@ -1,6 +1,6 @@
 # ROS3
 
-ROS3 is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Faust, Seoul on Fri, 4 Dec 2026.
+ROS3 is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Faust, Seoul on Fri, 4 Dec 2026.
 
 ROS3 is a techno and trance artist based in South Korea, with 26 gigs on soundcheck across Seoul. Often billed alongside Kim Bo Yeon, Marcus L and NOVA ANIMUS. Next up: Faust, Seoul on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ ROS3 is a techno and trance artist based in South Korea, with 26 gigs on soundch
 
 Kim Bo Yeon, Marcus L, NOVA ANIMUS
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ros3/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ros3/)*

@@ -1,6 +1,6 @@
 # Ola Teks
 
-Ola Teks is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kaskada, Warsaw on Fri, 4 Dec 2026.
+Ola Teks is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kaskada, Warsaw on Fri, 4 Dec 2026.
 
 Ola Teks is a techno and acid artist based in Poland, with 99 gigs on soundcheck across Berlin, Dresden, Ibiza and Krakow and 4 more. Often billed alongside Cyryl, daisy cutter and Kovvalsky. Next up: Kaskada, Warsaw on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Ola Teks is a techno and acid artist based in Poland, with 99 gigs on soundcheck
 
 Cyryl, daisy cutter, Kovvalsky
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olateks/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olateks/)*

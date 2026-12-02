@@ -1,6 +1,6 @@
 # Raw Main
 
-Raw Main is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Plage De Torcy, Paris on Sun, 16 May 2027.
+Raw Main is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Plage De Torcy, Paris on Sun, 16 May 2027.
 
 Raw Main is a deep house and house artist based in France, with 24 gigs on soundcheck across Amsterdam, Ibiza, London and Malaga and 6 more. Often billed alongside Lee Burridge, Rasi Z and Bad Boombox. Next up: Plage De Torcy, Paris on Sun 16 May.
 
@@ -25,4 +25,4 @@ Raw Main is a deep house and house artist based in France, with 24 gigs on sound
 
 Lee Burridge, Rasi Z, Bad Boombox
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rawmain/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rawmain/)*

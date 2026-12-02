@@ -1,6 +1,6 @@
 # Sala Starving
 
-Sala Starving is a music venue in Madrid with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Spain Dubz presents: Borgore" on Fri, 4 Dec 2026.
+Sala Starving is a music venue in Madrid with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Spain Dubz presents: Borgore" on Fri, 4 Dec 2026.
 
 Sala Starving is a music venue in Madrid listed on soundcheck. 1 upcoming gig, with line-ups including Borgore. See dates, start times and who's playing. Calle de Fermín Caballero, 69, 28034 Madrid, España.
 
@@ -14,4 +14,4 @@ Sala Starving is a music venue in Madrid listed on soundcheck. 1 upcoming gig, w
 
 Calle de Fermín Caballero, 69, 28034 Madrid, España, Madrid
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/sala-starving/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/sala-starving/)*

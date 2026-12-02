@@ -1,6 +1,6 @@
 # Shonky
 
-Shonky is a House and Minimal artist with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
+Shonky is a House and Minimal artist with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
 
 Shonky is a house and minimal artist based in France, with 263 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 77 more. Often billed alongside Dyed Soundorom, Dan Ghenacia and Apollonia. Next up: The Pickle, Miami on Thu 3 Dec.
 
@@ -36,4 +36,4 @@ Shonky is a house and minimal artist based in France, with 263 gigs on soundchec
 
 Dyed Soundorom, Dan Ghenacia, Apollonia
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shonky/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shonky/)*

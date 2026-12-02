@@ -1,6 +1,6 @@
 # Kyle Starkey
 
-Kyle Starkey is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at M.O.T, London on Sat, 5 Dec 2026.
+Kyle Starkey is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at M.O.T, London on Sat, 5 Dec 2026.
 
 Kyle Starkey is a techno and house artist based in United Kingdom, with 188 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Austin and 48 more. Often billed alongside DART, Benwal and Faster Horses. Next up: M.O.T, London on Sat 5 Dec.
 
@@ -34,4 +34,4 @@ Kyle Starkey is a techno and house artist based in United Kingdom, with 188 gigs
 
 DART, Benwal, Faster Horses
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kylestarkey/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kylestarkey/)*

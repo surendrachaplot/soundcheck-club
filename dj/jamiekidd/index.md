@@ -1,6 +1,6 @@
 # Jamie Kidd
 
-Jamie Kidd is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bsmt 254, Toronto on Sat, 2 Jan 2027.
+Jamie Kidd is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bsmt 254, Toronto on Sat, 2 Jan 2027.
 
 Jamie Kidd is a techno and house artist based in Canada, with 19 gigs on soundcheck across Toronto. Often billed alongside Mike Gibbs, Dam Swindle and Ian Pooley. Next up: Bsmt 254, Toronto on Sat 2 Jan.
 
@@ -25,4 +25,4 @@ Jamie Kidd is a techno and house artist based in Canada, with 19 gigs on soundch
 
 Mike Gibbs, Dam Swindle, Ian Pooley
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamiekidd/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamiekidd/)*

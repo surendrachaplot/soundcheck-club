@@ -1,6 +1,6 @@
 # JUPiTA
 
-JUPiTA is a Reggaeton and Bass artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at In The Hanging Garden, Hobart on Sat, 26 Dec 2026.
+JUPiTA is a Reggaeton and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at In The Hanging Garden, Hobart on Sat, 26 Dec 2026.
 
 JUPiTA is a reggaeton and bass artist based in Australia, with 32 gigs on soundcheck across Adelaide, Hobart, London and Melbourne and 2 more. Often billed alongside bbsanii, Crybaby and Stev Zar. Next up: In The Hanging Garden, Hobart on Sat 26 Dec.
 
@@ -27,4 +27,4 @@ JUPiTA is a reggaeton and bass artist based in Australia, with 32 gigs on soundc
 
 bbsanii, Crybaby, Stev Zar
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jupita/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jupita/)*

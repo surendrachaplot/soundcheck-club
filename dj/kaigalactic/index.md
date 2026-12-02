@@ -1,6 +1,6 @@
 # Kai Galactic
 
-Kai Galactic is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at VENT, Tokyo on Sat, 12 Dec 2026.
+Kai Galactic is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at VENT, Tokyo on Sat, 12 Dec 2026.
 
 Kai Galactic is a techno and electro artist based in Japan, with 4 gigs on soundcheck across Tokyo. Often billed alongside Masafumi Take, AKIRAM EN and Batu. Next up: VENT, Tokyo on Sat 12 Dec.
 
@@ -20,4 +20,4 @@ Kai Galactic is a techno and electro artist based in Japan, with 4 gigs on sound
 
 Masafumi Take, AKIRAM EN, Batu
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaigalactic/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaigalactic/)*

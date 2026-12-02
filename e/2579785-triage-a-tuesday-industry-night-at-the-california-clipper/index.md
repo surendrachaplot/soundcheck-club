@@ -1,6 +1,6 @@
 # TRIAGE: A Tuesday Industry Night at The California Clipper
 
-TRIAGE: A Tuesday Industry Night at The California Clipper on Tue 8 Dec, Chicago. 2 artists: Dan B Hood and Jaq Attaque. Gqom and Vaporwave. See the line-up on soundcheck.
+TRIAGE: A Tuesday Industry Night at The California Clipper on Tue 8 Dec, Chicago. 3 artists: Chris Widman, Dan B Hood and Jaq Attaque. Gqom and Vaporwave. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ TRIAGE: A Tuesday Industry Night at The California Clipper on Tue 8 Dec, Chicago
 
 ## Line-up
 
+- Chris Widman
 - Dan B Hood
 - Jaq Attaque
 

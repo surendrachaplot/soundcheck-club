@@ -1,6 +1,6 @@
 # Klara Missyle
 
-Klara Missyle is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Nitsa Club, Barcelona on Fri, 11 Dec 2026.
+Klara Missyle is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Nitsa Club, Barcelona on Fri, 11 Dec 2026.
 
 Klara Missyle is a house and disco artist based in Italy, with 42 gigs on soundcheck across Barcelona and Milan. Often billed alongside Jazz K, Ferdiyei and oddzero. Next up: Nitsa Club, Barcelona on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Klara Missyle is a house and disco artist based in Italy, with 42 gigs on soundc
 
 Jazz K, Ferdiyei, oddzero
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/klaramissyle/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/klaramissyle/)*

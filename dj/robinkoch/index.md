@@ -1,6 +1,6 @@
 # Robin Koch
 
-Robin Koch is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Legal, Munich on Sat, 5 Dec 2026.
+Robin Koch is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Legal, Munich on Sat, 5 Dec 2026.
 
 Robin Koch is a house and tech house artist based in Germany, with 14 gigs on soundcheck across Berlin and Munich. Often billed alongside Javier Bähr, Monaco Marco and LEZARDS. Next up: Legal, Munich on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Robin Koch is a house and tech house artist based in Germany, with 14 gigs on so
 
 Javier Bähr, Monaco Marco, LEZARDS
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robinkoch/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robinkoch/)*

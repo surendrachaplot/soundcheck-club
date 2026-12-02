@@ -1,6 +1,6 @@
 # Biz (AU)
 
-Biz (AU) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Metropolis Fremantle, Perth on Sat, 30 Jan 2027.
+Biz (AU) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Metropolis Fremantle, Perth on Sat, 30 Jan 2027.
 
 Biz (AU) is a techno and house artist, with 9 gigs on soundcheck across Berlin, Osaka, Perth and Sydney and 1 more. Often billed alongside DJ Compufunk, Drox and 4UK. Next up: Metropolis Fremantle, Perth on Sat 30 Jan.
 
@@ -25,4 +25,4 @@ Biz (AU) is a techno and house artist, with 9 gigs on soundcheck across Berlin, 
 
 DJ Compufunk, Drox, 4UK (1)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/biz-au/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/biz-au/)*

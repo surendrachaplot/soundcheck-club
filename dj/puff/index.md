@@ -1,6 +1,6 @@
 # PUFF
 
-PUFF is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mood Ring, New York City on Fri, 11 Dec 2026.
+PUFF is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mood Ring, New York City on Fri, 11 Dec 2026.
 
 PUFF is a club and techno artist based in United States of America, with 36 gigs on soundcheck across Bangkok, Los Angeles, New York City and Perth. Often billed alongside Fugitive Artifact, LIONESSA and Preacher's Daughter. Next up: Mood Ring, New York City on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ PUFF is a club and techno artist based in United States of America, with 36 gigs
 
 Fugitive Artifact, LIONESSA, Preacher's Daughter
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/puff/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/puff/)*

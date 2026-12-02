@@ -1,6 +1,6 @@
 # Moopie
 
-Moopie is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Miscellania, Melbourne on Fri, 4 Dec 2026.
+Moopie is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Miscellania, Melbourne on Fri, 4 Dec 2026.
 
 Moopie is a house and techno artist based in Australia, with 237 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 26 more. Often billed alongside Kia (AU), Emelyne and Hannah D. Next up: Miscellania, Melbourne on Fri 4 Dec.
 
@@ -33,4 +33,4 @@ Moopie is a house and techno artist based in Australia, with 237 gigs on soundch
 
 Kia (AU), Emelyne, Hannah D
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moopie-au/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moopie-au/)*

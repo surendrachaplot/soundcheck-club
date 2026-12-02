@@ -1,6 +1,6 @@
 # TECSTONE
 
-TECSTONE is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - The Den, Tokyo on Sat, 5 Dec 2026.
+TECSTONE is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - The Den, Tokyo on Sat, 5 Dec 2026.
 
 TECSTONE is a techno and house artist based in Japan, with 33 gigs on soundcheck across Tokyo. Often billed alongside SIGNAL (JP), ALLY and Krankent. Next up: TBA - The Den, Tokyo on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ TECSTONE is a techno and house artist based in Japan, with 33 gigs on soundcheck
 
 SIGNAL (JP), ALLY, Krankent
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tecstone/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tecstone/)*

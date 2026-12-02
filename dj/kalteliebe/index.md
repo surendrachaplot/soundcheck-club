@@ -1,6 +1,6 @@
 # Kalte Liebe
 
-Kalte Liebe is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Altes Postlager, Rhineland-palatinate on Fri, 11 Dec 2026.
+Kalte Liebe is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Altes Postlager, Rhineland-palatinate on Fri, 11 Dec 2026.
 
 Kalte Liebe is a techno and trance artist based in Germany, with 119 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 32 more. Often billed alongside I Hate Models, Adrian Mills and CLTX. Next up: Altes Postlager, Rhineland Palatinate on Fri 11 Dec.
 
@@ -28,4 +28,4 @@ Kalte Liebe is a techno and trance artist based in Germany, with 119 gigs on sou
 
 I Hate Models, Adrian Mills, CLTX
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kalteliebe/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kalteliebe/)*

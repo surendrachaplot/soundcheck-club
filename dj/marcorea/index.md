@@ -1,13 +1,14 @@
 # Marco Rea
 
-Marco Rea is a Club and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at NEO CLUB ROMA, Rome on Thu, 31 Dec 2026.
+Marco Rea is a Club and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at NEO CLUB ROMA, Rome on Fri, 4 Dec 2026.
 
-Marco Rea is a club and house artist based in Italy, with 38 gigs on soundcheck across Rome. Often billed alongside Max Beat, Flavio Rago and Achille Lombardi. Next up: NEO CLUB ROMA, Rome on Thu 31 Dec.
+Marco Rea is a club and house artist based in Italy, with 39 gigs on soundcheck across Rome. Often billed alongside Max Beat, Achille Lombardi and Flavio Rago. Next up: NEO CLUB ROMA, Rome on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | NEO CLUB ROMA | Rome |
 | Thu, 31 Dec 2026 | NEO CLUB ROMA | Rome |
 
 ## Recently played
@@ -23,6 +24,6 @@ Marco Rea is a club and house artist based in Italy, with 38 gigs on soundcheck 
 
 ## Shares bills with
 
-Max Beat, Flavio Rago, Achille Lombardi
+Max Beat, Achille Lombardi, Flavio Rago
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcorea/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcorea/)*

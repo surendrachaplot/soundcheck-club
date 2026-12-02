@@ -1,6 +1,6 @@
 # Choukroun
 
-Choukroun is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - 52 Walker Street, New York City on Fri, 11 Dec 2026.
+Choukroun is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - 52 Walker Street, New York City on Fri, 11 Dec 2026.
 
 Choukroun is a house and techno artist based in United States of America, with 106 gigs on soundcheck across Los Angeles, Miami and New York City. Often billed alongside Armii1n, Zayd and Monk. Next up: TBA - 52 Walker Street, New York City on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Choukroun is a house and techno artist based in United States of America, with 1
 
 Armii1n, Zayd, Monk (2)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/choukroun/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/choukroun/)*

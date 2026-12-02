@@ -1,6 +1,6 @@
 # súz (DE)
 
-súz (DE) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 20 Jan 2027.
+súz (DE) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 20 Jan 2027.
 
 súz (DE) is a house and techno artist, with 9 gigs on soundcheck across Berlin and Glasgow. Often billed alongside Beryll, Josh Reid and Npoint_O. Next up: Tresor / Globus, Berlin on Wed 20 Jan.
 
@@ -25,4 +25,4 @@ súz (DE) is a house and techno artist, with 9 gigs on soundcheck across Berlin 
 
 Beryll, Josh Reid, Npoint_O
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/súzde/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/súzde/)*

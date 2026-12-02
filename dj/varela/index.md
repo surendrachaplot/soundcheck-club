@@ -1,6 +1,6 @@
 # Varela
 
-Varela is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lux Fragil, Lisbon on Fri, 18 Dec 2026.
+Varela is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lux Fragil, Lisbon on Fri, 18 Dec 2026.
 
 Varela is a house and techno artist based in Portugal, with 110 gigs on soundcheck across Austin, Barcelona and Lisbon. Often billed alongside Rui Vargas, Inês Duarte and Dexter Lux. Next up: Lux Fragil, Lisbon on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Varela is a house and techno artist based in Portugal, with 110 gigs on soundche
 
 Rui Vargas, Inês Duarte, Dexter Lux
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/varela/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/varela/)*

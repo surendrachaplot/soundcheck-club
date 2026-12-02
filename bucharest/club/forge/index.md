@@ -1,6 +1,6 @@
 # Forge
 
-Forge is a music venue in Bucharest with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "ROOM:010 with Carla Schmitt - GROOVE BOUNCE TECHNO" on Sat, 12 Dec 2026.
+Forge is a music venue in Bucharest with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "ROOM:010 with Carla Schmitt - GROOVE BOUNCE TECHNO" on Sat, 12 Dec 2026.
 
 Forge is a music venue in Bucharest listed on soundcheck. 5 upcoming gigs, with line-ups including _calin_, Audiomatica Industries, Carla Schmitt and ESME and 2 more. See dates, start times and who's playing. Șoseaua Pantelimon 1A, Bucharest, Romania 022401.
 
@@ -18,4 +18,4 @@ Forge is a music venue in Bucharest listed on soundcheck. 5 upcoming gigs, with 
 
 Șoseaua Pantelimon 1A, Bucharest, Romania 022401, Bucharest
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/bucharest/club/forge/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/bucharest/club/forge/)*

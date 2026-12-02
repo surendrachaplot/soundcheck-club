@@ -1,17 +1,18 @@
 # Freedonia
 
-Freedonia is a music venue in Barcelona with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. The next is "UNREC Club with Roe Deers" on Sat, 28 Nov 2026.
+Freedonia is a music venue in Barcelona with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Modern Disco Club" on Mon, 7 Dec 2026.
 
-Freedonia is a music venue in Barcelona listed on soundcheck. 1 upcoming gig, with line-ups including Heinech, Ludviq and Roe Deers. See dates, start times and who's playing. Carrer de la Lleialtat, 6, 08001 Raval, Barcelona.
+Freedonia is a music venue in Barcelona listed on soundcheck. 2 upcoming gigs, with line-ups including Alphanova, Atari Stacey, DAVID LOST and Jo Kazan and 2 more. See dates, start times and who's playing. Carrer de la Lleialtat, 6, 08001 Raval, Barcelona.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | UNREC Club with Roe Deers | Heinech, Ludviq, Roe Deers |
+| Mon, 7 Dec 2026 | Modern Disco Club | Atari Stacey, DAVID LOST, P.A.L |
+| Fri, 8 Jan 2027 | Kazanova Club Pres: Jo Kazan, Alphanova, SORIANO | Alphanova, Jo Kazan, SORIANO |
 
 ## Address
 
 Carrer de la Lleialtat, 6, 08001 Raval, Barcelona, Barcelona
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/freedonia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/freedonia/)*

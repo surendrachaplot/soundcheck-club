@@ -1,6 +1,6 @@
 # 周六 ｜ Heim Invites: Vardae at Heim Shanghai
 
-周六 ｜ Heim Invites: Vardae at Heim Shanghai on Sat 5 Dec, Shanghai. 2 artists: Max Shen and Vardae. See the line-up on soundcheck.
+周六 ｜ Heim Invites: Vardae at Heim Shanghai on Sat 5 Dec, Shanghai. 2 artists: Max Shen and Vardae. Techno and Club. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

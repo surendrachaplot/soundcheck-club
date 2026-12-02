@@ -1,6 +1,6 @@
 # parking.radio
 
-parking.radio is a music venue in Quebec City with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "NOISE LIVE PERFORMANCES" on Wed, 2 Dec 2026.
+parking.radio is a music venue in Quebec City with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "NOISE LIVE PERFORMANCES" on Wed, 2 Dec 2026.
 
 parking.radio is a music venue in Quebec City listed on soundcheck. 3 upcoming gigs. See dates, start times and who's playing. Québec, G1K 2Y2.
 
@@ -16,4 +16,4 @@ parking.radio is a music venue in Quebec City listed on soundcheck. 3 upcoming g
 
 Québec, G1K 2Y2, Quebec City
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/quebeccity/club/parking-radio/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/quebeccity/club/parking-radio/)*

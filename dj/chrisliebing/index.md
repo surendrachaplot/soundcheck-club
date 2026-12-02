@@ -1,8 +1,8 @@
 # Chris Liebing
 
-Chris Liebing is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at HI.Club, Naples on Mon, 7 Dec 2026.
+Chris Liebing is a Techno and House artist with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at HI.Club, Naples on Mon, 7 Dec 2026.
 
-Chris Liebing is a techno and house artist based in Germany, with 231 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 77 more. Often billed alongside Speedy J, Ben Klock and Daria Kolosova. Next up: HI.Club, Naples on Mon 7 Dec.
+Chris Liebing is a techno and house artist based in Germany, with 233 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 77 more. Often billed alongside Speedy J, Ben Klock and Daria Kolosova. Next up: HI.Club, Naples on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -11,9 +11,11 @@ Chris Liebing is a techno and house artist based in Germany, with 231 gigs on so
 | Mon, 7 Dec 2026 | HI.Club | Naples |
 | Fri, 11 Dec 2026 | Gewölbe | Cologne |
 | Fri, 18 Dec 2026 | Club Exil | Vienna |
+| Sat, 19 Dec 2026 | Lehmann Club | Stuttgart |
 | Sat, 26 Dec 2026 | Fusion Club | Münster |
 | Fri, 1 Jan 2027 | Pandora Sevilla | South |
 | Sat, 9 Jan 2027 | Distillery | Leipzig |
+| Fri, 15 Jan 2027 | fabric | London |
 | Sat, 30 Jan 2027 | TBA - Genting, Malaysia | Kuala Lumpur |
 | Fri, 26 Feb 2027 | Gate Milano | Milan |
 | Fri, 14 May 2027 | De Plas | Belgium |
@@ -34,4 +36,4 @@ Chris Liebing is a techno and house artist based in Germany, with 231 gigs on so
 
 Speedy J, Ben Klock, Daria Kolosova
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisliebing/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisliebing/)*

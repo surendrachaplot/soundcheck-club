@@ -1,6 +1,6 @@
 # IZZIT
 
-IZZIT is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at After Dark, Bristol on Sat, 5 Dec 2026.
+IZZIT is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at After Dark, Bristol on Sat, 5 Dec 2026.
 
 IZZIT is a house and tech house artist based in United Kingdom, with 50 gigs on soundcheck across Bristol, Cardiff and London. Often billed alongside Lily Huu, Phia500 and DASHY. Next up: After Dark, Bristol on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ IZZIT is a house and tech house artist based in United Kingdom, with 50 gigs on 
 
 Lily Huu, Phia500, DASHY
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/izzit/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/izzit/)*

@@ -1,6 +1,6 @@
 # Rachel Raw
 
-Rachel Raw is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Delgalleria - Espa, Helsinki on Sat, 5 Dec 2026.
+Rachel Raw is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Delgalleria - Espa, Helsinki on Sat, 5 Dec 2026.
 
 Rachel Raw is a techno and tech house artist based in Germany, with 62 gigs on soundcheck across Amsterdam, Berlin, Cologne and Copenhagen and 8 more. Often billed alongside Avocado, DJ Jordan and Dave Dinger. Next up: Delgalleria - Espa, Helsinki on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Rachel Raw is a techno and tech house artist based in Germany, with 62 gigs on s
 
 Avocado, DJ Jordan, Dave Dinger
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rachelraw/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rachelraw/)*

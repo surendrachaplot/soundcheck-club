@@ -1,6 +1,6 @@
 # BASE Milano
 
-BASE Milano is a music venue in Milan with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Time Together vol.1" on Sat, 30 Jan 2027.
+BASE Milano is a music venue in Milan with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Time Together vol.1" on Sat, 30 Jan 2027.
 
 BASE Milano is a music venue in Milan listed on soundcheck. 1 upcoming gig, with line-ups including Chaos In The CBD, Dirty Channels, Eternal Love and Kamma and 2 more. See dates, start times and who's playing. via Bergognone, 34 20144 Milan, Italy.
 
@@ -14,4 +14,4 @@ BASE Milano is a music venue in Milan listed on soundcheck. 1 upcoming gig, with
 
 via Bergognone, 34 20144 Milan, Italy, Milan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/milan/club/base-milano/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/milan/club/base-milano/)*

@@ -1,6 +1,6 @@
 # TANKclub
 
-TANKclub is a music venue in Bologna with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Insane Frequency HB Day Teknology" on Sat, 5 Dec 2026.
+TANKclub is a music venue in Bologna with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Insane Frequency HB Day Teknology" on Sat, 5 Dec 2026.
 
 TANKclub is a music venue in Bologna listed on soundcheck. 4 upcoming gigs, with line-ups including Giumbal, Salvatore Foglia and Simone Zino. See dates, start times and who's playing.
 
@@ -13,4 +13,4 @@ TANKclub is a music venue in Bologna listed on soundcheck. 4 upcoming gigs, with
 | Sat, 12 Dec 2026 | Brain Club Optimization workshop with Collective Sync x NNNAAAMMM |  |
 | Thu, 31 Dec 2026 | NEW YEAR'S EVE AT TANK |  |
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/bologna/club/tankclub/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/bologna/club/tankclub/)*

@@ -1,14 +1,15 @@
 # Vennegur
 
-Vennegur is a Minimal and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 303 Audiophile Bar, Barcelona on Sat, 5 Dec 2026.
+Vennegur is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 303 Audiophile Bar, Barcelona on Sat, 5 Dec 2026.
 
-Vennegur is a minimal and house artist based in Argentina, with 52 gigs on soundcheck across Barcelona and Ibiza. Often billed alongside mves, Bttologic and CAZOU. Next up: 303 Audiophile Bar, Barcelona on Sat 5 Dec.
+Vennegur is a house and minimal artist based in Argentina, with 53 gigs on soundcheck across Barcelona and Ibiza. Often billed alongside mves, Bttologic and CAZOU. Next up: 303 Audiophile Bar, Barcelona on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | 303 Audiophile Bar | Barcelona |
+| Thu, 31 Dec 2026 | 303 Audiophile Bar | Barcelona |
 | Fri, 29 Jan 2027 | 303 Audiophile Bar | Barcelona |
 
 ## Recently played
@@ -26,4 +27,4 @@ Vennegur is a minimal and house artist based in Argentina, with 52 gigs on sound
 
 mves, Bttologic, CAZOU
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vennegur/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vennegur/)*

@@ -1,6 +1,6 @@
 # Soul Wun
 
-Soul Wun is a House and Garage artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Nursery At Flemington, Melbourne on Fri, 1 Jan 2027.
+Soul Wun is a House and Garage artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Nursery At Flemington, Melbourne on Fri, 1 Jan 2027.
 
 Soul Wun is a house and garage artist based in Australia, with 26 gigs on soundcheck across Byron Bay, Ibiza, London and Melbourne and 4 more. Often billed alongside Human Movement, Jennifer Loveless and Mikalah Watego. Next up: The Nursery At Flemington, Melbourne on Fri 1 Jan.
 
@@ -27,4 +27,4 @@ Soul Wun is a house and garage artist based in Australia, with 26 gigs on soundc
 
 Human Movement, Jennifer Loveless, Mikalah Watego
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soulwun/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soulwun/)*

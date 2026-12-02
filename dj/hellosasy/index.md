@@ -1,6 +1,6 @@
 # Hello Sasy
 
-Hello Sasy is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Razzmatazz, Barcelona on Fri, 11 Dec 2026.
+Hello Sasy is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Razzmatazz, Barcelona on Fri, 11 Dec 2026.
 
 Hello Sasy is a techno and trance artist based in Spain, with 118 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 20 more. Often billed alongside Penglord, BBetriebswirt and Verushka. Next up: Razzmatazz, Barcelona on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Hello Sasy is a techno and trance artist based in Spain, with 118 gigs on soundc
 
 Penglord, BBetriebswirt, Verushka
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hellosasy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hellosasy/)*

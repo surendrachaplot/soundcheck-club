@@ -1,6 +1,6 @@
 # Marie Lung
 
-Marie Lung is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OXI, Berlin on Thu, 31 Dec 2026.
+Marie Lung is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OXI, Berlin on Thu, 31 Dec 2026.
 
 Marie Lung is a house and techno artist based in Germany, with 96 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Budapest and 14 more. Often billed alongside Momo, Michal Zietara and Turkish. Next up: OXI, Berlin on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Marie Lung is a house and techno artist based in Germany, with 96 gigs on soundc
 
 Momo, Michal Zietara, Turkish
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marielung/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marielung/)*

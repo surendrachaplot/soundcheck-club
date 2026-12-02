@@ -1,6 +1,6 @@
 # Felixculpah
 
-Felixculpah is a Dubstep and Dub artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at fabric, London on Fri, 4 Dec 2026.
+Felixculpah is a Dubstep and Dub artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at fabric, London on Fri, 4 Dec 2026.
 
 Felixculpah is a dubstep and dub artist based in United Kingdom, with 39 gigs on soundcheck across Antwerp, Barcelona, Bucharest and Leeds and 5 more. Often billed alongside Breakfake, SGT Pokes and Kahn. Next up: fabric, London on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Felixculpah is a dubstep and dub artist based in United Kingdom, with 39 gigs on
 
 Breakfake, SGT Pokes, Kahn
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felixculpah/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felixculpah/)*

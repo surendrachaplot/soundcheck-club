@@ -1,6 +1,6 @@
 # Mosai
 
-Mosai is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 11 Dec 2026.
+Mosai is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 11 Dec 2026.
 
 Mosai is a techno and house artist based in United Kingdom, with 38 gigs on soundcheck across Barcelona, Berlin, Liverpool and London and 2 more. Often billed alongside Tasman-UK, Debbie. and Kessie. Next up: Tresor / Globus, Berlin on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Mosai is a techno and house artist based in United Kingdom, with 38 gigs on soun
 
 Tasman-UK, Debbie., Kessie
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mosai/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mosai/)*

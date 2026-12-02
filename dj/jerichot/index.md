@@ -1,6 +1,6 @@
 # Jericho T
 
-Jericho T is a Progressive House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Washington DC on Sat, 5 Dec 2026.
+Jericho T is a Progressive House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Washington DC on Sat, 5 Dec 2026.
 
 Jericho T is a progressive house and house artist, with 4 gigs on soundcheck across Baltimore and Washington DC. Often billed alongside Kopca, Adyy Love and BE EZY. Next up: TBA, Washington DC on Sat 5 Dec.
 
@@ -20,4 +20,4 @@ Jericho T is a progressive house and house artist, with 4 gigs on soundcheck acr
 
 Kopca, Adyy Love, BE EZY
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jerichot/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jerichot/)*

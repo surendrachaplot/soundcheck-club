@@ -1,8 +1,8 @@
 # Fatale Furylax
 
-Fatale Furylax is a Bass and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Station - Gare des Mines, Paris on Wed, 2 Dec 2026.
+Fatale Furylax is a Bass and Dub artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at La Station - Gare des Mines, Paris on Wed, 2 Dec 2026.
 
-Fatale Furylax is a bass and dubstep artist based in France, with 36 gigs on soundcheck across Bordeaux, Brussels, London and Lyon and 3 more. Often billed alongside Brutal Experiences, Lia Catreux and MARIAD. Next up: La Station - Gare des Mines, Paris on Wed 2 Dec.
+Fatale Furylax is a bass and dub artist based in France, with 37 gigs on soundcheck across Bordeaux, Brussels, London and Lyon and 3 more. Often billed alongside Brutal Experiences, Lia Catreux and MARIAD. Next up: La Station - Gare des Mines, Paris on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Fatale Furylax is a bass and dubstep artist based in France, with 36 gigs on sou
 | --- | --- | --- |
 | Wed, 2 Dec 2026 | La Station - Gare des Mines | Paris |
 | Fri, 11 Dec 2026 | Les Relais Solidaires | Paris |
+| Sat, 26 Dec 2026 | La Fabriek | Brussels |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Fatale Furylax is a bass and dubstep artist based in France, with 36 gigs on sou
 
 Brutal Experiences, Lia Catreux, MARIAD
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fatalefurylax/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fatalefurylax/)*

@@ -1,6 +1,6 @@
 # Leafy Greens
 
-Leafy Greens is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ErF Studios, New York City on Thu, 17 Dec 2026.
+Leafy Greens is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ErF Studios, New York City on Thu, 17 Dec 2026.
 
 Leafy Greens is a house and acid artist based in United Kingdom, with 11 gigs on soundcheck across Berlin, London and New York City. Often billed alongside 98dots, Downloadable Content and Very J. Next up: ErF Studios, New York City on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ Leafy Greens is a house and acid artist based in United Kingdom, with 11 gigs on
 
 98dots, Downloadable Content, Very J
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leafygreens/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leafygreens/)*

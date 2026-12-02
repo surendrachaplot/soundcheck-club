@@ -1,6 +1,6 @@
 # USLSS
 
-USLSS is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Karmen Camina, Strasbourg on Sat, 5 Dec 2026.
+USLSS is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Karmen Camina, Strasbourg on Sat, 5 Dec 2026.
 
 USLSS is a techno and dub techno artist based in France, with 16 gigs on soundcheck across Bordeaux, Brussels, Lyon and Paris and 1 more. Often billed alongside AMAYO, Karenine and Bérou. Next up: Karmen Camina, Strasbourg on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ USLSS is a techno and dub techno artist based in France, with 16 gigs on soundch
 
 AMAYO, Karenine, Bérou
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uslss/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uslss/)*

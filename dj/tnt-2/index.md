@@ -1,6 +1,6 @@
 # TNT (2)
 
-TNT (2) is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at E1, London on Sun, 27 Dec 2026.
+TNT (2) is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at E1, London on Sun, 27 Dec 2026.
 
 TNT is a techno and progressive house artist based in Netherlands, with 6 gigs on soundcheck across Berlin, Hannover, London and Nürnberg and 1 more. Often billed alongside Clara Cuvé, Dr. Motte and Eksman. Next up: E1, London on Sun 27 Dec.
 
@@ -22,4 +22,4 @@ TNT is a techno and progressive house artist based in Netherlands, with 6 gigs o
 
 Clara Cuvé, Dr. Motte, Eksman
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tnt-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tnt-2/)*

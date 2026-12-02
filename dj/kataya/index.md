@@ -1,6 +1,6 @@
 # Kataya
 
-Kataya is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fabrique im Gängeviertel, Hamburg on Sat, 5 Dec 2026.
+Kataya is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fabrique im Gängeviertel, Hamburg on Sat, 5 Dec 2026.
 
 Kataya is a house and techno artist based in Germany, with 22 gigs on soundcheck across Berlin, Cologne and Hamburg. Often billed alongside Ciao 3lla, ANTYA and Acid.Foxy. Next up: Fabrique im Gängeviertel, Hamburg on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Kataya is a house and techno artist based in Germany, with 22 gigs on soundcheck
 
 Ciao 3lla, ANTYA, Acid.Foxy
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kataya/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kataya/)*

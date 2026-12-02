@@ -1,6 +1,6 @@
 # Laurence Guy
 
-Laurence Guy is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Briggait, Glasgow on Fri, 11 Dec 2026.
+Laurence Guy is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Briggait, Glasgow on Fri, 11 Dec 2026.
 
 Laurence Guy is a house and disco artist based in United Kingdom, with 105 gigs on soundcheck across Amsterdam, Austin, Bali and Bangkok and 31 more. Often billed alongside Arpy Brown, Folamour and Hayden James. Next up: The Briggait, Glasgow on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Laurence Guy is a house and disco artist based in United Kingdom, with 105 gigs 
 
 Arpy Brown, Folamour, Hayden James
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laurenceguy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laurenceguy/)*

@@ -1,6 +1,6 @@
 # Carmo Rooftop
 
-Carmo Rooftop is a music venue in Lisbon with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "FRESCA @Carmo: Bilal · Mayan · roujax (Live)" on Fri, 4 Dec 2026.
+Carmo Rooftop is a music venue in Lisbon with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "FRESCA @Carmo: Bilal · Mayan · roujax (Live)" on Fri, 4 Dec 2026.
 
 Carmo Rooftop is a music venue in Lisbon listed on soundcheck. 4 upcoming gigs, with line-ups including Bilal, Mayan (PT), Mr Majestyk and roujax and 2 more. See dates, start times and who's playing. Terraços do Carmo Lisboa.
 
@@ -17,4 +17,4 @@ Carmo Rooftop is a music venue in Lisbon listed on soundcheck. 4 upcoming gigs, 
 
 Terraços do Carmo Lisboa, Lisbon
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/carmo-rooftop/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/carmo-rooftop/)*

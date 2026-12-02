@@ -1,6 +1,6 @@
 # Bastian Bell
 
-Bastian Bell is a Hip-Hop and R&B artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Symphonie, Mexico City on Sat, 12 Dec 2026.
+Bastian Bell is a Hip-Hop and R&B artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Symphonie, Mexico City on Sat, 12 Dec 2026.
 
 Bastian Bell is a hip-hop and r&b artist based in Mexico, with 62 gigs on soundcheck across Mexico City and San Francisco/Oakland. Often billed alongside Dj Dizam, Tchakomi and Black Daria. Next up: Symphonie, Mexico City on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Bastian Bell is a hip-hop and r&b artist based in Mexico, with 62 gigs on soundc
 
 Dj Dizam, Tchakomi, Black Daria
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bastianbell/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bastianbell/)*

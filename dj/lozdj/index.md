@@ -1,6 +1,6 @@
 # Loz DJ
 
-Loz DJ is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Bongo Club, Edinburgh on Thu, 31 Dec 2026.
+Loz DJ is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Bongo Club, Edinburgh on Thu, 31 Dec 2026.
 
 Loz DJ is a tech house and house artist based in United Kingdom, with 10 gigs on soundcheck across Edinburgh and London. Often billed alongside MAÏS, Lucky Penny and Pableeto. Next up: The Bongo Club, Edinburgh on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Loz DJ is a tech house and house artist based in United Kingdom, with 10 gigs on
 
 MAÏS, Lucky Penny, Pableeto
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lozdj/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lozdj/)*

@@ -1,6 +1,6 @@
 # Zara
 
-Zara is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - INNER WEST, Sydney on Sat, 5 Dec 2026.
+Zara is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - INNER WEST, Sydney on Sat, 5 Dec 2026.
 
 Zara is a techno and trance artist based in Australia, with 84 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 26 more. Often billed alongside Andy Garvey, Tangerine and Agonis. Next up: TBA - INNER WEST, Sydney on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Zara is a techno and trance artist based in Australia, with 84 gigs on soundchec
 
 Andy Garvey, Tangerine, Agonis
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zara/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zara/)*

@@ -1,6 +1,6 @@
 # Sven Dohse
 
-Sven Dohse is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kater, Berlin on Thu, 31 Dec 2026.
+Sven Dohse is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kater, Berlin on Thu, 31 Dec 2026.
 
 Sven Dohse is a techno and house artist based in Germany, with 70 gigs on soundcheck across Berlin, Copenhagen, Dresden and Hamburg and 7 more. Often billed alongside Chris Schwarzwälder, Mira and Britta Arnold. Next up: Kater, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Sven Dohse is a techno and house artist based in Germany, with 70 gigs on soundc
 
 Chris Schwarzwälder, Mira, Britta Arnold
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/svendohse/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/svendohse/)*

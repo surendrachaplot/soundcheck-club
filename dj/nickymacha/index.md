@@ -1,8 +1,8 @@
 # Nicky Macha
 
-Nicky Macha is a Electro and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Gaffe, London on Sat, 5 Dec 2026.
+Nicky Macha is a Electro and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gaffe, London on Sat, 5 Dec 2026.
 
-Nicky Macha is an electro and house artist based in United Kingdom, with 51 gigs on soundcheck across Barcelona, Berlin, Bologna and Boston and 13 more. Often billed alongside Kensa, Gabbs and Philo (IT). Next up: Gaffe, London on Sat 5 Dec.
+Nicky Macha is an electro and techno artist based in United Kingdom, with 52 gigs on soundcheck across Barcelona, Berlin, Bologna and Boston and 13 more. Often billed alongside Kensa, Gabbs and Philo (IT). Next up: Gaffe, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Nicky Macha is an electro and house artist based in United Kingdom, with 51 gigs
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Gaffe | London |
 | Sun, 6 Dec 2026 | Starlane Pizza Bar | London |
+| Sat, 12 Dec 2026 | TBA - Secret Location | Rome |
 | Sat, 19 Dec 2026 | Kapsule | Liverpool |
 | Sun, 27 Dec 2026 | FOLD | London |
 
@@ -28,4 +29,4 @@ Nicky Macha is an electro and house artist based in United Kingdom, with 51 gigs
 
 Kensa, Gabbs, Philo (IT)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nickymacha/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nickymacha/)*

@@ -1,6 +1,6 @@
 # DJ_Dave
 
-DJ_Dave is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Centennial Park, Sydney on Fri, 12 Feb 2027.
+DJ_Dave is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Centennial Park, Sydney on Fri, 12 Feb 2027.
 
 DJ_Dave is a techno and electro artist based in United States of America, with 30 gigs on soundcheck across Barcelona, Berlin, Boston and Chicago and 10 more. Often billed alongside Alice Longyu Gao, horsegiirL and B0YG1RL. Next up: Centennial Park, Sydney on Fri 12 Feb.
 
@@ -25,4 +25,4 @@ DJ_Dave is a techno and electro artist based in United States of America, with 3
 
 Alice Longyu Gao, horsegiirL, B0YG1RL
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dj_dave/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dj_dave/)*

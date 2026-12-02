@@ -1,6 +1,6 @@
 # Olga Korol
 
-Olga Korol is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at BORIS CLUB, Barcelona on Sat, 5 Dec 2026.
+Olga Korol is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at BORIS CLUB, Barcelona on Sat, 5 Dec 2026.
 
 Olga Korol is a house and minimal artist based in Ukraine, with 126 gigs on soundcheck across Amsterdam, Bali, Barcelona and Belgrade and 46 more. Often billed alongside Per Hammar, Pentti Igor and Cristi Cons. Next up: BORIS CLUB, Barcelona on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Olga Korol is a house and minimal artist based in Ukraine, with 126 gigs on soun
 
 Per Hammar, Pentti Igor, Cristi Cons
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olgakorol-ru/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olgakorol-ru/)*

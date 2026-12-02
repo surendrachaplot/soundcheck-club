@@ -1,6 +1,6 @@
 # NYE: Olivier Weiter b2b Miss Melera at Het Sieraad
 
-NYE: Olivier Weiter b2b Miss Melera at Het Sieraad on Thu 31 Dec, Amsterdam. 2 artists: Miss Melera and Olivier Weiter. See the line-up on soundcheck.
+NYE: Olivier Weiter b2b Miss Melera at Het Sieraad on Thu 31 Dec, Amsterdam. 4 artists: Jochem Hamerling, Miss Melera, Olivier Weiter and Vero (NL). See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,7 +10,9 @@ NYE: Olivier Weiter b2b Miss Melera at Het Sieraad on Thu 31 Dec, Amsterdam. 2 a
 
 ## Line-up
 
+- Jochem Hamerling
 - Miss Melera
 - Olivier Weiter
+- Vero (NL)
 
 *Source: [soundcheck](https://soundcheck.club/e/2571502-nye-olivier-weiter-b2b-miss-melera-at-het-sieraad/)*

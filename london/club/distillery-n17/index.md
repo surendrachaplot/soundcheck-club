@@ -1,6 +1,6 @@
 # Distillery N17
 
-Distillery N17 is a music venue in London with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Wildthings Records Label Party" on Sat, 5 Dec 2026.
+Distillery N17 is a music venue in London with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Wildthings Records Label Party" on Sat, 5 Dec 2026.
 
 Distillery N17 is a music venue in London listed on soundcheck. 8 upcoming gigs, with line-ups including Acid Carbon, Antonio De Angelis, Arnaud Le Texier and Artificial Llamas and 2 more. See dates, start times and who's playing. Unit 25, Millmead Industrial Estate.
 
@@ -21,4 +21,4 @@ Distillery N17 is a music venue in London listed on soundcheck. 8 upcoming gigs,
 
 Unit 25, Millmead Industrial Estate, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/distillery-n17/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/distillery-n17/)*

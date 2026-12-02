@@ -1,13 +1,15 @@
 # adak7
 
-adak7 is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Tokyo on Wed, 30 Dec 2026.
+adak7 is a Techno and Experimental artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Wed, 23 Dec 2026.
 
-adak7 is a techno and experimental artist based in Japan, with 55 gigs on soundcheck across Chubu, Osaka and Tokyo. Often billed alongside Olevv, Masafumi Take and OSHALEY. Next up: TBA, Tokyo on Wed 30 Dec.
+adak7 is a techno and experimental artist based in Japan, with 57 gigs on soundcheck across Chubu, Osaka and Tokyo. Often billed alongside Olevv, Masafumi Take and DJ Yazi. Next up: WOMB, Tokyo on Wed 23 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 23 Dec 2026 | WOMB | Tokyo |
+| Wed, 23 Dec 2026 | WOMB | Tokyo |
 | Wed, 30 Dec 2026 | TBA | Tokyo |
 
 ## Recently played
@@ -23,6 +25,6 @@ adak7 is a techno and experimental artist based in Japan, with 55 gigs on soundc
 
 ## Shares bills with
 
-Olevv, Masafumi Take, OSHALEY
+Olevv, Masafumi Take, DJ Yazi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adak7/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adak7/)*

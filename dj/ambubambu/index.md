@@ -1,6 +1,6 @@
 # Ambu Bambu
 
-Ambu Bambu is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Garage Noord, Amsterdam on Sat, 5 Dec 2026.
+Ambu Bambu is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Garage Noord, Amsterdam on Sat, 5 Dec 2026.
 
 Ambu Bambu is a bass and techno artist based in Netherlands, with 34 gigs on soundcheck across Amsterdam, Beijing, London and Milan and 3 more. Often billed alongside Tjade, Conduct Disorder and kimmah. Next up: Garage Noord, Amsterdam on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Ambu Bambu is a bass and techno artist based in Netherlands, with 34 gigs on sou
 
 Tjade, Conduct Disorder, kimmah
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ambubambu/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ambubambu/)*

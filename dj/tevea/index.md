@@ -1,6 +1,6 @@
 # Tévéa
 
-Tévéa is a Dembow and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at La Maison Bistrot, Paris on Fri, 11 Dec 2026.
+Tévéa is a Dembow and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Maison Bistrot, Paris on Fri, 11 Dec 2026.
 
 Tévéa is a dembow and club artist based in France, with 7 gigs on soundcheck across Paris. Often billed alongside Bile Noire, Scarlett (ohgodscarlett) and Tim Karbon. Next up: La Maison Bistrot, Paris on Fri 11 Dec.
 
@@ -23,4 +23,4 @@ Tévéa is a dembow and club artist based in France, with 7 gigs on soundcheck a
 
 Bile Noire, Scarlett (ohgodscarlett), Tim Karbon
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tevea/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tevea/)*

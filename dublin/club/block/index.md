@@ -1,6 +1,6 @@
 # block.
 
-block. is a music venue in Dublin with 13 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Block x Influence: Jowi b2b KIRSTY" on Fri, 4 Dec 2026.
+block. is a music venue in Dublin with 13 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Block x Influence: Jowi b2b KIRSTY" on Fri, 4 Dec 2026.
 
 block. is a music venue in Dublin listed on soundcheck. 13 upcoming gigs, with line-ups including ALPER SKR, Benji King, bernie soundmate and Chlär and 2 more. See dates, start times and who's playing. 13-14, Liberty Ln, Portobello.
 
@@ -23,4 +23,4 @@ block. is a music venue in Dublin listed on soundcheck. 13 upcoming gigs, with l
 
 13-14, Liberty Ln, Portobello, Dublin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/block/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/block/)*

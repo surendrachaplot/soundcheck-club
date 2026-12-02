@@ -1,6 +1,6 @@
 # teller
 
-teller is a music venue in Seoul with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "White Lunar with Cristian Sarde" on Fri, 4 Dec 2026.
+teller is a music venue in Seoul with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "White Lunar with Cristian Sarde" on Fri, 4 Dec 2026.
 
 teller is a music venue in Seoul listed on soundcheck. 9 upcoming gigs, with line-ups including Baso, Cristian Sarde, Dakim and Don Chich and 2 more. See dates, start times and who's playing. B1, 39, Usadan-ro, Yongsan-gu, Seoul.
 
@@ -22,4 +22,4 @@ teller is a music venue in Seoul listed on soundcheck. 9 upcoming gigs, with lin
 
 B1, 39, Usadan-ro, Yongsan-gu, Seoul, Seoul
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/teller/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/teller/)*

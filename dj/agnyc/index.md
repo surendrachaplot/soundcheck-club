@@ -1,13 +1,14 @@
 # AG (NYC)
 
-AG (NYC) is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at feedbk, New York City on Fri, 11 Dec 2026.
+AG (NYC) is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Signal, New-york-city on Fri, 4 Dec 2026.
 
-AG (NYC) is a house and disco artist based in United States of America, with 54 gigs on soundcheck across Austin, Bangkok, Bogotá and Brussels and 5 more. Often billed alongside Alex Raouf, Tone Troy and Omar Ludwig. Next up: feedbk, New York City on Fri 11 Dec.
+AG (NYC) is a house and disco artist based in United States of America, with 55 gigs on soundcheck across Austin, Bangkok, Bogotá and Brussels and 5 more. Often billed alongside Alex Raouf, Tone Troy and Omar Ludwig. Next up: Signal, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Signal | New-york-city |
 | Fri, 11 Dec 2026 | feedbk | New York City |
 | Fri, 23 Apr 2027 | Central Florida Fairgrounds | Florida |
 
@@ -26,4 +27,4 @@ AG (NYC) is a house and disco artist based in United States of America, with 54 
 
 Alex Raouf, Tone Troy, Omar Ludwig
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/agnyc/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/agnyc/)*

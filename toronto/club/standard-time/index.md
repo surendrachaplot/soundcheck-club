@@ -1,6 +1,6 @@
 # Standard Time
 
-Standard Time is a music venue in Toronto with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Paranoid London (live), TONY PRICE and Guthrie presented by Standard Time x Ferias " on Fri, 4 Dec 2026.
+Standard Time is a music venue in Toronto with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Paranoid London (live), TONY PRICE and Guthrie presented by Standard Time x Ferias " on Fri, 4 Dec 2026.
 
 Standard Time is a music venue in Toronto listed on soundcheck. 7 upcoming gigs, with line-ups including Adrian Sherwood, Afrique Like Me, Ciel and Darwin and 2 more. See dates, start times and who's playing. 165 Geary Ave Toronto, ON M6H 2B8, Canada.
 
@@ -20,4 +20,4 @@ Standard Time is a music venue in Toronto listed on soundcheck. 7 upcoming gigs,
 
 165 Geary Ave Toronto, ON M6H 2B8, Canada, Toronto
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/standard-time/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/standard-time/)*

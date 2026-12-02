@@ -1,6 +1,6 @@
 # Marina Lović
 
-Marina Lović is a Club and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
+Marina Lović is a Club and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
 
 Marina Lović is a club and downtempo artist based in Australia, with 3 gigs on soundcheck across London. Often billed alongside Dolce Verde, Harri Pepper and Neidex. Next up: The Cause, London on Sat 5 Dec.
 
@@ -19,4 +19,4 @@ Marina Lović is a club and downtempo artist based in Australia, with 3 gigs on 
 
 Dolce Verde, Harri Pepper, Neidex
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marinalovic/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marinalovic/)*

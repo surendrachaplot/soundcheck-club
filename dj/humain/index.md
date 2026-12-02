@@ -1,6 +1,6 @@
 # Humain
 
-Humain is a Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Klub K4, Ljubljana on Fri, 11 Dec 2026.
+Humain is a Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Klub K4, Ljubljana on Fri, 11 Dec 2026.
 
 Humain is a techno artist based in Poland, with 3 gigs on soundcheck across Gdansk, Ljubljana and Warsaw. Often billed alongside Danté, Marcal and Brtinzz. Next up: Klub K4, Ljubljana on Fri 11 Dec.
 
@@ -16,4 +16,4 @@ Humain is a techno artist based in Poland, with 3 gigs on soundcheck across Gdan
 
 Danté, Marcal, Brtinzz
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/humain/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/humain/)*

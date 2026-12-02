@@ -1,13 +1,14 @@
 # Rob (NL)
 
-Rob (NL) is a Gabber and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Het Sieraad, Amsterdam on Sat, 20 Feb 2027.
+Rob (NL) is a Gabber and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri, 25 Dec 2026.
 
-Rob (NL) is a gabber and tech house artist based in Netherlands, with 4 gigs on soundcheck across Amsterdam, Beijing, Medellin and Sheffield. Often billed alongside Alexander Koning, BABA (SA) and Buzz Fuzz. Next up: Het Sieraad, Amsterdam on Sat 20 Feb.
+Rob (NL) is a gabber and hardcore artist based in Netherlands, with 5 gigs on soundcheck across Amsterdam, Beijing, Frankfurt and Medellin and 1 more. Often billed alongside Alexander Koning, Angerfist and BABA (SA). Next up: P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri 25 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 25 Dec 2026 | P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt | Frankfurt |
 | Sat, 20 Feb 2027 | Het Sieraad | Amsterdam |
 
 ## Recently played
@@ -18,6 +19,6 @@ Rob (NL) is a gabber and tech house artist based in Netherlands, with 4 gigs on 
 
 ## Shares bills with
 
-Alexander Koning, BABA (SA), Buzz Fuzz
+Alexander Koning, Angerfist, BABA (SA)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rob-nl/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rob-nl/)*

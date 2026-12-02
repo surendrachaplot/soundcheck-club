@@ -1,6 +1,6 @@
 # MAGIS
 
-MAGIS is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Radio Radio, Amsterdam on Sat, 19 Dec 2026.
+MAGIS is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Radio Radio, Amsterdam on Sat, 19 Dec 2026.
 
 MAGIS is a house and techno artist based in Netherlands, with 8 gigs on soundcheck across Amsterdam, Bali, Singapore and The Hague. Often billed alongside AUTOFLOWER, Benny2 and Berkan V8. Next up: Radio Radio, Amsterdam on Sat 19 Dec.
 
@@ -24,4 +24,4 @@ MAGIS is a house and techno artist based in Netherlands, with 8 gigs on soundche
 
 AUTOFLOWER, Benny2, Berkan V8
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/magis/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/magis/)*

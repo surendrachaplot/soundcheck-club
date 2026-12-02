@@ -1,6 +1,6 @@
 # PKH Warehouse
 
-PKH Warehouse is a music venue in Berlin with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "(FREE ENTRY) ILLEGAL " on Sat, 5 Dec 2026.
+PKH Warehouse is a music venue in Berlin with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "(FREE ENTRY) ILLEGAL " on Sat, 5 Dec 2026.
 
 PKH Warehouse is a music venue in Berlin listed on soundcheck. 5 upcoming gigs, with line-ups including August Kind, Bäggy, cell1 and DJ Dings and 2 more. See dates, start times and who's playing.
 
@@ -14,4 +14,4 @@ PKH Warehouse is a music venue in Berlin listed on soundcheck. 5 upcoming gigs, 
 | Sat, 19 Dec 2026 | NOVO x DKJ im Warehouse | Bäggy, Solink, Wi5dom, ZweiE |
 | Thu, 31 Dec 2026 | A VERY VERY GAY NEW YEAR'S EVE |  |
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/pkh-warehouse/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/pkh-warehouse/)*

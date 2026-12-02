@@ -1,6 +1,6 @@
 # MUTO (2)
 
-MUTO (2) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Numm, Tokyo on Fri, 25 Dec 2026.
+MUTO (2) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Numm, Tokyo on Fri, 25 Dec 2026.
 
 MUTO is a house and techno artist based in Singapore, with 37 gigs on soundcheck across Hong Kong, Seoul, Singapore and Tokyo. Often billed alongside Toppings, Bongomann and Daryl Knows. Next up: Numm, Tokyo on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ MUTO is a house and techno artist based in Singapore, with 37 gigs on soundcheck
 
 Toppings, Bongomann, Daryl Knows
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/muto-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/muto-2/)*

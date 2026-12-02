@@ -1,6 +1,6 @@
 # TBA - Seattle
 
-TBA - Seattle is a music venue in Seattle with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "POLARITY ❅ A Winter Gathering" on Fri, 11 Dec 2026.
+TBA - Seattle is a music venue in Seattle with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "POLARITY ❅ A Winter Gathering" on Fri, 11 Dec 2026.
 
 TBA - Seattle is a music venue in Seattle listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ TBA - Seattle is a music venue in Seattle listed on soundcheck. 1 upcoming gig. 
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | POLARITY ❅ A Winter Gathering |  |
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/seattle/club/tba-seattle/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/seattle/club/tba-seattle/)*

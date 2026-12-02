@@ -1,17 +1,18 @@
 # Alma Libre
 
-Alma Libre is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Sat, 21 Nov 2026. Next at Temple Athens, Athens on Sat, 21 Nov 2026.
+Alma Libre is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at IT Athens, Athens on Fri, 11 Dec 2026.
 
-Alma Libre is a techno and trance artist based in Greece, with 5 gigs on soundcheck across Athens. Often billed alongside Imperium, MATEA and MVRU. Next up: Temple Athens, Athens on Sat 21 Nov.
+Alma Libre is a techno and trance artist based in Greece, with 6 gigs on soundcheck across Athens. Often billed alongside Imperium, MATEA and MVRU. Next up: IT Athens, Athens on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 21 Nov 2026 | Temple Athens | Athens |
+| Fri, 11 Dec 2026 | IT Athens | Athens |
 
 ## Recently played
 
+- Temple Athens, Athens · Sat, 21 Nov 2026
 - TBA - Athens, Athens · Sat, 26 Sept 2026
 - AUX Club, Athens · Fri, 25 Sept 2026
 - TBA - GLYFADA AREA, Athens · Sat, 18 Jul 2026
@@ -21,4 +22,4 @@ Alma Libre is a techno and trance artist based in Greece, with 5 gigs on soundch
 
 Imperium, MATEA, MVRU
 
-*Updated Sat, 21 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/almalibre/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/almalibre/)*

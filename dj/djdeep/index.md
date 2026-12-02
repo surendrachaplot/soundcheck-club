@@ -1,6 +1,6 @@
 # DJ Deep
 
-DJ Deep is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+DJ Deep is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
 DJ Deep is a house and techno artist based in France, with 94 gigs on soundcheck across Amsterdam, Athens, Bangkok and Barcelona and 30 more. Often billed alongside Kerri Chandler, DJ Reas and Chez Damier. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
@@ -28,4 +28,4 @@ DJ Deep is a house and techno artist based in France, with 94 gigs on soundcheck
 
 Kerri Chandler, DJ Reas, Chez Damier
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdeep/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdeep/)*

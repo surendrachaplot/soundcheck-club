@@ -1,6 +1,6 @@
 # BAUGRUPPE90
 
-BAUGRUPPE90 is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Den Anden Side, Copenhagen on Fri, 4 Dec 2026.
+BAUGRUPPE90 is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Den Anden Side, Copenhagen on Fri, 4 Dec 2026.
 
 BAUGRUPPE90 is a techno and house artist based in Germany, with 192 gigs on soundcheck across Aberdeen, Adelaide, Amsterdam and Antwerp and 62 more. Often billed alongside EliaHaze, DJ Babyblade and ferrari rot. Next up: Den Anden Side, Copenhagen on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ BAUGRUPPE90 is a techno and house artist based in Germany, with 192 gigs on soun
 
 EliaHaze, DJ Babyblade, ferrari rot
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baugruppe90/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baugruppe90/)*

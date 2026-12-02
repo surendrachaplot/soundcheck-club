@@ -1,6 +1,6 @@
 # Cy Space
 
-Cy Space is a music venue in Melbourne with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Acid Chess Club End of Year Bonanza" on Fri, 18 Dec 2026.
+Cy Space is a music venue in Melbourne with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Acid Chess Club End of Year Bonanza" on Fri, 18 Dec 2026.
 
 Cy Space is a music venue in Melbourne listed on soundcheck. 1 upcoming gig, with line-ups including Bby Cass. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Cy Space is a music venue in Melbourne listed on soundcheck. 1 upcoming gig, wit
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Acid Chess Club End of Year Bonanza | Bby Cass |
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/cy-space/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/cy-space/)*

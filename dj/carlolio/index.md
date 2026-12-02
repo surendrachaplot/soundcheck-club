@@ -1,6 +1,6 @@
 # Carlo Lio
 
-Carlo Lio is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Toronto on Sat, 12 Dec 2026.
+Carlo Lio is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Toronto on Sat, 12 Dec 2026.
 
 Carlo Lio is a techno and tech house artist based in Canada, with 51 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Bogotá and 14 more. Often billed alongside Nathan Barato, Lexlay and Anthony Attalla. Next up: TBA, Toronto on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Carlo Lio is a techno and tech house artist based in Canada, with 51 gigs on sou
 
 Nathan Barato, Lexlay, Anthony Attalla
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlolio/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlolio/)*

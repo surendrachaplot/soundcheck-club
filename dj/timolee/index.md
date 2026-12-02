@@ -1,6 +1,6 @@
 # Timo Lee
 
-Timo Lee is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bar  Milagro, New York City on Thu, 10 Dec 2026.
+Timo Lee is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar  Milagro, New York City on Thu, 10 Dec 2026.
 
 Timo Lee is a house and disco artist based in United States of America, with 120 gigs on soundcheck across Los Angeles, Mexico City, Miami and New York City and 5 more. Often billed alongside Yurk, Carozilla and Diskonnected. Next up: Bar  Milagro, New York City on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Timo Lee is a house and disco artist based in United States of America, with 120
 
 Yurk, Carozilla, Diskonnected
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/timolee/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/timolee/)*

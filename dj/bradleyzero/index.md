@@ -1,14 +1,15 @@
 # Bradley Zero
 
-Bradley Zero is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Are You Affiliated, Newcastle on Sat, 5 Dec 2026.
+Bradley Zero is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Are You Affiliated, Newcastle on Sat, 5 Dec 2026.
 
-Bradley Zero is a house and techno artist based in United Kingdom, with 233 gigs on soundcheck across Amsterdam, Austin, Bali and Bangkok and 61 more. Often billed alongside MLE (UK), Moxie and Sally C. Next up: Are You Affiliated, Newcastle on Sat 5 Dec.
+Bradley Zero is a house and techno artist based in United Kingdom, with 234 gigs on soundcheck across Amsterdam, Austin, Bali and Bangkok and 61 more. Often billed alongside MLE (UK), Moxie and Sally C. Next up: Are You Affiliated, Newcastle on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Are You Affiliated | Newcastle |
+| Sat, 27 Feb 2027 | Holme Garden | Sydney |
 | Fri, 26 Mar 2027 | TBA - Eagle Ridge Event Park, Tallarook | Victoria |
 
 ## Recently played
@@ -26,4 +27,4 @@ Bradley Zero is a house and techno artist based in United Kingdom, with 233 gigs
 
 MLE (UK), Moxie, Sally C
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bradleyzero/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bradleyzero/)*

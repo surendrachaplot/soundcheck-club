@@ -1,13 +1,14 @@
 # YUVIE
 
-YUVIE is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Saloon, Tokyo on Sun, 6 Dec 2026.
+YUVIE is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Sat, 5 Dec 2026.
 
-YUVIE is a techno and house artist based in Japan, with 191 gigs on soundcheck across Okinawa, Osaka, Seoul and Taipei and 1 more. Often billed alongside r1ku, kengotaki and SAMO (JP). Next up: Saloon, Tokyo on Sun 6 Dec.
+YUVIE is a techno and house artist based in Japan, with 192 gigs on soundcheck across Okinawa, Osaka, Seoul and Taipei and 1 more. Often billed alongside r1ku, kengotaki and SAMO (JP). Next up: WOMB, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | WOMB | Tokyo |
 | Sun, 6 Dec 2026 | Saloon | Tokyo |
 | Fri, 11 Dec 2026 | Enter Shibuya | Tokyo |
 | Sat, 19 Dec 2026 | Circus Tokyo | Tokyo |
@@ -28,4 +29,4 @@ YUVIE is a techno and house artist based in Japan, with 191 gigs on soundcheck a
 
 r1ku, kengotaki, SAMO (JP)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuvie/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuvie/)*

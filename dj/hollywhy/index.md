@@ -1,6 +1,6 @@
 # Holly Why
 
-Holly Why is a Minimal and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Cellar, London on Fri, 4 Dec 2026.
+Holly Why is a Minimal and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cellar, London on Fri, 4 Dec 2026.
 
 Holly Why is a minimal and house artist based in United Kingdom, with 37 gigs on soundcheck across Berlin, Birmingham, Leeds and Liverpool and 3 more. Often billed alongside Damian Nova, Josh Demello and Kearun. Next up: Cellar, London on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Holly Why is a minimal and house artist based in United Kingdom, with 37 gigs on
 
 Damian Nova, Josh Demello, Kearun
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hollywhy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hollywhy/)*

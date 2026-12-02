@@ -1,14 +1,15 @@
 # Lewis Cancut
 
-Lewis Cancut is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Revolver Upstairs, Melbourne on Sat, 5 Dec 2026.
+Lewis Cancut is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Revolver Upstairs, Melbourne on Sat, 5 Dec 2026.
 
-Lewis Cancut is a house and techno artist based in Australia, with 104 gigs on soundcheck across Melbourne and Sydney. Often billed alongside Kovac, 3rd Orbit and Hysteric. Next up: Revolver Upstairs, Melbourne on Sat 5 Dec.
+Lewis Cancut is a house and techno artist based in Australia, with 105 gigs on soundcheck across Melbourne and Sydney. Often billed alongside Kovac, 3rd Orbit and Hysteric. Next up: Revolver Upstairs, Melbourne on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Revolver Upstairs | Melbourne |
+| Sat, 12 Dec 2026 | Revolver Upstairs | Melbourne |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Lewis Cancut is a house and techno artist based in Australia, with 104 gigs on s
 
 Kovac, 3rd Orbit, Hysteric
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lewiscancut/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lewiscancut/)*

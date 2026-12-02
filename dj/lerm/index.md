@@ -1,6 +1,6 @@
 # LERM
 
-LERM is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Toldi Klub, Budapest on Fri, 11 Dec 2026.
+LERM is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Toldi Klub, Budapest on Fri, 11 Dec 2026.
 
 LERM is a house and techno artist based in Hungary, with 22 gigs on soundcheck across Auckland, Barcelona, Budapest and Mexico City and 2 more. Often billed alongside Secret Factory, Sobek and DJ Rush. Next up: Toldi Klub, Budapest on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ LERM is a house and techno artist based in Hungary, with 22 gigs on soundcheck a
 
 Secret Factory, Sobek, DJ Rush
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lerm/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lerm/)*

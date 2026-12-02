@@ -1,6 +1,6 @@
 # Shredder (2)
 
-Shredder (2) is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at John Doe, Amsterdam on Wed, 2 Dec 2026.
+Shredder (2) is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at John Doe, Amsterdam on Wed, 2 Dec 2026.
 
 Shredder is a techno artist based in Ukraine, with 6 gigs on soundcheck across Amsterdam. Often billed alongside RAKKATACK, ADRIELY and Aztlan Zidonia. Next up: John Doe, Amsterdam on Wed 2 Dec.
 
@@ -22,4 +22,4 @@ Shredder is a techno artist based in Ukraine, with 6 gigs on soundcheck across A
 
 RAKKATACK, ADRIELY, Aztlan Zidonia
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shredder-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shredder-2/)*

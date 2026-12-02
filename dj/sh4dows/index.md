@@ -1,6 +1,6 @@
 # sh4dows
 
-sh4dows is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Trans-Pecos, New York City on Fri, 4 Dec 2026.
+sh4dows is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Trans-Pecos, New York City on Fri, 4 Dec 2026.
 
 sh4dows is a trance and techno artist, with 18 gigs on soundcheck across London, New York City, Philadelphia and Tokyo. Often billed alongside Astral_Dejection, moistbreezy and THELIMITDOESNOTEXIST. Next up: Trans-Pecos, New York City on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ sh4dows is a trance and techno artist, with 18 gigs on soundcheck across London,
 
 Astral_Dejection, moistbreezy, THELIMITDOESNOTEXIST
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sh4dows/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sh4dows/)*

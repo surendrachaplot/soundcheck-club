@@ -1,6 +1,6 @@
 # Neutrino
 
-Neutrino is a Garage and Pop artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Quarters, Brighton on Sat, 27 Feb 2027.
+Neutrino is a Garage and Pop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Quarters, Brighton on Sat, 27 Feb 2027.
 
 Neutrino is a garage and pop artist based in United Kingdom, with 13 gigs on soundcheck across Birmingham, Brighton, Leeds and London. Often billed alongside Oxide, Matt Jam Lamont and Artful Dodger. Next up: Quarters, Brighton on Sat 27 Feb.
 
@@ -25,4 +25,4 @@ Neutrino is a garage and pop artist based in United Kingdom, with 13 gigs on sou
 
 Oxide, Matt Jam Lamont, Artful Dodger
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neutrino/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neutrino/)*

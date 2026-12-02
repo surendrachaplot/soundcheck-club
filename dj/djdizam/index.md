@@ -1,6 +1,6 @@
 # Dj Dizam
 
-Dj Dizam is a Hip-Hop and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Salón Obregón (Alvaro Obregón 291, Roma Norte), Mexico City on Fri, 4 Dec 2026.
+Dj Dizam is a Hip-Hop and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Salón Obregón (Alvaro Obregón 291, Roma Norte), Mexico City on Fri, 4 Dec 2026.
 
 Dj Dizam is a hip-hop and house artist based in United States of America, with 79 gigs on soundcheck across Mexico City and New York City. Often billed alongside Black Daria, LOVERGRL and Tchakomi. Next up: TBA - Salón Obregón (Alvaro Obregón 291, Roma Norte), Mexico City on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Dj Dizam is a hip-hop and house artist based in United States of America, with 7
 
 Black Daria, LOVERGRL, Tchakomi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdizam/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdizam/)*

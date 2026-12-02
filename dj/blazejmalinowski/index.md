@@ -1,6 +1,6 @@
 # Blazej Malinowski
 
-Blazej Malinowski is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ciało, Wroclaw on Sat, 5 Dec 2026.
+Blazej Malinowski is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ciało, Wroclaw on Sat, 5 Dec 2026.
 
 Blazej Malinowski is a techno and club artist based in Poland, with 87 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Budapest and 23 more. Often billed alongside dtekk, Kovvalsky and Aetha. Next up: Ciało, Wroclaw on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Blazej Malinowski is a techno and club artist based in Poland, with 87 gigs on s
 
 dtekk, Kovvalsky, Aetha
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blazejmalinowski/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blazejmalinowski/)*

@@ -1,13 +1,14 @@
 # DJ Tennis
 
-DJ Tennis is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Thu, 3 Dec 2026.
+DJ Tennis is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Space Miami, Miami on Wed, 2 Dec 2026.
 
-DJ Tennis is a house and techno artist based in Italy, with 345 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Austin and 72 more. Often billed alongside Carlita, Seth Troxler and Chloé Caillet. Next up: Factory Town, Miami on Thu 3 Dec.
+DJ Tennis is a house and techno artist based in Italy, with 346 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Austin and 72 more. Often billed alongside Carlita, Seth Troxler and Chloé Caillet. Next up: Club Space Miami, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 2 Dec 2026 | Club Space Miami | Miami |
 | Thu, 3 Dec 2026 | Factory Town | Miami |
 | Fri, 11 Dec 2026 | Zumana Bali | Bali |
 | Sat, 12 Dec 2026 | 宀 Club | Hong Kong |
@@ -31,4 +32,4 @@ DJ Tennis is a house and techno artist based in Italy, with 345 gigs on soundche
 
 Carlita, Seth Troxler, Chloé Caillet
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djtennis/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djtennis/)*

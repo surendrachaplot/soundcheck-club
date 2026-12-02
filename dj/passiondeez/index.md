@@ -1,13 +1,14 @@
 # Passion DEEZ
 
-Passion DEEZ is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Sat, 26 Dec 2026.
+Passion DEEZ is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
 
-Passion DEEZ is a house and garage artist based in Zimbabwe, with 97 gigs on soundcheck across Amsterdam, Rotterdam, The Hague and Utrecht. Often billed alongside Deez, Cinnaman and Dengdeng. Next up: SISSI'S Amsterdam, Amsterdam on Sat 26 Dec.
+Passion DEEZ is a house and garage artist based in Zimbabwe, with 98 gigs on soundcheck across Amsterdam, Rotterdam, The Hague and Utrecht. Often billed alongside Deez, Cinnaman and Dengdeng. Next up: Skatecafe, Amsterdam on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Skatecafe | Amsterdam |
 | Sat, 26 Dec 2026 | SISSI'S Amsterdam | Amsterdam |
 
 ## Recently played
@@ -25,4 +26,4 @@ Passion DEEZ is a house and garage artist based in Zimbabwe, with 97 gigs on sou
 
 Deez, Cinnaman, Dengdeng
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/passiondeez/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/passiondeez/)*

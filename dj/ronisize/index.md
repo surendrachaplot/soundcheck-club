@@ -1,6 +1,6 @@
 # Roni Size
 
-Roni Size is a Drum & Bass and Jungle artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Komedia Bath, West-wales on Fri, 18 Dec 2026.
+Roni Size is a Drum & Bass and Jungle artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Komedia Bath, West-wales on Fri, 18 Dec 2026.
 
 Roni Size is a drum & bass and jungle artist based in United Kingdom, with 93 gigs on soundcheck across Adelaide, Amsterdam, Atlanta and Auckland and 40 more. Often billed alongside Grooverider, LTJ Bukem and Fabio. Next up: Komedia Bath, West Wales on Fri 18 Dec.
 
@@ -32,4 +32,4 @@ Roni Size is a drum & bass and jungle artist based in United Kingdom, with 93 gi
 
 Grooverider, LTJ Bukem, Fabio
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ronisize/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ronisize/)*

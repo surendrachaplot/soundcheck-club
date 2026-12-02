@@ -1,6 +1,6 @@
 # DJ Business (2)
 
-DJ Business (2) is a House and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at elipamanoke, Leipzig on Fri, 4 Dec 2026.
+DJ Business (2) is a House and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Fri, 4 Dec 2026.
 
 DJ Business is a house and bass artist based in Germany, with 64 gigs on soundcheck across Basel, Bavaria, Berlin and Cologne and 10 more. Often billed alongside Wall Ra, Carl Hang and Sophti. Next up: elipamanoke, Leipzig on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ DJ Business is a house and bass artist based in Germany, with 64 gigs on soundch
 
 Wall Ra, Carl Hang, Sophti
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djbusiness-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djbusiness-2/)*

@@ -1,6 +1,6 @@
 # Juan Sanchez
 
-Juan Sanchez is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Waterhouse Studios, Amsterdam on Thu, 31 Dec 2026.
+Juan Sanchez is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Waterhouse Studios, Amsterdam on Thu, 31 Dec 2026.
 
 Juan Sanchez is a techno and house artist based in Netherlands, with 23 gigs on soundcheck across Amsterdam, Barcelona, Mexico City and Porto and 2 more. Often billed alongside Lobster (NL), Anouschka and Ben Sims. Next up: Waterhouse Studios, Amsterdam on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Juan Sanchez is a techno and house artist based in Netherlands, with 23 gigs on 
 
 Lobster (NL), Anouschka, Ben Sims
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juansanchez/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juansanchez/)*

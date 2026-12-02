@@ -1,8 +1,8 @@
 # DJ S (UK)
 
-DJ S (UK) is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Studio 338, London on Sat, 5 Dec 2026.
+DJ S (UK) is a Tech House and House artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio 338, London on Sat, 5 Dec 2026.
 
-DJ S (UK) is a house and tech house artist based in United Kingdom, with 186 gigs on soundcheck across Amsterdam, Athens, Bangkok and Belfast and 33 more. Often billed alongside Shenin Amara, Jerome Six and JAYDAA. Next up: Studio 338, London on Sat 5 Dec.
+DJ S (UK) is a tech house and house artist based in United Kingdom, with 188 gigs on soundcheck across Amsterdam, Athens, Bangkok and Belfast and 33 more. Often billed alongside Shenin Amara, Jerome Six and JAYDAA. Next up: Studio 338, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,8 +10,10 @@ DJ S (UK) is a house and tech house artist based in United Kingdom, with 186 gig
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Studio 338 | London |
 | Sat, 5 Dec 2026 | Club (o)Utopos | Chubu |
+| Sat, 5 Dec 2026 | HVEN | Tokyo |
 | Thu, 31 Dec 2026 | Clock Factory | Bristol |
 | Thu, 31 Dec 2026 | Egg London | London |
+| Fri, 15 Jan 2027 | Fire & Lightbox | London |
 | Fri, 29 Jan 2027 | fabric | London |
 | Thu, 19 Aug 2027 | Beach Neukölln | Berlin |
 
@@ -30,4 +32,4 @@ DJ S (UK) is a house and tech house artist based in United Kingdom, with 186 gig
 
 Shenin Amara, Jerome Six, JAYDAA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djs-uk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djs-uk/)*

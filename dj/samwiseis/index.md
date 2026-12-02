@@ -1,13 +1,14 @@
 # Samwise (IS)
 
-Samwise (IS) is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Hellissandur, Iceland, Iceland on Thu, 12 Aug 2027.
+Samwise (IS) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Toekomstmuziek, Amsterdam on Fri, 4 Dec 2026.
 
-Samwise (IS) is a techno artist based in Iceland, with 12 gigs on soundcheck across Amsterdam, Bogotá and Iceland. Often billed alongside Gino Lightner, Robin Hastings and Shylodelic. Next up: Hellissandur, Iceland, Iceland on Thu 12 Aug.
+Samwise (IS) is a techno and house artist based in Iceland, with 13 gigs on soundcheck across Amsterdam, Bogotá and Iceland. Often billed alongside Gino Lightner, Robin Hastings and Shylodelic. Next up: Toekomstmuziek, Amsterdam on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Toekomstmuziek | Amsterdam |
 | Thu, 12 Aug 2027 | Hellissandur, Iceland | Iceland |
 
 ## Recently played
@@ -25,4 +26,4 @@ Samwise (IS) is a techno artist based in Iceland, with 12 gigs on soundcheck acr
 
 Gino Lightner, Robin Hastings, Shylodelic
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samwiseis/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samwiseis/)*

@@ -1,6 +1,6 @@
 # Vannesa Gnz
 
-Vannesa Gnz is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sonorama, Medellin on Sat, 5 Dec 2026.
+Vannesa Gnz is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sonorama, Medellin on Sat, 5 Dec 2026.
 
 Vannesa Gnz is a techno and house artist based in Colombia, with 109 gigs on soundcheck across Barcelona, Madrid and Medellin. Often billed alongside Juli Monsalve, Deraout and Andres Gil. Next up: Sonorama, Medellin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Vannesa Gnz is a techno and house artist based in Colombia, with 109 gigs on sou
 
 Juli Monsalve, Deraout, Andres Gil
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vannesagnz/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vannesagnz/)*

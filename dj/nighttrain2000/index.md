@@ -1,6 +1,6 @@
 # Nighttrain2000
 
-Nighttrain2000 is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 工gong, Chengdu on Sat, 5 Dec 2026.
+Nighttrain2000 is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 工gong, Chengdu on Sat, 5 Dec 2026.
 
 Nighttrain2000 is a bass and techno artist based in China, with 40 gigs on soundcheck across Beijing, Chengdu and Shanghai. Often billed alongside SeventyMaos, 10000 (CN) and Sonicare. Next up: 工gong, Chengdu on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Nighttrain2000 is a bass and techno artist based in China, with 40 gigs on sound
 
 SeventyMaos, 10000 (CN), Sonicare
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nighttrain2000/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nighttrain2000/)*

@@ -1,14 +1,15 @@
 # Tekk
 
-Tekk is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at M-BIA, Berlin on Fri, 4 Dec 2026.
+Tekk is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at M-BIA, Berlin on Fri, 4 Dec 2026.
 
-Tekk is a techno and hardcore artist based in Slovakia, with 22 gigs on soundcheck across Berlin, Frankfurt, Leipzig and Münster. Often billed alongside Techno Frühstück, A² and Bass. Next up: M-BIA, Berlin on Fri 4 Dec.
+Tekk is a techno and hardcore artist based in Slovakia, with 23 gigs on soundcheck across Berlin, Frankfurt, Leipzig and Münster. Often billed alongside Techno Frühstück, A² and Bass. Next up: M-BIA, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | M-BIA | Berlin |
+| Fri, 25 Dec 2026 | P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt | Frankfurt |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Tekk is a techno and hardcore artist based in Slovakia, with 22 gigs on soundche
 
 Techno Frühstück, A², Bass
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tekk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tekk/)*

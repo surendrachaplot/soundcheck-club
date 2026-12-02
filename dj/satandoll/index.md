@@ -1,6 +1,6 @@
 # satandoll
 
-satandoll is a Footwork and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Fri, 18 Dec 2026.
+satandoll is a Footwork and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Fri, 18 Dec 2026.
 
 satandoll is a footwork and club artist based in United States of America, with 31 gigs on soundcheck across New York City and San Francisco/Oakland. Often billed alongside DJ Fat Frog, dj 5spice and AG. Next up: F8 1192 Folsom, San Francisco/Oakland on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ satandoll is a footwork and club artist based in United States of America, with 
 
 DJ Fat Frog, dj 5spice, AG (1)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/satandoll/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/satandoll/)*

@@ -1,14 +1,15 @@
 # Illsee
 
-Illsee is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Doop, Shanghai on Sat, 5 Dec 2026.
+Illsee is a Techno and EBM artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Doop, Shanghai on Sat, 5 Dec 2026.
 
-Illsee is a techno and ebm artist based in China, with 95 gigs on soundcheck across Beijing, Shanghai and Shenzhen. Often billed alongside chuan, Simon Frank and DJ EBP. Next up: Doop, Shanghai on Sat 5 Dec.
+Illsee is a techno and ebm artist based in China, with 96 gigs on soundcheck across Beijing, Shanghai and Shenzhen. Often billed alongside chuan, Simon Frank and DJ EBP. Next up: Doop, Shanghai on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Doop | Shanghai |
+| Fri, 11 Dec 2026 | Doop | Shanghai |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Illsee is a techno and ebm artist based in China, with 95 gigs on soundcheck acr
 
 chuan, Simon Frank, DJ EBP
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/illsee/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/illsee/)*

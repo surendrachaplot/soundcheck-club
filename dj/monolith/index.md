@@ -1,6 +1,6 @@
 # Monolith
 
-Monolith is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Débris, Tokyo on Tue, 22 Dec 2026.
+Monolith is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Débris, Tokyo on Tue, 22 Dec 2026.
 
 Monolith is a techno and acid artist based in Germany, with 7 gigs on soundcheck across Barcelona, Dortmund / Essen, Manchester and Tokyo. Often billed alongside Annechoic, Chino and Linja. Next up: Débris, Tokyo on Tue 22 Dec.
 
@@ -23,4 +23,4 @@ Monolith is a techno and acid artist based in Germany, with 7 gigs on soundcheck
 
 Annechoic, Chino, Linja
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/monolith/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/monolith/)*

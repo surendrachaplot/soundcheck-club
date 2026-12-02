@@ -1,6 +1,6 @@
 # Joi L.F
 
-Joi L.F is a Bass and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Grub Records, Sheffield on Fri, 4 Dec 2026.
+Joi L.F is a Bass and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Grub Records, Sheffield on Fri, 4 Dec 2026.
 
 Joi L.F is a bass and house artist based in United Kingdom, with 7 gigs on soundcheck across North and Sheffield. Often billed alongside Ol.G, Esmé and Nonna Fab. Next up: Grub Records, Sheffield on Fri 4 Dec.
 
@@ -23,4 +23,4 @@ Joi L.F is a bass and house artist based in United Kingdom, with 7 gigs on sound
 
 Ol.G, Esmé, Nonna Fab
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joil.f/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joil.f/)*

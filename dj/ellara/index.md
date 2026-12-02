@@ -1,6 +1,6 @@
 # Ellara
 
-Ellara is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Vancouver on Sat, 26 Dec 2026.
+Ellara is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Vancouver on Sat, 26 Dec 2026.
 
 Ellara is a techno and drum & bass artist based in Canada, with 7 gigs on soundcheck across Calgary and Vancouver. Often billed alongside Fizch, DK PAU and Eddie Santini. Next up: TBA, Vancouver on Sat 26 Dec.
 
@@ -23,4 +23,4 @@ Ellara is a techno and drum & bass artist based in Canada, with 7 gigs on soundc
 
 Fizch, DK PAU, Eddie Santini
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ellara/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ellara/)*

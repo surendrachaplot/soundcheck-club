@@ -1,6 +1,6 @@
 # Erika
 
-Erika is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 22 Jan 2027.
+Erika is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 22 Jan 2027.
 
 Erika is a techno and acid artist, with 129 gigs on soundcheck across Amsterdam, Baltimore, Beijing and Berlin and 29 more. Often billed alongside BMG, Mike Servito and Derek Plaslaiko. Next up: Tresor / Globus, Berlin on Fri 22 Jan.
 
@@ -27,4 +27,4 @@ Erika is a techno and acid artist, with 129 gigs on soundcheck across Amsterdam,
 
 BMG, Mike Servito, Derek Plaslaiko
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erika/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erika/)*

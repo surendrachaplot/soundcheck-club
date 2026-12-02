@@ -1,6 +1,6 @@
 # FU (JP)
 
-FU (JP) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at MIDNIGHT EAST, Tokyo on Sat, 12 Dec 2026.
+FU (JP) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at MIDNIGHT EAST, Tokyo on Sat, 12 Dec 2026.
 
 FU (JP) is a house and techno artist based in Japan, with 72 gigs on soundcheck across Bangkok, Guadalajara, Hamburg and Istanbul and 4 more. Often billed alongside Joe O, CHIDA and Hanzo Tono. Next up: MIDNIGHT EAST, Tokyo on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ FU (JP) is a house and techno artist based in Japan, with 72 gigs on soundcheck 
 
 Joe O, CHIDA, Hanzo Tono
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fu-jp/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fu-jp/)*

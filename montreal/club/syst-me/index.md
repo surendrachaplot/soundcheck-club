@@ -1,6 +1,6 @@
 # Système
 
-Système is a music venue in Montreal with 20 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Festival De La House" on Thu, 3 Dec 2026.
+Système is a music venue in Montreal with 20 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Festival De La House" on Thu, 3 Dec 2026.
 
 Système is a music venue in Montreal listed on soundcheck. 20 upcoming gigs, with line-ups including Akpossoul, Alina (MTL), Aram and Bwi-Bwi and 2 more. See dates, start times and who's playing. 7119 Saint Hubert, Montreal QC H2S2N1 Canada.
 
@@ -23,4 +23,4 @@ Système is a music venue in Montreal listed on soundcheck. 20 upcoming gigs, wi
 
 7119 Saint Hubert, Montreal QC H2S2N1 Canada, Montreal
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/syst-me/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/syst-me/)*

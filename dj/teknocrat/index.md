@@ -1,6 +1,6 @@
 # Teknocrat
 
-Teknocrat is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Mash House, Edinburgh on Fri, 18 Dec 2026.
+Teknocrat is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Mash House, Edinburgh on Fri, 18 Dec 2026.
 
 Teknocrat is a drum & bass and techno artist based in United Kingdom, with 25 gigs on soundcheck across Edinburgh. Often billed alongside Rodent, F:N (UK) and Pollyanna. Next up: The Mash House, Edinburgh on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Teknocrat is a drum & bass and techno artist based in United Kingdom, with 25 gi
 
 Rodent, F:N (UK), Pollyanna
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teknocrat/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teknocrat/)*

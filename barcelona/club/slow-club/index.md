@@ -1,8 +1,8 @@
 # Slow Club
 
-Slow Club is a music venue in Barcelona with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Deep, Tech, House by Navider" on Thu, 3 Dec 2026.
+Slow Club is a music venue in Barcelona with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Deep, Tech, House by Navider" on Thu, 3 Dec 2026.
 
-Slow Club is a music venue in Barcelona listed on soundcheck. 11 upcoming gigs, with line-ups including Frankie G, Marc Monton, Navider and Toni The Boss. See dates, start times and who's playing. Carrer de París, 186, 08036 Barcelona.
+Slow Club is a music venue in Barcelona listed on soundcheck. 12 upcoming gigs, with line-ups including Frankie G, Hermes Disco Eterno, Marc Monton and Navider and 1 more. See dates, start times and who's playing. Carrer de París, 186, 08036 Barcelona.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Slow Club is a music venue in Barcelona listed on soundcheck. 11 upcoming gigs, 
 
 Carrer de París, 186, 08036 Barcelona, Barcelona
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/slow-club/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/slow-club/)*

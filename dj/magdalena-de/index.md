@@ -1,6 +1,6 @@
 # Magdalena (DE)
 
-Magdalena (DE) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Fri, 4 Dec 2026.
+Magdalena (DE) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Fri, 4 Dec 2026.
 
 Magdalena (DE) is a techno and house artist based in Germany, with 56 gigs on soundcheck across Amsterdam, Barcelona, Belgrade and Berlin and 24 more. Often billed alongside Nina Kraviz, 19:26 and ALX. Next up: Factory Town, Miami on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Magdalena (DE) is a techno and house artist based in Germany, with 56 gigs on so
 
 Nina Kraviz, 19:26, ALX
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/magdalena-de/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/magdalena-de/)*

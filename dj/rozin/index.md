@@ -1,6 +1,6 @@
 # Rozin
 
-Rozin is a electronic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Golden Gate, Berlin on Sat, 12 Dec 2026.
+Rozin is a electronic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Gate, Berlin on Sat, 12 Dec 2026.
 
 Rozin is an electronic artist, with 20 gigs on soundcheck across Basel, Berlin and London. Often billed alongside Kahru, Jakob Seidensticker and Lenny Mailleau. Next up: Golden Gate, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Rozin is an electronic artist, with 20 gigs on soundcheck across Basel, Berlin a
 
 Kahru, Jakob Seidensticker, Lenny Mailleau
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rozin/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rozin/)*

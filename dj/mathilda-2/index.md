@@ -1,6 +1,6 @@
 # MATHILDA (2)
 
-MATHILDA (2) is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at SASS Music Club, Vienna on Fri, 11 Dec 2026.
+MATHILDA (2) is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SASS Music Club, Vienna on Fri, 11 Dec 2026.
 
 MATHILDA is a techno and house artist based in Germany, with 72 gigs on soundcheck across Berlin, Cologne, Hamburg and Hannover and 5 more. Often billed alongside Carluschka, DJ SPORTSCHUH and Talia Dorr. Next up: SASS Music Club, Vienna on Fri 11 Dec.
 
@@ -11,7 +11,7 @@ MATHILDA is a techno and house artist based in Germany, with 72 gigs on soundche
 | Fri, 11 Dec 2026 | SASS Music Club | Vienna |
 | Sat, 19 Dec 2026 | Kater | Berlin |
 | Fri, 25 Dec 2026 | Gewölbe | Cologne |
-| Fri, 26 Feb 2027 | WDM | Hannover |
+| Fri, 26 Feb 2027 | TBA | Hannover |
 
 ## Recently played
 
@@ -28,4 +28,4 @@ MATHILDA is a techno and house artist based in Germany, with 72 gigs on soundche
 
 Carluschka, DJ SPORTSCHUH, Talia Dorr
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mathilda-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mathilda-2/)*

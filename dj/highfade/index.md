@@ -1,6 +1,6 @@
 # High Fade
 
-High Fade is a Funk / Soul and Disco artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Green Door Store, Brighton, Brighton on Fri, 5 Feb 2027.
+High Fade is a Funk / Soul and Disco artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Green Door Store, Brighton, Brighton on Fri, 5 Feb 2027.
 
 High Fade is a funk / soul and disco artist based in United Kingdom, with 27 gigs on soundcheck across Barcelona, Birmingham, Brighton and Bristol and 9 more. Often billed alongside DJ Football, Dj Schnake and Eloi. Next up: The Green Door Store, Brighton, Brighton on Fri 5 Feb.
 
@@ -28,4 +28,4 @@ High Fade is a funk / soul and disco artist based in United Kingdom, with 27 gig
 
 DJ Football, Dj Schnake, Eloi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/highfade/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/highfade/)*

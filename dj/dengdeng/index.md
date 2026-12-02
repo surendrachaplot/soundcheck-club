@@ -1,6 +1,6 @@
 # Dengdeng
 
-Dengdeng is a Bass and UK Funky artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Sat, 26 Dec 2026.
+Dengdeng is a Bass and UK Funky artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Sat, 26 Dec 2026.
 
 Dengdeng is a bass and uk funky artist based in Netherlands, with 20 gigs on soundcheck across Amsterdam and Rotterdam. Often billed alongside Passion DEEZ, Deez and Cinnaman. Next up: SISSI'S Amsterdam, Amsterdam on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Dengdeng is a bass and uk funky artist based in Netherlands, with 20 gigs on sou
 
 Passion DEEZ, Deez, Cinnaman
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dengdeng/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dengdeng/)*

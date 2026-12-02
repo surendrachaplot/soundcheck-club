@@ -1,6 +1,6 @@
 # Club Vaag
 
-Club Vaag is a music venue in Antwerp with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Club Vaag invites Morgan Seatree" on Fri, 4 Dec 2026.
+Club Vaag is a music venue in Antwerp with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Club Vaag invites Morgan Seatree" on Fri, 4 Dec 2026.
 
 Club Vaag is a music venue in Antwerp listed on soundcheck. 6 upcoming gigs, with line-ups including Amalie, Andrew Cairns, GWELD and Ignez and 2 more. See dates, start times and who's playing. Rijnkaai 4 2000 Antwerpen.
 
@@ -19,4 +19,4 @@ Club Vaag is a music venue in Antwerp listed on soundcheck. 6 upcoming gigs, wit
 
 Rijnkaai 4 2000 Antwerpen, Antwerp
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/antwerp/club/club-vaag/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/antwerp/club/club-vaag/)*

@@ -1,8 +1,8 @@
 # Pablo Bozzi
 
-Pablo Bozzi is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 18 Dec 2026.
+Pablo Bozzi is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 18 Dec 2026.
 
-Pablo Bozzi is a techno and house artist based in Germany, with 252 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 74 more. Often billed alongside Phase Fatale, Jen Cardini and DJ Gigola. Next up: Berghain | Panorama Bar | Säule, Berlin on Fri 18 Dec.
+Pablo Bozzi is a techno and house artist based in Germany, with 253 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 74 more. Often billed alongside Phase Fatale, Jen Cardini and DJ Gigola. Next up: Berghain | Panorama Bar | Säule, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Pablo Bozzi is a techno and house artist based in Germany, with 252 gigs on soun
 | Fri, 18 Dec 2026 | Berghain / Panorama Bar / Säule | Berlin |
 | Sat, 19 Dec 2026 | Mondo | Madrid |
 | Thu, 31 Dec 2026 | fabric | London |
+| Fri, 19 Feb 2027 | Kult | Belgrade |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Pablo Bozzi is a techno and house artist based in Germany, with 252 gigs on soun
 
 Phase Fatale, Jen Cardini, DJ Gigola
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pablobozzi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pablobozzi/)*

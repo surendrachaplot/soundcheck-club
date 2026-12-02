@@ -1,6 +1,6 @@
 # Kimmingi
 
-Kimmingi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Paper, Seoul on Sat, 5 Dec 2026.
+Kimmingi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paper, Seoul on Sat, 5 Dec 2026.
 
 Kimmingi is a house and techno artist based in South Korea, with 121 gigs on soundcheck across Seoul. Often billed alongside JNS, Nolove and Nitecaps. Next up: Paper, Seoul on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Kimmingi is a house and techno artist based in South Korea, with 121 gigs on sou
 
 JNS, Nolove, Nitecaps
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kimmingi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kimmingi/)*

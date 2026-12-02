@@ -1,8 +1,8 @@
 # Maul (2)
 
-Maul (2) is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Geary Avenue Warehouse Project, Toronto on Sat, 19 Dec 2026.
+Maul (2) is a Techno and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Geary Avenue Warehouse Project, Toronto on Sat, 19 Dec 2026.
 
-Maul is a techno and hardcore artist based in Canada, with 22 gigs on soundcheck across Toronto. Often billed alongside KILL 9 1, R4TS and MVCHE. Next up: Geary Avenue Warehouse Project, Toronto on Sat 19 Dec.
+Maul is a techno and hardcore artist based in Canada, with 23 gigs on soundcheck across Toronto. Often billed alongside KILL 9 1, R4TS and MVCHE. Next up: Geary Avenue Warehouse Project, Toronto on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Maul is a techno and hardcore artist based in Canada, with 22 gigs on soundcheck
 | Sat, 19 Dec 2026 | Geary Avenue Warehouse Project | Toronto |
 | Thu, 31 Dec 2026 | TBA | Toronto |
 | Sat, 9 Jan 2027 | 821 Runnymede Rd | Toronto |
+| Sat, 6 Feb 2027 | TBA | Toronto |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Maul is a techno and hardcore artist based in Canada, with 22 gigs on soundcheck
 
 KILL 9 1, R4TS, MVCHE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maul-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maul-2/)*

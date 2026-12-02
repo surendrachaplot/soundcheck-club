@@ -1,6 +1,6 @@
 # ANSY
 
-ANSY is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Купе / Kupe, Sofia on Thu, 31 Dec 2026.
+ANSY is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Купе / Kupe, Sofia on Thu, 31 Dec 2026.
 
 ANSY is a techno and hardcore artist based in Bulgaria, with 8 gigs on soundcheck across Sofia. Often billed alongside LPG, Royal Flush and ALICE VR. Next up: Купе / Kupe, Sofia on Thu 31 Dec.
 
@@ -24,4 +24,4 @@ ANSY is a techno and hardcore artist based in Bulgaria, with 8 gigs on soundchec
 
 LPG (2), Royal Flush, ALICE VR
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ansy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ansy/)*

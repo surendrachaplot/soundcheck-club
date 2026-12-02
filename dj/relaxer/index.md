@@ -1,13 +1,14 @@
 # Relaxer
 
-Relaxer is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Nowadays, New York City on Thu, 10 Dec 2026.
+Relaxer is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mansions, New York City on Thu, 3 Dec 2026.
 
-Relaxer is a techno and experimental artist, with 68 gigs on soundcheck across Chicago, Krakow, Los Angeles and Montreal and 8 more. Often billed alongside aka-Sol, Kilbourne and Baby Leo. Next up: Nowadays, New York City on Thu 10 Dec.
+Relaxer is a techno and experimental artist, with 69 gigs on soundcheck across Chicago, Krakow, Los Angeles and Montreal and 8 more. Often billed alongside aka-Sol, Kilbourne and Baby Leo. Next up: Mansions, New York City on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | Mansions | New York City |
 | Thu, 10 Dec 2026 | Nowadays | New York City |
 
 ## Recently played
@@ -25,4 +26,4 @@ Relaxer is a techno and experimental artist, with 68 gigs on soundcheck across C
 
 aka-Sol, Kilbourne, Baby Leo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/relaxer/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/relaxer/)*

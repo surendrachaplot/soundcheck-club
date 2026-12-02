@@ -1,6 +1,6 @@
 # Q-BRA
 
-Q-BRA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at VFD, London on Sat, 5 Dec 2026.
+Q-BRA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at VFD, London on Sat, 5 Dec 2026.
 
 Q-BRA is a techno and house artist based in Turkey, with 18 gigs on soundcheck across Istanbul and London. Often billed alongside 4-i, Mx. Sür and birgay. Next up: VFD, London on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Q-BRA is a techno and house artist based in Turkey, with 18 gigs on soundcheck a
 
 4-i, Mx. Sür, birgay
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/q-bra/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/q-bra/)*

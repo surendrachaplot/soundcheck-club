@@ -1,6 +1,6 @@
 # Aurélie Schleger
 
-Aurélie Schleger is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Entrepôts Dominion, Montreal on Fri, 8 Jan 2027.
+Aurélie Schleger is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Entrepôts Dominion, Montreal on Fri, 8 Jan 2027.
 
 Aurélie Schleger is a techno and industrial artist based in France, with 14 gigs on soundcheck across Montreal. Often billed alongside Katamina, Kris Tin and BitterCaress. Next up: Entrepôts Dominion, Montreal on Fri 8 Jan.
 
@@ -25,4 +25,4 @@ Aurélie Schleger is a techno and industrial artist based in France, with 14 gig
 
 Katamina, Kris Tin, BitterCaress
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aurelieschleger/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aurelieschleger/)*

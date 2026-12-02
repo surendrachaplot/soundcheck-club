@@ -1,0 +1,28 @@
+# Mat.Joe
+
+Mat.Joe is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pracht, Frankfurt on Fri, 4 Dec 2026.
+
+Mat.Joe is a house and tech house artist based in Germany, with 43 gigs on soundcheck across Amsterdam, Berlin, Chicago and Cleveland and 18 more. Often billed alongside Abraham (GER), Anthony Attalla and BIANCA BLANCO. Next up: Pracht, Frankfurt on Fri 4 Dec.
+
+## Upcoming shows
+
+| Date | Venue | City |
+| --- | --- | --- |
+| Fri, 4 Dec 2026 | Pracht | Frankfurt |
+
+## Recently played
+
+- Loo Loo, Mexico City · Thu, 27 Aug 2026
+- Loo Loo, Mexico City · Thu, 27 Aug 2026
+- Adam Riese, Frankfurt · Sat, 27 Jun 2026
+- Pracht, Frankfurt · Sat, 27 Jun 2026
+- TBA - The Ba11room, San Diego · Fri, 19 Jun 2026
+- TBA - SECRET LOCATION IN LISBON, Lisbon · Sat, 9 May 2026
+- Pracht, Frankfurt · Fri, 1 May 2026
+- Ritter Butzke, Berlin · Sat, 7 Mar 2026
+
+## Shares bills with
+
+Abraham (GER), Anthony Attalla, BIANCA BLANCO
+
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mat.joe/)*

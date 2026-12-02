@@ -1,6 +1,6 @@
 # gabby cocco
 
-gabby cocco is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Good Room, New York City on Thu, 10 Dec 2026.
+gabby cocco is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Good Room, New York City on Thu, 10 Dec 2026.
 
 gabby cocco is a house and disco artist based in United States of America, with 75 gigs on soundcheck across Mexico City and New York City. Often billed alongside Chloe Battelle, James Juke and Rachel Opert. Next up: Good Room, New York City on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ gabby cocco is a house and disco artist based in United States of America, with 
 
 Chloe Battelle, James Juke, Rachel Opert
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabbycocco/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabbycocco/)*

@@ -1,6 +1,6 @@
 # LEiCA
 
-LEiCA is a House and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at G.R Cafe Terrace, Osaka on Sun, 6 Dec 2026.
+LEiCA is a House and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at G.R Cafe Terrace, Osaka on Sun, 6 Dec 2026.
 
 LEiCA is a house and bass artist based in Japan, with 43 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside DJ GEKI, Mameron and Curumayoi. Next up: G.R Cafe Terrace, Osaka on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ LEiCA is a house and bass artist based in Japan, with 43 gigs on soundcheck acro
 
 DJ GEKI, Mameron, Curumayoi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leica/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leica/)*

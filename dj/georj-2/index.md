@@ -1,6 +1,6 @@
 # Georj (2)
 
-Georj (2) is a Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Bongo Club, Edinburgh on Sat, 19 Dec 2026.
+Georj (2) is a Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Bongo Club, Edinburgh on Sat, 19 Dec 2026.
 
 Georj is a bass and jungle artist based in United Kingdom, with 5 gigs on soundcheck across Edinburgh. Often billed alongside Gilbo, Myrtle and Texyo. Next up: The Bongo Club, Edinburgh on Sat 19 Dec.
 
@@ -21,4 +21,4 @@ Georj is a bass and jungle artist based in United Kingdom, with 5 gigs on soundc
 
 Gilbo, Myrtle, Texyo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/georj-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/georj-2/)*

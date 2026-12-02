@@ -1,13 +1,14 @@
 # Komga
 
-Komga is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Unmute, Hanoi on Thu, 31 Dec 2026.
+Komga is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Comma Listening Bar, Hanoi on Sat, 19 Dec 2026.
 
-Komga is a techno and house artist based in Vietnam, with 61 gigs on soundcheck across Hanoi and Ho Chi Minh City. Often billed alongside Lam Dao, Viet Anh and Emmytee. Next up: Unmute, Hanoi on Thu 31 Dec.
+Komga is a techno and house artist based in Vietnam, with 62 gigs on soundcheck across Hanoi and Ho Chi Minh City. Often billed alongside Lam Dao, Emmytee and Viet Anh. Next up: Comma Listening Bar, Hanoi on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Comma Listening Bar | Hanoi |
 | Thu, 31 Dec 2026 | Unmute | Hanoi |
 
 ## Recently played
@@ -23,6 +24,6 @@ Komga is a techno and house artist based in Vietnam, with 61 gigs on soundcheck 
 
 ## Shares bills with
 
-Lam Dao, Viet Anh, Emmytee
+Lam Dao, Emmytee, Viet Anh
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/komga/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/komga/)*

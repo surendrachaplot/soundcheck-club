@@ -1,6 +1,6 @@
 # Sedaction
 
-Sedaction is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Muziekgieterij, Netherlands on Fri, 11 Dec 2026.
+Sedaction is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Muziekgieterij, Netherlands on Fri, 11 Dec 2026.
 
 Sedaction is a techno and house artist based in Germany, with 94 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dortmund / Essen and 12 more. Often billed alongside Savsannah, Anna Cainelli and AMSL. Next up: Muziekgieterij, Netherlands on Fri 11 Dec.
 
@@ -28,4 +28,4 @@ Sedaction is a techno and house artist based in Germany, with 94 gigs on soundch
 
 Savsannah, Anna Cainelli, AMSL
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sedaction/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sedaction/)*

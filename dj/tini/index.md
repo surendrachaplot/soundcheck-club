@@ -1,6 +1,6 @@
 # tINI
 
-tINI is a House and Techno artist with 14 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
+tINI is a House and Techno artist with 14 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
 
 tINI is a house and techno artist based in Germany, with 273 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 72 more. Often billed alongside Dyed Soundorom, Gene On Earth and Anthea. Next up: The Pickle, Miami on Thu 3 Dec.
 
@@ -36,4 +36,4 @@ tINI is a house and techno artist based in Germany, with 273 gigs on soundcheck 
 
 Dyed Soundorom, Gene On Earth, Anthea
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tini/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tini/)*

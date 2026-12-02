@@ -1,13 +1,14 @@
 # T.NO
 
-T.NO is a Bass and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Fabriek, Brussels on Fri, 18 Dec 2026.
+T.NO is a Bass and Techno artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KC Grad, Belgrade on Fri, 11 Dec 2026.
 
-T.NO is a bass and techno artist based in Netherlands, with 68 gigs on soundcheck across Amsterdam, Berlin, Bratislava and Bristol and 18 more. Often billed alongside Styn, Christian AB and Cheyanne Hudson. Next up: La Fabriek, Brussels on Fri 18 Dec.
+T.NO is a bass and techno artist based in Netherlands, with 69 gigs on soundcheck across Amsterdam, Belgrade, Berlin and Bratislava and 19 more. Often billed alongside Styn, Christian AB and Cheyanne Hudson. Next up: KC Grad, Belgrade on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | KC Grad | Belgrade |
 | Fri, 18 Dec 2026 | La Fabriek | Brussels |
 | Fri, 15 Jan 2027 | Uus Laine | Tallinn |
 | Fri, 29 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
@@ -29,4 +30,4 @@ T.NO is a bass and techno artist based in Netherlands, with 68 gigs on soundchec
 
 Styn, Christian AB, Cheyanne Hudson
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/t.no-ne/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/t.no-ne/)*

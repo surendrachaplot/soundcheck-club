@@ -1,6 +1,6 @@
 # RAKKATACK
 
-RAKKATACK is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at John Doe, Amsterdam on Wed, 2 Dec 2026.
+RAKKATACK is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at John Doe, Amsterdam on Wed, 2 Dec 2026.
 
 RAKKATACK is a techno and tech house artist based in Netherlands, with 14 gigs on soundcheck across Amsterdam, Dublin, London and Rotterdam and 1 more. Often billed alongside DJ Dobrel, Fraulein Z and Shredder. Next up: John Doe, Amsterdam on Wed 2 Dec.
 
@@ -25,4 +25,4 @@ RAKKATACK is a techno and tech house artist based in Netherlands, with 14 gigs o
 
 DJ Dobrel, Fraulein Z, Shredder (2)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rakkatack/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rakkatack/)*

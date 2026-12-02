@@ -1,8 +1,8 @@
 # INPUT High Fidelity Dance Club
 
-INPUT High Fidelity Dance Club is a music venue in Barcelona with 20 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "INPUT - Black Friday Deal" on Sat, 28 Nov 2026.
+INPUT High Fidelity Dance Club is a music venue in Barcelona with 21 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "INPUT - Black Friday Deal" on Sat, 28 Nov 2026.
 
-INPUT High Fidelity Dance Club is a music venue in Barcelona listed on soundcheck. 20 upcoming gigs, with line-ups including Alarico, Alignment, Ammo Avenue and Bárbara Lago and 2 more. See dates, start times and who's playing. Avenida de Francesc Ferrer i Guàrdia, 13-27; 08038 Barcelona; Spain.
+INPUT High Fidelity Dance Club is a music venue in Barcelona listed on soundcheck. 21 upcoming gigs, with line-ups including Alarico, Alignment, Ammo Avenue and Ana Alves and 2 more. See dates, start times and who's playing. Avenida de Francesc Ferrer i Guàrdia, 13-27; 08038 Barcelona; Spain.
 
 ## What's on
 
@@ -23,4 +23,4 @@ INPUT High Fidelity Dance Club is a music venue in Barcelona listed on soundchec
 
 Avenida de Francesc Ferrer i Guàrdia, 13-27; 08038 Barcelona; Spain, Barcelona
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/input-high-fidelity-dance-club/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/input-high-fidelity-dance-club/)*

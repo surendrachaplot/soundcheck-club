@@ -1,14 +1,15 @@
 # Vivace
 
-Vivace is a Garage and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at DRUMSHEDS, London on Sat, 19 Dec 2026.
+Vivace is a Garage and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DRUMSHEDS, London on Sat, 19 Dec 2026.
 
-Vivace is a garage and techno artist based in Netherlands, with 8 gigs on soundcheck across Aberdeen, Berlin, Edinburgh and London and 3 more. Often billed alongside PØVE, Adrian Mills and Alex Farell. Next up: DRUMSHEDS, London on Sat 19 Dec.
+Vivace is a garage and techno artist based in Netherlands, with 9 gigs on soundcheck across Aberdeen, Berlin, Edinburgh and London and 3 more. Often billed alongside Faster Horses, PØVE and Y U QT. Next up: DRUMSHEDS, London on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | DRUMSHEDS | London |
+| Fri, 19 Mar 2027 | fabric | London |
 
 ## Recently played
 
@@ -22,6 +23,6 @@ Vivace is a garage and techno artist based in Netherlands, with 8 gigs on soundc
 
 ## Shares bills with
 
-PØVE, Adrian Mills, Alex Farell
+Faster Horses, PØVE, Y U QT
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vivace/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vivace/)*

@@ -1,6 +1,6 @@
 # Lisa Fosmark
 
-Lisa Fosmark is a Garage and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Baggen, Copenhagen on Thu, 3 Dec 2026.
+Lisa Fosmark is a Garage and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Baggen, Copenhagen on Thu, 3 Dec 2026.
 
 Lisa Fosmark is a garage and house artist based in Denmark, with 24 gigs on soundcheck across Copenhagen. Often billed alongside ELOQ, parashoot and A.dixen. Next up: Baggen, Copenhagen on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Lisa Fosmark is a garage and house artist based in Denmark, with 24 gigs on soun
 
 ELOQ, parashoot, A.dixen
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lisafosmark/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lisafosmark/)*

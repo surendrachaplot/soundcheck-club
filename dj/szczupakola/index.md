@@ -1,6 +1,6 @@
 # szczupakola
 
-szczupakola is a Bass and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at SCHRON, Poznan on Fri, 4 Dec 2026.
+szczupakola is a Bass and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at SCHRON, Poznan on Fri, 4 Dec 2026.
 
 szczupakola is a bass and experimental artist based in Poland, with 13 gigs on soundcheck across Poznan. Often billed alongside DJ SHOUT, TBH and ryczaj. Next up: SCHRON, Poznan on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ szczupakola is a bass and experimental artist based in Poland, with 13 gigs on s
 
 DJ SHOUT, TBH, ryczaj
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/szczupakola/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/szczupakola/)*

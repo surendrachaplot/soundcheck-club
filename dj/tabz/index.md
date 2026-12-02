@@ -1,14 +1,15 @@
 # TABZ
 
-TABZ is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Night Tales, London on Sat, 5 Dec 2026.
+TABZ is a Garage and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Night Tales, London on Sat, 5 Dec 2026.
 
-TABZ is a garage and house artist based in United Kingdom, with 13 gigs on soundcheck across London and Nottingham. Often billed alongside Milzy, T Simm and Cottam. Next up: Night Tales, London on Sat 5 Dec.
+TABZ is a garage and house artist based in United Kingdom, with 14 gigs on soundcheck across London and Nottingham. Often billed alongside Milzy, T Simm and Cottam. Next up: Night Tales, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Night Tales | London |
+| Fri, 22 Jan 2027 | Ministry Of Sound | London |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ TABZ is a garage and house artist based in United Kingdom, with 13 gigs on sound
 
 Milzy, T Simm, Cottam (2)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tabz/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tabz/)*

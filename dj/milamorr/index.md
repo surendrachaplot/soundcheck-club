@@ -1,6 +1,6 @@
 # Mila Morr
 
-Mila Morr is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location in Poble Espanyol, Barcelona on Sat, 5 Dec 2026.
+Mila Morr is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location in Poble Espanyol, Barcelona on Sat, 5 Dec 2026.
 
 Mila Morr is a house and electro artist based in Colombia, with 62 gigs on soundcheck across Barcelona, Bogotá, Ibiza and South West. Often billed alongside Elwei, John Karam and Bttologic. Next up: TBA - Secret Location in Poble Espanyol, Barcelona on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Mila Morr is a house and electro artist based in Colombia, with 62 gigs on sound
 
 Elwei, John Karam, Bttologic
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milamorr/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milamorr/)*

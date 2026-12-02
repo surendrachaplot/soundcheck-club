@@ -1,8 +1,8 @@
-# John Ugalde
+# Soju Gang
 
-John Ugalde is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Northcote Theatre, Melbourne on Thu, 31 Dec 2026.
+Soju Gang is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Northcote Theatre, Melbourne on Thu, 31 Dec 2026.
 
-John Ugalde is a house and techno artist, with 137 gigs on soundcheck across Adelaide, Baltimore, Barcelona and Berlin and 32 more. Often billed alongside Jyoty, Haus of Ralph and AANO. Next up: Northcote Theatre, Melbourne on Thu 31 Dec.
+Soju Gang is a house and techno artist, with 137 gigs on soundcheck across Adelaide, Baltimore, Barcelona and Berlin and 32 more. Often billed alongside Jyoty, Haus of Ralph and AANO. Next up: Northcote Theatre, Melbourne on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ John Ugalde is a house and techno artist, with 137 gigs on soundcheck across Ade
 
 Jyoty, Haus of Ralph, AANO
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dj/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dj/)*

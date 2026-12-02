@@ -1,13 +1,14 @@
 # Tida Kamara
 
-Tida Kamara is a Dancehall and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Costeno Beach Hostel, Colombia on Thu, 31 Dec 2026.
+Tida Kamara is a Dancehall and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
 
-Tida Kamara is a dancehall and club artist based in Netherlands, with 61 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Birmingham and 6 more. Often billed alongside BELLA (NL), TINS and Kurashi Soundsystem. Next up: Costeno Beach Hostel, Colombia on Thu 31 Dec.
+Tida Kamara is a dancehall and club artist based in Netherlands, with 62 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Birmingham and 6 more. Often billed alongside BELLA (NL), TINS and Kurashi Soundsystem. Next up: Skatecafe, Amsterdam on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Skatecafe | Amsterdam |
 | Thu, 31 Dec 2026 | Costeno Beach Hostel | Colombia |
 
 ## Recently played
@@ -25,4 +26,4 @@ Tida Kamara is a dancehall and club artist based in Netherlands, with 61 gigs on
 
 BELLA (NL), TINS, Kurashi Soundsystem
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tidakamara/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tidakamara/)*

@@ -1,6 +1,6 @@
 # A-TØN
 
-A-TØN is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club 69, Glasgow on Fri, 29 Jan 2027.
+A-TØN is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club 69, Glasgow on Fri, 29 Jan 2027.
 
 A-TØN is a techno and house artist based in United Kingdom, with 33 gigs on soundcheck across Aberdeen, Dundee, Edinburgh and Glasgow and 1 more. Often billed alongside Amizl, CRØØK.T.D and Corran. Next up: Club 69, Glasgow on Fri 29 Jan.
 
@@ -25,4 +25,4 @@ A-TØN is a techno and house artist based in United Kingdom, with 33 gigs on sou
 
 Amizl, CRØØK.T.D, Corran
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/a-ton/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/a-ton/)*

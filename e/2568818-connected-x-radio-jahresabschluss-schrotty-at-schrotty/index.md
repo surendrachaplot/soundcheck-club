@@ -1,6 +1,6 @@
 # Connected x Radio Jahresabschluss @Schrotty at Schrotty
 
-Connected x Radio Jahresabschluss @Schrotty on Sat 5 Dec, Cologne. 8 artists: Bouncy Bitch, Danilo Filipe, DJ Discostoff and DJ SODBRENNEN and 4 more. Trance and Techno. See the line-up on soundcheck.
+Connected x Radio Jahresabschluss @Schrotty on Sat 5 Dec, Cologne. 9 artists: Bouncy Bitch, Danilo Filipe, DJ Discostoff and DJ SODBRENNEN and 5 more. Trance and Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -14,6 +14,7 @@ Connected x Radio Jahresabschluss @Schrotty on Sat 5 Dec, Cologne. 8 artists: Bo
 - Danilo Filipe
 - DJ Discostoff
 - DJ SODBRENNEN
+- DJ SPORTSCHUH
 - Ferrand
 - kichererbsenstampf
 - nordcorreia.mp3

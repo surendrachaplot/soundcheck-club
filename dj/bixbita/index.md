@@ -1,6 +1,6 @@
 # BIXBITA
 
-BIXBITA is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Cubierta de Leganés, Madrid on Fri, 1 Jan 2027.
+BIXBITA is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at La Cubierta de Leganés, Madrid on Fri, 1 Jan 2027.
 
 BIXBITA is a techno and trance artist based in Spain, with 81 gigs on soundcheck across Barcelona, Berlin, Bogotá and Budapest and 16 more. Often billed alongside Zomkrad, Juan Cernadas and Afem Syko. Next up: La Cubierta de Leganés, Madrid on Fri 1 Jan.
 
@@ -26,4 +26,4 @@ BIXBITA is a techno and trance artist based in Spain, with 81 gigs on soundcheck
 
 Zomkrad, Juan Cernadas, Afem Syko
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bixbita/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bixbita/)*

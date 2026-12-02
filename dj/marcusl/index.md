@@ -1,6 +1,6 @@
 # Marcus L
 
-Marcus L is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Faust, Seoul on Fri, 4 Dec 2026.
+Marcus L is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Faust, Seoul on Fri, 4 Dec 2026.
 
 Marcus L is a techno and house artist based in South Korea, with 187 gigs on soundcheck across Amsterdam, Bangkok, Beijing and Bergen and 22 more. Often billed alongside Suman, Stann Lumo and Mars Parck. Next up: Faust, Seoul on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Marcus L is a techno and house artist based in South Korea, with 187 gigs on sou
 
 Suman, Stann Lumo, Mars Parck
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcusl/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcusl/)*

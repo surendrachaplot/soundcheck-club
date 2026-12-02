@@ -1,6 +1,6 @@
 # Suns Shimokitazawa
 
-Suns Shimokitazawa is a music venue in Tokyo with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Miroku -japan-" on Thu, 3 Dec 2026.
+Suns Shimokitazawa is a music venue in Tokyo with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Miroku -japan-" on Thu, 3 Dec 2026.
 
 Suns Shimokitazawa is a music venue in Tokyo listed on soundcheck. 3 upcoming gigs, with line-ups including 反核機動隊, Ozwick, TAISHI IWAMI and YASDUB. See dates, start times and who's playing. 2-18-5 Kitazawa ,Setagayaku , Tokyo 150-0031 , Japan.
 
@@ -16,4 +16,4 @@ Suns Shimokitazawa is a music venue in Tokyo listed on soundcheck. 3 upcoming gi
 
 2-18-5 Kitazawa ,Setagayaku , Tokyo 150-0031 , Japan, Tokyo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/suns-shimokitazawa/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/suns-shimokitazawa/)*

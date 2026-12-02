@@ -1,14 +1,16 @@
 # Pamela Rave
 
-Pamela Rave is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ://about blank, Berlin on Sat, 19 Dec 2026.
+Pamela Rave is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Parc del Fòrum, Barcelona on Sat, 5 Dec 2026.
 
-Pamela Rave is a techno and trance artist based in Germany, with 34 gigs on soundcheck across Berlin, Cologne, Frankfurt and Hamburg and 1 more. Often billed alongside Bouncy Bitch, DJ Discostoff and SPEEDO. Next up: ://about blank, Berlin on Sat 19 Dec.
+Pamela Rave is a techno and trance artist based in Germany, with 36 gigs on soundcheck across Barcelona, Berlin, Cologne and Frankfurt and 2 more. Often billed alongside Bouncy Bitch, DJ Discostoff and SPEEDO. Next up: Parc del Fòrum, Barcelona on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Parc del Fòrum | Barcelona |
 | Sat, 19 Dec 2026 | ://about blank | Berlin |
+| Thu, 31 Dec 2026 | Helios37 | Cologne |
 | Sat, 30 Jan 2027 | Helios37 | Cologne |
 | Sat, 30 Jan 2027 | ://about blank | Berlin |
 
@@ -27,4 +29,4 @@ Pamela Rave is a techno and trance artist based in Germany, with 34 gigs on soun
 
 Bouncy Bitch, DJ Discostoff, SPEEDO (2)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pamelarave/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pamelarave/)*

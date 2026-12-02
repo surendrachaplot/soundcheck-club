@@ -1,6 +1,6 @@
 # SILK-IN
 
-SILK-IN is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Minimal Bar, Berlin on Fri, 1 Jan 2027.
+SILK-IN is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Minimal Bar, Berlin on Fri, 1 Jan 2027.
 
 SILK-IN is a techno and house artist based in Estonia, with 6 gigs on soundcheck across Amsterdam, Berlin, Ibiza and Istanbul and 1 more. Often billed alongside Schöppou, Alex Micca and Astúria. Next up: Minimal Bar, Berlin on Fri 1 Jan.
 
@@ -22,4 +22,4 @@ SILK-IN is a techno and house artist based in Estonia, with 6 gigs on soundcheck
 
 Schöppou, Alex Micca, Astúria
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/silk-in/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/silk-in/)*

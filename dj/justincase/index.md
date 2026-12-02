@@ -1,6 +1,6 @@
 # justin case
 
-justin case is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Garage Noord, Amsterdam on Sun, 13 Dec 2026.
+justin case is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Garage Noord, Amsterdam on Sun, 13 Dec 2026.
 
 justin case is a techno and tech house artist based in Greece, with 35 gigs on soundcheck across Amsterdam, Hamburg, Lisbon and Rotterdam and 2 more. Often billed alongside Lola Edo, Slimfit and baby ganoush. Next up: Garage Noord, Amsterdam on Sun 13 Dec.
 
@@ -26,4 +26,4 @@ justin case is a techno and tech house artist based in Greece, with 35 gigs on s
 
 Lola Edo, Slimfit, baby ganoush
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justincase/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justincase/)*

@@ -1,6 +1,6 @@
 # Swam
 
-Swam is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at A.Tela, Sao-paulo on Fri, 4 Dec 2026.
+Swam is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at A.Tela, Sao-paulo on Fri, 4 Dec 2026.
 
 Swam is a house and balearic artist based in Brazil, with 23 gigs on soundcheck across Sao Paulo. Often billed alongside nat consentino, Renato Cohen and Vermelho. Next up: A.Tela, Sao Paulo on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Swam is a house and balearic artist based in Brazil, with 23 gigs on soundcheck 
 
 nat consentino, Renato Cohen, Vermelho
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/swam/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/swam/)*

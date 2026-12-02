@@ -1,6 +1,6 @@
 # Ben Techy
 
-Ben Techy is a Techno and Industrial artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
+Ben Techy is a Techno and Industrial artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
 
 Ben Techy is a techno and industrial artist based in United Kingdom, with 62 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Barcelona and 34 more. Often billed alongside Raxeller, SANTØS and KARAH. Next up: Zenith - Die Kulturhalle, Munich on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ Ben Techy is a techno and industrial artist based in United Kingdom, with 62 gig
 
 Raxeller, SANTØS, KARAH
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bentechy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bentechy/)*

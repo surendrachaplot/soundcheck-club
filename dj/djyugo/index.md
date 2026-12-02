@@ -1,14 +1,15 @@
 # DJ Yugo
 
-DJ Yugo is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Skateschule München - Spaceforskate, Munich on Sat, 12 Dec 2026.
+DJ Yugo is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Skateschule München - Spaceforskate, Munich on Sat, 12 Dec 2026.
 
-DJ Yugo is a trance and techno artist based in Germany, with 39 gigs on soundcheck across Leipzig, Munich, Stuttgart and Vienna. Often billed alongside ENERGY TAPE, MASSAGIO and Alicea. Next up: Skateschule München - Spaceforskate, Munich on Sat 12 Dec.
+DJ Yugo is a trance and techno artist based in Germany, with 40 gigs on soundcheck across Leipzig, Munich, Stuttgart and Vienna. Often billed alongside ENERGY TAPE, MASSAGIO and Alicea. Next up: Skateschule München - Spaceforskate, Munich on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Skateschule München - Spaceforskate | Munich |
+| Sat, 19 Dec 2026 | Rote Sonne | Munich |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ DJ Yugo is a trance and techno artist based in Germany, with 39 gigs on soundche
 
 ENERGY TAPE, MASSAGIO, Alicea
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djyugo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djyugo/)*

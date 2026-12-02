@@ -1,6 +1,6 @@
 # Partiboi69
 
-Partiboi69 is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
+Partiboi69 is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
 
 Partiboi69 is a techno and house artist based in Australia, with 231 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Atlanta and 83 more. Often billed alongside Juicy Romance, KETTAMA and DJ Heartstring. Next up: MFCC Arena, Malta on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Partiboi69 is a techno and house artist based in Australia, with 231 gigs on sou
 
 Juicy Romance, KETTAMA, DJ Heartstring
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/partiboi69/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/partiboi69/)*

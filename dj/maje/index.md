@@ -1,6 +1,6 @@
 # Maje
 
-Maje is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 9D9, Barcelona on Thu, 17 Dec 2026.
+Maje is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 9D9, Barcelona on Thu, 17 Dec 2026.
 
 Maje is a drum & bass and jungle artist based in Spain, with 16 gigs on soundcheck across Barcelona. Often billed alongside PEAK, Peter K and Ana Dimco. Next up: 9D9, Barcelona on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ Maje is a drum & bass and jungle artist based in Spain, with 16 gigs on soundche
 
 PEAK (2), Peter K, Ana Dimco
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maje/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maje/)*

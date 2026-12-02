@@ -1,6 +1,6 @@
 # Pluma Bea
 
-Pluma Bea is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Rua Sacadura Cabral, 167, Rio de Janeiro on Sat, 5 Dec 2026.
+Pluma Bea is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Rua Sacadura Cabral, 167, Rio de Janeiro on Sat, 5 Dec 2026.
 
 Pluma Bea is a house and techno artist based in Brazil, with 39 gigs on soundcheck across Berlin, Lisbon, Rio de Janeiro and Sao Paulo. Often billed alongside Hollanda, LARISSA JENNINGS and Carrot Green. Next up: Rua Sacadura Cabral, 167, Rio de Janeiro on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Pluma Bea is a house and techno artist based in Brazil, with 39 gigs on soundche
 
 Hollanda (2), LARISSA JENNINGS, Carrot Green
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/plumabea/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/plumabea/)*

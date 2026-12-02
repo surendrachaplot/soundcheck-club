@@ -1,6 +1,6 @@
 # XZ5000
 
-XZ5000 is a Techno and Psytrance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ÆDEN, Berlin on Sat, 19 Dec 2026.
+XZ5000 is a Techno and Psytrance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Sat, 19 Dec 2026.
 
 XZ5000 is a techno and psytrance artist based in Tunisia, with 12 gigs on soundcheck across Berlin. Often billed alongside HMEHDI, Warlord® and -OA-. Next up: ÆDEN, Berlin on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ XZ5000 is a techno and psytrance artist based in Tunisia, with 12 gigs on soundc
 
 HMEHDI, Warlord®, -OA-
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xz5000/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xz5000/)*

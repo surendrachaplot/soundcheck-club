@@ -1,8 +1,8 @@
 # DJ Cosworth
 
-DJ Cosworth is a Garage and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Loft, Manchester on Thu, 3 Dec 2026.
+DJ Cosworth is a Garage and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Loft, Manchester on Thu, 3 Dec 2026.
 
-DJ Cosworth is a garage and house artist based in United Kingdom, with 87 gigs on soundcheck across Aberdeen, Amsterdam, Auckland and Belfast and 22 more. Often billed alongside Oldboy, Dr Dubplate and Bakey. Next up: The Loft, Manchester on Thu 3 Dec.
+DJ Cosworth is a garage and house artist based in United Kingdom, with 88 gigs on soundcheck across Aberdeen, Amsterdam, Auckland and Belfast and 22 more. Often billed alongside Oldboy, Dr Dubplate and Bakey. Next up: The Loft, Manchester on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ DJ Cosworth is a garage and house artist based in United Kingdom, with 87 gigs o
 | Fri, 4 Dec 2026 | Digital | Newcastle |
 | Sat, 5 Dec 2026 | Hazy Club | Sheffield |
 | Fri, 29 Jan 2027 | Sneaky Pete's | Edinburgh |
+| Fri, 5 Feb 2027 | Kapsule | Liverpool |
 | Sat, 27 Mar 2027 | Heide Museum of Modern Art Sculpture Park | Melbourne |
 
 ## Recently played
@@ -29,4 +30,4 @@ DJ Cosworth is a garage and house artist based in United Kingdom, with 87 gigs o
 
 Oldboy, Dr Dubplate, Bakey
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djcosworth/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djcosworth/)*

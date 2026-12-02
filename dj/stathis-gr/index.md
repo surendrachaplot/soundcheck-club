@@ -1,6 +1,6 @@
 # Stathis (GR)
 
-Stathis (GR) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at KREUZWERK, Berlin on Fri, 1 Jan 2027.
+Stathis (GR) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KREUZWERK, Berlin on Fri, 1 Jan 2027.
 
 Stathis (GR) is a house and techno artist, with 63 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 11 more. Often billed alongside Luigi Di Venere, Maria Politi and Majdolen. Next up: KREUZWERK, Berlin on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Stathis (GR) is a house and techno artist, with 63 gigs on soundcheck across Ams
 
 Luigi Di Venere, Maria Politi, Majdolen
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stathis-gr/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stathis-gr/)*

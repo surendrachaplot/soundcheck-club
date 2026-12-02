@@ -1,8 +1,8 @@
 # Jackum
 
-Jackum is a Garage and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Beaver Works, Leeds on Fri, 11 Dec 2026.
+Jackum is a Garage and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Beaver Works, Leeds on Fri, 11 Dec 2026.
 
-Jackum is a garage and bass artist based in United Kingdom, with 38 gigs on soundcheck across Brighton, Bristol, Leeds and London and 6 more. Often billed alongside Efan, MPH and Bushbaby. Next up: Beaver Works, Leeds on Fri 11 Dec.
+Jackum is a garage and bass artist based in United Kingdom, with 39 gigs on soundcheck across Brighton, Bristol, Leeds and London and 6 more. Often billed alongside Efan, MPH and Bushbaby. Next up: Beaver Works, Leeds on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Jackum is a garage and bass artist based in United Kingdom, with 38 gigs on soun
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Beaver Works | Leeds |
 | Fri, 11 Dec 2026 | Yes | Manchester |
+| Fri, 22 Jan 2027 | Ministry Of Sound | London |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Jackum is a garage and bass artist based in United Kingdom, with 38 gigs on soun
 
 Efan, MPH (1), Bushbaby
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jackum/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jackum/)*

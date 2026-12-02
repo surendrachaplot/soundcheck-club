@@ -1,14 +1,16 @@
 # Emma (8)
 
-Emma (8) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Prisma, Berlin on Thu, 17 Dec 2026.
+Emma (8) is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 11 Dec 2026.
 
-Emma is a techno and trance artist based in Germany, with 79 gigs on soundcheck across Berlin. Often billed alongside Epicx, TechNovaBader and Kopflos. Next up: Prisma, Berlin on Thu 17 Dec.
+Emma is a techno and trance artist based in Germany, with 81 gigs on soundcheck across Berlin. Often billed alongside Epicx, TechNovaBader and Kopflos. Next up: Der Weiße Hase, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Der Weiße Hase | Berlin |
 | Thu, 17 Dec 2026 | Prisma | Berlin |
+| Thu, 31 Dec 2026 | Der Weiße Hase | Berlin |
 
 ## Recently played
 
@@ -25,4 +27,4 @@ Emma is a techno and trance artist based in Germany, with 79 gigs on soundcheck 
 
 Epicx, TechNovaBader, Kopflos
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emma-8/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emma-8/)*

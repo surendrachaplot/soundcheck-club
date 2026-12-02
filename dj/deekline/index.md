@@ -1,6 +1,6 @@
 # Deekline
 
-Deekline is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Brixton Jamm, London on Sat, 5 Dec 2026.
+Deekline is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Brixton Jamm, London on Sat, 5 Dec 2026.
 
 Deekline is a drum & bass and jungle artist based in United Kingdom, with 89 gigs on soundcheck across Bali, Bangkok, Birmingham and Boston and 28 more. Often billed alongside Benny Page, Navigator and Serial Killaz. Next up: Brixton Jamm, London on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Deekline is a drum & bass and jungle artist based in United Kingdom, with 89 gig
 
 Benny Page, Navigator, Serial Killaz
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deekline/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deekline/)*

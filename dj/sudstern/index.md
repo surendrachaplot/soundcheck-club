@@ -1,6 +1,6 @@
 # Südstern
 
-Südstern is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Beate Uwe, Berlin on Sat, 5 Dec 2026.
+Südstern is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Beate Uwe, Berlin on Sat, 5 Dec 2026.
 
 Südstern is a techno and house artist based in Germany, with 13 gigs on soundcheck across Berlin and Vienna. Often billed alongside Pilar Jordan, Lisatrix and myzelia. Next up: Beate Uwe, Berlin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Südstern is a techno and house artist based in Germany, with 13 gigs on soundch
 
 Pilar Jordan, Lisatrix, myzelia
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sudstern/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sudstern/)*

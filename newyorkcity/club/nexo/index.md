@@ -1,6 +1,6 @@
 # Nexo
 
-Nexo is a music venue in New York City with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "DISTRICT PERREO - Latin & Reggaeton Dance Party - Nexo CLUB NYC" on Sat, 5 Dec 2026.
+Nexo is a music venue in New York City with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "DISTRICT PERREO - Latin & Reggaeton Dance Party - Nexo CLUB NYC" on Sat, 5 Dec 2026.
 
 Nexo is a music venue in New York City listed on soundcheck. 4 upcoming gigs. See dates, start times and who's playing. 29 W 36th St., New York, NY 10018, USA.
 
@@ -17,4 +17,4 @@ Nexo is a music venue in New York City listed on soundcheck. 4 upcoming gigs. Se
 
 29 W 36th St., New York, NY 10018, USA, New York City
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/nexo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/nexo/)*

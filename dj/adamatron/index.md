@@ -1,6 +1,6 @@
 # Adamatron
 
-Adamatron is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Jènemar Passéjure, Prague on Fri, 11 Dec 2026.
+Adamatron is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jènemar Passéjure, Prague on Fri, 11 Dec 2026.
 
 Adamatron is a techno and house artist based in Czech Republic, with 45 gigs on soundcheck across Bratislava and Prague. Often billed alongside Pink Concrete, aláya and Fake Agent. Next up: Jènemar Passéjure, Prague on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Adamatron is a techno and house artist based in Czech Republic, with 45 gigs on 
 
 Pink Concrete, aláya, Fake Agent
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adamatron/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adamatron/)*

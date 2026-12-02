@@ -1,6 +1,6 @@
 # Yellow Minute
 
-Yellow Minute is a Tech House and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kult, Belgrade on Wed, 23 Dec 2026.
+Yellow Minute is a Tech House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kult, Belgrade on Wed, 23 Dec 2026.
 
 Yellow Minute is a tech house and electronica artist based in Serbia, with 5 gigs on soundcheck across Belgrade. Often billed alongside Boccaccio, Darija and FREAKVENSION. Next up: Kult, Belgrade on Wed 23 Dec.
 
@@ -21,4 +21,4 @@ Yellow Minute is a tech house and electronica artist based in Serbia, with 5 gig
 
 Boccaccio, Darija, FREAKVENSION
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yellowminute/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yellowminute/)*

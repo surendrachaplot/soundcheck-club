@@ -1,6 +1,6 @@
 # CYBERHACKSYSTEM
 
-CYBERHACKSYSTEM is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at club asia, Tokyo on Fri, 4 Dec 2026.
+CYBERHACKSYSTEM is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at club asia, Tokyo on Fri, 4 Dec 2026.
 
 CYBERHACKSYSTEM is a techno and house artist based in Japan, with 81 gigs on soundcheck across Osaka, Seoul, Shanghai and Tokyo. Often billed alongside ecec, HIMAWARI and MoEPiKA. Next up: club asia, Tokyo on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ CYBERHACKSYSTEM is a techno and house artist based in Japan, with 81 gigs on sou
 
 ecec, HIMAWARI, MoEPiKA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cyberhacksystem/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cyberhacksystem/)*

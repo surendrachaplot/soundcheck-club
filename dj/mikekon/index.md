@@ -1,6 +1,6 @@
 # Mikekon
 
-Mikekon is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Imperial Hotel, Sydney on Fri, 5 Feb 2027.
+Mikekon is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Imperial Hotel, Sydney on Fri, 5 Feb 2027.
 
 Mikekon is a deep house and house artist based in Australia, with 39 gigs on soundcheck across Byron Bay, Melbourne and Sydney. Often billed alongside DJ Ingrid, ritmiq and James Locksmith. Next up: The Imperial Hotel, Sydney on Fri 5 Feb.
 
@@ -25,4 +25,4 @@ Mikekon is a deep house and house artist based in Australia, with 39 gigs on sou
 
 DJ Ingrid, ritmiq, James Locksmith
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikekon/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikekon/)*

@@ -1,14 +1,14 @@
-# jaytaylor
+# Jay Taylor
 
-jaytaylor is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Fri, 27 Nov 2026. Next at The Ministry, London on Sun, 13 Dec 2026.
+Jay Taylor is a Electro and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Greyhound, London on Sat, 23 Jan 2027.
 
-jaytaylor is an electro and house artist based in United Kingdom, with 7 gigs on soundcheck across London. Often billed alongside EVIL THWEK, it_dont_Matt.er and Compulsive Leia. Next up: The Ministry, London on Sun 13 Dec.
+Jay Taylor is an electro and experimental artist based in United Kingdom, with 7 gigs on soundcheck across London. Often billed alongside EVIL THWEK, Takenbymarshall and it_dont_Matt.er. Next up: The Greyhound, London on Sat 23 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 13 Dec 2026 | The Ministry | London |
+| Sat, 23 Jan 2027 | The Greyhound | London |
 
 ## Recently played
 
@@ -21,6 +21,6 @@ jaytaylor is an electro and house artist based in United Kingdom, with 7 gigs on
 
 ## Shares bills with
 
-EVIL THWEK, it_dont_Matt.er, Compulsive Leia
+EVIL THWEK, Takenbymarshall, it_dont_Matt.er
 
-*Updated Fri, 27 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jaytaylor/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaytaylor/)*

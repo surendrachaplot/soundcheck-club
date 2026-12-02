@@ -1,6 +1,6 @@
 # Mia Maya
 
-Mia Maya is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Monkey Loft, Seattle on Fri, 1 Jan 2027.
+Mia Maya is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Monkey Loft, Seattle on Fri, 1 Jan 2027.
 
 Mia Maya is a house and tech house artist based in United States of America, with 16 gigs on soundcheck across Seattle and Vancouver. Often billed alongside David Ardila, Shades of Day and Mai Tai. Next up: The Monkey Loft, Seattle on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Mia Maya is a house and tech house artist based in United States of America, wit
 
 David Ardila, Shades of Day, Mai Tai
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miamaya/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miamaya/)*

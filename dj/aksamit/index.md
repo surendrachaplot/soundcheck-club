@@ -1,6 +1,6 @@
 # Aksamit
 
-Aksamit is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 22 Jan 2027.
+Aksamit is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 22 Jan 2027.
 
 Aksamit is a techno and house artist based in Poland, with 69 gigs on soundcheck across Berlin, Central, Krakow and London and 6 more. Often billed alongside Vi (PL), kEczuP and Hypnotic Black Magic. Next up: Tresor / Globus, Berlin on Fri 22 Jan.
 
@@ -25,4 +25,4 @@ Aksamit is a techno and house artist based in Poland, with 69 gigs on soundcheck
 
 Vi (PL), kEczuP, Hypnotic Black Magic
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aksamit/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aksamit/)*

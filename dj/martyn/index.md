@@ -1,14 +1,13 @@
 # Martyn
 
-Martyn is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bimhuis, Amsterdam on Wed, 2 Dec 2026.
+Martyn is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
 
-Martyn is a techno and bass artist based in United States of America, with 78 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 23 more. Often billed alongside Ehua, CCL and Darwin. Next up: Bimhuis, Amsterdam on Wed 2 Dec.
+Martyn is a techno and bass artist based in United States of America, with 78 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 23 more. Often billed alongside Ehua, EMA and Skee Mask. Next up: The Garden Tisno, London on Thu 22 Jul.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Bimhuis | Amsterdam |
 | Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
@@ -24,6 +23,6 @@ Martyn is a techno and bass artist based in United States of America, with 78 gi
 
 ## Shares bills with
 
-Ehua, CCL, Darwin
+Ehua, EMA (1), Skee Mask
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martyn/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martyn/)*

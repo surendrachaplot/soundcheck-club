@@ -1,8 +1,8 @@
 # Krowdexx
 
-Krowdexx is a Hardcore and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
+Krowdexx is a Hardcore and Techno artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
 
-Krowdexx is a hardcore and techno artist based in Netherlands, with 20 gigs on soundcheck across Berlin, Bordeaux, Brussels and Cologne and 10 more. Often billed alongside Angerfist, OMAKS and LESSSS. Next up: Zenith - Die Kulturhalle, Munich on Fri 4 Dec.
+Krowdexx is a hardcore and techno artist based in Netherlands, with 21 gigs on soundcheck across Berlin, Bordeaux, Brussels and Cologne and 10 more. Often billed alongside Angerfist, OMAKS and Sickmode. Next up: Zenith - Die Kulturhalle, Munich on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Krowdexx is a hardcore and techno artist based in Netherlands, with 20 gigs on s
 | Wed, 30 Dec 2026 | Brussels Expo | Brussels |
 | Fri, 15 Jan 2027 | The Classic Grand | Glasgow |
 | Fri, 15 Jan 2027 | The Classic Grand | Glasgow |
+| Sat, 23 Jan 2027 | Fabrik | Madrid |
 
 ## Recently played
 
@@ -27,6 +28,6 @@ Krowdexx is a hardcore and techno artist based in Netherlands, with 20 gigs on s
 
 ## Shares bills with
 
-Angerfist, OMAKS, LESSSS
+Angerfist, OMAKS, Sickmode
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krowdexx/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krowdexx/)*

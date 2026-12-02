@@ -1,14 +1,15 @@
 # Sissies of Mercy
 
-Sissies of Mercy is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at House of Yes, New York City on Fri, 4 Dec 2026.
+Sissies of Mercy is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at House of Yes, New York City on Fri, 4 Dec 2026.
 
-Sissies of Mercy is a techno and house artist based in United States of America, with 68 gigs on soundcheck across Detroit, New York City and Pittsburgh. Often billed alongside Eli Escobar, Andi and Fruitbat. Next up: House of Yes, New York City on Fri 4 Dec.
+Sissies of Mercy is a techno and house artist based in United States of America, with 69 gigs on soundcheck across Detroit, New York City and Pittsburgh. Often billed alongside Eli Escobar, Andi and Fruitbat. Next up: House of Yes, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | House of Yes | New York City |
+| Wed, 9 Dec 2026 | Bossa Nova Civic Club | New York City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Sissies of Mercy is a techno and house artist based in United States of America,
 
 Eli Escobar, Andi, Fruitbat
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sissiesofmercy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sissiesofmercy/)*

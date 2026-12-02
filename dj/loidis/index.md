@@ -1,6 +1,6 @@
 # Loidis
 
-Loidis is a Techno and Dub Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Downtown, Los Angeles on Fri, 11 Dec 2026.
+Loidis is a Techno and Dub Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Downtown, Los Angeles on Fri, 11 Dec 2026.
 
 Loidis is a techno and dub techno artist based in United States of America, with 74 gigs on soundcheck across Amsterdam, Austin, Barcelona and Berlin and 33 more. Often billed alongside Huerco S., Skee Mask and DJ Python. Next up: TBA - Downtown, Los Angeles on Fri 11 Dec.
 
@@ -28,4 +28,4 @@ Loidis is a techno and dub techno artist based in United States of America, with
 
 Huerco S., Skee Mask, DJ Python
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loidis/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loidis/)*

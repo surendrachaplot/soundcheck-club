@@ -1,6 +1,6 @@
 # Moritz Butschek
 
-Moritz Butschek is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bahnwärter Thiel, Munich on Sat, 19 Dec 2026.
+Moritz Butschek is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bahnwärter Thiel, Munich on Sat, 19 Dec 2026.
 
 Moritz Butschek is a house and techno artist based in Germany, with 79 gigs on soundcheck across Berlin, Frankfurt, Hamburg and Leipzig and 5 more. Often billed alongside Wanda Wild, SILSAN and F.I.E.L.D.Y. Next up: Bahnwärter Thiel, Munich on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Moritz Butschek is a house and techno artist based in Germany, with 79 gigs on s
 
 Wanda Wild, SILSAN, F.I.E.L.D.Y
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moritzbutschek/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moritzbutschek/)*

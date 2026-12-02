@@ -1,17 +1,18 @@
 # Nosferayous
 
-Nosferayous is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Le Red Room, Montreal on Sat, 5 Dec 2026.
+Nosferayous is a Hardcore and Gabber artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Red Room, Montreal on Sat, 5 Dec 2026.
 
-Nosferayous is a hardcore and techno artist based in Canada, with 1 gig on soundcheck across Montreal. Often billed alongside D.Blavatsky and HomeSick. Next up: Le Red Room, Montreal on Sat 5 Dec.
+Nosferayous is a hardcore and gabber artist based in Canada, with 2 gigs on soundcheck across Montreal. Often billed alongside Baby Bimbo, D.Blavatsky and DJ Pacifier. Next up: Le Red Room, Montreal on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Le Red Room | Montreal |
+| Sat, 19 Dec 2026 | ESC | Montreal |
 
 ## Shares bills with
 
-D.Blavatsky, HomeSick
+Baby Bimbo, D.Blavatsky, DJ Pacifier
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/nosferayous/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nosferayous/)*

@@ -1,6 +1,6 @@
 # XLR
 
-XLR is a music venue in Manchester with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "CELLAR SESSIONS 3.0 - MANCHESTER DNB RAVE [B.Y.O.B]" on Thu, 3 Dec 2026.
+XLR is a music venue in Manchester with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "CELLAR SESSIONS 3.0 - MANCHESTER DNB RAVE [B.Y.O.B]" on Thu, 3 Dec 2026.
 
 XLR is a music venue in Manchester listed on soundcheck. 4 upcoming gigs, with line-ups including DJ HEADTORCH, GSpot, Maggy B and SUBVISIONS. See dates, start times and who's playing. 455 Wilmslow Road, Withington, Manchester, M20 4AN.
 
@@ -17,4 +17,4 @@ XLR is a music venue in Manchester listed on soundcheck. 4 upcoming gigs, with l
 
 455 Wilmslow Road, Withington, Manchester, M20 4AN, Manchester
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/xlr/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/xlr/)*

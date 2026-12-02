@@ -1,13 +1,14 @@
 # KAIKAI
 
-KAIKAI is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Aoyama Hachi, Tokyo on Sun, 6 Dec 2026.
+KAIKAI is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Sat, 5 Dec 2026.
 
-KAIKAI is a house and techno artist based in Japan, with 45 gigs on soundcheck across Bali, Ibiza, San Francisco/Oakland and Sydney and 1 more. Often billed alongside SIGNAL (JP), Krankent and MOTOKA. Next up: Aoyama Hachi, Tokyo on Sun 6 Dec.
+KAIKAI is a house and techno artist based in Japan, with 46 gigs on soundcheck across Bali, Ibiza, San Francisco/Oakland and Sydney and 1 more. Often billed alongside SIGNAL (JP), Krankent and MOTOKA. Next up: WOMB, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | WOMB | Tokyo |
 | Sun, 6 Dec 2026 | Aoyama Hachi | Tokyo |
 | Wed, 9 Dec 2026 | Azumaya | Tokyo |
 | Wed, 16 Dec 2026 | Azumaya | Tokyo |
@@ -27,4 +28,4 @@ KAIKAI is a house and techno artist based in Japan, with 45 gigs on soundcheck a
 
 SIGNAL (JP), Krankent, MOTOKA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaikai/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaikai/)*

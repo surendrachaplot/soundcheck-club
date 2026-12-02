@@ -1,6 +1,6 @@
 # NYRA (DE)
 
-NYRA (DE) is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Castle Club, Cyprus on Fri, 4 Dec 2026.
+NYRA (DE) is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Castle Club, Cyprus on Fri, 4 Dec 2026.
 
 NYRA (DE) is a techno and trance artist based in Germany, with 58 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 20 more. Often billed alongside davyboi, Cara Elizabeth and Bruno Brero. Next up: Castle Club, Cyprus on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ NYRA (DE) is a techno and trance artist based in Germany, with 58 gigs on soundc
 
 davyboi, Cara Elizabeth, Bruno Brero
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/NYRA.DE/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/NYRA.DE/)*

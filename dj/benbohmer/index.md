@@ -1,6 +1,6 @@
 # Ben Böhmer
 
-Ben Böhmer is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Cabo Beach Club, Cape Town on Fri, 1 Jan 2027.
+Ben Böhmer is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cabo Beach Club, Cape Town on Fri, 1 Jan 2027.
 
 Ben Böhmer is a house and techno artist based in Germany, with 99 gigs on soundcheck across Amsterdam, Antwerp, Austin and Bali and 48 more. Often billed alongside Adriatique, KI/KI and Paul Kalkbrenner. Next up: Cabo Beach Club, Cape Town on Fri 1 Jan.
 
@@ -26,4 +26,4 @@ Ben Böhmer is a house and techno artist based in Germany, with 99 gigs on sound
 
 Adriatique, KI/KI, Paul Kalkbrenner
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benbohmer/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benbohmer/)*

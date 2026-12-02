@@ -1,6 +1,6 @@
 # Toni The Boss
 
-Toni The Boss is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Slow Club, Barcelona on Fri, 18 Dec 2026.
+Toni The Boss is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Slow Club, Barcelona on Fri, 18 Dec 2026.
 
 Toni The Boss is a house and tech house artist, with 37 gigs on soundcheck across Barcelona. Often billed alongside Frankie G, Hermes Disco Eterno and Navider. Next up: Slow Club, Barcelona on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Toni The Boss is a house and tech house artist, with 37 gigs on soundcheck acros
 
 Frankie G, Hermes Disco Eterno, Navider
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tonitheboss/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tonitheboss/)*

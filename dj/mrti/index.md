@@ -1,6 +1,6 @@
 # MRTI
 
-MRTI is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bahnwärter Thiel, Munich on Fri, 25 Dec 2026.
+MRTI is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bahnwärter Thiel, Munich on Fri, 25 Dec 2026.
 
 MRTI is a techno and trance artist, with 53 gigs on soundcheck across Berlin, Hamburg, Leipzig and Munich. Often billed alongside Louis EMP, Leon Haller and Alicea. Next up: Bahnwärter Thiel, Munich on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ MRTI is a techno and trance artist, with 53 gigs on soundcheck across Berlin, Ha
 
 Louis EMP, Leon Haller, Alicea
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrti/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrti/)*

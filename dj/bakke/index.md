@@ -1,14 +1,15 @@
 # Bakke
 
-Bakke is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Ground at Club Space, Miami on Thu, 3 Dec 2026.
+Bakke is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Ground at Club Space, Miami on Thu, 3 Dec 2026.
 
-Bakke is a house and tech house artist based in United States of America, with 161 gigs on soundcheck across Atlanta, Los Angeles, Mexico City and Miami and 4 more. Often billed alongside Danyelino, Thunderpony and Ms. Mada. Next up: The Ground at Club Space, Miami on Thu 3 Dec.
+Bakke is a house and tech house artist based in United States of America, with 162 gigs on soundcheck across Atlanta, Los Angeles, Mexico City and Miami and 4 more. Often billed alongside Danyelino, Thunderpony and Ms. Mada. Next up: The Ground at Club Space, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | The Ground at Club Space | Miami |
+| Sat, 12 Dec 2026 | Refuge | New York City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Bakke is a house and tech house artist based in United States of America, with 1
 
 Danyelino, Thunderpony, Ms. Mada
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bakke/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bakke/)*

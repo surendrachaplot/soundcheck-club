@@ -1,13 +1,14 @@
 # Katarra
 
-Katarra is a Hip-Hop and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Versalles 64, Mexico City on Sat, 12 Dec 2026.
+Katarra is a Hip-Hop and Baile Funk artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Versalles 64, Mexico City on Sat, 12 Dec 2026.
 
-Katarra is a hip-hop and baile funk artist based in United States of America, with 34 gigs on soundcheck across Mexico City and New York City. Often billed alongside Black Daria, DU'DU (MX) and Juni. Next up: Versalles 64, Mexico City on Sat 12 Dec.
+Katarra is a hip-hop and baile funk artist based in United States of America, with 35 gigs on soundcheck across Mexico City and New York City. Often billed alongside Black Daria, DU'DU (MX) and Juni. Next up: Versalles 64, Mexico City on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | Versalles 64 | Mexico City |
 | Sat, 12 Dec 2026 | Versalles 64 | Mexico City |
 
 ## Recently played
@@ -25,4 +26,4 @@ Katarra is a hip-hop and baile funk artist based in United States of America, wi
 
 Black Daria, DU'DU (MX), Juni
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katarra/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katarra/)*

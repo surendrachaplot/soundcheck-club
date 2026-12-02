@@ -1,6 +1,6 @@
 # Wiebe Roose
 
-Wiebe Roose is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Der Weiße Hase, Berlin on Thu, 3 Dec 2026.
+Wiebe Roose is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Thu, 3 Dec 2026.
 
 Wiebe Roose is a techno and tech house artist based in Belgium, with 153 gigs on soundcheck across Bangkok, Barcelona, Berlin and Cologne and 8 more. Often billed alongside DAV3, Monty and Bisk. Next up: Der Weiße Hase, Berlin on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Wiebe Roose is a techno and tech house artist based in Belgium, with 153 gigs on
 
 DAV3, Monty, Bisk
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wieberoose/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wieberoose/)*

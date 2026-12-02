@@ -1,6 +1,6 @@
 # Nicki Spumante
 
-Nicki Spumante is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at BruchBerg Bar, Berlin on Sat, 12 Dec 2026.
+Nicki Spumante is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at BruchBerg Bar, Berlin on Sat, 12 Dec 2026.
 
 Nicki Spumante is a house and disco artist based in Germany, with 4 gigs on soundcheck across Berlin. Often billed alongside Moni von Pisani, Mirya and YOOFIL. Next up: BruchBerg Bar, Berlin on Sat 12 Dec.
 
@@ -20,4 +20,4 @@ Nicki Spumante is a house and disco artist based in Germany, with 4 gigs on soun
 
 Moni von Pisani, Mirya, YOOFIL
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nickispumante/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nickispumante/)*

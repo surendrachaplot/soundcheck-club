@@ -1,6 +1,6 @@
 # BORIS CLUB
 
-BORIS CLUB is a music venue in Barcelona with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Andrew Azara (BORIS CLUB x SMACK)" on Fri, 4 Dec 2026.
+BORIS CLUB is a music venue in Barcelona with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Andrew Azara (BORIS CLUB x SMACK)" on Fri, 4 Dec 2026.
 
 BORIS CLUB is a music venue in Barcelona listed on soundcheck. 10 upcoming gigs, with line-ups including Andrea Oliva, Andre Buljat, Andrew Azara and Benwal and 2 more. See dates, start times and who's playing. Carrer de Bori i FontestÃ , 25, SarriÃ -Sant Gervasi, 08021 Barcelona [2].
 
@@ -10,7 +10,7 @@ BORIS CLUB is a music venue in Barcelona listed on soundcheck. 10 upcoming gigs,
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Andrew Azara (BORIS CLUB x SMACK) | Andrew Azara |
 | Sat, 5 Dec 2026 | Olga Korol, Andre Buljat, Kid Moss (BORIS CLUB x SIROB) | Andre Buljat, Kid Moss, Olga Korol |
-| Sat, 5 Dec 2026 | Funkey (TARDEO) |  |
+| Sat, 5 Dec 2026 | {last tickets} Funkey (TARDEO)  |  |
 | Mon, 7 Dec 2026 | VENUS (BORIS CLUB) | Frucula, Iovino, SANIRR, Santi Lecot |
 | Fri, 11 Dec 2026 | Andrea Oliva (BORIS CLUB) | Andrea Oliva |
 | Sat, 12 Dec 2026 | Mooglie (BORIS CLUB) | Mooglie |
@@ -23,4 +23,4 @@ BORIS CLUB is a music venue in Barcelona listed on soundcheck. 10 upcoming gigs,
 
 Carrer de Bori i FontestÃ , 25, SarriÃ -Sant Gervasi, 08021 Barcelona [2], Barcelona
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/boris-club/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/boris-club/)*

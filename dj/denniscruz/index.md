@@ -1,6 +1,6 @@
 # Dennis Cruz
 
-Dennis Cruz is a Tech House and House artist with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - CASA NEOS, Miami on Fri, 4 Dec 2026.
+Dennis Cruz is a Tech House and House artist with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - CASA NEOS, Miami on Fri, 4 Dec 2026.
 
 Dennis Cruz is a tech house and house artist based in Spain, with 214 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 50 more. Often billed alongside PAWSA, Marco Carola and Joseph Capriati. Next up: TBA - CASA NEOS, Miami on Fri 4 Dec.
 
@@ -35,4 +35,4 @@ Dennis Cruz is a tech house and house artist based in Spain, with 214 gigs on so
 
 PAWSA, Marco Carola, Joseph Capriati
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/denniscruz/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/denniscruz/)*

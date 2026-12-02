@@ -1,6 +1,6 @@
 # Manuel Darquart
 
-Manuel Darquart is a House and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sneaky Pete's, Edinburgh on Sat, 12 Dec 2026.
+Manuel Darquart is a House and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sneaky Pete's, Edinburgh on Sat, 12 Dec 2026.
 
 Manuel Darquart is a house and italo disco artist based in New Zealand, with 51 gigs on soundcheck across Adelaide, Auckland, Berlin and Bucharest and 10 more. Often billed alongside Hollick, Ariane V and Secretsundaze. Next up: Sneaky Pete's, Edinburgh on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Manuel Darquart is a house and italo disco artist based in New Zealand, with 51 
 
 Hollick, Ariane V, Secretsundaze
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manueldarquart/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manueldarquart/)*

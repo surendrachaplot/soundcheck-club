@@ -1,6 +1,6 @@
 # Kotti D'Azur
 
-Kotti D'Azur is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at M-BIA, Berlin on Thu, 31 Dec 2026.
+Kotti D'Azur is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M-BIA, Berlin on Thu, 31 Dec 2026.
 
 Kotti D'Azur is a techno and hardcore artist based in Germany, with 12 gigs on soundcheck across Berlin. Often billed alongside Emma, Kopflos and TechNovaBader. Next up: M-BIA, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Kotti D'Azur is a techno and hardcore artist based in Germany, with 12 gigs on s
 
 Emma (8), Kopflos, TechNovaBader
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kottidazur/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kottidazur/)*

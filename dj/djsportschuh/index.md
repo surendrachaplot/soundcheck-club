@@ -1,14 +1,16 @@
 # DJ SPORTSCHUH
 
-DJ SPORTSCHUH is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OXI, Berlin on Fri, 4 Dec 2026.
+DJ SPORTSCHUH is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OXI, Berlin on Fri, 4 Dec 2026.
 
-DJ SPORTSCHUH is a techno and house artist based in Germany, with 142 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 16 more. Often billed alongside BNZN, Flavius (DE) and ATTA (GER). Next up: OXI, Berlin on Fri 4 Dec.
+DJ SPORTSCHUH is a techno and house artist based in Germany, with 144 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 16 more. Often billed alongside BNZN, Flavius (DE) and ATTA (GER). Next up: OXI, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | OXI | Berlin |
+| Sat, 5 Dec 2026 | Schrotty | Cologne |
+| Fri, 11 Dec 2026 | Lehmann Club | Stuttgart |
 | Sat, 12 Dec 2026 | Oma Doris | Dortmund / Essen |
 | Sat, 19 Dec 2026 | Indiego Glocksee | Hannover |
 | Wed, 30 Dec 2026 | RAW- Lokschuppen + Astra Kulturhaus | Berlin |
@@ -28,4 +30,4 @@ DJ SPORTSCHUH is a techno and house artist based in Germany, with 142 gigs on so
 
 BNZN, Flavius (DE), ATTA (GER)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsportschuh/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsportschuh/)*

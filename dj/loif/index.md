@@ -1,6 +1,6 @@
 # LOIF
 
-LOIF is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Miscellania, Melbourne on Sun, 6 Dec 2026.
+LOIF is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Miscellania, Melbourne on Sun, 6 Dec 2026.
 
 LOIF is a techno and bass artist based in Australia, with 67 gigs on soundcheck across Amsterdam, Beijing, Berlin and Bordeaux and 19 more. Often billed alongside Tangerine, Kia (AU) and D-Grade. Next up: Miscellania, Melbourne on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ LOIF is a techno and bass artist based in Australia, with 67 gigs on soundcheck 
 
 Tangerine, Kia (AU), D-Grade
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loif/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loif/)*

@@ -1,6 +1,6 @@
 # Marco Faraone
 
-Marco Faraone is a Techno and Tech House artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Room 26, Rome on Sat, 5 Dec 2026.
+Marco Faraone is a Techno and Tech House artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Room 26, Rome on Sat, 5 Dec 2026.
 
 Marco Faraone is a techno and tech house artist based in Italy, with 166 gigs on soundcheck across Amsterdam, Antwerp, Austin and Barcelona and 46 more. Often billed alongside Mar-T, Luca Donzelli and CAAL. Next up: Room 26, Rome on Sat 5 Dec.
 
@@ -32,4 +32,4 @@ Marco Faraone is a techno and tech house artist based in Italy, with 166 gigs on
 
 Mar-T, Luca Donzelli, CAAL
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcofaraone/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcofaraone/)*

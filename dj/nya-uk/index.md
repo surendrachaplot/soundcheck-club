@@ -1,6 +1,6 @@
 # N.Y.A
 
-N.Y.A is a Garage and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Abbots Yard, Melbourne on Sat, 5 Dec 2026.
+N.Y.A is a Garage and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Abbots Yard, Melbourne on Sat, 5 Dec 2026.
 
 N.Y.A is a garage and house artist based in United Kingdom, with 8 gigs on soundcheck across Melbourne. Often billed alongside KJONES, Big Ang and Bushbaby. Next up: Abbots Yard, Melbourne on Sat 5 Dec.
 
@@ -24,4 +24,4 @@ N.Y.A is a garage and house artist based in United Kingdom, with 8 gigs on sound
 
 KJONES, Big Ang, Bushbaby
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nya-uk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nya-uk/)*

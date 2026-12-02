@@ -1,14 +1,14 @@
 # Lubelski
 
-Lubelski is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 26 Nov 2026. Next at TBA, Los Angeles on Wed, 25 Nov 2026.
+Lubelski is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Mon, 14 Dec 2026.
 
-Lubelski is a house and tech house artist based in United States of America, with 59 gigs on soundcheck across Chicago, Detroit, Los Angeles and Miami and 6 more. Often billed alongside Tottie, Afriqua and Club Tularosa. Next up: TBA, Los Angeles on Wed 25 Nov.
+Lubelski is a house and tech house artist based in United States of America, with 60 gigs on soundcheck across Chicago, Detroit, Los Angeles and Miami and 6 more. Often billed alongside Tottie, Afriqua and Club Tularosa. Next up: Bossa Nova Civic Club, New York City on Mon 14 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 25 Nov 2026 | TBA | Los Angeles |
+| Mon, 14 Dec 2026 | Bossa Nova Civic Club | New York City |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Lubelski is a house and tech house artist based in United States of America, wit
 
 Tottie, Afriqua, Club Tularosa
 
-*Updated Thu, 26 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/lubelski/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lubelski/)*

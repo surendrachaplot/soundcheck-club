@@ -1,6 +1,6 @@
 # Paul Birken
 
-Paul Birken is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Red Sea Ethiopian Restaurant, Minneapolis/St Paul on Fri, 4 Dec 2026.
+Paul Birken is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Red Sea Ethiopian Restaurant, Minneapolis/St Paul on Fri, 4 Dec 2026.
 
 Paul Birken is a techno and acid artist based in United States of America, with 7 gigs on soundcheck across Chicago, Czech Republic, Denver and Minneapolis/St Paul. Often billed alongside andrew baschyn, Komprezzor and Autokinetic. Next up: The Red Sea Ethiopian Restaurant, Minneapolis/St Paul on Fri 4 Dec.
 
@@ -23,4 +23,4 @@ Paul Birken is a techno and acid artist based in United States of America, with 
 
 andrew baschyn, Komprezzor, Autokinetic
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulbirken/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulbirken/)*

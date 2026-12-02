@@ -1,6 +1,6 @@
 # Kontronatura
 
-Kontronatura is a Techno and Baile Funk artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at RSO.BERLIN, Berlin on Fri, 4 Dec 2026.
+Kontronatura is a Techno and Baile Funk artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at RSO.BERLIN, Berlin on Fri, 4 Dec 2026.
 
 Kontronatura is a techno and baile funk artist based in Brazil, with 119 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 18 more. Often billed alongside Cashu, Alírio and Ananda (BR). Next up: RSO.BERLIN, Berlin on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Kontronatura is a techno and baile funk artist based in Brazil, with 119 gigs on
 
 Cashu, Alírio, Ananda (BR)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kontronatura/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kontronatura/)*

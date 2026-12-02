@@ -1,8 +1,8 @@
 # Ayebatonye
 
-Ayebatonye is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Angel Music Bar, Melbourne on Fri, 4 Dec 2026.
+Ayebatonye is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Angel Music Bar, Melbourne on Fri, 4 Dec 2026.
 
-Ayebatonye is a house and techno artist based in Australia, with 39 gigs on soundcheck across Brisbane, Melbourne, Sydney and Victoria. Often billed alongside C.FRIM, Four Tet and John Ugalde. Next up: Angel Music Bar, Melbourne on Fri 4 Dec.
+Ayebatonye is a house and techno artist based in Australia, with 39 gigs on soundcheck across Brisbane, Melbourne, Sydney and Victoria. Often billed alongside C.FRIM, Four Tet and Jyoty. Next up: Angel Music Bar, Melbourne on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -27,6 +27,6 @@ Ayebatonye is a house and techno artist based in Australia, with 39 gigs on soun
 
 ## Shares bills with
 
-C.FRIM, Four Tet, John Ugalde
+C.FRIM, Four Tet, Jyoty
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ayebatonye/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ayebatonye/)*

@@ -1,8 +1,8 @@
 # New Guernica
 
-New Guernica is a music venue in Melbourne with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "MALA CONDUCTA 0.2" on Fri, 4 Dec 2026.
+New Guernica is a music venue in Melbourne with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "MALA CONDUCTA 0.2" on Fri, 4 Dec 2026.
 
-New Guernica is a music venue in Melbourne listed on soundcheck. 3 upcoming gigs, with line-ups including Ayebatonye, DJ JNETT, Mordi and Nay Nay and 2 more. See dates, start times and who's playing. 64 Smith Street, Collingwood, VIC 3066.
+New Guernica is a music venue in Melbourne listed on soundcheck. 4 upcoming gigs, with line-ups including Ayebatonye, CHED, DJ JNETT and Mordi and 2 more. See dates, start times and who's playing. 64 Smith Street, Collingwood, VIC 3066.
 
 ## What's on
 
@@ -10,10 +10,11 @@ New Guernica is a music venue in Melbourne listed on soundcheck. 3 upcoming gigs
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | MALA CONDUCTA 0.2 | Zalina |
 | Fri, 11 Dec 2026 | +1 x ENZI Archive presents: Summer Play | Ayebatonye, DJ JNETT, Nay Nay, Zjoso |
-| Fri, 18 Dec 2026 | Secret Headliner, Mordi b2b Ricky Nord, Kiko Tesla, STAGEFRIGHT [OVERLAY: XMAS IN THE ATTIC] | Mordi, Ricky Nord, STAGEFRIGHT |
+| Fri, 11 Dec 2026 | Deep Remedy x tech-ninth presents: ZigMon | CHED |
+| Fri, 18 Dec 2026 | OVERLAY: Secret Headliner, Mordi b2b Ricky Nord, Kiko Tesla, STAGEFRIGHT [XMAS IN THE ATTIC] | Mordi, Ricky Nord, STAGEFRIGHT |
 
 ## Address
 
 64 Smith Street, Collingwood, VIC 3066, Melbourne
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/new-guernica/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/new-guernica/)*

@@ -1,6 +1,6 @@
 # DUSK TILL DAWN EP. 6 at 131 Mccormack St
 
-DUSK TILL DAWN EP. 6 at 131 Mccormack St on Sat 12 Dec, Toronto. 5 artists: Charles D (US), Enrico Sangiuliano, Joyhauser and Wehbba and 1 more. Techno and Tech House. See the line-up on soundcheck.
+DUSK TILL DAWN EP. 6 at 131 Mccormack St on Sat 12 Dec, Toronto. 6 artists: Charles D (US), Enrico Sangiuliano, Joyhauser and Julian Jeweil and 2 more. Techno and Tech House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -13,6 +13,7 @@ DUSK TILL DAWN EP. 6 at 131 Mccormack St on Sat 12 Dec, Toronto. 5 artists: Char
 - Charles D (US)
 - Enrico Sangiuliano
 - Joyhauser
+- Julian Jeweil
 - Wehbba
 - Weska
 

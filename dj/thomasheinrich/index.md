@@ -1,6 +1,6 @@
 # Thomas Heinrich
 
-Thomas Heinrich is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mckr, Leipzig on Fri, 11 Dec 2026.
+Thomas Heinrich is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mckr, Leipzig on Fri, 11 Dec 2026.
 
 Thomas Heinrich is a techno and house artist based in Germany, with 11 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Andreas Eckhardt, DJ HDGDL and 50PHIE. Next up: Mckr, Leipzig on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Thomas Heinrich is a techno and house artist based in Germany, with 11 gigs on s
 
 Andreas Eckhardt, DJ HDGDL, 50PHIE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thomasheinrich/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thomasheinrich/)*

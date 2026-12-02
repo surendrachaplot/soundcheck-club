@@ -1,6 +1,6 @@
 # JAAX
 
-JAAX is a Techno and Ambient artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Warehouse, Nantes on Fri, 11 Dec 2026.
+JAAX is a Techno and Ambient artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Warehouse, Nantes on Fri, 11 Dec 2026.
 
 JAAX is a techno and ambient artist based in Mexico, with 9 gigs on soundcheck across Eindhoven, Mexico City, Nantes and Paris and 1 more. Often billed alongside 200 SUAVES, Awexa and Amapola Rose. Next up: Warehouse, Nantes on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ JAAX is a techno and ambient artist based in Mexico, with 9 gigs on soundcheck a
 
 200 SUAVES, Awexa, Amapola Rose
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaax/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaax/)*

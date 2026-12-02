@@ -1,13 +1,14 @@
 # DJ D.Dee
 
-DJ D.Dee is a Balearic and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Vancouver on Sat, 19 Dec 2026.
+DJ D.Dee is a Balearic and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Gobo, Vancouver on Thu, 3 Dec 2026.
 
-DJ D.Dee is a balearic and house artist based in Canada, with 127 gigs on soundcheck across Austin, Berlin, Bucharest and Calgary and 13 more. Often billed alongside Dane, DJ Express and Patrick Holland. Next up: TBA, Vancouver on Sat 19 Dec.
+DJ D.Dee is a balearic and house artist based in Canada, with 128 gigs on soundcheck across Austin, Berlin, Bucharest and Calgary and 13 more. Often billed alongside Dane, DJ Express and Patrick Holland. Next up: Bar Gobo, Vancouver on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | Bar Gobo | Vancouver |
 | Sat, 19 Dec 2026 | TBA | Vancouver |
 | Thu, 31 Dec 2026 | TBA | Vancouver |
 
@@ -26,4 +27,4 @@ DJ D.Dee is a balearic and house artist based in Canada, with 127 gigs on soundc
 
 Dane, DJ Express, Patrick Holland
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/derekdee/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/derekdee/)*

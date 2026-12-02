@@ -1,14 +1,13 @@
 # Faded Society
 
-Faded Society is a Bass and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bread & Butter Arch, London on Wed, 2 Dec 2026.
+Faded Society is a Bass and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lab.Club, London on Thu, 10 Dec 2026.
 
-Faded Society is a bass and house artist based in United Kingdom, with 70 gigs on soundcheck across Liverpool and London. Often billed alongside Venxm, Adela and Kitsch. Next up: Bread & Butter Arch, London on Wed 2 Dec.
+Faded Society is a bass and house artist based in United Kingdom, with 70 gigs on soundcheck across Liverpool and London. Often billed alongside Venxm, Adela and Kitsch. Next up: Lab.Club, London on Thu 10 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Bread & Butter Arch | London |
 | Thu, 10 Dec 2026 | Lab.Club | London |
 
 ## Recently played
@@ -26,4 +25,4 @@ Faded Society is a bass and house artist based in United Kingdom, with 70 gigs o
 
 Venxm, Adela, Kitsch
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fadedsociety/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fadedsociety/)*

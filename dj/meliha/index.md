@@ -1,6 +1,6 @@
 # Meliha
 
-Meliha is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - JOLOKO, Kuala Lumpur on Sat, 12 Dec 2026.
+Meliha is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - JOLOKO, Kuala Lumpur on Sat, 12 Dec 2026.
 
 Meliha is a techno and house artist based in Malaysia, with 119 gigs on soundcheck across Bali, Bangkok, Kuala Lumpur and Singapore. Often billed alongside Obadius, Biscuit (MY) and OtherKind. Next up: TBA - JOLOKO, Kuala Lumpur on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Meliha is a techno and house artist based in Malaysia, with 119 gigs on soundche
 
 Obadius, Biscuit (MY), OtherKind
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meliha/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meliha/)*

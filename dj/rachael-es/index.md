@@ -1,6 +1,6 @@
 # Rachael (ES)
 
-Rachael (ES) is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sala Villanos, Madrid on Fri, 15 Jan 2027.
+Rachael (ES) is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Villanos, Madrid on Fri, 15 Jan 2027.
 
 Rachael (ES) is a techno and electro artist based in Spain, with 40 gigs on soundcheck across Barcelona, Madrid and Valencia. Often billed alongside Semuta, Esterne Moog and oma totem. Next up: Sala Villanos, Madrid on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ Rachael (ES) is a techno and electro artist based in Spain, with 40 gigs on soun
 
 Semuta, Esterne Moog, oma totem
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rachael-es/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rachael-es/)*

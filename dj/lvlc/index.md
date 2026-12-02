@@ -1,6 +1,6 @@
 # LVLC
 
-LVLC is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
+LVLC is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
 
 LVLC is a techno and house artist, with 6 gigs on soundcheck across Berlin, Bologna, Florence and Milan. Often billed alongside Industrial Romantico, Acidalia and Alimac. Next up: Lokschuppen Berlin, Berlin on Sun 13 Dec.
 
@@ -22,4 +22,4 @@ LVLC is a techno and house artist, with 6 gigs on soundcheck across Berlin, Bolo
 
 Industrial Romantico, Acidalia, Alimac
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lvlc/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lvlc/)*

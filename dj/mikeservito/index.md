@@ -1,8 +1,8 @@
 # Mike Servito
 
-Mike Servito is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Mike Servito is a House and Techno artist with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
-Mike Servito is a house and techno artist based in United States of America, with 322 gigs on soundcheck across Amsterdam, Atlanta, Austin and Berlin and 38 more. Often billed alongside Shaun J. Wright, Erika and Carlos Souffront. Next up: Factory Town, Miami on Wed 2 Dec.
+Mike Servito is a house and techno artist based in United States of America, with 324 gigs on soundcheck across Amsterdam, Atlanta, Austin and Berlin and 38 more. Often billed alongside Shaun J. Wright, Erika and Carlos Souffront. Next up: Factory Town, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -11,9 +11,11 @@ Mike Servito is a house and techno artist based in United States of America, wit
 | Wed, 2 Dec 2026 | Factory Town | Miami |
 | Thu, 3 Dec 2026 | The Pickle | Miami |
 | Sun, 6 Dec 2026 | Factory Town | Miami |
+| Sun, 13 Dec 2026 | Club Rawhide | New York City |
 | Sat, 19 Dec 2026 | TBA | Toronto |
 | Wed, 30 Dec 2026 | TBA | Minneapolis/St Paul |
 | Thu, 31 Dec 2026 | Nowadays | New York City |
+| Fri, 15 Jan 2027 | F8 1192 Folsom | San Francisco/Oakland |
 | Fri, 22 Jan 2027 | XuXa | Austin |
 | Fri, 29 Jan 2027 | Flash | Washington DC |
 
@@ -32,4 +34,4 @@ Mike Servito is a house and techno artist based in United States of America, wit
 
 Shaun J. Wright, Erika, Carlos Souffront
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikeservito/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikeservito/)*

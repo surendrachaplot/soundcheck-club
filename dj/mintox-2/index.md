@@ -1,14 +1,15 @@
 # Mintox
 
-Mintox is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Solace, Melbourne on Fri, 4 Dec 2026.
+Mintox is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Solace, Melbourne on Fri, 4 Dec 2026.
 
-Mintox is a house and techno artist based in Australia, with 13 gigs on soundcheck across Melbourne, Perth and Sydney. Often billed alongside Activator (AU), Andy Garvey and Assembler Code. Next up: Solace, Melbourne on Fri 4 Dec.
+Mintox is a house and tech house artist based in Australia, with 14 gigs on soundcheck across Melbourne, Perth and Sydney. Often billed alongside Activator (AU), Adam Pits and Andy Garvey. Next up: Solace, Melbourne on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Solace | Melbourne |
+| Sat, 26 Dec 2026 | Port Beach Brewery | Perth |
 | Sun, 27 Dec 2026 | 201 Below | Perth |
 
 ## Recently played
@@ -24,6 +25,6 @@ Mintox is a house and techno artist based in Australia, with 13 gigs on soundche
 
 ## Shares bills with
 
-Activator (AU), Andy Garvey, Assembler Code
+Activator (AU), Adam Pits, Andy Garvey
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mintox-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mintox-2/)*

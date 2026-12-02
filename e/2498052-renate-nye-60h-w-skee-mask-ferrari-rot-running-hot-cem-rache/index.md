@@ -1,6 +1,6 @@
 # Renate NYE 60h w/ Skee Mask, ferrari rot, Running Hot, CEM, Rachel Noon, Mattias El Mansouri at Renate
 
-Renate NYE 60h w/ Skee Mask, ferrari rot, Running Hot, CEM, Rachel Noon, Mattias El Mansouri on Thu 31 Dec, Berlin. 75 artists: Aalia Iraki, AAMIROO, afrodisiac and AGILY and 71 more. Techno and House. See the line-up on soundcheck.
+Renate NYE 60h w/ Skee Mask, ferrari rot, Running Hot, CEM, Rachel Noon, Mattias El Mansouri on Thu 31 Dec, Berlin. 76 artists: Aalia Iraki, AAMIROO, afrodisiac and AGILY and 72 more. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -79,6 +79,7 @@ Renate NYE 60h w/ Skee Mask, ferrari rot, Running Hot, CEM, Rachel Noon, Mattias
 - SOCIAL VLAD
 - Sofiia Zoloto
 - Souci
+- Stella Z
 - SXCL
 - Tino Machauer
 - Vio PRG

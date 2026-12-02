@@ -1,6 +1,6 @@
 # Medha
 
-Medha is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sektor Evolution, Dresden on Fri, 4 Dec 2026.
+Medha is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sektor Evolution, Dresden on Fri, 4 Dec 2026.
 
 Medha is a techno and house artist based in Germany, with 40 gigs on soundcheck across Berlin, Cologne, Dresden and Hamburg and 1 more. Often billed alongside n.akin, JANEIN and Stigmatique. Next up: Sektor Evolution, Dresden on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Medha is a techno and house artist based in Germany, with 40 gigs on soundcheck 
 
 n.akin, JANEIN, Stigmatique
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/medha/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/medha/)*

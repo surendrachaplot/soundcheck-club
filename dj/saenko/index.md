@@ -1,6 +1,6 @@
 # Saenko
 
-Saenko is a Techno and Reggaeton artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Prisma, Berlin on Thu, 3 Dec 2026.
+Saenko is a Techno and Reggaeton artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Prisma, Berlin on Thu, 3 Dec 2026.
 
 Saenko is a techno and reggaeton artist based in Germany, with 4 gigs on soundcheck across Berlin. Often billed alongside 4NOUK, Chili con Sosa and Domovnika. Next up: Prisma, Berlin on Thu 3 Dec.
 
@@ -20,4 +20,4 @@ Saenko is a techno and reggaeton artist based in Germany, with 4 gigs on soundch
 
 4NOUK, Chili con Sosa, Domovnika
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saenko/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saenko/)*

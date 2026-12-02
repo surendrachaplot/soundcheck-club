@@ -1,6 +1,6 @@
 # Andre Cascais
 
-Andre Cascais is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 5A, Lisbon on Sat, 26 Dec 2026.
+Andre Cascais is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 5A, Lisbon on Sat, 26 Dec 2026.
 
 Andre Cascais is a techno and dub techno artist based in Portugal, with 70 gigs on soundcheck across Lisbon, Madrid, Paris and Porto. Often billed alongside Amulador, Solid-Funk and Helio. Next up: 5A, Lisbon on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Andre Cascais is a techno and dub techno artist based in Portugal, with 70 gigs 
 
 Amulador, Solid-Funk, Helio
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andrecascais/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andrecascais/)*

@@ -1,6 +1,6 @@
 # Flapjack
 
-Flapjack is a Hardcore and Gabber artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at DNA Lounge, San Francisco/Oakland on Sat, 5 Dec 2026.
+Flapjack is a Hardcore and Gabber artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DNA Lounge, San Francisco/Oakland on Sat, 5 Dec 2026.
 
 Flapjack is a hardcore and gabber artist based in United States of America, with 47 gigs on soundcheck across Austin, Boston, Chicago and Los Angeles and 10 more. Often billed alongside Baseck, Technopagan and BL4ZE. Next up: DNA Lounge, San Francisco/Oakland on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Flapjack is a hardcore and gabber artist based in United States of America, with
 
 Baseck, Technopagan, BL4ZE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flapjack/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flapjack/)*

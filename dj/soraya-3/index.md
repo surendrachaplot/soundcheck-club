@@ -1,8 +1,8 @@
 # SORAYA*
 
-SORAYA* is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 12 Dec 2026.
+SORAYA* is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 12 Dec 2026.
 
-SORAYA* is a techno and house artist based in United Kingdom, with 52 gigs on soundcheck across Berlin, Brussels, Hamburg and Hannover and 5 more. Often billed alongside fr. JPLA, Jessamine and Lena Brumby. Next up: Tresor / Globus, Berlin on Sat 12 Dec.
+SORAYA* is a techno and house artist based in United Kingdom, with 53 gigs on soundcheck across Berlin, Brussels, Hamburg and Hannover and 5 more. Often billed alongside fr. JPLA, Jessamine and Lena Brumby. Next up: Tresor / Globus, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ SORAYA* is a techno and house artist based in United Kingdom, with 52 gigs on so
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Tresor / Globus | Berlin |
 | Sat, 23 Jan 2027 | ://about blank | Berlin |
+| Fri, 5 Feb 2027 | FOLD | London |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ SORAYA* is a techno and house artist based in United Kingdom, with 52 gigs on so
 
 fr. JPLA, Jessamine, Lena Brumby
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soraya-3/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soraya-3/)*

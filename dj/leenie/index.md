@@ -1,14 +1,15 @@
 # Leenie
 
-Leenie is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Subspace, Denver on Sat, 5 Dec 2026.
+Leenie is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Subspace, Denver on Sat, 5 Dec 2026.
 
-Leenie is a techno and club artist based in United States of America, with 26 gigs on soundcheck across Denver, Los Angeles, New York City and San Francisco/Oakland. Often billed alongside ethernetspirit, Alex Whittier and Metaphysiq. Next up: Subspace, Denver on Sat 5 Dec.
+Leenie is a techno and club artist based in United States of America, with 27 gigs on soundcheck across Denver, Los Angeles, New York City and San Francisco/Oakland. Often billed alongside Taylor Bratches, ethernetspirit and Alex Whittier. Next up: Subspace, Denver on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Subspace | Denver |
+| Thu, 31 Dec 2026 | TBA - secret warehouse | Denver |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Leenie is a techno and club artist based in United States of America, with 26 gi
 
 ## Shares bills with
 
-ethernetspirit, Alex Whittier, Metaphysiq
+Taylor Bratches, ethernetspirit, Alex Whittier
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leenie/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leenie/)*

@@ -1,6 +1,6 @@
 # Tresor New Faces hosted by Pooja B at Tresor / Globus
 
-Tresor New Faces hosted by Pooja B at Tresor / Globus on Wed 13 Jan, Berlin. 3 artists: Iris Leidenschaft, MANALI and Miss Italia. Techno and House. See the line-up on soundcheck.
+Tresor New Faces hosted by Pooja B at Tresor / Globus on Wed 13 Jan, Berlin. 4 artists: Gioski, Iris Leidenschaft, MANALI and Miss Italia. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ Tresor New Faces hosted by Pooja B at Tresor / Globus on Wed 13 Jan, Berlin. 3 a
 
 ## Line-up
 
+- Gioski
 - Iris Leidenschaft
 - MANALI
 - Miss Italia

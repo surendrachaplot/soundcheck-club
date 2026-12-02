@@ -1,14 +1,15 @@
 # Berkan V8
 
-Berkan V8 is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Radio Radio, Amsterdam on Fri, 11 Dec 2026.
+Berkan V8 is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Radio Radio, Amsterdam on Fri, 11 Dec 2026.
 
-Berkan V8 is a house and techno artist based in Netherlands, with 98 gigs on soundcheck across Amsterdam, Berlin, Brussels and Istanbul and 3 more. Often billed alongside BELLA (NL), Doppelgang and Kyra Khaldi. Next up: Radio Radio, Amsterdam on Fri 11 Dec.
+Berkan V8 is a house and techno artist based in Netherlands, with 99 gigs on soundcheck across Amsterdam, Berlin, Brussels and Istanbul and 3 more. Often billed alongside Doppelgang, BELLA (NL) and Kyra Khaldi. Next up: Radio Radio, Amsterdam on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Radio Radio | Amsterdam |
+| Sat, 19 Dec 2026 | Skatecafe | Amsterdam |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Berkan V8 is a house and techno artist based in Netherlands, with 98 gigs on sou
 
 ## Shares bills with
 
-BELLA (NL), Doppelgang, Kyra Khaldi
+Doppelgang, BELLA (NL), Kyra Khaldi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/berkanv8/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/berkanv8/)*

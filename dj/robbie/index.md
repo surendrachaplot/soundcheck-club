@@ -1,6 +1,6 @@
 # Robbie
 
-Robbie is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hillhead Bookclub, Glasgow on Sat, 26 Dec 2026.
+Robbie is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hillhead Bookclub, Glasgow on Sat, 26 Dec 2026.
 
 Robbie is a house and techno artist based in United Kingdom, with 84 gigs on soundcheck across Aberdeen, Auckland, Dundee and Edinburgh and 3 more. Often billed alongside Jamie Gunn, Carmen Baía and Breathe. Next up: Hillhead Bookclub, Glasgow on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ Robbie is a house and techno artist based in United Kingdom, with 84 gigs on sou
 
 Jamie Gunn, Carmen Baía, Breathe
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robbie/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robbie/)*

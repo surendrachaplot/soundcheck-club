@@ -1,6 +1,6 @@
 # Serenne
 
-Serenne is a House and Minimal artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Masada, Milan on Sun, 13 Dec 2026.
+Serenne is a House and Minimal artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Masada, Milan on Sun, 13 Dec 2026.
 
 Serenne is a house and minimal artist based in Switzerland, with 60 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Berlin and 28 more. Often billed alongside Konstantin, Edward and Leafar Legov. Next up: Masada, Milan on Sun 13 Dec.
 
@@ -31,4 +31,4 @@ Serenne is a house and minimal artist based in Switzerland, with 60 gigs on soun
 
 Konstantin, Edward, Leafar Legov
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/serenne/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/serenne/)*

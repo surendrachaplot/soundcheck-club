@@ -1,6 +1,6 @@
 # Calippo
 
-Calippo is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Neue Welle, Leipzig on Fri, 18 Dec 2026.
+Calippo is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Neue Welle, Leipzig on Fri, 18 Dec 2026.
 
 Calippo is a techno and trance artist based in Germany, with 5 gigs on soundcheck across Budapest and Leipzig. Often billed alongside schraeder, 96zen and Afriqua. Next up: Neue Welle, Leipzig on Fri 18 Dec.
 
@@ -21,4 +21,4 @@ Calippo is a techno and trance artist based in Germany, with 5 gigs on soundchec
 
 schraeder, 96zen, Afriqua
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/calippo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/calippo/)*

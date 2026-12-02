@@ -1,8 +1,8 @@
 # Format
 
-Format is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Société des arts technologiques, Montreal on Sat, 23 Jan 2027.
+Format is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Société des arts technologiques, Montreal on Sat, 23 Jan 2027.
 
-Format is a house and techno artist, with 8 gigs on soundcheck across Bristol, Guadalajara, Lisbon and Mexico City and 3 more. Often billed alongside Adam Khan, Audiophile and DJ B2B. Next up: Société des arts technologiques, Montreal on Sat 23 Jan.
+Format is a house and techno artist based in Mexico, with 8 gigs on soundcheck across Bristol, Guadalajara, Lisbon and Mexico City and 3 more. Often billed alongside Adam Khan, Audiophile and DJ B2B. Next up: Société des arts technologiques, Montreal on Sat 23 Jan.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Format is a house and techno artist, with 8 gigs on soundcheck across Bristol, G
 
 Adam Khan, Audiophile, DJ B2B
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/format/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/format/)*

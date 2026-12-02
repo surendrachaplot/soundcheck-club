@@ -1,6 +1,6 @@
 # Tamburi Neri
 
-Tamburi Neri is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Nitsa Club, Barcelona on Fri, 4 Dec 2026.
+Tamburi Neri is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nitsa Club, Barcelona on Fri, 4 Dec 2026.
 
 Tamburi Neri is a techno and house artist based in Italy, with 23 gigs on soundcheck across Barcelona, Berlin, Milan and Rome and 1 more. Often billed alongside Oriana, Solar and Zerø. Next up: Nitsa Club, Barcelona on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Tamburi Neri is a techno and house artist based in Italy, with 23 gigs on soundc
 
 Oriana, Solar, Zerø
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tamburineri/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tamburineri/)*

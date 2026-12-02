@@ -1,6 +1,6 @@
 # smalltown with LB aka LABAT & Ollie Lishman at Preston Warehouse
 
-smalltown with LB aka LABAT & Ollie Lishman at Preston Warehouse on Sat 23 Jan, Melbourne. 4 artists: LB aka LABAT, Mikalah Watego, Ollie Lishman and Prizefight. See the line-up on soundcheck.
+smalltown with LB aka LABAT & Ollie Lishman at Preston Warehouse on Sat 23 Jan, Melbourne. 5 artists: LB aka LABAT, Mikalah Watego, Nova Blue and Ollie Lishman and 1 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,6 +12,7 @@ smalltown with LB aka LABAT & Ollie Lishman at Preston Warehouse on Sat 23 Jan, 
 
 - LB aka LABAT
 - Mikalah Watego
+- Nova Blue
 - Ollie Lishman
 - Prizefight
 

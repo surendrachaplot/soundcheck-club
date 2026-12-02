@@ -1,6 +1,6 @@
 # HELLKULES
 
-HELLKULES is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Seestraße 1, 13353 Berlin, Berlin on Fri, 4 Dec 2026.
+HELLKULES is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Seestraße 1, 13353 Berlin, Berlin on Fri, 4 Dec 2026.
 
 HELLKULES is a techno and trance artist, with 5 gigs on soundcheck across Berlin. Often billed alongside Amore Magico, illousion and Cecilia Tosh. Next up: TBA - Seestraße 1, 13353 Berlin, Berlin on Fri 4 Dec.
 
@@ -21,4 +21,4 @@ HELLKULES is a techno and trance artist, with 5 gigs on soundcheck across Berlin
 
 Amore Magico, illousion, Cecilia Tosh
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hellkules/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hellkules/)*

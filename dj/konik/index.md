@@ -1,6 +1,6 @@
 # Konik
 
-Konik is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Radost Music Club, Bratislava on Sat, 19 Dec 2026.
+Konik is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Radost Music Club, Bratislava on Sat, 19 Dec 2026.
 
 Konik is a techno and house artist based in France, with 9 gigs on soundcheck across Bratislava, Budapest, Copenhagen and Lyon and 1 more. Often billed alongside Denes Toth, Baime and Justrice. Next up: Radost Music Club, Bratislava on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Konik is a techno and house artist based in France, with 9 gigs on soundcheck ac
 
 Denes Toth, Baime, Justrice
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/konik/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/konik/)*

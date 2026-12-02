@@ -1,6 +1,6 @@
 # Vibes Glasgow
 
-Vibes Glasgow is a music venue in Glasgow with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Vibes Thursdays Bounce, Techno & Trance" on Thu, 3 Dec 2026.
+Vibes Glasgow is a music venue in Glasgow with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Vibes Thursdays Bounce, Techno & Trance" on Thu, 3 Dec 2026.
 
 Vibes Glasgow is a music venue in Glasgow listed on soundcheck. 11 upcoming gigs. See dates, start times and who's playing. 239 Sauchiehall Street, Glasgow, G1 3AE.
 
@@ -23,4 +23,4 @@ Vibes Glasgow is a music venue in Glasgow listed on soundcheck. 11 upcoming gigs
 
 239 Sauchiehall Street, Glasgow, G1 3AE, Glasgow
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/vibes-glasgow/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/vibes-glasgow/)*

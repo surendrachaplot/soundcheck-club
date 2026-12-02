@@ -1,6 +1,6 @@
 # Hicco
 
-Hicco is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Alter Schlachthof, Düsseldorf on Thu, 31 Dec 2026.
+Hicco is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Alter Schlachthof, Düsseldorf on Thu, 31 Dec 2026.
 
 Hicco is a techno and house artist, with 4 gigs on soundcheck across Düsseldorf. Often billed alongside Capp, Salvatore Bruno and Sino Delgado. Next up: Alter Schlachthof, Düsseldorf on Thu 31 Dec.
 
@@ -20,4 +20,4 @@ Hicco is a techno and house artist, with 4 gigs on soundcheck across Düsseldorf
 
 Capp, Salvatore Bruno, Sino Delgado
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hicco/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hicco/)*

@@ -1,6 +1,6 @@
 # WD40
 
-WD40 is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ÆDEN, Berlin on Sat, 30 Jan 2027.
+WD40 is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Sat, 30 Jan 2027.
 
 WD40 is a bass and techno artist, with 27 gigs on soundcheck across Berlin, Chicago, Hamburg and Leipzig. Often billed alongside Lily Haz, DJ STRAIGHT GIRL and JCow. Next up: ÆDEN, Berlin on Sat 30 Jan.
 
@@ -25,4 +25,4 @@ WD40 is a bass and techno artist, with 27 gigs on soundcheck across Berlin, Chic
 
 Lily Haz, DJ STRAIGHT GIRL, JCow
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wd40/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wd40/)*

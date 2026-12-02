@@ -1,13 +1,14 @@
 # Osamu M
 
-Osamu M is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at R Lounge, Tokyo on Fri, 1 Jan 2027.
+Osamu M is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Z Maruyama, Tokyo on Sat, 12 Dec 2026.
 
-Osamu M is a techno and house artist based in Japan, with 64 gigs on soundcheck across Okinawa, Osaka and Tokyo. Often billed alongside RYOHEI, DJ Yogurt and Drunken Kong. Next up: R Lounge, Tokyo on Fri 1 Jan.
+Osamu M is a techno and house artist based in Japan, with 65 gigs on soundcheck across Okinawa, Osaka and Tokyo. Often billed alongside RYOHEI, AHREUM and DJ Yogurt. Next up: Z Maruyama, Tokyo on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | Z Maruyama | Tokyo |
 | Fri, 1 Jan 2027 | R Lounge | Tokyo |
 
 ## Recently played
@@ -23,6 +24,6 @@ Osamu M is a techno and house artist based in Japan, with 64 gigs on soundcheck 
 
 ## Shares bills with
 
-RYOHEI, DJ Yogurt, Drunken Kong
+RYOHEI, AHREUM, DJ Yogurt
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/osamum/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/osamum/)*

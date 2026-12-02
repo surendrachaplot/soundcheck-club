@@ -1,14 +1,15 @@
 # petaanx
 
-petaanx is a Club and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at La Escena, Mexico City on Sat, 5 Dec 2026.
+petaanx is a Club and Latin Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at La Escena, Mexico City on Sat, 5 Dec 2026.
 
-petaanx is a club and latin bass artist based in Mexico, with 27 gigs on soundcheck across Mexico City. Often billed alongside ADAKEO, RICO RICA and Dj Rankng. Next up: La Escena, Mexico City on Sat 5 Dec.
+petaanx is a club and latin bass artist based in Mexico, with 28 gigs on soundcheck across Mexico City. Often billed alongside ADAKEO, RICO RICA and Dj Rankng. Next up: La Escena, Mexico City on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | La Escena | Mexico City |
+| Sat, 12 Dec 2026 | CHICO | Mexico City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ petaanx is a club and latin bass artist based in Mexico, with 27 gigs on soundch
 
 ADAKEO, RICO RICA, Dj Rankng
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/petaanx/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/petaanx/)*

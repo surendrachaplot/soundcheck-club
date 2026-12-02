@@ -1,6 +1,6 @@
 # sintaro fujita (2)
 
-sintaro fujita (2) is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at BAR Inc, Osaka on Wed, 9 Dec 2026.
+sintaro fujita (2) is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at BAR Inc, Osaka on Wed, 9 Dec 2026.
 
 sintaro fujita is a techno and bass artist based in Japan, with 25 gigs on soundcheck across Kyoto and Osaka. Often billed alongside Naco, CHISE and ykah. Next up: BAR Inc, Osaka on Wed 9 Dec.
 
@@ -26,4 +26,4 @@ sintaro fujita is a techno and bass artist based in Japan, with 25 gigs on sound
 
 Naco (2), CHISE, ykah
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sintarofujita-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sintarofujita-2/)*

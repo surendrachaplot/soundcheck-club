@@ -1,6 +1,6 @@
 # Michael Bibi
 
-Michael Bibi is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Museu do Amanhã, Rio de Janeiro on Mon, 8 Feb 2027.
+Michael Bibi is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Museu do Amanhã, Rio de Janeiro on Mon, 8 Feb 2027.
 
 Michael Bibi is a tech house and house artist based in United Kingdom, with 58 gigs on soundcheck across Amsterdam, Argentina, Bali and Barcelona and 24 more. Often billed alongside Dennis Cruz, PAWSA and CHRIS STASSY. Next up: Museu do Amanhã, Rio de Janeiro on Mon 8 Feb.
 
@@ -25,4 +25,4 @@ Michael Bibi is a tech house and house artist based in United Kingdom, with 58 g
 
 Dennis Cruz, PAWSA, CHRIS STASSY
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelbibi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelbibi/)*

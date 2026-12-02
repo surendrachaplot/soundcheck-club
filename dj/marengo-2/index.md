@@ -1,6 +1,6 @@
 # marengo (2)
 
-marengo (2) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Distillery, Leipzig on Sat, 5 Dec 2026.
+marengo (2) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Distillery, Leipzig on Sat, 5 Dec 2026.
 
 marengo is a house and techno artist based in Germany, with 24 gigs on soundcheck across Berlin, Dresden and Leipzig. Often billed alongside mp.ulle, MIDNXGHT and DJ G1NA R.. Next up: Distillery, Leipzig on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ marengo is a house and techno artist based in Germany, with 24 gigs on soundchec
 
 mp.ulle, MIDNXGHT, DJ G1NA R.
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marengo-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marengo-2/)*

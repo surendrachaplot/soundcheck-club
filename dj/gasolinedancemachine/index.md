@@ -1,6 +1,6 @@
 # Gasoline Dance Machine
 
-Gasoline Dance Machine is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Paradise Palms, Edinburgh on Thu, 31 Dec 2026.
+Gasoline Dance Machine is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paradise Palms, Edinburgh on Thu, 31 Dec 2026.
 
 Gasoline Dance Machine is a house and disco artist, with 4 gigs on soundcheck across Edinburgh. Often billed alongside Miguel Campbell. Next up: Paradise Palms, Edinburgh on Thu 31 Dec.
 
@@ -20,4 +20,4 @@ Gasoline Dance Machine is a house and disco artist, with 4 gigs on soundcheck ac
 
 Miguel Campbell
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gasolinedancemachine/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gasolinedancemachine/)*

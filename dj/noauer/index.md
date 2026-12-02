@@ -1,6 +1,6 @@
 # No Auer
 
-No Auer is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at KitKatClub, Berlin on Fri, 4 Dec 2026.
+No Auer is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KitKatClub, Berlin on Fri, 4 Dec 2026.
 
 No Auer is a techno and house artist based in Germany, with 8 gigs on soundcheck across Berlin. Often billed alongside MXC, Vaccaro and arbër. Next up: KitKatClub, Berlin on Fri 4 Dec.
 
@@ -24,4 +24,4 @@ No Auer is a techno and house artist based in Germany, with 8 gigs on soundcheck
 
 MXC, Vaccaro, arbër
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noauer/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noauer/)*

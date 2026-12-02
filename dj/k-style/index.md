@@ -1,6 +1,6 @@
 # K-Style
 
-K-Style is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Barraca, Valencia on Sat, 23 Jan 2027.
+K-Style is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Barraca, Valencia on Sat, 23 Jan 2027.
 
 K-Style is a techno and minimal techno artist based in Spain, with 16 gigs on soundcheck across Barcelona, Berlin, London and Madrid and 3 more. Often billed alongside Carlos Pérez, Gaston Zani and Basswell. Next up: Barraca, Valencia on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ K-Style is a techno and minimal techno artist based in Spain, with 16 gigs on so
 
 Carlos Pérez, Gaston Zani, Basswell
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/k-style/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/k-style/)*

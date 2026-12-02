@@ -1,6 +1,6 @@
 # A_Phan
 
-A_Phan is a Electronica and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Coco Bar Vienna, Vienna on Thu, 17 Dec 2026.
+A_Phan is a Electronica and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Coco Bar Vienna, Vienna on Thu, 17 Dec 2026.
 
 A_Phan is an electronica and experimental artist based in Austria, with 9 gigs on soundcheck across Berlin and Vienna. Often billed alongside Natasha Moreno, Yakkushi and Anmon. Next up: Coco Bar Vienna, Vienna on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ A_Phan is an electronica and experimental artist based in Austria, with 9 gigs o
 
 Natasha Moreno, Yakkushi, Anmon
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/a_phan/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/a_phan/)*

@@ -1,6 +1,6 @@
 # YO.AN
 
-YO.AN is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Red Bar, Tokyo on Sat, 5 Dec 2026.
+YO.AN is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Red Bar, Tokyo on Sat, 5 Dec 2026.
 
 YO.AN is a house and techno artist based in Japan, with 203 gigs on soundcheck across Kyoto and Tokyo. Often billed alongside Sunga, Fushiming and Mamazu. Next up: Red Bar, Tokyo on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ YO.AN is a house and techno artist based in Japan, with 203 gigs on soundcheck a
 
 Sunga, Fushiming, Mamazu
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoan-jp/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoan-jp/)*

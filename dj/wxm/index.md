@@ -1,13 +1,14 @@
 # W.X.M
 
-W.X.M is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at OIL Club, Shenzhen on Fri, 15 Jan 2027.
+W.X.M is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pillbox Beijing, Beijing on Sat, 12 Dec 2026.
 
-W.X.M is a techno and trance artist based in China, with 124 gigs on soundcheck across Beijing, Shanghai and Shenzhen. Often billed alongside S.M.S.H, SØA and Skögul. Next up: OIL Club, Shenzhen on Fri 15 Jan.
+W.X.M is a techno and trance artist based in China, with 125 gigs on soundcheck across Beijing, Shanghai and Shenzhen. Often billed alongside S.M.S.H, SØA and Skögul. Next up: Pillbox Beijing, Beijing on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | Pillbox Beijing | Beijing |
 | Fri, 15 Jan 2027 | OIL Club | Shenzhen |
 
 ## Recently played
@@ -25,4 +26,4 @@ W.X.M is a techno and trance artist based in China, with 124 gigs on soundcheck 
 
 S.M.S.H, SØA (1), Skögul
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wxm/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wxm/)*

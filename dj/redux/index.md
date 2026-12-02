@@ -1,6 +1,6 @@
 # Redux (1)
 
-Redux (1) is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Decibel, Chicago on Sat, 19 Dec 2026.
+Redux (1) is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Decibel, Chicago on Sat, 19 Dec 2026.
 
 Redux is a house and tech house artist based in United States of America, with 7 gigs on soundcheck across Chicago. Often billed alongside iamBrandon, ARVI MALA and DJ Heather. Next up: Decibel, Chicago on Sat 19 Dec.
 
@@ -23,4 +23,4 @@ Redux is a house and tech house artist based in United States of America, with 7
 
 iamBrandon, ARVI MALA, DJ Heather
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/redux/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/redux/)*

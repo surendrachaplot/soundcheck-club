@@ -1,13 +1,14 @@
 # Le Motel
 
-Le Motel is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
+Le Motel is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Trenta Formiche, Rome on Thu, 3 Dec 2026.
 
-Le Motel is a techno and bass artist based in Belgium, with 50 gigs on soundcheck across Antwerp, Barcelona, Berlin and Bordeaux and 17 more. Often billed alongside Magugu, ojoo and AliA. Next up: The Garden Tisno, London on Thu 22 Jul.
+Le Motel is a techno and bass artist based in Belgium, with 51 gigs on soundcheck across Antwerp, Barcelona, Berlin and Bordeaux and 18 more. Often billed alongside Magugu, ojoo and AliA. Next up: Trenta Formiche, Rome on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | Trenta Formiche | Rome |
 | Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
@@ -25,4 +26,4 @@ Le Motel is a techno and bass artist based in Belgium, with 50 gigs on soundchec
 
 Magugu, ojoo, AliA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lemotel/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lemotel/)*

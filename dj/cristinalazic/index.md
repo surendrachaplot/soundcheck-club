@@ -1,13 +1,14 @@
 # Cristina Lazic
 
-Cristina Lazic is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Carousel Bar & Ballroom, Sydney on Sat, 5 Dec 2026.
+Cristina Lazic is a House and Tech House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Coil, Melbourne on Fri, 4 Dec 2026.
 
-Cristina Lazic is a house and tech house artist based in Italy, with 96 gigs on soundcheck across Amsterdam, Athens, Austria and Barcelona and 28 more. Often billed alongside East End Dubs, Joseph Capriati and Hot Since 82. Next up: Carousel Bar & Ballroom, Sydney on Sat 5 Dec.
+Cristina Lazic is a house and tech house artist based in Italy, with 97 gigs on soundcheck across Amsterdam, Athens, Austria and Barcelona and 29 more. Often billed alongside East End Dubs, Joseph Capriati and Hot Since 82. Next up: Coil, Melbourne on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Coil | Melbourne |
 | Sat, 5 Dec 2026 | Carousel Bar & Ballroom | Sydney |
 | Thu, 10 Dec 2026 | Saalbach-Hinterglemm | Austria |
 | Mon, 28 Dec 2026 | fabric | London |
@@ -30,4 +31,4 @@ Cristina Lazic is a house and tech house artist based in Italy, with 96 gigs on 
 
 East End Dubs, Joseph Capriati, Hot Since 82
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cristinalazic/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cristinalazic/)*

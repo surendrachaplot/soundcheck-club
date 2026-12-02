@@ -1,6 +1,6 @@
 # Village Underground Barcelona
 
-Village Underground Barcelona is a music venue in Barcelona with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "𝗥𝗔𝗪 & 𝗞𝗨𝗟𝗧 - 11 Hours of Culture and Music" on Sat, 5 Dec 2026.
+Village Underground Barcelona is a music venue in Barcelona with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "𝗥𝗔𝗪 & 𝗞𝗨𝗟𝗧 - 11 Hours of Culture and Music" on Sat, 5 Dec 2026.
 
 Village Underground Barcelona is a music venue in Barcelona listed on soundcheck. 4 upcoming gigs, with line-ups including Breakfake, DSNGDMANN, ELLIE NOR and Ivan Smagghe and 2 more. See dates, start times and who's playing. Carrer Cobalt 12, 08907 L'Hospitalet de Llobregat.
 
@@ -17,4 +17,4 @@ Village Underground Barcelona is a music venue in Barcelona listed on soundcheck
 
 Carrer Cobalt 12, 08907 L'Hospitalet de Llobregat, Barcelona
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/village-underground-barcelona/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/village-underground-barcelona/)*

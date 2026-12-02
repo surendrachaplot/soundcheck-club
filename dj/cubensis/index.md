@@ -1,6 +1,6 @@
 # Cubensis
 
-Cubensis is a electronic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club 69, Glasgow on Sat, 27 Feb 2027.
+Cubensis is a electronic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club 69, Glasgow on Sat, 27 Feb 2027.
 
 Cubensis is an electronic artist, with 4 gigs on soundcheck across Glasgow. Often billed alongside Resonate, Mikey Motion and DJ Rambo. Next up: Club 69, Glasgow on Sat 27 Feb.
 
@@ -20,4 +20,4 @@ Cubensis is an electronic artist, with 4 gigs on soundcheck across Glasgow. Ofte
 
 Resonate, Mikey Motion, DJ Rambo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cubensis/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cubensis/)*

@@ -1,8 +1,8 @@
 # Dylan Payne
 
-Dylan Payne is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
+Dylan Payne is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
 
-Dylan Payne is a house and techno artist based in United States of America, with 94 gigs on soundcheck across Austin, Barcelona, Berlin and Boston and 17 more. Often billed alongside Krane, Highkin' and Halo Varga. Next up: The Pickle, Miami on Thu 3 Dec.
+Dylan Payne is a house and techno artist based in United States of America, with 94 gigs on soundcheck across Austin, Barcelona, Berlin and Boston and 17 more. Often billed alongside Krane, Highkin' and HALO. Next up: The Pickle, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -27,6 +27,6 @@ Dylan Payne is a house and techno artist based in United States of America, with
 
 ## Shares bills with
 
-Krane, Highkin', Halo Varga
+Krane, Highkin', HALO
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dylanpayne/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dylanpayne/)*

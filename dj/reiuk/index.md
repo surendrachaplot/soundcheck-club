@@ -1,8 +1,8 @@
 # Rei (UK)
 
-Rei (UK) is a Tech House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at XOYO, London on Wed, 2 Dec 2026.
+Rei (UK) is a Tech House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at XOYO, London on Wed, 2 Dec 2026.
 
-Rei (UK) is a tech house and deep house artist, with 26 gigs on soundcheck across London. Often billed alongside Memory Muscle, DJelley and Vanity Project. Next up: XOYO, London on Wed 2 Dec.
+Rei (UK) is a tech house and deep house artist based in United Kingdom, with 26 gigs on soundcheck across London. Often billed alongside Memory Muscle, DJelley and Vanity Project. Next up: XOYO, London on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Rei (UK) is a tech house and deep house artist, with 26 gigs on soundcheck acros
 
 Memory Muscle, DJelley, Vanity Project
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reiuk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reiuk/)*

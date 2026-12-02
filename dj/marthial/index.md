@@ -1,6 +1,6 @@
 # Marthial
 
-Marthial is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tempio del Futuro Perduto, Milan on Sat, 12 Dec 2026.
+Marthial is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tempio del Futuro Perduto, Milan on Sat, 12 Dec 2026.
 
 Marthial is a techno and house artist based in Italy, with 89 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bologna and 9 more. Often billed alongside Industrial Romantico, Iacopo Carli and cccre. Next up: Tempio del Futuro Perduto, Milan on Sat 12 Dec.
 
@@ -28,4 +28,4 @@ Marthial is a techno and house artist based in Italy, with 89 gigs on soundcheck
 
 Industrial Romantico, Iacopo Carli, cccre
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marthial/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marthial/)*

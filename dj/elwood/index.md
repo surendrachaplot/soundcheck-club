@@ -1,14 +1,15 @@
 # Elwood
 
-Elwood is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sala Zenith, Madrid on Fri, 4 Dec 2026.
+Elwood is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Zenith, Madrid on Fri, 4 Dec 2026.
 
-Elwood is a techno and house artist based in Spain, with 19 gigs on soundcheck across Barcelona, Berlin, London and Madrid and 1 more. Often billed alongside Phosky, S_STEELE and David Elimelech. Next up: Sala Zenith, Madrid on Fri 4 Dec.
+Elwood is a techno and house artist based in Spain, with 20 gigs on soundcheck across Barcelona, Berlin, London and Madrid and 1 more. Often billed alongside Phosky, S_STEELE and David Elimelech. Next up: Sala Zenith, Madrid on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Sala Zenith | Madrid |
+| Wed, 30 Dec 2026 | Macarena Club | Barcelona |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Elwood is a techno and house artist based in Spain, with 19 gigs on soundcheck a
 
 Phosky, S_STEELE, David Elimelech
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elwood/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elwood/)*

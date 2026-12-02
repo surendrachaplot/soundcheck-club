@@ -1,8 +1,8 @@
 # Paloma
 
-Paloma is a music venue in Berlin with 18 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "PULS x shockwerk XMAS Session" on Thu, 3 Dec 2026.
+Paloma is a music venue in Berlin with 19 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "PULS x shockwerk XMAS Session" on Thu, 3 Dec 2026.
 
-Paloma is a music venue in Berlin listed on soundcheck. 18 upcoming gigs, with line-ups including 11:68PM, 4meter, Balthazar Martinez and bb:fm and 2 more. See dates, start times and who's playing. Skalitzer Str. 135, 10999 Berlin.
+Paloma is a music venue in Berlin listed on soundcheck. 19 upcoming gigs, with line-ups including 11:68PM, 4meter, Balthazar Martinez and bb:fm and 2 more. See dates, start times and who's playing. Skalitzer Str. 135, 10999 Berlin.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Paloma is a music venue in Berlin listed on soundcheck. 18 upcoming gigs, with l
 
 Skalitzer Str. 135, 10999 Berlin, Berlin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/paloma/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/paloma/)*

@@ -1,6 +1,6 @@
 # The Lady Machine
 
-The Lady Machine is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at RSO.BERLIN, Berlin on Sat, 5 Dec 2026.
+The Lady Machine is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at RSO.BERLIN, Berlin on Sat, 5 Dec 2026.
 
 The Lady Machine is a techno and house artist based in Brazil, with 221 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 55 more. Often billed alongside Freddy K, Blasha & Allatt and DVS1. Next up: RSO.BERLIN, Berlin on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ The Lady Machine is a techno and house artist based in Brazil, with 221 gigs on 
 
 Freddy K, Blasha & Allatt, DVS1
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theladymachine/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theladymachine/)*

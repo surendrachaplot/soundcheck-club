@@ -1,6 +1,6 @@
 # Salon Daomé
 
-Salon Daomé is a music venue in Montreal with 13 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "RTR - Rooftop Records" on Thu, 3 Dec 2026.
+Salon Daomé is a music venue in Montreal with 13 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "RTR - Rooftop Records" on Thu, 3 Dec 2026.
 
 Salon Daomé is a music venue in Montreal listed on soundcheck. 13 upcoming gigs, with line-ups including Akufen, Artphorm, Badgalquirit and Cirque Cosmic and 2 more. See dates, start times and who's playing. 4465 St Laurent Blvd, Montreal, Quebec H2W 1Z8.
 
@@ -23,4 +23,4 @@ Salon Daomé is a music venue in Montreal listed on soundcheck. 13 upcoming gigs
 
 4465 St Laurent Blvd, Montreal, Quebec H2W 1Z8, Montreal
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/salon-daom/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/salon-daom/)*

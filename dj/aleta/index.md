@@ -1,6 +1,6 @@
 # Aleta
 
-Aleta is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Flex, Vienna on Fri, 4 Dec 2026.
+Aleta is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Flex, Vienna on Fri, 4 Dec 2026.
 
 Aleta is a techno and trance artist based in Austria, with 28 gigs on soundcheck across Berlin and Vienna. Often billed alongside BRX, KRAWALLBARBIE and Vanessa Sa. Next up: Flex, Vienna on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Aleta is a techno and trance artist based in Austria, with 28 gigs on soundcheck
 
 BRX (2), KRAWALLBARBIE, Vanessa Sa
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aleta/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aleta/)*

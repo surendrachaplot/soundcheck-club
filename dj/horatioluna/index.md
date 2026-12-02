@@ -1,6 +1,6 @@
 # Horatio Luna
 
-Horatio Luna is a Jazz and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at High Note, Melbourne on Fri, 18 Dec 2026.
+Horatio Luna is a Jazz and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at High Note, Melbourne on Fri, 18 Dec 2026.
 
 Horatio Luna is a jazz and house artist based in Australia, with 11 gigs on soundcheck across London and Melbourne. Often billed alongside Frizzy, Tenderlonious and Natasha Diggs. Next up: High Note, Melbourne on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Horatio Luna is a jazz and house artist based in Australia, with 11 gigs on soun
 
 Frizzy, Tenderlonious, Natasha Diggs
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/horatioluna/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/horatioluna/)*

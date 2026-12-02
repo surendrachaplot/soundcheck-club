@@ -1,13 +1,14 @@
 # Green Lake Project
 
-Green Lake Project is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ritter Butzke, Berlin on Sat, 6 Feb 2027.
+Green Lake Project is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Kulturkosmos Lärz, Berlin on Fri, 25 Dec 2026.
 
-Green Lake Project is a techno and house artist based in Germany, with 12 gigs on soundcheck across Berlin, Hamburg, Leipzig and Munich. Often billed alongside Mollono.Bass, nøvae and Danilo Kupfernagel. Next up: Ritter Butzke, Berlin on Sat 6 Feb.
+Green Lake Project is a techno and house artist based in Germany, with 13 gigs on soundcheck across Berlin, Hamburg, Leipzig and Munich. Often billed alongside Mollono.Bass, nøvae and Danilo Kupfernagel. Next up: TBA - Kulturkosmos Lärz, Berlin on Fri 25 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 25 Dec 2026 | TBA - Kulturkosmos Lärz | Berlin |
 | Sat, 6 Feb 2027 | Ritter Butzke | Berlin |
 
 ## Recently played
@@ -25,4 +26,4 @@ Green Lake Project is a techno and house artist based in Germany, with 12 gigs o
 
 Mollono.Bass, nøvae, Danilo Kupfernagel
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/greenlakeproject/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/greenlakeproject/)*

@@ -1,14 +1,13 @@
 # Rhythm
 
-Rhythm is a music venue in Toronto with 19 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Long Play Screening: Interstellar" on Tue, 1 Dec 2026.
+Rhythm is a music venue in Toronto with 18 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Rhythm Workshop Series: Vinyl DJing" on Wed, 2 Dec 2026.
 
-Rhythm is a music venue in Toronto listed on soundcheck. 19 upcoming gigs, with line-ups including Alto and Bili, Ciel, Edan Negrin and Fauren and 2 more. See dates, start times and who's playing. 141 Bathurst Street, Toronto, Ontario, M5V 2R2, CANADA.
+Rhythm is a music venue in Toronto listed on soundcheck. 18 upcoming gigs, with line-ups including Alto and Bili, Ciel, Edan Negrin and Fauren and 2 more. See dates, start times and who's playing. 141 Bathurst Street, Toronto, Ontario, M5V 2R2, CANADA.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Tue, 1 Dec 2026 | Long Play Screening: Interstellar |  |
 | Wed, 2 Dec 2026 | Rhythm Workshop Series: Vinyl DJing | Thomas James (2) |
 | Thu, 3 Dec 2026 | Long Play: SZA |  |
 | Fri, 4 Dec 2026 | Rhythm x Lucid: Liquid Earth with Hemlock & Utopos | Hemlock (CA), Liquid Earth, Utopos |
@@ -18,9 +17,10 @@ Rhythm is a music venue in Toronto listed on soundcheck. 19 upcoming gigs, with 
 | Wed, 9 Dec 2026 | Long Play: MGMT |  |
 | Fri, 11 Dec 2026 | Ciel All Night | Ciel |
 | Sat, 12 Dec 2026 | Do You Wanna Funk | Alto and Bili |
+| Sun, 13 Dec 2026 | Long Play: Bon Iver |  |
 
 ## Address
 
 141 Bathurst Street, Toronto, Ontario, M5V 2R2, CANADA, Toronto
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/rhythm/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/rhythm/)*

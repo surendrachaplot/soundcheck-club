@@ -1,6 +1,6 @@
 # Carousel Bar & Ballroom
 
-Carousel Bar & Ballroom is a music venue in Sydney with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Dayglow Presents: Bushbaby" on Fri, 4 Dec 2026.
+Carousel Bar & Ballroom is a music venue in Sydney with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Dayglow Presents: Bushbaby" on Fri, 4 Dec 2026.
 
 Carousel Bar & Ballroom is a music venue in Sydney listed on soundcheck. 11 upcoming gigs, with line-ups including Andy Garvey, Bushbaby, Children of The Mist and Cristina Lazic and 2 more. See dates, start times and who's playing. Level 2, 169 Oxford Street, Darlinghurst, NSW, 2000.
 
@@ -23,4 +23,4 @@ Carousel Bar & Ballroom is a music venue in Sydney listed on soundcheck. 11 upco
 
 Level 2, 169 Oxford Street, Darlinghurst, NSW, 2000, Sydney
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/carousel-bar-ballroom/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/carousel-bar-ballroom/)*

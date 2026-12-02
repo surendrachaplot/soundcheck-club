@@ -1,6 +1,6 @@
 # Prerna Singh
 
-Prerna Singh is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Unit 58, London on Fri, 4 Dec 2026.
+Prerna Singh is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Unit 58, London on Fri, 4 Dec 2026.
 
 Prerna Singh is a techno and acid artist based in United Kingdom, with 10 gigs on soundcheck across London. Often billed alongside Erica (IT), TECHNOLUX and chet (UK). Next up: Unit 58, London on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Prerna Singh is a techno and acid artist based in United Kingdom, with 10 gigs o
 
 Erica (IT), TECHNOLUX, chet (UK)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prernasingh/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prernasingh/)*

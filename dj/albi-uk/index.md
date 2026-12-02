@@ -1,6 +1,6 @@
 # Albi.
 
-Albi. is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Oslo Hackney, London on Sat, 12 Dec 2026.
+Albi. is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Oslo Hackney, London on Sat, 12 Dec 2026.
 
 Albi. is a techno and house artist based in United Kingdom, with 4 gigs on soundcheck across London. Often billed alongside BAY-BUSH-KA, BOABOA (DK) and CHARLIE POWELL. Next up: Oslo Hackney, London on Sat 12 Dec.
 
@@ -20,4 +20,4 @@ Albi. is a techno and house artist based in United Kingdom, with 4 gigs on sound
 
 BAY-BUSH-KA, BOABOA (DK), CHARLIE POWELL
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/albi-uk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/albi-uk/)*

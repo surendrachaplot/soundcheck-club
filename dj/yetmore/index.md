@@ -1,6 +1,6 @@
 # Yet More
 
-Yet More is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Silencio, Paris on Sat, 12 Dec 2026.
+Yet More is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Silencio, Paris on Sat, 12 Dec 2026.
 
 Yet More is a house and deep house artist based in France, with 76 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 23 more. Often billed alongside Nandu, Auggië and Miguel Payda. Next up: Silencio, Paris on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Yet More is a house and deep house artist based in France, with 76 gigs on sound
 
 Nandu, Auggië, Miguel Payda
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yetmore/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yetmore/)*

@@ -1,13 +1,14 @@
 # Max Shen
 
-Max Shen is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Heim Shanghai, Shanghai on Sat, 5 Dec 2026.
+Max Shen is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Doop, Shanghai on Fri, 4 Dec 2026.
 
-Max Shen is a techno and house artist based in China, with 98 gigs on soundcheck across Athens, Beijing, Berlin and Chengdu and 4 more. Often billed alongside DJ EBP, GaoQiao and Peyötl. Next up: Heim Shanghai, Shanghai on Sat 5 Dec.
+Max Shen is a techno and house artist based in China, with 99 gigs on soundcheck across Athens, Beijing, Berlin and Chengdu and 4 more. Often billed alongside DJ EBP, GaoQiao and Peyötl. Next up: Doop, Shanghai on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Doop | Shanghai |
 | Sat, 5 Dec 2026 | Heim Shanghai | Shanghai |
 
 ## Recently played
@@ -25,4 +26,4 @@ Max Shen is a techno and house artist based in China, with 98 gigs on soundcheck
 
 DJ EBP, GaoQiao, Peyötl
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxshen/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxshen/)*

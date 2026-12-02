@@ -1,6 +1,6 @@
 # Tali Rose
 
-Tali Rose is a House and Progressive House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Société des arts technologiques, Montreal on Fri, 4 Dec 2026.
+Tali Rose is a House and Progressive House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Société des arts technologiques, Montreal on Fri, 4 Dec 2026.
 
 Tali Rose is a house and progressive house artist based in Canada, with 34 gigs on soundcheck across Montreal. Often billed alongside Anna Rose, Cristina Lazic and Damacadam. Next up: Société des arts technologiques, Montreal on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Tali Rose is a house and progressive house artist based in Canada, with 34 gigs 
 
 Anna Rose, Cristina Lazic, Damacadam
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/talirose/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/talirose/)*

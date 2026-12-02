@@ -1,6 +1,6 @@
 # Control Freak
 
-Control Freak is a Minimal and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at FOLD, London on Fri, 4 Dec 2026.
+Control Freak is a Minimal and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FOLD, London on Fri, 4 Dec 2026.
 
 Control Freak is a minimal and techno artist based in United Kingdom, with 23 gigs on soundcheck across Bristol, London, Los Angeles and Washington DC. Often billed alongside Lola Haro, Dorisburg and Emily Jeanne. Next up: FOLD, London on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Control Freak is a minimal and techno artist based in United Kingdom, with 23 gi
 
 Lola Haro, Dorisburg, Emily Jeanne
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/controlfreak/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/controlfreak/)*

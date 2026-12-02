@@ -1,6 +1,6 @@
 # blo rida
 
-blo rida is a Bass and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Gorilla, Manchester on Fri, 4 Dec 2026.
+blo rida is a Bass and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gorilla, Manchester on Fri, 4 Dec 2026.
 
 blo rida is a bass and trance artist based in United Kingdom, with 25 gigs on soundcheck across Bristol, Manchester and Newcastle. Often billed alongside Club Penguin, Ali Roche and SUS-R. Next up: Gorilla, Manchester on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ blo rida is a bass and trance artist based in United Kingdom, with 25 gigs on so
 
 Club Penguin, Ali Roche (2), SUS-R
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blorida/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blorida/)*

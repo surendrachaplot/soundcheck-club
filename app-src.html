@@ -5590,7 +5590,7 @@ a.fst-t:hover{text-decoration:underline}
     function go(){if(go.d)return;go.d=1;E.forEach(function(e){removeEventListener(e,go,true)});
       var s=document.createElement('script');s.defer=true;s.src='https://cloud.umami.is/script.js';s.setAttribute('data-website-id','de210b6c-12e4-4819-95f6-f5120974855a');document.head.appendChild(s);}
     E.forEach(function(e){addEventListener(e,go,{capture:true,passive:true})});})();</script>
-<meta name="sc-build" content="1796132819434">
+<meta name="sc-build" content="1796250485417">
   <link rel="canonical" href="https://soundcheck.club/" />
   <meta property="og:image" content="https://api.soundcheck.club/api/og?v=2&t=soundcheck&s=Gigs%20%26%20artist%20sets%20in%20171%20cities" />
 </head>
@@ -5655,7 +5655,7 @@ a.fst-t:hover{text-decoration:underline}
     <div class="grid" id="grid"></div>
     <!-- Per-city "what's on this week" date links, injected by build-club (canonical
          /<city>/<date>/ pages). Empty in the source; hidden on client-side city switch. -->
-    <section id="home-seo-more" class="home-seo-more" data-city="london"><h2>What&rsquo;s on in London this week</h2><ul class="home-seo-dates"><li><a href="/london/2026-12-01/">Tue 1 Dec <span class="c">7 events</span></a></li><li><a href="/london/2026-12-02/">Wed 2 Dec <span class="c">16 events</span></a></li><li><a href="/london/2026-12-03/">Thu 3 Dec <span class="c">35 events</span></a></li><li><a href="/london/2026-12-04/">Fri 4 Dec <span class="c">97 events</span></a></li><li><a href="/london/2026-12-05/">Sat 5 Dec <span class="c">136 events</span></a></li><li><a href="/london/2026-12-06/">Sun 6 Dec <span class="c">24 events</span></a></li><li><a href="/london/2026-12-08/">Tue 8 Dec <span class="c">10 events</span></a></li></ul><nav class="home-seo-nav" aria-label="More on soundcheck"><a href="/london/this-weekend/">This weekend in London</a> <a href="/london/scene/">London scene guide</a> <a href="/cities/">All 171 cities</a></nav></section>
+    <section id="home-seo-more" class="home-seo-more" data-city="london"><h2>What&rsquo;s on in London this week</h2><ul class="home-seo-dates"><li><a href="/london/2026-12-02/">Wed 2 Dec <span class="c">13 events</span></a></li><li><a href="/london/2026-12-03/">Thu 3 Dec <span class="c">36 events</span></a></li><li><a href="/london/2026-12-04/">Fri 4 Dec <span class="c">99 events</span></a></li><li><a href="/london/2026-12-05/">Sat 5 Dec <span class="c">149 events</span></a></li><li><a href="/london/2026-12-06/">Sun 6 Dec <span class="c">25 events</span></a></li><li><a href="/london/2026-12-08/">Tue 8 Dec <span class="c">10 events</span></a></li><li><a href="/london/2026-12-09/">Wed 9 Dec <span class="c">15 events</span></a></li></ul><nav class="home-seo-nav" aria-label="More on soundcheck"><a href="/london/this-weekend/">This weekend in London</a> <a href="/london/scene/">London scene guide</a> <a href="/cities/">All 171 cities</a></nav></section>
 
     <!-- Crawlable home content (H1 + intro) — moved to the bottom of the page. Still a real
          h1 in the DOM (on home and city pages; build-seo makes it an h2 elsewhere), so it is
@@ -5793,6 +5793,32 @@ a.fst-t:hover{text-decoration:underline}
       : (/(^|\.)soundcheck\.club$/.test(location.hostname)
           ? 'https://api.soundcheck.club'
           : 'https://api.6minutes.club');
+    // PHONES PLAY THE SOUNDCLOUD COPY (Suren, 2 Dec 2026: background music on mobile web is
+    // critical). YouTube's own player pauses when the page is hidden and no web page can change
+    // that (another origin's frame); SoundCloud keeps playing with the screen off. The API marks
+    // a YouTube row that is the SAME set on SoundCloud with twin:{source:'sc', id:url}
+    // (set-audit.js findTwins). Every sets answer is read once here into ytTwin[videoId] = url.
+    var ytTwin = {};
+    (function(){
+      if(!window.fetch) return;
+      var f0 = window.fetch.bind(window);
+      function walk(o, d){
+        if(!o || typeof o!=='object' || d>6) return;
+        if(Array.isArray(o)){ for(var i=0;i<o.length;i++) walk(o[i], d+1); return; }
+        if(o.videoId && o.twin && o.twin.source==='sc' && o.twin.id) ytTwin[o.videoId] = o.twin.id;
+        for(var k in o) if(o[k] && typeof o[k]==='object') walk(o[k], d+1);
+      }
+      window.fetch = function(u){
+        var p = f0.apply(null, arguments);
+        try{
+          var s = typeof u==='string' ? u : (u && u.url) || '';
+          if(/\/api\/(youtube\/sets|sets\/batch|artist|app\/artist|listen)/.test(s))
+            p.then(function(r){ try{ r.clone().json().then(function(j){ walk(j, 0); }).catch(function(){}); }catch(_){} }).catch(function(){});
+        }catch(_){}
+        return p;
+      };
+    })();
+    function isPhone(){ try{ return matchMedia('(max-width:640px), (pointer:coarse) and (hover:none)').matches; }catch(_){ return false; } }
 
     // Cache key for /api/youtube/sets. Cloudflare caches that response for 24h
     // keyed on the exact URL, so when a MATCHING BUG is fixed the origin starts
@@ -6855,6 +6881,12 @@ a.fst-t:hover{text-decoration:underline}
       playMc(el); return true;
     }
     function playYt(btn,videoId,startSec){
+      // On a phone, the same set on SoundCloud plays instead (keeps going with the screen off).
+      // An explicit start point (a track ID, Listen's 0:00, Undo) is a YouTube time, so it stays on YouTube.
+      if(isPhone() && ytTwin[videoId] && startSec==null){
+        var d=(btn&&btn.dataset)||{};
+        if(playScUrl(ytTwin[videoId], d.title||d.name||'', d.art||d.poster||'', 'SoundCloud', { name:d.name||'', slug:d.slug||'' }) !== false) return;
+      }
       if(typeof radio!=='undefined' && radio.on) radioStop();   // taking over from the radio
       // Clear the previously-playing button if we're switching tracks.
       if(active && active.button && active.button!==btn){ active.button.classList.remove('playing'); setState(active.button,'▶'); }
@@ -6958,7 +6990,13 @@ a.fst-t:hover{text-decoration:underline}
     // YouTube keeps playing in the background on web (Suren, 1 Dec 2026). The browser pauses a
     // hidden page's video; when YouTube pauses while the page is hidden and the person did not
     // press pause, it is started again. ytUserPause = the last pause was theirs.
-    window.YT_BG=true; window.ytUserPause=false;   // window: dockPauseForClip lives in another scope
+    window.YT_BG=true; window.ytUserPause=false;
+    // Back on the page: a YouTube set the browser paused in the background starts again
+    // (unless the person paused it). The background pause itself cannot be stopped on phones.
+    document.addEventListener('visibilitychange', function(){
+      if(document.hidden || currentType!=='yt' || !ytPlayer || window.ytUserPause) return;
+      try{ var st=ytPlayer.getPlayerState(); if(st===2 || st===-1 || st===5) ytPlayer.playVideo(); }catch(_){}
+    });   // window: dockPauseForClip lives in another scope
     function togglePlay(){
       if(currentType==='yt' && ytPlayer && ytPlayer.getPlayerState){
         if(ytPlayer.getPlayerState()===1){ ytUserPause=true; ytPlayer.pauseVideo(); } else { ytUserPause=false; ytPlayShown(); }
@@ -7375,6 +7413,13 @@ a.fst-t:hover{text-decoration:underline}
             .filter(function(v,i,a){ return a.indexOf(v)===i; });
         }
         if(pop && pop.id){
+          // The founder rule (5 Oct): when the most popular set is also on SoundCloud, the SoundCloud
+          // copy plays. /api/artist decides from the STORED lists, which can miss a copy the fresh
+          // sets answer (r[3]) marks as twin; read the twin here so main Play is right either way.
+          if(pop.source==='yt'){
+            var tw=((r[3]&&r[3].sets)||[]).filter(function(x){ return x && x.videoId===pop.id && x.twin && x.twin.source==='sc'; })[0];
+            if(tw) pop={ source:'sc', id:tw.twin.id, url:tw.twin.id, title:pop.title };
+          }
           var nu=function(u){ return String(u||'').replace(/\/+$/,'').toLowerCase(); };
           var hit=c.filter(function(x){ return pop.source==='yt' ? x.videoId===pop.id : (x.kind==='sc' && nu(x.url)===nu(pop.url||pop.id)); })[0];
           var pk=hit || (pop.source==='yt' ? { kind:'yt', src:'YouTube', videoId:pop.id, title:pop.title, art:null, t:NaN }

@@ -1,6 +1,6 @@
 # Oriana
 
-Oriana is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Nitsa Club, Barcelona on Fri, 4 Dec 2026.
+Oriana is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nitsa Club, Barcelona on Fri, 4 Dec 2026.
 
 Oriana is a techno and electro artist based in Uruguay, with 117 gigs on soundcheck across Amsterdam, Athens, Bangkok and Barcelona and 28 more. Often billed alongside OMAR (UY), Ed Warner and Niff. Next up: Nitsa Club, Barcelona on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Oriana is a techno and electro artist based in Uruguay, with 117 gigs on soundch
 
 OMAR (UY), Ed Warner, Niff
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oriana/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oriana/)*

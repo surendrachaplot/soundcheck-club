@@ -1,6 +1,6 @@
 # Club Empire
 
-Club Empire is a music venue in London with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "HOUSE/DISCO + FREE TICKETS: Four Hours Under The Discoball" on Fri, 4 Dec 2026.
+Club Empire is a music venue in London with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "HOUSE/DISCO + FREE TICKETS: Four Hours Under The Discoball" on Fri, 4 Dec 2026.
 
 Club Empire is a music venue in London listed on soundcheck. 5 upcoming gigs, with line-ups including Emerald, Lily London, Nina Yamada and Wolf Music. See dates, start times and who's playing. Club Empire, 289 Mare Street, Hackney, London, E8 1EJ, United Kingdom.
 
@@ -18,4 +18,4 @@ Club Empire is a music venue in London listed on soundcheck. 5 upcoming gigs, wi
 
 Club Empire, 289 Mare Street, Hackney, London, E8 1EJ, United Kingdom, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/club-empire/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/club-empire/)*

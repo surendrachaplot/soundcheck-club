@@ -1,6 +1,6 @@
 # The 212 Café & Bar
 
-The 212 Café & Bar is a music venue in Leeds with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Slipped - FREE ENTRY" on Fri, 4 Dec 2026.
+The 212 Café & Bar is a music venue in Leeds with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Slipped - FREE ENTRY" on Fri, 4 Dec 2026.
 
 The 212 Café & Bar is a music venue in Leeds listed on soundcheck. 2 upcoming gigs, with line-ups including Al Bradley, Le Frequency and Pete Melba. See dates, start times and who's playing. 6A Brewery Place, Leeds, West Yorkshire, LS10 1NE, United Kingdom.
 
@@ -15,4 +15,4 @@ The 212 Café & Bar is a music venue in Leeds listed on soundcheck. 2 upcoming g
 
 6A Brewery Place, Leeds, West Yorkshire, LS10 1NE, United Kingdom, Leeds
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/leeds/club/the-212-caf-bar/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/leeds/club/the-212-caf-bar/)*

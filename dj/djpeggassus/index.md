@@ -1,6 +1,6 @@
 # DJ P€gga$u$
 
-DJ P€gga$u$ is a Experimental and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Big Table, Athens on Fri, 11 Dec 2026.
+DJ P€gga$u$ is a Experimental and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Big Table, Athens on Fri, 11 Dec 2026.
 
 DJ P€gga$u$ is an experimental and electronica artist based in Greece, with 10 gigs on soundcheck across Athens and Bucharest. Often billed alongside Nicol Bolas, GORO and Onarrivenow. Next up: Big Table, Athens on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ DJ P€gga$u$ is an experimental and electronica artist based in Greece, with 10
 
 Nicol Bolas, GORO, Onarrivenow
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djpeggassus/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djpeggassus/)*

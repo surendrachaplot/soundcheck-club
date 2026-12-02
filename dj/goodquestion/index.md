@@ -1,6 +1,6 @@
 # Good Question
 
-Good Question is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Arcana, San Francisco/Oakland on Thu, 10 Dec 2026.
+Good Question is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Arcana, San Francisco/Oakland on Thu, 10 Dec 2026.
 
 Good Question is a house and techno artist based in United States of America, with 32 gigs on soundcheck across Los Angeles and San Francisco/Oakland. Often billed alongside &ndmore, Anthony Mansfield and Combover. Next up: Arcana, San Francisco/Oakland on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Good Question is a house and techno artist based in United States of America, wi
 
 &ndmore, Anthony Mansfield, Combover
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/goodquestion/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/goodquestion/)*

@@ -1,6 +1,6 @@
 # Lancey Foux
 
-Lancey Foux is a House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ministry Of Sound, London on Sat, 19 Dec 2026.
+Lancey Foux is a House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Sat, 19 Dec 2026.
 
 Lancey Foux is a house and hip-hop artist, with 4 gigs on soundcheck across London, Seoul and Toronto. Often billed alongside AMBRR, Above & Beyond and Apachi. Next up: Ministry Of Sound, London on Sat 19 Dec.
 
@@ -20,4 +20,4 @@ Lancey Foux is a house and hip-hop artist, with 4 gigs on soundcheck across Lond
 
 AMBRR, Above & Beyond, Apachi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lanceyfoux/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lanceyfoux/)*

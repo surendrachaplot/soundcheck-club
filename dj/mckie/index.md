@@ -1,6 +1,6 @@
 # MC Kie
 
-MC Kie is a Garage and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Brixton Jamm, London on Thu, 3 Dec 2026.
+MC Kie is a Garage and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Brixton Jamm, London on Thu, 3 Dec 2026.
 
 MC Kie is a garage and house artist based in United Kingdom, with 27 gigs on soundcheck across Amsterdam, Ibiza, London and Manchester. Often billed alongside DJ Luck & MC Neat, MC Creed and Artful Dodger. Next up: Brixton Jamm, London on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ MC Kie is a garage and house artist based in United Kingdom, with 27 gigs on sou
 
 DJ Luck & MC Neat, MC Creed, Artful Dodger
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mckie/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mckie/)*

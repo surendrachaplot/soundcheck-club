@@ -1,6 +1,6 @@
 # Hostmigrate
 
-Hostmigrate is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Greyhound, London on Sun, 13 Dec 2026.
+Hostmigrate is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Greyhound, London on Sun, 13 Dec 2026.
 
 Hostmigrate is a techno and house artist based in United Kingdom, with 5 gigs on soundcheck across London. Often billed alongside Adela, Benebe and Drastic Shuffle. Next up: The Greyhound, London on Sun 13 Dec.
 
@@ -21,4 +21,4 @@ Hostmigrate is a techno and house artist based in United Kingdom, with 5 gigs on
 
 Adela, Benebe, Drastic Shuffle
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hostmigrate/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hostmigrate/)*

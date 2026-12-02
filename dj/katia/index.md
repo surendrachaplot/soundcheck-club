@@ -1,6 +1,6 @@
 # KATIA (ES)
 
-KATIA (ES) is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sala Siroco, Madrid on Fri, 11 Dec 2026.
+KATIA (ES) is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Siroco, Madrid on Fri, 11 Dec 2026.
 
 KATIA (ES) is a techno and house artist based in Spain, with 96 gigs on soundcheck across Athens, Berlin, Brussels and Ghent and 13 more. Often billed alongside Katia Curie, Katia Val and Nizar Sarakbi. Next up: Sala Siroco, Madrid on Fri 11 Dec.
 
@@ -28,4 +28,4 @@ KATIA (ES) is a techno and house artist based in Spain, with 96 gigs on soundche
 
 Katia Curie, Katia Val, Nizar Sarakbi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katia/)*

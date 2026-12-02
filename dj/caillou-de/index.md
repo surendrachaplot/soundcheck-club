@@ -1,6 +1,6 @@
 # Caillou (DE)
 
-Caillou (DE) is a Post-Punk and New Wave artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Swamp, Brussels on Wed, 30 Dec 2026.
+Caillou (DE) is a Post-Punk and New Wave artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Swamp, Brussels on Wed, 30 Dec 2026.
 
 Caillou (DE) is a post-punk and new wave artist based in Germany, with 25 gigs on soundcheck across Amsterdam, Berlin, Brussels and Prague. Often billed alongside Philipp Strobel, Joshua Murphy and Paty Vapor. Next up: The Swamp, Brussels on Wed 30 Dec.
 
@@ -25,4 +25,4 @@ Caillou (DE) is a post-punk and new wave artist based in Germany, with 25 gigs o
 
 Philipp Strobel, Joshua Murphy, Paty Vapor
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caillou-de/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caillou-de/)*

@@ -1,14 +1,15 @@
 # Inspector
 
-Inspector is a Footwork and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Chicago on Fri, 4 Dec 2026.
+Inspector is a Techno and Footwork artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Chicago on Fri, 4 Dec 2026.
 
-Inspector is a footwork and experimental artist based in United States of America, with 2 gigs on soundcheck across Chicago. Often billed alongside DJ Rico Culebra, DJ THADZ and Dj Daddy Wannie. Next up: TBA, Chicago on Fri 4 Dec.
+Inspector is a techno and footwork artist based in United States of America, with 3 gigs on soundcheck across Chicago. Often billed alongside DJ Rico Culebra, Flores Negras and Choirgirl. Next up: TBA, Chicago on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | TBA | Chicago |
+| Fri, 11 Dec 2026 | Avondale Music Hall | Chicago |
 
 ## Recently played
 
@@ -16,6 +17,6 @@ Inspector is a footwork and experimental artist based in United States of Americ
 
 ## Shares bills with
 
-DJ Rico Culebra, DJ THADZ, Dj Daddy Wannie
+DJ Rico Culebra, Flores Negras, Choirgirl
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inspector/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inspector/)*

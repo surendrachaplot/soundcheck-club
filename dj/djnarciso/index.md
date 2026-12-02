@@ -1,6 +1,6 @@
 # DJ Narciso
 
-DJ Narciso is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Gut Level, Sheffield on Fri, 11 Dec 2026.
+DJ Narciso is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gut Level, Sheffield on Fri, 11 Dec 2026.
 
 DJ Narciso is a techno and club artist based in Portugal, with 43 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 12 more. Often billed alongside DJ Lycox, DJ Marfox and DJ Firmeza. Next up: Gut Level, Sheffield on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ DJ Narciso is a techno and club artist based in Portugal, with 43 gigs on soundc
 
 DJ Lycox, DJ Marfox, DJ Firmeza
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djnarciso/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djnarciso/)*

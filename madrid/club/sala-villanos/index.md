@@ -1,6 +1,6 @@
 # Sala Villanos
 
-Sala Villanos is a music venue in Madrid with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Acid Pauli + Iván Smoka" on Fri, 11 Dec 2026.
+Sala Villanos is a music venue in Madrid with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Acid Pauli + Iván Smoka" on Fri, 11 Dec 2026.
 
 Sala Villanos is a music venue in Madrid listed on soundcheck. 8 upcoming gigs, with line-ups including Acid Pauli, Acid Hero, Baldman and cris sinaka and 2 more. See dates, start times and who's playing. C. de Bernardino Obregón, 18, 28012 Madrid, Spain.
 
@@ -21,4 +21,4 @@ Sala Villanos is a music venue in Madrid listed on soundcheck. 8 upcoming gigs, 
 
 C. de Bernardino Obregón, 18, 28012 Madrid, Spain, Madrid
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/sala-villanos/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/sala-villanos/)*

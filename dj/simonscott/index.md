@@ -1,14 +1,15 @@
 # Simon Scott
 
-Simon Scott is a Downtempo and Ambient artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Outlaws Yacht Club, Leeds on Sun, 6 Dec 2026.
+Simon Scott is a Downtempo and Ambient artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Outlaws Yacht Club, Leeds on Sun, 6 Dec 2026.
 
-Simon Scott is a downtempo and ambient artist based in United Kingdom, with 129 gigs on soundcheck across Belgrade, Brighton, Glasgow and Leeds and 3 more. Often billed alongside Mike BC, Cosmikuro and Iration Steppas. Next up: Outlaws Yacht Club, Leeds on Sun 6 Dec.
+Simon Scott is a downtempo and ambient artist based in United Kingdom, with 130 gigs on soundcheck across Belgrade, Brighton, Glasgow and Leeds and 3 more. Often billed alongside Mike BC, Iration Steppas and Cosmikuro. Next up: Outlaws Yacht Club, Leeds on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 6 Dec 2026 | Outlaws Yacht Club | Leeds |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Simon Scott is a downtempo and ambient artist based in United Kingdom, with 129 
 
 ## Shares bills with
 
-Mike BC, Cosmikuro, Iration Steppas
+Mike BC, Iration Steppas, Cosmikuro
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/simonscott/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/simonscott/)*

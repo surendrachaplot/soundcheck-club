@@ -1,13 +1,14 @@
 # tanjuesch
 
-tanjuesch is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lieberscholli, Munich on Fri, 25 Dec 2026.
+tanjuesch is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Goldener Reiter, Munich on Fri, 4 Dec 2026.
 
-tanjuesch is a house and tech house artist based in Germany, with 35 gigs on soundcheck across Cologne and Munich. Often billed alongside Scherfe, Leyla and David Hornung. Next up: Lieberscholli, Munich on Fri 25 Dec.
+tanjuesch is a house and tech house artist based in Germany, with 36 gigs on soundcheck across Cologne and Munich. Often billed alongside Scherfe, Leyla and David Hornung. Next up: Goldener Reiter, Munich on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Goldener Reiter | Munich |
 | Fri, 25 Dec 2026 | Lieberscholli | Munich |
 
 ## Recently played
@@ -25,4 +26,4 @@ tanjuesch is a house and tech house artist based in Germany, with 35 gigs on sou
 
 Scherfe, Leyla (3), David Hornung
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tanjuesch/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tanjuesch/)*

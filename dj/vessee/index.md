@@ -1,6 +1,6 @@
 # Vessee
 
-Vessee is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tell Me, Sofia on Thu, 3 Dec 2026.
+Vessee is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tell Me, Sofia on Thu, 3 Dec 2026.
 
 Vessee is a techno and house artist based in Bulgaria, with 28 gigs on soundcheck across Sofia. Often billed alongside Miss Lidiya, Shade. and Daniel Zhelev. Next up: Tell Me, Sofia on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Vessee is a techno and house artist based in Bulgaria, with 28 gigs on soundchec
 
 Miss Lidiya, Shade., Daniel Zhelev
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vessee/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vessee/)*

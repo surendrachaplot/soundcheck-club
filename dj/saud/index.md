@@ -1,14 +1,16 @@
 # SAUD
 
-SAUD is a Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Medane Beach, Croatia on Thu, 17 Jun 2027.
+SAUD is a Bass and Jungle artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KC Grad, Belgrade on Fri, 11 Dec 2026.
 
-SAUD is a bass and jungle artist based in Serbia, with 34 gigs on soundcheck across Belgrade, Berlin, Budapest and Chengdu and 8 more. Often billed alongside Carne, Phillie P and VLAHEK. Next up: Medane Beach, Croatia on Thu 17 Jun.
+SAUD is a bass and jungle artist based in Serbia, with 36 gigs on soundcheck across Belgrade, Berlin, Budapest and Chengdu and 9 more. Often billed alongside Carne, Laksa and Phillie P. Next up: KC Grad, Belgrade on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | KC Grad | Belgrade |
 | Thu, 17 Jun 2027 | Medane Beach | Croatia |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
@@ -23,6 +25,6 @@ SAUD is a bass and jungle artist based in Serbia, with 34 gigs on soundcheck acr
 
 ## Shares bills with
 
-Carne, Phillie P, VLAHEK
+Carne, Laksa, Phillie P
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saud/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saud/)*

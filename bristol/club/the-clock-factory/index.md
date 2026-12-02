@@ -1,6 +1,6 @@
 # The Clock Factory
 
-The Clock Factory is a music venue in Bristol with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Wonkey Eye Music Productions - Bristol" on Sat, 5 Dec 2026.
+The Clock Factory is a music venue in Bristol with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Wonkey Eye Music Productions - Bristol" on Sat, 5 Dec 2026.
 
 The Clock Factory is a music venue in Bristol listed on soundcheck. 4 upcoming gigs, with line-ups including KOAN Sound and MIYAMORO. See dates, start times and who's playing. 63 Union Gate 1st & 2nd Floor, Broadmead, Bristol BS1 2AG.
 
@@ -17,4 +17,4 @@ The Clock Factory is a music venue in Bristol listed on soundcheck. 4 upcoming g
 
 63 Union Gate 1st & 2nd Floor, Broadmead, Bristol BS1 2AG, Bristol
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/the-clock-factory/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/the-clock-factory/)*

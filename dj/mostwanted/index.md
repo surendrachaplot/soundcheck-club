@@ -1,13 +1,14 @@
 # MostWanted
 
-MostWanted is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Les Enfants Brillants, Barcelona on Fri, 15 Jan 2027.
+MostWanted is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 19 Dec 2026.
 
-MostWanted is a house and electro artist based in Peru, with 19 gigs on soundcheck across Barcelona, Madrid and North. Often billed alongside Santacreu, JJ Beteta and Christian Arcila. Next up: Les Enfants Brillants, Barcelona on Fri 15 Jan.
+MostWanted is a house and electro artist based in Peru, with 20 gigs on soundcheck across Barcelona, Madrid and North. Often billed alongside Santacreu, JJ Beteta and Alex (ES). Next up: Seaseaclub Barcelona, Barcelona on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Seaseaclub Barcelona | Barcelona |
 | Fri, 15 Jan 2027 | Les Enfants Brillants | Barcelona |
 
 ## Recently played
@@ -23,6 +24,6 @@ MostWanted is a house and electro artist based in Peru, with 19 gigs on soundche
 
 ## Shares bills with
 
-Santacreu, JJ Beteta, Christian Arcila
+Santacreu, JJ Beteta, Alex (ES)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mostwanted/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mostwanted/)*

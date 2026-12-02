@@ -1,6 +1,6 @@
 # Ammo Avenue
 
-Ammo Avenue is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Ammo Avenue is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 Ammo Avenue is a house and tech house artist based in Peru, with 29 gigs on soundcheck across Barcelona, Brisbane, Ibiza and London and 11 more. Often billed alongside Chinonegro, Ben Sterling and Hector Couto. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -29,4 +29,4 @@ Ammo Avenue is a house and tech house artist based in Peru, with 29 gigs on soun
 
 Chinonegro, Ben Sterling, Hector Couto
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ammoavenue/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ammoavenue/)*

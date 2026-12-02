@@ -1,8 +1,8 @@
 # Last Arch
 
-Last Arch is a music venue in London with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Utility Cupboard Revival: BEADS, HEADHIGH, SELECTA" on Fri, 4 Dec 2026.
+Last Arch is a music venue in London with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Utility Cupboard Revival: BEADS, HEADHIGH, SELECTA" on Fri, 4 Dec 2026.
 
-Last Arch is a music venue in London listed on soundcheck. 9 upcoming gigs, with line-ups including BEADS, Ben Boe, Bunney and Conspiracy and 2 more. See dates, start times and who's playing. 392 Wandsworth Road SW84PH (Through the black gates, last arch).
+Last Arch is a music venue in London listed on soundcheck. 10 upcoming gigs, with line-ups including BEADS, Ben Boe, Bunney and Conspiracy and 2 more. See dates, start times and who's playing. 392 Wandsworth Road SW84PH (Through the black gates, last arch).
 
 ## What's on
 
@@ -15,6 +15,7 @@ Last Arch is a music venue in London listed on soundcheck. 9 upcoming gigs, with
 | Sat, 19 Dec 2026 | Telega x Mödum: The First Chapter |  |
 | Sun, 20 Dec 2026 | MCT.LDN + Bubble.Ldn pres Bubble Tee | Ben Boe, Drew Karma, Jade Seatle, Jake Hodgkinson |
 | Sun, 27 Dec 2026 | Juice Rekords at the Last Arch | Terry Francis |
+| Thu, 31 Dec 2026 | Fuzion New Years Eve - DnB & Jungle |  |
 | Sat, 16 Jan 2027 | Camel Toe 1st Birthday - Touré, Holly Why & more | Holly Why, Livvy Loo, M'Lover, Touré |
 | Sat, 30 Jan 2027 | Grounded. // 019 w// Winslow | Conspiracy, Dilemma (2), Ed Culprit, Episode Three, Luas, Warno (2), Winslow |
 
@@ -22,4 +23,4 @@ Last Arch is a music venue in London listed on soundcheck. 9 upcoming gigs, with
 
 392 Wandsworth Road SW84PH (Through the black gates, last arch), London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/last-arch/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/last-arch/)*

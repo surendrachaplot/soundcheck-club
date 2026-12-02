@@ -1,6 +1,6 @@
 # Edo
 
-Edo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Flash, Washington DC on Fri, 11 Dec 2026.
+Edo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Flash, Washington DC on Fri, 11 Dec 2026.
 
 Edo is a techno and house artist, with 37 gigs on soundcheck across Brighton, Detroit, Ghent and Mexico City and 2 more. Often billed alongside Jus Nowhere, KayLaSoul and G.E.N.E.. Next up: Flash, Washington DC on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Edo is a techno and house artist, with 37 gigs on soundcheck across Brighton, De
 
 Jus Nowhere, KayLaSoul, G.E.N.E.
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edo/)*

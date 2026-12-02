@@ -1,6 +1,6 @@
 # Ketiov
 
-Ketiov is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at LAB theCLUB, Madrid on Sun, 6 Dec 2026.
+Ketiov is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at LAB theCLUB, Madrid on Sun, 6 Dec 2026.
 
 Ketiov is a house and techno artist based in Spain, with 33 gigs on soundcheck across Barcelona, Berlin, Edinburgh and Lisbon and 3 more. Often billed alongside Marcos in Dub, Fernanda Arrau and Cormac. Next up: LAB theCLUB, Madrid on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ Ketiov is a house and techno artist based in Spain, with 33 gigs on soundcheck a
 
 Marcos in Dub, Fernanda Arrau, Cormac
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ketiov/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ketiov/)*

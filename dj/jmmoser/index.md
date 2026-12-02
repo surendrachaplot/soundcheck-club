@@ -1,13 +1,14 @@
 # JM Moser
 
-JM Moser is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Djargurd Wurrong Country (Bookaar, Victoria, Australia), Melbourne on Fri, 26 Mar 2027.
+JM Moser is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location Neukolln, Berlin on Fri, 18 Dec 2026.
 
-JM Moser is a techno and club artist, with 15 gigs on soundcheck across Berlin, London, Melbourne and New York City. Often billed alongside DJ Fart in the Club, Paper-Cuts and Bell Towers. Next up: TBA - Djargurd Wurrong Country (Bookaar, Victoria, Australia), Melbourne on Fri 26 Mar.
+JM Moser is a techno and club artist, with 16 gigs on soundcheck across Berlin, London, Melbourne and New York City. Often billed alongside DJ Fart in the Club, Paper-Cuts and Bell Towers. Next up: TBA - Secret Location Neukolln, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 18 Dec 2026 | TBA - Secret Location Neukolln | Berlin |
 | Fri, 26 Mar 2027 | TBA - Djargurd Wurrong Country (Bookaar, Victoria, Australia) | Melbourne |
 
 ## Recently played
@@ -25,4 +26,4 @@ JM Moser is a techno and club artist, with 15 gigs on soundcheck across Berlin, 
 
 DJ Fart in the Club, Paper-Cuts, Bell Towers
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jmmoser/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jmmoser/)*

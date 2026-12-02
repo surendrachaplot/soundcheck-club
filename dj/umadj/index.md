@@ -1,6 +1,6 @@
 # UMA DJ
 
-UMA DJ is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Jupiter Disco, New York City on Sat, 19 Dec 2026.
+UMA DJ is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jupiter Disco, New York City on Sat, 19 Dec 2026.
 
 UMA DJ is a house and disco artist based in United States of America, with 36 gigs on soundcheck across Los Angeles, Melbourne, New York City and San Francisco/Oakland and 4 more. Often billed alongside Tom of England, Underwaterhasa and Arvin T. Next up: Jupiter Disco, New York City on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ UMA DJ is a house and disco artist based in United States of America, with 36 gi
 
 Tom of England, Underwaterhasa, Arvin T
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/umadj/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/umadj/)*

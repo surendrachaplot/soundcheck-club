@@ -1,6 +1,6 @@
 # Ruben Luna
 
-Ruben Luna is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at X Private Club, Madrid on Fri, 18 Dec 2026.
+Ruben Luna is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at X Private Club, Madrid on Fri, 18 Dec 2026.
 
 Ruben Luna is a tech house and house artist based in Spain, with 17 gigs on soundcheck across Madrid. Often billed alongside Fran Lobato, BOYZ and Julio Machicado. Next up: X Private Club, Madrid on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Ruben Luna is a tech house and house artist based in Spain, with 17 gigs on soun
 
 Fran Lobato, BOYZ, Julio Machicado
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rubenluna/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rubenluna/)*

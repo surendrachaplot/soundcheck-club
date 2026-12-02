@@ -1,6 +1,6 @@
 # Chee Shimizu
 
-Chee Shimizu is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at SHeLTeR, Tokyo on Fri, 11 Dec 2026.
+Chee Shimizu is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SHeLTeR, Tokyo on Fri, 11 Dec 2026.
 
 Chee Shimizu is a house and electronica artist based in Japan, with 39 gigs on soundcheck across Adelaide, Amsterdam, Bali and Brazil and 5 more. Often billed alongside AKIRAM EN, Justin Carter and Colleen 'Cosmo' Murphy. Next up: SHeLTeR, Tokyo on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Chee Shimizu is a house and electronica artist based in Japan, with 39 gigs on s
 
 AKIRAM EN, Justin Carter, Colleen 'Cosmo' Murphy
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cheeshimizu/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cheeshimizu/)*

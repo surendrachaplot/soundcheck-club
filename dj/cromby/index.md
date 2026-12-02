@@ -1,8 +1,8 @@
 # Cromby
 
-Cromby is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Ulster Sports Club, Belfast on Sat, 26 Dec 2026.
+Cromby is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Ulster Sports Club, Belfast on Sat, 26 Dec 2026.
 
-Cromby is a house and techno artist based in Ireland, with 149 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 46 more. Often billed alongside Sally C, Spray and BELLA (NL). Next up: The Ulster Sports Club, Belfast on Sat 26 Dec.
+Cromby is a house and techno artist based in Ireland, with 150 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 46 more. Often billed alongside Sally C, Spray and BELLA (NL). Next up: The Ulster Sports Club, Belfast on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Cromby is a house and techno artist based in Ireland, with 149 gigs on soundchec
 | Thu, 31 Dec 2026 | Wigwam | Dublin |
 | Fri, 1 Jan 2027 | KREUZWERK | Berlin |
 | Fri, 15 Jan 2027 | Shelter Amsterdam | Amsterdam |
+| Sat, 30 Jan 2027 | Tresor / Globus | Berlin |
 | Sat, 13 Feb 2027 | Lofi | Amsterdam |
 | Sat, 20 Feb 2027 | De Vereeniging | Nijmegen |
 
@@ -30,4 +31,4 @@ Cromby is a house and techno artist based in Ireland, with 149 gigs on soundchec
 
 Sally C, Spray, BELLA (NL)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cromby/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cromby/)*

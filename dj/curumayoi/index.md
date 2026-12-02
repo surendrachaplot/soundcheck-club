@@ -1,6 +1,6 @@
 # Curumayoi
 
-Curumayoi is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at flo Soakin, Osaka on Sat, 12 Dec 2026.
+Curumayoi is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at flo Soakin, Osaka on Sat, 12 Dec 2026.
 
 Curumayoi is a house and disco artist, with 10 gigs on soundcheck across Kyoto and Osaka. Often billed alongside Mori Ra, DJ GEKI and Junki Akutagawa. Next up: flo Soakin, Osaka on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Curumayoi is a house and disco artist, with 10 gigs on soundcheck across Kyoto a
 
 Mori Ra, DJ GEKI, Junki Akutagawa
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/curumayoi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/curumayoi/)*

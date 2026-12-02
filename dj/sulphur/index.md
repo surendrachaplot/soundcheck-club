@@ -1,6 +1,6 @@
 # Sulphur
 
-Sulphur is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Second Story Studios, Melbourne on Sat, 26 Dec 2026.
+Sulphur is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Second Story Studios, Melbourne on Sat, 26 Dec 2026.
 
 Sulphur is a garage and house artist based in United Kingdom, with 21 gigs on soundcheck across Brighton, Bristol, Cardiff and Leeds and 7 more. Often billed alongside Oldboy, SUFI and Scruz. Next up: Second Story Studios, Melbourne on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Sulphur is a garage and house artist based in United Kingdom, with 21 gigs on so
 
 Oldboy (2), SUFI, Scruz
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sulphur/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sulphur/)*

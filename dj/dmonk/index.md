@@ -1,6 +1,6 @@
 # D'Monk
 
-D'Monk is a House and Broken Beat artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Carpet Shop, London on Sat, 12 Dec 2026.
+D'Monk is a House and Broken Beat artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Carpet Shop, London on Sat, 12 Dec 2026.
 
 D'Monk is a house and broken beat artist based in United Kingdom, with 48 gigs on soundcheck across Amsterdam, Berlin, Cologne and Lausanne and 4 more. Often billed alongside Ken Okuda, Orlando Rosé and Saige Sounds. Next up: The Carpet Shop, London on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ D'Monk is a house and broken beat artist based in United Kingdom, with 48 gigs o
 
 Ken Okuda, Orlando Rosé, Saige Sounds
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dmonk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dmonk/)*

@@ -1,6 +1,6 @@
 # KimberlaID
 
-KimberlaID is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Fri, 11 Dec 2026.
+KimberlaID is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Fri, 11 Dec 2026.
 
 KimberlaID is a techno and hardcore artist based in France, with 57 gigs on soundcheck across Berlin, Bordeaux, Brussels and Geneva and 13 more. Often billed alongside Karlfroye, Lolalita and Claude Murder. Next up: The Cause, London on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ KimberlaID is a techno and hardcore artist based in France, with 57 gigs on soun
 
 Karlfroye, Lolalita, Claude Murder
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kimberlaid/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kimberlaid/)*

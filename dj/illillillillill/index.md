@@ -1,13 +1,14 @@
 # illillillillill
 
-illillillillill is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Drugstore Beograd, Belgrade on Thu, 31 Dec 2026.
+illillillillill is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lift Beograd, Belgrade on Fri, 18 Dec 2026.
 
-illillillillill is a techno and house artist based in Serbia, with 31 gigs on soundcheck across Belgrade and Zagreb. Often billed alongside tsola, Matej Rusmir and Impedance. Next up: Drugstore Beograd, Belgrade on Thu 31 Dec.
+illillillillill is a techno and house artist based in Serbia, with 32 gigs on soundcheck across Belgrade and Zagreb. Often billed alongside tsola, Matej Rusmir and Impedance. Next up: Lift Beograd, Belgrade on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 18 Dec 2026 | Lift Beograd | Belgrade |
 | Thu, 31 Dec 2026 | Drugstore Beograd | Belgrade |
 
 ## Recently played
@@ -25,4 +26,4 @@ illillillillill is a techno and house artist based in Serbia, with 31 gigs on so
 
 tsola, Matej Rusmir, Impedance
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/illillillillill/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/illillillillill/)*

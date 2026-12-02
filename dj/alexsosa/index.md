@@ -1,6 +1,6 @@
 # Alex Sosa
 
-Alex Sosa is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Casa Amante Club, Madrid on Wed, 9 Dec 2026.
+Alex Sosa is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Amante Club, Madrid on Wed, 9 Dec 2026.
 
 Alex Sosa is a house and electronica artist based in Spain, with 20 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Daya Dadlani, Maik Miroux and ATMEN. Next up: Casa Amante Club, Madrid on Wed 9 Dec.
 
@@ -26,4 +26,4 @@ Alex Sosa is a house and electronica artist based in Spain, with 20 gigs on soun
 
 Daya Dadlani, Maik Miroux, ATMEN
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexsosa/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexsosa/)*

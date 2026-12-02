@@ -1,6 +1,6 @@
 # JOMMY
 
-JOMMY is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Unit, Tokyo on Sat, 12 Dec 2026.
+JOMMY is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Unit, Tokyo on Sat, 12 Dec 2026.
 
 JOMMY is a house and techno artist, with 67 gigs on soundcheck across Kyoto, Osaka, Seoul and Tokyo. Often billed alongside KINGMCK, DJ SHINTARO and YUVIE. Next up: Unit, Tokyo on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ JOMMY is a house and techno artist, with 67 gigs on soundcheck across Kyoto, Osa
 
 KINGMCK, DJ SHINTARO, YUVIE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jommy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jommy/)*

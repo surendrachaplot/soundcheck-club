@@ -1,6 +1,6 @@
 # SWIMMIE
 
-SWIMMIE is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Xanadu, New York City on Thu, 3 Dec 2026.
+SWIMMIE is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Xanadu, New York City on Thu, 3 Dec 2026.
 
 SWIMMIE is a techno and electro artist based in United States of America, with 39 gigs on soundcheck across Detroit, Miami and New York City. Often billed alongside Brutal Twink, Subcultures and Cassi-DJ. Next up: Xanadu, New York City on Thu 3 Dec.
 
@@ -27,4 +27,4 @@ SWIMMIE is a techno and electro artist based in United States of America, with 3
 
 Brutal Twink, Subcultures, Cassi-DJ
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/swimmie/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/swimmie/)*

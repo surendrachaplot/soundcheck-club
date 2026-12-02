@@ -1,13 +1,14 @@
 # Noise Not War
 
-Noise Not War is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kassa Boat, Budapest on Fri, 11 Dec 2026.
+Noise Not War is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lehmann Club, Stuttgart on Sat, 5 Dec 2026.
 
-Noise Not War is a techno and trance artist based in Germany, with 64 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Bochum and 21 more. Often billed alongside Death of Mars, Filialleiter and SIKXTO. Next up: Kassa Boat, Budapest on Fri 11 Dec.
+Noise Not War is a techno and trance artist based in Germany, with 65 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Bochum and 21 more. Often billed alongside Death of Mars, Filialleiter and SIKXTO. Next up: Lehmann Club, Stuttgart on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Lehmann Club | Stuttgart |
 | Fri, 11 Dec 2026 | Kassa Boat | Budapest |
 | Sat, 19 Dec 2026 | OST | Berlin |
 | Sat, 26 Dec 2026 | TBA - SONDER | Nürnberg |
@@ -27,4 +28,4 @@ Noise Not War is a techno and trance artist based in Germany, with 64 gigs on so
 
 Death of Mars, Filialleiter, SIKXTO
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noisenotwar/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noisenotwar/)*

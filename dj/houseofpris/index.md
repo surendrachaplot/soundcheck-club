@@ -1,14 +1,14 @@
 # House of Pris
 
-House of Pris is a Techno and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Loft 10, Miami on Wed, 2 Dec 2026.
+House of Pris is a Techno and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Museum Tower Cafe, Miami on Wed, 2 Dec 2026.
 
-House of Pris is a techno and baile funk artist, with 25 gigs on soundcheck across Detroit, Miami and Sao Paulo. Often billed alongside Alexx in Chainss, Nicholas G. Padilla and Sel.6. Next up: Loft 10, Miami on Wed 2 Dec.
+House of Pris is a techno and baile funk artist, with 25 gigs on soundcheck across Detroit, Miami and Sao Paulo. Often billed alongside Alexx in Chainss, Nicholas G. Padilla and Sel.6. Next up: Museum Tower Cafe, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Loft 10 | Miami |
+| Wed, 2 Dec 2026 | Museum Tower Cafe | Miami |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ House of Pris is a techno and baile funk artist, with 25 gigs on soundcheck acro
 
 Alexx in Chainss, Nicholas G. Padilla, Sel.6
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/houseofpris/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/houseofpris/)*

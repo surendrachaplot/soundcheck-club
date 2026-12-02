@@ -1,8 +1,8 @@
 # musa
 
-musa is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Stereo, Montreal on Sat, 5 Dec 2026.
+musa is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Stereo, Montreal on Sat, 5 Dec 2026.
 
-musa is a techno and house artist based in Canada, with 28 gigs on soundcheck across Auckland, Lisbon, Melbourne and Mexico City and 2 more. Often billed alongside Zellers, Excalibur and Geezr. Next up: Stereo, Montreal on Sat 5 Dec.
+musa is a techno and house artist based in Canada, with 29 gigs on soundcheck across Auckland, Lisbon, Melbourne and Mexico City and 2 more. Often billed alongside Zellers, Excalibur and Geezr. Next up: Stereo, Montreal on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ musa is a techno and house artist based in Canada, with 28 gigs on soundcheck ac
 | Sat, 5 Dec 2026 | Stereo | Montreal |
 | Thu, 10 Dec 2026 | Ministerium Club | Lisbon |
 | Sat, 12 Dec 2026 | TBA | Toronto |
+| Fri, 18 Dec 2026 | TBA - Il Mercato Centrale | Melbourne |
 
 ## Recently played
 
@@ -28,4 +29,4 @@ musa is a techno and house artist based in Canada, with 28 gigs on soundcheck ac
 
 Zellers, Excalibur, Geezr
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/musa-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/musa-2/)*

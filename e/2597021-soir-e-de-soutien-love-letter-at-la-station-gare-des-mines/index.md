@@ -1,6 +1,6 @@
 # Soirée de soutien Love Letter at La Station - Gare des Mines
 
-Soirée de soutien Love Letter at La Station - Gare des Mines on Sun 20 Dec, Paris. 1 artist: SKRMA. See the line-up on soundcheck.
+Soirée de soutien Love Letter at La Station - Gare des Mines on Sun 20 Dec, Paris. 4 artists: Inès Cherifi, KVKN, PEPIITA and SKRMA. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,9 @@ Soirée de soutien Love Letter at La Station - Gare des Mines on Sun 20 Dec, Par
 
 ## Line-up
 
-- SKRMA (2)
+- Inès Cherifi
+- KVKN
+- PEPIITA
+- SKRMA
 
 *Source: [soundcheck](https://soundcheck.club/e/2597021-soir-e-de-soutien-love-letter-at-la-station-gare-des-mines/)*

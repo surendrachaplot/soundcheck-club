@@ -1,6 +1,6 @@
 # KRSDJ
 
-KRSDJ is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Hangar48 Club, Madrid on Fri, 18 Dec 2026.
+KRSDJ is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hangar48 Club, Madrid on Fri, 18 Dec 2026.
 
 KRSDJ is a techno artist based in Spain, with 19 gigs on soundcheck across Madrid. Often billed alongside Bigot3x, Fgdj and Rodri Martin. Next up: Hangar48 Club, Madrid on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ KRSDJ is a techno artist based in Spain, with 19 gigs on soundcheck across Madri
 
 Bigot3x (2), Fgdj, Rodri Martin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krsdj/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krsdj/)*

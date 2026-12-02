@@ -1,6 +1,6 @@
 # Kirill Shapovalov
 
-Kirill Shapovalov is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Pawnshop, Taipei on Fri, 18 Dec 2026.
+Kirill Shapovalov is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pawnshop, Taipei on Fri, 18 Dec 2026.
 
 Kirill Shapovalov is a techno and house artist based in Russia, with 56 gigs on soundcheck across Bali, Bangkok, Beijing and Berlin and 19 more. Often billed alongside Séxstasy, DJ Petite and DSKE. Next up: Pawnshop, Taipei on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Kirill Shapovalov is a techno and house artist based in Russia, with 56 gigs on 
 
 Séxstasy, DJ Petite, DSKE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kirillshapovalov/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kirillshapovalov/)*

@@ -1,6 +1,6 @@
 # Elotrance
 
-Elotrance is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Toffler, Rotterdam on Fri, 4 Dec 2026.
+Elotrance is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Toffler, Rotterdam on Fri, 4 Dec 2026.
 
 Elotrance is a techno and trance artist based in Germany, with 143 gigs on soundcheck across Amsterdam, Basel, Berlin and Bratislava and 26 more. Often billed alongside Justin Tinderdate, Cleopard2000 and Mika Heggemann. Next up: Toffler, Rotterdam on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Elotrance is a techno and trance artist based in Germany, with 143 gigs on sound
 
 Justin Tinderdate, Cleopard2000, Mika Heggemann
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elotrance/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elotrance/)*

@@ -1,6 +1,6 @@
 # Dirty K
 
-Dirty K is a Club and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at M.O.T, London on Fri, 11 Dec 2026.
+Dirty K is a Club and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M.O.T, London on Fri, 11 Dec 2026.
 
 Dirty K is a club and electronica artist based in China, with 22 gigs on soundcheck across Beijing, Berlin, Chengdu and Glasgow and 4 more. Often billed alongside 10cust, AEON FUX and DJ mǐn. Next up: M.O.T, London on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Dirty K is a club and electronica artist based in China, with 22 gigs on soundch
 
 10cust, AEON FUX, DJ mǐn
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dirtyk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dirtyk/)*

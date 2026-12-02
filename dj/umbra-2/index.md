@@ -1,14 +1,16 @@
 # Umbra (2)
 
-Umbra (2) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Pawnshop, Taipei on Sat, 12 Dec 2026.
+Umbra (2) is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pawnshop, Taipei on Sat, 12 Dec 2026.
 
-Umbra is a house and techno artist based in Taiwan, with 56 gigs on soundcheck across Taipei and Tokyo. Often billed alongside L-CC, Diskonnected and Kerena. Next up: Pawnshop, Taipei on Sat 12 Dec.
+Umbra is a house and techno artist based in Taiwan, with 58 gigs on soundcheck across Stuttgart, Sydney, Taipei and Tokyo. Often billed alongside L-CC, Diskonnected and Kerena. Next up: Pawnshop, Taipei on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Pawnshop | Taipei |
+| Sat, 12 Dec 2026 | Lehmann Club | Stuttgart |
+| Fri, 22 Jan 2027 | The Flinders | Sydney |
 
 ## Recently played
 
@@ -25,4 +27,4 @@ Umbra is a house and techno artist based in Taiwan, with 56 gigs on soundcheck a
 
 L-CC, Diskonnected, Kerena
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/umbra-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/umbra-2/)*

@@ -1,14 +1,13 @@
 # Krystal Klear
 
-Krystal Klear is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Pygmalion, Dublin on Sat, 5 Dec 2026.
+Krystal Klear is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Depot Mayfield, Manchester on Sat, 19 Dec 2026.
 
-Krystal Klear is a house and techno artist based in Ireland, with 129 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Bali and 49 more. Often billed alongside Seth Troxler, Gerd Janson and Âme. Next up: Pygmalion, Dublin on Sat 5 Dec.
+Krystal Klear is a house and techno artist based in Ireland, with 128 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Bali and 49 more. Often billed alongside Seth Troxler, Gerd Janson and Âme. Next up: Depot Mayfield, Manchester on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 5 Dec 2026 | Pygmalion | Dublin |
 | Sat, 19 Dec 2026 | Depot Mayfield | Manchester |
 | Thu, 31 Dec 2026 | The Merchant | Liverpool |
 
@@ -27,4 +26,4 @@ Krystal Klear is a house and techno artist based in Ireland, with 129 gigs on so
 
 Seth Troxler, Gerd Janson, Âme
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krystalklear/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krystalklear/)*

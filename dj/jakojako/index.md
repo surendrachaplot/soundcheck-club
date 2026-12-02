@@ -1,6 +1,6 @@
 # JakoJako
 
-JakoJako is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+JakoJako is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
 JakoJako is a techno and house artist based in Germany, with 186 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 50 more. Often billed alongside Rødhåd, Barker and Fadi Mohem. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
@@ -28,4 +28,4 @@ JakoJako is a techno and house artist based in Germany, with 186 gigs on soundch
 
 Rødhåd, Barker, Fadi Mohem
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jakojako/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jakojako/)*

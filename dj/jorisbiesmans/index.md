@@ -1,6 +1,6 @@
 # Biesmans
 
-Biesmans is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Studio Club Malaga, Malaga on Sat, 5 Dec 2026.
+Biesmans is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio Club Malaga, Malaga on Sat, 5 Dec 2026.
 
 Biesmans is a house and techno artist based in Belgium, with 72 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 21 more. Often billed alongside Johannes Albert, Ede and eveava. Next up: Studio Club Malaga, Malaga on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Biesmans is a house and techno artist based in Belgium, with 72 gigs on soundche
 
 Johannes Albert, Ede, eveava
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jorisbiesmans/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jorisbiesmans/)*

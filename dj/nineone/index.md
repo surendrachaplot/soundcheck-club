@@ -1,8 +1,8 @@
 # Nine One
 
-Nine One is a electronic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fabrique im Gängeviertel, Hamburg on Sat, 5 Dec 2026.
+Nine One is a electronic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fabrique im Gängeviertel, Hamburg on Sat, 5 Dec 2026.
 
-Nine One is an electronic artist, with 5 gigs on soundcheck across Hamburg. Often billed alongside UNZHA, AEREA and Billy Bam. Next up: Fabrique im Gängeviertel, Hamburg on Sat 5 Dec.
+Nine One is an electronic artist based in Brazil, with 5 gigs on soundcheck across Hamburg. Often billed alongside UNZHA, AEREA and Billy Bam. Next up: Fabrique im Gängeviertel, Hamburg on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Nine One is an electronic artist, with 5 gigs on soundcheck across Hamburg. Ofte
 
 UNZHA, AEREA, Billy Bam
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nineone/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nineone/)*

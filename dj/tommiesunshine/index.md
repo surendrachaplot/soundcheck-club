@@ -1,14 +1,15 @@
 # Tommie Sunshine
 
-Tommie Sunshine is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Castle, Tampa Bay on Sat, 12 Dec 2026.
+Tommie Sunshine is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Castle, Tampa Bay on Sat, 12 Dec 2026.
 
-Tommie Sunshine is a house and techno artist based in United States of America, with 30 gigs on soundcheck across Chicago, Detroit, Los Angeles and Miami and 2 more. Often billed alongside Alexander Technique, Gettoblaster and Tom Peters. Next up: The Castle, Tampa Bay on Sat 12 Dec.
+Tommie Sunshine is a house and techno artist based in United States of America, with 31 gigs on soundcheck across Chicago, Detroit, Los Angeles and Miami and 2 more. Often billed alongside Alexander Technique, Gettoblaster and Tom Peters. Next up: The Castle, Tampa Bay on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | The Castle | Tampa Bay |
+| Thu, 17 Dec 2026 | Alphaville | New York City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Tommie Sunshine is a house and techno artist based in United States of America, 
 
 Alexander Technique, Gettoblaster, Tom Peters
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tommiesunshine/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tommiesunshine/)*

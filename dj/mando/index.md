@@ -1,6 +1,6 @@
 # Mando
 
-Mando is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Notting Hill Arts Club, London on Fri, 4 Dec 2026.
+Mando is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Notting Hill Arts Club, London on Fri, 4 Dec 2026.
 
 Mando is a techno and house artist based in Italy, with 22 gigs on soundcheck across Amsterdam, Antwerp, Ghent and Leeds and 3 more. Often billed alongside WASP, Soulastico and Foolishman. Next up: Notting Hill Arts Club, London on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Mando is a techno and house artist based in Italy, with 22 gigs on soundcheck ac
 
 WASP, Soulastico, Foolishman
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mando/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mando/)*

@@ -1,6 +1,6 @@
 # KOWOLSKI
 
-KOWOLSKI is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Favela, Münster on Sat, 30 Jan 2027.
+KOWOLSKI is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Favela, Münster on Sat, 30 Jan 2027.
 
 KOWOLSKI is a techno and industrial artist based in Poland, with 28 gigs on soundcheck across Dortmund / Essen, Hannover and Münster. Often billed alongside Mansist, IXOS and pytrak_. Next up: Club Favela, Münster on Sat 30 Jan.
 
@@ -25,4 +25,4 @@ KOWOLSKI is a techno and industrial artist based in Poland, with 28 gigs on soun
 
 Mansist, IXOS, pytrak_
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kowolski/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kowolski/)*

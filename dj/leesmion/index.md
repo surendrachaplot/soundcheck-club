@@ -1,6 +1,6 @@
 # Leesmion
 
-Leesmion is a Minimal and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at LOU, Rotterdam on Fri, 11 Dec 2026.
+Leesmion is a Minimal and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at LOU, Rotterdam on Fri, 11 Dec 2026.
 
 Leesmion is a minimal and tech house artist based in Netherlands, with 4 gigs on soundcheck across Amsterdam and Rotterdam. Often billed alongside Andy (NL), Charmaine and DTM Funk. Next up: LOU, Rotterdam on Fri 11 Dec.
 
@@ -20,4 +20,4 @@ Leesmion is a minimal and tech house artist based in Netherlands, with 4 gigs on
 
 Andy (NL), Charmaine, DTM Funk
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leesmion/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leesmion/)*

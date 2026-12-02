@@ -1,6 +1,6 @@
 # Risa Taniguchi
 
-Risa Taniguchi is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Yodobashi Ikebukuro Hall, Tokyo on Sat, 19 Dec 2026.
+Risa Taniguchi is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Yodobashi Ikebukuro Hall, Tokyo on Sat, 19 Dec 2026.
 
 Risa Taniguchi is a techno and house artist based in Japan, with 128 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bologna and 14 more. Often billed alongside Drunken Kong, Ken Ishii and YURI VALEN. Next up: Yodobashi Ikebukuro Hall, Tokyo on Sat 19 Dec.
 
@@ -28,4 +28,4 @@ Risa Taniguchi is a techno and house artist based in Japan, with 128 gigs on sou
 
 Drunken Kong, Ken Ishii, YURI VALEN
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/risataniguchi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/risataniguchi/)*

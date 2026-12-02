@@ -1,6 +1,6 @@
 # NÁSSIA
 
-NÁSSIA is a Trance and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ://about blank, Berlin on Sat, 5 Dec 2026.
+NÁSSIA is a Trance and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Sat, 5 Dec 2026.
 
 NÁSSIA is a trance and techno artist based in Germany, with 8 gigs on soundcheck across Berlin, Brandenburg, Leipzig and Rio de Janeiro. Often billed alongside BENITO (DE), Kimberly and .Cheka. Next up: ://about blank, Berlin on Sat 5 Dec.
 
@@ -24,4 +24,4 @@ NÁSSIA is a trance and techno artist based in Germany, with 8 gigs on soundchec
 
 BENITO (DE), Kimberly, .Cheka
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nassia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nassia/)*

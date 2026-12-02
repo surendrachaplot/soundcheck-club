@@ -1,6 +1,6 @@
 # ANXHELA
 
-ANXHELA is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sat, 12 Dec 2026.
+ANXHELA is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sat, 12 Dec 2026.
 
 ANXHELA is a techno and trance artist based in Albania, with 147 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 57 more. Often billed alongside Alignment, OMAKS and Cassie Raptor. Next up: Lokschuppen Berlin, Berlin on Sat 12 Dec.
 
@@ -28,4 +28,4 @@ ANXHELA is a techno and trance artist based in Albania, with 147 gigs on soundch
 
 Alignment, OMAKS, Cassie Raptor
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anxhela/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anxhela/)*

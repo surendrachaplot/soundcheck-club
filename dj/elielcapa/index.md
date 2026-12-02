@@ -1,14 +1,15 @@
 # Eliel Capa
 
-Eliel Capa is a Techno and Guaracha artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Pulquería Vacas Verdes, Mexico City on Sat, 12 Dec 2026.
+Eliel Capa is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pulquería Vacas Verdes, Mexico City on Sat, 12 Dec 2026.
 
-Eliel Capa is a techno and guaracha artist based in Mexico, with 101 gigs on soundcheck across Berlin, Madrid, Mexico City and New York City and 1 more. Often billed alongside Enya Botello, Pablo Lara and Diego Walle. Next up: Pulquería Vacas Verdes, Mexico City on Sat 12 Dec.
+Eliel Capa is a techno and house artist based in Mexico, with 102 gigs on soundcheck across Berlin, Madrid, Mexico City and New York City and 1 more. Often billed alongside Enya Botello, Pablo Lara and Diego Walle. Next up: Pulquería Vacas Verdes, Mexico City on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Pulquería Vacas Verdes | Mexico City |
+| Sat, 12 Dec 2026 | Versalles 64 | Mexico City |
 | Sat, 19 Dec 2026 | Brutal Mx | Mexico City |
 | Thu, 31 Dec 2026 | TBA - La dirección de la fiesta será enviada a los correos electronicos asociados a la compra el 31/12 a las 11:00hrs. | Mexico City |
 
@@ -27,4 +28,4 @@ Eliel Capa is a techno and guaracha artist based in Mexico, with 101 gigs on sou
 
 Enya Botello, Pablo Lara, Diego Walle
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elielcapa/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elielcapa/)*

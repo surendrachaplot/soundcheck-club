@@ -1,14 +1,15 @@
 # Euforia
 
-Euforia is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Barcelona on Sat, 5 Dec 2026.
+Euforia is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Barcelona on Sat, 5 Dec 2026.
 
-Euforia is a techno and house artist based in Spain, with 6 gigs on soundcheck across Barcelona. Often billed alongside Bapho999, Gabriel Arango and Dora Jeen. Next up: TBA, Barcelona on Sat 5 Dec.
+Euforia is a techno and club artist based in Spain, with 7 gigs on soundcheck across Barcelona and Mexico City. Often billed alongside Bapho999, Gabriel Arango and ALDOX. Next up: TBA, Barcelona on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | TBA | Barcelona |
+| Sat, 12 Dec 2026 | CHICO | Mexico City |
 
 ## Recently played
 
@@ -20,6 +21,6 @@ Euforia is a techno and house artist based in Spain, with 6 gigs on soundcheck a
 
 ## Shares bills with
 
-Bapho999, Gabriel Arango, Dora Jeen
+Bapho999, Gabriel Arango, ALDOX
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/euforia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/euforia/)*

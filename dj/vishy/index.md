@@ -1,6 +1,6 @@
 # VISHY
 
-VISHY is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Roof 175, Frankfurt on Sat, 26 Dec 2026.
+VISHY is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Roof 175, Frankfurt on Sat, 26 Dec 2026.
 
 VISHY is a techno and trance artist based in Germany, with 12 gigs on soundcheck across Cologne, Dortmund / Essen, Frankfurt and Leipzig and 1 more. Often billed alongside DeGuzman, Formale Bassgestaltung and Kacy. Next up: Roof 175, Frankfurt on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ VISHY is a techno and trance artist based in Germany, with 12 gigs on soundcheck
 
 DeGuzman, Formale Bassgestaltung, Kacy
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vishy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vishy/)*

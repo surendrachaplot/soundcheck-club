@@ -1,6 +1,6 @@
 # Jimi Jules
 
-Jimi Jules is a House and Techno artist with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Jimi Jules is a House and Techno artist with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 Jimi Jules is a house and techno artist based in Switzerland, with 227 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 58 more. Often billed alongside Dixon, Âme and Trikk. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -35,4 +35,4 @@ Jimi Jules is a house and techno artist based in Switzerland, with 227 gigs on s
 
 Dixon, Âme, Trikk
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jimijules/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jimijules/)*

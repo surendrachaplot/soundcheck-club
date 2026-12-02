@@ -1,6 +1,6 @@
 # Ryan Jones
 
-Ryan Jones is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Thu, 31 Dec 2026.
+Ryan Jones is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Thu, 31 Dec 2026.
 
 Ryan Jones is a house and tech house artist based in United Kingdom, with 11 gigs on soundcheck across London. Often billed alongside KT, Wallace and Amaliah. Next up: The Cause, London on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Ryan Jones is a house and tech house artist based in United Kingdom, with 11 gig
 
 KT, Wallace, Amaliah
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryanjones/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryanjones/)*

@@ -1,6 +1,6 @@
 # phlegm
 
-phlegm is a House and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at H0L0, New York City on Fri, 18 Dec 2026.
+phlegm is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at H0L0, New York City on Fri, 18 Dec 2026.
 
 phlegm is a house and club artist based in United States of America, with 23 gigs on soundcheck across Atlanta, Chicago, Denver and Los Angeles and 3 more. Often billed alongside Bouffant Bouffant, Eggz and Kilopatrah Jones. Next up: H0L0, New York City on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ phlegm is a house and club artist based in United States of America, with 23 gig
 
 Bouffant Bouffant, Eggz, Kilopatrah Jones
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phlegm/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phlegm/)*

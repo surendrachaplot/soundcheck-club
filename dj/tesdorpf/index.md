@@ -1,6 +1,6 @@
 # Tesdorpf
 
-Tesdorpf is a Acid and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Postkantine, Basel on Thu, 31 Dec 2026.
+Tesdorpf is a Acid and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Postkantine, Basel on Thu, 31 Dec 2026.
 
 Tesdorpf is an acid and trance artist based in Switzerland, with 19 gigs on soundcheck across Basel, Tbilisi and Zurich. Often billed alongside Mark Lando, Cepheì and Gomorra. Next up: Postkantine, Basel on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Tesdorpf is an acid and trance artist based in Switzerland, with 19 gigs on soun
 
 Mark Lando, Cepheì, Gomorra
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tesdorpf/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tesdorpf/)*

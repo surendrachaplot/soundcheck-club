@@ -1,14 +1,14 @@
 # Arkins
 
-Arkins is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lion Super Club, Seoul on Thu, 10 Dec 2026.
+Arkins is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lion Super Club, Seoul on Thu, 3 Dec 2026.
 
-Arkins is a techno and house artist based in South Korea, with 5 gigs on soundcheck across Barcelona, London and Seoul. Often billed alongside 2SPADE, Aurede and BENXTAN. Next up: Lion Super Club, Seoul on Thu 10 Dec.
+Arkins is a techno and house artist based in South Korea, with 5 gigs on soundcheck across Barcelona, London and Seoul. Often billed alongside 2SPADE, Aurede and BENXTAN. Next up: Lion Super Club, Seoul on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Thu, 10 Dec 2026 | Lion Super Club | Seoul |
+| Thu, 3 Dec 2026 | Lion Super Club | Seoul |
 
 ## Recently played
 
@@ -21,4 +21,4 @@ Arkins is a techno and house artist based in South Korea, with 5 gigs on soundch
 
 2SPADE, Aurede, BENXTAN
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arkins/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arkins/)*

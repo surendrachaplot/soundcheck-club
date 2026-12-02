@@ -1,6 +1,6 @@
 # imad:re
 
-imad:re is a Bass and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Stage and Radio, Manchester on Thu, 3 Dec 2026.
+imad:re is a Bass and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Stage and Radio, Manchester on Thu, 3 Dec 2026.
 
 imad:re is a bass and house artist based in United Kingdom, with 62 gigs on soundcheck across Edinburgh, Ibiza, Leeds and London and 2 more. Often billed alongside Ginster, RYLO (UK) and HSTN. Next up: Stage and Radio, Manchester on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ imad:re is a bass and house artist based in United Kingdom, with 62 gigs on soun
 
 Ginster, RYLO (UK), HSTN
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/imadre/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/imadre/)*

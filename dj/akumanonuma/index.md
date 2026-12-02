@@ -1,6 +1,6 @@
 # Akuma No Numa
 
-Akuma No Numa is a Techno and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at WWW X, Tokyo on Sat, 5 Dec 2026.
+Akuma No Numa is a Techno and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WWW X, Tokyo on Sat, 5 Dec 2026.
 
 Akuma No Numa is a techno and downtempo artist based in Japan, with 2 gigs on soundcheck across Seoul and Tokyo. Often billed alongside Compuma, Dr. Nishimura and SUNA. Next up: WWW X, Tokyo on Sat 5 Dec.
 
@@ -15,4 +15,4 @@ Akuma No Numa is a techno and downtempo artist based in Japan, with 2 gigs on so
 
 Compuma, Dr. Nishimura, SUNA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/akumanonuma/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/akumanonuma/)*

@@ -1,8 +1,8 @@
 # DJ Fett Burger
 
-DJ Fett Burger is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Twist Bar, Prague on Fri, 4 Dec 2026.
+DJ Fett Burger is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Twist Bar, Prague on Fri, 4 Dec 2026.
 
-DJ Fett Burger is a house and disco artist based in Norway, with 109 gigs on soundcheck across Antwerp, Bali, Bangkok and Barcelona and 23 more. Often billed alongside Telephones, DJ Sotofett and Jana Falcon. Next up: Twist Bar, Prague on Fri 4 Dec.
+DJ Fett Burger is a house and disco artist based in Norway, with 110 gigs on soundcheck across Antwerp, Bali, Bangkok and Barcelona and 23 more. Often billed alongside Telephones, DJ Sotofett and Jana Falcon. Next up: Twist Bar, Prague on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ DJ Fett Burger is a house and disco artist based in Norway, with 109 gigs on sou
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Twist Bar | Prague |
 | Fri, 11 Dec 2026 | OXI | Berlin |
+| Sat, 26 Dec 2026 | Lift Beograd | Belgrade |
 | Thu, 31 Dec 2026 | Renate | Berlin |
 
 ## Recently played
@@ -27,4 +28,4 @@ DJ Fett Burger is a house and disco artist based in Norway, with 109 gigs on sou
 
 Telephones, DJ Sotofett, Jana Falcon
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djfettburger/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djfettburger/)*

@@ -1,6 +1,6 @@
 # Sabu!
 
-Sabu! is a Trance and Techno artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at FLUCC, Vienna on Sat, 5 Dec 2026.
+Sabu! is a Trance and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FLUCC, Vienna on Sat, 5 Dec 2026.
 
 Sabu! is a trance and techno artist based in Germany, with 147 gigs on soundcheck across Amsterdam, Antwerp, Austria and Berlin and 19 more. Often billed alongside RaverPik, The Jakob Sister and Blame the Booker. Next up: FLUCC, Vienna on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ Sabu! is a trance and techno artist based in Germany, with 147 gigs on soundchec
 
 RaverPik, The Jakob Sister, Blame the Booker
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sabu/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sabu/)*

@@ -1,6 +1,6 @@
 # DJ Pete
 
-DJ Pete is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Curador Club Social, Cali on Sun, 20 Dec 2026.
+DJ Pete is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Curador Club Social, Cali on Sun, 20 Dec 2026.
 
 DJ Pete is a techno and electro artist based in Germany, with 147 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 29 more. Often billed alongside Finn Johannsen, Substance and BLACK ANTHEM RESTORE. Next up: Curador Club Social, Cali on Sun 20 Dec.
 
@@ -25,4 +25,4 @@ DJ Pete is a techno and electro artist based in Germany, with 147 gigs on soundc
 
 Finn Johannsen, Substance, BLACK ANTHEM RESTORE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djpete/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djpete/)*

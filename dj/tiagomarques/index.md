@@ -1,6 +1,6 @@
 # Tiago Marques
 
-Tiago Marques is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 5A, Lisbon on Thu, 10 Dec 2026.
+Tiago Marques is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 5A, Lisbon on Thu, 10 Dec 2026.
 
 Tiago Marques is a house and techno artist based in Portugal, with 67 gigs on soundcheck across Athens, Berlin, Brussels and Buenos Aires and 4 more. Often billed alongside Mary B, Cruz (PT) and Ze Salvador. Next up: 5A, Lisbon on Thu 10 Dec.
 
@@ -26,4 +26,4 @@ Tiago Marques is a house and techno artist based in Portugal, with 67 gigs on so
 
 Mary B (2), Cruz (PT), Ze Salvador
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiagomarques/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiagomarques/)*

@@ -1,6 +1,6 @@
 # TBA - Bláthy Ottó utca 3, Budapest 1089
 
-TBA - Bláthy Ottó utca 3, Budapest 1089 is a music venue in Budapest with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Maf Mikulás" on Sat, 5 Dec 2026.
+TBA - Bláthy Ottó utca 3, Budapest 1089 is a music venue in Budapest with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Maf Mikulás" on Sat, 5 Dec 2026.
 
 TBA - Bláthy Ottó utca 3, Budapest 1089 is a music venue in Budapest listed on soundcheck. 2 upcoming gigs, with line-ups including Andrija Jäger and Wocky. See dates, start times and who's playing.
 
@@ -11,4 +11,4 @@ TBA - Bláthy Ottó utca 3, Budapest 1089 is a music venue in Budapest listed on
 | Sat, 5 Dec 2026 | Maf Mikulás | Andrija Jäger, Wocky |
 | Thu, 31 Dec 2026 | KLUB - NYE |  |
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/tba-bl-thy-ott-utca-3-budapest-1089/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/tba-bl-thy-ott-utca-3-budapest-1089/)*

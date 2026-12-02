@@ -1,8 +1,8 @@
 # Sara Landry
 
-Sara Landry is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Pandora Sevilla, South on Fri, 4 Dec 2026.
+Sara Landry is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pandora Sevilla, South on Fri, 4 Dec 2026.
 
-Sara Landry is a techno and house artist based in United States of America, with 225 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Athens and 74 more. Often billed alongside I Hate Models, Nico Moreno and 999999999. Next up: Pandora Sevilla, South on Fri 4 Dec.
+Sara Landry is a techno and house artist based in United States of America, with 226 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Athens and 74 more. Often billed alongside I Hate Models, Nico Moreno and 999999999. Next up: Pandora Sevilla, South on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Sara Landry is a techno and house artist based in United States of America, with
 | Wed, 30 Dec 2026 | Petco Park | San-diego |
 | Wed, 30 Dec 2026 | Petco Park | San-diego |
 | Thu, 31 Dec 2026 | Petco Park | San-diego |
+| Sat, 2 Jan 2027 | Pier 80 Warehouse | San Francisco/Oakland |
 | Sat, 20 Mar 2027 | Faliro Sports Pavilion (Tae Kwon Do) | Athens |
 | Fri, 4 Jun 2027 | Clydeside Live | Glasgow |
 
@@ -31,4 +32,4 @@ Sara Landry is a techno and house artist based in United States of America, with
 
 I Hate Models, Nico Moreno, 999999999
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saralandry/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saralandry/)*

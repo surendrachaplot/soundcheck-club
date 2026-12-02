@@ -1,6 +1,6 @@
 # Fred Everything
 
-Fred Everything is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Système, Montreal on Sat, 19 Dec 2026.
+Fred Everything is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Système, Montreal on Sat, 19 Dec 2026.
 
 Fred Everything is a house and deep house artist based in Canada, with 50 gigs on soundcheck across Boston, Dallas/Fort Worth, London and Miami and 9 more. Often billed alongside Lia Plutonic, Guthrie and Juju le Moko. Next up: Système, Montreal on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Fred Everything is a house and deep house artist based in Canada, with 50 gigs o
 
 Lia Plutonic, Guthrie, Juju le Moko
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fredeverything/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fredeverything/)*

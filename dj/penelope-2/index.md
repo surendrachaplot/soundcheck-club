@@ -1,6 +1,6 @@
 # Penelope (2)
 
-Penelope (2) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hoppetosse, Berlin on Fri, 11 Dec 2026.
+Penelope (2) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hoppetosse, Berlin on Fri, 11 Dec 2026.
 
 Penelope is a house and techno artist based in France, with 142 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 26 more. Often billed alongside Mari.te, Walrus and DJ Rino. Next up: Hoppetosse, Berlin on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Penelope is a house and techno artist based in France, with 142 gigs on soundche
 
 Mari.te, Walrus, DJ Rino
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/penelope-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/penelope-2/)*

@@ -1,6 +1,6 @@
 # seuge
 
-seuge is a House and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ankali & Planeta Za, Prague on Thu, 31 Dec 2026.
+seuge is a House and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ankali & Planeta Za, Prague on Thu, 31 Dec 2026.
 
 seuge is a house and baile funk artist, with 4 gigs on soundcheck across Berlin and Prague. Often billed alongside Atch22, Cosmodan and Edits. Next up: Ankali & Planeta Za, Prague on Thu 31 Dec.
 
@@ -20,4 +20,4 @@ seuge is a house and baile funk artist, with 4 gigs on soundcheck across Berlin 
 
 Atch22, Cosmodan, Edits
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/seuge/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/seuge/)*

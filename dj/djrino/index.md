@@ -1,13 +1,14 @@
 # DJ Rino
 
-DJ Rino is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fünk, Mexico City on Sat, 12 Dec 2026.
+DJ Rino is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bunker, Turin on Mon, 7 Dec 2026.
 
-DJ Rino is a house and techno artist based in Belgium, with 114 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgium and 20 more. Often billed alongside Kuba'97, Walrus and Dana Kuehr. Next up: Fünk, Mexico City on Sat 12 Dec.
+DJ Rino is a house and techno artist based in Belgium, with 115 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgium and 21 more. Often billed alongside Kuba'97, Walrus and Dana Kuehr. Next up: Bunker, Turin on Mon 7 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Mon, 7 Dec 2026 | Bunker | Turin |
 | Sat, 12 Dec 2026 | Fünk | Mexico City |
 | Fri, 18 Dec 2026 | Last Arch | London |
 | Sat, 19 Dec 2026 | Buda BXL | Brussels |
@@ -29,4 +30,4 @@ DJ Rino is a house and techno artist based in Belgium, with 114 gigs on soundche
 
 Kuba'97, Walrus, Dana Kuehr
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djrino/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djrino/)*

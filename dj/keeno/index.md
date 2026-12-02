@@ -1,6 +1,6 @@
 # Keeno
 
-Keeno is a Drum & Bass and Jungle artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bristol Beacon, Bristol on Sat, 20 Feb 2027.
+Keeno is a Drum & Bass and Jungle artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bristol Beacon, Bristol on Sat, 20 Feb 2027.
 
 Keeno is a drum & bass and jungle artist based in United Kingdom, with 33 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brighton and 12 more. Often billed alongside Whiney, Unglued and AKTIVE. Next up: Bristol Beacon, Bristol on Sat 20 Feb.
 
@@ -28,4 +28,4 @@ Keeno is a drum & bass and jungle artist based in United Kingdom, with 33 gigs o
 
 Whiney, Unglued, AKTIVE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keeno/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keeno/)*

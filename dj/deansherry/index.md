@@ -1,6 +1,6 @@
 # Dean Sherry
 
-Dean Sherry is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Pygmalion, Dublin on Fri, 4 Dec 2026.
+Dean Sherry is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pygmalion, Dublin on Fri, 4 Dec 2026.
 
 Dean Sherry is a house and techno artist based in Ireland, with 12 gigs on soundcheck across Dublin. Often billed alongside Paddy Sheridan, Dr.Flamer and Cailín. Next up: Pygmalion, Dublin on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Dean Sherry is a house and techno artist based in Ireland, with 12 gigs on sound
 
 Paddy Sheridan, Dr.Flamer, Cailín
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deansherry/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deansherry/)*

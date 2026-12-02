@@ -1,6 +1,6 @@
 # Rekkt
 
-Rekkt is a Techno and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Harbour Event Centre, Vancouver on Sat, 19 Dec 2026.
+Rekkt is a Techno and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Harbour Event Centre, Vancouver on Sat, 19 Dec 2026.
 
 Rekkt is a techno and drum & bass artist based in Belgium, with 7 gigs on soundcheck across Berlin, Lausanne, Lyon and Paris and 3 more. Often billed alongside ALOKIN, DNNS and FAV1A. Next up: Harbour Event Centre, Vancouver on Sat 19 Dec.
 
@@ -23,4 +23,4 @@ Rekkt is a techno and drum & bass artist based in Belgium, with 7 gigs on soundc
 
 ALOKIN, DNNS, FAV1A
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rekkt/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rekkt/)*

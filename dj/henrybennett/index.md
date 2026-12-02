@@ -1,6 +1,6 @@
 # Henry Bennett
 
-Henry Bennett is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Greyhound, London on Sat, 16 Jan 2027.
+Henry Bennett is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Greyhound, London on Sat, 16 Jan 2027.
 
 Henry Bennett is an electro and house artist based in United Kingdom, with 15 gigs on soundcheck across Leeds and London. Often billed alongside Kennedy (UK), Isaac Frost and Oliver Kristian. Next up: The Greyhound, London on Sat 16 Jan.
 
@@ -25,4 +25,4 @@ Henry Bennett is an electro and house artist based in United Kingdom, with 15 gi
 
 Kennedy (UK), Isaac Frost, Oliver Kristian
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/henrybennett/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/henrybennett/)*

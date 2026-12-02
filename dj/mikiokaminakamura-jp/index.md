@@ -1,6 +1,6 @@
 # Mikio Kaminakamura
 
-Mikio Kaminakamura is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Numm, Tokyo on Thu, 24 Dec 2026.
+Mikio Kaminakamura is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Numm, Tokyo on Thu, 24 Dec 2026.
 
 Mikio Kaminakamura is a house and techno artist based in Japan, with 22 gigs on soundcheck across Tokyo. Often billed alongside TAT2K, Sakai and Taro. Next up: Numm, Tokyo on Thu 24 Dec.
 
@@ -25,4 +25,4 @@ Mikio Kaminakamura is a house and techno artist based in Japan, with 22 gigs on 
 
 TAT2K, Sakai, Taro
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikiokaminakamura-jp/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikiokaminakamura-jp/)*

@@ -1,8 +1,8 @@
 # Neil Thornton
 
-Neil Thornton is a Downtempo and Funk / Soul artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 26 Curtain Road, London on Thu, 3 Dec 2026.
+Neil Thornton is a Downtempo and Funk / Soul artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 26 Curtain Road, London on Thu, 3 Dec 2026.
 
-Neil Thornton is a downtempo and funk / soul artist based in United Kingdom, with 135 gigs on soundcheck across London. Often billed alongside Matt Young, Sean Innit and Ray Juss. Next up: 26 Curtain Road, London on Thu 3 Dec.
+Neil Thornton is a downtempo and funk / soul artist based in United Kingdom, with 136 gigs on soundcheck across London. Often billed alongside Matt Young, Sean Innit and Ray Juss. Next up: 26 Curtain Road, London on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Neil Thornton is a downtempo and funk / soul artist based in United Kingdom, wit
 | Thu, 3 Dec 2026 | 26 Curtain Road | London |
 | Fri, 4 Dec 2026 | The Horse & Groom | London |
 | Thu, 10 Dec 2026 | 26 Curtain Road | London |
+| Sat, 12 Dec 2026 | The Horse & Groom | London |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Neil Thornton is a downtempo and funk / soul artist based in United Kingdom, wit
 
 Matt Young, Sean Innit, Ray Juss
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neilthornton/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neilthornton/)*

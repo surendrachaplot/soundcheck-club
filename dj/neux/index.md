@@ -1,6 +1,6 @@
 # NEUX
 
-NEUX is a Techno and Tech House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
+NEUX is a Techno and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
 
 NEUX is a techno and tech house artist based in Georgia, with 97 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 29 more. Often billed alongside Ben Klock, Sevda and Vulkanski. Next up: MFCC Arena, Malta on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ NEUX is a techno and tech house artist based in Georgia, with 97 gigs on soundch
 
 Ben Klock, Sevda, Vulkanski
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neux/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neux/)*

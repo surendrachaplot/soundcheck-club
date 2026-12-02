@@ -1,6 +1,6 @@
 # Antonio Marrandino
 
-Antonio Marrandino is a Tech House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at City Hall, Barcelona on Thu, 3 Dec 2026.
+Antonio Marrandino is a Tech House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at City Hall, Barcelona on Thu, 3 Dec 2026.
 
 Antonio Marrandino is a tech house and techno artist based in Italy, with 63 gigs on soundcheck across Barcelona and Naples. Often billed alongside Gianni Firmaio, Jo-Sie and Idriss D. Next up: City Hall, Barcelona on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Antonio Marrandino is a tech house and techno artist based in Italy, with 63 gig
 
 Gianni Firmaio, Jo-Sie, Idriss D
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antoniomarrandino/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antoniomarrandino/)*

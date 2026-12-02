@@ -1,6 +1,6 @@
 # Teruu
 
-Teruu is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Numm, Tokyo on Sat, 5 Dec 2026.
+Teruu is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Numm, Tokyo on Sat, 5 Dec 2026.
 
 Teruu is a house and techno artist based in Japan, with 44 gigs on soundcheck across Hanoi, Ho Chi Minh City, Kyoto and Tokyo. Often billed alongside Karlo, Kenyu and Jeremy Cheung. Next up: Numm, Tokyo on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Teruu is a house and techno artist based in Japan, with 44 gigs on soundcheck ac
 
 Karlo, Kenyu, Jeremy Cheung
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teruu/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teruu/)*

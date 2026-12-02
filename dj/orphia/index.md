@@ -1,17 +1,18 @@
 # Orphia
 
-Orphia is a Post-Punk and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 18 Nov 2026. Next at Le Bourg, Lausanne on Fri, 20 Nov 2026.
+Orphia is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Gravière, Geneva on Fri, 11 Dec 2026.
 
-Orphia is a post-punk and breakbeat artist based in Switzerland, with 5 gigs on soundcheck across Beijing, Geneva and Lausanne. Often billed alongside Dopplereffekt, Filmmaker and Gioski. Next up: Le Bourg, Lausanne on Fri 20 Nov.
+Orphia is a techno and ebm artist based in Switzerland, with 6 gigs on soundcheck across Beijing, Geneva and Lausanne. Often billed alongside Corailx, Dopplereffekt and Filmmaker. Next up: La Gravière, Geneva on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 20 Nov 2026 | Le Bourg | Lausanne |
+| Fri, 11 Dec 2026 | La Gravière | Geneva |
 
 ## Recently played
 
+- Le Bourg, Lausanne · Fri, 20 Nov 2026
 - Le Douze, Geneva · Thu, 29 Oct 2026
 - L'Alhambra, Geneva · Thu, 8 Oct 2026
 - Le Romandie, Lausanne · Fri, 24 Apr 2026
@@ -19,6 +20,6 @@ Orphia is a post-punk and breakbeat artist based in Switzerland, with 5 gigs on 
 
 ## Shares bills with
 
-Dopplereffekt, Filmmaker, Gioski
+Corailx, Dopplereffekt, Filmmaker
 
-*Updated Wed, 18 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/orphia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/orphia/)*

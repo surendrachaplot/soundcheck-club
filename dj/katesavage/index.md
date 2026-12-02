@@ -1,6 +1,6 @@
 # Kate Savage
 
-Kate Savage is a Drum & Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Home The Venue, Sydney on Fri, 4 Dec 2026.
+Kate Savage is a Drum & Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Home The Venue, Sydney on Fri, 4 Dec 2026.
 
 Kate Savage is a drum & bass and bass artist based in Australia, with 24 gigs on soundcheck across London and Sydney. Often billed alongside Thierry D, Jay See and UBERMOON. Next up: Home The Venue, Sydney on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Kate Savage is a drum & bass and bass artist based in Australia, with 24 gigs on
 
 Thierry D, Jay See, UBERMOON
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katesavage/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katesavage/)*

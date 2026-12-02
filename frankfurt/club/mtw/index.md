@@ -1,6 +1,6 @@
 # MTW
 
-MTW is a music venue in Frankfurt with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "WE ARE ONE x MTW mit POLTERGST" on Sat, 12 Dec 2026.
+MTW is a music venue in Frankfurt with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "WE ARE ONE x MTW mit POLTERGST" on Sat, 12 Dec 2026.
 
 MTW is a music venue in Frankfurt listed on soundcheck. 3 upcoming gigs, with line-ups including DeGuzman, Matthias Olck and Poltergeist. See dates, start times and who's playing. Nordring 131, 63067 Offenbach, Germany.
 
@@ -16,4 +16,4 @@ MTW is a music venue in Frankfurt listed on soundcheck. 3 upcoming gigs, with li
 
 Nordring 131, 63067 Offenbach, Germany, Frankfurt
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/frankfurt/club/mtw/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/frankfurt/club/mtw/)*

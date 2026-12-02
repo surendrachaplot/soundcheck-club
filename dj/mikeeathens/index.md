@@ -1,14 +1,16 @@
 # Mikee (Athens)
 
-Mikee (Athens) is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Telekom Center Athens, Athens on Sat, 5 Dec 2026.
+Mikee (Athens) is a Techno and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Telekom Center Athens, Athens on Sat, 5 Dec 2026.
 
-Mikee (Athens) is a techno and tech house artist based in Greece, with 46 gigs on soundcheck across Athens and Mykonos. Often billed alongside Manolaco, Pan-Pot and Chris Liebing. Next up: Telekom Center Athens, Athens on Sat 5 Dec.
+Mikee (Athens) is a techno and tech house artist based in Greece, with 48 gigs on soundcheck across Athens and Mykonos. Often billed alongside Manolaco, Pan-Pot and Chris Liebing. Next up: Telekom Center Athens, Athens on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Telekom Center Athens | Athens |
+| Sat, 12 Dec 2026 | Eleusis LFC Music Studio | Athens |
+| Sat, 26 Dec 2026 | Eleusis LFC Music Studio | Athens |
 | Thu, 31 Dec 2026 | Oddity Club | Athens |
 
 ## Recently played
@@ -26,4 +28,4 @@ Mikee (Athens) is a techno and tech house artist based in Greece, with 46 gigs o
 
 Manolaco, Pan-Pot, Chris Liebing
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikeeathens/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikeeathens/)*

@@ -1,6 +1,6 @@
 # ゑむNKC at club asia
 
-ゑむNKC at club asia on Sat 5 Dec, Tokyo. 8 artists: IYO, Louis Shannon, MNKC and Ozwick and 4 more. Techno and House. See the line-up on soundcheck.
+ゑむNKC at club asia on Sat 5 Dec, Tokyo. 9 artists: Dengue Dengue Dengue, IYO, Louis Shannon and MNKC and 5 more. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@
 
 ## Line-up
 
+- Dengue Dengue Dengue
 - IYO (1)
 - Louis Shannon
 - MNKC

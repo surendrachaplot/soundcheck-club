@@ -1,6 +1,6 @@
 # Tiago
 
-Tiago is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Vertigo, Toronto on Fri, 4 Dec 2026.
+Tiago is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Vertigo, Toronto on Fri, 4 Dec 2026.
 
 Tiago is a house and techno artist based in Portugal, with 91 gigs on soundcheck across Amsterdam, Ibiza, Lisbon and Liverpool and 12 more. Often billed alongside Inês Duarte, Varela and Ze Pedro Moura. Next up: Vertigo, Toronto on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Tiago is a house and techno artist based in Portugal, with 91 gigs on soundcheck
 
 Inês Duarte, Varela, Ze Pedro Moura
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiago/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiago/)*

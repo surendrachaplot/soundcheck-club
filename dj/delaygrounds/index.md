@@ -1,6 +1,6 @@
 # Delay Grounds
 
-Delay Grounds is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at radial, London on Thu, 17 Dec 2026.
+Delay Grounds is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at radial, London on Thu, 17 Dec 2026.
 
 Delay Grounds is a bass and techno artist based in United Kingdom, with 26 gigs on soundcheck across Bristol, Cape Town, Leeds and London. Often billed alongside carmen, Djuar and Paul McManamon. Next up: radial, London on Thu 17 Dec.
 
@@ -26,4 +26,4 @@ Delay Grounds is a bass and techno artist based in United Kingdom, with 26 gigs 
 
 carmen (7), Djuar, Paul McManamon
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/delaygrounds/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/delaygrounds/)*

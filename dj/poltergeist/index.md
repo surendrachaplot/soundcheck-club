@@ -1,6 +1,6 @@
 # Poltergeist
 
-Poltergeist is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at MTW, Frankfurt on Sat, 12 Dec 2026.
+Poltergeist is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at MTW, Frankfurt on Sat, 12 Dec 2026.
 
 Poltergeist is a techno and trance artist based in Italy, with 4 gigs on soundcheck across Dresden, Frankfurt, Melbourne and Stockholm. Often billed alongside DAMN DANIEL, Ebony Willis and Holy Priest. Next up: MTW, Frankfurt on Sat 12 Dec.
 
@@ -20,4 +20,4 @@ Poltergeist is a techno and trance artist based in Italy, with 4 gigs on soundch
 
 DAMN DANIEL, Ebony Willis, Holy Priest
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/poltergeist/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/poltergeist/)*

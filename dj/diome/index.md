@@ -1,6 +1,6 @@
 # Diome
 
-Diome is a House and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Groove Bar, Prague on Sat, 5 Dec 2026.
+Diome is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Groove Bar, Prague on Sat, 5 Dec 2026.
 
 Diome is a house and club artist based in Czech Republic, with 35 gigs on soundcheck across Prague. Often billed alongside Cubik, Da Moon and Pavel Aeling. Next up: Groove Bar, Prague on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Diome is a house and club artist based in Czech Republic, with 35 gigs on soundc
 
 Cubik, Da Moon, Pavel Aeling
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diome/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diome/)*

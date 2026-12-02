@@ -1,6 +1,6 @@
 # Tap1
 
-Tap1 is a music venue in Copenhagen with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Gravity Techno: I Hate Models - Copenhagen" on Fri, 4 Dec 2026.
+Tap1 is a music venue in Copenhagen with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Gravity Techno: I Hate Models - Copenhagen" on Fri, 4 Dec 2026.
 
 Tap1 is a music venue in Copenhagen listed on soundcheck. 2 upcoming gigs, with line-ups including babysquid, Bestrawa, Cheeks and COLOR K!D and 2 more. See dates, start times and who's playing. Raffinaderivej 10, 2300 København S, Denmark.
 
@@ -15,4 +15,4 @@ Tap1 is a music venue in Copenhagen listed on soundcheck. 2 upcoming gigs, with 
 
 Raffinaderivej 10, 2300 København S, Denmark, Copenhagen
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/tap1/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/tap1/)*

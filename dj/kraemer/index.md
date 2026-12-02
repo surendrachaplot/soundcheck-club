@@ -1,6 +1,6 @@
 # Kraemer
 
-Kraemer is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at H26, Cologne on Sat, 19 Dec 2026.
+Kraemer is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at H26, Cologne on Sat, 19 Dec 2026.
 
 Kraemer is a techno and minimal artist, with 8 gigs on soundcheck across Cologne and Dortmund / Essen. Often billed alongside K. Luisa, Gilles Bock and Shrff. Next up: H26, Cologne on Sat 19 Dec.
 
@@ -24,4 +24,4 @@ Kraemer is a techno and minimal artist, with 8 gigs on soundcheck across Cologne
 
 K. Luisa, Gilles Bock, Shrff
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kraemer/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kraemer/)*

@@ -1,6 +1,6 @@
 # ZweiE
 
-ZweiE is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at PKH Warehouse, Berlin on Sat, 19 Dec 2026.
+ZweiE is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at PKH Warehouse, Berlin on Sat, 19 Dec 2026.
 
 ZweiE is a techno and tech house artist based in Germany, with 27 gigs on soundcheck across Berlin, Cologne, Cyprus and Warsaw. Often billed alongside Maurice Mino, Sin:port and Martin Ka. Next up: PKH Warehouse, Berlin on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ ZweiE is a techno and tech house artist based in Germany, with 27 gigs on soundc
 
 Maurice Mino, Sin:port, Martin Ka
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zweie/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zweie/)*

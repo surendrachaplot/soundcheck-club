@@ -1,6 +1,6 @@
 # M A R
 
-M A R is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Skin Club, Madrid on Sat, 5 Dec 2026.
+M A R is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Skin Club, Madrid on Sat, 5 Dec 2026.
 
 M A R is a techno and trance artist based in Germany, with 37 gigs on soundcheck across Berlin, Cologne, Madrid and Mexico City. Often billed alongside Florian Pas, CHTI and Luca Mariaux. Next up: Skin Club, Madrid on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ M A R is a techno and trance artist based in Germany, with 37 gigs on soundcheck
 
 Florian Pas, CHTI, Luca Mariaux
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mar/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mar/)*

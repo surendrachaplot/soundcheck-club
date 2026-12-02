@@ -1,6 +1,6 @@
 # SIDEPIECE
 
-SIDEPIECE is a Tech House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Russell Industrial Center, Detroit on Fri, 4 Dec 2026.
+SIDEPIECE is a Tech House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Russell Industrial Center, Detroit on Fri, 4 Dec 2026.
 
 SIDEPIECE is a tech house and techno artist based in United States of America, with 7 gigs on soundcheck across Columbus, Detroit, Houston and Melbourne and 3 more. Often billed alongside Above & Beyond, Beltran and Ben Sterling. Next up: Russell Industrial Center, Detroit on Fri 4 Dec.
 
@@ -23,4 +23,4 @@ SIDEPIECE is a tech house and techno artist based in United States of America, w
 
 Above & Beyond, Beltran, Ben Sterling
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sidepiece/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sidepiece/)*

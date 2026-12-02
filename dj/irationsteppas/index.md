@@ -1,6 +1,6 @@
 # Iration Steppas
 
-Iration Steppas is a Dub and Drum & Bass artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Dominion Centre, London on Sat, 12 Dec 2026.
+Iration Steppas is a Dub and Drum & Bass artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Dominion Centre, London on Sat, 12 Dec 2026.
 
 Iration Steppas is a dub and drum & bass artist based in United Kingdom, with 93 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 24 more. Often billed alongside O.B.F, Simon Scott and Breakfake. Next up: The Dominion Centre, London on Sat 12 Dec.
 
@@ -29,4 +29,4 @@ Iration Steppas is a dub and drum & bass artist based in United Kingdom, with 93
 
 O.B.F, Simon Scott, Breakfake
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/irationsteppas/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/irationsteppas/)*

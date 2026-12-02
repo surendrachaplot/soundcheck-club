@@ -1,6 +1,6 @@
 # Mother Cell
 
-Mother Cell is a Hardcore and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 314 Scholes, New York City on Fri, 11 Dec 2026.
+Mother Cell is a Hardcore and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 314 Scholes, New York City on Fri, 11 Dec 2026.
 
 Mother Cell is a hardcore and electro artist based in United States of America, with 12 gigs on soundcheck across Barcelona, Berlin, Budapest and Chicago and 3 more. Often billed alongside DJ Trick, GFOTY and Frost Children. Next up: 314 Scholes, New York City on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Mother Cell is a hardcore and electro artist based in United States of America, 
 
 DJ Trick, GFOTY, Frost Children
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mothercell/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mothercell/)*

@@ -1,6 +1,6 @@
 # Somewhere Special
 
-Somewhere Special is a Pop and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fortune Sound Club, Vancouver on Sat, 9 Jan 2027.
+Somewhere Special is a Pop and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fortune Sound Club, Vancouver on Sat, 9 Jan 2027.
 
 Somewhere Special is a pop and club artist based in United States of America, with 25 gigs on soundcheck across Chicago, London, Los Angeles and Montreal and 5 more. Often billed alongside ali rq, Isla Den and SEES00000. Next up: Fortune Sound Club, Vancouver on Sat 9 Jan.
 
@@ -25,4 +25,4 @@ Somewhere Special is a pop and club artist based in United States of America, wi
 
 ali rq, Isla Den, SEES00000
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/somewherespecial/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/somewherespecial/)*

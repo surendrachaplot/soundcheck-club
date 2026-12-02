@@ -1,6 +1,6 @@
 # Juicy Romance
 
-Juicy Romance is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Nitsa Club, Barcelona on Fri, 4 Dec 2026.
+Juicy Romance is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Nitsa Club, Barcelona on Fri, 4 Dec 2026.
 
 Juicy Romance is a techno and house artist based in Australia, with 164 gigs on soundcheck across Aberdeen, Adelaide, Amsterdam and Barcelona and 56 more. Often billed alongside Partiboi69, Mischluft and X CLUB.. Next up: Nitsa Club, Barcelona on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Juicy Romance is a techno and house artist based in Australia, with 164 gigs on 
 
 Partiboi69, Mischluft, X CLUB.
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juicyromance/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juicyromance/)*

@@ -1,6 +1,6 @@
 # Distillery
 
-Distillery is a music venue in Leipzig with 15 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "DUALISM with DJ DRECKISCH, Butschi, Arman John" on Fri, 4 Dec 2026.
+Distillery is a music venue in Leipzig with 15 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "DUALISM with DJ DRECKISCH, Butschi, Arman John" on Fri, 4 Dec 2026.
 
 Distillery is a music venue in Leipzig listed on soundcheck. 15 upcoming gigs, with line-ups including Aender, Aio, Alba Franch and alemiko and 2 more. See dates, start times and who's playing. Eggebrechtstraße 2, 04103 Leipzig, Germany.
 
@@ -23,4 +23,4 @@ Distillery is a music venue in Leipzig listed on soundcheck. 15 upcoming gigs, w
 
 Eggebrechtstraße 2, 04103 Leipzig, Germany, Leipzig
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/leipzig/club/distillery/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/leipzig/club/distillery/)*

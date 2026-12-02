@@ -1,6 +1,6 @@
 # ANNA
 
-ANNA is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at DRUMSHEDS, London on Sat, 5 Dec 2026.
+ANNA is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DRUMSHEDS, London on Sat, 5 Dec 2026.
 
 ANNA is a techno and house artist based in Brazil, with 124 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 47 more. Often billed alongside Vintage Culture, Carlita and Adam Beyer. Next up: DRUMSHEDS, London on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ ANNA is a techno and house artist based in Brazil, with 124 gigs on soundcheck a
 
 Vintage Culture, Carlita, Adam Beyer
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djanna/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djanna/)*

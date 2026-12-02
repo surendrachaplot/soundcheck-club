@@ -1,14 +1,15 @@
-# Halo Varga
+# HALO
 
-Halo Varga is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bar Datcha, Montreal on Sat, 5 Dec 2026.
+HALO is a House and Minimal artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Datcha, Montreal on Sat, 5 Dec 2026.
 
-Halo Varga is a house and minimal artist based in United States of America, with 49 gigs on soundcheck across Chicago, Croatia, Detroit and London and 10 more. Often billed alongside Krane, Adam Rose and Enzo Muro. Next up: Bar Datcha, Montreal on Sat 5 Dec.
+HALO is a house and minimal artist based in United States of America, with 50 gigs on soundcheck across Chicago, Croatia, Detroit and London and 10 more. Often billed alongside Krane, Adam Rose and Enzo Muro. Next up: Bar Datcha, Montreal on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Bar Datcha | Montreal |
+| Sat, 19 Dec 2026 | TBA - Private Location | Los Angeles |
 | Fri, 7 May 2027 | Sequoia National Forest | Los-angeles |
 | Thu, 26 Aug 2027 | The Garden Tisno | Croatia |
 
@@ -27,4 +28,4 @@ Halo Varga is a house and minimal artist based in United States of America, with
 
 Krane, Adam Rose, Enzo Muro
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/halo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/halo/)*

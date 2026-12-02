@@ -1,6 +1,6 @@
 # Electricano
 
-Electricano is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Magma Club Budapest, Budapest on Sat, 19 Dec 2026.
+Electricano is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Magma Club Budapest, Budapest on Sat, 19 Dec 2026.
 
 Electricano is a house and minimal artist based in Latvia, with 18 gigs on soundcheck across Barcelona, Budapest, Madrid and Riga. Often billed alongside Adroit, PUPA and Barseghian. Next up: Magma Club Budapest, Budapest on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Electricano is a house and minimal artist based in Latvia, with 18 gigs on sound
 
 Adroit, PUPA, Barseghian
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/electricano/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/electricano/)*

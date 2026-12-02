@@ -1,13 +1,14 @@
 # Inès Cherifi
 
-Inès Cherifi is a Experimental and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at La Station - Gare des Mines, Paris on Sun, 20 Dec 2026.
+Inès Cherifi is a Experimental and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at La Station - Gare des Mines, Paris on Sun, 20 Dec 2026.
 
-Inès Cherifi is an experimental and electro artist based in France, with 13 gigs on soundcheck across Berlin, London, Paris and The Hague. Often billed alongside TTristana, syyler and Albane. Next up: La Station - Gare des Mines, Paris on Sun 20 Dec.
+Inès Cherifi is an experimental and electro artist based in France, with 14 gigs on soundcheck across Berlin, London, Paris and The Hague. Often billed alongside KVKN, PEPIITA and SKRMA. Next up: La Station - Gare des Mines, Paris on Sun 20 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sun, 20 Dec 2026 | La Station - Gare des Mines | Paris |
 | Sun, 20 Dec 2026 | La Station - Gare des Mines | Paris |
 
 ## Recently played
@@ -23,6 +24,6 @@ Inès Cherifi is an experimental and electro artist based in France, with 13 gig
 
 ## Shares bills with
 
-TTristana, syyler, Albane
+KVKN, PEPIITA, SKRMA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inescherifi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inescherifi/)*

@@ -1,6 +1,6 @@
 # Pappafunk
 
-Pappafunk is a House and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Jumbi, London on Sat, 19 Dec 2026.
+Pappafunk is a House and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jumbi, London on Sat, 19 Dec 2026.
 
 Pappafunk is a house and funk / soul artist based in United Kingdom, with 36 gigs on soundcheck across Amsterdam and London. Often billed alongside Rob Coley, ROY WESTFIELD and Farrah DJ. Next up: Jumbi, London on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Pappafunk is a house and funk / soul artist based in United Kingdom, with 36 gig
 
 Rob Coley, ROY WESTFIELD, Farrah DJ
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pappafunk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pappafunk/)*

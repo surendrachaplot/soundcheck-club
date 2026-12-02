@@ -1,6 +1,6 @@
 # Wet Deck at W Hotel
 
-Wet Deck at W Hotel is a music venue in Kuala Lumpur with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "WET Sessions feat Rodriguez Jr" on Fri, 11 Dec 2026.
+Wet Deck at W Hotel is a music venue in Kuala Lumpur with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "WET Sessions feat Rodriguez Jr" on Fri, 11 Dec 2026.
 
 Wet Deck at W Hotel is a music venue in Kuala Lumpur listed on soundcheck. 1 upcoming gig, with line-ups including Rodriguez Jr.. See dates, start times and who's playing. 121, Jalan Ampang, 50450, Kuala Lumpur.
 
@@ -14,4 +14,4 @@ Wet Deck at W Hotel is a music venue in Kuala Lumpur listed on soundcheck. 1 upc
 
 121, Jalan Ampang, 50450, Kuala Lumpur, Kuala Lumpur
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/kualalumpur/club/wet-deck-at-w-hotel/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/kualalumpur/club/wet-deck-at-w-hotel/)*

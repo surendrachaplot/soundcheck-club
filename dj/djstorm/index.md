@@ -1,8 +1,8 @@
 # DJ Storm
 
-DJ Storm is a Drum & Bass and Jungle artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Fox and Firkin, London on Thu, 31 Dec 2026.
+DJ Storm is a Drum & Bass and Jungle artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fox and Firkin, London on Thu, 31 Dec 2026.
 
-DJ Storm is a drum & bass and jungle artist based in United Kingdom, with 89 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Birmingham and 28 more. Often billed alongside Ant TC1, Blackeye MC and Doc Scott. Next up: The Fox and Firkin, London on Thu 31 Dec.
+DJ Storm is a drum & bass and jungle artist based in United Kingdom, with 90 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Birmingham and 28 more. Often billed alongside Ant TC1, Blackeye MC and Doc Scott. Next up: The Fox and Firkin, London on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -15,6 +15,7 @@ DJ Storm is a drum & bass and jungle artist based in United Kingdom, with 89 gig
 | Fri, 22 Jan 2027 | Night Tales | London |
 | Sat, 6 Mar 2027 | The Cause | London |
 | Mon, 15 Mar 2027 | Leysin Ski Resort | Switzerland |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
@@ -31,4 +32,4 @@ DJ Storm is a drum & bass and jungle artist based in United Kingdom, with 89 gig
 
 Ant TC1, Blackeye MC, Doc Scott
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djstorm/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djstorm/)*

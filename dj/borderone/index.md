@@ -1,6 +1,6 @@
 # Border One
 
-Border One is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fuse, Brussels on Sat, 26 Dec 2026.
+Border One is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fuse, Brussels on Sat, 26 Dec 2026.
 
 Border One is a techno and house artist based in Belgium, with 96 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 21 more. Often billed alongside Kr!z, Phara and Marie-Julie. Next up: Fuse, Brussels on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Border One is a techno and house artist based in Belgium, with 96 gigs on soundc
 
 Kr!z, Phara, Marie-Julie
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/borderone/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/borderone/)*

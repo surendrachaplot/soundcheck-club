@@ -1,8 +1,8 @@
 # MINÄ
 
-MINÄ is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Stereo, Glasgow on Sun, 13 Dec 2026.
+MINÄ is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Stereo, Glasgow on Sun, 13 Dec 2026.
 
-MINÄ is a techno and house artist based in United Kingdom, with 96 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Berlin and 33 more. Often billed alongside Bryte, SANA and Tash LC. Next up: Stereo, Glasgow on Sun 13 Dec.
+MINÄ is a techno and house artist based in United Kingdom, with 97 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Berlin and 33 more. Often billed alongside Bryte, SANA and Tash LC. Next up: Stereo, Glasgow on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ MINÄ is a techno and house artist based in United Kingdom, with 96 gigs on soun
 | --- | --- | --- |
 | Sun, 13 Dec 2026 | Stereo | Glasgow |
 | Sat, 19 Dec 2026 | The Flinders | Sydney |
+| Fri, 22 Jan 2027 | The Flinders | Sydney |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ MINÄ is a techno and house artist based in United Kingdom, with 96 gigs on soun
 
 Bryte, SANA, Tash LC
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mina/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mina/)*

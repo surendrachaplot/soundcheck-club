@@ -1,6 +1,6 @@
 # UZI (Soulmeka)
 
-UZI (Soulmeka) is a House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Salon Daomé, Montreal on Sun, 27 Dec 2026.
+UZI (Soulmeka) is a House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Salon Daomé, Montreal on Sun, 27 Dec 2026.
 
 UZI (Soulmeka) is a house artist based in Canada, with 5 gigs on soundcheck across Montreal. Often billed alongside Don Barbarino. Next up: Salon Daomé, Montreal on Sun 27 Dec.
 
@@ -21,4 +21,4 @@ UZI (Soulmeka) is a house artist based in Canada, with 5 gigs on soundcheck acro
 
 Don Barbarino
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uzisoulmeka/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uzisoulmeka/)*

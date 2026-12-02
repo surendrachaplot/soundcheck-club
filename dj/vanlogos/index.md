@@ -1,6 +1,6 @@
 # Ivan Logos
 
-Ivan Logos is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Retro Mountain Koh Phangan, Thailand on Thu, 14 Jan 2027.
+Ivan Logos is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Retro Mountain Koh Phangan, Thailand on Thu, 14 Jan 2027.
 
 Ivan Logos is a techno and industrial artist based in Russia, with 5 gigs on soundcheck across Bangkok, Barcelona, Saint Petersburg and Thailand. Often billed alongside Amal, Ancient Methods and Andi. Next up: Retro Mountain Koh Phangan, Thailand on Thu 14 Jan.
 
@@ -21,4 +21,4 @@ Ivan Logos is a techno and industrial artist based in Russia, with 5 gigs on sou
 
 Amal, Ancient Methods, Andi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vanlogos/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vanlogos/)*

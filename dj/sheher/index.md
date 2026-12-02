@@ -1,6 +1,6 @@
 # SHE/HER
 
-SHE/HER is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at export, Rotterdam on Sat, 12 Dec 2026.
+SHE/HER is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at export, Rotterdam on Sat, 12 Dec 2026.
 
 SHE/HER is a techno and house artist based in Netherlands, with 71 gigs on soundcheck across Amsterdam, Berlin, Milan and Netherlands and 4 more. Often billed alongside Flits, Lasse and Isaiah (NL). Next up: export, Rotterdam on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ SHE/HER is a techno and house artist based in Netherlands, with 71 gigs on sound
 
 Flits, Lasse, Isaiah (NL)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sheher/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sheher/)*

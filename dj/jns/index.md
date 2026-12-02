@@ -1,13 +1,14 @@
 # JNS
 
-JNS is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Stoked&stoned, Seoul on Sat, 5 Dec 2026.
+JNS is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Stoked&stoned, Seoul on Mon, 30 Nov 2026.
 
-JNS is a house and techno artist based in South Korea, with 180 gigs on soundcheck across Seoul and Tokyo. Often billed alongside Gyusco, Closet Yi and Jesse You. Next up: Stoked&stoned, Seoul on Sat 5 Dec.
+JNS is a house and techno artist based in South Korea, with 180 gigs on soundcheck across Seoul and Tokyo. Often billed alongside Gyusco, Closet Yi and Jesse You. Next up: Stoked&stoned, Seoul on Mon 30 Nov.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Mon, 30 Nov 2026 | Stoked&stoned | Seoul |
 | Sat, 5 Dec 2026 | Stoked&stoned | Seoul |
 | Sun, 6 Dec 2026 | Paper | Seoul |
 
@@ -26,4 +27,4 @@ JNS is a house and techno artist based in South Korea, with 180 gigs on soundche
 
 Gyusco, Closet Yi, Jesse You
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jns/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jns/)*

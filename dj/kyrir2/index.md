@@ -1,6 +1,6 @@
 # Kyri R2
 
-Kyri R2 is a Disco and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The BBE Store, London on Thu, 31 Dec 2026.
+Kyri R2 is a Disco and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The BBE Store, London on Thu, 31 Dec 2026.
 
 Kyri R2 is a disco and funk / soul artist, with 24 gigs on soundcheck across London. Often billed alongside Osunlade, Atjazz and Handson Family. Next up: The BBE Store, London on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Kyri R2 is a disco and funk / soul artist, with 24 gigs on soundcheck across Lon
 
 Osunlade, Atjazz, Handson Family
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kyrir2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kyrir2/)*

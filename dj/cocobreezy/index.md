@@ -1,13 +1,14 @@
 # Coco & Breezy
 
-Coco & Breezy is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at It'll Do, Dallas/Fort Worth on Fri, 29 Jan 2027.
+Coco & Breezy is a House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - MILA, Miami on Sat, 2 Jan 2027.
 
-Coco & Breezy are a house and afro house duo based in United States of America, with 100 gigs on soundcheck across Austin, Boston, Calgary and Charlotte and 30 more. Often billed alongside Aluna, Breezy and Claptone. Next up: It'll Do, Dallas/Fort Worth on Fri 29 Jan.
+Coco & Breezy are a house and afro house duo based in United States of America, with 101 gigs on soundcheck across Austin, Boston, Calgary and Charlotte and 30 more. Often billed alongside Aluna, Breezy and Claptone. Next up: TBA - MILA, Miami on Sat 2 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 2 Jan 2027 | TBA - MILA | Miami |
 | Fri, 29 Jan 2027 | It'll Do | Dallas/Fort Worth |
 
 ## Recently played
@@ -25,4 +26,4 @@ Coco & Breezy are a house and afro house duo based in United States of America, 
 
 Aluna, Breezy, Claptone
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cocobreezy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cocobreezy/)*

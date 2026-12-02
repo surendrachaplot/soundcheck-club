@@ -1,8 +1,8 @@
 # Eric Cloutier
 
-Eric Cloutier is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 5 Dec 2026.
+Eric Cloutier is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 5 Dec 2026.
 
-Eric Cloutier is a techno and house artist based in United States of America, with 78 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 22 more. Often billed alongside Amulador, Andy Garvey and Bloody Mary. Next up: Tresor / Globus, Berlin on Sat 5 Dec.
+Eric Cloutier is a techno and house artist based in United States of America, with 79 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 22 more. Often billed alongside Amulador, Andy Garvey and Bloody Mary. Next up: Tresor / Globus, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Eric Cloutier is a techno and house artist based in United States of America, wi
 | Sat, 5 Dec 2026 | Tresor / Globus | Berlin |
 | Sat, 26 Dec 2026 | TBA | New York City |
 | Fri, 1 Jan 2027 | Lofi | Amsterdam |
+| Fri, 15 Jan 2027 | CLUB RAUM | Amsterdam |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Eric Cloutier is a techno and house artist based in United States of America, wi
 
 Amulador, Andy Garvey, Bloody Mary
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ericcloutier/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ericcloutier/)*

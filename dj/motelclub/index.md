@@ -1,6 +1,6 @@
 # Motel Club
 
-Motel Club is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Madrone Art Bar, San Francisco/Oakland on Thu, 31 Dec 2026.
+Motel Club is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Madrone Art Bar, San Francisco/Oakland on Thu, 31 Dec 2026.
 
 Motel Club is a house and disco artist based in United States of America, with 98 gigs on soundcheck across New York City, San Diego and San Francisco/Oakland. Often billed alongside Malachi, JKriv and Aaron Dae. Next up: Madrone Art Bar, San Francisco/Oakland on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Motel Club is a house and disco artist based in United States of America, with 9
 
 Malachi, JKriv, Aaron Dae
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/motelclub/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/motelclub/)*

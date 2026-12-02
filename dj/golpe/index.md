@@ -1,6 +1,6 @@
 # Golpe
 
-Golpe is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Gotec, Karlsruhe on Fri, 4 Dec 2026.
+Golpe is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gotec, Karlsruhe on Fri, 4 Dec 2026.
 
 Golpe is a techno and industrial artist based in Czech Republic, with 55 gigs on soundcheck across Amsterdam, Berlin, Bratislava and Budapest and 21 more. Often billed alongside Svetec, RiVid and TASSERY. Next up: Gotec, Karlsruhe on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Golpe is a techno and industrial artist based in Czech Republic, with 55 gigs on
 
 Svetec, RiVid, TASSERY
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/golpe/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/golpe/)*

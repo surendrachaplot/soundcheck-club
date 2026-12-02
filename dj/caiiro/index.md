@@ -1,6 +1,6 @@
 # Caiiro
 
-Caiiro is a Afro House and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Audio SF, San Francisco/Oakland on Fri, 19 Feb 2027.
+Caiiro is a Afro House and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Audio SF, San Francisco/Oakland on Fri, 19 Feb 2027.
 
 Caiiro is an afro house and afro tech artist based in South Africa, with 88 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 27 more. Often billed alongside Enoo Napa, Da Capo and Van Zand. Next up: Audio SF, San Francisco/Oakland on Fri 19 Feb.
 
@@ -25,4 +25,4 @@ Caiiro is an afro house and afro tech artist based in South Africa, with 88 gigs
 
 Enoo Napa, Da Capo, Van Zand
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caiiro/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caiiro/)*

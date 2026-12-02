@@ -1,6 +1,6 @@
 # Rebellion
 
-Rebellion is a music venue in Manchester with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "A Strictly Jungle & DnB Classics New Years Eve" on Thu, 31 Dec 2026.
+Rebellion is a music venue in Manchester with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "A Strictly Jungle & DnB Classics New Years Eve" on Thu, 31 Dec 2026.
 
 Rebellion is a music venue in Manchester listed on soundcheck. 1 upcoming gig, with line-ups including AJAY, Dach, Indeva and Jack Banner and 2 more. See dates, start times and who's playing. 2B Whitworth Street West, M1 5WZ Manchester, United Kingdom.
 
@@ -14,4 +14,4 @@ Rebellion is a music venue in Manchester listed on soundcheck. 1 upcoming gig, w
 
 2B Whitworth Street West, M1 5WZ Manchester, United Kingdom, Manchester
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/rebellion/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/rebellion/)*

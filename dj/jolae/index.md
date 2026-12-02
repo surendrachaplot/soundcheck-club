@@ -1,22 +1,23 @@
 # jolae
 
-jolae is a Electronica and Pop artist with 1 upcoming gig listed on soundcheck as of Mon, 23 Nov 2026. Next at M.O.T, London on Thu, 26 Nov 2026.
+jolae is a Experimental and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The White Hotel, Manchester on Wed, 16 Dec 2026.
 
-jolae is an electronica and pop artist based in United Kingdom, with 3 gigs on soundcheck across London. Often billed alongside DJ mǐn, Ship Sket and Tailtiu. Next up: M.O.T, London on Thu 26 Nov.
+jolae is an experimental and electronica artist based in United Kingdom, with 4 gigs on soundcheck across London and Manchester. Often billed alongside Unit YoRHa, imyzuli and DJ mǐn. Next up: The White Hotel, Manchester on Wed 16 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Thu, 26 Nov 2026 | M.O.T | London |
+| Wed, 16 Dec 2026 | The White Hotel | Manchester |
 
 ## Recently played
 
+- M.O.T, London · Thu, 26 Nov 2026
 - Ormside Projects, London · Wed, 18 Nov 2026
 - M.O.T, London · Fri, 21 Aug 2026
 
 ## Shares bills with
 
-DJ mǐn, Ship Sket, Tailtiu
+Unit YoRHa, imyzuli, DJ mǐn
 
-*Updated Mon, 23 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/jolae/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jolae/)*

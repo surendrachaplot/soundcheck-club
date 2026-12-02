@@ -1,6 +1,6 @@
 # Emma DJ
 
-Emma DJ is a Experimental and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The White Hotel, Manchester on Thu, 31 Dec 2026.
+Emma DJ is a Experimental and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The White Hotel, Manchester on Thu, 31 Dec 2026.
 
 Emma DJ is an experimental and club artist based in France, with 98 gigs on soundcheck across Amsterdam, Austin, Barcelona and Beijing and 33 more. Often billed alongside Toma Kami, ojoo and Europa. Next up: The White Hotel, Manchester on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Emma DJ is an experimental and club artist based in France, with 98 gigs on soun
 
 Toma Kami, ojoo, Europa (1)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emmadj/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emmadj/)*

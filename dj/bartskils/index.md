@@ -1,6 +1,6 @@
 # Bart Skils
 
-Bart Skils is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Thuishaven, Amsterdam on Sat, 5 Dec 2026.
+Bart Skils is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Thuishaven, Amsterdam on Sat, 5 Dec 2026.
 
 Bart Skils is a techno and house artist based in Netherlands, with 150 gigs on soundcheck across Adelaide, Amsterdam, Athens and Atlanta and 54 more. Often billed alongside Adam Beyer, Victor Ruiz and Eli Brown. Next up: Thuishaven, Amsterdam on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Bart Skils is a techno and house artist based in Netherlands, with 150 gigs on s
 
 Adam Beyer, Victor Ruiz, Eli Brown
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bartskils/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bartskils/)*

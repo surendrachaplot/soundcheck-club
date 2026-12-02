@@ -1,6 +1,6 @@
 # HGR
 
-HGR is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 8 Jan 2027.
+HGR is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 8 Jan 2027.
 
 HGR is a techno and house artist, with 26 gigs on soundcheck across Berlin, Budapest, Cologne and Dortmund / Essen and 3 more. Often billed alongside DJ Pete, Handmade and LDS. Next up: Tresor / Globus, Berlin on Fri 8 Jan.
 
@@ -25,4 +25,4 @@ HGR is a techno and house artist, with 26 gigs on soundcheck across Berlin, Buda
 
 DJ Pete, Handmade, LDS
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/HGR/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/HGR/)*

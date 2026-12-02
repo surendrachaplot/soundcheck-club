@@ -1,6 +1,6 @@
-# Renate Klubnacht & Daytime w/ Lena Brecht & stinia3000, Ida Daugaard, Lewin Paul, Chaz Maloney at Renate
+# Renate Klubnacht & Daytime w/ Lena Brecht & stinia3000, Ida Daugaard, ābnamā, Chaz Maloney at Renate
 
-Renate Klubnacht & Daytime w/ Lena Brecht & stinia3000, Ida Daugaard, Lewin Paul, Chaz Maloney on Sat 26 Dec, Berlin. 8 artists: Chaz Moloney, EMIRA, Ida Daugaard and Kevin STN and 4 more. Techno and House. See the line-up on soundcheck.
+Renate Klubnacht & Daytime w/ Lena Brecht & stinia3000, Ida Daugaard, ābnamā, Chaz Maloney on Sat 26 Dec, Berlin. 9 artists: ābnamā, Chaz Moloney, EMIRA and Ida Daugaard and 5 more. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ Renate Klubnacht & Daytime w/ Lena Brecht & stinia3000, Ida Daugaard, Lewin Paul
 
 ## Line-up
 
+- ābnamā
 - Chaz Moloney
 - EMIRA
 - Ida Daugaard

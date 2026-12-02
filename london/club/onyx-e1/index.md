@@ -1,6 +1,6 @@
 # Onyx (E1)
 
-Onyx (E1) is a music venue in London with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Oh Eight presents: The Exchange #2 w/ Habias" on Sat, 5 Dec 2026.
+Onyx (E1) is a music venue in London with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Oh Eight presents: The Exchange #2 w/ Habias" on Sat, 5 Dec 2026.
 
 Onyx (E1) is a music venue in London listed on soundcheck. 7 upcoming gigs, with line-ups including ANGL, Bensley, Bluck and Bread & Butter and 2 more. See dates, start times and who's playing. Unit3 (Artichoke Hill) 110 Pennington St, London E1W 2BB.
 
@@ -20,4 +20,4 @@ Onyx (E1) is a music venue in London listed on soundcheck. 7 upcoming gigs, with
 
 Unit3 (Artichoke Hill) 110 Pennington St, London E1W 2BB, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/onyx-e1/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/onyx-e1/)*

@@ -1,13 +1,14 @@
 # Eichi Abe
 
-Eichi Abe is a Techno and Electronica artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Saloon, Tokyo on Wed, 9 Dec 2026.
+Eichi Abe is a Techno and Electronica artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Tokyo on Tue, 8 Dec 2026.
 
-Eichi Abe is a techno and electronica artist based in Japan, with 116 gigs on soundcheck across Beijing, Chengdu, Hanoi and Ho Chi Minh City and 8 more. Often billed alongside JUN INAGAWA, ecec and WAGAHAI IS NEKO. Next up: Saloon, Tokyo on Wed 9 Dec.
+Eichi Abe is a techno and electronica artist based in Japan, with 117 gigs on soundcheck across Beijing, Chengdu, Hanoi and Ho Chi Minh City and 8 more. Often billed alongside JUN INAGAWA, ecec and WAGAHAI IS NEKO. Next up: TBA, Tokyo on Tue 8 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Tue, 8 Dec 2026 | TBA | Tokyo |
 | Wed, 9 Dec 2026 | Saloon | Tokyo |
 | Fri, 11 Dec 2026 | Enter Shibuya | Tokyo |
 | Sat, 12 Dec 2026 | Cube | Tokyo |
@@ -27,4 +28,4 @@ Eichi Abe is a techno and electronica artist based in Japan, with 116 gigs on so
 
 JUN INAGAWA, ecec, WAGAHAI IS NEKO
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eichiabe/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eichiabe/)*

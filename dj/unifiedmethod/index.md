@@ -1,6 +1,6 @@
 # Unified Method
 
-Unified Method is a Drum & Bass and EBM artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Patision65, Athens on Sat, 26 Dec 2026.
+Unified Method is a Drum & Bass and EBM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Patision65, Athens on Sat, 26 Dec 2026.
 
 Unified Method is a drum & bass and ebm artist based in Greece, with 20 gigs on soundcheck across Athens. Often billed alongside Type Zero, Insom and 118119. Next up: Patision65, Athens on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Unified Method is a drum & bass and ebm artist based in Greece, with 20 gigs on 
 
 Type Zero, Insom, 118119
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unifiedmethod/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unifiedmethod/)*

@@ -1,6 +1,6 @@
 # N3LYSTAR
 
-N3LYSTAR is a Baile Funk and Rio Funk artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at La Station - Gare des Mines, Paris on Sat, 26 Dec 2026.
+N3LYSTAR is a Baile Funk and Rio Funk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Station - Gare des Mines, Paris on Sat, 26 Dec 2026.
 
 N3LYSTAR is a baile funk and rio funk artist based in Brazil, with 61 gigs on soundcheck across Amsterdam, Berlin, Brussels and Dublin and 7 more. Often billed alongside SILVASURFER, auto_timer and GUS. Next up: La Station - Gare des Mines, Paris on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ N3LYSTAR is a baile funk and rio funk artist based in Brazil, with 61 gigs on so
 
 SILVASURFER, auto_timer, GUS (4)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/n3lystar/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/n3lystar/)*

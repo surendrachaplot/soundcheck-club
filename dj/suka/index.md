@@ -1,6 +1,6 @@
 # SUKA
 
-SUKA is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Bucharest on Fri, 4 Dec 2026.
+SUKA is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Bucharest on Fri, 4 Dec 2026.
 
 SUKA is a techno and industrial artist based in Ukraine, with 24 gigs on soundcheck across Amsterdam, Bucharest and London. Often billed alongside STVN, Zeyvers and JÆLBIRD. Next up: TBA, Bucharest on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ SUKA is a techno and industrial artist based in Ukraine, with 24 gigs on soundch
 
 STVN (2), Zeyvers, JÆLBIRD
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/suka/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/suka/)*

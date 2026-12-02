@@ -1,8 +1,8 @@
 # Wa:da
 
-Wa:da is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Laboratorio Octogon, Madrid on Fri, 4 Dec 2026.
+Wa:da is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Laboratorio Octogon, Madrid on Fri, 4 Dec 2026.
 
-Wa:da is a techno and acid artist, with 14 gigs on soundcheck across Houston, Madrid and Naples. Often billed alongside LA INDIA, Møstroh and ACIDROB. Next up: Laboratorio Octogon, Madrid on Fri 4 Dec.
+Wa:da is a techno and acid artist based in Spain, with 14 gigs on soundcheck across Houston, Madrid and Naples. Often billed alongside LA INDIA, Møstroh and ACIDROB. Next up: Laboratorio Octogon, Madrid on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Wa:da is a techno and acid artist, with 14 gigs on soundcheck across Houston, Ma
 
 LA INDIA, Møstroh, ACIDROB
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wada/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wada/)*

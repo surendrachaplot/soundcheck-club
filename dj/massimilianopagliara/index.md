@@ -1,6 +1,6 @@
 # Massimiliano Pagliara
 
-Massimiliano Pagliara is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Six, San Francisco/Oakland on Fri, 11 Dec 2026.
+Massimiliano Pagliara is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Six, San Francisco/Oakland on Fri, 11 Dec 2026.
 
 Massimiliano Pagliara is a house and techno artist based in Italy, with 283 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Athens and 82 more. Often billed alongside Jorkes, Boris and Luigi Di Venere. Next up: Club Six, San Francisco/Oakland on Fri 11 Dec.
 
@@ -30,4 +30,4 @@ Massimiliano Pagliara is a house and techno artist based in Italy, with 283 gigs
 
 Jorkes, Boris, Luigi Di Venere
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/massimilianopagliara/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/massimilianopagliara/)*

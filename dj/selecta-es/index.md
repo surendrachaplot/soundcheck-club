@@ -1,14 +1,15 @@
 # Selecta (ES)
 
-Selecta (ES) is a Electronica and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bangkok Island, Bangkok on Sat, 12 Dec 2026.
+Selecta (ES) is a Electronica and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bangkok Island, Bangkok on Sat, 12 Dec 2026.
 
-Selecta (ES) is an electronica and drum & bass artist based in Spain, with 33 gigs on soundcheck across Bali, Bangkok, Barcelona and Bilbao and 8 more. Often billed alongside Rayne, ArceX and Badlokk. Next up: Bangkok Island, Bangkok on Sat 12 Dec.
+Selecta (ES) is an electronica and drum & bass artist based in Spain, with 34 gigs on soundcheck across Bali, Bangkok, Barcelona and Bilbao and 8 more. Often billed alongside Rayne, ArceX and Badlokk. Next up: Bangkok Island, Bangkok on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Bangkok Island | Bangkok |
+| Fri, 18 Dec 2026 | Sala Independance Club | Madrid |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Selecta (ES) is an electronica and drum & bass artist based in Spain, with 33 gi
 
 Rayne (1), ArceX, Badlokk
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/selecta-es/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/selecta-es/)*

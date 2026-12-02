@@ -1,6 +1,6 @@
 # Red Pig Flower
 
-Red Pig Flower is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Ventana al Mar, Puerto-rico on Sat, 5 Dec 2026.
+Red Pig Flower is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at La Ventana al Mar, Puerto-rico on Sat, 5 Dec 2026.
 
 Red Pig Flower is a house and techno artist based in Germany, with 98 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 20 more. Often billed alongside babxi, Daya Pruna and Minji. Next up: La Ventana al Mar, Puerto Rico on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Red Pig Flower is a house and techno artist based in Germany, with 98 gigs on so
 
 babxi, Daya Pruna, Minji
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/redpigflower/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/redpigflower/)*

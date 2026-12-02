@@ -1,14 +1,13 @@
 # Modestep
 
-Modestep is a Dubstep and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Maroquinerie, Paris on Wed, 2 Dec 2026.
+Modestep is a Dubstep and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Steel Yard, London on Fri, 4 Dec 2026.
 
-Modestep is a dubstep and drum & bass artist based in United Kingdom, with 25 gigs on soundcheck across Amsterdam, Bratislava, Bristol and Budapest and 14 more. Often billed alongside Dirtyphonics, Enei and Koven. Next up: La Maroquinerie, Paris on Wed 2 Dec.
+Modestep is a dubstep and drum & bass artist based in United Kingdom, with 25 gigs on soundcheck across Amsterdam, Bratislava, Bristol and Budapest and 14 more. Often billed alongside Dirtyphonics, Enei and Koven. Next up: The Steel Yard, London on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | La Maroquinerie | Paris |
 | Fri, 4 Dec 2026 | The Steel Yard | London |
 
 ## Recently played
@@ -26,4 +25,4 @@ Modestep is a dubstep and drum & bass artist based in United Kingdom, with 25 gi
 
 Dirtyphonics, Enei, Koven
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/modestep/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/modestep/)*

@@ -1,6 +1,6 @@
 # Jichael Mackson
 
-Jichael Mackson is a Experimental and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Supermarket, Zurich on Fri, 25 Dec 2026.
+Jichael Mackson is a Experimental and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Supermarket, Zurich on Fri, 25 Dec 2026.
 
 Jichael Mackson is an experimental and minimal techno artist based in Germany, with 13 gigs on soundcheck across Berlin, Munich and Zurich. Often billed alongside Andrea Ferlin, David Delgado and Maik Yells. Next up: Supermarket, Zurich on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ Jichael Mackson is an experimental and minimal techno artist based in Germany, w
 
 Andrea Ferlin, David Delgado, Maik Yells
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jichaelmackson/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jichaelmackson/)*

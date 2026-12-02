@@ -1,6 +1,6 @@
 # Chi Min
 
-Chi Min is a Techno and Garage artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Halo Saigon Skybar, Ho Chi Minh City on Fri, 25 Dec 2026.
+Chi Min is a Techno and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Halo Saigon Skybar, Ho Chi Minh City on Fri, 25 Dec 2026.
 
 Chi Min is a techno and garage artist based in Vietnam, with 53 gigs on soundcheck across Bangkok, Beijing, Chengdu and Hanoi and 5 more. Often billed alongside YASMIN, Larria and Phát Paris. Next up: TBA - Halo Saigon Skybar, Ho Chi Minh City on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ Chi Min is a techno and garage artist based in Vietnam, with 53 gigs on soundche
 
 YASMIN (2), Larria, Phát Paris
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chimin/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chimin/)*

@@ -1,6 +1,6 @@
 # Lawrence
 
-Lawrence is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tender, Melbourne on Thu, 3 Dec 2026.
+Lawrence is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tender, Melbourne on Thu, 3 Dec 2026.
 
 Lawrence is a house and techno artist based in Germany, with 75 gigs on soundcheck across Amsterdam, Athens, Basel and Berlin and 23 more. Often billed alongside Konstantin, Edward and Map.ache. Next up: Tender, Melbourne on Thu 3 Dec.
 
@@ -32,4 +32,4 @@ Lawrence is a house and techno artist based in Germany, with 75 gigs on soundche
 
 Konstantin, Edward, Map.ache
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lawrence/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lawrence/)*

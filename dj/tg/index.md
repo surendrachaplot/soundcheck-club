@@ -1,6 +1,6 @@
 # Tim Green
 
-Tim Green is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at THE OTHER SIDE, Amsterdam on Fri, 11 Dec 2026.
+Tim Green is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at THE OTHER SIDE, Amsterdam on Fri, 11 Dec 2026.
 
 Tim Green is a house and deep house artist based in United Kingdom, with 114 gigs on soundcheck across Amsterdam, Auckland, Bangkok and Barcelona and 34 more. Often billed alongside Lee Burridge, Sebastien Leger and Roy Rosenfeld. Next up: THE OTHER SIDE, Amsterdam on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Tim Green is a house and deep house artist based in United Kingdom, with 114 gig
 
 Lee Burridge, Sebastien Leger, Roy Rosenfeld
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tg/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tg/)*

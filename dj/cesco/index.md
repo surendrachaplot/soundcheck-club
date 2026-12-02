@@ -1,14 +1,15 @@
 # Cesco
 
-Cesco is a Drum & Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Phonox, London on Fri, 15 Jan 2027.
+Cesco is a Drum & Bass and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Phonox, London on Fri, 15 Jan 2027.
 
-Cesco is a drum & bass and bass artist based in Italy, with 68 gigs on soundcheck across Amsterdam, Arkansas, Atlanta and Austin and 30 more. Often billed alongside SP:MC, Alix Perez and Monty. Next up: Phonox, London on Fri 15 Jan.
+Cesco is a drum & bass and bass artist based in Italy, with 69 gigs on soundcheck across Amsterdam, Arkansas, Atlanta and Austin and 30 more. Often billed alongside SP:MC, Alix Perez and Monty. Next up: Phonox, London on Fri 15 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 15 Jan 2027 | Phonox | London |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Cesco is a drum & bass and bass artist based in Italy, with 68 gigs on soundchec
 
 SP:MC, Alix Perez, Monty
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cesco/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cesco/)*

@@ -1,14 +1,16 @@
 # Fabian Fischbach
 
-Fabian Fischbach is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Der Weiße Hase, Berlin on Thu, 3 Dec 2026.
+Fabian Fischbach is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Thu, 3 Dec 2026.
 
-Fabian Fischbach is a techno and house artist based in Germany, with 31 gigs on soundcheck across Berlin. Often billed alongside tzunamic, Anne-Sophie Selig and Der olle Kramer. Next up: Der Weiße Hase, Berlin on Thu 3 Dec.
+Fabian Fischbach is a techno and trance artist based in Germany, with 33 gigs on soundcheck across Berlin. Often billed alongside tzunamic, Anne-Sophie Selig and DAV3. Next up: Der Weiße Hase, Berlin on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | Der Weiße Hase | Berlin |
+| Fri, 25 Dec 2026 | Der Weiße Hase | Berlin |
+| Thu, 31 Dec 2026 | Der Weiße Hase | Berlin |
 
 ## Recently played
 
@@ -23,6 +25,6 @@ Fabian Fischbach is a techno and house artist based in Germany, with 31 gigs on 
 
 ## Shares bills with
 
-tzunamic, Anne-Sophie Selig, Der olle Kramer
+tzunamic, Anne-Sophie Selig, DAV3
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fabianfischbach/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fabianfischbach/)*

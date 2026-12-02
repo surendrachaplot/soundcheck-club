@@ -1,6 +1,6 @@
 # Insomnia
 
-Insomnia is a music venue in Berlin with 20 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Berlin Kink" on Thu, 3 Dec 2026.
+Insomnia is a music venue in Berlin with 20 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Berlin Kink" on Thu, 3 Dec 2026.
 
 Insomnia is a music venue in Berlin listed on soundcheck. 20 upcoming gigs, with line-ups including Alyne, Andree Wischnewski, Ben Green and DJ Clark Kent and 2 more. See dates, start times and who's playing. Alt-Tempelhof 17-19, 12099 Berlin.
 
@@ -23,4 +23,4 @@ Insomnia is a music venue in Berlin listed on soundcheck. 20 upcoming gigs, with
 
 Alt-Tempelhof 17-19, 12099 Berlin, Berlin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/insomnia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/insomnia/)*

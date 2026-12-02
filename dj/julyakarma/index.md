@@ -1,6 +1,6 @@
 # Julya Karma
 
-Julya Karma is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Printhouse, Munich on Sat, 12 Dec 2026.
+Julya Karma is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Printhouse, Munich on Sat, 12 Dec 2026.
 
 Julya Karma is a house and techno artist, with 114 gigs on soundcheck across Amsterdam, Austin, Baltimore and Barcelona and 30 more. Often billed alongside Âme, Jimi Jules and Dixon. Next up: Printhouse, Munich on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Julya Karma is a house and techno artist, with 114 gigs on soundcheck across Ams
 
 Âme, Jimi Jules, Dixon
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julyakarma/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julyakarma/)*

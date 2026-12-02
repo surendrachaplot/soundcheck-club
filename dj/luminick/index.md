@@ -1,6 +1,6 @@
 # Luminick
 
-Luminick is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Madame Claude, Berlin on Fri, 11 Dec 2026.
+Luminick is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Madame Claude, Berlin on Fri, 11 Dec 2026.
 
 Luminick is a house and techno artist based in Germany, with 13 gigs on soundcheck across Berlin. Often billed alongside doctor doms, Roots. and __iwana__. Next up: Madame Claude, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Luminick is a house and techno artist based in Germany, with 13 gigs on soundche
 
 doctor doms, Roots., __iwana__
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luminick/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luminick/)*

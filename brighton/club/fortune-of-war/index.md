@@ -1,6 +1,6 @@
 # Fortune of War
 
-Fortune of War is a music venue in Brighton with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Chega Mais + Off The Hook - Big Christmas Bash [FREE ENTRY]" on Sat, 19 Dec 2026.
+Fortune of War is a music venue in Brighton with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Chega Mais + Off The Hook - Big Christmas Bash [FREE ENTRY]" on Sat, 19 Dec 2026.
 
 Fortune of War is a music venue in Brighton listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. 157 King's Rd, Brighton, East Sussex BN1 1NB.
 
@@ -14,4 +14,4 @@ Fortune of War is a music venue in Brighton listed on soundcheck. 1 upcoming gig
 
 157 King's Rd, Brighton, East Sussex BN1 1NB, Brighton
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/brighton/club/fortune-of-war/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/brighton/club/fortune-of-war/)*

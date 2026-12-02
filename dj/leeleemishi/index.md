@@ -1,6 +1,6 @@
 # LeeLee Mishi
 
-LeeLee Mishi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Toronto on Sun, 20 Dec 2026.
+LeeLee Mishi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Toronto on Sun, 20 Dec 2026.
 
 LeeLee Mishi is a house and techno artist based in Canada, with 25 gigs on soundcheck across Quebec City and Toronto. Often billed alongside Barroness, Manzone & Strong and Tyler Hill. Next up: TBA, Toronto on Sun 20 Dec.
 
@@ -25,4 +25,4 @@ LeeLee Mishi is a house and techno artist based in Canada, with 25 gigs on sound
 
 Barroness, Manzone & Strong, Tyler Hill
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leeleemishi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leeleemishi/)*

@@ -1,0 +1,13 @@
+# Club Schwarzenberg
+
+Club Schwarzenberg is a music venue in Vienna with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Lollipop Xmas Dance" on Sat, 12 Dec 2026.
+
+Club Schwarzenberg is a music venue in Vienna listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing.
+
+## What's on
+
+| Date | Gig | Line-up |
+| --- | --- | --- |
+| Sat, 12 Dec 2026 | Lollipop Xmas Dance |  |
+
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/club-schwarzenberg/)*

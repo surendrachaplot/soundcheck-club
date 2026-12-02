@@ -1,6 +1,6 @@
 # Terence :Terry:
 
-Terence :Terry: is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Malasaña, Madrid on Sat, 19 Dec 2026.
+Terence :Terry: is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Malasaña, Madrid on Sat, 19 Dec 2026.
 
 Terence :Terry: is an electronica and house artist based in France, with 6 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Karjala, Apollonia and Foie Gras. Next up: Club Malasaña, Madrid on Sat 19 Dec.
 
@@ -22,4 +22,4 @@ Terence :Terry: is an electronica and house artist based in France, with 6 gigs 
 
 Karjala, Apollonia, Foie Gras
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/terrence-terry/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/terrence-terry/)*

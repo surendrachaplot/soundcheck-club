@@ -1,6 +1,6 @@
 # Smolna: Dubyshkin & RIKHTER at Smolna
 
-Smolna: Dubyshkin & RIKHTER on Fri 11 Dec, Warsaw. 3 artists: RIKHTER, Theviacya and Vladimir Dubyshkin. Techno and House. See the line-up on soundcheck.
+Smolna: Dubyshkin & RIKHTER on Fri 11 Dec, Warsaw. 3 artists: PNTR, RIKHTER and Vladimir Dubyshkin. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,8 +10,8 @@ Smolna: Dubyshkin & RIKHTER on Fri 11 Dec, Warsaw. 3 artists: RIKHTER, Theviacya
 
 ## Line-up
 
+- PNTR
 - RIKHTER
-- Theviacya
 - Vladimir Dubyshkin
 
 *Source: [soundcheck](https://soundcheck.club/e/2559998-smolna-dubyshkin-rikhter-at-smolna/)*

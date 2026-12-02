@@ -1,6 +1,6 @@
 # Bear Winder
 
-Bear Winder is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Greyhound, London on Wed, 30 Dec 2026.
+Bear Winder is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Greyhound, London on Wed, 30 Dec 2026.
 
 Bear Winder is a house and garage artist based in United Kingdom, with 45 gigs on soundcheck across Amsterdam, Edinburgh, London and Los Angeles and 2 more. Often billed alongside Zak Miller, Jeremy Sylvester and Tiffany Quinn. Next up: The Greyhound, London on Wed 30 Dec.
 
@@ -26,4 +26,4 @@ Bear Winder is a house and garage artist based in United Kingdom, with 45 gigs o
 
 Zak Miller, Jeremy Sylvester, Tiffany Quinn
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bearwinder/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bearwinder/)*

@@ -1,6 +1,6 @@
 # Frekuence
 
-Frekuence is a music venue in Tirana with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Frekuence — FLO / Sindi Ziu / Ezhda / PA EMËR" on Sat, 5 Dec 2026.
+Frekuence is a music venue in Tirana with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Frekuence — FLO / Sindi Ziu / Ezhda / PA EMËR" on Sat, 5 Dec 2026.
 
 Frekuence is a music venue in Tirana listed on soundcheck. 3 upcoming gigs, with line-ups including DUNISHA and Sindi Ziu. See dates, start times and who's playing. Kompleksi Fari, Tirana.
 
@@ -16,4 +16,4 @@ Frekuence is a music venue in Tirana listed on soundcheck. 3 upcoming gigs, with
 
 Kompleksi Fari, Tirana, Tirana
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tirana/club/frekuence/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tirana/club/frekuence/)*

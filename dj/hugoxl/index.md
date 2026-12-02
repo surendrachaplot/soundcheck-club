@@ -1,6 +1,6 @@
 # HugoXL
 
-HugoXL is a Funk / Soul and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Humboldthain Club, Berlin on Sat, 12 Dec 2026.
+HugoXL is a Funk / Soul and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Humboldthain Club, Berlin on Sat, 12 Dec 2026.
 
 HugoXL is a funk / soul and electro artist based in Germany, with 10 gigs on soundcheck across Berlin and Vienna. Often billed alongside Aimé You, DJ Business and Wall Ra. Next up: Humboldthain Club, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ HugoXL is a funk / soul and electro artist based in Germany, with 10 gigs on sou
 
 Aimé You, DJ Business (2), Wall Ra
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hugoxl/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hugoxl/)*

@@ -1,6 +1,6 @@
 # Moose D
 
-Moose D is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kult, Belgrade on Wed, 9 Dec 2026.
+Moose D is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kult, Belgrade on Wed, 9 Dec 2026.
 
 Moose D is a techno and house artist based in Serbia, with 4 gigs on soundcheck across Belgrade. Often billed alongside borule, Darija and Freezly. Next up: Kult, Belgrade on Wed 9 Dec.
 
@@ -20,4 +20,4 @@ Moose D is a techno and house artist based in Serbia, with 4 gigs on soundcheck 
 
 borule, Darija, Freezly
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moosed/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moosed/)*

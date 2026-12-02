@@ -1,6 +1,6 @@
 # Astoria
 
-Astoria is a music venue in Turin with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Toru Ikemoto (Aum Recordings, WSNWG /JP) hosted by Eclisse" on Fri, 4 Dec 2026.
+Astoria is a music venue in Turin with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Toru Ikemoto (Aum Recordings, WSNWG /JP) hosted by Eclisse" on Fri, 4 Dec 2026.
 
 Astoria is a music venue in Turin listed on soundcheck. 2 upcoming gigs, with line-ups including Riverside (IT) and Toru Ikemoto. See dates, start times and who's playing. Via Claudio Luigi Berthollet 13, 10125 Torino (TO), Italy.
 
@@ -15,4 +15,4 @@ Astoria is a music venue in Turin listed on soundcheck. 2 upcoming gigs, with li
 
 Via Claudio Luigi Berthollet 13, 10125 Torino (TO), Italy, Turin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/turin/club/astoria/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/turin/club/astoria/)*

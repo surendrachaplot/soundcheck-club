@@ -1,6 +1,6 @@
 # Don Barbarino
 
-Don Barbarino is a House and Afro House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Vino Disco, Montreal on Fri, 11 Dec 2026.
+Don Barbarino is a House and Afro House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Vino Disco, Montreal on Fri, 11 Dec 2026.
 
 Don Barbarino is a house and afro house artist based in Canada, with 22 gigs on soundcheck across Montreal and Toronto. Often billed alongside Akpossoul, DJ Michael Terzian and UZI (Soulmeka). Next up: Vino Disco, Montreal on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Don Barbarino is a house and afro house artist based in Canada, with 22 gigs on 
 
 Akpossoul, DJ Michael Terzian, UZI (Soulmeka)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donbarbarino/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donbarbarino/)*

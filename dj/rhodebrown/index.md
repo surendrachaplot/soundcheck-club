@@ -1,6 +1,6 @@
 # Rhode & Brown
 
-Rhode & Brown is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kunst Block Balve, Munich on Thu, 31 Dec 2026.
+Rhode & Brown is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kunst Block Balve, Munich on Thu, 31 Dec 2026.
 
 Rhode & Brown are a house and disco duo based in Germany, with 53 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Copenhagen and 7 more. Often billed alongside Benjamin Fröhlich, Jeyrototo and Rosa Red. Next up: Kunst Block Balve, Munich on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Rhode & Brown are a house and disco duo based in Germany, with 53 gigs on soundc
 
 Benjamin Fröhlich, Jeyrototo, Rosa Red
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rhodebrown/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rhodebrown/)*

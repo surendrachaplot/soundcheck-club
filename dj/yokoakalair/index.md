@@ -1,6 +1,6 @@
 # YOKO aka LAiR
 
-YOKO aka LAiR is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Joule, Osaka on Tue, 29 Dec 2026.
+YOKO aka LAiR is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Joule, Osaka on Tue, 29 Dec 2026.
 
 YOKO aka LAiR is a techno and tech house artist based in Japan, with 40 gigs on soundcheck across Osaka and Tokyo. Often billed alongside O-MAN, Nao Nomura and NOBUYA. Next up: Joule, Osaka on Tue 29 Dec.
 
@@ -25,4 +25,4 @@ YOKO aka LAiR is a techno and tech house artist based in Japan, with 40 gigs on 
 
 O-MAN, Nao Nomura, NOBUYA (2)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yokoakalair/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yokoakalair/)*

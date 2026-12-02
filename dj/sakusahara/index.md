@@ -1,14 +1,15 @@
 # Saku Sahara
 
-Saku Sahara is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
+Saku Sahara is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
 
-Saku Sahara is a techno and house artist based in France, with 36 gigs on soundcheck across Brussels, Geneva, Lyon and Marseille and 2 more. Often billed alongside LB aka LABAT, Laze and Racing Nokia. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
+Saku Sahara is a techno and electro artist based in France, with 37 gigs on soundcheck across Brussels, Geneva, Lyon and Marseille and 2 more. Often billed alongside LB aka LABAT, Laze and Racing Nokia. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 9 Dec 2026 | TBA - Lyon - Confluence | Lyon |
+| Fri, 11 Dec 2026 | Le Sucre | Lyon |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Saku Sahara is a techno and house artist based in France, with 36 gigs on soundc
 
 LB aka LABAT, Laze, Racing Nokia
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sakusahara/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sakusahara/)*

@@ -1,6 +1,6 @@
 # NEONKOLA
 
-NEONKOLA is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 7833 Soundlab, Barcelona on Fri, 11 Dec 2026.
+NEONKOLA is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 7833 Soundlab, Barcelona on Fri, 11 Dec 2026.
 
 NEONKOLA is a techno and progressive house artist based in Spain, with 7 gigs on soundcheck across Barcelona. Often billed alongside BRU ON, KARI (Ø) and Blito (Arg). Next up: 7833 Soundlab, Barcelona on Fri 11 Dec.
 
@@ -23,4 +23,4 @@ NEONKOLA is a techno and progressive house artist based in Spain, with 7 gigs on
 
 BRU ON, KARI (Ø), Blito (Arg)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neonkola/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neonkola/)*

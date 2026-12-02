@@ -1,6 +1,6 @@
 # Cara Elizabeth
 
-Cara Elizabeth is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kalif Storch, Erfurt on Fri, 4 Dec 2026.
+Cara Elizabeth is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kalif Storch, Erfurt on Fri, 4 Dec 2026.
 
 Cara Elizabeth is a techno and trance artist based in Germany, with 165 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 38 more. Often billed alongside davyboi, Kø:lab and Mika Heggemann. Next up: Kalif Storch, Erfurt on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Cara Elizabeth is a techno and trance artist based in Germany, with 165 gigs on 
 
 davyboi, Kø:lab, Mika Heggemann
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caraelizabeth/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caraelizabeth/)*

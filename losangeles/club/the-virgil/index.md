@@ -1,6 +1,6 @@
 # The Virgil
 
-The Virgil is a music venue in Los Angeles with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "UNZIP LA • The Fanny Pack Party" on Sat, 19 Dec 2026.
+The Virgil is a music venue in Los Angeles with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "UNZIP LA • The Fanny Pack Party" on Sat, 19 Dec 2026.
 
 The Virgil is a music venue in Los Angeles listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. 4519 Santa Monica Blvd, Los Angeles, CA 90029.
 
@@ -14,4 +14,4 @@ The Virgil is a music venue in Los Angeles listed on soundcheck. 1 upcoming gig.
 
 4519 Santa Monica Blvd, Los Angeles, CA 90029, Los Angeles
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/losangeles/club/the-virgil/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/losangeles/club/the-virgil/)*

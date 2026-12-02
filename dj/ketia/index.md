@@ -1,14 +1,15 @@
 # ketia
 
-ketia is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at export, Rotterdam on Fri, 4 Dec 2026.
+ketia is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at export, Rotterdam on Fri, 4 Dec 2026.
 
-ketia is a techno and house artist based in Portugal, with 162 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Beijing and 41 more. Often billed alongside Angel D'lite, ADAM MUNNINGS and DJ Petite. Next up: export, Rotterdam on Fri 4 Dec.
+ketia is a techno and house artist based in Portugal, with 163 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Beijing and 41 more. Often billed alongside Angel D'lite, ADAM MUNNINGS and DJ Petite. Next up: export, Rotterdam on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | export | Rotterdam |
+| Fri, 1 Jan 2027 | Oxford Art Factory | Sydney |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ ketia is a techno and house artist based in Portugal, with 162 gigs on soundchec
 
 Angel D'lite, ADAM MUNNINGS, DJ Petite
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ketia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ketia/)*

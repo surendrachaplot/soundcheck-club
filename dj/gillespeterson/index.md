@@ -1,6 +1,6 @@
 # Gilles Peterson
 
-Gilles Peterson is a House and Jazz artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Emerald Theatre, London on Sun, 13 Dec 2026.
+Gilles Peterson is a House and Jazz artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Emerald Theatre, London on Sun, 13 Dec 2026.
 
 Gilles Peterson is a house and jazz artist based in United Kingdom, with 86 gigs on soundcheck across Amsterdam, Auckland, Bali and Barcelona and 28 more. Often billed alongside Patrick Forge, Jamz Supernova and MUSCLECARS. Next up: The Emerald Theatre, London on Sun 13 Dec.
 
@@ -27,4 +27,4 @@ Gilles Peterson is a house and jazz artist based in United Kingdom, with 86 gigs
 
 Patrick Forge, Jamz Supernova, MUSCLECARS
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gillespeterson/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gillespeterson/)*

@@ -1,6 +1,6 @@
 # KOLO at Honey's
 
-KOLO at Honey's on Sat 12 Dec, New York City. 5 artists: Botlkap, Gail Force One, LEIA TERA and masha latte and 1 more. Techno and Tech House. See the line-up on soundcheck.
+KOLO at Honey's on Sat 12 Dec, New York City. 6 artists: Botlkap, Gail Force One, Kisseya and LEIA TERA and 2 more. Techno and Tech House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,6 +12,7 @@ KOLO at Honey's on Sat 12 Dec, New York City. 5 artists: Botlkap, Gail Force One
 
 - Botlkap
 - Gail Force One
+- Kisseya
 - LEIA TERA
 - masha latte
 - SWØØSH

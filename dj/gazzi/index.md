@@ -1,6 +1,6 @@
 # Gazzi
 
-Gazzi is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Malasaña, Madrid on Fri, 25 Dec 2026.
+Gazzi is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Malasaña, Madrid on Fri, 25 Dec 2026.
 
 Gazzi is a house and electronica artist based in Spain, with 83 gigs on soundcheck across Barcelona, Bogotá, Bologna and Copenhagen and 5 more. Often billed alongside Dalila (ES), Nahoomie and Underworld. Next up: Club Malasaña, Madrid on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ Gazzi is a house and electronica artist based in Spain, with 83 gigs on soundche
 
 Dalila (ES), Nahoomie, Underworld
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gazzi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gazzi/)*

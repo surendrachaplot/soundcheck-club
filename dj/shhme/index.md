@@ -1,6 +1,6 @@
 # SHHME
 
-SHHME is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at SCHRON, Poznan on Fri, 4 Dec 2026.
+SHHME is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at SCHRON, Poznan on Fri, 4 Dec 2026.
 
 SHHME is a bass and breakbeat artist based in Poland, with 18 gigs on soundcheck across Poznan and Warsaw. Often billed alongside long w, Negativ and Some Guest. Next up: SCHRON, Poznan on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ SHHME is a bass and breakbeat artist based in Poland, with 18 gigs on soundcheck
 
 long w, Negativ, Some Guest
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shhme/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shhme/)*

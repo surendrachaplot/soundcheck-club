@@ -1,6 +1,6 @@
 # Saint Lukez
 
-Saint Lukez is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Hootananny Brixton, London on Sat, 27 Feb 2027.
+Saint Lukez is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hootananny Brixton, London on Sat, 27 Feb 2027.
 
 Saint Lukez is a house and disco artist based in United Kingdom, with 37 gigs on soundcheck across Amsterdam, Edinburgh, Ghent and Liverpool and 5 more. Often billed alongside Jade Edwards, Chris Wheatley and Davide Del Vecchio. Next up: Hootananny Brixton, London on Sat 27 Feb.
 
@@ -25,4 +25,4 @@ Saint Lukez is a house and disco artist based in United Kingdom, with 37 gigs on
 
 Jade Edwards, Chris Wheatley, Davide Del Vecchio
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saintlukez/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saintlukez/)*

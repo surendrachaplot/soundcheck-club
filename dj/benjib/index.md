@@ -1,13 +1,14 @@
 # Benji B
 
-Benji B is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Peckham Rye Park, London on Fri, 28 May 2027.
+Benji B is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Standard, London, London on Thu, 31 Dec 2026.
 
-Benji B is a house and techno artist based in United Kingdom, with 66 gigs on soundcheck across Amsterdam, Barcelona, Detroit and Helsinki and 15 more. Often billed alongside &ME, Bradley Zero and Dan Shake. Next up: Peckham Rye Park, London on Fri 28 May.
+Benji B is a house and techno artist based in United Kingdom, with 67 gigs on soundcheck across Amsterdam, Barcelona, Detroit and Helsinki and 15 more. Often billed alongside &ME, Bradley Zero and Dan Shake. Next up: The Standard, London, London on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 31 Dec 2026 | The Standard, London | London |
 | Fri, 28 May 2027 | Peckham Rye Park | London |
 
 ## Recently played
@@ -25,4 +26,4 @@ Benji B is a house and techno artist based in United Kingdom, with 66 gigs on so
 
 &ME, Bradley Zero, Dan Shake
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benjib/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benjib/)*

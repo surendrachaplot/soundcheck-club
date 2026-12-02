@@ -1,14 +1,15 @@
 # SN_Yeah
 
-SN_Yeah is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at UTOPIA / DYSTOPIA, Tokyo on Fri, 4 Dec 2026.
+SN_Yeah is a Drum & Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at UTOPIA / DYSTOPIA, Tokyo on Fri, 4 Dec 2026.
 
-SN_Yeah is a drum & bass and techno artist based in Japan, with 146 gigs on soundcheck across Tokyo. Often billed alongside omeme_gangimari, ReFuCafé and 35DH-1. Next up: UTOPIA / DYSTOPIA, Tokyo on Fri 4 Dec.
+SN_Yeah is a drum & bass and techno artist based in Japan, with 147 gigs on soundcheck across Tokyo. Often billed alongside omeme_gangimari, ReFuCafé and 35DH-1. Next up: UTOPIA / DYSTOPIA, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | UTOPIA / DYSTOPIA | Tokyo |
+| Sat, 19 Dec 2026 | UTOPIA / DYSTOPIA | Tokyo |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ SN_Yeah is a drum & bass and techno artist based in Japan, with 146 gigs on soun
 
 omeme_gangimari, ReFuCafé, 35DH-1
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sn_yeah/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sn_yeah/)*

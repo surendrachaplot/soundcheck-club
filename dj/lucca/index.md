@@ -1,6 +1,6 @@
 # Lucca
 
-Lucca is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at OX Club Prague, Prague on Sat, 17 Apr 2027.
+Lucca is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OX Club Prague, Prague on Sat, 17 Apr 2027.
 
 Lucca is a techno and tech house artist based in Czech Republic, with 11 gigs on soundcheck across Barcelona, Leeds, Mexico City and Paris and 1 more. Often billed alongside Subgate, Icarian PB1 and Orbith. Next up: OX Club Prague, Prague on Sat 17 Apr.
 
@@ -25,4 +25,4 @@ Lucca is a techno and tech house artist based in Czech Republic, with 11 gigs on
 
 Subgate, Icarian PB1, Orbith
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucca/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucca/)*

@@ -1,6 +1,6 @@
 # Toledo
 
-Toledo is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Subcero Club, Madrid on Thu, 3 Dec 2026.
+Toledo is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Subcero Club, Madrid on Thu, 3 Dec 2026.
 
 Toledo is a house and deep house artist based in Mexico, with 26 gigs on soundcheck across Buenos Aires, Madrid and Mexico City. Often billed alongside Barreto, Duke Skylocker (Disco Dust) and Miss Voltaghe. Next up: Subcero Club, Madrid on Thu 3 Dec.
 
@@ -28,4 +28,4 @@ Toledo is a house and deep house artist based in Mexico, with 26 gigs on soundch
 
 Barreto, Duke Skylocker (Disco Dust), Miss Voltaghe
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toledo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toledo/)*

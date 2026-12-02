@@ -1,6 +1,6 @@
 # Lzztto
 
-Lzztto is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Moog Club, Barcelona on Thu, 10 Dec 2026.
+Lzztto is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Moog Club, Barcelona on Thu, 10 Dec 2026.
 
 Lzztto is a techno and house artist based in Venezuela, with 61 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Katmandü, Viktor Olle and Mr. B. Next up: Moog Club, Barcelona on Thu 10 Dec.
 
@@ -26,4 +26,4 @@ Lzztto is a techno and house artist based in Venezuela, with 61 gigs on soundche
 
 Katmandü, Viktor Olle, Mr. B
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lzztto/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lzztto/)*

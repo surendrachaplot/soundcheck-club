@@ -1,6 +1,6 @@
 # Rodent
 
-Rodent is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
+Rodent is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
 
 Rodent is a drum & bass and jungle artist based in United Kingdom, with 90 gigs on soundcheck across Buenos Aires, Edinburgh, Glasgow and London and 1 more. Often billed alongside F:N (UK), Teknocrat and FOLIE (UK). Next up: The Cause, London on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Rodent is a drum & bass and jungle artist based in United Kingdom, with 90 gigs 
 
 F:N (UK), Teknocrat, FOLIE (UK)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rodent/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rodent/)*

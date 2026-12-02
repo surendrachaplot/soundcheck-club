@@ -1,6 +1,6 @@
 # RSO: NULL RESET — NYE 82HR WEEKENDER at RSO.BERLIN
 
-RSO: NULL RESET — NYE 82HR WEEKENDER at RSO.BERLIN on Thu 31 Dec, Berlin. 39 artists: Adiel, Akua, Alarico and AMORAL and 35 more. Techno. See the line-up on soundcheck.
+RSO: NULL RESET — NYE 82HR WEEKENDER at RSO.BERLIN on Thu 31 Dec, Berlin. 40 artists: Adiel, Akua, Alarico and AMORAL and 36 more. Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -32,6 +32,7 @@ RSO: NULL RESET — NYE 82HR WEEKENDER at RSO.BERLIN on Thu 31 Dec, Berlin. 39 a
 - KENZA
 - Kim She
 - Lawrence Lee
+- limbic sis
 - LOVEFOXY
 - MARRØN
 - MCMLXXXV

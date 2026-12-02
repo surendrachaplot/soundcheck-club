@@ -1,13 +1,14 @@
 # DJ Garth
 
-DJ Garth is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Buzzworks, San Francisco/Oakland on Fri, 1 Jan 2027.
+DJ Garth is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kiku Room, San Diego on Sat, 12 Dec 2026.
 
-DJ Garth is a house and disco artist based in United States of America, with 27 gigs on soundcheck across Atlanta, Los Angeles, Osaka and San Diego and 4 more. Often billed alongside DJ M3, Donald Glaude and Galen. Next up: Buzzworks, San Francisco/Oakland on Fri 1 Jan.
+DJ Garth is a house and disco artist based in United States of America, with 28 gigs on soundcheck across Atlanta, Los Angeles, Osaka and San Diego and 4 more. Often billed alongside DJ M3, Donald Glaude and Galen. Next up: Kiku Room, San Diego on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | Kiku Room | San Diego |
 | Fri, 1 Jan 2027 | Buzzworks | San Francisco/Oakland |
 
 ## Recently played
@@ -25,4 +26,4 @@ DJ Garth is a house and disco artist based in United States of America, with 27 
 
 DJ M3, Donald Glaude, Galen
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djgarth/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djgarth/)*

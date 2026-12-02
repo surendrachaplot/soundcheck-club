@@ -1,6 +1,6 @@
 # Prosumer
 
-Prosumer is a House and Disco artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at House of Hopes and Dreams, Lisbon on Sat, 5 Dec 2026.
+Prosumer is a House and Disco artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at House of Hopes and Dreams, Lisbon on Sat, 5 Dec 2026.
 
 Prosumer is a house and disco artist based in United Kingdom, with 182 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belfast and 51 more. Often billed alongside Horse Meat Disco, Peach and Gene On Earth. Next up: House of Hopes and Dreams, Lisbon on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Prosumer is a house and disco artist based in United Kingdom, with 182 gigs on s
 
 Horse Meat Disco, Peach, Gene On Earth
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prosumer/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prosumer/)*

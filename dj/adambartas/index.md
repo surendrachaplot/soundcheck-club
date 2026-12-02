@@ -1,8 +1,8 @@
 # Adam Bartas
 
-Adam Bartas is a Techno and Psytrance artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Arena Joondalup, Perth on Fri, 15 Jan 2027.
+Adam Bartas is a Techno and Psytrance artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Arena Joondalup, Perth on Fri, 15 Jan 2027.
 
-Adam Bartas is a techno and psytrance artist based in Australia, with 8 gigs on soundcheck across Adelaide, Brisbane, Melbourne and Perth and 1 more. Often billed alongside ASLO, Darude and Nik Kastel. Next up: Arena Joondalup, Perth on Fri 15 Jan.
+Adam Bartas is a techno and psytrance artist based in Australia, with 8 gigs on soundcheck across Adelaide, Brisbane, Melbourne and Perth and 1 more. Often billed alongside 6EJOU, ASLO and Darude. Next up: Arena Joondalup, Perth on Fri 15 Jan.
 
 ## Upcoming shows
 
@@ -12,7 +12,7 @@ Adam Bartas is a techno and psytrance artist based in Australia, with 8 gigs on 
 | Sat, 16 Jan 2027 | Sydney Showgrounds | Sydney |
 | Fri, 22 Jan 2027 | Eatons Hill Hotel and Function Centre | Brisbane |
 | Sat, 23 Jan 2027 | Melbourne Showgrounds | Melbourne |
-| Sat, 23 Jan 2027 | Morphettville Racecourse | Adelaide |
+| Sun, 24 Jan 2027 | Morphettville Racecourse | Adelaide |
 
 ## Recently played
 
@@ -22,6 +22,6 @@ Adam Bartas is a techno and psytrance artist based in Australia, with 8 gigs on 
 
 ## Shares bills with
 
-ASLO, Darude, Nik Kastel
+6EJOU, ASLO, Darude
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adambartas/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adambartas/)*

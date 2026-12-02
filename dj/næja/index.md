@@ -1,6 +1,6 @@
 # Næja
 
-Næja is a Club and Dembow artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at La Maison Bistrot, Paris on Fri, 11 Dec 2026.
+Næja is a Club and Dembow artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Maison Bistrot, Paris on Fri, 11 Dec 2026.
 
 Næja is a club and dembow artist based in France, with 10 gigs on soundcheck across Paris. Often billed alongside BJF, Jeune Gaou and Philou CxC. Next up: La Maison Bistrot, Paris on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Næja is a club and dembow artist based in France, with 10 gigs on soundcheck ac
 
 BJF, Jeune Gaou, Philou CxC
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/næja/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/næja/)*

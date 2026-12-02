@@ -1,6 +1,6 @@
 # Madam Lola's
 
-Madam Lola's is a music venue in Brighton with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Mistress" on Fri, 4 Dec 2026.
+Madam Lola's is a music venue in Brighton with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Mistress" on Fri, 4 Dec 2026.
 
 Madam Lola's is a music venue in Brighton listed on soundcheck. 9 upcoming gigs. See dates, start times and who's playing. 83 St George's Road, Brighton, BN2 1EF.
 
@@ -22,4 +22,4 @@ Madam Lola's is a music venue in Brighton listed on soundcheck. 9 upcoming gigs.
 
 83 St George's Road, Brighton, BN2 1EF, Brighton
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/brighton/club/madam-lola-s/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/brighton/club/madam-lola-s/)*

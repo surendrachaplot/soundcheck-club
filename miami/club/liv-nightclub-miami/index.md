@@ -1,8 +1,8 @@
 # LIV Nightclub Miami
 
-LIV Nightclub Miami is a music venue in Miami with 14 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "John Summit" on Wed, 2 Dec 2026.
+LIV Nightclub Miami is a music venue in Miami with 15 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "John Summit" on Wed, 2 Dec 2026.
 
-LIV Nightclub Miami is a music venue in Miami listed on soundcheck. 14 upcoming gigs, with line-ups including Levi (AU). See dates, start times and who's playing. 4441 Collins Ave; Miami Beach, FL 33139; United States.
+LIV Nightclub Miami is a music venue in Miami listed on soundcheck. 15 upcoming gigs, with line-ups including Levi (AU). See dates, start times and who's playing. 4441 Collins Ave; Miami Beach, FL 33139; United States.
 
 ## What's on
 
@@ -12,15 +12,15 @@ LIV Nightclub Miami is a music venue in Miami listed on soundcheck. 14 upcoming 
 | Thu, 3 Dec 2026 | Prospa |  |
 | Fri, 4 Dec 2026 | Pawsa |  |
 | Sat, 5 Dec 2026 | Future |  |
+| Thu, 10 Dec 2026 | Lil Naay |  |
 | Fri, 11 Dec 2026 | Artist 2 |  |
 | Sat, 12 Dec 2026 | Sonny Fodera |  |
 | Sun, 13 Dec 2026 | LIV ON SUNDAY |  |
 | Thu, 17 Dec 2026 | Conep |  |
 | Sat, 19 Dec 2026 | Joel Corry |  |
-| Tue, 29 Dec 2026 | Tiesto |  |
 
 ## Address
 
 4441 Collins Ave; Miami Beach, FL 33139; United States, Miami
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/miami/club/liv-nightclub-miami/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/miami/club/liv-nightclub-miami/)*

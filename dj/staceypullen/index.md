@@ -1,6 +1,6 @@
 # Stacey Pullen
 
-Stacey Pullen is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Refuge, New York City on Sat, 5 Dec 2026.
+Stacey Pullen is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Refuge, New York City on Sat, 5 Dec 2026.
 
 Stacey Pullen is a techno and house artist, with 135 gigs on soundcheck across Amsterdam, Atlanta, Austin and Barcelona and 35 more. Often billed alongside Carl Craig, Soul Clap and DJ Minx. Next up: Refuge, New York City on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Stacey Pullen is a techno and house artist, with 135 gigs on soundcheck across A
 
 Carl Craig, Soul Clap, DJ Minx
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/staceypullen/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/staceypullen/)*

@@ -1,6 +1,6 @@
 # Piccadilly Central
 
-Piccadilly Central is a music venue in Manchester with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "tussle Xmas party" on Fri, 4 Dec 2026.
+Piccadilly Central is a music venue in Manchester with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "tussle Xmas party" on Fri, 4 Dec 2026.
 
 Piccadilly Central is a music venue in Manchester listed on soundcheck. 4 upcoming gigs, with line-ups including DJ Scissher, F3rg13, Judas Du and Megan Wroe and 2 more. See dates, start times and who's playing. 38 London Road, Manchester, M1 2PF.
 
@@ -17,4 +17,4 @@ Piccadilly Central is a music venue in Manchester listed on soundcheck. 4 upcomi
 
 38 London Road, Manchester, M1 2PF, Manchester
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/piccadilly-central/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/piccadilly-central/)*

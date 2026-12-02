@@ -1,6 +1,6 @@
 # Ian Pooley
 
-Ian Pooley is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 2 Jan 2027.
+Ian Pooley is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 2 Jan 2027.
 
 Ian Pooley is a house and techno artist based in Germany, with 131 gigs on soundcheck across Adelaide, Amsterdam, Athens and Auckland and 55 more. Often billed alongside Cinthie, dj sweet6teen and Eva Crystaltips. Next up: Berghain | Panorama Bar | Säule, Berlin on Sat 2 Jan.
 
@@ -26,4 +26,4 @@ Ian Pooley is a house and techno artist based in Germany, with 131 gigs on sound
 
 Cinthie, dj sweet6teen, Eva Crystaltips
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ianpooley/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ianpooley/)*

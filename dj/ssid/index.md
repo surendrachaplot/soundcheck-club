@@ -1,6 +1,6 @@
 # SSID
 
-SSID is a Funk / Soul and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Safari Lounge, Edinburgh on Sat, 12 Dec 2026.
+SSID is a Funk / Soul and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Safari Lounge, Edinburgh on Sat, 12 Dec 2026.
 
 SSID is a funk / soul and house artist based in United Kingdom, with 32 gigs on soundcheck across Dundee, Edinburgh and Glasgow. Often billed alongside Toni McVey, Jedda and Juan Mare. Next up: The Safari Lounge, Edinburgh on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ SSID is a funk / soul and house artist based in United Kingdom, with 32 gigs on 
 
 Toni McVey, Jedda, Juan Mare
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ssid/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ssid/)*

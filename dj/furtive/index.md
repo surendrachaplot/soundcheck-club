@@ -1,14 +1,15 @@
 # Furtive
 
-Furtive is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Bushwick, New York City on Sat, 12 Dec 2026.
+Furtive is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Bushwick, New York City on Sat, 12 Dec 2026.
 
-Furtive is a techno and trance artist based in United States of America, with 28 gigs on soundcheck across New York City, Paris, Philadelphia and Pittsburgh and 2 more. Often billed alongside Ron Like Hell, rippenzack and Cubby. Next up: TBA - Bushwick, New York City on Sat 12 Dec.
+Furtive is a techno and trance artist based in United States of America, with 29 gigs on soundcheck across New York City, Paris, Philadelphia and Pittsburgh and 2 more. Often billed alongside Ron Like Hell, rippenzack and Chancleta. Next up: TBA - Bushwick, New York City on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | TBA - Bushwick | New York City |
+| Sat, 9 Jan 2027 | Bastet | Philadelphia |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Furtive is a techno and trance artist based in United States of America, with 28
 
 ## Shares bills with
 
-Ron Like Hell, rippenzack, Cubby
+Ron Like Hell, rippenzack, Chancleta
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/furtive/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/furtive/)*

@@ -1,13 +1,14 @@
 # MACLO
 
-MACLO is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Electric Pizza Shop, Manchester on Sat, 12 Dec 2026.
+MACLO is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Diecast, Manchester on Fri, 11 Dec 2026.
 
-MACLO is a house and garage artist based in United Kingdom, with 32 gigs on soundcheck across Ibiza, Leeds, London and Manchester. Often billed alongside B.Love, Burnski and Cinthie. Next up: Electric Pizza Shop, Manchester on Sat 12 Dec.
+MACLO is a house and disco artist based in United Kingdom, with 33 gigs on soundcheck across Ibiza, Leeds, London and Manchester. Often billed alongside B.Love, Burnski and Cinthie. Next up: Diecast, Manchester on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Diecast | Manchester |
 | Sat, 12 Dec 2026 | Electric Pizza Shop | Manchester |
 
 ## Recently played
@@ -25,4 +26,4 @@ MACLO is a house and garage artist based in United Kingdom, with 32 gigs on soun
 
 B.Love, Burnski, Cinthie
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maclo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maclo/)*

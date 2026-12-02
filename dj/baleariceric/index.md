@@ -1,6 +1,6 @@
 # Balearic Eric
 
-Balearic Eric is a House and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Charlie, Munich on Thu, 31 Dec 2026.
+Balearic Eric is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Charlie, Munich on Thu, 31 Dec 2026.
 
 Balearic Eric is a house and club artist based in Germany, with 34 gigs on soundcheck across Berlin, Hamburg, Leipzig and Munich and 1 more. Often billed alongside Nic Jalusi, Super Sound Global and sianza. Next up: Charlie, Munich on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Balearic Eric is a house and club artist based in Germany, with 34 gigs on sound
 
 Nic Jalusi, Super Sound Global, sianza
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baleariceric/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baleariceric/)*

@@ -1,6 +1,6 @@
 # Pedro Tabuada
 
-Pedro Tabuada is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Era uma vez no Porto, Porto on Wed, 2 Dec 2026.
+Pedro Tabuada is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Era uma vez no Porto, Porto on Wed, 2 Dec 2026.
 
 Pedro Tabuada is a house and techno artist based in Portugal, with 114 gigs on soundcheck across Barcelona, Lisbon and Porto. Often billed alongside Bikas, Carlos Regadas and AIKKO. Next up: Era uma vez no Porto, Porto on Wed 2 Dec.
 
@@ -29,4 +29,4 @@ Pedro Tabuada is a house and techno artist based in Portugal, with 114 gigs on s
 
 Bikas, Carlos Regadas, AIKKO
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pedrotabuada/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pedrotabuada/)*

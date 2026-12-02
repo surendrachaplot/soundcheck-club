@@ -1,6 +1,6 @@
 # Louis y2k
 
-Louis y2k is a Minimal and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Parque de las Ciencias, Puerto-rico on Sat, 5 Dec 2026.
+Louis y2k is a Minimal and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Parque de las Ciencias, Puerto-rico on Sat, 5 Dec 2026.
 
 Louis y2k is a minimal and club artist based in Puerto Rico, with 4 gigs on soundcheck across New York City, Puerto Rico and Rio de Janeiro. Often billed alongside Dj Logo, Payola and Audio. Next up: Parque de las Ciencias, Puerto Rico on Sat 5 Dec.
 
@@ -20,4 +20,4 @@ Louis y2k is a minimal and club artist based in Puerto Rico, with 4 gigs on soun
 
 Dj Logo, Payola, Audio
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/louisy2k/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/louisy2k/)*

@@ -1,6 +1,6 @@
 # CAIT.
 
-CAIT. is a Garage and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Warehouse, Toronto on Sat, 12 Dec 2026.
+CAIT. is a Garage and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Warehouse, Toronto on Sat, 12 Dec 2026.
 
 CAIT. is a garage and bass artist based in Canada, with 5 gigs on soundcheck across Montreal and Toronto. Often billed alongside Nihility, In Depth Subject and Aydan XR. Next up: TBA - Warehouse, Toronto on Sat 12 Dec.
 
@@ -21,4 +21,4 @@ CAIT. is a garage and bass artist based in Canada, with 5 gigs on soundcheck acr
 
 Nihility, In Depth Subject, Aydan XR
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cait./)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cait./)*

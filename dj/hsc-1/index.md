@@ -1,6 +1,6 @@
 # HSC (1)
 
-HSC (1) is a Deep House and Minimal Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Triangle, Osaka on Sat, 5 Dec 2026.
+HSC (1) is a Deep House and Minimal Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Triangle, Osaka on Sat, 5 Dec 2026.
 
 HSC is a deep house and minimal techno artist based in Japan, with 259 gigs on soundcheck across Osaka, Seoul, Taipei and Taiwan and 1 more. Often billed alongside ALTF4, Cine and OSHALEY. Next up: Triangle, Osaka on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ HSC is a deep house and minimal techno artist based in Japan, with 259 gigs on s
 
 ALTF4, Cine, OSHALEY
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hsc-1/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hsc-1/)*

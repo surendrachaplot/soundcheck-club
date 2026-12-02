@@ -1,6 +1,6 @@
 # Okkultative
 
-Okkultative is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Begrüntes Haus, Bangkok on Sat, 19 Dec 2026.
+Okkultative is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Begrüntes Haus, Bangkok on Sat, 19 Dec 2026.
 
 Okkultative is a techno and electro artist, with 8 gigs on soundcheck across Bangkok, Beijing, Shanghai and Tbilisi. Often billed alongside HOAX, REBEL SSTM and TRSKY. Next up: Begrüntes Haus, Bangkok on Sat 19 Dec.
 
@@ -24,4 +24,4 @@ Okkultative is a techno and electro artist, with 8 gigs on soundcheck across Ban
 
 HOAX, REBEL SSTM, TRSKY
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/okkultative/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/okkultative/)*

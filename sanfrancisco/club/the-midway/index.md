@@ -1,6 +1,6 @@
 # The Midway
 
-The Midway is a music venue in San Francisco/Oakland with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Neon Christmas: A Genre Fluid Christmas Rave" on Sat, 12 Dec 2026.
+The Midway is a music venue in San Francisco/Oakland with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Neon Christmas: A Genre Fluid Christmas Rave" on Sat, 12 Dec 2026.
 
 The Midway is a music venue in San Francisco/Oakland listed on soundcheck. 7 upcoming gigs, with line-ups including anamē, Chrissy Please, David Harness and Decibel and 2 more. See dates, start times and who's playing. 900 Marin Street, San Francisco, CA 94124.
 
@@ -20,4 +20,4 @@ The Midway is a music venue in San Francisco/Oakland listed on soundcheck. 7 upc
 
 900 Marin Street, San Francisco, CA 94124, San Francisco/Oakland
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/the-midway/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/the-midway/)*

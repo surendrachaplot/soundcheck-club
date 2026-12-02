@@ -1,6 +1,6 @@
 # Das Zimmer
 
-Das Zimmer is a music venue in Mannheim with 20 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Kø:lab" on Fri, 4 Dec 2026.
+Das Zimmer is a music venue in Mannheim with 20 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Kø:lab" on Fri, 4 Dec 2026.
 
 Das Zimmer is a music venue in Mannheim listed on soundcheck. 20 upcoming gigs, with line-ups including alejandrø, ALISHA, Anikay and Anna Reusch and 2 more. See dates, start times and who's playing. Q5 Passage 14-22, 68161, Mannheim.
 
@@ -23,4 +23,4 @@ Das Zimmer is a music venue in Mannheim listed on soundcheck. 20 upcoming gigs, 
 
 Q5 Passage 14-22, 68161, Mannheim, Mannheim
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/mannheim/club/das-zimmer/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/mannheim/club/das-zimmer/)*

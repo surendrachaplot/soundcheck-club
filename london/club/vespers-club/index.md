@@ -1,14 +1,13 @@
 # Vespers Club
 
-Vespers Club is a music venue in London with 16 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "KOMAoto: The Fox Project Fundraiser" on Tue, 1 Dec 2026.
+Vespers Club is a music venue in London with 15 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Vespers: I Love To Feel" on Wed, 2 Dec 2026.
 
-Vespers Club is a music venue in London listed on soundcheck. 16 upcoming gigs, with line-ups including abejizaza, Ama (UK), Bryan Gee and DJ mǐn and 2 more. See dates, start times and who's playing. 133A Rye Lane, London, SE15 4BQ, UK.
+Vespers Club is a music venue in London listed on soundcheck. 15 upcoming gigs, with line-ups including Ama (UK), Bryan Gee, DJ VALENTINE and EBITDA and 2 more. See dates, start times and who's playing. 133A Rye Lane, London, SE15 4BQ, UK.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Tue, 1 Dec 2026 | KOMAoto: The Fox Project Fundraiser | DJ mǐn, Kekeneko, PALMREADER, VEYRA, abejizaza, optionlist |
 | Wed, 2 Dec 2026 | Vespers: I Love To Feel | Vanessa Bedoret |
 | Fri, 4 Dec 2026 | SWAGEVER |  |
 | Sat, 5 Dec 2026 | SEX ON THE DANCEFLOOR |  |
@@ -18,9 +17,10 @@ Vespers Club is a music venue in London listed on soundcheck. 16 upcoming gigs, 
 | Fri, 11 Dec 2026 | Fruit on the Dancefloor |  |
 | Fri, 11 Dec 2026 | underrealm x Sabukaru | Oxhy, Prof. Stranger, Xavior™ |
 | Sat, 12 Dec 2026 | NAUGHTY LIST - SEXY TECHNO - HEAT INDEX  | DJ VALENTINE, Meds, STAHS, Sophia Nicole |
+| Sun, 13 Dec 2026 | Zeñel EP Launch // Tommy Villiers (DJ Set) |  |
 
 ## Address
 
 133A Rye Lane, London, SE15 4BQ, UK, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/vespers-club/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/vespers-club/)*

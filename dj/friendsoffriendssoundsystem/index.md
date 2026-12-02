@@ -1,6 +1,6 @@
 # Friends of Friends Soundsystem
 
-Friends of Friends Soundsystem is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Evol, Cape Town on Sat, 26 Dec 2026.
+Friends of Friends Soundsystem is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Evol, Cape Town on Sat, 26 Dec 2026.
 
 Friends of Friends Soundsystem is a disco and house artist based in South Africa, with 13 gigs on soundcheck across Cape Town. Often billed alongside Terrence Pearce, DJ Fett Burger and Esa. Next up: Evol, Cape Town on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ Friends of Friends Soundsystem is a disco and house artist based in South Africa
 
 Terrence Pearce, DJ Fett Burger, Esa
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/friendsoffriendssoundsystem/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/friendsoffriendssoundsystem/)*

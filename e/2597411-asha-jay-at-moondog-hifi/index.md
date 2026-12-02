@@ -1,6 +1,6 @@
 # Asha + Jay at Moondog Hifi
 
-Asha + Jay at Moondog Hifi on Sat 5 Dec, New York City. 1 artist: Jay Prouty. See the line-up on soundcheck.
+Asha + Jay at Moondog Hifi on Sat 5 Dec, New York City. 2 artists: Asha Jasz and Jay Prouty. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ Asha + Jay at Moondog Hifi on Sat 5 Dec, New York City. 1 artist: Jay Prouty. Se
 
 ## Line-up
 
+- Asha Jasz
 - Jay Prouty
 
 *Source: [soundcheck](https://soundcheck.club/e/2597411-asha-jay-at-moondog-hifi/)*

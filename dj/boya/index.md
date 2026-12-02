@@ -1,6 +1,6 @@
 # Boyá
 
-Boyá is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bassiani, Tbilisi on Sat, 19 Dec 2026.
+Boyá is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bassiani, Tbilisi on Sat, 19 Dec 2026.
 
 Boyá is a house and deep house artist based in Georgia, with 86 gigs on soundcheck across Berlin, Leipzig, Lisbon and Mexico City and 4 more. Often billed alongside skyra, Keto and Dr. Long. Next up: Bassiani, Tbilisi on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Boyá is a house and deep house artist based in Georgia, with 86 gigs on soundch
 
 skyra, Keto, Dr. Long
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boya/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boya/)*

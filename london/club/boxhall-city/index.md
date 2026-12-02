@@ -1,6 +1,6 @@
 # Boxhall City
 
-Boxhall City is a music venue in London with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Tribeology - NYE Party" on Thu, 31 Dec 2026.
+Boxhall City is a music venue in London with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Tribeology - NYE Party" on Thu, 31 Dec 2026.
 
 Boxhall City is a music venue in London listed on soundcheck. 2 upcoming gigs, with line-ups including Angela Rose, European 305 and N:Fostell. See dates, start times and who's playing. 1-27 The Arcade, Liverpool Street, EC2M 7PM.
 
@@ -15,4 +15,4 @@ Boxhall City is a music venue in London listed on soundcheck. 2 upcoming gigs, w
 
 1-27 The Arcade, Liverpool Street, EC2M 7PM, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/boxhall-city/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/boxhall-city/)*

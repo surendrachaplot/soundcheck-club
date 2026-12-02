@@ -1,6 +1,6 @@
 # Moodymanc
 
-Moodymanc is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Underbank, Manchester on Fri, 4 Dec 2026.
+Moodymanc is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Underbank, Manchester on Fri, 4 Dec 2026.
 
 Moodymanc is a house and afro house artist based in United Kingdom, with 22 gigs on soundcheck across Manchester. Often billed alongside Citizen Simmo, Hannah O'Gorman and Julie Wills. Next up: The Underbank, Manchester on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Moodymanc is a house and afro house artist based in United Kingdom, with 22 gigs
 
 Citizen Simmo, Hannah O'Gorman, Julie Wills
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moodymanc/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moodymanc/)*

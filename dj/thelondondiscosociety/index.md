@@ -1,6 +1,6 @@
 # The London Disco Society
 
-The London Disco Society is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Oslo Hackney, London on Sat, 5 Dec 2026.
+The London Disco Society is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Oslo Hackney, London on Sat, 5 Dec 2026.
 
 The London Disco Society is a disco and house artist based in United Kingdom, with 7 gigs on soundcheck across London. Often billed alongside Bill Brewster, Daydream Disco and Flat Earth Disco. Next up: Oslo Hackney, London on Sat 5 Dec.
 
@@ -23,4 +23,4 @@ The London Disco Society is a disco and house artist based in United Kingdom, wi
 
 Bill Brewster, Daydream Disco, Flat Earth Disco
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thelondondiscosociety/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thelondondiscosociety/)*

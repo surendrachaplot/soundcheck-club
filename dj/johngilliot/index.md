@@ -1,6 +1,6 @@
 # John Gilliot
 
-John Gilliot is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Studio Citygate, Brussels on Fri, 11 Dec 2026.
+John Gilliot is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio Citygate, Brussels on Fri, 11 Dec 2026.
 
 John Gilliot is a techno and trance artist based in Belgium, with 23 gigs on soundcheck across Berlin, Brussels, Ghent and Paris. Often billed alongside VICKEY, BISOUX and Ce$ar. Next up: Studio Citygate, Brussels on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ John Gilliot is a techno and trance artist based in Belgium, with 23 gigs on sou
 
 VICKEY, BISOUX, Ce$ar
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johngilliot/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johngilliot/)*

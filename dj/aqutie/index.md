@@ -1,14 +1,15 @@
 # AQUTIE
 
-AQUTIE is a House and Amapiano artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Le Bain, New York City on Wed, 2 Dec 2026.
+AQUTIE is a House and Amapiano artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Bain, New York City on Wed, 2 Dec 2026.
 
-AQUTIE is a house and amapiano artist based in United States of America, with 35 gigs on soundcheck across Amsterdam, Berlin, London and Los Angeles and 7 more. Often billed alongside WEMI, Dennis Free and Shermanology. Next up: Le Bain, New York City on Wed 2 Dec.
+AQUTIE is a house and amapiano artist based in United States of America, with 36 gigs on soundcheck across Amsterdam, Berlin, London and Los Angeles and 7 more. Often billed alongside WEMI, Dennis Free and Shermanology. Next up: Le Bain, New York City on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 2 Dec 2026 | Le Bain | New York City |
+| Thu, 31 Dec 2026 | Le Bain | New York City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ AQUTIE is a house and amapiano artist based in United States of America, with 35
 
 WEMI, Dennis Free, Shermanology
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aqutie/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aqutie/)*

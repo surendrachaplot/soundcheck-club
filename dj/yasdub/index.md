@@ -1,6 +1,6 @@
 # YASDUB
 
-YASDUB is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Suns Shimokitazawa, Tokyo on Thu, 3 Dec 2026.
+YASDUB is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Suns Shimokitazawa, Tokyo on Thu, 3 Dec 2026.
 
 YASDUB is a house and techno artist based in Japan, with 36 gigs on soundcheck across Detroit, Kyoto, London and Osaka and 1 more. Often billed alongside CH.0, Bushmind and OG Militant B. Next up: Suns Shimokitazawa, Tokyo on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ YASDUB is a house and techno artist based in Japan, with 36 gigs on soundcheck a
 
 CH.0, Bushmind, OG Militant B
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yasdub/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yasdub/)*

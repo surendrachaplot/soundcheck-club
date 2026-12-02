@@ -1,6 +1,6 @@
 # Audio SF
 
-Audio SF is a music venue in San Francisco/Oakland with 21 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "DANSYN" on Fri, 4 Dec 2026.
+Audio SF is a music venue in San Francisco/Oakland with 21 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "DANSYN" on Fri, 4 Dec 2026.
 
 Audio SF is a music venue in San Francisco/Oakland listed on soundcheck. 21 upcoming gigs, with line-ups including 19:26, Black Rave Culture, Caiiro and Cristoph and 2 more. See dates, start times and who's playing. 316 11th St; San Francisco CA 94103; United States.
 
@@ -23,4 +23,4 @@ Audio SF is a music venue in San Francisco/Oakland listed on soundcheck. 21 upco
 
 316 11th St; San Francisco CA 94103; United States, San Francisco/Oakland
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/audio-sf/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/audio-sf/)*

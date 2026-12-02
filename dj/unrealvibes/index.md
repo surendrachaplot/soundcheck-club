@@ -1,6 +1,6 @@
 # Unreal Vibes
 
-Unreal Vibes is a Electronica and Electro artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Doggy Klœb, Malaga on Sat, 19 Dec 2026.
+Unreal Vibes is a Electronica and Electro artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Doggy Klœb, Malaga on Sat, 19 Dec 2026.
 
 Unreal Vibes is an electronica and electro artist based in Italy, with 82 gigs on soundcheck across Barcelona, Brighton, Madrid and Malaga and 1 more. Often billed alongside Jorgge Decar, rubbio and Andrés Sancho. Next up: Doggy Klœb, Malaga on Sat 19 Dec.
 
@@ -27,4 +27,4 @@ Unreal Vibes is an electronica and electro artist based in Italy, with 82 gigs o
 
 Jorgge Decar, rubbio, Andrés Sancho
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unrealvibes/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unrealvibes/)*

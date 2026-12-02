@@ -1,14 +1,15 @@
 # Froid Dub
 
-Froid Dub is a Dub and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Petit Bain, Paris on Fri, 18 Dec 2026.
+Froid Dub is a Dub and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Petit Bain, Paris on Fri, 18 Dec 2026.
 
-Froid Dub is a dub and experimental artist based in France, with 15 gigs on soundcheck across Bristol, Brussels, London and Lyon and 6 more. Often billed alongside Decius, Tolouse Low Trax and 1TA. Next up: Petit Bain, Paris on Fri 18 Dec.
+Froid Dub is a dub and experimental artist based in France, with 16 gigs on soundcheck across Barcelona, Bristol, Brussels and London and 7 more. Often billed alongside Decius, Tolouse Low Trax and 1TA. Next up: Petit Bain, Paris on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Petit Bain | Paris |
+| Sat, 13 Feb 2027 | Razzmatazz | Barcelona |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Froid Dub is a dub and experimental artist based in France, with 15 gigs on soun
 
 Decius, Tolouse Low Trax, 1TA (1)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/froiddub/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/froiddub/)*

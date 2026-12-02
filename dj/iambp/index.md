@@ -1,6 +1,6 @@
 # IAMBP
 
-IAMBP is a House and Electro artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Marbrerie, Paris on Fri, 18 Dec 2026.
+IAMBP is a House and Electro artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at La Marbrerie, Paris on Fri, 18 Dec 2026.
 
 IAMBP is a house and electro artist based in France, with 104 gigs on soundcheck across Barcelona, Beijing, Berlin and Bordeaux and 22 more. Often billed alongside HearThug, Occibel and Alyhas. Next up: La Marbrerie, Paris on Fri 18 Dec.
 
@@ -29,4 +29,4 @@ IAMBP is a house and electro artist based in France, with 104 gigs on soundcheck
 
 HearThug, Occibel, Alyhas
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iambp/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iambp/)*

@@ -1,8 +1,8 @@
 # Binh
 
-Binh is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Robert Johnson, Hesse on Fri, 4 Dec 2026.
+Binh is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Robert Johnson, Hesse on Fri, 4 Dec 2026.
 
-Binh is a techno and house artist based in Germany, with 221 gigs on soundcheck across Amsterdam, Austin, Bali and Bangkok and 50 more. Often billed alongside DJ Masda, Nicolas Lutz and Francesco Del Garda. Next up: Robert Johnson, Hesse on Fri 4 Dec.
+Binh is a techno and house artist based in Germany, with 222 gigs on soundcheck across Amsterdam, Austin, Bali and Bangkok and 50 more. Often billed alongside DJ Masda, Nicolas Lutz and Francesco Del Garda. Next up: Robert Johnson, Hesse on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Binh is a techno and house artist based in Germany, with 221 gigs on soundcheck 
 | Fri, 4 Dec 2026 | Robert Johnson | Hesse |
 | Sat, 5 Dec 2026 | Ministerium Club | Lisbon |
 | Sun, 6 Dec 2026 | Seaseaclub Barcelona | Barcelona |
+| Mon, 7 Dec 2026 | Bunker | Turin |
 | Fri, 11 Dec 2026 | Berghain / Panorama Bar / Säule | Berlin |
 | Sat, 12 Dec 2026 | fabric | London |
 | Thu, 31 Dec 2026 | Signal | New York City |
@@ -31,4 +32,4 @@ Binh is a techno and house artist based in Germany, with 221 gigs on soundcheck 
 
 DJ Masda, Nicolas Lutz, Francesco Del Garda
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/binh/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/binh/)*

@@ -1,14 +1,15 @@
 # DukeDumb
 
-DukeDumb is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Blaq Lyte Bloq, Bangkok on Fri, 4 Dec 2026.
+DukeDumb is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Blaq Lyte Bloq, Bangkok on Fri, 4 Dec 2026.
 
-DukeDumb is a techno and electro artist based in Thailand, with 46 gigs on soundcheck across Bangkok. Often billed alongside Gus The Goof, DJ Krit Morton and Yoongying. Next up: Blaq Lyte Bloq, Bangkok on Fri 4 Dec.
+DukeDumb is a techno and electro artist based in Thailand, with 47 gigs on soundcheck across Bangkok. Often billed alongside Gus The Goof, DJ Krit Morton and Yoongying. Next up: Blaq Lyte Bloq, Bangkok on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Blaq Lyte Bloq | Bangkok |
+| Fri, 4 Dec 2026 | Otaqlab Bangkok | Bangkok |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ DukeDumb is a techno and electro artist based in Thailand, with 46 gigs on sound
 
 Gus The Goof, DJ Krit Morton, Yoongying
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dukedumb/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dukedumb/)*

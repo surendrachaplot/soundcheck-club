@@ -1,6 +1,6 @@
 # Dangel Twins
 
-Dangel Twins is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Hive Club, Zurich on Sat, 12 Dec 2026.
+Dangel Twins is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hive Club, Zurich on Sat, 12 Dec 2026.
 
 Dangel Twins is a house and tech house artist based in Switzerland, with 9 gigs on soundcheck across Cyprus and Zurich. Often billed alongside ARWIN AZIZ, Marcus Meinhardt and :DARREN. Next up: Hive Club, Zurich on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Dangel Twins is a house and tech house artist based in Switzerland, with 9 gigs 
 
 ARWIN AZIZ, Marcus Meinhardt, :DARREN
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dangeltwins/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dangeltwins/)*

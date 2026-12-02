@@ -1,6 +1,6 @@
 # Rap Saunders
 
-Rap Saunders is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at radial, London on Sat, 16 Jan 2027.
+Rap Saunders is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at radial, London on Sat, 16 Jan 2027.
 
 Rap Saunders is a house and deep house artist based in United Kingdom, with 24 gigs on soundcheck across Alicante, Edinburgh, London and Stockholm. Often billed alongside Dennis Christensen, Craig Smith and Kojay. Next up: radial, London on Sat 16 Jan.
 
@@ -26,4 +26,4 @@ Rap Saunders is a house and deep house artist based in United Kingdom, with 24 g
 
 Dennis Christensen, Craig Smith, Kojay
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rapsaunders/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rapsaunders/)*

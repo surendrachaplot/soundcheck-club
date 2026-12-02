@@ -1,6 +1,6 @@
 # OMAR (UY)
 
-OMAR (UY) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at El Rio Hostel, Colombia on Sat, 12 Dec 2026.
+OMAR (UY) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at El Rio Hostel, Colombia on Sat, 12 Dec 2026.
 
 OMAR (UY) is a house and techno artist based in Uruguay, with 122 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Belgrade and 40 more. Often billed alongside Oriana, Binh and Bobby.. Next up: El Rio Hostel, Colombia on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ OMAR (UY) is a house and techno artist based in Uruguay, with 122 gigs on soundc
 
 Oriana, Binh, Bobby.
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/omar-uy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/omar-uy/)*

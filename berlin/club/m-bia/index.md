@@ -1,8 +1,8 @@
 # M-BIA
 
-M-BIA is a music venue in Berlin with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Creamy Mittwoch" on Wed, 2 Dec 2026.
+M-BIA is a music venue in Berlin with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Creamy Mittwoch" on Wed, 2 Dec 2026.
 
-M-BIA is a music venue in Berlin listed on soundcheck. 10 upcoming gigs, with line-ups including ALICA RØUGH, Andy C, Basstronauten and BrettHit and 2 more. See dates, start times and who's playing. Dircksenstr. 123, 10178 Berlin.
+M-BIA is a music venue in Berlin listed on soundcheck. 11 upcoming gigs, with line-ups including ALICA RØUGH, Andy C, Basstronauten and BrettHit and 2 more. See dates, start times and who's playing. Dircksenstr. 123, 10178 Berlin.
 
 ## What's on
 
@@ -23,4 +23,4 @@ M-BIA is a music venue in Berlin listed on soundcheck. 10 upcoming gigs, with li
 
 Dircksenstr. 123, 10178 Berlin, Berlin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/m-bia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/m-bia/)*

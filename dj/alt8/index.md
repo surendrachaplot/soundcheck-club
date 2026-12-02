@@ -1,8 +1,8 @@
 # ALT8
 
-ALT8 is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fortuna Hall, Prague on Sat, 5 Dec 2026.
+ALT8 is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fortuna Hall, Prague on Sat, 5 Dec 2026.
 
-ALT8 is a techno and trance artist based in Ireland, with 171 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Atlanta and 65 more. Often billed alongside Sara Landry, OGUZ and Adrian Mills. Next up: Fortuna Hall, Prague on Sat 5 Dec.
+ALT8 is a techno and trance artist based in Ireland, with 172 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Atlanta and 65 more. Often billed alongside Sara Landry, OGUZ and Adrian Mills. Next up: Fortuna Hall, Prague on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ ALT8 is a techno and trance artist based in Ireland, with 171 gigs on soundcheck
 | Sat, 5 Dec 2026 | Fortuna Hall | Prague |
 | Sat, 5 Dec 2026 | Fortuna Hall | Prague |
 | Sat, 12 Dec 2026 | Radius | Chicago |
+| Fri, 18 Dec 2026 | Sala Independance Club | Madrid |
 | Sat, 30 Jan 2027 | OST | Berlin |
 
 ## Recently played
@@ -28,4 +29,4 @@ ALT8 is a techno and trance artist based in Ireland, with 171 gigs on soundcheck
 
 Sara Landry, OGUZ, Adrian Mills
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alt8/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alt8/)*

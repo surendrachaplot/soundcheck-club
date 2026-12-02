@@ -1,14 +1,15 @@
 # Jay Carder
 
-Jay Carder is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 19 Dec 2026.
+Jay Carder is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 19 Dec 2026.
 
-Jay Carder is a bass and techno artist based in United Kingdom, with 115 gigs on soundcheck across Aberdeen, Athens, Barcelona and Berlin and 22 more. Often billed alongside Neffa-T, Breaka and Bluetoof. Next up: Razzmatazz, Barcelona on Sat 19 Dec.
+Jay Carder is a bass and techno artist based in United Kingdom, with 116 gigs on soundcheck across Aberdeen, Athens, Barcelona and Berlin and 22 more. Often billed alongside Neffa-T, Breaka and Tim Reaper. Next up: Razzmatazz, Barcelona on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Razzmatazz | Barcelona |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Jay Carder is a bass and techno artist based in United Kingdom, with 115 gigs on
 
 ## Shares bills with
 
-Neffa-T, Breaka, Bluetoof
+Neffa-T, Breaka, Tim Reaper
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaycarder/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaycarder/)*

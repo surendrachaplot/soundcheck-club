@@ -1,6 +1,6 @@
 # Rene Wise
 
-Rene Wise is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mdlr, Singapore on Fri, 4 Dec 2026.
+Rene Wise is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mdlr, Singapore on Fri, 4 Dec 2026.
 
 Rene Wise is a techno and house artist based in United Kingdom, with 291 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 92 more. Often billed alongside Blasha & Allatt, MARRØN and Ogazón. Next up: Mdlr, Singapore on Fri 4 Dec.
 
@@ -34,4 +34,4 @@ Rene Wise is a techno and house artist based in United Kingdom, with 291 gigs on
 
 Blasha & Allatt, MARRØN, Ogazón
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/renewise/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/renewise/)*

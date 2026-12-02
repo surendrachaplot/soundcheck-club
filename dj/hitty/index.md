@@ -1,6 +1,6 @@
 # hitty
 
-hitty is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Sun, 13 Dec 2026.
+hitty is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Sun, 13 Dec 2026.
 
 hitty is a house and tech house artist based in United Kingdom, with 85 gigs on soundcheck across Amsterdam, Barcelona, Birmingham and Brighton and 10 more. Often billed alongside Meeshy, Shenin Amara and Sammy Porter. Next up: The Cause, London on Sun 13 Dec.
 
@@ -26,4 +26,4 @@ hitty is a house and tech house artist based in United Kingdom, with 85 gigs on 
 
 Meeshy, Shenin Amara, Sammy Porter
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hitty/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hitty/)*

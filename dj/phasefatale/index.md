@@ -1,6 +1,6 @@
 # Phase Fatale
 
-Phase Fatale is a Techno and EBM artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Jasna 1, Warsaw on Sat, 12 Dec 2026.
+Phase Fatale is a Techno and EBM artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Jasna 1, Warsaw on Sat, 12 Dec 2026.
 
 Phase Fatale is a techno and ebm artist based in United States of America, with 245 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 76 more. Often billed alongside Pablo Bozzi, Unhuman and Soft Crash. Next up: Jasna 1, Warsaw on Sat 12 Dec.
 
@@ -33,4 +33,4 @@ Phase Fatale is a techno and ebm artist based in United States of America, with 
 
 Pablo Bozzi, Unhuman, Soft Crash
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phasefatale/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phasefatale/)*

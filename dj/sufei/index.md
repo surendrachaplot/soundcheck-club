@@ -1,6 +1,6 @@
 # SUFEI
 
-SUFEI is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 工gong, Chengdu on Sat, 5 Dec 2026.
+SUFEI is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 工gong, Chengdu on Sat, 5 Dec 2026.
 
 SUFEI is a bass and techno artist based in China, with 27 gigs on soundcheck across Chengdu. Often billed alongside Luna LI, PINKBOIALWAYSCRY and HakkaEllen. Next up: 工gong, Chengdu on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ SUFEI is a bass and techno artist based in China, with 27 gigs on soundcheck acr
 
 Luna LI, PINKBOIALWAYSCRY, HakkaEllen
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sufei/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sufei/)*

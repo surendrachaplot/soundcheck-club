@@ -1,13 +1,14 @@
 # DJ Skeez
 
-DJ Skeez is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Paris Bar, Detroit on Fri, 11 Dec 2026.
+DJ Skeez is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Woodbridge Pub, Detroit on Mon, 7 Dec 2026.
 
-DJ Skeez is a house and techno artist based in United States of America, with 64 gigs on soundcheck across Detroit, Hanoi and Ho Chi Minh City. Often billed alongside Stacey Hotwaxx Hale, DJ Bet and dej.y. Next up: Paris Bar, Detroit on Fri 11 Dec.
+DJ Skeez is a house and techno artist based in United States of America, with 65 gigs on soundcheck across Detroit, Hanoi and Ho Chi Minh City. Often billed alongside Stacey Hotwaxx Hale, DJ Bet and Eastside Jon. Next up: Woodbridge Pub, Detroit on Mon 7 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Mon, 7 Dec 2026 | Woodbridge Pub | Detroit |
 | Fri, 11 Dec 2026 | Paris Bar | Detroit |
 
 ## Recently played
@@ -23,6 +24,6 @@ DJ Skeez is a house and techno artist based in United States of America, with 64
 
 ## Shares bills with
 
-Stacey Hotwaxx Hale, DJ Bet, dej.y
+Stacey Hotwaxx Hale, DJ Bet, Eastside Jon
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djskeez/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djskeez/)*

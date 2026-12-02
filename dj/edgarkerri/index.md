@@ -1,6 +1,6 @@
 # EDGAR KERRI
 
-EDGAR KERRI is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Malasaña, Madrid on Fri, 18 Dec 2026.
+EDGAR KERRI is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Malasaña, Madrid on Fri, 18 Dec 2026.
 
 EDGAR KERRI is an electronica and house artist based in Spain, with 15 gigs on soundcheck across Madrid. Often billed alongside MYGAL, ANDREA VANDALL and LOVEFOXY. Next up: Club Malasaña, Madrid on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ EDGAR KERRI is an electronica and house artist based in Spain, with 15 gigs on s
 
 MYGAL, ANDREA VANDALL, LOVEFOXY
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edgarkerri/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edgarkerri/)*

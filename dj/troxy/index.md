@@ -1,6 +1,6 @@
 # TROXY
 
-TROXY is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TAC (Tottenham Arts Collective), London on Sat, 27 Feb 2027.
+TROXY is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TAC (Tottenham Arts Collective), London on Sat, 27 Feb 2027.
 
 TROXY is a house and tech house artist based in United Kingdom, with 17 gigs on soundcheck across Brighton, Dublin and London. Often billed alongside GUEST (UK), Sway-B and Ashkaan. Next up: TAC (Tottenham Arts Collective), London on Sat 27 Feb.
 
@@ -25,4 +25,4 @@ TROXY is a house and tech house artist based in United Kingdom, with 17 gigs on 
 
 GUEST (UK), Sway-B, Ashkaan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/troxy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/troxy/)*

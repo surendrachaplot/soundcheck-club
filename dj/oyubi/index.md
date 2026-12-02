@@ -1,13 +1,14 @@
 # Oyubi
 
-Oyubi is a Bass and Footwork artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Chika-Ikkai, Osaka on Fri, 11 Dec 2026.
+Oyubi is a Bass and Footwork artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at West Harlem, Kyoto on Sun, 6 Dec 2026.
 
-Oyubi is a bass and footwork artist based in Japan, with 93 gigs on soundcheck across Amsterdam, Berlin, Chengdu and Hanoi and 7 more. Often billed alongside Fetus, Seimei and Dayzero. Next up: Chika-Ikkai, Osaka on Fri 11 Dec.
+Oyubi is a bass and footwork artist based in Japan, with 94 gigs on soundcheck across Amsterdam, Berlin, Chengdu and Hanoi and 7 more. Often billed alongside Fetus, Seimei and Dayzero. Next up: West Harlem, Kyoto on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sun, 6 Dec 2026 | West Harlem | Kyoto |
 | Fri, 11 Dec 2026 | Chika-Ikkai | Osaka |
 | Sun, 27 Dec 2026 | club asia | Tokyo |
 
@@ -26,4 +27,4 @@ Oyubi is a bass and footwork artist based in Japan, with 93 gigs on soundcheck a
 
 Fetus, Seimei, Dayzero
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oyubi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oyubi/)*

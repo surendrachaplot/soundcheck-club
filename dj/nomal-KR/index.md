@@ -1,6 +1,6 @@
 # Nomal
 
-Nomal is a Minimal Techno and Minimal artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at teller, Seoul on Thu, 24 Dec 2026.
+Nomal is a Minimal Techno and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at teller, Seoul on Thu, 24 Dec 2026.
 
 Nomal is a minimal techno and minimal artist based in South Korea, with 44 gigs on soundcheck across Seoul and South Korea. Often billed alongside Kibum, Mihak and Jongho. Next up: teller, Seoul on Thu 24 Dec.
 
@@ -26,4 +26,4 @@ Nomal is a minimal techno and minimal artist based in South Korea, with 44 gigs 
 
 Kibum, Mihak, Jongho
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nomal-KR/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nomal-KR/)*

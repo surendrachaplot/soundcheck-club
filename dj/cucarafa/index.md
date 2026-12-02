@@ -1,6 +1,6 @@
 # CucaRafa
 
-CucaRafa is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 5A, Lisbon on Fri, 25 Dec 2026.
+CucaRafa is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 5A, Lisbon on Fri, 25 Dec 2026.
 
 CucaRafa is a techno and house artist based in Portugal, with 33 gigs on soundcheck across Amsterdam, Basel, Berlin and Bogotá and 8 more. Often billed alongside Gear, Ketarina and Lile. Next up: 5A, Lisbon on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ CucaRafa is a techno and house artist based in Portugal, with 33 gigs on soundch
 
 Gear, Ketarina, Lile
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cucarafa/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cucarafa/)*

@@ -1,6 +1,6 @@
 # DJ ritalino
 
-DJ ritalino is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Humboldthain Club, Berlin on Sat, 12 Dec 2026.
+DJ ritalino is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Humboldthain Club, Berlin on Sat, 12 Dec 2026.
 
 DJ ritalino is a techno and trance artist based in Germany, with 50 gigs on soundcheck across Basel, Berlin, Dresden and Hannover and 5 more. Often billed alongside Desperate House Guy, ch4r20tte and :MUMM. Next up: Humboldthain Club, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ DJ ritalino is a techno and trance artist based in Germany, with 50 gigs on soun
 
 Desperate House Guy, ch4r20tte, :MUMM
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djritalino/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djritalino/)*

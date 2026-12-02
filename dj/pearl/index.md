@@ -1,6 +1,6 @@
 # pearl
 
-pearl is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at M.O.T, London on Sat, 16 Jan 2027.
+pearl is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M.O.T, London on Sat, 16 Jan 2027.
 
 pearl is a house and techno artist based in Canada, with 13 gigs on soundcheck across London, Toronto and Vancouver. Often billed alongside AKU, Milo and Amor Ante. Next up: M.O.T, London on Sat 16 Jan.
 
@@ -25,4 +25,4 @@ pearl is a house and techno artist based in Canada, with 13 gigs on soundcheck a
 
 AKU (3), Milo (5), Amor Ante
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pearl/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pearl/)*

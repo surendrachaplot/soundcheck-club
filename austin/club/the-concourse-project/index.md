@@ -1,8 +1,8 @@
 # The Concourse Project
 
-The Concourse Project is a music venue in Austin with 19 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Franky Rizardo presents FLOW (Extended Set) - Austin" on Thu, 3 Dec 2026.
+The Concourse Project is a music venue in Austin with 20 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Franky Rizardo presents FLOW (Extended Set) - Austin" on Thu, 3 Dec 2026.
 
-The Concourse Project is a music venue in Austin listed on soundcheck. 19 upcoming gigs, with line-ups including Adriatique, ALISHA, Azzecca and Blaise Bracic and 2 more. See dates, start times and who's playing. 8509 Burleson Rd, Building 1, Austin, TX 78719, USA.
+The Concourse Project is a music venue in Austin listed on soundcheck. 20 upcoming gigs, with line-ups including Adriatique, ALISHA, Azzecca and Blaise Bracic and 2 more. See dates, start times and who's playing. 8509 Burleson Rd, Building 1, Austin, TX 78719, USA.
 
 ## What's on
 
@@ -23,4 +23,4 @@ The Concourse Project is a music venue in Austin listed on soundcheck. 19 upcomi
 
 8509 Burleson Rd, Building 1, Austin, TX 78719, USA, Austin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/austin/club/the-concourse-project/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/austin/club/the-concourse-project/)*

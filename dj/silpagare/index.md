@@ -1,14 +1,15 @@
 # Silpagare
 
-Silpagare is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at E1, London on Sat, 19 Dec 2026.
+Silpagare is a Techno and Ambient artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at E1, London on Sat, 19 Dec 2026.
 
-Silpagare is a techno artist based in United Kingdom, with 14 gigs on soundcheck across Berlin and London. Often billed alongside DREIAN, DELARA and Deranged. Next up: E1, London on Sat 19 Dec.
+Silpagare is a techno and ambient artist based in United Kingdom, with 15 gigs on soundcheck across Berlin and London. Often billed alongside DREIAN, Desiree' and DELARA. Next up: E1, London on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | E1 | London |
+| Sun, 27 Dec 2026 | Living Womb | London |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Silpagare is a techno artist based in United Kingdom, with 14 gigs on soundcheck
 
 ## Shares bills with
 
-DREIAN, DELARA, Deranged
+DREIAN, Desiree', DELARA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/silpagare/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/silpagare/)*

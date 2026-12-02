@@ -1,6 +1,6 @@
 # Decius
 
-Decius is a House and Acid artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Petit Bain, Paris on Fri, 18 Dec 2026.
+Decius is a House and Acid artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Petit Bain, Paris on Fri, 18 Dec 2026.
 
 Decius is a house and acid artist based in United Kingdom, with 34 gigs on soundcheck across Berlin, Bristol, Bucharest and Dublin and 12 more. Often billed alongside babyschön, Chez de Milo and Ellie Stokes. Next up: Petit Bain, Paris on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ Decius is a house and acid artist based in United Kingdom, with 34 gigs on sound
 
 babyschön, Chez de Milo, Ellie Stokes
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/decius-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/decius-2/)*

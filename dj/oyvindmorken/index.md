@@ -1,8 +1,8 @@
 # Øyvind Morken
 
-Øyvind Morken is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Jaeger, Oslo on Fri, 11 Dec 2026.
+Øyvind Morken is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Jaeger, Oslo on Fri, 11 Dec 2026.
 
-Øyvind Morken is a house and techno artist based in Norway, with 146 gigs on soundcheck across Chicago, London and Oslo. Often billed alongside G-HA, Olanskii and Olefonken. Next up: Jaeger, Oslo on Fri 11 Dec.
+Øyvind Morken is a house and techno artist based in Norway, with 147 gigs on soundcheck across Chicago, London and Oslo. Often billed alongside G-HA, Olanskii and Olefonken. Next up: Jaeger, Oslo on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@
 | Fri, 11 Dec 2026 | Jaeger | Oslo |
 | Fri, 18 Dec 2026 | Jaeger | Oslo |
 | Fri, 25 Dec 2026 | Jaeger | Oslo |
+| Fri, 22 Jan 2027 | Jaeger | Oslo |
 
 ## Recently played
 
@@ -27,4 +28,4 @@
 
 G-HA, Olanskii, Olefonken
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oyvindmorken/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oyvindmorken/)*

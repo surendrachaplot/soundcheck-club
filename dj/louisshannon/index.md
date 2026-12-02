@@ -1,6 +1,6 @@
 # Louis Shannon
 
-Louis Shannon is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Enter Shibuya, Tokyo on Fri, 4 Dec 2026.
+Louis Shannon is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Enter Shibuya, Tokyo on Fri, 4 Dec 2026.
 
 Louis Shannon is a tech house and house artist based in Japan, with 149 gigs on soundcheck across Tokyo. Often billed alongside ALEXANDER M, Rickey Shannon and JUNKO ONAGI. Next up: Enter Shibuya, Tokyo on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Louis Shannon is a tech house and house artist based in Japan, with 149 gigs on 
 
 ALEXANDER M, Rickey Shannon, JUNKO ONAGI
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/louisshannon/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/louisshannon/)*

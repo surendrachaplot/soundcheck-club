@@ -1,6 +1,6 @@
 # H0L0
 
-H0L0 is a music venue in New York City with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Rhythm Cartel x Rare Heaven" on Thu, 3 Dec 2026.
+H0L0 is a music venue in New York City with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Rhythm Cartel x Rare Heaven" on Thu, 3 Dec 2026.
 
 H0L0 is a music venue in New York City listed on soundcheck. 12 upcoming gigs, with line-ups including Abril IRL, Brett Johnson, Danny Daze and DNC and 2 more. See dates, start times and who's playing. 1090 Wyckoff Ave, Queens, NY 11385, United States.
 
@@ -23,4 +23,4 @@ H0L0 is a music venue in New York City listed on soundcheck. 12 upcoming gigs, w
 
 1090 Wyckoff Ave, Queens, NY 11385, United States, New York City
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/h0l0/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/h0l0/)*

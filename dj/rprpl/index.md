@@ -1,6 +1,6 @@
 # RPR (PL)
 
-RPR (PL) is a Techno and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Transformator, Wroclaw on Fri, 4 Dec 2026.
+RPR (PL) is a Techno and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Transformator, Wroclaw on Fri, 4 Dec 2026.
 
 RPR (PL) is a techno and dubstep artist based in Syria, with 4 gigs on soundcheck across Wroclaw. Often billed alongside Blazej Malinowski, Bliss Kiss and Brussi. Next up: Transformator, Wroclaw on Fri 4 Dec.
 
@@ -20,4 +20,4 @@ RPR (PL) is a techno and dubstep artist based in Syria, with 4 gigs on soundchec
 
 Blazej Malinowski, Bliss Kiss, Brussi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rprpl/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rprpl/)*

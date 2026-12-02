@@ -1,6 +1,6 @@
 # Uich
 
-Uich is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at HVEN, Tokyo on Fri, 18 Dec 2026.
+Uich is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at HVEN, Tokyo on Fri, 18 Dec 2026.
 
 Uich is a techno and minimal techno artist based in Japan, with 15 gigs on soundcheck across Tokyo. Often billed alongside YuWa, manato and STRATAH. Next up: HVEN, Tokyo on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Uich is a techno and minimal techno artist based in Japan, with 15 gigs on sound
 
 YuWa, manato, STRATAH
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uich/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uich/)*

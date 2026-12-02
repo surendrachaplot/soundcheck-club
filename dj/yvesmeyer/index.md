@@ -1,6 +1,6 @@
 # Yves Meyer
 
-Yves Meyer is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at KitKatClub, Berlin on Fri, 18 Dec 2026.
+Yves Meyer is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KitKatClub, Berlin on Fri, 18 Dec 2026.
 
 Yves Meyer is a techno and progressive house artist based in Germany, with 48 gigs on soundcheck across Berlin, Freiburg and Hamburg. Often billed alongside Pascale Voltaire, KEN (DE) and DJ PayPaul. Next up: KitKatClub, Berlin on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Yves Meyer is a techno and progressive house artist based in Germany, with 48 gi
 
 Pascale Voltaire, KEN (DE), DJ PayPaul
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yvesmeyer/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yvesmeyer/)*

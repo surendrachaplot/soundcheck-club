@@ -1,8 +1,8 @@
 # WhoMadeWho
 
-WhoMadeWho is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+WhoMadeWho is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
-WhoMadeWho is a house and techno artist based in Denmark, with 178 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 50 more. Often billed alongside Black Coffee, Carlita and Adriatique. Next up: Factory Town, Miami on Wed 2 Dec.
+WhoMadeWho is a house and techno artist based in Denmark, with 179 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 50 more. Often billed alongside Black Coffee, Carlita and Adriatique. Next up: Factory Town, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ WhoMadeWho is a house and techno artist based in Denmark, with 178 gigs on sound
 | Fri, 11 Dec 2026 | Cervo Zermatt | Switzerland |
 | Fri, 8 Jan 2027 | Zamna Tulum | Tulum |
 | Sun, 7 Feb 2027 | Beach House San Diego | San Diego |
+| Sat, 27 Feb 2027 | The Bassement | Madrid |
 | Sat, 3 Apr 2027 | Maimarkthalle | Mannheim |
 
 ## Recently played
@@ -30,4 +31,4 @@ WhoMadeWho is a house and techno artist based in Denmark, with 178 gigs on sound
 
 Black Coffee, Carlita, Adriatique
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/whomadewho/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/whomadewho/)*

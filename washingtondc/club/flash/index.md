@@ -1,6 +1,6 @@
 # Flash
 
-Flash is a music venue in Washington DC with 19 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Maxime dB" on Fri, 4 Dec 2026.
+Flash is a music venue in Washington DC with 19 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Maxime dB" on Fri, 4 Dec 2026.
 
 Flash is a music venue in Washington DC listed on soundcheck. 19 upcoming gigs, with line-ups including Andy Grant, Antal, Armen Miran and Aurora Halal and 2 more. See dates, start times and who's playing. 645 Florida Ave, NW, Washington, D.C. 20001.
 
@@ -23,4 +23,4 @@ Flash is a music venue in Washington DC listed on soundcheck. 19 upcoming gigs, 
 
 645 Florida Ave, NW, Washington, D.C. 20001, Washington DC
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/washingtondc/club/flash/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/washingtondc/club/flash/)*

@@ -1,6 +1,6 @@
 # Jolene
 
-Jolene is a music venue in Copenhagen with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Gossamer with K Wata (US), corpo & forlorn" on Fri, 4 Dec 2026.
+Jolene is a music venue in Copenhagen with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Gossamer with K Wata (US), corpo & forlorn" on Fri, 4 Dec 2026.
 
 Jolene is a music venue in Copenhagen listed on soundcheck. 2 upcoming gigs, with line-ups including dj blip, forlorn, HAKEEM and K Wata and 1 more. See dates, start times and who's playing. Flaesketorvet 81; Copenhagen V. 1711; Denmark.
 
@@ -15,4 +15,4 @@ Jolene is a music venue in Copenhagen listed on soundcheck. 2 upcoming gigs, wit
 
 Flaesketorvet 81; Copenhagen V. 1711; Denmark, Copenhagen
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/jolene/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/jolene/)*

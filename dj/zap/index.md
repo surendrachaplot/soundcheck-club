@@ -1,6 +1,6 @@
 # Z@p
 
-Z@p is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kauz, Zurich on Fri, 11 Dec 2026.
+Z@p is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kauz, Zurich on Fri, 11 Dec 2026.
 
 Z@p is a techno and house artist based in Uruguay, with 142 gigs on soundcheck across Amsterdam, Athens, Bangkok and Barcelona and 45 more. Often billed alongside Unai Trotti, Junki Inoue and Vass. Next up: Kauz, Zurich on Fri 11 Dec.
 
@@ -29,4 +29,4 @@ Z@p is a techno and house artist based in Uruguay, with 142 gigs on soundcheck a
 
 Unai Trotti, Junki Inoue, Vass
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zap/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zap/)*

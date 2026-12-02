@@ -1,14 +1,14 @@
 # Biscuit (MY)
 
-Biscuit (MY) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. Next at TBA - Neo Bar KL- Level 37 Ilham Tower, Jalan Binjai 8, 50450, Kuala Lumpur on Fri, 27 Nov 2026.
+Biscuit (MY) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Neo Bar KL- Jalan Binjai 8, Level 37 Ilham Tower, 50450, Kuala Lumpur on Fri, 4 Dec 2026.
 
-Biscuit (MY) is a house and techno artist based in Romania, with 131 gigs on soundcheck across Bali and Kuala Lumpur. Often billed alongside Meliha, Obadius and Raysoo. Next up: TBA - Neo Bar KL- Level 37 Ilham Tower, Jalan Binjai 8, 50450, Kuala Lumpur on Fri 27 Nov.
+Biscuit (MY) is a house and techno artist based in Romania, with 132 gigs on soundcheck across Bali and Kuala Lumpur. Often billed alongside Meliha, Obadius and Raysoo. Next up: TBA - Neo Bar KL- Jalan Binjai 8, Level 37 Ilham Tower, 50450, Kuala Lumpur on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | TBA - Neo Bar KL- Level 37 Ilham Tower, Jalan Binjai 8, 50450 | Kuala Lumpur |
+| Fri, 4 Dec 2026 | TBA - Neo Bar KL- Jalan Binjai 8, Level 37 Ilham Tower, 50450 | Kuala Lumpur |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Biscuit (MY) is a house and techno artist based in Romania, with 131 gigs on sou
 
 Meliha, Obadius, Raysoo
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/biscuit-my/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/biscuit-my/)*

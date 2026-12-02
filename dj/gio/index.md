@@ -1,14 +1,15 @@
 # GI.O
 
-GI.O is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at AMT, Berlin on Fri, 4 Dec 2026.
+GI.O is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at AMT, Berlin on Fri, 4 Dec 2026.
 
-GI.O is a techno and trance artist based in Brazil, with 88 gigs on soundcheck across Amsterdam, Berlin, Bogotá and Cologne and 18 more. Often billed alongside Sabu!, The Jakob Sister and Cara Elizabeth. Next up: AMT, Berlin on Fri 4 Dec.
+GI.O is a techno and trance artist based in Brazil, with 89 gigs on soundcheck across Amsterdam, Berlin, Bogotá and Cologne and 18 more. Often billed alongside Sabu!, The Jakob Sister and Cara Elizabeth. Next up: AMT, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | AMT | Berlin |
+| Sat, 12 Dec 2026 | Rote Sonne | Munich |
 | Sun, 13 Dec 2026 | Blue Velvet | Berlin |
 | Sat, 19 Dec 2026 | La Cova | Hamburg |
 
@@ -27,4 +28,4 @@ GI.O is a techno and trance artist based in Brazil, with 88 gigs on soundcheck a
 
 Sabu!, The Jakob Sister, Cara Elizabeth
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gio/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gio/)*

@@ -1,6 +1,6 @@
 # Tada
 
-Tada is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Dual, Bangkok on Sat, 12 Dec 2026.
+Tada is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Dual, Bangkok on Sat, 12 Dec 2026.
 
 Tada is a house and techno artist based in Colombia, with 39 gigs on soundcheck across Bangkok, Bogotá, Medellin and Tokyo. Often billed alongside DJ TADA, AKARI and Jirus (MELA). Next up: Dual, Bangkok on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Tada is a house and techno artist based in Colombia, with 39 gigs on soundcheck 
 
 DJ TADA, AKARI, Jirus (MELA)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tada/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tada/)*

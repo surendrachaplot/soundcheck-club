@@ -1,13 +1,14 @@
 # Lamati
 
-Lamati is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sebastian de los Milagros Zipolite, Oaxaca on Thu, 31 Dec 2026.
+Lamati is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Versalles 64, Mexico City on Sat, 19 Dec 2026.
 
-Lamati is a house and techno artist based in Nicaragua, with 20 gigs on soundcheck across Mexico City and Oaxaca. Often billed alongside Diz Shocka, Joss Crown and Villaseñor. Next up: Sebastian de los Milagros Zipolite, Oaxaca on Thu 31 Dec.
+Lamati is a house and techno artist based in Nicaragua, with 21 gigs on soundcheck across Mexico City and Oaxaca. Often billed alongside daveh00d, Diz Shocka and Joss Crown. Next up: Versalles 64, Mexico City on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Versalles 64 | Mexico City |
 | Thu, 31 Dec 2026 | Sebastian de los Milagros Zipolite | Oaxaca |
 
 ## Recently played
@@ -23,6 +24,6 @@ Lamati is a house and techno artist based in Nicaragua, with 20 gigs on soundche
 
 ## Shares bills with
 
-Diz Shocka, Joss Crown, Villaseñor
+daveh00d, Diz Shocka, Joss Crown
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lamati/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lamati/)*

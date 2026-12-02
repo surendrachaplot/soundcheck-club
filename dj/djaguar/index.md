@@ -1,14 +1,15 @@
 # D Jaguar
 
-D Jaguar is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Rama Soundgarden, Medellin on Sat, 19 Dec 2026.
+D Jaguar is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Ninguno, Medellin on Fri, 11 Dec 2026.
 
-D Jaguar is a house and minimal artist based in Colombia, with 86 gigs on soundcheck across Barcelona, Belgrade, Berlin and Bogotá and 2 more. Often billed alongside Martin Leaves, JD Groovin' and Donnie Cosmo. Next up: Rama Soundgarden, Medellin on Sat 19 Dec.
+D Jaguar is a house and minimal artist based in Colombia, with 87 gigs on soundcheck across Barcelona, Belgrade, Berlin and Bogotá and 2 more. Often billed alongside Martin Leaves, JD Groovin' and Donnie Cosmo. Next up: Casa Ninguno, Medellin on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 19 Dec 2026 | Rama Soundgarden | Medellin |
+| Fri, 11 Dec 2026 | Casa Ninguno | Medellin |
+| Sat, 19 Dec 2026 | TBA - secret location | Medellin |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ D Jaguar is a house and minimal artist based in Colombia, with 86 gigs on soundc
 
 Martin Leaves, JD Groovin', Donnie Cosmo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djaguar/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djaguar/)*

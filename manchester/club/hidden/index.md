@@ -1,6 +1,6 @@
 # Hidden
 
-Hidden is a music venue in Manchester with 13 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Neffa-T presents: Neffa-T, DJ Stingray & Tasha" on Fri, 4 Dec 2026.
+Hidden is a music venue in Manchester with 13 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Neffa-T presents: Neffa-T, DJ Stingray & Tasha" on Fri, 4 Dec 2026.
 
 Hidden is a music venue in Manchester listed on soundcheck. 13 upcoming gigs, with line-ups including 2FEL, Antonym, ASLO and Bobaz and 2 more. See dates, start times and who's playing. 17 DownTex Mill, Mary Street, Manchester, M3 1DZ, United Kingdom.
 
@@ -17,10 +17,10 @@ Hidden is a music venue in Manchester listed on soundcheck. 13 upcoming gigs, wi
 | Fri, 1 Jan 2027 | Teletech: NYD MANCHESTER | 2FEL, ASLO, Antonym, Bobaz, GEORGE RADSPORT, Hortense de Beauharnais, KIM AHLF, KIRSTY, Kalte Liebe, Leaha, SIKOTI, SJ yellow, Shanixx, TiTi |
 | Fri, 5 Feb 2027 | Hit & Run: Ivy Lab FAREWELL TOUR | Chunky, Commodo, Felixculpah, Ivy Lab, J:Kenzo, Machinedrum, Mystic State, Rich Reason, Strategy, contactghost |
 | Sat, 6 Feb 2027 | HAAi (4 Hour Set) + Support | HAAi |
-| Fri, 19 Feb 2027 | 5 Years of LIGHTSPEED: Lineup Announced Tomorrow (Hidden BASEMENT) | Kalani |
+| Fri, 19 Feb 2027 | 5 Years of LIGHTSPEED: Luca Lozano, Kim Lana & residents (Hidden BASEMENT) | Kalani, Kim Lana, Luca Lozano |
 
 ## Address
 
 17 DownTex Mill, Mary Street, Manchester, M3 1DZ, United Kingdom, Manchester
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/hidden/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/hidden/)*

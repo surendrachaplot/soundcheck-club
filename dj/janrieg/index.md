@@ -1,6 +1,6 @@
 # JAN RIEG
 
-JAN RIEG is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Pimpernel, Munich on Wed, 2 Dec 2026.
+JAN RIEG is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pimpernel, Munich on Wed, 2 Dec 2026.
 
 JAN RIEG is an electro and house artist based in Germany, with 24 gigs on soundcheck across Munich. Often billed alongside Roberto Sotgia, Shahrokh and Sonson. Next up: Pimpernel, Munich on Wed 2 Dec.
 
@@ -25,4 +25,4 @@ JAN RIEG is an electro and house artist based in Germany, with 24 gigs on soundc
 
 Roberto Sotgia, Shahrokh, Sonson
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/janrieg/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/janrieg/)*

@@ -1,6 +1,6 @@
 # The Racket Space
 
-The Racket Space is a music venue in Dublin with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Psychedelic Gaff 10 Years" on Fri, 4 Dec 2026.
+The Racket Space is a music venue in Dublin with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Psychedelic Gaff 10 Years" on Fri, 4 Dec 2026.
 
 The Racket Space is a music venue in Dublin listed on soundcheck. 11 upcoming gigs, with line-ups including Alexander Skancke, Billy Spike Iland, DECADANCE and DEVEGILI and 2 more. See dates, start times and who's playing. Cross Guns Bridge, Drumcondra, Dublin 9, D09 XW44.
 
@@ -23,4 +23,4 @@ The Racket Space is a music venue in Dublin listed on soundcheck. 11 upcoming gi
 
 Cross Guns Bridge, Drumcondra, Dublin 9, D09 XW44, Dublin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/the-racket-space/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/the-racket-space/)*

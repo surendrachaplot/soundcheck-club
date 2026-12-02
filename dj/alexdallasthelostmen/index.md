@@ -1,6 +1,6 @@
 # Alex Dallas
 
-Alex Dallas is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kino Roland, Zurich on Fri, 18 Dec 2026.
+Alex Dallas is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kino Roland, Zurich on Fri, 18 Dec 2026.
 
 Alex Dallas is an electronica and house artist based in Switzerland, with 74 gigs on soundcheck across Berlin, Lausanne, Manchester and Mykonos and 1 more. Often billed alongside Kalabrese, Manuel Fischer and KAYYAK. Next up: Kino Roland, Zurich on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Alex Dallas is an electronica and house artist based in Switzerland, with 74 gig
 
 Kalabrese, Manuel Fischer, KAYYAK
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexdallasthelostmen/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexdallasthelostmen/)*

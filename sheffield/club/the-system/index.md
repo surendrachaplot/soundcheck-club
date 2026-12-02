@@ -1,6 +1,6 @@
 # The System
 
-The System is a music venue in Sheffield with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Apricot Ballroom (December)" on Sat, 5 Dec 2026.
+The System is a music venue in Sheffield with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Apricot Ballroom (December)" on Sat, 5 Dec 2026.
 
 The System is a music venue in Sheffield listed on soundcheck. 10 upcoming gigs, with line-ups including Just Benedict, DAISY, Joi L.F and Kylie Wears Berghaus and 2 more. See dates, start times and who's playing.
 
@@ -19,4 +19,4 @@ The System is a music venue in Sheffield listed on soundcheck. 10 upcoming gigs,
 | Sat, 13 Feb 2027 | The System presents: Luke Una, Nonna Fab | Luke Una, Nonna Fab |
 | Thu, 18 Feb 2027 | Footprints Jazz Club: SwanNek + Ruth Webber |  |
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/sheffield/club/the-system/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/sheffield/club/the-system/)*

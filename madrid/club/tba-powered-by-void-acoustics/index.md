@@ -1,6 +1,6 @@
 # TBA - Powered by: Void Acoustics
 
-TBA - Powered by: Void Acoustics is a music venue in Madrid with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "ITACA V ANIVERSARIO WHIT Reitze, Miguel Rivas, Ana Sant & MORE" on Fri, 4 Dec 2026.
+TBA - Powered by: Void Acoustics is a music venue in Madrid with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "ITACA V ANIVERSARIO WHIT Reitze, Miguel Rivas, Ana Sant & MORE" on Fri, 4 Dec 2026.
 
 TBA - Powered by: Void Acoustics is a music venue in Madrid listed on soundcheck. 7 upcoming gigs, with line-ups including Justine Perry, Adrian Oblanca, Ali-Az and Ana Sant and 2 more. See dates, start times and who's playing.
 
@@ -16,4 +16,4 @@ TBA - Powered by: Void Acoustics is a music venue in Madrid listed on soundcheck
 | Sat, 20 Feb 2027 | Void Control x Sinergia | Brody (2), DC Salas, M. Freelance, NODRESSCODE, Sohrab, Sonic Selva, Varo (ES), enjundia94, scaruncho |
 | Sat, 8 May 2027 | Void Control VI: a chant of many voices  | Brody (2), M. Freelance, scaruncho |
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/tba-powered-by-void-acoustics/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/tba-powered-by-void-acoustics/)*

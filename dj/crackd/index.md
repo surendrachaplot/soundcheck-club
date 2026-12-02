@@ -1,6 +1,6 @@
 # CRACKD
 
-CRACKD is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at K-Bar Powiśle, Warsaw on Fri, 4 Dec 2026.
+CRACKD is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at K-Bar Powiśle, Warsaw on Fri, 4 Dec 2026.
 
 CRACKD is a techno and trance artist based in Poland, with 32 gigs on soundcheck across Krakow and Warsaw. Often billed alongside bolo, Abrew and Kobayashkn. Next up: K-Bar Powiśle, Warsaw on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ CRACKD is a techno and trance artist based in Poland, with 32 gigs on soundcheck
 
 bolo, Abrew, Kobayashkn
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/crackd/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/crackd/)*

@@ -1,6 +1,6 @@
 # Felix Reichelt
 
-Felix Reichelt is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 4 Dec 2026.
+Felix Reichelt is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 4 Dec 2026.
 
 Felix Reichelt is a techno and tech house artist based in Germany, with 99 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Brandenburg and 3 more. Often billed alongside Cat Vermillion, Ronny Luft and Kaminka Merel. Next up: Der Weiße Hase, Berlin on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Felix Reichelt is a techno and tech house artist based in Germany, with 99 gigs 
 
 Cat Vermillion, Ronny Luft, Kaminka Merel
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felixreichelt/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felixreichelt/)*

@@ -1,6 +1,6 @@
 # Naina
 
-Naina is a Jungle and Garage artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Fri, 18 Dec 2026.
+Naina is a Jungle and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Fri, 18 Dec 2026.
 
 Naina is a jungle and garage artist based in United Kingdom, with 28 gigs on soundcheck across Amsterdam, Bristol, Leeds and London and 4 more. Often billed alongside Janaway, Napes and SHERELLE. Next up: The Cause, London on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Naina is a jungle and garage artist based in United Kingdom, with 28 gigs on sou
 
 Janaway, Napes, SHERELLE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naina/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naina/)*

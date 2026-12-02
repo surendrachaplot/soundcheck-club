@@ -1,14 +1,14 @@
 # ISA
 
-ISA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Fri, 20 Nov 2026. Next at Golden Gate, Berlin on Fri, 27 Nov 2026.
+ISA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Phoenix Landing, Boston on Wed, 2 Dec 2026.
 
-ISA is a techno and house artist based in United States of America, with 28 gigs on soundcheck across Athens, Austin, Berlin and Copenhagen and 9 more. Often billed alongside Alec Sander, Aram and Ayebatonye. Next up: Golden Gate, Berlin on Fri 27 Nov.
+ISA is a techno and house artist based in United States of America, with 28 gigs on soundcheck across Athens, Austin, Berlin and Boston and 10 more. Often billed alongside Alec Sander, Aram and Ayebatonye. Next up: Phoenix Landing, Boston on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Golden Gate | Berlin |
+| Wed, 2 Dec 2026 | Phoenix Landing | Boston |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ ISA is a techno and house artist based in United States of America, with 28 gigs
 
 Alec Sander, Aram, Ayebatonye
 
-*Updated Fri, 20 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/isa/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/isa/)*

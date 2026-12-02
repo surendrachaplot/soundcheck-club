@@ -1,8 +1,8 @@
 # Kult
 
-Kult is a music venue in Belgrade with 19 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "KULT TALENTS" on Wed, 2 Dec 2026.
+Kult is a music venue in Belgrade with 21 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "KULT TALENTS" on Wed, 2 Dec 2026.
 
-Kult is a music venue in Belgrade listed on soundcheck. 19 upcoming gigs, with line-ups including all.me, Anna Wall, Bebé and Bonita and 2 more. See dates, start times and who's playing. Čumićevo sokače 3, 11000 Belgrade, Serbia.
+Kult is a music venue in Belgrade listed on soundcheck. 21 upcoming gigs, with line-ups including 7OGI, all.me, Anna Wall and Bebé and 2 more. See dates, start times and who's playing. Čumićevo sokače 3, 11000 Belgrade, Serbia.
 
 ## What's on
 
@@ -17,10 +17,10 @@ Kult is a music venue in Belgrade listed on soundcheck. 19 upcoming gigs, with l
 | Wed, 16 Dec 2026 | KULT TALENTS | LAFRO, Maschietto |
 | Sat, 19 Dec 2026 | KULT pres. Silicone Soul | Silicone Soul |
 | Wed, 23 Dec 2026 | KULT TALENTS | Stashha, Umique, Yellow Minute, cmic.akk |
-| Wed, 30 Dec 2026 | KULT TALENTS | Bebé, Bonita, MEILANI, Pehpeyh, Srđan Raković, Wrong Call, all.me |
+| Sat, 26 Dec 2026 | KULT x Dvica pres JAMIE 3:26 | 7OGI, Benjamin., Jamie 3:26 |
 
 ## Address
 
 Čumićevo sokače 3, 11000 Belgrade, Serbia, Belgrade
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/kult/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/kult/)*

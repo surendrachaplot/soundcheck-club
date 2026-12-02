@@ -1,14 +1,15 @@
 # limbic sis
 
-limbic sis is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kauz, Zurich on Fri, 11 Dec 2026.
+limbic sis is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kauz, Zurich on Fri, 11 Dec 2026.
 
-limbic sis is a house and techno artist based in Germany, with 68 gigs on soundcheck across Berlin, Cologne, Copenhagen and Hamburg and 15 more. Often billed alongside FRÆNZ:, DJ Eivissa and 0megavybe. Next up: Kauz, Zurich on Fri 11 Dec.
+limbic sis is a house and techno artist based in Germany, with 69 gigs on soundcheck across Berlin, Cologne, Copenhagen and Hamburg and 15 more. Often billed alongside FRÆNZ:, DJ Eivissa and 0megavybe. Next up: Kauz, Zurich on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Kauz | Zurich |
+| Thu, 31 Dec 2026 | RSO.BERLIN | Berlin |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ limbic sis is a house and techno artist based in Germany, with 68 gigs on soundc
 
 FRÆNZ:, DJ Eivissa, 0megavybe
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/limbicsis/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/limbicsis/)*

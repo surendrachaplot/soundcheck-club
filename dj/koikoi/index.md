@@ -1,6 +1,6 @@
 # KoiKoi
 
-KoiKoi is a Club and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cakeshop, Seoul on Fri, 11 Dec 2026.
+KoiKoi is a Club and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cakeshop, Seoul on Fri, 11 Dec 2026.
 
 KoiKoi is a club and baile funk artist based in South Korea, with 18 gigs on soundcheck across Seoul. Often billed alongside MAZE (KR), August and dayoung. Next up: Cakeshop, Seoul on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ KoiKoi is a club and baile funk artist based in South Korea, with 18 gigs on sou
 
 MAZE (KR), August (3), dayoung
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/koikoi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/koikoi/)*

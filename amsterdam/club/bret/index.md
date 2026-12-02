@@ -1,8 +1,8 @@
 # BRET
 
-BRET is a music venue in Amsterdam with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Kult Funktion" on Fri, 4 Dec 2026.
+BRET is a music venue in Amsterdam with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Kult Funktion" on Fri, 4 Dec 2026.
 
-BRET is a music venue in Amsterdam listed on soundcheck. 10 upcoming gigs, with line-ups including Maqossa, Carlos Valdes, Chico Rose and Cliffie Square and 2 more. See dates, start times and who's playing. Orlyplein 76, 1043 DP Amsterdam, Netherlands.
+BRET is a music venue in Amsterdam listed on soundcheck. 11 upcoming gigs, with line-ups including Maqossa, acidheaven, Bennet (DE) and Carlos Valdes and 2 more. See dates, start times and who's playing. Orlyplein 76, 1043 DP Amsterdam, Netherlands.
 
 ## What's on
 
@@ -14,13 +14,13 @@ BRET is a music venue in Amsterdam listed on soundcheck. 10 upcoming gigs, with 
 | Fri, 11 Dec 2026 | ØTTA HOTTIES Album Tour | Ketarina, Serafina, lizaliza, ØTTA |
 | Sat, 12 Dec 2026 | One Eye Witness | Evan Baggs, Hylke |
 | Sun, 13 Dec 2026 | Syntax Error x BRET: From Dub Til Dawn |  |
+| Sun, 13 Dec 2026 | Syntax Error x BRET: From Dub til Dawn (free) | Bennet (DE), Fais Le Beau, Parisienne, Terrakin, Vuur, acidheaven, ttyfal |
 | Fri, 18 Dec 2026 | Maat Sound | Hannecart, Morgan, Vinz Sosa |
 | Sun, 20 Dec 2026 | DEEP TISSUE X BRET | Chico Rose, Edson César, FAVELOUS, Joëlla Jackson, Lissy Lübeck, Maqossa, Paisley Jensen |
 | Sun, 27 Dec 2026 | Peek A Boo | VITO (UK) |
-| Fri, 29 Jan 2027 | Shonky (All Night Long) | Shonky |
 
 ## Address
 
 Orlyplein 76, 1043 DP Amsterdam, Netherlands, Amsterdam
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/bret/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/bret/)*

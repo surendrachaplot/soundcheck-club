@@ -1,6 +1,6 @@
 # Budino
 
-Budino is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Thu, 3 Dec 2026.
+Budino is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Thu, 3 Dec 2026.
 
 Budino is a house and techno artist based in Italy, with 182 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgrade and 51 more. Often billed alongside Gabrielle Kwarteng, Massimiliano Pagliara and Cormac. Next up: Factory Town, Miami on Thu 3 Dec.
 
@@ -29,4 +29,4 @@ Budino is a house and techno artist based in Italy, with 182 gigs on soundcheck 
 
 Gabrielle Kwarteng, Massimiliano Pagliara, Cormac
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/budino/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/budino/)*

@@ -1,6 +1,6 @@
 # K-SUKE
 
-K-SUKE is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Metro, Kyoto on Fri, 25 Dec 2026.
+K-SUKE is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Metro, Kyoto on Fri, 25 Dec 2026.
 
 K-SUKE is a deep house and house artist based in Japan, with 5 gigs on soundcheck across Kansai, Kyoto and Osaka. Often billed alongside Barbie Bertisch, Delonte Rivers and Hideyuki Tomita. Next up: Club Metro, Kyoto on Fri 25 Dec.
 
@@ -21,4 +21,4 @@ K-SUKE is a deep house and house artist based in Japan, with 5 gigs on soundchec
 
 Barbie Bertisch, Delonte Rivers, Hideyuki Tomita
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/k-suke/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/k-suke/)*

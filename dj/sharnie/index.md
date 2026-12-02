@@ -1,8 +1,8 @@
 # Sharnie
 
-Sharnie is a Bass and Garage artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ormside Projects, London on Fri, 4 Dec 2026.
+Sharnie is a Bass and Garage artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ormside Projects, London on Fri, 4 Dec 2026.
 
-Sharnie is a bass and garage artist based in United Kingdom, with 59 gigs on soundcheck across Birmingham, Bristol, Edinburgh and London and 4 more. Often billed alongside Axle, Beatrice M. and Bluetoof. Next up: Ormside Projects, London on Fri 4 Dec.
+Sharnie is a bass and garage artist based in United Kingdom, with 60 gigs on soundcheck across Birmingham, Bristol, Edinburgh and London and 4 more. Often billed alongside Axle, Beatrice M. and Main Phase. Next up: Ormside Projects, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Sharnie is a bass and garage artist based in United Kingdom, with 59 gigs on sou
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Ormside Projects | London |
 | Thu, 31 Dec 2026 | Colour Factory | London |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
@@ -24,6 +25,6 @@ Sharnie is a bass and garage artist based in United Kingdom, with 59 gigs on sou
 
 ## Shares bills with
 
-Axle, Beatrice M., Bluetoof
+Axle, Beatrice M., Main Phase
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sharnie/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sharnie/)*

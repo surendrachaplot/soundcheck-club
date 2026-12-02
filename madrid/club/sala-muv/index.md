@@ -1,6 +1,6 @@
 # Sala Muv
 
-Sala Muv is a music venue in Madrid with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "NEOTIKA: LAST DANCE OF THE YEAR" on Fri, 11 Dec 2026.
+Sala Muv is a music venue in Madrid with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "NEOTIKA: LAST DANCE OF THE YEAR" on Fri, 11 Dec 2026.
 
 Sala Muv is a music venue in Madrid listed on soundcheck. 4 upcoming gigs, with line-ups including ANDHRAY, BELCEBÚ, Naij and San Lopez and 1 more. See dates, start times and who's playing. Camino de las Hormigueras, 175.
 
@@ -17,4 +17,4 @@ Sala Muv is a music venue in Madrid listed on soundcheck. 4 upcoming gigs, with 
 
 Camino de las Hormigueras, 175, Madrid
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/sala-muv/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/sala-muv/)*

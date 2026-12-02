@@ -1,6 +1,6 @@
 # Slakthuset
 
-Slakthuset is a music venue in Stockholm with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "The Magician" on Fri, 18 Dec 2026.
+Slakthuset is a music venue in Stockholm with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "The Magician" on Fri, 18 Dec 2026.
 
 Slakthuset is a music venue in Stockholm listed on soundcheck. 2 upcoming gigs, with line-ups including Rikky Disco and The Magician. See dates, start times and who's playing. Slakthusgatan 6, 121 62 Johanneshov, Sweden.
 
@@ -15,4 +15,4 @@ Slakthuset is a music venue in Stockholm listed on soundcheck. 2 upcoming gigs, 
 
 Slakthusgatan 6, 121 62 Johanneshov, Sweden, Stockholm
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/stockholm/club/slakthuset/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/stockholm/club/slakthuset/)*

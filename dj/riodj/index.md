@@ -1,6 +1,6 @@
 # RIØ (DE)
 
-RIØ (DE) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Pimpernel, Munich on Wed, 9 Dec 2026.
+RIØ (DE) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pimpernel, Munich on Wed, 9 Dec 2026.
 
 RIØ (DE) is a house and techno artist based in Germany, with 32 gigs on soundcheck across Amsterdam, Belgrade, Berlin and Munich and 1 more. Often billed alongside Sarica, Seva Rosendorfer and Sub.Vision. Next up: Pimpernel, Munich on Wed 9 Dec.
 
@@ -25,4 +25,4 @@ RIØ (DE) is a house and techno artist based in Germany, with 32 gigs on soundch
 
 Sarica, Seva Rosendorfer, Sub.Vision
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/riodj/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/riodj/)*

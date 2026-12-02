@@ -1,8 +1,8 @@
 # Pepo
 
-Pepo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Narocz 13, Warsaw on Fri, 4 Dec 2026.
+Pepo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Narocz 13, Warsaw on Fri, 4 Dec 2026.
 
-Pepo is a techno and house artist, with 10 gigs on soundcheck across Amsterdam, London, Paris and Sofia and 2 more. Often billed alongside Dj Pacho b, HOLLY MOLLY (BY) and Peppou. Next up: Narocz 13, Warsaw on Fri 4 Dec.
+Pepo is a techno and house artist based in Bulgaria, with 10 gigs on soundcheck across Amsterdam, London, Paris and Sofia and 2 more. Often billed alongside Dj Pacho b, HOLLY MOLLY (BY) and Peppou. Next up: Narocz 13, Warsaw on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Pepo is a techno and house artist, with 10 gigs on soundcheck across Amsterdam, 
 
 Dj Pacho b, HOLLY MOLLY (BY), Peppou
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pepo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pepo/)*

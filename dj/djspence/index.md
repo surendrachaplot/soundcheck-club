@@ -1,8 +1,8 @@
 # DJ Spence
 
-DJ Spence is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Stereo, Montreal on Sat, 5 Dec 2026.
+DJ Spence is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Stereo, Montreal on Sat, 5 Dec 2026.
 
-DJ Spence is a techno and house artist based in Canada, with 47 gigs on soundcheck across Amsterdam, Berlin, Brussels and Krakow and 13 more. Often billed alongside DJ Frog, PLO Man and Excalibur. Next up: Stereo, Montreal on Sat 5 Dec.
+DJ Spence is a techno and house artist based in Canada, with 48 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 14 more. Often billed alongside DJ Frog, PLO Man and Excalibur. Next up: Stereo, Montreal on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ DJ Spence is a techno and house artist based in Canada, with 47 gigs on soundche
 | Sat, 5 Dec 2026 | Stereo | Montreal |
 | Sat, 5 Dec 2026 | Stereo | Montreal |
 | Fri, 1 Jan 2027 | TBA | Vancouver |
+| Thu, 11 Mar 2027 | Casa Montjuïc & Vall d'Hebron Olympic Pavilion | Barcelona |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ DJ Spence is a techno and house artist based in Canada, with 47 gigs on soundche
 
 DJ Frog, PLO Man, Excalibur
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djspence/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djspence/)*

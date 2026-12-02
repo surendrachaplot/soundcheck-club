@@ -1,6 +1,6 @@
 # Kabasa
 
-Kabasa is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Paloma, Berlin on Thu, 3 Dec 2026.
+Kabasa is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Paloma, Berlin on Thu, 3 Dec 2026.
 
 Kabasa is a house and techno artist based in United States of America, with 11 gigs on soundcheck across Berlin, Munich and Tokyo. Often billed alongside LION (DE), mojo and -AKARI-. Next up: Paloma, Berlin on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Kabasa is a house and techno artist based in United States of America, with 11 g
 
 LION (DE), mojo, -AKARI-
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kabasa/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kabasa/)*

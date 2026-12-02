@@ -1,6 +1,6 @@
 # PHIA
 
-PHIA is a House and Electro artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Shelter Amsterdam, Amsterdam on Thu, 31 Dec 2026.
+PHIA is a House and Electro artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Shelter Amsterdam, Amsterdam on Thu, 31 Dec 2026.
 
 PHIA is a house and electro artist based in Netherlands, with 77 gigs on soundcheck across Amsterdam, Budapest, Eindhoven and Liverpool and 3 more. Often billed alongside Fafi Abdel Nour, Lucky Done Gone and Tsepo. Next up: Shelter Amsterdam, Amsterdam on Thu 31 Dec.
 
@@ -27,4 +27,4 @@ PHIA is a house and electro artist based in Netherlands, with 77 gigs on soundch
 
 Fafi Abdel Nour, Lucky Done Gone, Tsepo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phia/)*

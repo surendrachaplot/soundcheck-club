@@ -1,14 +1,15 @@
 # CHKLTE
 
-CHKLTE is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Studio 615, Nashville on Sat, 12 Dec 2026.
+CHKLTE is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio 615, Nashville on Sat, 12 Dec 2026.
 
-CHKLTE is a house and minimal artist based in United States of America, with 138 gigs on soundcheck across Amsterdam, Athens, Atlanta and Auckland and 40 more. Often billed alongside David Berrie, Kev Gee and Brett Johnson. Next up: Studio 615, Nashville on Sat 12 Dec.
+CHKLTE is a house and minimal artist based in United States of America, with 139 gigs on soundcheck across Amsterdam, Athens, Atlanta and Auckland and 40 more. Often billed alongside David Berrie, Kev Gee and Brett Johnson. Next up: Studio 615, Nashville on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Studio 615 | Nashville |
+| Wed, 30 Dec 2026 | TBA | Auckland |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ CHKLTE is a house and minimal artist based in United States of America, with 138
 
 David Berrie, Kev Gee, Brett Johnson
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chklte/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chklte/)*

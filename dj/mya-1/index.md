@@ -1,14 +1,15 @@
 # Mya (1)
 
-Mya (1) is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Starlane Pizza Bar, London on Sat, 26 Dec 2026.
+Mya (1) is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Starlane Pizza Bar, London on Sat, 26 Dec 2026.
 
-Mya is a house and tech house artist based in United Kingdom, with 20 gigs on soundcheck across Amsterdam, Ibiza, London and Mallorca and 1 more. Often billed alongside Benji King, Phill de Janeiro and Jude Lenihan. Next up: Starlane Pizza Bar, London on Sat 26 Dec.
+Mya is a house and tech house artist based in United Kingdom, with 21 gigs on soundcheck across Amsterdam, Ibiza, London and Mallorca and 1 more. Often billed alongside Benji King, Phill de Janeiro and Jude Lenihan. Next up: Starlane Pizza Bar, London on Sat 26 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 26 Dec 2026 | Starlane Pizza Bar | London |
+| Tue, 29 Dec 2026 | 93 Feet East | London |
 | Fri, 30 Apr 2027 | TBA - Otherways Site, Mallorca | Mallorca |
 
 ## Recently played
@@ -26,4 +27,4 @@ Mya is a house and tech house artist based in United Kingdom, with 20 gigs on so
 
 Benji King, Phill de Janeiro, Jude Lenihan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mya-1/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mya-1/)*

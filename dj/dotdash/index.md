@@ -1,6 +1,6 @@
 # DotDash
 
-DotDash is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Crack Bellmer, Berlin on Sat, 12 Dec 2026.
+DotDash is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Crack Bellmer, Berlin on Sat, 12 Dec 2026.
 
 DotDash is a techno and house artist based in Poland, with 10 gigs on soundcheck across Berlin. Often billed alongside Bconscious, Gforty and Guido Iacovitti. Next up: Crack Bellmer, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ DotDash is a techno and house artist based in Poland, with 10 gigs on soundcheck
 
 Bconscious, Gforty, Guido Iacovitti
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dotdash/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dotdash/)*

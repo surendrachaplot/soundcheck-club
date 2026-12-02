@@ -1,6 +1,6 @@
-# Nye Tort & Xelva at Hotel Downtown Mexico
+# NYE TORT & Xelva at Hotel Downtown Mexico
 
-Nye Tort & Xelva at Hotel Downtown Mexico on Thu 31 Dec, Mexico City. 4 artists: B.Smile, Dj Dizam, Jilli P and The Bradley Way. Afrobeat and Reggaeton. See the line-up on soundcheck.
+NYE TORT & Xelva at Hotel Downtown Mexico on Thu 31 Dec, Mexico City. 4 artists: B.Smile, Dj Dizam, Jilli P and The Bradley Way. Afrobeat and Reggaeton. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

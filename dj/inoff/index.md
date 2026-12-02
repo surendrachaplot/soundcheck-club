@@ -1,14 +1,13 @@
 # INOFF
 
-INOFF is a House and Electronica artist with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Chica Club, Barcelona on Wed, 2 Dec 2026.
+INOFF is a House and Electronica artist with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sidecar, Barcelona on Sun, 6 Dec 2026.
 
-INOFF is a house and electronica artist based in Spain, with 36 gigs on soundcheck across Amsterdam and Barcelona. Often billed alongside Victor Hugo, Markuss and PINI. Next up: Chica Club, Barcelona on Wed 2 Dec.
+INOFF is a house and electronica artist based in Spain, with 35 gigs on soundcheck across Amsterdam and Barcelona. Often billed alongside Victor Hugo, Markuss and PINI. Next up: Sidecar, Barcelona on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Chica Club | Barcelona |
 | Sun, 6 Dec 2026 | Sidecar | Barcelona |
 | Wed, 9 Dec 2026 | Chica Club | Barcelona |
 | Wed, 16 Dec 2026 | Chica Club | Barcelona |
@@ -35,4 +34,4 @@ INOFF is a house and electronica artist based in Spain, with 36 gigs on soundche
 
 Victor Hugo, Markuss, PINI
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inoff/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inoff/)*

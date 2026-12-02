@@ -1,6 +1,6 @@
 # MOIA
 
-MOIA is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ÆDEN, Berlin on Sat, 30 Jan 2027.
+MOIA is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Sat, 30 Jan 2027.
 
 MOIA is a techno and industrial artist based in Germany, with 70 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 31 more. Often billed alongside Acierate, CARAVEL and Cloudy. Next up: ÆDEN, Berlin on Sat 30 Jan.
 
@@ -25,4 +25,4 @@ MOIA is a techno and industrial artist based in Germany, with 70 gigs on soundch
 
 Acierate, CARAVEL, Cloudy
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moia/)*

@@ -1,6 +1,6 @@
 # Steve Challier
 
-Steve Challier is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kater, Berlin on Thu, 10 Dec 2026.
+Steve Challier is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kater, Berlin on Thu, 10 Dec 2026.
 
 Steve Challier is a techno and house artist based in Germany, with 43 gigs on soundcheck across Berlin, Hamburg, Netherlands and New York City and 1 more. Often billed alongside Britta Arnold, Mira and Chris Schwarzwälder. Next up: Kater, Berlin on Thu 10 Dec.
 
@@ -27,4 +27,4 @@ Steve Challier is a techno and house artist based in Germany, with 43 gigs on so
 
 Britta Arnold, Mira, Chris Schwarzwälder
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stevechallier/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stevechallier/)*

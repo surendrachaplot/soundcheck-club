@@ -1,6 +1,6 @@
 # Odd (MY)
 
-Odd (MY) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Pisco Bar, Kuala Lumpur on Fri, 4 Dec 2026.
+Odd (MY) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pisco Bar, Kuala Lumpur on Fri, 4 Dec 2026.
 
 Odd (MY) is a techno and house artist based in Malaysia, with 50 gigs on soundcheck across Kuala Lumpur. Often billed alongside Alam, Meliha and JonnyVicious. Next up: Pisco Bar, Kuala Lumpur on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Odd (MY) is a techno and house artist based in Malaysia, with 50 gigs on soundch
 
 Alam, Meliha, JonnyVicious
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/odd-my/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/odd-my/)*

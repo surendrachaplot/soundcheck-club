@@ -1,14 +1,15 @@
 # H-Foundation
 
-H-Foundation is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Paraiso Estereo, Miami on Sat, 5 Dec 2026.
+H-Foundation is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Paraiso Estereo, Miami on Sat, 5 Dec 2026.
 
-H-Foundation is a house and tech house artist based in United States of America, with 17 gigs on soundcheck across Amsterdam, Chicago, Croatia and Denver and 8 more. Often billed alongside Gabrielle Kwarteng, Halo Varga and Hipp-e. Next up: Paraiso Estereo, Miami on Sat 5 Dec.
+H-Foundation is a house and tech house artist based in United States of America, with 18 gigs on soundcheck across Amsterdam, Chicago, Croatia and Denver and 8 more. Often billed alongside Gabrielle Kwarteng, HALO and Hipp-e. Next up: Paraiso Estereo, Miami on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Paraiso Estereo | Miami |
+| Sat, 5 Dec 2026 | T Bag Records | Miami |
 | Sat, 30 Jan 2027 | Kapsule | Liverpool |
 | Sat, 30 Jan 2027 | Mint XL | Leeds |
 | Thu, 26 Aug 2027 | The Garden Tisno | Croatia |
@@ -26,6 +27,6 @@ H-Foundation is a house and tech house artist based in United States of America,
 
 ## Shares bills with
 
-Gabrielle Kwarteng, Halo Varga, Hipp-e
+Gabrielle Kwarteng, HALO, Hipp-e
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hfoundation/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hfoundation/)*

@@ -1,13 +1,14 @@
 # Brody (2)
 
-Brody (2) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Powered by: Void Acoustics, Madrid on Sat, 20 Feb 2027.
+Brody (2) is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at High Club Room, Madrid on Sat, 5 Dec 2026.
 
-Brody is a techno and house artist based in Spain, with 9 gigs on soundcheck across Madrid. Often billed alongside M. Freelance, ESSTI and scaruncho. Next up: TBA - Powered by: Void Acoustics, Madrid on Sat 20 Feb.
+Brody is a techno and house artist based in Spain, with 10 gigs on soundcheck across Madrid. Often billed alongside M. Freelance, ESSTI and frankydrama. Next up: High Club Room, Madrid on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | High Club Room | Madrid |
 | Sat, 20 Feb 2027 | TBA - Powered by: Void Acoustics | Madrid |
 | Sat, 8 May 2027 | TBA - Powered by: Void Acoustics | Madrid |
 
@@ -23,6 +24,6 @@ Brody is a techno and house artist based in Spain, with 9 gigs on soundcheck acr
 
 ## Shares bills with
 
-M. Freelance, ESSTI, scaruncho
+M. Freelance, ESSTI, frankydrama
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brody-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brody-2/)*

@@ -1,6 +1,6 @@
 # Sirrey
 
-Sirrey is a Jazz and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Grub Records, Sheffield on Fri, 4 Dec 2026.
+Sirrey is a Jazz and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Grub Records, Sheffield on Fri, 4 Dec 2026.
 
 Sirrey is a jazz and funk / soul artist based in United Kingdom, with 53 gigs on soundcheck across Berlin, Manchester and Sheffield. Often billed alongside Just Benedict, Nonna Fab and Joi La Frique. Next up: Grub Records, Sheffield on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Sirrey is a jazz and funk / soul artist based in United Kingdom, with 53 gigs on
 
 Just Benedict, Nonna Fab, Joi La Frique
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sirrey/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sirrey/)*

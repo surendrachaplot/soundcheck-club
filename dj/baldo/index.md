@@ -1,6 +1,6 @@
 # Baldo
 
-Baldo is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Madrid on Sat, 5 Dec 2026.
+Baldo is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Madrid on Sat, 5 Dec 2026.
 
 Baldo is a house and acid artist based in Spain, with 97 gigs on soundcheck across Bali, Bangkok, Barcelona and Belgrade and 27 more. Often billed alongside Benjamin Fröhlich, Felipe Valenzuela and Al Jones. Next up: TBA, Madrid on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Baldo is a house and acid artist based in Spain, with 97 gigs on soundcheck acro
 
 Benjamin Fröhlich, Felipe Valenzuela, Al Jones
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baldo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baldo/)*

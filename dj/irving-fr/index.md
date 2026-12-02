@@ -1,6 +1,6 @@
 # irving
 
-irving is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Holy Home, Munich on Fri, 4 Dec 2026.
+irving is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Holy Home, Munich on Fri, 4 Dec 2026.
 
 irving is a house and tech house artist based in France, with 4 gigs on soundcheck across Munich and Paris. Often billed alongside Andi Britz, Angel K and Karl B.. Next up: Holy Home, Munich on Fri 4 Dec.
 
@@ -20,4 +20,4 @@ irving is a house and tech house artist based in France, with 4 gigs on soundche
 
 Andi Britz, Angel K, Karl B.
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/irving-fr/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/irving-fr/)*

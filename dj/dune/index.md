@@ -1,6 +1,6 @@
 # Dune
 
-Dune is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bangkok Island, Bangkok on Wed, 16 Dec 2026.
+Dune is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bangkok Island, Bangkok on Wed, 16 Dec 2026.
 
 Dune is a techno and house artist based in United States of America, with 31 gigs on soundcheck across Antwerp, Bangkok, Miami and New York City. Often billed alongside Enssembl, Jordi Iven and NURAN. Next up: Bangkok Island, Bangkok on Wed 16 Dec.
 
@@ -25,4 +25,4 @@ Dune is a techno and house artist based in United States of America, with 31 gig
 
 Enssembl, Jordi Iven, NURAN
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dune/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dune/)*

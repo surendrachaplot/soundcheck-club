@@ -1,8 +1,8 @@
 # fabric
 
-fabric is a music venue in London with 30 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "FABRICLIVE X DEEP MEDi 20: Mala, Kahn & Neek, Channel One, Dubkasm, Kundarini B2B Breakfake " on Fri, 4 Dec 2026.
+fabric is a music venue in London with 32 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "FABRICLIVE X DEEP MEDi 20: Mala, Kahn & Neek, Channel One, Dubkasm, Kundarini B2B Breakfake " on Fri, 4 Dec 2026.
 
-fabric is a music venue in London listed on soundcheck. 30 upcoming gigs, with line-ups including 2 Bad Mice, Mariiin, AAT (NL) and Ady Toledano and 2 more. See dates, start times and who's playing. 77a Charterhouse St; Clerkenwell; London EC1M 6HJ; United Kingdom.
+fabric is a music venue in London listed on soundcheck. 32 upcoming gigs, with line-ups including 2 Bad Mice, Mariiin, AAT (NL) and Ady Toledano and 2 more. See dates, start times and who's playing. 77a Charterhouse St; Clerkenwell; London EC1M 6HJ; United Kingdom.
 
 ## What's on
 
@@ -23,4 +23,4 @@ fabric is a music venue in London listed on soundcheck. 30 upcoming gigs, with l
 
 77a Charterhouse St; Clerkenwell; London EC1M 6HJ; United Kingdom, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/fabric/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/fabric/)*

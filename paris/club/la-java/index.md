@@ -1,6 +1,6 @@
 # La Java
 
-La Java is a music venue in Paris with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Tessitta, Nina Baby, Mme Comtesse & Tbd: Soundsystems" on Thu, 3 Dec 2026.
+La Java is a music venue in Paris with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Tessitta, Nina Baby, Mme Comtesse & Tbd: Soundsystems" on Thu, 3 Dec 2026.
 
 La Java is a music venue in Paris listed on soundcheck. 9 upcoming gigs, with line-ups including 4000 Hz, Archie Hamilton, Asaya and Herr Krank and 2 more. See dates, start times and who's playing. 105 rue du faubourg du Temple; 75010; Paris; France.
 
@@ -22,4 +22,4 @@ La Java is a music venue in Paris listed on soundcheck. 9 upcoming gigs, with li
 
 105 rue du faubourg du Temple; 75010; Paris; France, Paris
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/la-java/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/la-java/)*

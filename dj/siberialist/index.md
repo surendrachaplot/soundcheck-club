@@ -1,6 +1,6 @@
 # Siberialist
 
-Siberialist is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OCZKI, Warsaw on Sat, 12 Dec 2026.
+Siberialist is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OCZKI, Warsaw on Sat, 12 Dec 2026.
 
 Siberialist is a bass and techno artist based in Poland, with 10 gigs on soundcheck across Krakow, Poznan, Warsaw and Wroclaw. Often billed alongside DiV4, Donija and DJ SHOUT. Next up: OCZKI, Warsaw on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Siberialist is a bass and techno artist based in Poland, with 10 gigs on soundch
 
 DiV4, Donija, DJ SHOUT
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/siberialist/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/siberialist/)*

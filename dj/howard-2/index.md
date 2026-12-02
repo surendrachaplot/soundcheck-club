@@ -1,6 +1,6 @@
 # howard music
 
-howard music is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 囲 -Kakoi-, Tokyo on Sat, 12 Dec 2026.
+howard music is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 囲 -Kakoi-, Tokyo on Sat, 12 Dec 2026.
 
 howard music is a house and tech house artist based in Japan, with 8 gigs on soundcheck across Tokyo. Often billed alongside DJ ISE, Ayana Pattra and HIROKI ASANO. Next up: 囲 -Kakoi-, Tokyo on Sat 12 Dec.
 
@@ -24,4 +24,4 @@ howard music is a house and tech house artist based in Japan, with 8 gigs on sou
 
 DJ ISE, Ayana Pattra, HIROKI ASANO
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/howard-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/howard-2/)*

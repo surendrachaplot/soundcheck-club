@@ -1,6 +1,6 @@
 # DTM Funk
 
-DTM Funk is a House and Funk / Soul artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ampere, Antwerp on Thu, 31 Dec 2026.
+DTM Funk is a House and Funk / Soul artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ampere, Antwerp on Thu, 31 Dec 2026.
 
 DTM Funk is a house and funk / soul artist based in Belgium, with 92 gigs on soundcheck across Amsterdam, Antwerp, Bali and Berlin and 12 more. Often billed alongside AliA, Errol and Lefto Early Bird. Next up: Ampere, Antwerp on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ DTM Funk is a house and funk / soul artist based in Belgium, with 92 gigs on sou
 
 AliA, Errol, Lefto Early Bird
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dtmfunk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dtmfunk/)*

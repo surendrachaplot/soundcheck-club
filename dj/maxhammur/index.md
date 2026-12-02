@@ -1,6 +1,6 @@
 # Max Hammur
 
-Max Hammur is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bar Temp., Bangkok on Thu, 3 Dec 2026.
+Max Hammur is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Temp., Bangkok on Thu, 3 Dec 2026.
 
 Max Hammur is a disco and house artist based in United Kingdom, with 42 gigs on soundcheck across Bangkok, Edinburgh, Glasgow and Melbourne and 1 more. Often billed alongside Bandolier, David Barbarossa and Merchant. Next up: Bar Temp., Bangkok on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Max Hammur is a disco and house artist based in United Kingdom, with 42 gigs on 
 
 Bandolier, David Barbarossa, Merchant
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxhammur/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxhammur/)*

@@ -1,6 +1,6 @@
 # Maison Dio Tallinn
 
-Maison Dio Tallinn is a music venue in Tallinn with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "DIO INVITES · :DARREN" on Sat, 5 Dec 2026.
+Maison Dio Tallinn is a music venue in Tallinn with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "DIO INVITES · :DARREN" on Sat, 5 Dec 2026.
 
 Maison Dio Tallinn is a music venue in Tallinn listed on soundcheck. 3 upcoming gigs. See dates, start times and who's playing. Tallinn, 10143, Rävala pst 12, Harjumaakond, Estonia.
 
@@ -16,4 +16,4 @@ Maison Dio Tallinn is a music venue in Tallinn listed on soundcheck. 3 upcoming 
 
 Tallinn, 10143, Rävala pst 12, Harjumaakond, Estonia, Tallinn
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tallinn/club/maison-dio-tallinn/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tallinn/club/maison-dio-tallinn/)*

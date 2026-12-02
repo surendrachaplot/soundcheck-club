@@ -1,14 +1,15 @@
 # Kiernan Laveaux
 
-Kiernan Laveaux is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Doop, Shanghai on Sat, 5 Dec 2026.
+Kiernan Laveaux is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Doop, Shanghai on Sat, 5 Dec 2026.
 
-Kiernan Laveaux is a techno and house artist based in United States of America, with 177 gigs on soundcheck across Amsterdam, Atlanta, Baltimore and Barcelona and 32 more. Often billed alongside ADAB, Malzof and CCL. Next up: Doop, Shanghai on Sat 5 Dec.
+Kiernan Laveaux is a techno and house artist based in United States of America, with 178 gigs on soundcheck across Amsterdam, Atlanta, Baltimore and Barcelona and 32 more. Often billed alongside ADAB, Malzof and CCL. Next up: Doop, Shanghai on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Doop | Shanghai |
+| Thu, 17 Dec 2026 | The Sound Lounge at Percy | Philadelphia |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Kiernan Laveaux is a techno and house artist based in United States of America, 
 
 ADAB, Malzof, CCL
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kiernanlaveaux/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kiernanlaveaux/)*

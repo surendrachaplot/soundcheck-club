@@ -1,6 +1,6 @@
 # The Volley Leith
 
-The Volley Leith is a music venue in Edinburgh with 1 upcoming gig listed on soundcheck as of Sat, 28 Nov 2026. The next is "Volley Saturdays" on Sat, 28 Nov 2026.
+The Volley Leith is a music venue in Edinburgh with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Volley Boxing Day with Marinello Studio" on Sat, 26 Dec 2026.
 
 The Volley Leith is a music venue in Edinburgh listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. 180 Leith Walk, Edinburgh EH6 5EA.
 
@@ -8,10 +8,10 @@ The Volley Leith is a music venue in Edinburgh listed on soundcheck. 1 upcoming 
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Volley Saturdays |  |
+| Sat, 26 Dec 2026 | Volley Boxing Day with Marinello Studio |  |
 
 ## Address
 
 180 Leith Walk, Edinburgh EH6 5EA, Edinburgh
 
-*Updated Sat, 28 Nov 2026 · source: [soundcheck](https://soundcheck.club/edinburgh/club/the-volley-leith/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/edinburgh/club/the-volley-leith/)*

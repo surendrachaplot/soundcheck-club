@@ -1,6 +1,6 @@
 # Krl Mx
 
-Krl Mx is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tama, Poznan on Thu, 31 Dec 2026.
+Krl Mx is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tama, Poznan on Thu, 31 Dec 2026.
 
 Krl Mx is a techno and trance artist based in France, with 147 gigs on soundcheck across Amsterdam, Barcelona, Basel and Beijing and 48 more. Often billed alongside Cassie Raptor, Shlømo and CALLUSH. Next up: Tama, Poznan on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Krl Mx is a techno and trance artist based in France, with 147 gigs on soundchec
 
 Cassie Raptor, Shlømo, CALLUSH
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krlmx/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krlmx/)*

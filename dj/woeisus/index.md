@@ -1,6 +1,6 @@
 # WOE is us
 
-WOE is us is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at People's Leisure Club, Edinburgh on Sat, 12 Dec 2026.
+WOE is us is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at People's Leisure Club, Edinburgh on Sat, 12 Dec 2026.
 
 WOE is us is a house and electronica artist based in United Kingdom, with 7 gigs on soundcheck across Edinburgh. Often billed alongside DJ LG, Dani Sonder and Davie Miller. Next up: People's Leisure Club, Edinburgh on Sat 12 Dec.
 
@@ -23,4 +23,4 @@ WOE is us is a house and electronica artist based in United Kingdom, with 7 gigs
 
 DJ LG, Dani Sonder, Davie Miller
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/woeisus/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/woeisus/)*

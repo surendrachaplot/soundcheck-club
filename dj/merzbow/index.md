@@ -1,6 +1,6 @@
 # Merzbow
 
-Merzbow is a Noise and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Spotify O-EAST, Tokyo on Thu, 14 Jan 2027.
+Merzbow is a Noise and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Spotify O-EAST, Tokyo on Thu, 14 Jan 2027.
 
 Merzbow is a noise and experimental artist based in Japan, with 15 gigs on soundcheck across Belgrade, Berlin, Brisbane and Brussels and 6 more. Often billed alongside Lawrence English, 69DB and 7e. Next up: Spotify O-EAST, Tokyo on Thu 14 Jan.
 
@@ -25,4 +25,4 @@ Merzbow is a noise and experimental artist based in Japan, with 15 gigs on sound
 
 Lawrence English, 69DB, 7e
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/merzbow/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/merzbow/)*

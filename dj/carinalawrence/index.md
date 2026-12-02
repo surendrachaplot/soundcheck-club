@@ -1,6 +1,6 @@
 # Carina Lawrence
 
-Carina Lawrence is a Progressive House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at E1, London on Fri, 12 Feb 2027.
+Carina Lawrence is a Progressive House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at E1, London on Fri, 12 Feb 2027.
 
 Carina Lawrence is a progressive house and techno artist based in Australia, with 69 gigs on soundcheck across Brighton, Bristol, London and Los Angeles and 6 more. Often billed alongside Innerstice, Jesabel and Redfreya. Next up: E1, London on Fri 12 Feb.
 
@@ -26,4 +26,4 @@ Carina Lawrence is a progressive house and techno artist based in Australia, wit
 
 Innerstice, Jesabel, Redfreya
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carinalawrence/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carinalawrence/)*

@@ -1,8 +1,8 @@
 # angelboy
 
-angelboy is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fitzroy, Berlin on Fri, 4 Dec 2026.
+angelboy is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fitzroy, Berlin on Fri, 4 Dec 2026.
 
-angelboy is a techno and house artist based in Netherlands, with 122 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cologne and 16 more. Often billed alongside Slimfit, DIORA and Lola Edo. Next up: Fitzroy, Berlin on Fri 4 Dec.
+angelboy is a techno and house artist based in Netherlands, with 123 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cologne and 16 more. Often billed alongside Slimfit, DIORA and TWIENA. Next up: Fitzroy, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ angelboy is a techno and house artist based in Netherlands, with 122 gigs on sou
 | Fri, 4 Dec 2026 | Fitzroy | Berlin |
 | Fri, 11 Dec 2026 | RADION | Amsterdam |
 | Sat, 19 Dec 2026 | Inter-City | The Hague |
+| Thu, 31 Dec 2026 | Karmen Camina | Strasbourg |
 
 ## Recently played
 
@@ -25,6 +26,6 @@ angelboy is a techno and house artist based in Netherlands, with 122 gigs on sou
 
 ## Shares bills with
 
-Slimfit, DIORA, Lola Edo
+Slimfit, DIORA, TWIENA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/angelboy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/angelboy/)*

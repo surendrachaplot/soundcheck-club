@@ -1,6 +1,6 @@
 # Shingo Nakamura
 
-Shingo Nakamura is a Progressive House and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Yodo Groove (Yodobashi Ikebukuro), Tokyo on Sat, 12 Dec 2026.
+Shingo Nakamura is a Progressive House and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Yodo Groove (Yodobashi Ikebukuro), Tokyo on Sat, 12 Dec 2026.
 
 Shingo Nakamura is a progressive house and trance artist based in Japan, with 61 gigs on soundcheck across Boston, Houston, Leeds and London and 13 more. Often billed alongside Conures (DJ Tokunaga), DJ NECO and YOSHIMASA. Next up: Yodo Groove (Yodobashi Ikebukuro), Tokyo on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Shingo Nakamura is a progressive house and trance artist based in Japan, with 61
 
 Conures (DJ Tokunaga), DJ NECO, YOSHIMASA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shingonakamura/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shingonakamura/)*

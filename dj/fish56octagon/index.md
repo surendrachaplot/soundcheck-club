@@ -1,6 +1,6 @@
 # Fish56Octagon
 
-Fish56Octagon is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mint Warehouse, Leeds on Fri, 4 Dec 2026.
+Fish56Octagon is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mint Warehouse, Leeds on Fri, 4 Dec 2026.
 
 Fish56Octagon is a house and techno artist based in United Kingdom, with 77 gigs on soundcheck across Adelaide, Amsterdam, Austria and Bangalore and 31 more. Often billed alongside Badger (UK), Ben Hemsley and 4am Kru. Next up: Mint Warehouse, Leeds on Fri 4 Dec.
 
@@ -32,4 +32,4 @@ Fish56Octagon is a house and techno artist based in United Kingdom, with 77 gigs
 
 Badger (UK), Ben Hemsley, 4am Kru
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fish56octagon/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fish56octagon/)*

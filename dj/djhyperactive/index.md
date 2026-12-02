@@ -1,8 +1,8 @@
 # DJ Hyperactive
 
-DJ Hyperactive is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Michigan on Fri, 4 Dec 2026.
+DJ Hyperactive is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Michigan on Fri, 4 Dec 2026.
 
-DJ Hyperactive is a techno and house artist based in United States of America, with 114 gigs on soundcheck across Amsterdam, Austin, Chicago and Detroit and 11 more. Often billed alongside Truncate, Brenda and Dru Ruiz. Next up: TBA, Michigan on Fri 4 Dec.
+DJ Hyperactive is a techno and house artist based in United States of America, with 115 gigs on soundcheck across Amsterdam, Austin, Chicago and Detroit and 11 more. Often billed alongside Truncate, Brenda and Dru Ruiz. Next up: TBA, Michigan on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ DJ Hyperactive is a techno and house artist based in United States of America, w
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | TBA | Michigan |
 | Fri, 4 Dec 2026 | Marble Bar | Detroit |
+| Sat, 5 Dec 2026 | smartbar | Chicago |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ DJ Hyperactive is a techno and house artist based in United States of America, w
 
 Truncate, Brenda, Dru Ruiz
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhyperactive/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhyperactive/)*

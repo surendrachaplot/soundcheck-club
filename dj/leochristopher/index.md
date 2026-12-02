@@ -1,6 +1,6 @@
 # Leo Christopher
 
-Leo Christopher is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tide Nightclub, Brighton on Sat, 12 Dec 2026.
+Leo Christopher is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tide Nightclub, Brighton on Sat, 12 Dec 2026.
 
 Leo Christopher is a house and deep house artist based in United Kingdom, with 19 gigs on soundcheck across Brighton and London. Often billed alongside Obester, Jake Nash and Oliver Molina. Next up: Tide Nightclub, Brighton on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Leo Christopher is a house and deep house artist based in United Kingdom, with 1
 
 Obester, Jake Nash, Oliver Molina
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leochristopher/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leochristopher/)*

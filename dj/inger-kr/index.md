@@ -1,6 +1,6 @@
 # Inger
 
-Inger is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Modeci, Seoul on Sat, 5 Dec 2026.
+Inger is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Modeci, Seoul on Sat, 5 Dec 2026.
 
 Inger is a techno and house artist based in South Korea, with 111 gigs on soundcheck across Seoul. Often billed alongside Zorba, chukimaandal and OYYMMIT. Next up: Modeci, Seoul on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Inger is a techno and house artist based in South Korea, with 111 gigs on soundc
 
 Zorba, chukimaandal, OYYMMIT
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inger-kr/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inger-kr/)*

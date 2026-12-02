@@ -1,6 +1,6 @@
 # BARROSKINI
 
-BARROSKINI is a Baile Funk and Reggaeton artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Garage Noord, Amsterdam on Sat, 5 Dec 2026.
+BARROSKINI is a Baile Funk and Reggaeton artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Garage Noord, Amsterdam on Sat, 5 Dec 2026.
 
 BARROSKINI is a baile funk and reggaeton artist based in Netherlands, with 24 gigs on soundcheck across Amsterdam and Rotterdam. Often billed alongside DIORA, angelboy and Slimfit. Next up: Garage Noord, Amsterdam on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ BARROSKINI is a baile funk and reggaeton artist based in Netherlands, with 24 gi
 
 DIORA, angelboy, Slimfit
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/barroskini/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/barroskini/)*

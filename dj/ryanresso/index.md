@@ -1,8 +1,8 @@
 # Ryan Resso
 
-Ryan Resso is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Loft, Manchester on Sat, 5 Dec 2026.
+Ryan Resso is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Loft, Manchester on Sat, 5 Dec 2026.
 
-Ryan Resso is a house and tech house artist based in United Kingdom, with 100 gigs on soundcheck across Amsterdam, Barcelona, Birmingham and Brighton and 15 more. Often billed alongside Chopper (UK), Stef Davidse and FINKY. Next up: The Loft, Manchester on Sat 5 Dec.
+Ryan Resso is a house and tech house artist based in United Kingdom, with 101 gigs on soundcheck across Amsterdam, Barcelona, Birmingham and Brighton and 15 more. Often billed alongside Chopper (UK), Stef Davidse and FINKY. Next up: The Loft, Manchester on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Ryan Resso is a house and tech house artist based in United Kingdom, with 100 gi
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | The Loft | Manchester |
 | Sat, 12 Dec 2026 | Lab11 | Birmingham |
+| Fri, 18 Dec 2026 | The Cut | Newcastle |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Ryan Resso is a house and tech house artist based in United Kingdom, with 100 gi
 
 Chopper (UK), Stef Davidse, FINKY
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryanresso/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryanresso/)*

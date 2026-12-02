@@ -1,14 +1,15 @@
 # Salma Rosa
 
-Salma Rosa is a Techno and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
+Salma Rosa is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
 
-Salma Rosa is a techno and baile funk artist based in Italy, with 38 gigs on soundcheck across Antwerp, Basel, Berlin and Lyon and 3 more. Often billed alongside Jonnnah, Farah and Lisa More. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
+Salma Rosa is a techno and electro artist based in Italy, with 39 gigs on soundcheck across Antwerp, Basel, Berlin and Lyon and 3 more. Often billed alongside Jonnnah, Farah and Lisa More. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 9 Dec 2026 | TBA - Lyon - Confluence | Lyon |
+| Fri, 11 Dec 2026 | Le Sucre | Lyon |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Salma Rosa is a techno and baile funk artist based in Italy, with 38 gigs on sou
 
 Jonnnah, Farah (2), Lisa More
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salmarosa/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salmarosa/)*

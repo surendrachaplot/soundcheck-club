@@ -1,6 +1,6 @@
 # Robert Owens
 
-Robert Owens is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ex Base, Naples on Sun, 6 Dec 2026.
+Robert Owens is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ex Base, Naples on Sun, 6 Dec 2026.
 
 Robert Owens is a house and techno artist based in United States of America, with 101 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 18 more. Often billed alongside Frankie Flowerz, Mad Shivers and Philippe Autuori. Next up: ex Base, Naples on Sun 6 Dec.
 
@@ -27,4 +27,4 @@ Robert Owens is a house and techno artist based in United States of America, wit
 
 Frankie Flowerz, Mad Shivers, Philippe Autuori
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robertowens/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robertowens/)*

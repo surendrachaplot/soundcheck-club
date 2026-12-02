@@ -1,6 +1,6 @@
 # rxdazn
 
-rxdazn is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Speakerbox, Bangkok on Fri, 18 Dec 2026.
+rxdazn is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Speakerbox, Bangkok on Fri, 18 Dec 2026.
 
 rxdazn is a club and bass artist based in France, with 5 gigs on soundcheck across Bangkok, Chengdu, Paris and Shanghai. Often billed alongside Amnesia Scanner, Bo Yin and Club Mascot. Next up: Speakerbox, Bangkok on Fri 18 Dec.
 
@@ -21,4 +21,4 @@ rxdazn is a club and bass artist based in France, with 5 gigs on soundcheck acro
 
 Amnesia Scanner, Bo Yin, Club Mascot
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rxdazn/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rxdazn/)*

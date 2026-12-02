@@ -1,13 +1,14 @@
 # Cabanne
 
-Cabanne is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Fri, 1 Jan 2027.
+Cabanne is a House and Minimal artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Matiz, Sao Paulo on Fri, 4 Dec 2026.
 
-Cabanne is a house and minimal artist based in France, with 78 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 36 more. Often billed alongside Rhadoo, Lowris and Cesar Merveille. Next up: Seaseaclub Barcelona, Barcelona on Fri 1 Jan.
+Cabanne is a house and minimal artist based in France, with 79 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 37 more. Often billed alongside Rhadoo, Lowris and Cesar Merveille. Next up: Matiz, Sao Paulo on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Matiz | Sao Paulo |
 | Fri, 1 Jan 2027 | Seaseaclub Barcelona | Barcelona |
 | Fri, 1 Jan 2027 | TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona | Barcelona |
 | Thu, 26 Aug 2027 | The Garden Tisno | Croatia |
@@ -27,4 +28,4 @@ Cabanne is a house and minimal artist based in France, with 78 gigs on soundchec
 
 Rhadoo, Lowris, Cesar Merveille
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cabanne/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cabanne/)*

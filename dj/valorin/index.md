@@ -1,0 +1,28 @@
+# Valorin
+
+Valorin is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nordstern, Basel on Fri, 8 Jan 2027.
+
+Valorin is a techno and trance artist based in United Kingdom, with 10 gigs on soundcheck across Basel, Berlin, London and Zurich. Often billed alongside 4NOUK, Acid Asian and Après. Next up: Nordstern, Basel on Fri 8 Jan.
+
+## Upcoming shows
+
+| Date | Venue | City |
+| --- | --- | --- |
+| Fri, 8 Jan 2027 | Nordstern | Basel |
+
+## Recently played
+
+- Nordstern, Basel · Fri, 23 Oct 2026
+- OST, Berlin · Fri, 17 Jul 2026
+- Supermarket, Zurich · Fri, 13 Mar 2026
+- Nordstern, Basel · Thu, 25 Dec 2025
+- Nordstern, Basel · Fri, 24 Oct 2025
+- Nordstern, Basel · Fri, 29 Aug 2025
+- Nordstern, Basel · Wed, 28 May 2025
+- Elysia, Basel · Fri, 10 Jan 2025
+
+## Shares bills with
+
+4NOUK, Acid Asian, Après
+
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/valorin/)*

@@ -1,6 +1,6 @@
 # Addy
 
-Addy is a Tech House and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Longshots Shooting and Social, Toronto on Sat, 12 Dec 2026.
+Addy is a Tech House and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Longshots Shooting and Social, Toronto on Sat, 12 Dec 2026.
 
 Addy is a tech house and house artist based in Canada, with 103 gigs on soundcheck across Montreal and Toronto. Often billed alongside Manzone & Strong, Tyler Hill and TAKiN. Next up: Longshots Shooting and Social, Toronto on Sat 12 Dec.
 
@@ -28,4 +28,4 @@ Addy is a tech house and house artist based in Canada, with 103 gigs on soundche
 
 Manzone & Strong, Tyler Hill, TAKiN
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/addy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/addy/)*

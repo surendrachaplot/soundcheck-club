@@ -1,14 +1,15 @@
 # Cassy
 
-Cassy is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at fabric, London on Sat, 5 Dec 2026.
+Cassy is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at fabric, London on Sat, 5 Dec 2026.
 
-Cassy is a house and techno artist based in United Kingdom, with 189 gigs on soundcheck across Amsterdam, Bali, Baltimore and Barcelona and 59 more. Often billed alongside Carlos Valdes, Konstantin and Anja Schneider. Next up: fabric, London on Sat 5 Dec.
+Cassy is a house and techno artist based in United Kingdom, with 190 gigs on soundcheck across Amsterdam, Bali, Baltimore and Barcelona and 59 more. Often billed alongside Carlos Valdes, Konstantin and Anja Schneider. Next up: fabric, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | fabric | London |
+| Fri, 11 Dec 2026 | Refuge | New York City |
 | Sat, 12 Dec 2026 | TBA - Email Deepsidebaltimore@gmail.com for info/address | Baltimore |
 | Sat, 16 Jan 2027 | Sub Club | Glasgow |
 | Fri, 22 Jan 2027 | TBA | Cape Town |
@@ -29,4 +30,4 @@ Cassy is a house and techno artist based in United Kingdom, with 189 gigs on sou
 
 Carlos Valdes, Konstantin, Anja Schneider
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cassy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cassy/)*

@@ -1,14 +1,14 @@
 # Xenia Reaper
 
-Xenia Reaper is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Shunter, Rotterdam on Fri, 27 Nov 2026.
+Xenia Reaper is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Montjuïc & Vall d'Hebron Olympic Pavilion, Barcelona on Thu, 11 Mar 2027.
 
-Xenia Reaper is an experimental and ambient artist based in Germany, with 34 gigs on soundcheck across Amsterdam, Berlin, Cologne and Copenhagen and 7 more. Often billed alongside CYBERMISSION, Conna Haraway and ex wiish. Next up: Shunter, Rotterdam on Fri 27 Nov.
+Xenia Reaper is an experimental and ambient artist based in Germany, with 35 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cologne and 8 more. Often billed alongside CYBERMISSION, Conna Haraway and ex wiish. Next up: Casa Montjuïc & Vall d'Hebron Olympic Pavilion, Barcelona on Thu 11 Mar.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Shunter | Rotterdam |
+| Thu, 11 Mar 2027 | Casa Montjuïc & Vall d'Hebron Olympic Pavilion | Barcelona |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Xenia Reaper is an experimental and ambient artist based in Germany, with 34 gig
 
 CYBERMISSION, Conna Haraway, ex wiish
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/xeniareaper/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xeniareaper/)*

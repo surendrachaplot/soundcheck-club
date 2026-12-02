@@ -1,14 +1,15 @@
 # O-MAN
 
-O-MAN is a Techno and Psytrance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Joule, Osaka on Wed, 2 Dec 2026.
+O-MAN is a Techno and Psytrance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SEL OCTAGON TOKYO, Tokyo on Tue, 15 Dec 2026.
 
-O-MAN is a techno and psytrance artist based in Japan, with 151 gigs on soundcheck across Amsterdam, Bologna, Osaka and Sydney and 1 more. Often billed alongside NOBUYA, ALESSA(JP) and FENGX2. Next up: Joule, Osaka on Wed 2 Dec.
+O-MAN is a techno and psytrance artist based in Japan, with 153 gigs on soundcheck across Amsterdam, Bologna, Osaka and Sydney and 1 more. Often billed alongside NOBUYA, ALESSA(JP) and FENGX2. Next up: SEL OCTAGON TOKYO, Tokyo on Tue 15 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Joule | Osaka |
+| Tue, 15 Dec 2026 | SEL OCTAGON TOKYO | Tokyo |
+| Sat, 26 Dec 2026 | Joule | Osaka |
 | Tue, 29 Dec 2026 | WOMB | Tokyo |
 
 ## Recently played
@@ -26,4 +27,4 @@ O-MAN is a techno and psytrance artist based in Japan, with 151 gigs on soundche
 
 NOBUYA (2), ALESSA(JP), FENGX2
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/o-man/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/o-man/)*

@@ -1,13 +1,14 @@
 # SÜRVIVØR
 
-SÜRVIVØR is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Vancouver on Sat, 26 Dec 2026.
+SÜRVIVØR is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Maxx Fish, British-columbia on Wed, 16 Dec 2026.
 
-SÜRVIVØR is a techno and industrial artist based in Belgium, with 7 gigs on soundcheck across Vancouver. Often billed alongside MED!C, Fizch and Behrad Tehrani. Next up: TBA, Vancouver on Sat 26 Dec.
+SÜRVIVØR is a techno and industrial artist based in Belgium, with 8 gigs on soundcheck across British Columbia and Vancouver. Often billed alongside MED!C, Fizch and Behrad Tehrani. Next up: Maxx Fish, British Columbia on Wed 16 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 16 Dec 2026 | Maxx Fish | British-columbia |
 | Sat, 26 Dec 2026 | TBA | Vancouver |
 
 ## Recently played
@@ -23,4 +24,4 @@ SÜRVIVØR is a techno and industrial artist based in Belgium, with 7 gigs on so
 
 MED!C, Fizch, Behrad Tehrani
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/survivor/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/survivor/)*

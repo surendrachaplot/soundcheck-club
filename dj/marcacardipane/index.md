@@ -1,14 +1,15 @@
 # Marc Acardipane
 
-Marc Acardipane is a Hardcore and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
+Marc Acardipane is a Hardcore and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
 
-Marc Acardipane is a hardcore and techno artist based in Germany, with 30 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Bologna and 12 more. Often billed alongside Paul Elstak, Act of Rage and Mad Dog. Next up: Zenith - Die Kulturhalle, Munich on Fri 4 Dec.
+Marc Acardipane is a hardcore and techno artist based in Germany, with 31 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Bologna and 12 more. Often billed alongside Mad Dog, Paul Elstak and Act of Rage. Next up: Zenith - Die Kulturhalle, Munich on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Zenith - Die Kulturhalle | Munich |
+| Fri, 25 Dec 2026 | P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt | Frankfurt |
 | Sat, 27 Feb 2027 | Maassilo | Rotterdam |
 
 ## Recently played
@@ -24,6 +25,6 @@ Marc Acardipane is a hardcore and techno artist based in Germany, with 30 gigs o
 
 ## Shares bills with
 
-Paul Elstak, Act of Rage, Mad Dog
+Mad Dog, Paul Elstak, Act of Rage
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcacardipane/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcacardipane/)*

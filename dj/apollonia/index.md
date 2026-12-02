@@ -1,6 +1,6 @@
 # Apollonia
 
-Apollonia is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Het Twiske, Amsterdam on Sat, 15 May 2027.
+Apollonia is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Het Twiske, Amsterdam on Sat, 15 May 2027.
 
 Apollonia is a house and techno artist based in France, with 106 gigs on soundcheck across Amsterdam, Athens, Austin and Barcelona and 26 more. Often billed alongside Dyed Soundorom, Dan Ghenacia and Shonky. Next up: Het Twiske, Amsterdam on Sat 15 May.
 
@@ -25,4 +25,4 @@ Apollonia is a house and techno artist based in France, with 106 gigs on soundch
 
 Dyed Soundorom, Dan Ghenacia, Shonky
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/apollonia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/apollonia/)*

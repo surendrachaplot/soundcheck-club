@@ -1,6 +1,6 @@
 # Sansibar
 
-Sansibar is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Le Hangar à sucre 12 Rue Urbain V, 13002 Marseille , Marseille on Fri, 11 Dec 2026.
+Sansibar is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Le Hangar à sucre 12 Rue Urbain V, 13002 Marseille , Marseille on Fri, 11 Dec 2026.
 
 Sansibar is a techno and house artist, with 207 gigs on soundcheck across Amsterdam, Athens, Bangkok and Barcelona and 58 more. Often billed alongside Denzel, dj sweet6teen and Katerina. Next up: TBA - Le Hangar à sucre 12 Rue Urbain V, 13002 Marseille , Marseille on Fri 11 Dec.
 
@@ -31,4 +31,4 @@ Sansibar is a techno and house artist, with 207 gigs on soundcheck across Amster
 
 Denzel, dj sweet6teen, Katerina
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sansibar/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sansibar/)*

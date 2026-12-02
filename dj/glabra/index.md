@@ -1,6 +1,6 @@
 # Glabra
 
-Glabra is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at EXIT Glasgow, Glasgow on Thu, 31 Dec 2026.
+Glabra is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at EXIT Glasgow, Glasgow on Thu, 31 Dec 2026.
 
 Glabra is a trance and techno artist based in Portugal, with 49 gigs on soundcheck across Amsterdam, Berlin, Glasgow and Lisbon and 5 more. Often billed alongside Viegas, Saetern and Slimfit. Next up: EXIT Glasgow, Glasgow on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Glabra is a trance and techno artist based in Portugal, with 49 gigs on soundche
 
 Viegas, Saetern, Slimfit
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/glabra/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/glabra/)*

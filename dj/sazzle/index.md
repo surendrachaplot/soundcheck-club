@@ -1,6 +1,6 @@
 # Sazzle
 
-Sazzle is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Colour Factory, London on Sat, 5 Dec 2026.
+Sazzle is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Colour Factory, London on Sat, 5 Dec 2026.
 
 Sazzle is a techno and house artist based in United Kingdom, with 30 gigs on soundcheck across Belfast, London and Newcastle. Often billed alongside Dusty Dan, Elianne and TEDESCO. Next up: Colour Factory, London on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Sazzle is a techno and house artist based in United Kingdom, with 30 gigs on sou
 
 Dusty Dan, Elianne, TEDESCO
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sazzle/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sazzle/)*

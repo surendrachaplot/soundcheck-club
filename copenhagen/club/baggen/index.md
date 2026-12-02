@@ -1,6 +1,6 @@
 # Baggen
 
-Baggen is a music venue in Copenhagen with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Thursday Therapy" on Thu, 3 Dec 2026.
+Baggen is a music venue in Copenhagen with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Thursday Therapy" on Thu, 3 Dec 2026.
 
 Baggen is a music venue in Copenhagen listed on soundcheck. 2 upcoming gigs, with line-ups including Cebrero, Lisa Fosmark, lowfek and Madsjuhll and 1 more. See dates, start times and who's playing. Flaesketorvet 17-19; Koedbyen; Copenhagen V. 1711; Denmark.
 
@@ -15,4 +15,4 @@ Baggen is a music venue in Copenhagen listed on soundcheck. 2 upcoming gigs, wit
 
 Flaesketorvet 17-19; Koedbyen; Copenhagen V. 1711; Denmark, Copenhagen
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/baggen/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/baggen/)*

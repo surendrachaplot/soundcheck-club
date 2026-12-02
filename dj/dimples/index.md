@@ -1,6 +1,6 @@
 # Dimples
 
-Dimples is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Compound, Los Angeles on Sat, 5 Dec 2026.
+Dimples is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Compound, Los Angeles on Sat, 5 Dec 2026.
 
 Dimples is a house and disco artist based in United States of America, with 12 gigs on soundcheck across Los Angeles. Often billed alongside EYAL WAND, Dj Kerry and Aiden Ramos. Next up: TBA - Compound, Los Angeles on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Dimples is a house and disco artist based in United States of America, with 12 g
 
 EYAL WAND, Dj Kerry, Aiden Ramos
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dimples/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dimples/)*

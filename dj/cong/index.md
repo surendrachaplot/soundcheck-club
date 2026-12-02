@@ -1,14 +1,15 @@
 # CONG
 
-CONG is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+CONG is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
-CONG is a techno and house artist based in Vietnam, with 99 gigs on soundcheck across Bangkok, Berlin, Hanoi and Ho Chi Minh City and 2 more. Often billed alongside Di Linh, Zwi and TaoFu. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
+CONG is a techno and house artist based in Vietnam, with 100 gigs on soundcheck across Bangkok, Berlin, Hanoi and Ho Chi Minh City and 2 more. Often billed alongside Di Linh, Zwi and TaoFu. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | The Fields at Siam Country Club | Thailand |
+| Sat, 19 Dec 2026 | Comma Listening Bar | Hanoi |
 | Thu, 31 Dec 2026 | Unmute | Hanoi |
 | Sat, 2 Jan 2027 | Unmute | Hanoi |
 
@@ -27,4 +28,4 @@ CONG is a techno and house artist based in Vietnam, with 99 gigs on soundcheck a
 
 Di Linh, Zwi, TaoFu
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cong/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cong/)*

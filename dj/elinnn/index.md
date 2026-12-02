@@ -1,6 +1,6 @@
 # Elinnn
 
-Elinnn is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Pawnshop, Taipei on Thu, 31 Dec 2026.
+Elinnn is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pawnshop, Taipei on Thu, 31 Dec 2026.
 
 Elinnn is a techno and acid artist based in Taiwan, with 49 gigs on soundcheck across Taipei. Often billed alongside Tsui, L-CC and miranda ku. Next up: Pawnshop, Taipei on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Elinnn is a techno and acid artist based in Taiwan, with 49 gigs on soundcheck a
 
 Tsui, L-CC, miranda ku
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elinnn/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elinnn/)*

@@ -1,6 +1,6 @@
 # OBLX
 
-OBLX is a Techno and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Malta, Malta on Sat, 5 Dec 2026.
+OBLX is a Techno and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Malta, Malta on Sat, 5 Dec 2026.
 
 OBLX is a techno and progressive house artist based in Malta, with 57 gigs on soundcheck across Berlin and Malta. Often billed alongside Joshua Calleja, iNK MT and Philip Ackowsky. Next up: TBA - Malta, Malta on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ OBLX is a techno and progressive house artist based in Malta, with 57 gigs on so
 
 Joshua Calleja, iNK MT, Philip Ackowsky
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oblx/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oblx/)*

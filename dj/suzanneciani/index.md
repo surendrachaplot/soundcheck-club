@@ -1,6 +1,6 @@
 # Suzanne Ciani
 
-Suzanne Ciani is a Experimental and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Edge, Fed Square, Melbourne on Sun, 6 Dec 2026.
+Suzanne Ciani is a Experimental and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Edge, Fed Square, Melbourne on Sun, 6 Dec 2026.
 
 Suzanne Ciani is an experimental and electronica artist based in United States of America, with 35 gigs on soundcheck across Adelaide, Amsterdam, Athens and Auckland and 23 more. Often billed alongside Actress, Eiko Ishibashi and Blawan. Next up: The Edge, Fed Square, Melbourne on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ Suzanne Ciani is an experimental and electronica artist based in United States o
 
 Actress, Eiko Ishibashi, Blawan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/suzanneciani/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/suzanneciani/)*

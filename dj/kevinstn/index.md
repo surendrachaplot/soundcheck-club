@@ -1,8 +1,8 @@
 # Kevin STN
 
-Kevin STN is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Renate, Berlin on Sat, 26 Dec 2026.
+Kevin STN is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Sat, 26 Dec 2026.
 
-Kevin STN is a house and techno artist, with 6 gigs on soundcheck across Bangkok and Berlin. Often billed alongside Ida Daugaard, ATZENPUNK and Ady Toledano. Next up: Renate, Berlin on Sat 26 Dec.
+Kevin STN is a house and techno artist based in Germany, with 6 gigs on soundcheck across Bangkok and Berlin. Often billed alongside Ida Daugaard, ATZENPUNK and Ady Toledano. Next up: Renate, Berlin on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Kevin STN is a house and techno artist, with 6 gigs on soundcheck across Bangkok
 
 Ida Daugaard, ATZENPUNK, Ady Toledano
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kevinstn/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kevinstn/)*

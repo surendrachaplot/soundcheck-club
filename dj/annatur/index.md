@@ -1,6 +1,6 @@
 # Anna Tur
 
-Anna Tur is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Saalbach-Hinterglemm, Austria on Thu, 10 Dec 2026.
+Anna Tur is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Saalbach-Hinterglemm, Austria on Thu, 10 Dec 2026.
 
 Anna Tur is a techno and house artist based in Spain, with 83 gigs on soundcheck across Amsterdam, Antwerp, Austria and Barcelona and 24 more. Often billed alongside STELLA BOSSI, ASK:ME and Carl Cox. Next up: Saalbach-Hinterglemm, Austria on Thu 10 Dec.
 
@@ -27,4 +27,4 @@ Anna Tur is a techno and house artist based in Spain, with 83 gigs on soundcheck
 
 STELLA BOSSI, ASK:ME, Carl Cox
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/annatur/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/annatur/)*

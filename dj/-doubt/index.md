@@ -1,6 +1,6 @@
 # -Doubt
 
--Doubt is a Club and Hard Drum artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Dali, Cork on Sun, 27 Dec 2026.
+-Doubt is a Club and Hard Drum artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Dali, Cork on Sun, 27 Dec 2026.
 
 -Doubt is a club and hard drum artist based in Ireland, with 23 gigs on soundcheck across Cork, Dublin, Edinburgh and Galway and 3 more. Often billed alongside dijaka, polyp and AKUMU. Next up: Dali, Cork on Sun 27 Dec.
 
@@ -25,4 +25,4 @@
 
 dijaka, polyp, AKUMU
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/-doubt/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/-doubt/)*

@@ -1,13 +1,14 @@
 # Partyraiser
 
-Partyraiser is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Classic Grand, Glasgow on Sun, 27 Dec 2026.
+Partyraiser is a Hardcore and Gabber artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri, 25 Dec 2026.
 
-Partyraiser is a hardcore and gabber artist based in Netherlands, with 27 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Dortmund / Essen and 6 more. Often billed alongside Angerfist, Bulletproof and Act of Rage. Next up: The Classic Grand, Glasgow on Sun 27 Dec.
+Partyraiser is a hardcore and gabber artist based in Netherlands, with 28 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Dortmund / Essen and 6 more. Often billed alongside Angerfist, Bulletproof and Act of Rage. Next up: P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri 25 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 25 Dec 2026 | P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt | Frankfurt |
 | Sun, 27 Dec 2026 | The Classic Grand | Glasgow |
 
 ## Recently played
@@ -25,4 +26,4 @@ Partyraiser is a hardcore and gabber artist based in Netherlands, with 27 gigs o
 
 Angerfist, Bulletproof, Act of Rage
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/partyraiser/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/partyraiser/)*

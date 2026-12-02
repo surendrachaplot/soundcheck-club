@@ -1,8 +1,8 @@
 # DJ Spit
 
-DJ Spit is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at elipamanoke, Leipzig on Sat, 12 Dec 2026.
+DJ Spit is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Sat, 12 Dec 2026.
 
-DJ Spit is a techno and house artist based in Germany, with 165 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 42 more. Often billed alongside DJ MELL G, DJ Babyblade and EliaHaze. Next up: elipamanoke, Leipzig on Sat 12 Dec.
+DJ Spit is a techno and house artist based in Germany, with 166 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 42 more. Often billed alongside DJ MELL G, DJ Babyblade and EliaHaze. Next up: elipamanoke, Leipzig on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ DJ Spit is a techno and house artist based in Germany, with 165 gigs on soundche
 | Sat, 12 Dec 2026 | elipamanoke | Leipzig |
 | Sat, 19 Dec 2026 | Shelter Amsterdam | Amsterdam |
 | Thu, 31 Dec 2026 | RSO.BERLIN | Berlin |
+| Sat, 20 Feb 2027 | TBA | Hamburg |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ DJ Spit is a techno and house artist based in Germany, with 165 gigs on soundche
 
 DJ MELL G, DJ Babyblade, EliaHaze
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djspit-de/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djspit-de/)*

@@ -1,8 +1,8 @@
 # DJ Hyperdrive
 
-DJ Hyperdrive is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Castle Club, Cyprus on Fri, 4 Dec 2026.
+DJ Hyperdrive is a Techno and Trance artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Castle Club, Cyprus on Fri, 4 Dec 2026.
 
-DJ Hyperdrive is a techno and trance artist based in Germany, with 245 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 64 more. Often billed alongside future.666, ÜBERKIKZ and DJ Cringey. Next up: Castle Club, Cyprus on Fri 4 Dec.
+DJ Hyperdrive is a techno and trance artist based in Germany, with 246 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 64 more. Often billed alongside future.666, ÜBERKIKZ and DJ Cringey. Next up: Castle Club, Cyprus on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -14,6 +14,7 @@ DJ Hyperdrive is a techno and trance artist based in Germany, with 245 gigs on s
 | Fri, 18 Dec 2026 | RSO.BERLIN | Berlin |
 | Wed, 30 Dec 2026 | MUENZE | Berlin |
 | Thu, 31 Dec 2026 | De Vasim | Nijmegen |
+| Fri, 15 Jan 2027 | fabric | London |
 | Fri, 29 Jan 2027 | Grelle Forelle | Vienna |
 
 ## Recently played
@@ -31,4 +32,4 @@ DJ Hyperdrive is a techno and trance artist based in Germany, with 245 gigs on s
 
 future.666, ÜBERKIKZ, DJ Cringey
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhyperdrive/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhyperdrive/)*

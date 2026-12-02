@@ -1,6 +1,6 @@
 # Ladrillovitz
 
-Ladrillovitz is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Oven Club, Valencia on Fri, 4 Dec 2026.
+Ladrillovitz is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Oven Club, Valencia on Fri, 4 Dec 2026.
 
 Ladrillovitz is a house and tech house artist based in Spain, with 74 gigs on soundcheck across Barcelona, Berlin, Bordeaux and Ibiza and 2 more. Often billed alongside Ariezzz, CAMMMMM and Pau Pérez. Next up: Oven Club, Valencia on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Ladrillovitz is a house and tech house artist based in Spain, with 74 gigs on so
 
 Ariezzz, CAMMMMM, Pau Pérez
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ladrillovitz/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ladrillovitz/)*

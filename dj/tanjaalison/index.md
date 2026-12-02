@@ -1,14 +1,15 @@
 # Tanja Alison
 
-Tanja Alison is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at MÄX, Zurich on Fri, 4 Dec 2026.
+Tanja Alison is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MÄX, Zurich on Fri, 4 Dec 2026.
 
-Tanja Alison is a techno and trance artist based in Germany, with 30 gigs on soundcheck across Basel, Berlin, Freiburg and Stuttgart and 1 more. Often billed alongside Galopp, KYLIE and Megix. Next up: MÄX, Zurich on Fri 4 Dec.
+Tanja Alison is a techno and trance artist based in Germany, with 31 gigs on soundcheck across Basel, Berlin, Freiburg and Stuttgart and 1 more. Often billed alongside Galopp, KYLIE and Megix. Next up: MÄX, Zurich on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | MÄX | Zurich |
+| Thu, 31 Dec 2026 | Elysia | Basel |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Tanja Alison is a techno and trance artist based in Germany, with 30 gigs on sou
 
 Galopp, KYLIE, Megix
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tanjaalison/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tanjaalison/)*

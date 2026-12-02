@@ -1,6 +1,6 @@
 # K-stoge
 
-K-stoge is a Ambient and Acid artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Chicago on Fri, 1 Jan 2027.
+K-stoge is a Ambient and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Chicago on Fri, 1 Jan 2027.
 
 K-stoge is an ambient and acid artist based in United Kingdom, with 11 gigs on soundcheck across Chicago. Often billed alongside m50, DJ 1985 and J.Wiltshire. Next up: TBA, Chicago on Fri 1 Jan.
 
@@ -26,4 +26,4 @@ K-stoge is an ambient and acid artist based in United Kingdom, with 11 gigs on s
 
 m50, DJ 1985, J.Wiltshire
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/k-stoge/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/k-stoge/)*

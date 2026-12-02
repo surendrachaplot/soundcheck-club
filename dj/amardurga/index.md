@@ -1,8 +1,8 @@
 # AMAR DURGA
 
-AMAR DURGA is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Cross Club, Prague on Tue, 15 Dec 2026.
+AMAR DURGA is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cross Club, Prague on Tue, 15 Dec 2026.
 
-AMAR DURGA is a techno and house artist based in Czech Republic, with 26 gigs on soundcheck across Central and Prague. Often billed alongside Daria, Zwooky and Anton Imos. Next up: Cross Club, Prague on Tue 15 Dec.
+AMAR DURGA is a techno and house artist based in Czech Republic, with 27 gigs on soundcheck across Central and Prague. Often billed alongside Daria, Zwooky and Anton Imos. Next up: Cross Club, Prague on Tue 15 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ AMAR DURGA is a techno and house artist based in Czech Republic, with 26 gigs on
 | --- | --- | --- |
 | Tue, 15 Dec 2026 | Cross Club | Prague |
 | Sat, 19 Dec 2026 | Anova | Central |
+| Thu, 31 Dec 2026 | Cross Club | Prague |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ AMAR DURGA is a techno and house artist based in Czech Republic, with 26 gigs on
 
 Daria, Zwooky, Anton Imos
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amardurga/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amardurga/)*

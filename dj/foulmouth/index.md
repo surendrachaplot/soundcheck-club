@@ -1,14 +1,13 @@
 # FOULMOUTH
 
-FOULMOUTH is a Hardcore and Gabber artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The DBA, Manchester on Wed, 2 Dec 2026.
+FOULMOUTH is a Hardcore and Gabber artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Meraki, Liverpool on Sat, 12 Dec 2026.
 
-FOULMOUTH is a hardcore and gabber artist based in United Kingdom, with 37 gigs on soundcheck across Bristol, Leeds, Liverpool and Manchester and 1 more. Often billed alongside FKA Hardcore, Anop and Princess Elf Bar. Next up: The DBA, Manchester on Wed 2 Dec.
+FOULMOUTH is a hardcore and gabber artist based in United Kingdom, with 37 gigs on soundcheck across Bristol, Leeds, Liverpool and Manchester and 1 more. Often billed alongside FKA Hardcore, Anop and Princess Elf Bar. Next up: Meraki, Liverpool on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | The DBA | Manchester |
 | Sat, 12 Dec 2026 | Meraki | Liverpool |
 | Sat, 19 Dec 2026 | The DBA | Manchester |
 
@@ -27,4 +26,4 @@ FOULMOUTH is a hardcore and gabber artist based in United Kingdom, with 37 gigs 
 
 FKA Hardcore, Anop, Princess Elf Bar
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/foulmouth/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/foulmouth/)*

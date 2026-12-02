@@ -1,14 +1,15 @@
 # JayVi
 
-JayVi is a Acid and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sala El Sol, Madrid on Wed, 2 Dec 2026.
+JayVi is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala El Sol, Madrid on Wed, 2 Dec 2026.
 
-JayVi is an acid and techno artist based in Spain, with 38 gigs on soundcheck across Madrid. Often billed alongside Pulpix, Nixy and Trenzark. Next up: Sala El Sol, Madrid on Wed 2 Dec.
+JayVi is a techno and acid artist based in Spain, with 39 gigs on soundcheck across Madrid. Often billed alongside Pulpix, Nixy and Trenzark. Next up: Sala El Sol, Madrid on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 2 Dec 2026 | Sala El Sol | Madrid |
+| Thu, 10 Dec 2026 | Sala Independance Club | Madrid |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ JayVi is an acid and techno artist based in Spain, with 38 gigs on soundcheck ac
 
 Pulpix, Nixy, Trenzark
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jayvi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jayvi/)*

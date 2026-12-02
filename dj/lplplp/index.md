@@ -1,6 +1,6 @@
 # LPLPLP
 
-LPLPLP is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cieloterra, Rome on Fri, 25 Dec 2026.
+LPLPLP is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cieloterra, Rome on Fri, 25 Dec 2026.
 
 LPLPLP is a techno and deep house artist based in Italy, with 29 gigs on soundcheck across Rome and Turin. Often billed alongside Gattonero, Luca Viola and AMANDA LEAN. Next up: Cieloterra, Rome on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ LPLPLP is a techno and deep house artist based in Italy, with 29 gigs on soundch
 
 Gattonero, Luca Viola, AMANDA LEAN
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lplplp/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lplplp/)*

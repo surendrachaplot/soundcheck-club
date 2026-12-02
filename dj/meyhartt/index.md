@@ -1,14 +1,15 @@
 # Meyhartt
 
-Meyhartt is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ilses Erika, Leipzig on Fri, 4 Dec 2026.
+Meyhartt is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ilses Erika, Leipzig on Fri, 4 Dec 2026.
 
-Meyhartt is a techno and trance artist based in Germany, with 31 gigs on soundcheck across Berlin, Erfurt, Leipzig and Prague and 1 more. Often billed alongside VLUNA, Jaszaloth and CAVVØ. Next up: Ilses Erika, Leipzig on Fri 4 Dec.
+Meyhartt is a techno and trance artist based in Germany, with 32 gigs on soundcheck across Berlin, Erfurt, Leipzig and Prague and 1 more. Often billed alongside VLUNA, Jaszaloth and CAVVØ. Next up: Ilses Erika, Leipzig on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Ilses Erika | Leipzig |
+| Fri, 18 Dec 2026 | Absturz | Leipzig |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Meyhartt is a techno and trance artist based in Germany, with 31 gigs on soundch
 
 VLUNA, Jaszaloth, CAVVØ
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meyhartt/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meyhartt/)*

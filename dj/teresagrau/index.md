@@ -1,6 +1,6 @@
 # Teresa Grau
 
-Teresa Grau is a Tech House and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 12 Dec 2026.
+Teresa Grau is a Tech House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 12 Dec 2026.
 
 Teresa Grau is a tech house and electronica artist based in Spain, with 9 gigs on soundcheck across Barcelona. Often billed alongside icanteachyou, Alex Silva and Althoff. Next up: Seaseaclub Barcelona, Barcelona on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Teresa Grau is a tech house and electronica artist based in Spain, with 9 gigs o
 
 icanteachyou, Alex Silva, Althoff
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teresagrau/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teresagrau/)*

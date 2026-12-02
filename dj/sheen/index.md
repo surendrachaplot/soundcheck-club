@@ -1,6 +1,6 @@
 # Sheen
 
-Sheen is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at City Hall, Barcelona on Tue, 8 Dec 2026.
+Sheen is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at City Hall, Barcelona on Tue, 8 Dec 2026.
 
 Sheen is a house and tech house artist based in United Kingdom, with 24 gigs on soundcheck across Barcelona, London and Madrid. Often billed alongside Bill Hates, CHRIS RAZZ and Jow Moor. Next up: City Hall, Barcelona on Tue 8 Dec.
 
@@ -25,4 +25,4 @@ Sheen is a house and tech house artist based in United Kingdom, with 24 gigs on 
 
 Bill Hates, CHRIS RAZZ, Jow Moor
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sheen/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sheen/)*

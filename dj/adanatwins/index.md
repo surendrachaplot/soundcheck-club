@@ -1,6 +1,6 @@
 # Adana Twins
 
-Adana Twins is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lux Fragil, Lisbon on Sat, 19 Dec 2026.
+Adana Twins is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lux Fragil, Lisbon on Sat, 19 Dec 2026.
 
 Adana Twins is a techno and house artist based in Germany, with 88 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 36 more. Often billed alongside Andhim, Colyn and Cole Knight. Next up: Lux Fragil, Lisbon on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Adana Twins is a techno and house artist based in Germany, with 88 gigs on sound
 
 Andhim, Colyn, Cole Knight
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adanatwins/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adanatwins/)*

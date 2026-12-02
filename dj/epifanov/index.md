@@ -1,6 +1,6 @@
 # Epifanov
 
-Epifanov is a Tech House and Minimal artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Smelteverket, Oslo on Fri, 18 Dec 2026.
+Epifanov is a Tech House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Smelteverket, Oslo on Fri, 18 Dec 2026.
 
 Epifanov is a tech house and minimal artist based in Romania, with 25 gigs on soundcheck across Oslo. Often billed alongside IHLE, Mulo and Kora (CA). Next up: Smelteverket, Oslo on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Epifanov is a tech house and minimal artist based in Romania, with 25 gigs on so
 
 IHLE, Mulo, Kora (CA)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/epifanov/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/epifanov/)*

@@ -1,6 +1,6 @@
 # Arcfilter
 
-Arcfilter is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Studio Club Malaga, Malaga on Sun, 6 Dec 2026.
+Arcfilter is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio Club Malaga, Malaga on Sun, 6 Dec 2026.
 
 Arcfilter is a techno artist based in Spain, with 18 gigs on soundcheck across Barcelona, Madrid and Malaga. Often billed alongside ORBE, ALT8 and Riana Holley. Next up: Studio Club Malaga, Malaga on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Arcfilter is a techno artist based in Spain, with 18 gigs on soundcheck across B
 
 ORBE, ALT8, Riana Holley
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arcfilter/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arcfilter/)*

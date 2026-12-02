@@ -1,14 +1,15 @@
 # babu (2)
 
-babu (2) is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Sat, 21 Nov 2026. Next at TBA - TWO FLOOR WAREHOUSE , New York City on Fri, 20 Nov 2026.
+babu (2) is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - 10 WILSON AVE, New York City on Sat, 12 Dec 2026.
 
-babu is a techno and club artist based in United States of America, with 8 gigs on soundcheck across Berlin and New York City. Often billed alongside Feonix, Amarji King and Bodegaparty. Next up: TBA - TWO FLOOR WAREHOUSE , New York City on Fri 20 Nov.
+babu is a techno and experimental artist based in United States of America, with 10 gigs on soundcheck across Berlin and New York City. Often billed alongside Feonix, Amarji King and Von. Next up: TBA - 10 WILSON AVE, New York City on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 20 Nov 2026 | TBA - TWO FLOOR WAREHOUSE  | New York City |
+| Sat, 12 Dec 2026 | TBA - 10 WILSON AVE | New York City |
+| Thu, 7 Jan 2027 | TBA - DIY GREENPOINT | New York City |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ babu is a techno and club artist based in United States of America, with 8 gigs 
 
 ## Shares bills with
 
-Feonix (2), Amarji King, Bodegaparty
+Feonix (2), Amarji King, Von
 
-*Updated Sat, 21 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/babu-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/babu-2/)*

@@ -1,6 +1,6 @@
 # Rini Berlini
 
-Rini Berlini is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at De Spot, Netherlands on Sat, 5 Dec 2026.
+Rini Berlini is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at De Spot, Netherlands on Sat, 5 Dec 2026.
 
 Rini Berlini is a techno and house artist based in Netherlands, with 23 gigs on soundcheck across Amsterdam, Netherlands, Rotterdam and The Hague and 1 more. Often billed alongside A L I X, CLAESSENS and Gijsheid. Next up: De Spot, Netherlands on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Rini Berlini is a techno and house artist based in Netherlands, with 23 gigs on 
 
 A L I X, CLAESSENS, Gijsheid
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/riniberlini/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/riniberlini/)*

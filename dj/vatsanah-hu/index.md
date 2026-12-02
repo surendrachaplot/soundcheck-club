@@ -1,6 +1,6 @@
 # Vatsanah
 
-Vatsanah is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Edith, Budapest on Fri, 11 Dec 2026.
+Vatsanah is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Edith, Budapest on Fri, 11 Dec 2026.
 
 Vatsanah is a house and techno artist based in Hungary, with 75 gigs on soundcheck across Berlin and Budapest. Often billed alongside Klayman, SVR101 and LAU. Next up: Edith, Budapest on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Vatsanah is a house and techno artist based in Hungary, with 75 gigs on soundche
 
 Klayman, SVR101, LAU (6)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vatsanah-hu/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vatsanah-hu/)*

@@ -1,6 +1,6 @@
 # Sina (AU)
 
-Sina (AU) is a Ambient and Experimental artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mitsuki, Tokyo on Fri, 4 Dec 2026.
+Sina (AU) is a Ambient and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mitsuki, Tokyo on Fri, 4 Dec 2026.
 
 Sina (AU) is an ambient and experimental artist based in Australia, with 44 gigs on soundcheck across Amsterdam, Berlin, Detroit and Lisbon and 10 more. Often billed alongside Vlada, Kavil and Harold. Next up: Mitsuki, Tokyo on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Sina (AU) is an ambient and experimental artist based in Australia, with 44 gigs
 
 Vlada, Kavil, Harold
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sina-au/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sina-au/)*

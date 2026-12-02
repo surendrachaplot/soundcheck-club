@@ -1,8 +1,8 @@
 # essaim
 
-essaim is a music venue in Paris with 17 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "tribalism - Céline B., Oscar Mulero" on Fri, 4 Dec 2026.
+essaim is a music venue in Paris with 18 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "tribalism - Céline B., Oscar Mulero" on Fri, 4 Dec 2026.
 
-essaim is a music venue in Paris listed on soundcheck. 17 upcoming gigs, with line-ups including abs8lute, Altinbas, Anetha and BASHKKA and 2 more. See dates, start times and who's playing. 14 Rue Philippe de Girard, 75010 Paris.
+essaim is a music venue in Paris listed on soundcheck. 18 upcoming gigs, with line-ups including abs8lute, Altinbas, Anetha and BASHKKA and 2 more. See dates, start times and who's playing. 14 Rue Philippe de Girard, 75010 Paris.
 
 ## What's on
 
@@ -23,4 +23,4 @@ essaim is a music venue in Paris listed on soundcheck. 17 upcoming gigs, with li
 
 14 Rue Philippe de Girard, 75010 Paris, Paris
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/essaim/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/essaim/)*

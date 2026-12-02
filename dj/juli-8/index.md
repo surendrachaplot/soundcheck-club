@@ -1,6 +1,6 @@
 # juli (8)
 
-juli (8) is a Hip-Hop and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Enter Shibuya, Tokyo on Thu, 10 Dec 2026.
+juli (8) is a Hip-Hop and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Enter Shibuya, Tokyo on Thu, 10 Dec 2026.
 
 juli is a hip-hop and techno artist based in Japan, with 9 gigs on soundcheck across Berlin, Seoul and Tokyo. Often billed alongside Michel, Shoma fr,dambosound and YUUGOH. Next up: Enter Shibuya, Tokyo on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ juli is a hip-hop and techno artist based in Japan, with 9 gigs on soundcheck ac
 
 Michel, Shoma fr,dambosound, YUUGOH
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juli-8/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juli-8/)*

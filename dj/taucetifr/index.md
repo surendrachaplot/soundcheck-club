@@ -1,8 +1,8 @@
 # Tauceti (FR)
 
-Tauceti (FR) is a Techno and Minimal Techno artist with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - East Vancouver, Vancouver on Fri, 4 Dec 2026.
+Tauceti (FR) is a Techno and Minimal Techno artist with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - East Vancouver, Vancouver on Fri, 4 Dec 2026.
 
-Tauceti (FR) is a techno and minimal techno artist based in France, with 98 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belgrade and 34 more. Often billed alongside Tommy Four Seven, Psyk and Decoder. Next up: TBA - East Vancouver, Vancouver on Fri 4 Dec.
+Tauceti (FR) is a techno and minimal techno artist based in France, with 99 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belgrade and 34 more. Often billed alongside Tommy Four Seven, Psyk and Decoder. Next up: TBA - East Vancouver, Vancouver on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Tauceti (FR) is a techno and minimal techno artist based in France, with 98 gigs
 | Fri, 4 Dec 2026 | TBA - East Vancouver | Vancouver |
 | Fri, 11 Dec 2026 | Studio Club Malaga | Malaga |
 | Sat, 12 Dec 2026 | Circolo Amelia | Milan |
+| Fri, 18 Dec 2026 | Rote Sonne | Munich |
 | Sat, 19 Dec 2026 | INPUT High Fidelity Dance Club | Barcelona |
 | Thu, 31 Dec 2026 | Acadana | Hong Kong |
 | Sat, 9 Jan 2027 | SMUT Athens | Athens |
@@ -33,4 +34,4 @@ Tauceti (FR) is a techno and minimal techno artist based in France, with 98 gigs
 
 Tommy Four Seven, Psyk, Decoder
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/taucetifr/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/taucetifr/)*

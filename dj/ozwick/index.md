@@ -1,8 +1,8 @@
 # Ozwick
 
-Ozwick is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Suns Shimokitazawa, Tokyo on Thu, 3 Dec 2026.
+Ozwick is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Suns Shimokitazawa, Tokyo on Thu, 3 Dec 2026.
 
-Ozwick is a techno and house artist based in Japan, with 86 gigs on soundcheck across London and Tokyo. Often billed alongside 7005, Bushmind and Taigen Kawabe. Next up: Suns Shimokitazawa, Tokyo on Thu 3 Dec.
+Ozwick is a techno and house artist based in Japan, with 87 gigs on soundcheck across London and Tokyo. Often billed alongside 7005, Bushmind and Taigen Kawabe. Next up: Suns Shimokitazawa, Tokyo on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Ozwick is a techno and house artist based in Japan, with 86 gigs on soundcheck a
 
 7005, Bushmind, Taigen Kawabe
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ozwick/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ozwick/)*

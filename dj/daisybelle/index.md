@@ -1,6 +1,6 @@
 # Daisybelle
 
-Daisybelle is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at SWG3, Glasgow on Sat, 5 Dec 2026.
+Daisybelle is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SWG3, Glasgow on Sat, 5 Dec 2026.
 
 Daisybelle is a house and disco artist based in United Kingdom, with 97 gigs on soundcheck across Amsterdam, Atlanta, Bangkok and Barcelona and 15 more. Often billed alongside Carly Foxx, MiNNA and Eats Everything. Next up: SWG3, Glasgow on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Daisybelle is a house and disco artist based in United Kingdom, with 97 gigs on 
 
 Carly Foxx, MiNNA, Eats Everything
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daisybelle/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daisybelle/)*

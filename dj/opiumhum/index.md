@@ -1,6 +1,6 @@
 # Opium Hum
 
-Opium Hum is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Thu, 3 Dec 2026.
+Opium Hum is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Thu, 3 Dec 2026.
 
 Opium Hum is a techno and bass artist based in Germany, with 72 gigs on soundcheck across Amsterdam, Berlin, Bogotá and Chongqing and 16 more. Often billed alongside AXT, Born in Flamez and DJ GHEPARD. Next up: Berghain | Panorama Bar | Säule, Berlin on Thu 3 Dec.
 
@@ -27,4 +27,4 @@ Opium Hum is a techno and bass artist based in Germany, with 72 gigs on soundche
 
 AXT, Born in Flamez, DJ GHEPARD
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/opiumhum/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/opiumhum/)*

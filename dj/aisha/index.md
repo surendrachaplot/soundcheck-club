@@ -1,6 +1,6 @@
 # AISHA
 
-AISHA is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Parc Des Expositions, Paris on Sat, 19 Dec 2026.
+AISHA is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Parc Des Expositions, Paris on Sat, 19 Dec 2026.
 
 AISHA is a techno and trance artist based in United Kingdom, with 174 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Athens and 52 more. Often billed alongside Azyr, franck and Faster Horses. Next up: Parc Des Expositions, Paris on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ AISHA is a techno and trance artist based in United Kingdom, with 174 gigs on so
 
 Azyr, franck, Faster Horses
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aisha/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aisha/)*

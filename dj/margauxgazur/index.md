@@ -1,13 +1,14 @@
 # Margaux Gazur
 
-Margaux Gazur is a Ambient and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Start.Bahn - Genezarethkirche, Berlin on Thu, 10 Dec 2026.
+Margaux Gazur is a Ambient and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Frappant, Hamburg on Sat, 5 Dec 2026.
 
-Margaux Gazur is an ambient and experimental artist based in France, with 24 gigs on soundcheck across Barcelona, Berlin, Hamburg and Helsinki and 8 more. Often billed alongside Edward, Lawrence and Alex Jenkin. Next up: Start.Bahn - Genezarethkirche, Berlin on Thu 10 Dec.
+Margaux Gazur is an ambient and experimental artist based in France, with 25 gigs on soundcheck across Barcelona, Berlin, Hamburg and Helsinki and 8 more. Often billed alongside Edward, Lawrence and Alex Jenkin. Next up: Frappant, Hamburg on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Frappant | Hamburg |
 | Thu, 10 Dec 2026 | Start.Bahn - Genezarethkirche | Berlin |
 
 ## Recently played
@@ -25,4 +26,4 @@ Margaux Gazur is an ambient and experimental artist based in France, with 24 gig
 
 Edward, Lawrence, Alex Jenkin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/margauxgazur/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/margauxgazur/)*

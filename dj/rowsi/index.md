@@ -1,6 +1,6 @@
 # Rowsi
 
-Rowsi is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Nitsa Club, Barcelona on Sat, 26 Dec 2026.
+Rowsi is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nitsa Club, Barcelona on Sat, 26 Dec 2026.
 
 Rowsi is a techno and trance artist based in Spain, with 86 gigs on soundcheck across Amsterdam, Barcelona and Madrid. Often billed alongside DIDIXX, JOANNA COELHO and Felinae. Next up: Nitsa Club, Barcelona on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Rowsi is a techno and trance artist based in Spain, with 86 gigs on soundcheck a
 
 DIDIXX, JOANNA COELHO, Felinae
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rowsi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rowsi/)*

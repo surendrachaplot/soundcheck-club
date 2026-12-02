@@ -1,10 +1,10 @@
 # John Beltran [Live] at public records
 
-John Beltran [Live] at public records on Fri 4 Dec, New York City. 1 artist: John Beltran. See the line-up on soundcheck.
+John Beltran [Live] at public records on Fri 12 Mar, New York City. 1 artist: John Beltran. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
-| Date | Fri, 4 Dec 2026 |
+| Date | Fri, 12 Mar 2027 |
 | Venue | public records |
 | City | New York City |
 

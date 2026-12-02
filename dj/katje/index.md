@@ -1,6 +1,6 @@
 # katje
 
-katje is a Minimal Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at NQ JPN, London on Fri, 4 Dec 2026.
+katje is a Minimal Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at NQ JPN, London on Fri, 4 Dec 2026.
 
 katje is a minimal techno and house artist based in United Kingdom, with 7 gigs on soundcheck across Brussels and London. Often billed alongside Sopar, Laura De Greef and Alythia Kwan. Next up: NQ JPN, London on Fri 4 Dec.
 
@@ -23,4 +23,4 @@ katje is a minimal techno and house artist based in United Kingdom, with 7 gigs 
 
 Sopar, Laura De Greef, Alythia Kwan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katje/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katje/)*

@@ -1,6 +1,6 @@
 # Mary-chan
 
-Mary-chan is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ZEROTOKYO, Tokyo on Sat, 12 Dec 2026.
+Mary-chan is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ZEROTOKYO, Tokyo on Sat, 12 Dec 2026.
 
 Mary-chan is a house and techno artist based in Japan, with 55 gigs on soundcheck across Seoul and Tokyo. Often billed alongside AY, O.Goo and TAKUTO. Next up: ZEROTOKYO, Tokyo on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Mary-chan is a house and techno artist based in Japan, with 55 gigs on soundchec
 
 AY (10), O.Goo, TAKUTO (2)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mary-chan/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mary-chan/)*

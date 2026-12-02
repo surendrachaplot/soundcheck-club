@@ -1,6 +1,6 @@
 # MNTA
 
-MNTA is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Disco Eddie's, Tokyo on Wed, 23 Dec 2026.
+MNTA is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Disco Eddie's, Tokyo on Wed, 23 Dec 2026.
 
 MNTA is a house and techno artist, with 15 gigs on soundcheck across Tokyo. Often billed alongside Keisuke Miura, Junya and ACKC. Next up: Disco Eddie's, Tokyo on Wed 23 Dec.
 
@@ -25,4 +25,4 @@ MNTA is a house and techno artist, with 15 gigs on soundcheck across Tokyo. Ofte
 
 Keisuke Miura, Junya, ACKC
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mnta/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mnta/)*

@@ -1,6 +1,6 @@
 # Boyd Schidt
 
-Boyd Schidt is a Techno and EBM artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at KHIDI, Tbilisi on Fri, 4 Dec 2026.
+Boyd Schidt is a Techno and EBM artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KHIDI, Tbilisi on Fri, 4 Dec 2026.
 
 Boyd Schidt is a techno and ebm artist based in Georgia, with 93 gigs on soundcheck across Athens, Bangkok, Bergen and Berlin and 15 more. Often billed alongside Frequency Shifter, Vulkanski and Liza Rivs. Next up: KHIDI, Tbilisi on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Boyd Schidt is a techno and ebm artist based in Georgia, with 93 gigs on soundch
 
 Frequency Shifter, Vulkanski, Liza Rivs
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boydschidt/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boydschidt/)*

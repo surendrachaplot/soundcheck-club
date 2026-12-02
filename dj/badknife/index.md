@@ -1,6 +1,6 @@
 # Badknife
 
-Badknife is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Silencio, Paris on Fri, 4 Dec 2026.
+Badknife is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Silencio, Paris on Fri, 4 Dec 2026.
 
 Badknife is a house and techno artist based in France, with 18 gigs on soundcheck across Bali, Berlin, Marseille and Paris. Often billed alongside COLAS, Deecoy and Julian B.. Next up: Silencio, Paris on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Badknife is a house and techno artist based in France, with 18 gigs on soundchec
 
 COLAS, Deecoy, Julian B.
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/badknife/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/badknife/)*

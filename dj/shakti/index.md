@@ -1,14 +1,15 @@
 # Shakti
 
-Shakti is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Elektricity, Detroit on Fri, 11 Dec 2026.
+Shakti is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Elektricity, Detroit on Fri, 11 Dec 2026.
 
-Shakti is a techno and house artist based in Colombia, with 32 gigs on soundcheck across Barcelona, Beijing, Birmingham and Detroit and 8 more. Often billed alongside Lucide, Cy Nico and Kim.Qna. Next up: Elektricity, Detroit on Fri 11 Dec.
+Shakti is a techno and house artist based in Colombia, with 33 gigs on soundcheck across Barcelona, Beijing, Birmingham and Detroit and 8 more. Often billed alongside Lucide, Cy Nico and Kim.Qna. Next up: Elektricity, Detroit on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Elektricity | Detroit |
+| Thu, 31 Dec 2026 | Ministry Of Sound | London |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Shakti is a techno and house artist based in Colombia, with 32 gigs on soundchec
 
 Lucide, Cy Nico, Kim.Qna
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shakti/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shakti/)*

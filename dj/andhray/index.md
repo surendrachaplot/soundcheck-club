@@ -1,13 +1,14 @@
 # ANDHRAY
 
-ANDHRAY is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sala Muv, Madrid on Fri, 15 Jan 2027.
+ANDHRAY is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at City Hall, Barcelona on Wed, 9 Dec 2026.
 
-ANDHRAY is a techno and industrial artist based in Colombia, with 30 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 9 more. Often billed alongside Keith barrera, Lady Maru and Surfer Rosa. Next up: Sala Muv, Madrid on Fri 15 Jan.
+ANDHRAY is a techno and industrial artist based in Colombia, with 31 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 9 more. Often billed alongside Keith barrera, Lady Maru and Surfer Rosa. Next up: City Hall, Barcelona on Wed 9 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 9 Dec 2026 | City Hall | Barcelona |
 | Fri, 15 Jan 2027 | Sala Muv | Madrid |
 
 ## Recently played
@@ -25,4 +26,4 @@ ANDHRAY is a techno and industrial artist based in Colombia, with 30 gigs on sou
 
 Keith barrera (3), Lady Maru, Surfer Rosa
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andhray/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andhray/)*

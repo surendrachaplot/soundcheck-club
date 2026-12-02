@@ -1,14 +1,15 @@
 # EPHACY
 
-EPHACY is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Bird, Perth on Sat, 5 Dec 2026.
+EPHACY is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Bird, Perth on Sat, 5 Dec 2026.
 
-EPHACY is a house and techno artist based in Australia, with 18 gigs on soundcheck across Melbourne and Perth. Often billed alongside Rok Riley, Elsie and Montana. Next up: The Bird, Perth on Sat 5 Dec.
+EPHACY is a house and techno artist based in Australia, with 19 gigs on soundcheck across Melbourne and Perth. Often billed alongside Rok Riley, Elsie and Montana. Next up: The Bird, Perth on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | The Bird | Perth |
+| Sat, 19 Dec 2026 | TBA - Warehouse | Perth |
 | Sun, 27 Dec 2026 | Port Beach Brewery | Perth |
 | Sun, 28 Feb 2027 | Ozone Reserve | Perth |
 
@@ -27,4 +28,4 @@ EPHACY is a house and techno artist based in Australia, with 18 gigs on soundche
 
 Rok Riley, Elsie, Montana
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ephacy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ephacy/)*

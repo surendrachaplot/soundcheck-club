@@ -1,13 +1,14 @@
 # Prunk
 
-Prunk is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Hemkade 48, Amsterdam on Sat, 12 Dec 2026.
+Prunk is a House and Tech House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KOKO, London on Fri, 4 Dec 2026.
 
-Prunk is a house and tech house artist based in Netherlands, with 321 gigs on soundcheck across Amsterdam, Antwerp, Austin and Bali and 49 more. Often billed alongside Kellie Allen, M-High and Robbie Doherty. Next up: Hemkade 48, Amsterdam on Sat 12 Dec.
+Prunk is a house and tech house artist based in Netherlands, with 322 gigs on soundcheck across Amsterdam, Antwerp, Austin and Bali and 49 more. Often billed alongside Kellie Allen, M-High and Robbie Doherty. Next up: KOKO, London on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | KOKO | London |
 | Sat, 12 Dec 2026 | Hemkade 48 | Amsterdam |
 | Sat, 12 Dec 2026 | Klokgebouw | Eindhoven |
 | Fri, 18 Dec 2026 | fabric | London |
@@ -30,4 +31,4 @@ Prunk is a house and tech house artist based in Netherlands, with 321 gigs on so
 
 Kellie Allen, M-High, Robbie Doherty
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prunk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prunk/)*

@@ -1,6 +1,6 @@
 # nimino Circus Tokyo at Circus Tokyo
 
-nimino Circus Tokyo on Fri 8 Jan, Tokyo. 1 artist: nimino. House and Garage. See the line-up on soundcheck.
+nimino Circus Tokyo on Fri 8 Jan, Tokyo. 2 artists: Coop (JP) and nimino. House and Garage. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ nimino Circus Tokyo on Fri 8 Jan, Tokyo. 1 artist: nimino. House and Garage. See
 
 ## Line-up
 
+- Coop (JP)
 - nimino
 
 *Source: [soundcheck](https://soundcheck.club/e/2590469-nimino-circus-tokyo-at-circus-tokyo/)*

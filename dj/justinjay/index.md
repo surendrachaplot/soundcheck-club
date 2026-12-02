@@ -1,15 +1,14 @@
 # Justin Jay
 
-Justin Jay is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Common/UNDRGRND, Calgary on Fri, 11 Dec 2026.
+Justin Jay is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Common/UNDRGRND, Calgary on Fri, 11 Dec 2026.
 
-Justin Jay is a house and techno artist based in United States of America, with 87 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Austin and 34 more. Often billed alongside Bad Boombox, Janis Zielinski and Mischluft. Next up: Common/UNDRGRND, Calgary on Fri 11 Dec.
+Justin Jay is a house and techno artist based in United States of America, with 86 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Austin and 33 more. Often billed alongside Bad Boombox, Janis Zielinski and Mischluft. Next up: Common/UNDRGRND, Calgary on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Common/UNDRGRND | Calgary |
-| Sat, 19 Dec 2026 | Indiego Glocksee | Hannover |
 
 ## Recently played
 
@@ -26,4 +25,4 @@ Justin Jay is a house and techno artist based in United States of America, with 
 
 Bad Boombox, Janis Zielinski, Mischluft
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justinjay/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justinjay/)*

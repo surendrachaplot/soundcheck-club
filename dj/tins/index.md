@@ -1,13 +1,15 @@
 # TINS
 
-TINS is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lofi, Amsterdam on Thu, 31 Dec 2026.
+TINS is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at nachbar, Amsterdam on Thu, 17 Dec 2026.
 
-TINS is a house and techno artist based in Netherlands, with 95 gigs on soundcheck across Amsterdam, Geneva, Milan and Munich and 5 more. Often billed alongside Trippy Tins, Boris Coelman and BELLA (NL). Next up: Lofi, Amsterdam on Thu 31 Dec.
+TINS is a house and techno artist based in Netherlands, with 97 gigs on soundcheck across Amsterdam, Geneva, Milan and Munich and 5 more. Often billed alongside Trippy Tins, Boris Coelman and BELLA (NL). Next up: nachbar, Amsterdam on Thu 17 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 17 Dec 2026 | nachbar | Amsterdam |
+| Sat, 19 Dec 2026 | SISSI'S Amsterdam | Amsterdam |
 | Thu, 31 Dec 2026 | Lofi | Amsterdam |
 
 ## Recently played
@@ -25,4 +27,4 @@ TINS is a house and techno artist based in Netherlands, with 95 gigs on soundche
 
 Trippy Tins, Boris Coelman, BELLA (NL)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tins/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tins/)*

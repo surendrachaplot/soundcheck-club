@@ -1,14 +1,13 @@
 # Ikii
 
-Ikii is a music venue in Berlin with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "VvoovV: Deep Listening Sessions" on Wed, 2 Dec 2026.
+Ikii is a music venue in Berlin with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Passing Signals" on Sat, 5 Dec 2026.
 
-Ikii is a music venue in Berlin listed on soundcheck. 7 upcoming gigs, with line-ups including 0dysseus, Alejandro Mosso, Andrea Ida and Benjamin Freeney and 2 more. See dates, start times and who's playing. Herrfurthplatz 8, 12049 Berlin, Germany.
+Ikii is a music venue in Berlin listed on soundcheck. 6 upcoming gigs, with line-ups including Alejandro Mosso, Andrea Ida, Benjamin Freeney and Der Opium Queen and 2 more. See dates, start times and who's playing. Herrfurthplatz 8, 12049 Berlin, Germany.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | VvoovV: Deep Listening Sessions | 0dysseus, DJ Treibsand, Jonas Blanquiere, Roygbiv |
 | Sat, 5 Dec 2026 | Passing Signals | Andrea Ida, Der Opium Queen, The Burrell Connection, Typhoon Lady |
 | Sat, 5 Dec 2026 | Hello, this is a Test | KLUBMATI, SENRO, skyquake |
 | Tue, 15 Dec 2026 | Blues Mass - An Electric Mud Space Ritual | Hazy Pockets, Terrible |
@@ -20,4 +19,4 @@ Ikii is a music venue in Berlin listed on soundcheck. 7 upcoming gigs, with line
 
 Herrfurthplatz 8, 12049 Berlin, Germany, Berlin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/ikii/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/ikii/)*

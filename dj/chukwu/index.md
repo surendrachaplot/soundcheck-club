@@ -1,6 +1,6 @@
 # CHUKWU
 
-CHUKWU is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fitzroy, Berlin on Fri, 4 Dec 2026.
+CHUKWU is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fitzroy, Berlin on Fri, 4 Dec 2026.
 
 CHUKWU is a house and techno artist based in Germany, with 18 gigs on soundcheck across Berlin, London and Los Angeles. Often billed alongside Jana Falcon, Ahni and Akirahawks. Next up: Fitzroy, Berlin on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ CHUKWU is a house and techno artist based in Germany, with 18 gigs on soundcheck
 
 Jana Falcon, Ahni, Akirahawks
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chukwu/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chukwu/)*

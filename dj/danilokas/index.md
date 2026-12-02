@@ -1,6 +1,6 @@
 # Danilo Kas
 
-Danilo Kas is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Gore Lounge Club, Belgrade on Sat, 5 Dec 2026.
+Danilo Kas is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gore Lounge Club, Belgrade on Sat, 5 Dec 2026.
 
 Danilo Kas is a house and techno artist based in Serbia, with 21 gigs on soundcheck across Belgrade and Zagreb. Often billed alongside Knower, Luton and Scepa. Next up: Gore Lounge Club, Belgrade on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Danilo Kas is a house and techno artist based in Serbia, with 21 gigs on soundch
 
 Knower, Luton, Scepa
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danilokas/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danilokas/)*

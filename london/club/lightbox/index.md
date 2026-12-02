@@ -1,8 +1,8 @@
 # Lightbox
 
-Lightbox is a music venue in London with 13 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Pop All Night Long - Limited Free Tickets" on Fri, 4 Dec 2026.
+Lightbox is a music venue in London with 14 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Pop All Night Long - Limited Free Tickets" on Fri, 4 Dec 2026.
 
-Lightbox is a music venue in London listed on soundcheck. 13 upcoming gigs. See dates, start times and who's playing. 6A S Lambeth Pl; Vauxhall; London SW8 1SP; United Kingdom.
+Lightbox is a music venue in London listed on soundcheck. 14 upcoming gigs. See dates, start times and who's playing. 6A S Lambeth Pl; Vauxhall; London SW8 1SP; United Kingdom.
 
 ## What's on
 
@@ -17,10 +17,10 @@ Lightbox is a music venue in London listed on soundcheck. 13 upcoming gigs. See 
 | Fri, 18 Dec 2026 | Pop All Night Long - Limited Free Tickets |  |
 | Sat, 19 Dec 2026 | VIVA Baile |  |
 | Sat, 19 Dec 2026 | VIVA Reggaeton - Old School Xmas Party |  |
-| Sat, 26 Dec 2026 | VIVA Baile |  |
+| Sat, 19 Dec 2026 | A:M After Hours |  |
 
 ## Address
 
 6A S Lambeth Pl; Vauxhall; London SW8 1SP; United Kingdom, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/lightbox/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/lightbox/)*

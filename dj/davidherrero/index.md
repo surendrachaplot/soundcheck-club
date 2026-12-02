@@ -1,6 +1,6 @@
 # David Herrero
 
-David Herrero is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Wiggle Room, Toronto on Sat, 2 Jan 2027.
+David Herrero is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Wiggle Room, Toronto on Sat, 2 Jan 2027.
 
 David Herrero is a tech house and house artist based in Spain, with 11 gigs on soundcheck across Miami, Montreal and Toronto. Often billed alongside Adriano Longi, Manzone & Strong and TAKiN. Next up: Wiggle Room, Toronto on Sat 2 Jan.
 
@@ -25,4 +25,4 @@ David Herrero is a tech house and house artist based in Spain, with 11 gigs on s
 
 Adriano Longi, Manzone & Strong, TAKiN
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidherrero/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidherrero/)*

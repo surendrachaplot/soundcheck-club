@@ -1,8 +1,8 @@
 # LOLSNAKE
 
-LOLSNAKE is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at KHIDI, Tbilisi on Fri, 4 Dec 2026.
+LOLSNAKE is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KHIDI, Tbilisi on Fri, 4 Dec 2026.
 
-LOLSNAKE is a techno and house artist based in United States of America, with 254 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 68 more. Often billed alongside VINVAR, Juliana Huxtable and Rakans. Next up: KHIDI, Tbilisi on Fri 4 Dec.
+LOLSNAKE is a techno and house artist based in United States of America, with 255 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 68 more. Often billed alongside VINVAR, Juliana Huxtable and Rakans. Next up: KHIDI, Tbilisi on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ LOLSNAKE is a techno and house artist based in United States of America, with 25
 | Fri, 4 Dec 2026 | KHIDI | Tbilisi |
 | Thu, 10 Dec 2026 | Berghain / Panorama Bar / Säule | Berlin |
 | Sat, 12 Dec 2026 | Jasna 1 | Warsaw |
+| Sat, 19 Dec 2026 | nachbar | Amsterdam |
 | Thu, 31 Dec 2026 | Den Anden Side | Copenhagen |
 
 ## Recently played
@@ -28,4 +29,4 @@ LOLSNAKE is a techno and house artist based in United States of America, with 25
 
 VINVAR, Juliana Huxtable, Rakans
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lolsnake/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lolsnake/)*

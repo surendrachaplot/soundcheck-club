@@ -1,8 +1,8 @@
 # Ø [Phase]
 
-Ø [Phase] is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at smartbar, Chicago on Fri, 4 Dec 2026.
+Ø [Phase] is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at smartbar, Chicago on Fri, 4 Dec 2026.
 
-Ø [Phase] is a techno and house artist based in United Kingdom, with 105 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Basel and 46 more. Often billed alongside Luke Slater, Setaoc Mass and Adriana Lopez. Next up: smartbar, Chicago on Fri 4 Dec.
+Ø [Phase] is a techno and house artist based in United Kingdom, with 106 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Basel and 46 more. Often billed alongside Luke Slater, Setaoc Mass and Adriana Lopez. Next up: smartbar, Chicago on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@
 | Sat, 5 Dec 2026 | TBA - Los Angeles | Los Angeles |
 | Thu, 31 Dec 2026 | KHIDI | Tbilisi |
 | Sat, 2 Jan 2027 | RADION | Amsterdam |
+| Sat, 30 Jan 2027 | Tresor / Globus | Berlin |
 
 ## Recently played
 
@@ -28,4 +29,4 @@
 
 Luke Slater, Setaoc Mass, Adriana Lopez
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phase/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phase/)*

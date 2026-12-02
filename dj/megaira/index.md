@@ -1,6 +1,6 @@
 # Megaira
 
-Megaira is a Trance and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Humboldthain Club, Berlin on Fri, 4 Dec 2026.
+Megaira is a Trance and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Humboldthain Club, Berlin on Fri, 4 Dec 2026.
 
 Megaira is a trance and techno artist based in Germany, with 15 gigs on soundcheck across Berlin. Often billed alongside Florelle, alemiko and DJ Henk. Next up: Humboldthain Club, Berlin on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Megaira is a trance and techno artist based in Germany, with 15 gigs on soundche
 
 Florelle, alemiko, DJ Henk
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/megaira/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/megaira/)*

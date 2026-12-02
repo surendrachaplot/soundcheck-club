@@ -1,14 +1,15 @@
 # Hotmood
 
-Hotmood is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Casa Ninguno, Medellin on Fri, 11 Dec 2026.
+Hotmood is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Ninguno, Medellin on Fri, 11 Dec 2026.
 
-Hotmood is a disco and house artist based in Mexico, with 27 gigs on soundcheck across Atlanta, Austin, Bogotá and Denver and 8 more. Often billed alongside DJ HOT DONNA, Monsieur Van Pratt and Boys Don't Disco. Next up: Casa Ninguno, Medellin on Fri 11 Dec.
+Hotmood is a disco and house artist based in Mexico, with 28 gigs on soundcheck across Atlanta, Austin, Bogotá and Denver and 8 more. Often billed alongside Monsieur Van Pratt, DJ HOT DONNA and Boys Don't Disco. Next up: Casa Ninguno, Medellin on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Casa Ninguno | Medellin |
+| Fri, 18 Dec 2026 | Pardo Club | Guadalajara |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Hotmood is a disco and house artist based in Mexico, with 27 gigs on soundcheck 
 
 ## Shares bills with
 
-DJ HOT DONNA, Monsieur Van Pratt, Boys Don't Disco
+Monsieur Van Pratt, DJ HOT DONNA, Boys Don't Disco
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hotmood/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hotmood/)*

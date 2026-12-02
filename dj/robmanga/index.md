@@ -1,13 +1,14 @@
 # Rob Manga
 
-Rob Manga is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Sat, 5 Dec 2026.
+Rob Manga is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Sat, 5 Dec 2026.
 
-Rob Manga is a house and disco artist based in Netherlands, with 50 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Bucharest and 3 more. Often billed alongside Leroy Rey, Lucas Benjamin and some out of none. Next up: SISSI'S Amsterdam, Amsterdam on Sat 5 Dec.
+Rob Manga is a house and disco artist based in Netherlands, with 51 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Bucharest and 3 more. Often billed alongside Leroy Rey, Lucas Benjamin and some out of none. Next up: SISSI'S Amsterdam, Amsterdam on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | SISSI'S Amsterdam | Amsterdam |
 | Sat, 5 Dec 2026 | SISSI'S Amsterdam | Amsterdam |
 
 ## Recently played
@@ -25,4 +26,4 @@ Rob Manga is a house and disco artist based in Netherlands, with 50 gigs on soun
 
 Leroy Rey, Lucas Benjamin, some out of none
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robmanga/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robmanga/)*

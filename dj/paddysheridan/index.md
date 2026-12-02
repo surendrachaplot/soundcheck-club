@@ -1,6 +1,6 @@
 # Paddy Sheridan
 
-Paddy Sheridan is a House and Electronica artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Pygmalion, Dublin on Fri, 4 Dec 2026.
+Paddy Sheridan is a House and Electronica artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pygmalion, Dublin on Fri, 4 Dec 2026.
 
 Paddy Sheridan is a house and electronica artist based in Ireland, with 5 gigs on soundcheck across Dublin and Ireland. Often billed alongside Dean Sherry, Dr.Flamer and DJ PIERR. Next up: Pygmalion, Dublin on Fri 4 Dec.
 
@@ -21,4 +21,4 @@ Paddy Sheridan is a house and electronica artist based in Ireland, with 5 gigs o
 
 Dean Sherry, Dr.Flamer, DJ PIERR
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paddysheridan/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paddysheridan/)*

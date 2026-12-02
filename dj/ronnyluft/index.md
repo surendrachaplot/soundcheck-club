@@ -1,14 +1,15 @@
 # Ronny Luft
 
-Ronny Luft is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 4 Dec 2026.
+Ronny Luft is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 4 Dec 2026.
 
-Ronny Luft is a techno and house artist based in Germany, with 40 gigs on soundcheck across Berlin and Brandenburg. Often billed alongside Felix Reichelt, Cat Vermillion and Kaminka Merel. Next up: Der Weiße Hase, Berlin on Fri 4 Dec.
+Ronny Luft is a techno and house artist based in Germany, with 41 gigs on soundcheck across Berlin and Brandenburg. Often billed alongside Felix Reichelt, Cat Vermillion and Kaminka Merel. Next up: Der Weiße Hase, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Der Weiße Hase | Berlin |
+| Thu, 31 Dec 2026 | Der Weiße Hase | Berlin |
 | Sat, 26 Jun 2027 | Bernsteinsee Velten | Brandenburg |
 
 ## Recently played
@@ -26,4 +27,4 @@ Ronny Luft is a techno and house artist based in Germany, with 40 gigs on soundc
 
 Felix Reichelt, Cat Vermillion, Kaminka Merel
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ronnyluft/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ronnyluft/)*

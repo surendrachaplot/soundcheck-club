@@ -1,6 +1,6 @@
 # Big Miz
 
-Big Miz is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at People's Leisure Club, Edinburgh on Sat, 26 Dec 2026.
+Big Miz is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at People's Leisure Club, Edinburgh on Sat, 26 Dec 2026.
 
 Big Miz is a house and techno artist based in United Kingdom, with 79 gigs on soundcheck across Aberdeen, Barcelona, Bristol and Dundee and 13 more. Often billed alongside Hayley Zalassi, Bessa and Babyccino. Next up: People's Leisure Club, Edinburgh on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Big Miz is a house and techno artist based in United Kingdom, with 79 gigs on so
 
 Hayley Zalassi, Bessa, Babyccino
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bigmiz/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bigmiz/)*

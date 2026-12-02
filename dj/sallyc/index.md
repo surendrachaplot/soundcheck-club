@@ -1,6 +1,6 @@
 # Sally C
 
-Sally C is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kasteel De Berckt, Netherlands on Thu, 10 Jun 2027.
+Sally C is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kasteel De Berckt, Netherlands on Thu, 10 Jun 2027.
 
 Sally C is a house and techno artist based in Germany, with 273 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Auckland and 71 more. Often billed alongside Spray, DJ BORING and Eliza Rose. Next up: Kasteel De Berckt, Netherlands on Thu 10 Jun.
 
@@ -25,4 +25,4 @@ Sally C is a house and techno artist based in Germany, with 273 gigs on soundche
 
 Spray, DJ BORING, Eliza Rose
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sallyc/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sallyc/)*

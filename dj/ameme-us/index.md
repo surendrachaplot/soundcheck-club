@@ -1,8 +1,8 @@
 # AMÉMÉ
 
-AMÉMÉ is a House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Savaya Bali, Bali on Sun, 6 Dec 2026.
+AMÉMÉ is a House and Afro House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Savaya Bali, Bali on Sun, 6 Dec 2026.
 
-AMÉMÉ is a house and afro house artist based in Benin, with 163 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 45 more. Often billed alongside Jamie Jones, Loco Dice and NenaHalena. Next up: Savaya Bali, Bali on Sun 6 Dec.
+AMÉMÉ is a house and afro house artist based in Benin, with 164 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 45 more. Often billed alongside Jamie Jones, Loco Dice and NenaHalena. Next up: Savaya Bali, Bali on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ AMÉMÉ is a house and afro house artist based in Benin, with 163 gigs on soundc
 | --- | --- | --- |
 | Sun, 6 Dec 2026 | Savaya Bali | Bali |
 | Tue, 8 Dec 2026 | Desa Kitsune | Bali |
+| Tue, 29 Dec 2026 | TBA - CASA NEOS | Miami |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ AMÉMÉ is a house and afro house artist based in Benin, with 163 gigs on soundc
 
 Jamie Jones, Loco Dice, NenaHalena
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ameme-us/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ameme-us/)*

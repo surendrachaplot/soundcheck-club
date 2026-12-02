@@ -1,6 +1,6 @@
 # Paris Bar
 
-Paris Bar is a music venue in Detroit with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Skeez & B's Swagittarian Get Down" on Fri, 11 Dec 2026.
+Paris Bar is a music venue in Detroit with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Skeez & B's Swagittarian Get Down" on Fri, 11 Dec 2026.
 
 Paris Bar is a music venue in Detroit listed on soundcheck. 5 upcoming gigs, with line-ups including Ameera, Auntie Chanel, Charles Trees and dgvmble and 2 more. See dates, start times and who's playing. 2961 E McNichols Rd, Hamtramck, MI 48212, United States.
 
@@ -18,4 +18,4 @@ Paris Bar is a music venue in Detroit listed on soundcheck. 5 upcoming gigs, wit
 
 2961 E McNichols Rd, Hamtramck, MI 48212, United States, Detroit
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/paris-bar/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/paris-bar/)*

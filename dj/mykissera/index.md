@@ -1,6 +1,6 @@
 # mykissera
 
-mykissera is a Club and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Platform9, Vancouver on Fri, 4 Dec 2026.
+mykissera is a Club and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Platform9, Vancouver on Fri, 4 Dec 2026.
 
 mykissera is a club and hardcore artist based in Canada, with 18 gigs on soundcheck across Mexico City and Vancouver. Often billed alongside EtOH, SUBDIDI and TR4CK ID?. Next up: Platform9, Vancouver on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ mykissera is a club and hardcore artist based in Canada, with 18 gigs on soundch
 
 EtOH, SUBDIDI, TR4CK ID?
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mykissera/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mykissera/)*

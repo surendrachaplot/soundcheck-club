@@ -1,6 +1,6 @@
 # Vera Moro
 
-Vera Moro is a Techno and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lavallée, Brussels on Thu, 31 Dec 2026.
+Vera Moro is a Techno and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lavallée, Brussels on Thu, 31 Dec 2026.
 
 Vera Moro is a techno and latin bass artist based in Belgium, with 118 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 14 more. Often billed alongside NMSS, Stanislawa and Ricky Corazón. Next up: Lavallée, Brussels on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Vera Moro is a techno and latin bass artist based in Belgium, with 118 gigs on s
 
 NMSS, Stanislawa, Ricky Corazón
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/veramoro/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/veramoro/)*

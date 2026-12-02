@@ -1,6 +1,6 @@
 # MISHSQUISH
 
-MISHSQUISH is a Drum & Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Sydney on Sat, 12 Dec 2026.
+MISHSQUISH is a Drum & Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Sat, 12 Dec 2026.
 
 MISHSQUISH is a drum & bass and techno artist based in Australia, with 6 gigs on soundcheck across Sydney. Often billed alongside UBERMOON, Ashlea Milinkovic and Atilla the Hunni. Next up: TBA, Sydney on Sat 12 Dec.
 
@@ -22,4 +22,4 @@ MISHSQUISH is a drum & bass and techno artist based in Australia, with 6 gigs on
 
 UBERMOON, Ashlea Milinkovic, Atilla the Hunni
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mishsquish/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mishsquish/)*

@@ -1,13 +1,14 @@
 # UNACHAN
 
-UNACHAN is a House and Vaporwave artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at World Kyoto, Kyoto on Sun, 27 Dec 2026.
+UNACHAN is a House and Vaporwave artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at World Kyoto, Kyoto on Sun, 27 Dec 2026.
 
-UNACHAN is a house and vaporwave artist based in Japan, with 6 gigs on soundcheck across Kansai, Kyoto and Osaka. Often billed alongside KEIMIN, 9e_u and Lhinen. Next up: World Kyoto, Kyoto on Sun 27 Dec.
+UNACHAN is a house and vaporwave artist based in Japan, with 7 gigs on soundcheck across Kansai, Kyoto and Osaka. Often billed alongside KEIMIN, 9e_u and CARE. Next up: World Kyoto, Kyoto on Sun 27 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sun, 27 Dec 2026 | World Kyoto | Kyoto |
 | Sun, 27 Dec 2026 | World Kyoto | Kyoto |
 
 ## Recently played
@@ -20,6 +21,6 @@ UNACHAN is a house and vaporwave artist based in Japan, with 6 gigs on soundchec
 
 ## Shares bills with
 
-KEIMIN, 9e_u, Lhinen
+KEIMIN, 9e_u, CARE (2)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unachan/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unachan/)*

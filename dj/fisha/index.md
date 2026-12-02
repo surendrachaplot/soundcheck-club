@@ -1,6 +1,6 @@
 # Fisha
 
-Fisha is a Club and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tunnel Club, Birmingham on Sat, 12 Dec 2026.
+Fisha is a Club and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tunnel Club, Birmingham on Sat, 12 Dec 2026.
 
 Fisha is a club and trance artist based in United Kingdom, with 8 gigs on soundcheck across Birmingham, Brighton, Bristol and Ibiza and 3 more. Often billed alongside Chris Bayne, Edele Andaya and Agnelli & Nelson. Next up: Tunnel Club, Birmingham on Sat 12 Dec.
 
@@ -24,4 +24,4 @@ Fisha is a club and trance artist based in United Kingdom, with 8 gigs on soundc
 
 Chris Bayne, Edele Andaya, Agnelli & Nelson
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fisha/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fisha/)*

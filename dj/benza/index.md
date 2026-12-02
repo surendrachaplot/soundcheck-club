@@ -1,6 +1,6 @@
 # BENZA
 
-BENZA is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fabrik, Madrid on Sat, 5 Dec 2026.
+BENZA is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fabrik, Madrid on Sat, 5 Dec 2026.
 
 BENZA is a techno and house artist based in Spain, with 79 gigs on soundcheck across Amsterdam, Belgrade, Berlin and Chicago and 20 more. Often billed alongside Vilchezz, JKS and NDSTPS. Next up: Fabrik, Madrid on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ BENZA is a techno and house artist based in Spain, with 79 gigs on soundcheck ac
 
 Vilchezz, JKS, NDSTPS
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benza/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benza/)*

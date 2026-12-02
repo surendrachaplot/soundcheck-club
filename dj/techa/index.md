@@ -1,6 +1,6 @@
 # Techa
 
-Techa is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Unmute, Hanoi on Sat, 2 Jan 2027.
+Techa is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Unmute, Hanoi on Sat, 2 Jan 2027.
 
 Techa is a house and techno artist based in Serbia, with 63 gigs on soundcheck across Bangkok, Belgrade, Chengdu and Hanoi and 6 more. Often billed alongside Dusan Nikolic, Zwi and CONG. Next up: Unmute, Hanoi on Sat 2 Jan.
 
@@ -25,4 +25,4 @@ Techa is a house and techno artist based in Serbia, with 63 gigs on soundcheck a
 
 Dusan Nikolic, Zwi, CONG
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/techa/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/techa/)*

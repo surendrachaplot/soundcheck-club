@@ -1,6 +1,6 @@
 # Josiane
 
-Josiane is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Paloma, Berlin on Fri, 4 Dec 2026.
+Josiane is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Paloma, Berlin on Fri, 4 Dec 2026.
 
 Josiane is a house and techno artist based in Germany, with 137 gigs on soundcheck across Baden W Rttemberg, Berlin, Cologne and Dortmund / Essen and 8 more. Often billed alongside Lena Brecht, LeVe and Mad Shivers. Next up: Paloma, Berlin on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Josiane is a house and techno artist based in Germany, with 137 gigs on soundche
 
 Lena Brecht, LeVe, Mad Shivers
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/josiane/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/josiane/)*

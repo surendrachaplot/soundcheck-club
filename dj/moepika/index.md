@@ -1,14 +1,15 @@
 # MoEPiKA
 
-MoEPiKA is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at club asia, Tokyo on Fri, 4 Dec 2026.
+MoEPiKA is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at club asia, Tokyo on Fri, 4 Dec 2026.
 
-MoEPiKA is a techno and bass artist based in Japan, with 172 gigs on soundcheck across Osaka, Seoul and Tokyo. Often billed alongside YUVIE, ecec and Romy Mats. Next up: club asia, Tokyo on Fri 4 Dec.
+MoEPiKA is a techno and bass artist based in Japan, with 173 gigs on soundcheck across Osaka, Seoul and Tokyo. Often billed alongside YUVIE, ecec and Romy Mats. Next up: club asia, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | club asia | Tokyo |
+| Fri, 15 Jan 2027 | club asia | Tokyo |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ MoEPiKA is a techno and bass artist based in Japan, with 172 gigs on soundcheck 
 
 YUVIE, ecec, Romy Mats
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moepika/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moepika/)*

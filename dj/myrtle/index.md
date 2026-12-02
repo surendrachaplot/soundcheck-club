@@ -1,6 +1,6 @@
 # Myrtle
 
-Myrtle is a Bass and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sneaky Pete's, Edinburgh on Fri, 11 Dec 2026.
+Myrtle is a Bass and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sneaky Pete's, Edinburgh on Fri, 11 Dec 2026.
 
 Myrtle is a bass and dubstep artist based in United Kingdom, with 15 gigs on soundcheck across Edinburgh. Often billed alongside Lara Sinclair, ZO3 and Buckfast Barbie. Next up: Sneaky Pete's, Edinburgh on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Myrtle is a bass and dubstep artist based in United Kingdom, with 15 gigs on sou
 
 Lara Sinclair, ZO3 (1), Buckfast Barbie
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/myrtle/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/myrtle/)*

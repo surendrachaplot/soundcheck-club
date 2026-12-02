@@ -1,6 +1,6 @@
 # Ninajirachi
 
-Ninajirachi is a Club and Pop artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Fair Park, Dallas-fort-worth on Wed, 30 Dec 2026.
+Ninajirachi is a Club and Pop artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fair Park, Dallas-fort-worth on Wed, 30 Dec 2026.
 
 Ninajirachi is a club and pop artist based in Australia, with 70 gigs on soundcheck across Adelaide, Auckland, Austin and Barcelona and 33 more. Often billed alongside umru, KETTAMA and Doss. Next up: Fair Park, Dallas Fort Worth on Wed 30 Dec.
 
@@ -30,4 +30,4 @@ Ninajirachi is a club and pop artist based in Australia, with 70 gigs on soundch
 
 umru, KETTAMA, Doss
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ninajirachi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ninajirachi/)*

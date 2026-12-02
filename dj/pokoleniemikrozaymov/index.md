@@ -1,14 +1,15 @@
 # POKOLENIE MIKROZAYMOV
 
-POKOLENIE MIKROZAYMOV is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Avve, Bangkok on Fri, 11 Dec 2026.
+POKOLENIE MIKROZAYMOV is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Avve, Bangkok on Fri, 11 Dec 2026.
 
-POKOLENIE MIKROZAYMOV is a techno and industrial artist based in Russia, with 60 gigs on soundcheck across Bangkok, Taipei and Thailand. Often billed alongside InRemission, REIKS and NØSYNC. Next up: Avve, Bangkok on Fri 11 Dec.
+POKOLENIE MIKROZAYMOV is a techno and industrial artist based in Russia, with 61 gigs on soundcheck across Bangkok, Taipei and Thailand. Often billed alongside InRemission, REIKS and NØSYNC. Next up: Avve, Bangkok on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Avve | Bangkok |
+| Thu, 31 Dec 2026 | TBA - 36th Floor · SKYY9, Rama 9, Bangkok | Bangkok |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ POKOLENIE MIKROZAYMOV is a techno and industrial artist based in Russia, with 60
 
 InRemission, REIKS, NØSYNC
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pokoleniemikrozaymov/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pokoleniemikrozaymov/)*

@@ -1,8 +1,8 @@
 # Polygonia
 
-Polygonia is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at FOLD, London on Sat, 5 Dec 2026.
+Polygonia is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FOLD, London on Sat, 5 Dec 2026.
 
-Polygonia is a techno and house artist based in Germany, with 255 gigs on soundcheck across Adelaide, Amsterdam, Athens and Bali and 73 more. Often billed alongside GiGi FM, BASHKKA and Efdemin. Next up: FOLD, London on Sat 5 Dec.
+Polygonia is a techno and house artist based in Germany, with 256 gigs on soundcheck across Adelaide, Amsterdam, Athens and Bali and 73 more. Often billed alongside GiGi FM, BASHKKA and Efdemin. Next up: FOLD, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Polygonia is a techno and house artist based in Germany, with 255 gigs on soundc
 | Sat, 19 Dec 2026 | Berghain / Panorama Bar / Säule | Berlin |
 | Fri, 1 Jan 2027 | RADION | Amsterdam |
 | Fri, 22 Jan 2027 | Silent Green | Berlin |
+| Sat, 23 Jan 2027 | CLUB RAUM | Amsterdam |
 | Sat, 6 Feb 2027 | fabric | London |
 | Thu, 22 Jul 2027 | The Garden Tisno | London |
 | Thu, 26 Aug 2027 | The Garden Tisno | Croatia |
@@ -32,4 +33,4 @@ Polygonia is a techno and house artist based in Germany, with 255 gigs on soundc
 
 GiGi FM, BASHKKA, Efdemin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/polygonia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/polygonia/)*

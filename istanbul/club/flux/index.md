@@ -1,6 +1,6 @@
 # Flux
 
-Flux is a music venue in Istanbul with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "RX Clubnight: MARRØN" on Fri, 11 Dec 2026.
+Flux is a music venue in Istanbul with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "RX Clubnight: MARRØN" on Fri, 11 Dec 2026.
 
 Flux is a music venue in Istanbul listed on soundcheck. 2 upcoming gigs, with line-ups including MARRØN and Oscar Mulero. See dates, start times and who's playing. Ahi Evran Caddesi No: 6, Maslak/Sarıyer, Istanbul, Turkey 34396.
 
@@ -15,4 +15,4 @@ Flux is a music venue in Istanbul listed on soundcheck. 2 upcoming gigs, with li
 
 Ahi Evran Caddesi No: 6, Maslak/Sarıyer, Istanbul, Turkey 34396, Istanbul
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/istanbul/club/flux/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/istanbul/club/flux/)*

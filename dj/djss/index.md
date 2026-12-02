@@ -1,14 +1,15 @@
 # DJ SS
 
-DJ SS is a Drum & Bass and Jungle artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Electric Brixton, London on Sat, 5 Dec 2026.
+DJ SS is a Drum & Bass and Jungle artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Electric Brixton, London on Sat, 5 Dec 2026.
 
-DJ SS is a drum & bass and jungle artist based in United Kingdom, with 86 gigs on soundcheck across Amsterdam, Atlanta, Bangkok and Birmingham and 24 more. Often billed alongside Nicky Blackmarket, Bladerunner and Grooverider. Next up: Electric Brixton, London on Sat 5 Dec.
+DJ SS is a drum & bass and jungle artist based in United Kingdom, with 87 gigs on soundcheck across Amsterdam, Atlanta, Bangkok and Birmingham and 24 more. Often billed alongside Nicky Blackmarket, Bladerunner and Grooverider. Next up: Electric Brixton, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Electric Brixton | London |
+| Sat, 12 Dec 2026 | Network | Sheffield |
 | Sat, 19 Dec 2026 | Brixton Jamm | London |
 | Thu, 31 Dec 2026 | Tunnel Club | Birmingham |
 | Fri, 1 Jan 2027 | Not For Sale Gallery | London |
@@ -31,4 +32,4 @@ DJ SS is a drum & bass and jungle artist based in United Kingdom, with 86 gigs o
 
 Nicky Blackmarket, Bladerunner, Grooverider
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djss/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djss/)*

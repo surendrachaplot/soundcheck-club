@@ -1,6 +1,6 @@
 # ISHAPE
 
-ISHAPE is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lokschuppen Berlin, Berlin on Wed, 9 Dec 2026.
+ISHAPE is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Wed, 9 Dec 2026.
 
 ISHAPE is a techno and house artist based in Germany, with 11 gigs on soundcheck across Berlin and Hannover. Often billed alongside Lorenzo Mancino, dxrvo and Brandyy. Next up: Lokschuppen Berlin, Berlin on Wed 9 Dec.
 
@@ -25,4 +25,4 @@ ISHAPE is a techno and house artist based in Germany, with 11 gigs on soundcheck
 
 Lorenzo Mancino, dxrvo, Brandyy
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ishape/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ishape/)*

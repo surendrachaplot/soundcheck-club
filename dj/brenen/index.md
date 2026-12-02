@@ -1,6 +1,6 @@
 # Brenen
 
-Brenen is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Red Church, Bristol on Thu, 31 Dec 2026.
+Brenen is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Red Church, Bristol on Thu, 31 Dec 2026.
 
 Brenen is an electro and house artist based in United Kingdom, with 7 gigs on soundcheck across Bristol and London. Often billed alongside Myles Apps, Calla and Cristi Cons. Next up: The Red Church, Bristol on Thu 31 Dec.
 
@@ -23,4 +23,4 @@ Brenen is an electro and house artist based in United Kingdom, with 7 gigs on so
 
 Myles Apps, Calla, Cristi Cons
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brenen/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brenen/)*

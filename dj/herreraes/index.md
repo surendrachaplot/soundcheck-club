@@ -1,6 +1,6 @@
 # Herrera (ES)
 
-Herrera (ES) is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at X Private Club, Madrid on Sat, 5 Dec 2026.
+Herrera (ES) is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at X Private Club, Madrid on Sat, 5 Dec 2026.
 
 Herrera (ES) is a tech house and house artist based in Spain, with 17 gigs on soundcheck across Chicago and Madrid. Often billed alongside Linda Lenor, MartinoResi and Seb Zito. Next up: X Private Club, Madrid on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Herrera (ES) is a tech house and house artist based in Spain, with 17 gigs on so
 
 Linda Lenor, MartinoResi, Seb Zito
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/herreraes/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/herreraes/)*

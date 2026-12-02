@@ -1,8 +1,8 @@
 # Ben Sterling
 
-Ben Sterling is a Tech House and House artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Ben Sterling is a Tech House and House artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
-Ben Sterling is a tech house and house artist based in United Kingdom, with 209 gigs on soundcheck across Amsterdam, Austin, Barcelona and Belgrade and 50 more. Often billed alongside Marco Carola, Dennis Cruz and Max Dean. Next up: Factory Town, Miami on Wed 2 Dec.
+Ben Sterling is a tech house and house artist based in United Kingdom, with 210 gigs on soundcheck across Amsterdam, Austin, Barcelona and Belgrade and 50 more. Often billed alongside Marco Carola, Dennis Cruz and Max Dean. Next up: Factory Town, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Ben Sterling is a tech house and house artist based in United Kingdom, with 209 
 | Thu, 3 Dec 2026 | Factory Town | Miami |
 | Sat, 12 Dec 2026 | Nitsa Club | Barcelona |
 | Mon, 28 Dec 2026 | Blackstone Street Warehouse | Liverpool |
+| Wed, 30 Dec 2026 | TBA - MILA | Miami |
 | Thu, 31 Dec 2026 | Petco Park | San-diego |
 | Sun, 7 Feb 2027 | Museu do Amanhã | Rio de Janeiro |
 | Fri, 26 Feb 2027 | 1015 Folsom | San Francisco/Oakland |
@@ -32,4 +33,4 @@ Ben Sterling is a tech house and house artist based in United Kingdom, with 209 
 
 Marco Carola, Dennis Cruz, Max Dean
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bensterling/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bensterling/)*

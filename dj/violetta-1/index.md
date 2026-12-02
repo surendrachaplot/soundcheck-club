@@ -1,6 +1,6 @@
 # Violetta (1)
 
-Violetta (1) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Grelle Forelle, Vienna on Fri, 18 Dec 2026.
+Violetta (1) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Grelle Forelle, Vienna on Fri, 18 Dec 2026.
 
 Violetta is a techno and trance artist based in Austria, with 41 gigs on soundcheck across Berlin, Tokyo and Vienna. Often billed alongside DJ Deadlift, Gerald VDH and Hannah mit Hut. Next up: Grelle Forelle, Vienna on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Violetta is a techno and trance artist based in Austria, with 41 gigs on soundch
 
 DJ Deadlift, Gerald VDH, Hannah mit Hut
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/violetta-1/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/violetta-1/)*

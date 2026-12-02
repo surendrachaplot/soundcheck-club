@@ -1,6 +1,6 @@
 # Barabass
 
-Barabass is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Hafenklang, Hamburg on Sat, 5 Dec 2026.
+Barabass is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hafenklang, Hamburg on Sat, 5 Dec 2026.
 
 Barabass is a tech house and house artist based in Germany, with 9 gigs on soundcheck across Hamburg. Often billed alongside Mwaah, Punching Polly and gemue. Next up: Hafenklang, Hamburg on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Barabass is a tech house and house artist based in Germany, with 9 gigs on sound
 
 Mwaah, Punching Polly, gemue
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/barabass/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/barabass/)*

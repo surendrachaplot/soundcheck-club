@@ -1,6 +1,6 @@
 # DJoy
 
-DJoy is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Prisma, Berlin on Tue, 8 Dec 2026.
+DJoy is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Prisma, Berlin on Tue, 8 Dec 2026.
 
 DJoy is a house and techno artist based in Germany, with 61 gigs on soundcheck across Athens, Berlin, Cologne and Frankfurt and 6 more. Often billed alongside Bogus Trumper, VOE and sianza. Next up: Prisma, Berlin on Tue 8 Dec.
 
@@ -25,4 +25,4 @@ DJoy is a house and techno artist based in Germany, with 61 gigs on soundcheck a
 
 Bogus Trumper, VOE, sianza
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djoy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djoy/)*

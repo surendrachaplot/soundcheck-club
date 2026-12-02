@@ -1,6 +1,6 @@
 # Flleur
 
-Flleur is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fairmount Theatre, Montreal on Wed, 2 Dec 2026.
+Flleur is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fairmount Theatre, Montreal on Wed, 2 Dec 2026.
 
 Flleur is a house and disco artist based in Canada, with 50 gigs on soundcheck across Montreal. Often billed alongside dawny, Sherifsound and Cirque Cosmic. Next up: Fairmount Theatre, Montreal on Wed 2 Dec.
 
@@ -25,4 +25,4 @@ Flleur is a house and disco artist based in Canada, with 50 gigs on soundcheck a
 
 dawny, Sherifsound, Cirque Cosmic
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flleur/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flleur/)*

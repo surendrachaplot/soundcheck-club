@@ -1,6 +1,6 @@
 # DJ Scandalous
 
-DJ Scandalous is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kiesling, Detroit on Sun, 13 Dec 2026.
+DJ Scandalous is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kiesling, Detroit on Sun, 13 Dec 2026.
 
 DJ Scandalous is a house and techno artist based in United States of America, with 22 gigs on soundcheck across Detroit, Miami and New York City. Often billed alongside Eastside Jon, ERNO (US) and John Collins (US). Next up: Kiesling, Detroit on Sun 13 Dec.
 
@@ -25,4 +25,4 @@ DJ Scandalous is a house and techno artist based in United States of America, wi
 
 Eastside Jon, ERNO (US), John Collins (US)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djscandalous/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djscandalous/)*

@@ -1,6 +1,6 @@
 # MARRE
 
-MARRE is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
+MARRE is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
 
 MARRE is a techno and trance artist based in Germany, with 40 gigs on soundcheck across Berlin, Brandenburg, Leipzig and Mecklenburg Vorpommern and 1 more. Often billed alongside Erebos, maedchenballern and 4NOUK. Next up: ÆDEN, Berlin on Fri 11 Dec.
 
@@ -28,4 +28,4 @@ MARRE is a techno and trance artist based in Germany, with 40 gigs on soundcheck
 
 Erebos, maedchenballern, 4NOUK
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marre/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marre/)*

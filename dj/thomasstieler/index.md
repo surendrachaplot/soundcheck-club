@@ -1,14 +1,16 @@
 # Thomas Stieler
 
-Thomas Stieler is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Pimpernel, Munich on Mon, 7 Dec 2026.
+Thomas Stieler is a House and Minimal artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pimpernel, Munich on Mon, 7 Dec 2026.
 
-Thomas Stieler is a house and minimal artist based in Germany, with 243 gigs on soundcheck across Amsterdam, Berlin, Budapest and Cologne and 8 more. Often billed alongside Submod, Elli Altenberger and Norman Weber. Next up: Pimpernel, Munich on Mon 7 Dec.
+Thomas Stieler is a house and minimal artist based in Germany, with 245 gigs on soundcheck across Amsterdam, Berlin, Budapest and Cologne and 8 more. Often billed alongside Submod, Elli Altenberger and Norman Weber. Next up: Pimpernel, Munich on Mon 7 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Mon, 7 Dec 2026 | Pimpernel | Munich |
+| Mon, 14 Dec 2026 | Pimpernel | Munich |
+| Mon, 21 Dec 2026 | Pimpernel | Munich |
 | Sat, 26 Dec 2026 | Distillery | Leipzig |
 
 ## Recently played
@@ -26,4 +28,4 @@ Thomas Stieler is a house and minimal artist based in Germany, with 243 gigs on 
 
 Submod, Elli Altenberger, Norman Weber
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thomasstieler/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thomasstieler/)*

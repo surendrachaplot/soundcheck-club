@@ -1,6 +1,6 @@
 # Proudly People
 
-Proudly People is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kindergarten Club, Bologna on Fri, 18 Dec 2026.
+Proudly People is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kindergarten Club, Bologna on Fri, 18 Dec 2026.
 
 Proudly People is a tech house and house artist based in Italy, with 32 gigs on soundcheck across Amsterdam, Barcelona, Bologna and Frankfurt and 8 more. Often billed alongside Joe Vanditti, Blackchild and Chicks Luv Us. Next up: Kindergarten Club, Bologna on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Proudly People is a tech house and house artist based in Italy, with 32 gigs on 
 
 Joe Vanditti, Blackchild, Chicks Luv Us
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/proudlypeople/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/proudlypeople/)*

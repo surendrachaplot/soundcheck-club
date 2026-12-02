@@ -1,6 +1,6 @@
 # Amandla
 
-Amandla is a House and Jazz artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Benelux BAR, Amsterdam on Sun, 6 Dec 2026.
+Amandla is a House and Jazz artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Benelux BAR, Amsterdam on Sun, 6 Dec 2026.
 
 Amandla is a house and jazz artist based in Netherlands, with 23 gigs on soundcheck across Amsterdam, Naples, Rotterdam and Tirana. Often billed alongside Aron Friedman, Galen and Julien Simmons. Next up: Benelux BAR, Amsterdam on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ Amandla is a house and jazz artist based in Netherlands, with 23 gigs on soundch
 
 Aron Friedman, Galen, Julien Simmons
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amandla/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amandla/)*

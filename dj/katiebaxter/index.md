@@ -1,6 +1,6 @@
 # Katie Baxter
 
-Katie Baxter is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - The Commonpress Dalston, London on Fri, 18 Dec 2026.
+Katie Baxter is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - The Commonpress Dalston, London on Fri, 18 Dec 2026.
 
 Katie Baxter is a house and techno artist based in United Kingdom, with 20 gigs on soundcheck across Brighton, Bristol and London. Often billed alongside Meg Ward, Jess Hands and HOLY C. Next up: TBA - The Commonpress Dalston, London on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Katie Baxter is a house and techno artist based in United Kingdom, with 20 gigs 
 
 Meg Ward, Jess Hands, HOLY C
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katiebaxter/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katiebaxter/)*

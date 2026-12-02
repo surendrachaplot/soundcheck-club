@@ -1,13 +1,14 @@
 # xcessive
 
-xcessive is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Smolna, Warsaw on Sat, 19 Dec 2026.
+xcessive is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Smolna, Warsaw on Sat, 12 Dec 2026.
 
-xcessive is a techno and trance artist based in Poland, with 51 gigs on soundcheck across Bucharest, Hamburg, Krakow and Malta and 3 more. Often billed alongside marcelitumelis, SCHELLT and Józef Keuner. Next up: Smolna, Warsaw on Sat 19 Dec.
+xcessive is a techno and trance artist based in Poland, with 52 gigs on soundcheck across Bucharest, Hamburg, Krakow and Malta and 3 more. Often billed alongside marcelitumelis, SCHELLT and Józef Keuner. Next up: Smolna, Warsaw on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | Smolna | Warsaw |
 | Sat, 19 Dec 2026 | Smolna | Warsaw |
 
 ## Recently played
@@ -25,4 +26,4 @@ xcessive is a techno and trance artist based in Poland, with 51 gigs on soundche
 
 marcelitumelis, SCHELLT, Józef Keuner
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xcessive/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xcessive/)*

@@ -1,14 +1,15 @@
 # Pine
 
-Pine is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Saloon, Tokyo on Sat, 19 Dec 2026.
+Pine is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Saloon, Tokyo on Sat, 19 Dec 2026.
 
-Pine is a house and techno artist based in Japan, with 107 gigs on soundcheck across Hong Kong, Kyoto, Manchester and Okinawa and 3 more. Often billed alongside Romy Mats, Albino Sound and AMANE. Next up: Saloon, Tokyo on Sat 19 Dec.
+Pine is a house and techno artist based in Japan, with 108 gigs on soundcheck across Hong Kong, Kyoto, Manchester and Okinawa and 3 more. Often billed alongside Romy Mats, Albino Sound and AMANE. Next up: Saloon, Tokyo on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Saloon | Tokyo |
+| Fri, 15 Jan 2027 | club asia | Tokyo |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Pine is a house and techno artist based in Japan, with 107 gigs on soundcheck ac
 
 Romy Mats, Albino Sound, AMANE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pine/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pine/)*

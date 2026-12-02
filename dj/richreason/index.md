@@ -1,6 +1,6 @@
 # Rich Reason
 
-Rich Reason is a Garage and Disco artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Depot Mayfield, Manchester on Thu, 10 Dec 2026.
+Rich Reason is a Garage and Disco artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Depot Mayfield, Manchester on Thu, 10 Dec 2026.
 
 Rich Reason is a garage and disco artist based in United Kingdom, with 183 gigs on soundcheck across Amsterdam, Bristol, Istanbul and Leeds and 4 more. Often billed alongside LARISHKA (UK), T-Man (UK) and Chunky. Next up: Depot Mayfield, Manchester on Thu 10 Dec.
 
@@ -29,4 +29,4 @@ Rich Reason is a garage and disco artist based in United Kingdom, with 183 gigs 
 
 LARISHKA (UK), T-Man (UK), Chunky
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/richreason/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/richreason/)*

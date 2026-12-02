@@ -1,6 +1,6 @@
 # Olivier Pieters
 
-Olivier Pieters is a Trance and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Music Mania Gent, Ghent on Fri, 18 Dec 2026.
+Olivier Pieters is a Trance and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Music Mania Gent, Ghent on Fri, 18 Dec 2026.
 
 Olivier Pieters is a trance and club artist based in Belgium, with 4 gigs on soundcheck across Ghent. Often billed alongside Dimitri Cooman, Michael Forzza and Pete Howl. Next up: Music Mania Gent, Ghent on Fri 18 Dec.
 
@@ -20,4 +20,4 @@ Olivier Pieters is a trance and club artist based in Belgium, with 4 gigs on sou
 
 Dimitri Cooman, Michael Forzza, Pete Howl
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olivierpieters/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olivierpieters/)*

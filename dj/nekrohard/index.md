@@ -1,18 +1,18 @@
 # Nekrohard
 
-Nekrohard is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at City Hall, Barcelona on Tue, 1 Dec 2026.
+Nekrohard is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gianpula Village, Malta on Sat, 19 Dec 2026.
 
-Nekrohard is a techno and industrial artist based in Spain, with 4 gigs on soundcheck across Barcelona, Madrid and Malta. Often billed alongside ArceX, ERØXX and Marixia. Next up: City Hall, Barcelona on Tue 1 Dec.
+Nekrohard is a techno and industrial artist based in Spain, with 4 gigs on soundcheck across Barcelona, Madrid and Malta. Often billed alongside ArceX, ERØXX and Marixia. Next up: Gianpula Village, Malta on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Tue, 1 Dec 2026 | City Hall | Barcelona |
 | Sat, 19 Dec 2026 | Gianpula Village | Malta |
 
 ## Recently played
 
+- City Hall, Barcelona · Tue, 1 Dec 2026
 - Laboratorio Octogon, Madrid · Fri, 13 Nov 2026
 - City Hall, Barcelona · Tue, 3 Nov 2026
 
@@ -20,4 +20,4 @@ Nekrohard is a techno and industrial artist based in Spain, with 4 gigs on sound
 
 ArceX, ERØXX, Marixia
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nekrohard/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nekrohard/)*

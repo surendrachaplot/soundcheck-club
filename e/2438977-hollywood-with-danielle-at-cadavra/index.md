@@ -1,6 +1,6 @@
 # HOLLYWOOD with Danielle at Cadavra
 
-HOLLYWOOD with Danielle at Cadavra on Sat 12 Dec, Madrid. 2 artists: Danielle (UK) and TWO EX. Electronica. See the line-up on soundcheck.
+HOLLYWOOD with Danielle at Cadavra on Sat 12 Dec, Madrid. 3 artists: Danielle (UK), Gee Contreras and TWO EX. Electronica. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,6 +11,7 @@ HOLLYWOOD with Danielle at Cadavra on Sat 12 Dec, Madrid. 2 artists: Danielle (U
 ## Line-up
 
 - Danielle (UK)
+- Gee Contreras
 - TWO EX
 
 *Source: [soundcheck](https://soundcheck.club/e/2438977-hollywood-with-danielle-at-cadavra/)*

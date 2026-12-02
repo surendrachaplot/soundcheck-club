@@ -1,6 +1,6 @@
 # Shkedul
 
-Shkedul is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Back Room, Bali on Fri, 4 Dec 2026.
+Shkedul is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Back Room, Bali on Fri, 4 Dec 2026.
 
 Shkedul is a techno and house artist based in Italy, with 38 gigs on soundcheck across Bali, Bangkok, Barcelona and Beijing and 20 more. Often billed alongside Enrico Vivaldi, Anthea and Ben Klock. Next up: The Back Room, Bali on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Shkedul is a techno and house artist based in Italy, with 38 gigs on soundcheck 
 
 Enrico Vivaldi, Anthea, Ben Klock
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shkedul/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shkedul/)*

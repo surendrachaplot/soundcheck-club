@@ -1,6 +1,6 @@
 # nuvora invites Jewel Kid + Elyonn at Eden
 
-nuvora invites Jewel Kid + Elyonn at Eden on Sat 16 Jan, New York City. 3 artists: Elyonn, Jewel Kid and Motorolla. House and Tech House. See the line-up on soundcheck.
+nuvora invites Jewel Kid + Elyonn at Eden on Sat 16 Jan, New York City. 4 artists: Elyonn, Jewel Kid, Motorolla and RIA BARKR. House and Tech House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -13,5 +13,6 @@ nuvora invites Jewel Kid + Elyonn at Eden on Sat 16 Jan, New York City. 3 artist
 - Elyonn
 - Jewel Kid
 - Motorolla
+- RIA BARKR
 
 *Source: [soundcheck](https://soundcheck.club/e/2594292-nuvora-invites-jewel-kid-elyonn-at-eden/)*

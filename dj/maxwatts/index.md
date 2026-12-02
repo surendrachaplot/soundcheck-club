@@ -1,6 +1,6 @@
 # Max Watts
 
-Max Watts is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lincoln Factory, Detroit on Fri, 4 Dec 2026.
+Max Watts is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lincoln Factory, Detroit on Fri, 4 Dec 2026.
 
 Max Watts is a techno and house artist based in United States of America, with 105 gigs on soundcheck across Baltimore, Berlin, Chicago and Detroit and 12 more. Often billed alongside Sugar, Miguel Cisne and MGUN. Next up: Lincoln Factory, Detroit on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Max Watts is a techno and house artist based in United States of America, with 1
 
 Sugar (4), Miguel Cisne, MGUN
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxwatts/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxwatts/)*

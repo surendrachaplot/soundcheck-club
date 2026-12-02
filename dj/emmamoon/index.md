@@ -1,13 +1,14 @@
 # Emma Moon
 
-Emma Moon is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Langley Park, Perth on Mon, 28 Dec 2026.
+Emma Moon is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Smith St Hotel, Melbourne on Sun, 6 Dec 2026.
 
-Emma Moon is a techno and trance artist based in Australia, with 58 gigs on soundcheck across Adelaide, Amsterdam, Australian Capital Territory and Berlin and 7 more. Often billed alongside Garfie, Bella Claxton and Pleasant Michelle. Next up: Langley Park, Perth on Mon 28 Dec.
+Emma Moon is a techno and trance artist based in Australia, with 59 gigs on soundcheck across Adelaide, Amsterdam, Australian Capital Territory and Berlin and 7 more. Often billed alongside Garfie, Bella Claxton and Pleasant Michelle. Next up: Smith St Hotel, Melbourne on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sun, 6 Dec 2026 | Smith St Hotel | Melbourne |
 | Mon, 28 Dec 2026 | Langley Park | Perth |
 | Sat, 2 Jan 2027 | Superordinary | Brisbane |
 | Sat, 27 Feb 2027 | Thoroughbred Park | Australian-capital-territory |
@@ -27,4 +28,4 @@ Emma Moon is a techno and trance artist based in Australia, with 58 gigs on soun
 
 Garfie, Bella Claxton, Pleasant Michelle
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emmamoon/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emmamoon/)*

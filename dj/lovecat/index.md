@@ -1,14 +1,15 @@
 # LOVECAT
 
-LOVECAT is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Colour Factory, London on Sat, 12 Dec 2026.
+LOVECAT is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Colour Factory, London on Sat, 12 Dec 2026.
 
-LOVECAT is a techno and experimental artist based in United Kingdom, with 32 gigs on soundcheck across Athens, Leeds and London. Often billed alongside JONE OF ARX, TEDESCO and HASZNAT. Next up: Colour Factory, London on Sat 12 Dec.
+LOVECAT is a techno and experimental artist based in United Kingdom, with 33 gigs on soundcheck across Athens, Leeds and London. Often billed alongside JONE OF ARX, TEDESCO and HASZNAT. Next up: Colour Factory, London on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Colour Factory | London |
+| Fri, 18 Dec 2026 | The Glove That Fits | London |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ LOVECAT is a techno and experimental artist based in United Kingdom, with 32 gig
 
 JONE OF ARX, TEDESCO, HASZNAT
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lovecat/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lovecat/)*

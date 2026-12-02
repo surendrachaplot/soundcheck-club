@@ -1,6 +1,6 @@
 # Sophie Phare
 
-Sophie Phare is a Electro artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bassiani, Tbilisi on Fri, 4 Dec 2026.
+Sophie Phare is a Electro artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bassiani, Tbilisi on Fri, 4 Dec 2026.
 
 Sophie Phare is an electro artist based in Georgia, with 87 gigs on soundcheck across Amsterdam, Athens, Batumi and Munich and 8 more. Often billed alongside Ndrx, Kvanchi and Hamatsuki. Next up: Bassiani, Tbilisi on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Sophie Phare is an electro artist based in Georgia, with 87 gigs on soundcheck a
 
 Ndrx, Kvanchi, Hamatsuki
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sophiephare/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sophiephare/)*

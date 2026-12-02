@@ -1,6 +1,6 @@
 # Fresh Start with Teletech at Pier 80 Warehouse
 
-Fresh Start with Teletech at Pier 80 Warehouse on Sat 2 Jan, San Francisco/Oakland. 18 artists: DEA MAGNA, Eli Brown, Flash Gea and I Hate Models and 14 more. Techno. See the line-up on soundcheck.
+Fresh Start with Teletech at Pier 80 Warehouse on Sat 2 Jan, San Francisco/Oakland. 19 artists: DEA MAGNA, Eli Brown, Flash Gea and I Hate Models and 15 more. Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -24,6 +24,7 @@ Fresh Start with Teletech at Pier 80 Warehouse on Sat 2 Jan, San Francisco/Oakla
 - Onlynumbers
 - Restricted
 - Samuel Moriero (2)
+- Sara Landry
 - TDJ
 - TRIPTYKH
 - Ueberrest

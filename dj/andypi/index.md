@@ -1,6 +1,6 @@
 # Andy Pi
 
-Andy Pi is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 119, Berlin on Sat, 12 Dec 2026.
+Andy Pi is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 119, Berlin on Sat, 12 Dec 2026.
 
 Andy Pi is a techno and trance artist based in France, with 31 gigs on soundcheck across Berlin, Marseille and Paris. Often billed alongside Apocalypse Nao, Aérienne and Esteban Desigual. Next up: 119, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Andy Pi is a techno and trance artist based in France, with 31 gigs on soundchec
 
 Apocalypse Nao, Aérienne, Esteban Desigual
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andypi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andypi/)*

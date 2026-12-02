@@ -1,14 +1,15 @@
 # Malaii.exe
 
-Malaii.exe is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Dual, Bangkok on Fri, 18 Dec 2026.
+Malaii.exe is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Dual, Bangkok on Fri, 18 Dec 2026.
 
-Malaii.exe is a techno and industrial artist based in Thailand, with 8 gigs on soundcheck across Bangkok. Often billed alongside Marmosets, REIKS and DJ Sweed. Next up: Dual, Bangkok on Fri 18 Dec.
+Malaii.exe is a techno and industrial artist based in Thailand, with 9 gigs on soundcheck across Bangkok. Often billed alongside REIKS, Marmosets and DJ Sweed. Next up: Dual, Bangkok on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Dual | Bangkok |
+| Thu, 31 Dec 2026 | TBA - 36th Floor · SKYY9, Rama 9, Bangkok | Bangkok |
 
 ## Recently played
 
@@ -22,6 +23,6 @@ Malaii.exe is a techno and industrial artist based in Thailand, with 8 gigs on s
 
 ## Shares bills with
 
-Marmosets, REIKS, DJ Sweed
+REIKS, Marmosets, DJ Sweed
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/malaii.exe/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/malaii.exe/)*

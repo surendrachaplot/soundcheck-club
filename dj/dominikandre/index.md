@@ -1,6 +1,6 @@
 # Dominik André
 
-Dominik André is a House and New Wave artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sameheads, Berlin on Fri, 11 Dec 2026.
+Dominik André is a House and New Wave artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sameheads, Berlin on Fri, 11 Dec 2026.
 
 Dominik André is a house and new wave artist based in Switzerland, with 35 gigs on soundcheck across Amsterdam, Basel, Berlin and Düsseldorf and 6 more. Often billed alongside Nive, Courtney Bailey and Sound Metaphors Djs. Next up: Sameheads, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Dominik André is a house and new wave artist based in Switzerland, with 35 gigs
 
 Nive, Courtney Bailey, Sound Metaphors Djs
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dominikandre/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dominikandre/)*

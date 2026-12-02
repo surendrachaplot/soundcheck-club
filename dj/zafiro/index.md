@@ -1,15 +1,15 @@
 # Zafiro
 
-Zafiro is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Revolver Upstairs, Melbourne on Wed, 2 Dec 2026.
+Zafiro is a House and Balearic artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Quadraphonic Club, Melbourne on Fri, 18 Dec 2026.
 
-Zafiro is a house and electronica artist based in Colombia, with 19 gigs on soundcheck across Bogotá and Melbourne. Often billed alongside Zjoso, Benny Salvador and Charlie Bucket. Next up: Revolver Upstairs, Melbourne on Wed 2 Dec.
+Zafiro is a house and balearic artist based in Colombia, with 20 gigs on soundcheck across Bogotá and Melbourne. Often billed alongside Zjoso, Benny Salvador and Charlie Bucket. Next up: The Quadraphonic Club, Melbourne on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Revolver Upstairs | Melbourne |
 | Fri, 18 Dec 2026 | The Quadraphonic Club | Melbourne |
+| Sat, 26 Dec 2026 | El Espacio | Bogotá |
 
 ## Recently played
 
@@ -26,4 +26,4 @@ Zafiro is a house and electronica artist based in Colombia, with 19 gigs on soun
 
 Zjoso, Benny Salvador, Charlie Bucket
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zafiro/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zafiro/)*

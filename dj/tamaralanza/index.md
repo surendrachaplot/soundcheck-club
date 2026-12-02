@@ -1,6 +1,6 @@
 # Tamara Lanza
 
-Tamara Lanza is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Level 8 DTLA, Los Angeles on Sun, 6 Dec 2026.
+Tamara Lanza is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Level 8 DTLA, Los Angeles on Sun, 6 Dec 2026.
 
 Tamara Lanza is a house and disco artist based in United States of America, with 151 gigs on soundcheck across California, Los Angeles, Orange County and San Diego. Often billed alongside Electric Field, Patience and ELECTRIC BLAQ. Next up: Level 8 DTLA, Los Angeles on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Tamara Lanza is a house and disco artist based in United States of America, with
 
 Electric Field, Patience, ELECTRIC BLAQ
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tamaralanza/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tamaralanza/)*

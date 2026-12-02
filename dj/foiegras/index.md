@@ -1,6 +1,6 @@
 # Foie Gras
 
-Foie Gras is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Subcero Club, Madrid on Mon, 7 Dec 2026.
+Foie Gras is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Subcero Club, Madrid on Mon, 7 Dec 2026.
 
 Foie Gras is a house and electronica artist based in Spain, with 82 gigs on soundcheck across Barcelona, Budapest, Madrid and Milan and 1 more. Often billed alongside 1Night Only, Le Nomad and Antoine.. Next up: Subcero Club, Madrid on Mon 7 Dec.
 
@@ -25,4 +25,4 @@ Foie Gras is a house and electronica artist based in Spain, with 82 gigs on soun
 
 1Night Only, Le Nomad, Antoine.
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/foiegras/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/foiegras/)*

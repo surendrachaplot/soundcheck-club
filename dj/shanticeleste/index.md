@@ -1,8 +1,8 @@
 # Shanti Celeste
 
-Shanti Celeste is a House and Techno artist with 14 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Den Anden Side, Copenhagen on Sat, 5 Dec 2026.
+Shanti Celeste is a House and Techno artist with 15 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Den Anden Side, Copenhagen on Sat, 5 Dec 2026.
 
-Shanti Celeste is a house and techno artist based in United Kingdom, with 239 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 65 more. Often billed alongside Peach, Saoirse and Ogazón. Next up: Den Anden Side, Copenhagen on Sat 5 Dec.
+Shanti Celeste is a house and techno artist based in United Kingdom, with 240 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 66 more. Often billed alongside Peach, Saoirse and Ogazón. Next up: Den Anden Side, Copenhagen on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Shanti Celeste is a house and techno artist based in United Kingdom, with 239 gi
 | Sat, 12 Dec 2026 | public records | New York City |
 | Thu, 31 Dec 2026 | Phonox | London |
 | Sat, 16 Jan 2027 | essaim | Paris |
+| Sat, 23 Jan 2027 | Le Café des Stagiaires Saigon | Ho Chi Minh City |
 | Fri, 29 Jan 2027 | The Doctor's House | Sri-lanka |
 | Sat, 27 Feb 2027 | fabric | London |
 | Wed, 3 Mar 2027 | El Rio Hostel | Colombia |
@@ -19,7 +20,6 @@ Shanti Celeste is a house and techno artist based in United Kingdom, with 239 gi
 | Wed, 7 Jul 2027 | The Garden Tisno | Croatia |
 | Thu, 22 Jul 2027 | Great Fulford | West-wales |
 | Thu, 19 Aug 2027 | The Garden Tisno | Croatia |
-| Thu, 26 Aug 2027 | Norton Disney | Midlands |
 
 ## Recently played
 
@@ -36,4 +36,4 @@ Shanti Celeste is a house and techno artist based in United Kingdom, with 239 gi
 
 Peach, Saoirse, Ogazón
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shanticeleste/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shanticeleste/)*

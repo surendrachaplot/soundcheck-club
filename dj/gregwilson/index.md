@@ -1,8 +1,8 @@
 # Greg Wilson
 
-Greg Wilson is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Fox and Firkin, London on Sat, 12 Dec 2026.
+Greg Wilson is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fox and Firkin, London on Sat, 12 Dec 2026.
 
-Greg Wilson is a house and disco artist based in United Kingdom, with 73 gigs on soundcheck across Atlanta, Birmingham, Brighton and Bristol and 19 more. Often billed alongside Graeme Park, Todd Terry and DJ Paulette. Next up: The Fox and Firkin, London on Sat 12 Dec.
+Greg Wilson is a house and disco artist based in United Kingdom, with 74 gigs on soundcheck across Atlanta, Birmingham, Brighton and Bristol and 19 more. Often billed alongside Graeme Park, Todd Terry and DJ Paulette. Next up: The Fox and Firkin, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Greg Wilson is a house and disco artist based in United Kingdom, with 73 gigs on
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | The Fox and Firkin | London |
 | Sun, 27 Dec 2026 | The Berkeley Suite | Glasgow |
+| Mon, 28 Dec 2026 | Eiger Studios | Leeds |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Greg Wilson is a house and disco artist based in United Kingdom, with 73 gigs on
 
 Graeme Park, Todd Terry, DJ Paulette
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gregwilson/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gregwilson/)*

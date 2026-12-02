@@ -1,6 +1,6 @@
 # Alliyah Enyo
 
-Alliyah Enyo is a Experimental and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The White Hotel, Manchester on Tue, 8 Dec 2026.
+Alliyah Enyo is a Experimental and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The White Hotel, Manchester on Tue, 8 Dec 2026.
 
 Alliyah Enyo is an experimental and techno artist based in United Kingdom, with 43 gigs on soundcheck across Amsterdam, Berlin, Edinburgh and Glasgow and 3 more. Often billed alongside JayJay, TRSSX and HUNTRESS. Next up: The White Hotel, Manchester on Tue 8 Dec.
 
@@ -26,4 +26,4 @@ Alliyah Enyo is an experimental and techno artist based in United Kingdom, with 
 
 JayJay, TRSSX, HUNTRESS
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alliyahenyo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alliyahenyo/)*

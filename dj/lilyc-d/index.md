@@ -1,6 +1,6 @@
 # Lily C-D
 
-Lily C-D is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 440, Midlands on Fri, 18 Dec 2026.
+Lily C-D is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 440, Midlands on Fri, 18 Dec 2026.
 
 Lily C-D is a house and tech house artist based in United Kingdom, with 30 gigs on soundcheck across Amsterdam, Birmingham, Cardiff and Ibiza and 4 more. Often billed alongside Alexandria, Cam Stockman and Jamie Fielding. Next up: 440, Midlands on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Lily C-D is a house and tech house artist based in United Kingdom, with 30 gigs 
 
 Alexandria, Cam Stockman, Jamie Fielding
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lilyc-d/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lilyc-d/)*

@@ -1,6 +1,6 @@
 # ACID: 'THE HAPPY EDITION' - Nina Kraviz at WOMB
 
-ACID: 'THE HAPPY EDITION' - Nina Kraviz at WOMB on Sat 5 Dec, Tokyo. 1 artist: Nina Kraviz. Techno. See the line-up on soundcheck.
+ACID: 'THE HAPPY EDITION' - Nina Kraviz at WOMB on Sat 5 Dec, Tokyo. 9 artists: DANA NADA, Dani Savant, Ground and KAIKAI and 5 more. Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,14 @@ ACID: 'THE HAPPY EDITION' - Nina Kraviz at WOMB on Sat 5 Dec, Tokyo. 1 artist: N
 
 ## Line-up
 
+- DANA NADA
+- Dani Savant
+- Ground (1)
+- KAIKAI
+- Kobashi Mitsuki
+- Moulin
 - Nina Kraviz
+- tnseei
+- YUVIE
 
 *Source: [soundcheck](https://soundcheck.club/e/2576783-acid-the-happy-edition-nina-kraviz-at-womb/)*

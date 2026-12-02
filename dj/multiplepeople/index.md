@@ -1,6 +1,6 @@
 # Multiple People
 
-Multiple People is a Experimental and Ambient artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Forestlimit, Tokyo on Fri, 4 Dec 2026.
+Multiple People is a Experimental and Ambient artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Forestlimit, Tokyo on Fri, 4 Dec 2026.
 
 Multiple People is an experimental and ambient artist based in United States of America, with 18 gigs on soundcheck across Berlin, Brussels, Kyoto and London and 5 more. Often billed alongside pollensource, Cwondo and Dove. Next up: Forestlimit, Tokyo on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Multiple People is an experimental and ambient artist based in United States of 
 
 pollensource, Cwondo, Dove
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/multiplepeople/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/multiplepeople/)*

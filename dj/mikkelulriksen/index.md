@@ -1,6 +1,6 @@
 # Mikkel Ulriksen
 
-Mikkel Ulriksen is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 5A, Lisbon on Fri, 11 Dec 2026.
+Mikkel Ulriksen is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 5A, Lisbon on Fri, 11 Dec 2026.
 
 Mikkel Ulriksen is a techno and progressive house artist, with 15 gigs on soundcheck across Berlin, Copenhagen and Lisbon. Often billed alongside Alfredo92, Kristian Andersen and Lukas Danys. Next up: 5A, Lisbon on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Mikkel Ulriksen is a techno and progressive house artist, with 15 gigs on soundc
 
 Alfredo92, Kristian Andersen, Lukas Danys
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikkelulriksen/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikkelulriksen/)*

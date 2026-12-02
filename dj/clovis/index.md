@@ -1,6 +1,6 @@
 # Clovis
 
-Clovis is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Signal, New York City on Sat, 5 Dec 2026.
+Clovis is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Signal, New York City on Sat, 5 Dec 2026.
 
 Clovis is a house and minimal artist based in Germany, with 103 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Boston and 18 more. Often billed alongside Topper, Cesar Merveille and Inner. Next up: Signal, New York City on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Clovis is a house and minimal artist based in Germany, with 103 gigs on soundche
 
 Topper, Cesar Merveille, Inner
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clovis/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clovis/)*

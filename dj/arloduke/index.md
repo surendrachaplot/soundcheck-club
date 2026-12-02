@@ -1,6 +1,6 @@
 # Arlo Duke
 
-Arlo Duke is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sub Club, Glasgow on Sat, 9 Jan 2027.
+Arlo Duke is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sub Club, Glasgow on Sat, 9 Jan 2027.
 
 Arlo Duke is a house and techno artist based in United Kingdom, with 21 gigs on soundcheck across Brighton, Edinburgh, Glasgow and London. Often billed alongside Carter Lewallen, George Best and Breathe. Next up: Sub Club, Glasgow on Sat 9 Jan.
 
@@ -25,4 +25,4 @@ Arlo Duke is a house and techno artist based in United Kingdom, with 21 gigs on 
 
 Carter Lewallen, George Best, Breathe
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arloduke/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arloduke/)*

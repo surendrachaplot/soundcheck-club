@@ -1,6 +1,6 @@
 # Love Injection
 
-Love Injection is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at H0L0, New York City on Sat, 12 Dec 2026.
+Love Injection is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at H0L0, New York City on Sat, 12 Dec 2026.
 
 Love Injection is a house and disco artist based in United States of America, with 55 gigs on soundcheck across Detroit, Kansai, London and Miami and 7 more. Often billed alongside Toribio, MUSCLECARS and Colleen 'Cosmo' Murphy. Next up: H0L0, New York City on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Love Injection is a house and disco artist based in United States of America, wi
 
 Toribio, MUSCLECARS, Colleen 'Cosmo' Murphy
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loveinjection/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loveinjection/)*

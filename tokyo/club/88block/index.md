@@ -1,6 +1,6 @@
 # 88block
 
-88block is a music venue in Tokyo with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "BOMB" on Fri, 4 Dec 2026.
+88block is a music venue in Tokyo with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "BOMB" on Fri, 4 Dec 2026.
 
 88block is a music venue in Tokyo listed on soundcheck. 3 upcoming gigs. See dates, start times and who's playing. B1F, 2-14-7, Takadanobaba,Shinjuku-ku,Tokyo 169-0075.
 
@@ -16,4 +16,4 @@
 
 B1F, 2-14-7, Takadanobaba,Shinjuku-ku,Tokyo 169-0075, Tokyo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/88block/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/88block/)*

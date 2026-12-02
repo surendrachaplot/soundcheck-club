@@ -1,6 +1,6 @@
 # Shelter Amsterdam
 
-Shelter Amsterdam is a music venue in Amsterdam with 21 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Sam Alfred (all night)" on Fri, 4 Dec 2026.
+Shelter Amsterdam is a music venue in Amsterdam with 21 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Sam Alfred (all night)" on Fri, 4 Dec 2026.
 
 Shelter Amsterdam is a music venue in Amsterdam listed on soundcheck. 21 upcoming gigs, with line-ups including A For Alpha, AJ Christou, Ammé and Automatic Writing and 2 more. See dates, start times and who's playing. Overhoeksplein 3, 1031KS, Amsterdam.
 
@@ -23,4 +23,4 @@ Shelter Amsterdam is a music venue in Amsterdam listed on soundcheck. 21 upcomin
 
 Overhoeksplein 3, 1031KS, Amsterdam, Amsterdam
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/shelter-amsterdam/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/shelter-amsterdam/)*

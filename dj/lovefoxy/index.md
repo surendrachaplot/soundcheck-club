@@ -1,8 +1,8 @@
 # LOVEFOXY
 
-LOVEFOXY is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at RSO.BERLIN, Berlin on Thu, 31 Dec 2026.
+LOVEFOXY is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at RSO.BERLIN, Berlin on Thu, 31 Dec 2026.
 
-LOVEFOXY is a house and techno artist based in Germany, with 191 gigs on soundcheck across Aberdeen, Amsterdam, Atlanta and Barcelona and 53 more. Often billed alongside DJ Heartstring, Elli Acula and fka.m4a. Next up: RSO.BERLIN, Berlin on Thu 31 Dec.
+LOVEFOXY is a house and techno artist based in Germany, with 192 gigs on soundcheck across Aberdeen, Amsterdam, Atlanta and Barcelona and 53 more. Often billed alongside DJ Heartstring, Elli Acula and fka.m4a. Next up: RSO.BERLIN, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ LOVEFOXY is a house and techno artist based in Germany, with 191 gigs on soundch
 | Thu, 31 Dec 2026 | RSO.BERLIN | Berlin |
 | Thu, 31 Dec 2026 | Mondo | Madrid |
 | Fri, 19 Feb 2027 | Tokonoma Club | Frankfurt |
+| Sat, 20 Feb 2027 | TBA | Hamburg |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ LOVEFOXY is a house and techno artist based in Germany, with 191 gigs on soundch
 
 DJ Heartstring, Elli Acula, fka.m4a
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lovefoxy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lovefoxy/)*

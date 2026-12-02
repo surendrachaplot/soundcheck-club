@@ -1,6 +1,6 @@
 # adobeprincess
 
-adobeprincess is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Uus Laine, Tallinn on Fri, 4 Dec 2026.
+adobeprincess is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Uus Laine, Tallinn on Fri, 4 Dec 2026.
 
 adobeprincess is a techno and house artist based in Canada, with 68 gigs on soundcheck across Amsterdam, Baltimore, Barcelona and Berlin and 13 more. Often billed alongside Jek (US), deep creep and djfix. Next up: Uus Laine, Tallinn on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ adobeprincess is a techno and house artist based in Canada, with 68 gigs on soun
 
 Jek (US), deep creep, djfix
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adobeprincess/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adobeprincess/)*

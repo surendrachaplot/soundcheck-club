@@ -1,8 +1,8 @@
 # Nikki Nair
 
-Nikki Nair is a Techno and Bass artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Castle, Tampa Bay on Sat, 12 Dec 2026.
+Nikki Nair is a Techno and Bass artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Castle, Tampa Bay on Sat, 12 Dec 2026.
 
-Nikki Nair is a techno and bass artist based in United States of America, with 188 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Auckland and 59 more. Often billed alongside Hudson Mohawke, DJ ADHD and Chloé Robinson. Next up: The Castle, Tampa Bay on Sat 12 Dec.
+Nikki Nair is a techno and bass artist based in United States of America, with 189 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Auckland and 59 more. Often billed alongside Hudson Mohawke, DJ ADHD and Chloé Robinson. Next up: The Castle, Tampa Bay on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Nikki Nair is a techno and bass artist based in United States of America, with 1
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | The Castle | Tampa Bay |
 | Fri, 18 Dec 2026 | Berghain / Panorama Bar / Säule | Berlin |
+| Sat, 2 Jan 2027 | Bossa Nova Civic Club | New York City |
 | Thu, 14 Jan 2027 | Sneaky Pete's | Edinburgh |
 | Fri, 15 Jan 2027 | Yes | Manchester |
 | Thu, 22 Jul 2027 | The Garden Tisno | London |
@@ -29,4 +30,4 @@ Nikki Nair is a techno and bass artist based in United States of America, with 1
 
 Hudson Mohawke, DJ ADHD, Chloé Robinson
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikkinair/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikkinair/)*

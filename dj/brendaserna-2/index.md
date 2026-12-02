@@ -1,6 +1,6 @@
 # Brenda Serna (2)
 
-Brenda Serna (2) is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
+Brenda Serna (2) is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
 
 Brenda Serna is a techno and trance artist based in Spain, with 23 gigs on soundcheck across Barcelona, Berlin, Ibiza and Lisbon and 4 more. Often billed alongside CESAR ALMENA, Nuke and H1pnos1s. Next up: Lokschuppen Berlin, Berlin on Sun 13 Dec.
 
@@ -28,4 +28,4 @@ Brenda Serna is a techno and trance artist based in Spain, with 23 gigs on sound
 
 CESAR ALMENA, Nuke, H1pnos1s
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brendaserna-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brendaserna-2/)*

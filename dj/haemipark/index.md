@@ -1,6 +1,6 @@
 # Haemi Park
 
-Haemi Park is a Minimal and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Atdge Seoul, Seoul on Sat, 12 Dec 2026.
+Haemi Park is a Minimal and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Atdge Seoul, Seoul on Sat, 12 Dec 2026.
 
 Haemi Park is a minimal and techno artist, with 109 gigs on soundcheck across Seoul. Often billed alongside Noidman, NON IDENTITY and Hogun. Next up: Atdge Seoul, Seoul on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Haemi Park is a minimal and techno artist, with 109 gigs on soundcheck across Se
 
 Noidman, NON IDENTITY, Hogun
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/haemipark/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/haemipark/)*

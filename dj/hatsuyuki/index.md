@@ -1,8 +1,8 @@
 # HATSUYUKI
 
-HATSUYUKI is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ZEROTOKYO, Tokyo on Fri, 4 Dec 2026.
+HATSUYUKI is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ZEROTOKYO, Tokyo on Fri, 4 Dec 2026.
 
-HATSUYUKI is a techno and house artist based in Japan, with 21 gigs on soundcheck across Tokyo. Often billed alongside AY, YOSHIMASA and Kijta. Next up: ZEROTOKYO, Tokyo on Fri 4 Dec.
+HATSUYUKI is a techno and house artist based in Japan, with 22 gigs on soundcheck across Tokyo. Often billed alongside AY, O.Goo and YOSHIMASA. Next up: ZEROTOKYO, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ HATSUYUKI is a techno and house artist based in Japan, with 21 gigs on soundchec
 | Sat, 5 Dec 2026 | ZEROTOKYO | Tokyo |
 | Sat, 12 Dec 2026 | ZEROTOKYO | Tokyo |
 | Fri, 18 Dec 2026 | ZEROTOKYO | Tokyo |
+| Tue, 29 Dec 2026 | ZEROTOKYO | Tokyo |
 
 ## Recently played
 
@@ -26,6 +27,6 @@ HATSUYUKI is a techno and house artist based in Japan, with 21 gigs on soundchec
 
 ## Shares bills with
 
-AY (10), YOSHIMASA, Kijta
+AY (10), O.Goo, YOSHIMASA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hatsuyuki/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hatsuyuki/)*

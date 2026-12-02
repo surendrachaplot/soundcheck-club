@@ -1,6 +1,6 @@
 # AMITTET
 
-AMITTET is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Culture Box, Copenhagen on Fri, 18 Dec 2026.
+AMITTET is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Culture Box, Copenhagen on Fri, 18 Dec 2026.
 
 AMITTET is a drum & bass and jungle artist based in Denmark, with 6 gigs on soundcheck across Copenhagen. Often billed alongside MNSTR, ASTA MARI and Deb Foam. Next up: Culture Box, Copenhagen on Fri 18 Dec.
 
@@ -22,4 +22,4 @@ AMITTET is a drum & bass and jungle artist based in Denmark, with 6 gigs on soun
 
 MNSTR, ASTA MARI, Deb Foam
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amittet/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amittet/)*

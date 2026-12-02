@@ -1,14 +1,15 @@
 # Arielle Lana
 
-Arielle Lana is a Club and Footwork artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kremwerk-Timbre Room-Cherry Complex, Seattle on Fri, 18 Dec 2026.
+Arielle Lana is a Club and Footwork artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kremwerk-Timbre Room-Cherry Complex, Seattle on Fri, 18 Dec 2026.
 
-Arielle Lana is a club and footwork artist based in United States of America, with 41 gigs on soundcheck across Los Angeles, Minneapolis/St Paul, New York City and Philadelphia and 2 more. Often billed alongside JEWELSSEA, Tromac and nextdimensional. Next up: Kremwerk-Timbre Room-Cherry Complex, Seattle on Fri 18 Dec.
+Arielle Lana is a club and footwork artist based in United States of America, with 42 gigs on soundcheck across Los Angeles, Minneapolis/St Paul, New York City and Philadelphia and 2 more. Often billed alongside JEWELSSEA, Tromac and nextdimensional. Next up: Kremwerk-Timbre Room-Cherry Complex, Seattle on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Kremwerk-Timbre Room-Cherry Complex | Seattle |
+| Sat, 2 Jan 2027 | Bossa Nova Civic Club | New York City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Arielle Lana is a club and footwork artist based in United States of America, wi
 
 JEWELSSEA, Tromac, nextdimensional
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ariellelana/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ariellelana/)*

@@ -1,6 +1,6 @@
 # objekt klein a
 
-objekt klein a is a music venue in Dresden with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "Sachsentrance" on Fri, 18 Dec 2026.
+objekt klein a is a music venue in Dresden with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Sachsentrance" on Fri, 18 Dec 2026.
 
 objekt klein a is a music venue in Dresden listed on soundcheck. 1 upcoming gig, with line-ups including Alviker, Atreo, Bambi (Menage a Trois) and DJ KAIDO and 2 more. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ objekt klein a is a music venue in Dresden listed on soundcheck. 1 upcoming gig,
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Sachsentrance | Alviker, Atreo, Bambi (Menage a Trois), DJ KAIDO, RaverPik, Sabu!, The Jakob Sister |
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dresden/club/objekt-klein-a/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dresden/club/objekt-klein-a/)*

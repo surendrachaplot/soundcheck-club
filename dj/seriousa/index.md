@@ -1,6 +1,6 @@
 # Serious A
 
-Serious A is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at FOLIA, Paris on Fri, 4 Dec 2026.
+Serious A is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at FOLIA, Paris on Fri, 4 Dec 2026.
 
 Serious A is a house and electro artist based in France, with 26 gigs on soundcheck across Paris. Often billed alongside Zaltan, Demuja and Emilio van Rijsel. Next up: FOLIA, Paris on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Serious A is a house and electro artist based in France, with 26 gigs on soundch
 
 Zaltan, Demuja, Emilio van Rijsel
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/seriousa/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/seriousa/)*

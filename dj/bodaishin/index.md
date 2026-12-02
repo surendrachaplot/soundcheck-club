@@ -1,6 +1,6 @@
 # Bodaishin
 
-Bodaishin is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at NWHR, Montreal on Fri, 4 Dec 2026.
+Bodaishin is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at NWHR, Montreal on Fri, 4 Dec 2026.
 
 Bodaishin is a deep house and house artist based in Argentina, with 20 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Buenos Aires and 7 more. Often billed alongside Igor Marijuan, BOHEM and Gonza Pistoia. Next up: NWHR, Montreal on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Bodaishin is a deep house and house artist based in Argentina, with 20 gigs on s
 
 Igor Marijuan, BOHEM, Gonza Pistoia
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bodaishin/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bodaishin/)*

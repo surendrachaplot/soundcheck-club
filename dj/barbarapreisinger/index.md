@@ -1,6 +1,6 @@
 # Barbara Preisinger
 
-Barbara Preisinger is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Centrum Wystawienniczo Kongresowe, Poland on Sat, 5 Dec 2026.
+Barbara Preisinger is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Centrum Wystawienniczo Kongresowe, Poland on Sat, 5 Dec 2026.
 
 Barbara Preisinger is a house and techno artist based in Germany, with 73 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Berlin and 18 more. Often billed alongside Foehn & Jerome, Alexander Skancke and Zip. Next up: Centrum Wystawienniczo Kongresowe, Poland on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Barbara Preisinger is a house and techno artist based in Germany, with 73 gigs o
 
 Foehn & Jerome, Alexander Skancke, Zip
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/barbarapreisinger/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/barbarapreisinger/)*

@@ -1,6 +1,6 @@
 # AMVN
 
-AMVN is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Roof 175, Frankfurt on Sat, 26 Dec 2026.
+AMVN is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Roof 175, Frankfurt on Sat, 26 Dec 2026.
 
 AMVN is a techno and trance artist based in Morocco, with 7 gigs on soundcheck across Bochum, Frankfurt and London. Often billed alongside Kacy, NATURTALENT and Penelope. Next up: Roof 175, Frankfurt on Sat 26 Dec.
 
@@ -23,4 +23,4 @@ AMVN is a techno and trance artist based in Morocco, with 7 gigs on soundcheck a
 
 Kacy, NATURTALENT, Penelope (2)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amvn/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amvn/)*

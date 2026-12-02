@@ -1,13 +1,14 @@
 # Amba
 
-Amba is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Signal, New York City on Sat, 19 Dec 2026.
+Amba is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at T Bag Records, Miami on Sat, 5 Dec 2026.
 
-Amba is a house and deep house artist based in United States of America, with 41 gigs on soundcheck across Liverpool, London, New York City and Sheffield. Often billed alongside Armii1n, Jeny Michelle and Camila Wolf. Next up: Signal, New York City on Sat 19 Dec.
+Amba is a house and deep house artist based in United States of America, with 42 gigs on soundcheck across Liverpool, London, Miami and New York City and 1 more. Often billed alongside Armii1n, Jeny Michelle and Camila Wolf. Next up: T Bag Records, Miami on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | T Bag Records | Miami |
 | Sat, 19 Dec 2026 | Signal | New York City |
 
 ## Recently played
@@ -25,4 +26,4 @@ Amba is a house and deep house artist based in United States of America, with 41
 
 Armii1n, Jeny Michelle, Camila Wolf
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amba/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amba/)*

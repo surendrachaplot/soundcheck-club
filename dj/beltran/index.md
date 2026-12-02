@@ -1,8 +1,8 @@
 # Beltran
 
-Beltran is a House and Tech House artist with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Space Miami, Miami on Wed, 2 Dec 2026.
+Beltran is a House and Tech House artist with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Space Miami, Miami on Wed, 2 Dec 2026.
 
-Beltran is a house and tech house artist based in United States of America, with 93 gigs on soundcheck across Amsterdam, Austin, Bogotá and Boston and 34 more. Often billed alongside Ben Sterling, Carlita and Prospa. Next up: Club Space Miami, Miami on Wed 2 Dec.
+Beltran is a house and tech house artist based in United States of America, with 93 gigs on soundcheck across Amsterdam, Austin, Bogotá and Boston and 34 more. Often billed alongside Ben Sterling, Carlita and DJ Tennis. Next up: Club Space Miami, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -33,6 +33,6 @@ Beltran is a house and tech house artist based in United States of America, with
 
 ## Shares bills with
 
-Ben Sterling, Carlita, Prospa
+Ben Sterling, Carlita, DJ Tennis
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beltran/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beltran/)*

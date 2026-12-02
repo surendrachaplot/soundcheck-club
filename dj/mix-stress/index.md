@@ -1,6 +1,6 @@
 # Mix-Stress
 
-Mix-Stress is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Underbank, Manchester on Fri, 18 Dec 2026.
+Mix-Stress is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Underbank, Manchester on Fri, 18 Dec 2026.
 
 Mix-Stress is a house and disco artist based in United Kingdom, with 58 gigs on soundcheck across Ibiza, Leeds, Liverpool and London and 1 more. Often billed alongside Gina Breeze, Krysko and Eats Everything. Next up: The Underbank, Manchester on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Mix-Stress is a house and disco artist based in United Kingdom, with 58 gigs on 
 
 Gina Breeze, Krysko, Eats Everything
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mix-stress/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mix-stress/)*

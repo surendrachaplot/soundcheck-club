@@ -1,6 +1,6 @@
 # Dunckerclub
 
-Dunckerclub is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "TRASHCAVE im Duncker by DJ Torsten G & The Dirkness" on Fri, 4 Dec 2026.
+Dunckerclub is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "TRASHCAVE im Duncker by DJ Torsten G & The Dirkness" on Fri, 4 Dec 2026.
 
 Dunckerclub is a music venue in Berlin listed on soundcheck. 2 upcoming gigs. See dates, start times and who's playing. Dunckerstrasse 64, 10439 Berlin.
 
@@ -15,4 +15,4 @@ Dunckerclub is a music venue in Berlin listed on soundcheck. 2 upcoming gigs. Se
 
 Dunckerstrasse 64, 10439 Berlin, Berlin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/dunckerclub/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/dunckerclub/)*

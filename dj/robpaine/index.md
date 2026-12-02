@@ -1,6 +1,6 @@
 # Rob Paine
 
-Rob Paine is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Ave Live, Philadelphia on Sat, 19 Dec 2026.
+Rob Paine is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Ave Live, Philadelphia on Sat, 19 Dec 2026.
 
 Rob Paine is a house and deep house artist based in United States of America, with 118 gigs on soundcheck across Miami, Philadelphia and Washington DC. Often billed alongside Francisco Collazo, Ty Salone and Willyum. Next up: The Ave Live, Philadelphia on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Rob Paine is a house and deep house artist based in United States of America, wi
 
 Francisco Collazo, Ty Salone, Willyum
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robpaine/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robpaine/)*

@@ -1,13 +1,14 @@
 # Obeka
 
-Obeka is a Baile Funk and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Band on the Wall, Manchester on Thu, 31 Dec 2026.
+Obeka is a Baile Funk and Latin Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Muga, Bologna on Sat, 12 Dec 2026.
 
-Obeka is a baile funk and latin bass artist based in Bermuda, with 129 gigs on soundcheck across Amsterdam, Berlin, Bogotá and Bologna and 14 more. Often billed alongside Atiké, DR MYSTERY and Kop-Z. Next up: Band on the Wall, Manchester on Thu 31 Dec.
+Obeka is a baile funk and latin bass artist based in Bermuda, with 130 gigs on soundcheck across Amsterdam, Berlin, Bogotá and Bologna and 14 more. Often billed alongside Atiké, DR MYSTERY and Kop-Z. Next up: Muga, Bologna on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | Muga | Bologna |
 | Thu, 31 Dec 2026 | Band on the Wall | Manchester |
 
 ## Recently played
@@ -25,4 +26,4 @@ Obeka is a baile funk and latin bass artist based in Bermuda, with 129 gigs on s
 
 Atiké, DR MYSTERY, Kop-Z
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/obeka/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/obeka/)*

@@ -1,6 +1,6 @@
 # Hara Katsiki
 
-Hara Katsiki is a Techno and Italo Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Renate, Berlin on Fri, 25 Dec 2026.
+Hara Katsiki is a Techno and Italo Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Fri, 25 Dec 2026.
 
 Hara Katsiki is a techno and italo disco artist based in Greece, with 49 gigs on soundcheck across Athens, Berlin, Copenhagen and Nantes and 2 more. Often billed alongside Rena Volvo, Franz Scala and Paty Vapor. Next up: Renate, Berlin on Fri 25 Dec.
 
@@ -26,4 +26,4 @@ Hara Katsiki is a techno and italo disco artist based in Greece, with 49 gigs on
 
 Rena Volvo, Franz Scala, Paty Vapor
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/harakatsiki/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/harakatsiki/)*

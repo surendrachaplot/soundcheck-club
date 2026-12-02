@@ -1,6 +1,6 @@
 # Şahika
 
-Şahika is a music venue in Istanbul with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "PREMATURE-XMAS-EZOTERIK-LATE-HELL-O-WEEN-SYMBIOTIC-MUTUALS-DAY" on Thu, 3 Dec 2026.
+Şahika is a music venue in Istanbul with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "PREMATURE-XMAS-EZOTERIK-LATE-HELL-O-WEEN-SYMBIOTIC-MUTUALS-DAY" on Thu, 3 Dec 2026.
 
 Şahika is a music venue in Istanbul listed on soundcheck. 1 upcoming gig, with line-ups including Imaabs, jtamul, Overkissed and Rumina. See dates, start times and who's playing. Hüseyinağa mahallesi, Nevizade sokak, No: 5.
 
@@ -14,4 +14,4 @@
 
 Hüseyinağa mahallesi, Nevizade sokak, No: 5, Istanbul
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/istanbul/club/ahika/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/istanbul/club/ahika/)*

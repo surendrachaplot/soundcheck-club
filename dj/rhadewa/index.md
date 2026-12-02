@@ -1,6 +1,6 @@
 # Rhadewa
 
-Rhadewa is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at VENT, Tokyo on Sat, 19 Dec 2026.
+Rhadewa is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at VENT, Tokyo on Sat, 19 Dec 2026.
 
 Rhadewa is a techno and house artist based in Indonesia, with 27 gigs on soundcheck across Tokyo. Often billed alongside Drinkss, SuperUser and Takumi's Afterparty. Next up: VENT, Tokyo on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Rhadewa is a techno and house artist based in Indonesia, with 27 gigs on soundch
 
 Drinkss, SuperUser, Takumi's Afterparty
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rhadewa/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rhadewa/)*

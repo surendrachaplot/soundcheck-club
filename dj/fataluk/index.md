@@ -1,14 +1,15 @@
 # FATAL (UK)
 
-FATAL (UK) is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Egg London, London on Thu, 31 Dec 2026.
+FATAL (UK) is a Afro House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Egg London, London on Thu, 31 Dec 2026.
 
-FATAL (UK) is an afro house and house artist based in United Kingdom, with 6 gigs on soundcheck across London. Often billed alongside Shenin Amara, Brian Smith and Mark Radford. Next up: Egg London, London on Thu 31 Dec.
+FATAL (UK) is an afro house and tech house artist based in United Kingdom, with 7 gigs on soundcheck across London. Often billed alongside Shenin Amara, Brian Smith and Mark Radford. Next up: Egg London, London on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 31 Dec 2026 | Egg London | London |
+| Fri, 15 Jan 2027 | Fire & Lightbox | London |
 
 ## Recently played
 
@@ -22,4 +23,4 @@ FATAL (UK) is an afro house and house artist based in United Kingdom, with 6 gig
 
 Shenin Amara, Brian Smith, Mark Radford
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fataluk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fataluk/)*

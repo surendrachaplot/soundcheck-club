@@ -1,6 +1,6 @@
 # Francesca
 
-Francesca is a Techno and Downtempo artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bahnwärter Thiel, Munich on Fri, 25 Dec 2026.
+Francesca is a Techno and Downtempo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bahnwärter Thiel, Munich on Fri, 25 Dec 2026.
 
 Francesca is a techno and downtempo artist based in United States of America, with 29 gigs on soundcheck across Barcelona, Berlin, Edinburgh and Hamburg and 6 more. Often billed alongside Maria Theresia von Eberg, MRTI and Tobi Jos. Next up: Bahnwärter Thiel, Munich on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ Francesca is a techno and downtempo artist based in United States of America, wi
 
 Maria Theresia von Eberg, MRTI, Tobi Jos
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/francesca/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/francesca/)*

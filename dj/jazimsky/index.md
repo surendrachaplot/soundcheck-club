@@ -1,8 +1,8 @@
 # JAZ IMSKY
 
-JAZ IMSKY is a Dubstep and Bass artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Berkeley Suite, Glasgow on Thu, 10 Dec 2026.
+JAZ IMSKY is a Dubstep and Bass artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Berkeley Suite, Glasgow on Thu, 10 Dec 2026.
 
-JAZ IMSKY is a dubstep and bass artist based in United Kingdom, with 40 gigs on soundcheck across Barcelona, Brighton, Bristol and Glasgow and 9 more. Often billed alongside SKALAH (UK), Sir Spyro and Flava D. Next up: The Berkeley Suite, Glasgow on Thu 10 Dec.
+JAZ IMSKY is a dubstep and bass artist based in United Kingdom, with 41 gigs on soundcheck across Barcelona, Brighton, Bristol and Glasgow and 9 more. Often billed alongside SKALAH (UK), Sir Spyro and Joker. Next up: The Berkeley Suite, Glasgow on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ JAZ IMSKY is a dubstep and bass artist based in United Kingdom, with 40 gigs on 
 | Sat, 6 Feb 2027 | The Cause | London |
 | Fri, 30 Apr 2027 | TBA - Otherways Site, Mallorca | Mallorca |
 | Sat, 29 May 2027 | Ashton Court Estate | Bristol |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
@@ -27,6 +28,6 @@ JAZ IMSKY is a dubstep and bass artist based in United Kingdom, with 40 gigs on 
 
 ## Shares bills with
 
-SKALAH (UK), Sir Spyro, Flava D
+SKALAH (UK), Sir Spyro, Joker
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jazimsky/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jazimsky/)*

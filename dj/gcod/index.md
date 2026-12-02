@@ -1,8 +1,8 @@
 # GCOD
 
-GCOD is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Rote Fabrik, Zurich on Sat, 5 Dec 2026.
+GCOD is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Rote Fabrik, Zurich on Sat, 5 Dec 2026.
 
-GCOD is a techno and trance artist, with 41 gigs on soundcheck across Basel, Berlin, Tokyo and Zurich. Often billed alongside kso12, MARCISM and KYLIE. Next up: Rote Fabrik, Zurich on Sat 5 Dec.
+GCOD is a techno and trance artist, with 42 gigs on soundcheck across Basel, Berlin, Tokyo and Zurich. Often billed alongside kso12, MARCISM and KYLIE. Next up: Rote Fabrik, Zurich on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ GCOD is a techno and trance artist, with 41 gigs on soundcheck across Basel, Ber
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Rote Fabrik | Zurich |
 | Sat, 26 Dec 2026 | MÄX | Zurich |
+| Thu, 31 Dec 2026 | Elysia | Basel |
 | Sat, 9 Jan 2027 | EXIL | Zurich |
 
 ## Recently played
@@ -27,4 +28,4 @@ GCOD is a techno and trance artist, with 41 gigs on soundcheck across Basel, Ber
 
 kso12, MARCISM, KYLIE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gcod/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gcod/)*

@@ -1,13 +1,14 @@
 # LYLO (NL)
 
-LYLO (NL) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at NAR, Utrecht on Sat, 19 Dec 2026.
+LYLO (NL) is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Skatecafe, Amsterdam on Fri, 11 Dec 2026.
 
-LYLO (NL) is a house and techno artist based in Netherlands, with 28 gigs on soundcheck across Amsterdam, Berlin, London and Rotterdam and 1 more. Often billed alongside Philou Louzolo, Abstract Division and Bastienne. Next up: NAR, Utrecht on Sat 19 Dec.
+LYLO (NL) is a house and techno artist based in Netherlands, with 29 gigs on soundcheck across Amsterdam, Berlin, London and Rotterdam and 1 more. Often billed alongside Philou Louzolo, Abstract Division and Bastienne. Next up: Skatecafe, Amsterdam on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Skatecafe | Amsterdam |
 | Sat, 19 Dec 2026 | NAR | Utrecht |
 | Thu, 31 Dec 2026 | TivoliVredenburg | Utrecht |
 
@@ -26,4 +27,4 @@ LYLO (NL) is a house and techno artist based in Netherlands, with 28 gigs on sou
 
 Philou Louzolo, Abstract Division, Bastienne
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lylonl/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lylonl/)*

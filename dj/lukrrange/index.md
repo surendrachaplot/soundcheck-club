@@ -1,6 +1,6 @@
 # Lukr Range
 
-Lukr Range is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OXI, Berlin on Tue, 8 Dec 2026.
+Lukr Range is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OXI, Berlin on Tue, 8 Dec 2026.
 
 Lukr Range is a techno and house artist based in Germany, with 86 gigs on soundcheck across Amsterdam, Belgrade, Berlin and Bologna and 11 more. Often billed alongside VNVK, EMIRA and BLACK ANTHEM RESTORE. Next up: OXI, Berlin on Tue 8 Dec.
 
@@ -28,4 +28,4 @@ Lukr Range is a techno and house artist based in Germany, with 86 gigs on soundc
 
 VNVK, EMIRA, BLACK ANTHEM RESTORE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukrrange/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukrrange/)*

@@ -1,14 +1,14 @@
 # LOOZBONE
 
-LOOZBONE is a Tech House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lion Super Club, Seoul on Thu, 10 Dec 2026.
+LOOZBONE is a Tech House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lion Super Club, Seoul on Thu, 3 Dec 2026.
 
-LOOZBONE is a tech house and progressive house artist based in South Korea, with 17 gigs on soundcheck across Seoul. Often billed alongside Sielo, Juntaro and 2SPADE. Next up: Lion Super Club, Seoul on Thu 10 Dec.
+LOOZBONE is a tech house and progressive house artist based in South Korea, with 17 gigs on soundcheck across Seoul. Often billed alongside Sielo, Juntaro and 2SPADE. Next up: Lion Super Club, Seoul on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Thu, 10 Dec 2026 | Lion Super Club | Seoul |
+| Thu, 3 Dec 2026 | Lion Super Club | Seoul |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ LOOZBONE is a tech house and progressive house artist based in South Korea, with
 
 Sielo, Juntaro, 2SPADE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loozbone/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loozbone/)*

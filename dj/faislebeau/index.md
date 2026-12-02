@@ -1,15 +1,17 @@
 # Fais Le Beau
 
-Fais Le Beau is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Funke, Ghent on Fri, 4 Dec 2026.
+Fais Le Beau is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Funke, Ghent on Fri, 4 Dec 2026.
 
-Fais Le Beau is a house and techno artist based in Belgium, with 152 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Bordeaux and 22 more. Often billed alongside Sixsixsixties, Dana Kuehr and Melissa Juice. Next up: Funke, Ghent on Fri 4 Dec.
+Fais Le Beau is a house and techno artist based in Belgium, with 154 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Bordeaux and 22 more. Often billed alongside Sixsixsixties, Dana Kuehr and Melissa Juice. Next up: Funke, Ghent on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Funke | Ghent |
+| Sun, 13 Dec 2026 | BRET | Amsterdam |
 | Sat, 19 Dec 2026 | NAR | Utrecht |
+| Sun, 10 Jan 2027 | CLUB RAUM | Amsterdam |
 | Wed, 3 Mar 2027 | El Rio Hostel | Colombia |
 
 ## Recently played
@@ -27,4 +29,4 @@ Fais Le Beau is a house and techno artist based in Belgium, with 152 gigs on sou
 
 Sixsixsixties, Dana Kuehr, Melissa Juice
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/faislebeau/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/faislebeau/)*

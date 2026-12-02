@@ -1,6 +1,6 @@
 # Hollanda (2)
 
-Hollanda (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Rua Sacadura Cabral, 167, Rio de Janeiro on Sat, 5 Dec 2026.
+Hollanda (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Rua Sacadura Cabral, 167, Rio de Janeiro on Sat, 5 Dec 2026.
 
 Hollanda is a techno and house artist based in Brazil, with 21 gigs on soundcheck across Berlin, Rio de Janeiro and Sao Paulo. Often billed alongside Pluma Bea, Tati Pimont and Capetini. Next up: Rua Sacadura Cabral, 167, Rio de Janeiro on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Hollanda is a techno and house artist based in Brazil, with 21 gigs on soundchec
 
 Pluma Bea, Tati Pimont, Capetini
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hollanda-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hollanda-2/)*

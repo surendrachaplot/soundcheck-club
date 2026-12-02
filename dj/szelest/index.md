@@ -1,6 +1,6 @@
 # SZELEST
 
-SZELEST is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Südpol, Hamburg on Fri, 4 Dec 2026.
+SZELEST is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Südpol, Hamburg on Fri, 4 Dec 2026.
 
 SZELEST is a house and techno artist based in Germany, with 36 gigs on soundcheck across Berlin, Frankfurt, Hamburg and Hannover. Often billed alongside EliaHaze, DJ Babyblade and Anton Jonathan. Next up: Südpol, Hamburg on Fri 4 Dec.
 
@@ -9,7 +9,7 @@ SZELEST is a house and techno artist based in Germany, with 36 gigs on soundchec
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Südpol | Hamburg |
-| Fri, 26 Feb 2027 | WDM | Hannover |
+| Fri, 26 Feb 2027 | TBA | Hannover |
 
 ## Recently played
 
@@ -26,4 +26,4 @@ SZELEST is a house and techno artist based in Germany, with 36 gigs on soundchec
 
 EliaHaze, DJ Babyblade, Anton Jonathan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/szelest/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/szelest/)*

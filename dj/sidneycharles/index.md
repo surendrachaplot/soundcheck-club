@@ -1,6 +1,6 @@
 # Sidney Charles
 
-Sidney Charles is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Klokgebouw, Eindhoven on Sat, 12 Dec 2026.
+Sidney Charles is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Klokgebouw, Eindhoven on Sat, 12 Dec 2026.
 
 Sidney Charles is a house and tech house artist based in Germany, with 234 gigs on soundcheck across Aberdeen, Amsterdam, Atlanta and Austin and 47 more. Often billed alongside Prunk, ALISHA and Gaskin. Next up: Klokgebouw, Eindhoven on Sat 12 Dec.
 
@@ -30,4 +30,4 @@ Sidney Charles is a house and tech house artist based in Germany, with 234 gigs 
 
 Prunk, ALISHA, Gaskin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sidneycharles/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sidneycharles/)*

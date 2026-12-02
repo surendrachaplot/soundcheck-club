@@ -1,6 +1,6 @@
 # SUNANDBASS Recordings x Individual Records: Dom & Roland 'The Streets/All of You' Release Party at Notting Hill Arts Club
 
-SUNANDBASS Recordings x Individual Records: Dom & Roland 'The Streets/All of You' Release Party at Notting Hill Arts Club on Fri 4 Dec, London. 4 artists: Blackeye MC, Dom & Roland, Gridlok and Mando. Drum & Bass. See the line-up on soundcheck.
+SUNANDBASS Recordings x Individual Records: Dom & Roland 'The Streets/All of You' Release Party at Notting Hill Arts Club on Fri 4 Dec, London. 5 artists: Bailey (UK), Blackeye MC, Dom & Roland and Gridlok and 1 more. Drum & Bass. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ SUNANDBASS Recordings x Individual Records: Dom & Roland 'The Streets/All of You
 
 ## Line-up
 
+- Bailey (UK)
 - Blackeye MC
 - Dom & Roland
 - Gridlok

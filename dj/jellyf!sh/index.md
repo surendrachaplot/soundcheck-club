@@ -1,18 +1,18 @@
 # Jellyf!sh
 
-Jellyf!sh is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Red Bar, Tokyo on Tue, 1 Dec 2026.
+Jellyf!sh is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Aoyama Hachi, Tokyo on Sat, 5 Dec 2026.
 
-Jellyf!sh is a house and minimal artist based in Japan, with 57 gigs on soundcheck across Tokyo. Often billed alongside FUJI TRILL, misa nakamura and kyuuu. Next up: Red Bar, Tokyo on Tue 1 Dec.
+Jellyf!sh is a house and minimal artist based in Japan, with 57 gigs on soundcheck across Tokyo. Often billed alongside FUJI TRILL, misa nakamura and kyuuu. Next up: Aoyama Hachi, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Tue, 1 Dec 2026 | Red Bar | Tokyo |
 | Sat, 5 Dec 2026 | Aoyama Hachi | Tokyo |
 
 ## Recently played
 
+- Red Bar, Tokyo · Tue, 1 Dec 2026
 - club asia, Tokyo · Wed, 25 Nov 2026
 - Daikanyama ORD., Tokyo · Sat, 7 Nov 2026
 - club asia, Tokyo · Wed, 28 Oct 2026
@@ -20,10 +20,9 @@ Jellyf!sh is a house and minimal artist based in Japan, with 57 gigs on soundche
 - clubasia, Tokyo · Wed, 23 Sept 2026
 - VENT, Tokyo · Sun, 20 Sept 2026
 - WOMB, Tokyo · Fri, 11 Sept 2026
-- clubasia, Tokyo · Sat, 29 Aug 2026
 
 ## Shares bills with
 
 FUJI TRILL, misa nakamura, kyuuu
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jellyf!sh/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jellyf!sh/)*

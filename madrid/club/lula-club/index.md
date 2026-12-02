@@ -1,8 +1,8 @@
 # Lula Club
 
-Lula Club is a music venue in Madrid with 20 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "NO NAME" on Thu, 3 Dec 2026.
+Lula Club is a music venue in Madrid with 24 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "NO NAME" on Thu, 3 Dec 2026.
 
-Lula Club is a music venue in Madrid listed on soundcheck. 20 upcoming gigs, with line-ups including 2ManyDJs, AARON SEVILLA, Alvaro Medina and AMOR MUSIC and 2 more. See dates, start times and who's playing. Gran Via 54.
+Lula Club is a music venue in Madrid listed on soundcheck. 24 upcoming gigs, with line-ups including 2ManyDJs, AARON SEVILLA, Alvaro Medina and AMOR MUSIC and 2 more. See dates, start times and who's playing. Gran Via 54.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Lula Club is a music venue in Madrid listed on soundcheck. 20 upcoming gigs, wit
 
 Gran Via 54, Madrid
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/lula-club/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/lula-club/)*

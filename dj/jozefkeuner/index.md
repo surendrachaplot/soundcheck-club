@@ -1,14 +1,15 @@
 # Józef Keuner
 
-Józef Keuner is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Crackhouse, Gdansk on Sat, 12 Dec 2026.
+Józef Keuner is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Crackhouse, Gdansk on Sat, 12 Dec 2026.
 
-Józef Keuner is a techno and trance artist, with 88 gigs on soundcheck across Gdansk, Krakow, Poznan and Warsaw and 1 more. Often billed alongside VRAXX, ERNST (UA) and SCHELLT. Next up: Crackhouse, Gdansk on Sat 12 Dec.
+Józef Keuner is a techno and trance artist, with 89 gigs on soundcheck across Gdansk, Krakow, Poznan and Warsaw and 1 more. Often billed alongside VRAXX, SCHELLT and ERNST (UA). Next up: Crackhouse, Gdansk on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Crackhouse | Gdansk |
+| Sat, 12 Dec 2026 | Smolna | Warsaw |
 | Sat, 19 Dec 2026 | Smolna | Warsaw |
 | Fri, 15 Jan 2027 | Tama | Poznan |
 
@@ -25,6 +26,6 @@ Józef Keuner is a techno and trance artist, with 88 gigs on soundcheck across G
 
 ## Shares bills with
 
-VRAXX, ERNST (UA), SCHELLT
+VRAXX, SCHELLT, ERNST (UA)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jozefkeuner/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jozefkeuner/)*

@@ -1,6 +1,6 @@
 # niki disc
 
-niki disc is a Techno and Dub Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Red Gate Arts Society, Vancouver on Thu, 10 Dec 2026.
+niki disc is a Techno and Dub Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Red Gate Arts Society, Vancouver on Thu, 10 Dec 2026.
 
 niki disc is a techno and dub techno artist based in Ukraine, with 3 gigs on soundcheck across Vancouver. Often billed alongside AWood, Antonio Elgeta and Fizch. Next up: Red Gate Arts Society, Vancouver on Thu 10 Dec.
 
@@ -19,4 +19,4 @@ niki disc is a techno and dub techno artist based in Ukraine, with 3 gigs on sou
 
 AWood, Antonio Elgeta, Fizch
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikidisc/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikidisc/)*

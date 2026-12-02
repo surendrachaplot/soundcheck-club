@@ -1,6 +1,6 @@
 # select motion
 
-select motion is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at LOU, Rotterdam on Sat, 5 Dec 2026.
+select motion is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at LOU, Rotterdam on Sat, 5 Dec 2026.
 
 select motion is a house and tech house artist based in Netherlands, with 18 gigs on soundcheck across Amsterdam, Barcelona and Rotterdam. Often billed alongside Ben Diggins, Infinite Pleasure and LI-YU. Next up: LOU, Rotterdam on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ select motion is a house and tech house artist based in Netherlands, with 18 gig
 
 Ben Diggins, Infinite Pleasure, LI-YU
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/selectmotion/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/selectmotion/)*

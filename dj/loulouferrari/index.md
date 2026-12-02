@@ -1,8 +1,8 @@
 # Loulou Ferrari
 
-Loulou Ferrari is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 119, Berlin on Sat, 5 Dec 2026.
+Loulou Ferrari is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 119, Berlin on Sat, 5 Dec 2026.
 
-Loulou Ferrari is a house and techno artist based in France, with 66 gigs on soundcheck across Berlin, Brussels, Geneva and Istanbul and 6 more. Often billed alongside EG, Emma B and Ams (FR). Next up: 119, Berlin on Sat 5 Dec.
+Loulou Ferrari is a house and techno artist based in France, with 67 gigs on soundcheck across Berlin, Brussels, Geneva and Istanbul and 6 more. Often billed alongside EG, Emma B and MALUGI. Next up: 119, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Loulou Ferrari is a house and techno artist based in France, with 66 gigs on sou
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | 119 | Berlin |
 | Wed, 9 Dec 2026 | TBA - Lyon - Confluence | Lyon |
+| Sat, 12 Dec 2026 | La Sucrière | Lyon |
 
 ## Recently played
 
@@ -24,6 +25,6 @@ Loulou Ferrari is a house and techno artist based in France, with 66 gigs on sou
 
 ## Shares bills with
 
-EG (1), Emma B, Ams (FR)
+EG (1), Emma B, MALUGI
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loulouferrari/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loulouferrari/)*

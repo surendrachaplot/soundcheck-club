@@ -1,6 +1,6 @@
 # Cal C (Modern Art)
 
-Cal C (Modern Art) is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bambi's, Toronto on Thu, 10 Dec 2026.
+Cal C (Modern Art) is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bambi's, Toronto on Thu, 10 Dec 2026.
 
 Cal C (Modern Art) is a house and balearic artist based in Canada, with 41 gigs on soundcheck across Mexico City, Monterrey, Montreal and San Francisco/Oakland and 2 more. Often billed alongside Ensoul, Milch and 99hp. Next up: Bambi's, Toronto on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Cal C (Modern Art) is a house and balearic artist based in Canada, with 41 gigs 
 
 Ensoul, Milch (1), 99hp
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/calcmodernart/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/calcmodernart/)*

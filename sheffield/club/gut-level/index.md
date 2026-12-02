@@ -1,6 +1,6 @@
 # Gut Level
 
-Gut Level is a music venue in Sheffield with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "FLAW Collective: Next-Up W/ Atalaya, Niara, Miss Sixty & Suki SOS" on Fri, 4 Dec 2026.
+Gut Level is a music venue in Sheffield with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "FLAW Collective: Next-Up W/ Atalaya, Niara, Miss Sixty & Suki SOS" on Fri, 4 Dec 2026.
 
 Gut Level is a music venue in Sheffield listed on soundcheck. 6 upcoming gigs, with line-ups including Aquamarine, Backseat Driver, Bubbles (UK) and Buggery Grips and 2 more. See dates, start times and who's playing. 32-34 Chapel Walk, Sheffield, S1 2PD.
 
@@ -19,4 +19,4 @@ Gut Level is a music venue in Sheffield listed on soundcheck. 6 upcoming gigs, w
 
 32-34 Chapel Walk, Sheffield, S1 2PD, Sheffield
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/sheffield/club/gut-level/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/sheffield/club/gut-level/)*

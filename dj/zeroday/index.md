@@ -1,6 +1,6 @@
 # zeroday
 
-zeroday is a Minimal and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mastak, Warsaw on Sat, 12 Dec 2026.
+zeroday is a Minimal and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mastak, Warsaw on Sat, 12 Dec 2026.
 
 zeroday is a minimal and house artist based in Ukraine, with 54 gigs on soundcheck across Berlin, Krakow, Poznan and Warsaw. Often billed alongside Slowmode, JESS.mp5 and Salat. Next up: Mastak, Warsaw on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ zeroday is a minimal and house artist based in Ukraine, with 54 gigs on soundche
 
 Slowmode, JESS.mp5, Salat
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zeroday/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zeroday/)*

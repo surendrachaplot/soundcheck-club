@@ -1,6 +1,6 @@
 # NAP (MX)
 
-NAP (MX) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Point Ephémère, Paris on Fri, 4 Dec 2026.
+NAP (MX) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Point Ephémère, Paris on Fri, 4 Dec 2026.
 
 NAP (MX) is a house and techno artist based in United States of America, with 68 gigs on soundcheck across Amsterdam, Athens, Berlin and Bogotá and 19 more. Often billed alongside ZDBT, rodman and Amelia Holt. Next up: Point Ephémère, Paris on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ NAP (MX) is a house and techno artist based in United States of America, with 68
 
 ZDBT, rodman, Amelia Holt
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nap-mx/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nap-mx/)*

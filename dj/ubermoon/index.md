@@ -1,6 +1,6 @@
 # UBERMOON
 
-UBERMOON is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Burdekin Hotel, Sydney on Fri, 18 Dec 2026.
+UBERMOON is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Burdekin Hotel, Sydney on Fri, 18 Dec 2026.
 
 UBERMOON is a drum & bass and dubstep artist based in Australia, with 59 gigs on soundcheck across Canberra and Sydney. Often billed alongside Karnotix, Gnomu and Mushu. Next up: Burdekin Hotel, Sydney on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ UBERMOON is a drum & bass and dubstep artist based in Australia, with 59 gigs on
 
 Karnotix, Gnomu, Mushu
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ubermoon/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ubermoon/)*

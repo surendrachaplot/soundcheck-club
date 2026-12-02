@@ -1,6 +1,6 @@
 # Nikky (FR)
 
-Nikky (FR) is a House and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Super7, Lyon on Thu, 3 Dec 2026.
+Nikky (FR) is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Super7, Lyon on Thu, 3 Dec 2026.
 
 Nikky (FR) is a house and club artist, with 4 gigs on soundcheck across Lyon. Often billed alongside Elsa Bernini, Krystal Klear and Master c-fu. Next up: Super7, Lyon on Thu 3 Dec.
 
@@ -20,4 +20,4 @@ Nikky (FR) is a house and club artist, with 4 gigs on soundcheck across Lyon. Of
 
 Elsa Bernini, Krystal Klear, Master c-fu
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikky-fr/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikky-fr/)*

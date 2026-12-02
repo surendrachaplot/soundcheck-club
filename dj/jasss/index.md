@@ -1,6 +1,6 @@
 # JASSS
 
-JASSS is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at De Kreun, Belgium on Fri, 11 Dec 2026.
+JASSS is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at De Kreun, Belgium on Fri, 11 Dec 2026.
 
 JASSS is a techno and house artist based in Spain, with 189 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 51 more. Often billed alongside CEM, MCMLXXXV and Dj Saliva. Next up: De Kreun, Belgium on Fri 11 Dec.
 
@@ -29,4 +29,4 @@ JASSS is a techno and house artist based in Spain, with 189 gigs on soundcheck a
 
 CEM, MCMLXXXV, Dj Saliva
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jasss/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jasss/)*

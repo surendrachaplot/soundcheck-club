@@ -1,6 +1,6 @@
 # Babaganouschka
 
-Babaganouschka is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ESC, Montreal on Thu, 3 Dec 2026.
+Babaganouschka is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ESC, Montreal on Thu, 3 Dec 2026.
 
 Babaganouschka is a techno and club artist based in Canada, with 17 gigs on soundcheck across Montreal and Toronto. Often billed alongside _ZARB, ALEX REV and Hurakkan. Next up: ESC, Montreal on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Babaganouschka is a techno and club artist based in Canada, with 17 gigs on soun
 
 _ZARB, ALEX REV, Hurakkan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/babaganouschka/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/babaganouschka/)*

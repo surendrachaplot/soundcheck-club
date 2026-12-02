@@ -1,6 +1,6 @@
 # GETSET
 
-GETSET is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Pekelné Doly, Cvikov, Czech-republic on Sat, 15 May 2027.
+GETSET is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pekelné Doly, Cvikov, Czech-republic on Sat, 15 May 2027.
 
 GETSET is a techno and industrial artist based in Czech Republic, with 6 gigs on soundcheck across Czech Republic and Prague. Often billed alongside Nøteleks, 2NDRA and DAVIDOFFWHITE. Next up: Pekelné Doly, Cvikov, Czech Republic on Sat 15 May.
 
@@ -22,4 +22,4 @@ GETSET is a techno and industrial artist based in Czech Republic, with 6 gigs on
 
 Nøteleks, 2NDRA, DAVIDOFFWHITE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/getset/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/getset/)*

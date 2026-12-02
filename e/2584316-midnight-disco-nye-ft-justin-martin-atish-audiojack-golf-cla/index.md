@@ -1,6 +1,6 @@
-# Midnight Disco NYE ft. Justin Martin, Atish, Audiojack, Golf Clap TBA - Harbor Island at Harbor Island
+# Midnight Disco NYE ft. Justin Martin, Atish, Audiojack, Golf Clap  - Harbor Island, SD at Harbor Island
 
-Midnight Disco NYE ft. Justin Martin, Atish, Audiojack, Golf Clap TBA - Harbor Island on Thu 31 Dec, San Diego. 4 artists: Atish, Audiojack, Golf Clap and Justin Martin. House. See the line-up on soundcheck.
+Midnight Disco NYE ft. Justin Martin, Atish, Audiojack, Golf Clap  - Harbor Island, SD on Thu 31 Dec, San Diego. 9 artists: Ali Gria, Atish, Audiojack and CJ Posada and 5 more. House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,9 +10,14 @@ Midnight Disco NYE ft. Justin Martin, Atish, Audiojack, Golf Clap TBA - Harbor I
 
 ## Line-up
 
+- Ali Gria
 - Atish
 - Audiojack
+- CJ Posada
 - Golf Clap
+- Julean
 - Justin Martin
+- Kenny Lane
+- Mario Lui
 
 *Source: [soundcheck](https://soundcheck.club/e/2584316-midnight-disco-nye-ft-justin-martin-atish-audiojack-golf-cla/)*

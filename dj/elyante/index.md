@@ -1,6 +1,6 @@
 # Elyante
 
-Elyante is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Lucia, Vienna on Sat, 5 Dec 2026.
+Elyante is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Lucia, Vienna on Sat, 5 Dec 2026.
 
 Elyante is a techno and trance artist based in Germany, with 6 gigs on soundcheck across Cologne and Vienna. Often billed alongside Lianka, MAURO and OSKAMAXX. Next up: Club Lucia, Vienna on Sat 5 Dec.
 
@@ -22,4 +22,4 @@ Elyante is a techno and trance artist based in Germany, with 6 gigs on soundchec
 
 Lianka, MAURO, OSKAMAXX
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elyante/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elyante/)*

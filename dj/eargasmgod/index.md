@@ -1,8 +1,8 @@
 # EARGASM GOD
 
-EARGASM GOD is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Grelle Forelle, Vienna on Fri, 4 Dec 2026.
+EARGASM GOD is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Grelle Forelle, Vienna on Fri, 4 Dec 2026.
 
-EARGASM GOD is a techno and trance artist based in Poland, with 189 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Barcelona and 48 more. Often billed alongside DJ Traytex, Indecorum and Meg (PL). Next up: Grelle Forelle, Vienna on Fri 4 Dec.
+EARGASM GOD is a techno and trance artist based in Poland, with 190 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Barcelona and 48 more. Often billed alongside DJ Traytex, Indecorum and Meg (PL). Next up: Grelle Forelle, Vienna on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ EARGASM GOD is a techno and trance artist based in Poland, with 189 gigs on soun
 | Fri, 4 Dec 2026 | Grelle Forelle | Vienna |
 | Fri, 18 Dec 2026 | E1 | London |
 | Sat, 23 Jan 2027 | MÄX | Zurich |
+| Sat, 30 Jan 2027 | Phantom, Paris | Paris |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ EARGASM GOD is a techno and trance artist based in Poland, with 189 gigs on soun
 
 DJ Traytex, Indecorum, Meg (PL)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eargasmgod/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eargasmgod/)*

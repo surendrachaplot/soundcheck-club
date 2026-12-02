@@ -1,6 +1,6 @@
 # Andemon
 
-Andemon is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Stockholm on Thu, 31 Dec 2026.
+Andemon is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Stockholm on Thu, 31 Dec 2026.
 
 Andemon is a techno and house artist based in Sweden, with 21 gigs on soundcheck across Berlin, Helsinki and Stockholm. Often billed alongside Harami, ØSHUN and Psykoterapi. Next up: TBA, Stockholm on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Andemon is a techno and house artist based in Sweden, with 21 gigs on soundcheck
 
 Harami, ØSHUN, Psykoterapi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andemon/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andemon/)*

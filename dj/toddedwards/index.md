@@ -1,6 +1,6 @@
 # Todd Edwards
 
-Todd Edwards is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ZeyZey, Miami on Thu, 3 Dec 2026.
+Todd Edwards is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ZeyZey, Miami on Thu, 3 Dec 2026.
 
 Todd Edwards is a house and garage artist based in United States of America, with 133 gigs on soundcheck across Amsterdam, Atlanta, Austin and Barcelona and 34 more. Often billed alongside Conducta, Sam Divine and Rio Tashan. Next up: ZeyZey, Miami on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Todd Edwards is a house and garage artist based in United States of America, wit
 
 Conducta, Sam Divine, Rio Tashan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toddedwards/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toddedwards/)*

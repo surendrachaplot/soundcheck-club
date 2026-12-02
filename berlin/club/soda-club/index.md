@@ -1,6 +1,6 @@
 # Soda Club
 
-Soda Club is a music venue in Berlin with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Moon Techno Friday" on Fri, 4 Dec 2026.
+Soda Club is a music venue in Berlin with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Moon Techno Friday" on Fri, 4 Dec 2026.
 
 Soda Club is a music venue in Berlin listed on soundcheck. 8 upcoming gigs. See dates, start times and who's playing. KulturBrauerei, Knaackstraße 97, 10435 Berlin, Germany.
 
@@ -21,4 +21,4 @@ Soda Club is a music venue in Berlin listed on soundcheck. 8 upcoming gigs. See 
 
 KulturBrauerei, Knaackstraße 97, 10435 Berlin, Germany, Berlin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/soda-club/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/soda-club/)*

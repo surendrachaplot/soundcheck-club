@@ -1,6 +1,6 @@
 # Huxley
 
-Huxley is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Decoy Paddle Steamer, Perth on Sat, 26 Dec 2026.
+Huxley is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Decoy Paddle Steamer, Perth on Sat, 26 Dec 2026.
 
 Huxley is a house and tech house artist based in United Kingdom, with 21 gigs on soundcheck across Amsterdam, Auckland, Berlin and Brighton and 5 more. Often billed alongside Amine Edge, Jimmy Switch and Josh Butler. Next up: The Decoy Paddle Steamer, Perth on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Huxley is a house and tech house artist based in United Kingdom, with 21 gigs on
 
 Amine Edge, Jimmy Switch, Josh Butler
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/huxley/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/huxley/)*

@@ -1,6 +1,6 @@
 # Hamdi Ryder
 
-Hamdi Ryder is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+Hamdi Ryder is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
 Hamdi Ryder is a house and minimal artist based in Tunisia, with 12 gigs on soundcheck across Bangkok, Frankfurt, Istanbul and Lyon and 3 more. Often billed alongside Jannis Brinkmann, Lemac and SAFA. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Hamdi Ryder is a house and minimal artist based in Tunisia, with 12 gigs on soun
 
 Jannis Brinkmann, Lemac, SAFA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hamdiryder/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hamdiryder/)*

@@ -1,13 +1,14 @@
 # ClubKid
 
-ClubKid is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Burger Disco Club, Athens on Sun, 27 Dec 2026.
+ClubKid is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Burger Disco Club, Athens on Sat, 5 Dec 2026.
 
-ClubKid is a house and techno artist based in Greece, with 171 gigs on soundcheck across Athens, Berlin, Bucharest and Mexico City and 2 more. Often billed alongside .Fro., Bill Sanders and Maria Politi. Next up: Burger Disco Club, Athens on Sun 27 Dec.
+ClubKid is a house and techno artist based in Greece, with 172 gigs on soundcheck across Athens, Berlin, Bucharest and Mexico City and 2 more. Often billed alongside .Fro., Bill Sanders and Maria Politi. Next up: Burger Disco Club, Athens on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Burger Disco Club | Athens |
 | Sun, 27 Dec 2026 | Burger Disco Club | Athens |
 
 ## Recently played
@@ -25,4 +26,4 @@ ClubKid is a house and techno artist based in Greece, with 171 gigs on soundchec
 
 .Fro., Bill Sanders, Maria Politi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clubkid/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clubkid/)*

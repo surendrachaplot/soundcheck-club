@@ -1,6 +1,6 @@
 # Ewan McVicar at NX Newcastle
 
-Ewan McVicar at NX Newcastle on Fri 26 Feb, Newcastle. 1 artist: Ewan McVicar. Tech House and Acid. See the line-up on soundcheck.
+Ewan McVicar at NX Newcastle on Fri 26 Feb, Newcastle. 1 artist: Ewan McVicar. Acid and Tech House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

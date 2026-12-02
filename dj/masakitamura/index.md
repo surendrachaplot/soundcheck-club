@@ -1,6 +1,6 @@
 # Masaki Tamura
 
-Masaki Tamura is a Jazz and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Metro, Kyoto on Sat, 19 Dec 2026.
+Masaki Tamura is a Jazz and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Metro, Kyoto on Sat, 19 Dec 2026.
 
 Masaki Tamura is a jazz and club artist based in Japan, with 48 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside Naoki Yoda, Kyoto Jazz Massive and Yoshihiro Okino. Next up: Club Metro, Kyoto on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Masaki Tamura is a jazz and club artist based in Japan, with 48 gigs on soundche
 
 Naoki Yoda, Kyoto Jazz Massive, Yoshihiro Okino
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/masakitamura/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/masakitamura/)*

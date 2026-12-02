@@ -1,13 +1,14 @@
 # INNEZZ
 
-INNEZZ is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Private Location, Vancouver on Thu, 31 Dec 2026.
+INNEZZ is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Lido, Vancouver on Thu, 3 Dec 2026.
 
-INNEZZ is a techno and house artist based in Canada, with 52 gigs on soundcheck across Calgary, New York City and Vancouver. Often billed alongside DJ Hannah, DJ dood and Lerma. Next up: TBA - Private Location, Vancouver on Thu 31 Dec.
+INNEZZ is a techno and house artist based in Canada, with 53 gigs on soundcheck across Calgary, New York City and Vancouver. Often billed alongside DJ Hannah, DJ dood and Lerma. Next up: The Lido, Vancouver on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | The Lido | Vancouver |
 | Thu, 31 Dec 2026 | TBA - Private Location | Vancouver |
 
 ## Recently played
@@ -25,4 +26,4 @@ INNEZZ is a techno and house artist based in Canada, with 52 gigs on soundcheck 
 
 DJ Hannah, DJ dood, Lerma
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/innezz/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/innezz/)*

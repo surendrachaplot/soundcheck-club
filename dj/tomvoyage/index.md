@@ -1,6 +1,6 @@
 # tom voyage
 
-tom voyage is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Gambrinus, Frankfurt on Fri, 4 Dec 2026.
+tom voyage is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gambrinus, Frankfurt on Fri, 4 Dec 2026.
 
 tom voyage is a house and tech house artist based in Germany, with 12 gigs on soundcheck across Frankfurt. Often billed alongside Glitzer Hearing. Next up: Gambrinus, Frankfurt on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ tom voyage is a house and tech house artist based in Germany, with 12 gigs on so
 
 Glitzer Hearing
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tomvoyage/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tomvoyage/)*

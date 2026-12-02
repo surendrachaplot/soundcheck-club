@@ -1,6 +1,6 @@
 # Kito Jempere
 
-Kito Jempere is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at BAR Inc, Osaka on Fri, 4 Dec 2026.
+Kito Jempere is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at BAR Inc, Osaka on Fri, 4 Dec 2026.
 
 Kito Jempere is a house and techno artist based in Russia, with 14 gigs on soundcheck across Dubai, Osaka and Tokyo. Often billed alongside Kenji Takimi, Lipelis and Toshiya Kawasaki. Next up: BAR Inc, Osaka on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Kito Jempere is a house and techno artist based in Russia, with 14 gigs on sound
 
 Kenji Takimi, Lipelis, Toshiya Kawasaki
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kitojempere/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kitojempere/)*

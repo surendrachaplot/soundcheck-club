@@ -1,6 +1,6 @@
 # rebrånded
 
-rebrånded is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Toekomstmuziek, Amsterdam on Sat, 23 Jan 2027.
+rebrånded is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Toekomstmuziek, Amsterdam on Sat, 23 Jan 2027.
 
 rebrånded is a techno and tech house artist based in Netherlands, with 34 gigs on soundcheck across Amsterdam, London and Utrecht. Often billed alongside Antonio Fevola, Inez Akker and Caelestis. Next up: Toekomstmuziek, Amsterdam on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ rebrånded is a techno and tech house artist based in Netherlands, with 34 gigs 
 
 Antonio Fevola, Inez Akker, Caelestis
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rebranded/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rebranded/)*

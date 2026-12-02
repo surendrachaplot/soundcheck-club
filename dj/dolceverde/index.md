@@ -1,6 +1,6 @@
 # Dolce Verde
 
-Dolce Verde is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
+Dolce Verde is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
 
 Dolce Verde is a house and club artist based in United Kingdom, with 10 gigs on soundcheck across London. Often billed alongside Neidex, Darley and Marina Lović. Next up: The Cause, London on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Dolce Verde is a house and club artist based in United Kingdom, with 10 gigs on 
 
 Neidex, Darley, Marina Lović
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dolceverde/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dolceverde/)*

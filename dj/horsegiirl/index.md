@@ -1,6 +1,6 @@
 # horsegiirL
 
-horsegiirL is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Silo Dallas, Dallas/Fort Worth on Mon, 28 Dec 2026.
+horsegiirL is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Silo Dallas, Dallas/Fort Worth on Mon, 28 Dec 2026.
 
 horsegiirL is a techno and house artist based in Germany, with 139 gigs on soundcheck across Amsterdam, Antwerp, Austin and Barcelona and 54 more. Often billed alongside DJ Gigola, MCR-T and VTSS. Next up: Silo Dallas, Dallas/Fort Worth on Mon 28 Dec.
 
@@ -28,4 +28,4 @@ horsegiirL is a techno and house artist based in Germany, with 139 gigs on sound
 
 DJ Gigola, MCR-T, VTSS
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/horsegiirl/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/horsegiirl/)*

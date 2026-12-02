@@ -1,6 +1,6 @@
 # Raden (UK)
 
-Raden (UK) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Egg London, London on Sat, 26 Dec 2026.
+Raden (UK) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Egg London, London on Sat, 26 Dec 2026.
 
 Raden (UK) is a techno and house artist based in United Kingdom, with 18 gigs on soundcheck across Berlin, Helsinki, London and Manchester. Often billed alongside DREIAN, Ununu and Will Lewis. Next up: Egg London, London on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Raden (UK) is a techno and house artist based in United Kingdom, with 18 gigs on
 
 DREIAN, Ununu, Will Lewis
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raden-uk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raden-uk/)*

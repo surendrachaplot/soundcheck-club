@@ -1,14 +1,15 @@
 # Fran Lezaun
 
-Fran Lezaun is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sensorium, Berlin on Wed, 2 Dec 2026.
+Fran Lezaun is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sensorium, Berlin on Wed, 2 Dec 2026.
 
-Fran Lezaun is a techno and industrial artist based in Argentina, with 9 gigs on soundcheck across Berlin and Buenos Aires. Often billed alongside Ariana Fedele, EVIŠKA and Federico Guerrero. Next up: Sensorium, Berlin on Wed 2 Dec.
+Fran Lezaun is a techno and industrial artist based in Argentina, with 10 gigs on soundcheck across Berlin and Buenos Aires. Often billed alongside Ariana Fedele, EVIŠKA and Federico Guerrero. Next up: Sensorium, Berlin on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 2 Dec 2026 | Sensorium | Berlin |
+| Sat, 5 Dec 2026 | ÆDEN | Berlin |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Fran Lezaun is a techno and industrial artist based in Argentina, with 9 gigs on
 
 Ariana Fedele, EVIŠKA, Federico Guerrero
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/franlezaun/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/franlezaun/)*

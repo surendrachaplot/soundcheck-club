@@ -1,15 +1,15 @@
 # Jupiter Disco
 
-Jupiter Disco is a music venue in New York City with 17 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Pompe, CYCLO BONETTE, jubilee" on Wed, 2 Dec 2026.
+Jupiter Disco is a music venue in New York City with 18 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Pompe, CYCLO BONETTE, jubilee" on Wed, 2 Dec 2026.
 
-Jupiter Disco is a music venue in New York City listed on soundcheck. 17 upcoming gigs, with line-ups including 1ol1v1a, Ah Dek, Akash Raje and Aleska and 2 more. See dates, start times and who's playing. 1237 Flushing Avenue, Brooklyn, NY 11237, USA.
+Jupiter Disco is a music venue in New York City listed on soundcheck. 18 upcoming gigs, with line-ups including 1ol1v1a, Ah Dek, Akash Raje and Aleska and 2 more. See dates, start times and who's playing. 1237 Flushing Avenue, Brooklyn, NY 11237, USA.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
 | Wed, 2 Dec 2026 | Pompe, CYCLO BONETTE, jubilee | CYCLO BONETTE |
-| Thu, 3 Dec 2026 | pretty strange: RICK E, Ash Dufour, Kristen London | Kristen London, RICK E |
+| Thu, 3 Dec 2026 | pretty strange: RICK E, Ash Dufour, Kristen London | Ashley DuFour, Kristen London, RICK E |
 | Fri, 4 Dec 2026 | Amici Tomodachi presents: Midnight Matsuri with SANA, FLORA, Sean Sato | FLORA, SANA (US), Sean Sato |
 | Sat, 5 Dec 2026 | The Disco Express with Bustin' Loose (All Night Long) | Bustin' Loose |
 | Sun, 6 Dec 2026 | HYBRIDITY: kō-an, Ovid, Janus Rose, Ah Dek | Ah Dek, Janus Rose, Ovid, kō-an |
@@ -23,4 +23,4 @@ Jupiter Disco is a music venue in New York City listed on soundcheck. 17 upcomin
 
 1237 Flushing Avenue, Brooklyn, NY 11237, USA, New York City
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/jupiter-disco/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/jupiter-disco/)*

@@ -1,6 +1,6 @@
 # King Kami
 
-King Kami is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Hexagon Brussels, Brussels on Thu, 31 Dec 2026.
+King Kami is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hexagon Brussels, Brussels on Thu, 31 Dec 2026.
 
 King Kami is a house and techno artist based in Brazil, with 50 gigs on soundcheck across Barcelona, Berlin, Bristol and Brussels and 8 more. Often billed alongside Nick León, BANU and NOIA. Next up: Hexagon Brussels, Brussels on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ King Kami is a house and techno artist based in Brazil, with 50 gigs on soundche
 
 Nick León, BANU (2), NOIA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kingkami/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kingkami/)*

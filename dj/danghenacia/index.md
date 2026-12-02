@@ -1,6 +1,6 @@
 # Dan Ghenacia
 
-Dan Ghenacia is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at DURO, Milan on Fri, 4 Dec 2026.
+Dan Ghenacia is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DURO, Milan on Fri, 4 Dec 2026.
 
 Dan Ghenacia is a house and tech house artist based in France, with 164 gigs on soundcheck across Amsterdam, Athens, Atlanta and Bali and 42 more. Often billed alongside Shonky, Apollonia and Dyed Soundorom. Next up: DURO, Milan on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Dan Ghenacia is a house and tech house artist based in France, with 164 gigs on 
 
 Shonky, Apollonia, Dyed Soundorom
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danghenacia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danghenacia/)*

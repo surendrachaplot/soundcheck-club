@@ -1,14 +1,15 @@
 # DJ Slugo
 
-DJ Slugo is a Ghetto Tech and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Radius, Chicago on Sat, 26 Dec 2026.
+DJ Slugo is a Ghetto Tech and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Radius, Chicago on Sat, 26 Dec 2026.
 
-DJ Slugo is a ghetto tech and house artist based in United States of America, with 82 gigs on soundcheck across Amsterdam, Atlanta, Bogotá and Boston and 20 more. Often billed alongside Traxman, DJ Clent and DJ Godfather. Next up: Radius, Chicago on Sat 26 Dec.
+DJ Slugo is a ghetto tech and house artist based in United States of America, with 83 gigs on soundcheck across Amsterdam, Atlanta, Bogotá and Boston and 20 more. Often billed alongside Traxman, DJ Clent and DJ Godfather. Next up: Radius, Chicago on Sat 26 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 26 Dec 2026 | Radius | Chicago |
+| Fri, 22 Jan 2027 | Paragon | New York City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ DJ Slugo is a ghetto tech and house artist based in United States of America, wi
 
 Traxman, DJ Clent, DJ Godfather
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djslugo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djslugo/)*

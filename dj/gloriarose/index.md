@@ -1,6 +1,6 @@
 # Gloria Rose
 
-Gloria Rose is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Mon, 7 Dec 2026.
+Gloria Rose is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Mon, 7 Dec 2026.
 
 Gloria Rose is a techno and house artist based in France, with 61 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bratislava and 8 more. Often billed alongside Amphia, Nina Pixina and RayRay. Next up: Tresor / Globus, Berlin on Mon 7 Dec.
 
@@ -27,4 +27,4 @@ Gloria Rose is a techno and house artist based in France, with 61 gigs on soundc
 
 Amphia, Nina Pixina, RayRay
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gloriarose/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gloriarose/)*

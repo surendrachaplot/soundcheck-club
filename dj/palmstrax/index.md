@@ -1,8 +1,8 @@
 # Palms Trax
 
-Palms Trax is a House and Techno artist with 12 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Palms Trax is a House and Techno artist with 13 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
-Palms Trax is a house and techno artist based in Germany, with 226 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 69 more. Often billed alongside Job Jobse, Peach and Francesco Del Garda. Next up: Factory Town, Miami on Wed 2 Dec.
+Palms Trax is a house and techno artist based in Germany, with 227 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 69 more. Often billed alongside Job Jobse, Peach and Francesco Del Garda. Next up: Factory Town, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -13,13 +13,13 @@ Palms Trax is a house and techno artist based in Germany, with 226 gigs on sound
 | Fri, 4 Dec 2026 | Factory Town | Miami |
 | Sat, 5 Dec 2026 | Factory Town | Miami |
 | Sun, 13 Dec 2026 | Haus der Visionäre | Berlin |
+| Fri, 29 Jan 2027 | WAS. | Utrecht |
 | Sat, 30 Jan 2027 | Lofi | Amsterdam |
 | Fri, 16 Apr 2027 | Higashi Izu Cross Country Course | Chubu |
 | Sat, 15 May 2027 | Het Twiske | Amsterdam |
 | Sat, 29 May 2027 | The Pitt Market | Edinburgh |
 | Wed, 7 Jul 2027 | The Garden Tisno | Croatia |
 | Thu, 19 Aug 2027 | The Garden Tisno | Croatia |
-| Thu, 26 Aug 2027 | Norton Disney | Midlands |
 
 ## Recently played
 
@@ -36,4 +36,4 @@ Palms Trax is a house and techno artist based in Germany, with 226 gigs on sound
 
 Job Jobse, Peach, Francesco Del Garda
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/palmstrax/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/palmstrax/)*

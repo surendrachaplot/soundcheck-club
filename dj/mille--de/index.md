@@ -1,6 +1,6 @@
 # Mille (DE)
 
-Mille (DE) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Giselle, Düsseldorf on Sat, 5 Dec 2026.
+Mille (DE) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Giselle, Düsseldorf on Sat, 5 Dec 2026.
 
 Mille (DE) is a house and techno artist based in Germany, with 9 gigs on soundcheck across Berlin, Düsseldorf and Hamburg. Often billed alongside DJ MILLE, MILLE and David Lenk. Next up: Giselle, Düsseldorf on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Mille (DE) is a house and techno artist based in Germany, with 9 gigs on soundch
 
 DJ MILLE, MILLE, David Lenk
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mille--de/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mille--de/)*

@@ -1,6 +1,6 @@
 # WOLT
 
-WOLT is a Techno and Psytrance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Blvck Water, Osaka on Sat, 5 Dec 2026.
+WOLT is a Techno and Psytrance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Blvck Water, Osaka on Sat, 5 Dec 2026.
 
 WOLT is a techno and psytrance artist based in Japan, with 109 gigs on soundcheck across Hannover, Kyoto and Osaka. Often billed alongside ZAGUN, Tom Monkey and MASOI. Next up: Blvck Water, Osaka on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ WOLT is a techno and psytrance artist based in Japan, with 109 gigs on soundchec
 
 ZAGUN, Tom Monkey, MASOI
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wolt/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wolt/)*

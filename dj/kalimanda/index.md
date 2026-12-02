@@ -1,15 +1,17 @@
 # Kalimanda
 
-Kalimanda is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ilses Erika, Leipzig on Fri, 4 Dec 2026.
+Kalimanda is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ilses Erika, Leipzig on Fri, 4 Dec 2026.
 
-Kalimanda is a techno and house artist based in Germany, with 33 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Emilion Dollar Baby, Domovnika and KÜRÜF. Next up: Ilses Erika, Leipzig on Fri 4 Dec.
+Kalimanda is a techno and house artist based in Germany, with 35 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Emilion Dollar Baby, Domovnika and KÜRÜF. Next up: Ilses Erika, Leipzig on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Ilses Erika | Leipzig |
+| Sat, 12 Dec 2026 | Der Weiße Hase | Berlin |
 | Thu, 17 Dec 2026 | Prisma | Berlin |
+| Fri, 18 Dec 2026 | Der Weiße Hase | Berlin |
 
 ## Recently played
 
@@ -26,4 +28,4 @@ Kalimanda is a techno and house artist based in Germany, with 33 gigs on soundch
 
 Emilion Dollar Baby, Domovnika, KÜRÜF
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kalimanda/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kalimanda/)*

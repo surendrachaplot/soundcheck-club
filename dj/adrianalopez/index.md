@@ -1,8 +1,8 @@
 # Adriana Lopez
 
-Adriana Lopez is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Coliseo Medplus, Bogot on Fri, 4 Dec 2026.
+Adriana Lopez is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Coliseo Medplus, Bogot on Fri, 4 Dec 2026.
 
-Adriana Lopez is a techno and house artist based in Colombia, with 172 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 57 more. Often billed alongside Oscar Mulero, Dasha Rush and Setaoc Mass. Next up: Coliseo Medplus, Bogot on Fri 4 Dec.
+Adriana Lopez is a techno and house artist based in Colombia, with 173 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 57 more. Often billed alongside Oscar Mulero, Dasha Rush and Setaoc Mass. Next up: Coliseo Medplus, Bogot on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Adriana Lopez is a techno and house artist based in Colombia, with 172 gigs on s
 | Fri, 1 Jan 2027 | The Bassement | Madrid |
 | Sun, 31 Jan 2027 | Athens Conservatoire - Ωδείον Αθηνών | Athens |
 | Fri, 5 Feb 2027 | RADION | Amsterdam |
+| Sat, 13 Feb 2027 | Razzmatazz | Barcelona |
 | Thu, 17 Jun 2027 | TBA - Barcelona (Sónar by Day) & Fira Gran Via (Sónar by Night) | Barcelona |
 | Fri, 18 Jun 2027 | TBA - Castañeda | North |
 
@@ -31,4 +32,4 @@ Adriana Lopez is a techno and house artist based in Colombia, with 172 gigs on s
 
 Oscar Mulero, Dasha Rush, Setaoc Mass
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adrianalopez/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adrianalopez/)*

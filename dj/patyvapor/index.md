@@ -1,6 +1,6 @@
 # Paty Vapor
 
-Paty Vapor is a EBM and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Luma, Milan on Sat, 26 Dec 2026.
+Paty Vapor is a EBM and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Luma, Milan on Sat, 26 Dec 2026.
 
 Paty Vapor is an ebm and techno artist based in Brazil, with 95 gigs on soundcheck across Barcelona, Berlin, Bratislava and Brussels and 13 more. Often billed alongside Paty, Franz Scala and Berlin Bunny. Next up: Luma, Milan on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ Paty Vapor is an ebm and techno artist based in Brazil, with 95 gigs on soundche
 
 Paty, Franz Scala, Berlin Bunny
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/patyvapor/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/patyvapor/)*

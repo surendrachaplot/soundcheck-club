@@ -1,14 +1,14 @@
 # CYB3R T0NIN
 
-CYB3R T0NIN is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 21 Nov 2026. Next at Sinners and Saints, Washington DC on Fri, 20 Nov 2026.
+CYB3R T0NIN is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Mondo, Baltimore on Sat, 5 Dec 2026.
 
-CYB3R T0NIN is a club and techno artist based in United States of America, with 33 gigs on soundcheck across New York City and Washington DC. Often billed alongside DJ KORIS, JACKIECHANSDOG and Mooncrumb. Next up: Sinners and Saints, Washington DC on Fri 20 Nov.
+CYB3R T0NIN is a club and techno artist based in United States of America, with 34 gigs on soundcheck across Baltimore, New York City and Washington DC. Often billed alongside DJ KORIS, JACKIECHANSDOG and Mooncrumb. Next up: Le Mondo, Baltimore on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 20 Nov 2026 | Sinners and Saints | Washington DC |
+| Sat, 5 Dec 2026 | Le Mondo | Baltimore |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ CYB3R T0NIN is a club and techno artist based in United States of America, with 
 
 DJ KORIS, JACKIECHANSDOG, Mooncrumb
 
-*Updated Sat, 21 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cyb3rt0nin/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cyb3rt0nin/)*

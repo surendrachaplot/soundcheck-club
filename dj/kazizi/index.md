@@ -1,6 +1,6 @@
 # Kazizi
 
-Kazizi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Mafali Cafe, Okinawa on Fri, 8 Jan 2027.
+Kazizi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mafali Cafe, Okinawa on Fri, 8 Jan 2027.
 
 Kazizi is a house and techno artist based in Japan, with 8 gigs on soundcheck across Okinawa and Tokyo. Often billed alongside Cup & String, Ueno and CALPISS. Next up: Mafali Cafe, Okinawa on Fri 8 Jan.
 
@@ -24,4 +24,4 @@ Kazizi is a house and techno artist based in Japan, with 8 gigs on soundcheck ac
 
 Cup & String, Ueno, CALPISS
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kazizi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kazizi/)*

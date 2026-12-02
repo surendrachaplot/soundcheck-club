@@ -1,6 +1,6 @@
 # The Trip
 
-The Trip is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Mondo, Madrid on Sat, 12 Dec 2026.
+The Trip is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mondo, Madrid on Sat, 12 Dec 2026.
 
 The Trip is a house and techno artist based in United Kingdom, with 96 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 22 more. Often billed alongside Sam Alfred, Phill de Janeiro and Benji King. Next up: Mondo, Madrid on Sat 12 Dec.
 
@@ -32,4 +32,4 @@ The Trip is a house and techno artist based in United Kingdom, with 96 gigs on s
 
 Sam Alfred, Phill de Janeiro, Benji King
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thetrip/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thetrip/)*

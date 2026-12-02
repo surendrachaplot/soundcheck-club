@@ -1,6 +1,6 @@
 # C.LYYA
 
-C.LYYA is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Le Mazette, Paris on Fri, 4 Dec 2026.
+C.LYYA is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Mazette, Paris on Fri, 4 Dec 2026.
 
 C.LYYA is a house and electro artist based in France, with 23 gigs on soundcheck across Berlin and Paris. Often billed alongside Flabaire, GGGG and Larry Houl. Next up: Le Mazette, Paris on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ C.LYYA is a house and electro artist based in France, with 23 gigs on soundcheck
 
 Flabaire, GGGG, Larry Houl
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/c.lyya/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/c.lyya/)*

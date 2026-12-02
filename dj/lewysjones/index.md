@@ -1,6 +1,6 @@
 # Lewys Jones
 
-Lewys Jones is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Oslo Hackney, London on Sat, 12 Dec 2026.
+Lewys Jones is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Oslo Hackney, London on Sat, 12 Dec 2026.
 
 Lewys Jones is a tech house and house artist based in United Kingdom, with 7 gigs on soundcheck across London. Often billed alongside Mas Que Nada Brothers, BLILI and Custard Soup. Next up: Oslo Hackney, London on Sat 12 Dec.
 
@@ -23,4 +23,4 @@ Lewys Jones is a tech house and house artist based in United Kingdom, with 7 gig
 
 Mas Que Nada Brothers, BLILI, Custard Soup
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lewysjones/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lewysjones/)*

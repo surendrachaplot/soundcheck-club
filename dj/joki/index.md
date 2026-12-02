@@ -1,14 +1,13 @@
 # JOKI
 
-JOKI is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at DJ Bar Bridge Shinjuku, Tokyo on Wed, 2 Dec 2026.
+JOKI is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DJ Bar Bridge Shinjuku, Tokyo on Sat, 19 Dec 2026.
 
-JOKI is a house and deep house artist based in United States of America, with 25 gigs on soundcheck across Berlin, Hamburg and Tokyo. Often billed alongside Momentune, Ohishi and 永z遼 / Ryo Nagase. Next up: DJ Bar Bridge Shinjuku, Tokyo on Wed 2 Dec.
+JOKI is a house and deep house artist based in United States of America, with 25 gigs on soundcheck across Berlin, Hamburg and Tokyo. Often billed alongside Momentune, Ohishi and 永z遼 / Ryo Nagase. Next up: DJ Bar Bridge Shinjuku, Tokyo on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | DJ Bar Bridge Shinjuku | Tokyo |
 | Sat, 19 Dec 2026 | DJ Bar Bridge Shinjuku | Tokyo |
 | Sat, 9 Jan 2027 | Catonium | Hamburg |
 
@@ -27,4 +26,4 @@ JOKI is a house and deep house artist based in United States of America, with 25
 
 Momentune, Ohishi, 永z遼 / Ryo Nagase
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joki/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joki/)*

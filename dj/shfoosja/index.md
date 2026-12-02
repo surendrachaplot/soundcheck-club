@@ -1,14 +1,15 @@
 # Shfoosja
 
-Shfoosja is a Bass and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
+Shfoosja is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
 
-Shfoosja is a bass and drum & bass artist based in France, with 18 gigs on soundcheck across Berlin, Lausanne, London and Lyon and 3 more. Often billed alongside MARIAD, MASSEILOT and Mafille. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
+Shfoosja is a techno and bass artist based in France, with 19 gigs on soundcheck across Berlin, Lausanne, London and Lyon and 3 more. Often billed alongside MARIAD, MASSEILOT and Mafille. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Wed, 9 Dec 2026 | TBA - Lyon - Confluence | Lyon |
+| Fri, 11 Dec 2026 | Le Sucre | Lyon |
 | Sat, 16 Jan 2027 | Rocking Chair | Lausanne |
 
 ## Recently played
@@ -26,4 +27,4 @@ Shfoosja is a bass and drum & bass artist based in France, with 18 gigs on sound
 
 MARIAD, MASSEILOT, Mafille
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shfoosja/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shfoosja/)*

@@ -1,14 +1,15 @@
 # RON [Ron Steiner]
 
-RON [Ron Steiner] is a Club and Jungle artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Electric Brixton, London on Sat, 5 Dec 2026.
+RON [Ron Steiner] is a Club and Gabber artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Electric Brixton, London on Sat, 5 Dec 2026.
 
-RON [Ron Steiner] is a club and jungle artist based in United States of America, with 4 gigs on soundcheck across Cologne, London and Tokyo. Often billed alongside 7e, Akira and Anela. Next up: Electric Brixton, London on Sat 5 Dec.
+RON [Ron Steiner] is a club and gabber artist based in United States of America, with 5 gigs on soundcheck across Cologne, Frankfurt, London and Tokyo. Often billed alongside Mad Dog, Marc Acardipane and 7e. Next up: Electric Brixton, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Electric Brixton | London |
+| Fri, 25 Dec 2026 | P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt | Frankfurt |
 
 ## Recently played
 
@@ -18,6 +19,6 @@ RON [Ron Steiner] is a club and jungle artist based in United States of America,
 
 ## Shares bills with
 
-7e, Akira, Anela
+Mad Dog, Marc Acardipane, 7e
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ronronsteiner/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ronronsteiner/)*

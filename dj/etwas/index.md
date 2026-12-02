@@ -1,13 +1,14 @@
 # Etwas
 
-Etwas is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Thu, 31 Dec 2026.
+Etwas is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Fri, 18 Dec 2026.
 
-Etwas is a techno and tech house artist based in Australia, with 79 gigs on soundcheck across Medellin and Melbourne. Often billed alongside Matteo Freyrie, Lisa May and Ophelie Mercury. Next up: TBA - Il Mercato Centrale, Melbourne on Thu 31 Dec.
+Etwas is a techno and tech house artist based in Australia, with 80 gigs on soundcheck across Medellin and Melbourne. Often billed alongside Matteo Freyrie, Lisa May and Ophelie Mercury. Next up: TBA - Il Mercato Centrale, Melbourne on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 18 Dec 2026 | TBA - Il Mercato Centrale | Melbourne |
 | Thu, 31 Dec 2026 | TBA - Il Mercato Centrale | Melbourne |
 
 ## Recently played
@@ -25,4 +26,4 @@ Etwas is a techno and tech house artist based in Australia, with 79 gigs on soun
 
 Matteo Freyrie, Lisa May, Ophelie Mercury
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/etwas/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/etwas/)*

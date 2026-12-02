@@ -1,6 +1,6 @@
 # Camiflage
 
-Camiflage is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Hexagon Brussels, Brussels on Thu, 31 Dec 2026.
+Camiflage is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hexagon Brussels, Brussels on Thu, 31 Dec 2026.
 
 Camiflage is a house and deep house artist based in Belgium, with 14 gigs on soundcheck across Berlin, Brussels, Ghent and Lyon. Often billed alongside Dana Kuehr, Karla Böhm and Francis99. Next up: Hexagon Brussels, Brussels on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Camiflage is a house and deep house artist based in Belgium, with 14 gigs on sou
 
 Dana Kuehr, Karla Böhm, Francis99
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/camiflage/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/camiflage/)*

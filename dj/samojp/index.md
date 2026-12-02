@@ -1,6 +1,6 @@
 # SAMO (JP)
 
-SAMO (JP) is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Saloon, Tokyo on Sun, 6 Dec 2026.
+SAMO (JP) is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Saloon, Tokyo on Sun, 6 Dec 2026.
 
 SAMO (JP) is a house and techno artist based in Japan, with 192 gigs on soundcheck across Kyoto, Osaka, San Francisco/Oakland and Seoul and 2 more. Often billed alongside r1ku, kengotaki and YUVIE. Next up: Saloon, Tokyo on Sun 6 Dec.
 
@@ -27,4 +27,4 @@ SAMO (JP) is a house and techno artist based in Japan, with 192 gigs on soundche
 
 r1ku, kengotaki, YUVIE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samojp/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samojp/)*

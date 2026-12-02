@@ -1,6 +1,6 @@
 # Alisa Stovik
 
-Alisa Stovik is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kalif Storch, Erfurt on Thu, 31 Dec 2026.
+Alisa Stovik is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kalif Storch, Erfurt on Thu, 31 Dec 2026.
 
 Alisa Stovik is a trance and techno artist based in Germany, with 13 gigs on soundcheck across Berlin, Erfurt, Hannover and Leipzig. Often billed alongside VLUNA, BENITO (DE) and CAVVØ. Next up: Kalif Storch, Erfurt on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Alisa Stovik is a trance and techno artist based in Germany, with 13 gigs on sou
 
 VLUNA, BENITO (DE), CAVVØ
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alisastovik/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alisastovik/)*

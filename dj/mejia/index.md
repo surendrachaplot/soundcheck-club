@@ -1,6 +1,6 @@
 # Mejia
 
-Mejia is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at nueve cero nueve, Mexico City on Fri, 4 Dec 2026.
+Mejia is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at nueve cero nueve, Mexico City on Fri, 4 Dec 2026.
 
 Mejia is a house and minimal artist based in Mexico, with 143 gigs on soundcheck across Barcelona, Berlin, Guadalajara and Lisbon and 5 more. Often billed alongside Louie Fresco, Bastard Love and Itza Chacón. Next up: nueve cero nueve, Mexico City on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Mejia is a house and minimal artist based in Mexico, with 143 gigs on soundcheck
 
 Louie Fresco, Bastard Love, Itza Chacón
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mejia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mejia/)*

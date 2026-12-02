@@ -1,6 +1,6 @@
 # B2B The Movement
 
-B2B The Movement is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Quarters, Brighton on Thu, 31 Dec 2026.
+B2B The Movement is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Quarters, Brighton on Thu, 31 Dec 2026.
 
 B2B The Movement is a house and tech house artist based in United Kingdom, with 13 gigs on soundcheck across Brighton, Liverpool, London and Malta. Often billed alongside Brian Smith, Steven Cee and JAYDAA. Next up: Quarters, Brighton on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ B2B The Movement is a house and tech house artist based in United Kingdom, with 
 
 Brian Smith, Steven Cee, JAYDAA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/b2bthemovement/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/b2bthemovement/)*

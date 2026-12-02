@@ -1,14 +1,15 @@
 # Evius
 
-Evius is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at OCZKI, Warsaw on Sat, 12 Dec 2026.
+Evius is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OCZKI, Warsaw on Sat, 12 Dec 2026.
 
-Evius is a techno and trance artist based in Poland, with 46 gigs on soundcheck across Krakow, Warsaw and Wroclaw. Often billed alongside dj.zamocno, Abrew and PayoYayo. Next up: OCZKI, Warsaw on Sat 12 Dec.
+Evius is a techno and trance artist based in Poland, with 47 gigs on soundcheck across Krakow, Warsaw and Wroclaw. Often billed alongside dj.zamocno, Abrew and PayoYayo. Next up: OCZKI, Warsaw on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | OCZKI | Warsaw |
+| Fri, 18 Dec 2026 | K-Bar Powiśle | Warsaw |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Evius is a techno and trance artist based in Poland, with 46 gigs on soundcheck 
 
 dj.zamocno, Abrew, PayoYayo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/evius/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/evius/)*

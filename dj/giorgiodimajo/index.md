@@ -1,6 +1,6 @@
 # Giorgio Di Majo
 
-Giorgio Di Majo is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at DURO, Milan on Sat, 5 Dec 2026.
+Giorgio Di Majo is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at DURO, Milan on Sat, 5 Dec 2026.
 
 Giorgio Di Majo is a house and tech house artist based in Italy, with 40 gigs on soundcheck across Florence, London, Milan and Rome. Often billed alongside Totino, Guglielmo Morandini and La Sape. Next up: DURO, Milan on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Giorgio Di Majo is a house and tech house artist based in Italy, with 40 gigs on
 
 Totino, Guglielmo Morandini, La Sape
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giorgiodimajo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giorgiodimajo/)*

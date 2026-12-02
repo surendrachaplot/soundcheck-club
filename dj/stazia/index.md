@@ -1,6 +1,6 @@
 # Stazia
 
-Stazia is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Toronto on Fri, 15 Jan 2027.
+Stazia is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Toronto on Fri, 15 Jan 2027.
 
 Stazia is a tech house and house artist based in Canada, with 26 gigs on soundcheck across Montreal and Toronto. Often billed alongside RUDEE NIK, Manzone & Strong and Tabbara. Next up: TBA, Toronto on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ Stazia is a tech house and house artist based in Canada, with 26 gigs on soundch
 
 RUDEE NIK, Manzone & Strong, Tabbara
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stazia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stazia/)*

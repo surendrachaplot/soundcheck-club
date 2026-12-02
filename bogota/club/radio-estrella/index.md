@@ -1,15 +1,17 @@
 # Radio Estrella
 
-Radio Estrella is a music venue in Bogotá with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "RENATE & SUS AMIGOS (PRE-VELITAS)" on Sat, 5 Dec 2026.
+Radio Estrella is a music venue in Bogotá with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Estrella Originals: Sara Delirio + Kat Yusti + Ticopa + Kabinett" on Fri, 4 Dec 2026.
 
-Radio Estrella is a music venue in Bogotá listed on soundcheck. 3 upcoming gigs, with line-ups including Colomboi, QV, Rrose and Substance. See dates, start times and who's playing.
+Radio Estrella is a music venue in Bogotá listed on soundcheck. 5 upcoming gigs, with line-ups including Colomboi, Dj Rankng, Kabinett and Laurel and 2 more. See dates, start times and who's playing.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Estrella Originals: Sara Delirio + Kat Yusti + Ticopa + Kabinett | Kabinett, Sara Delirio |
 | Sat, 5 Dec 2026 | RENATE & SUS AMIGOS (PRE-VELITAS) |  |
 | Sat, 12 Dec 2026 | THC: Dj Pete + Rrose | Colomboi, QV (1), Rrose, Substance |
 | Sat, 12 Dec 2026 | THC 15 yr Anniversary with Dj Pete + Rrose |  |
+| Sat, 19 Dec 2026 | Relink Data: Rosa Pistola + Dj Rankng | Dj Rankng, Laurel, Rosa Pistola, TAPIIA, Thyme |
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/bogota/club/radio-estrella/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/bogota/club/radio-estrella/)*

@@ -1,15 +1,16 @@
 # Ryogo
 
-Ryogo is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at West Harlem, Kyoto on Wed, 2 Dec 2026.
+Ryogo is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at West Harlem, Kyoto on Sun, 6 Dec 2026.
 
-Ryogo is a techno and house artist based in Japan, with 163 gigs on soundcheck across Hong Kong, Kyoto, Osaka and Tokyo. Often billed alongside Vís, ntank and Naco. Next up: West Harlem, Kyoto on Wed 2 Dec.
+Ryogo is a techno and house artist based in Japan, with 165 gigs on soundcheck across Hong Kong, Kyoto, Osaka and Tokyo. Often billed alongside Vís, Naco and ntank. Next up: West Harlem, Kyoto on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | West Harlem | Kyoto |
+| Sun, 6 Dec 2026 | West Harlem | Kyoto |
 | Sat, 12 Dec 2026 | West Harlem | Kyoto |
+| Fri, 25 Dec 2026 | Chika-Ikkai | Osaka |
 
 ## Recently played
 
@@ -24,6 +25,6 @@ Ryogo is a techno and house artist based in Japan, with 163 gigs on soundcheck a
 
 ## Shares bills with
 
-Vís (1), ntank, Naco (2)
+Vís (1), Naco (2), ntank
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryogo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryogo/)*

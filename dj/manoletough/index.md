@@ -1,18 +1,18 @@
 # Mano Le Tough
 
-Mano Le Tough is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Æther BKK, Bangkok on Wed, 2 Dec 2026.
+Mano Le Tough is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
-Mano Le Tough is a house and techno artist based in Germany, with 179 gigs on soundcheck across Amsterdam, Atlanta, Austin and Bali and 59 more. Often billed alongside Âme, Jonathan Kaspar and Sossa. Next up: Æther BKK, Bangkok on Wed 2 Dec.
+Mano Le Tough is a house and techno artist based in Germany, with 180 gigs on soundcheck across Amsterdam, Atlanta, Austin and Bali and 59 more. Often billed alongside Âme, Jonathan Kaspar and Sossa. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Æther BKK | Bangkok |
 | Thu, 3 Dec 2026 | The Fields at Siam Country Club | Thailand |
 | Fri, 18 Dec 2026 | 99 Scott Ave | New York City |
 | Fri, 1 Jan 2027 | 7 Palmer Parade, Cremorne 3121 | Melbourne |
 | Sat, 2 Jan 2027 | East End Studios - Mission Campus | Los Angeles |
+| Sat, 6 Feb 2027 | Yamamori Tengu | Dublin |
 
 ## Recently played
 
@@ -29,4 +29,4 @@ Mano Le Tough is a house and techno artist based in Germany, with 179 gigs on so
 
 Âme, Jonathan Kaspar, Sossa
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manoletough/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manoletough/)*

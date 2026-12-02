@@ -1,13 +1,14 @@
 # DJ M3
 
-DJ M3 is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 1 Jan 2027.
+DJ M3 is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Wed, 16 Dec 2026.
 
-DJ M3 is a house and disco artist based in United States of America, with 87 gigs on soundcheck across Los Angeles, Sacramento and San Francisco/Oakland. Often billed alongside Anthony Mansfield, Carrieondisco and Galen. Next up: The Great Northern, San Francisco/Oakland on Fri 1 Jan.
+DJ M3 is a house and disco artist based in United States of America, with 88 gigs on soundcheck across Los Angeles, Sacramento and San Francisco/Oakland. Often billed alongside Anthony Mansfield, Carrieondisco and Galen. Next up: F8 1192 Folsom, San Francisco/Oakland on Wed 16 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 16 Dec 2026 | F8 1192 Folsom | San Francisco/Oakland |
 | Fri, 1 Jan 2027 | The Great Northern | San Francisco/Oakland |
 
 ## Recently played
@@ -25,4 +26,4 @@ DJ M3 is a house and disco artist based in United States of America, with 87 gig
 
 Anthony Mansfield, Carrieondisco, Galen
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djm3/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djm3/)*

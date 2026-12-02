@@ -1,6 +1,6 @@
 # Quantic
 
-Quantic is a Jazz and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at La Bellevilloise, Paris on Sat, 19 Dec 2026.
+Quantic is a Jazz and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Bellevilloise, Paris on Sat, 19 Dec 2026.
 
 Quantic is a jazz and house artist based in United Kingdom, with 44 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 19 more. Often billed alongside Alejandra Sabillón, G-HA and Jamz Supernova. Next up: La Bellevilloise, Paris on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Quantic is a jazz and house artist based in United Kingdom, with 44 gigs on soun
 
 Alejandra Sabillón, G-HA, Jamz Supernova
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/quantic/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/quantic/)*

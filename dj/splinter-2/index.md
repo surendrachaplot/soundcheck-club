@@ -1,17 +1,18 @@
 # SPLINTER (2)
 
-SPLINTER (2) is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Fri, 27 Nov 2026. Next at elipamanoke, Leipzig on Fri, 27 Nov 2026.
+SPLINTER (2) is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Thu, 31 Dec 2026.
 
-SPLINTER is a techno and industrial artist, with 34 gigs on soundcheck across Amsterdam and Leipzig. Often billed alongside Siggi Petrol, DJ STIMULA and Nienein. Next up: elipamanoke, Leipzig on Fri 27 Nov.
+SPLINTER is a techno and industrial artist, with 35 gigs on soundcheck across Amsterdam and Leipzig. Often billed alongside Siggi Petrol, DJ STIMULA and Nienein. Next up: elipamanoke, Leipzig on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | elipamanoke | Leipzig |
+| Thu, 31 Dec 2026 | elipamanoke | Leipzig |
 
 ## Recently played
 
+- elipamanoke, Leipzig · Fri, 27 Nov 2026
 - elipamanoke, Leipzig · Sat, 17 Oct 2026
 - elipamanoke, Leipzig · Fri, 14 Aug 2026
 - Toekomstmuziek, Amsterdam · Sat, 18 Apr 2026
@@ -19,10 +20,9 @@ SPLINTER is a techno and industrial artist, with 34 gigs on soundcheck across Am
 - elipamanoke, Leipzig · Sun, 5 Apr 2026
 - elipamanoke, Leipzig · Fri, 13 Mar 2026
 - elipamanoke, Leipzig · Wed, 18 Feb 2026
-- elipamanoke, Leipzig · Wed, 31 Dec 2025
 
 ## Shares bills with
 
 Siggi Petrol, DJ STIMULA, Nienein
 
-*Updated Fri, 27 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/splinter-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/splinter-2/)*

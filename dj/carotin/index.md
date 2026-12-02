@@ -1,6 +1,6 @@
 # Carotin
 
-Carotin is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OST, Berlin on Fri, 11 Dec 2026.
+Carotin is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OST, Berlin on Fri, 11 Dec 2026.
 
 Carotin is a techno and trance artist based in Germany, with 78 gigs on soundcheck across Berlin, Cologne, Dresden and Geneva and 3 more. Often billed alongside ELOISA, Paraçek and Palastoni. Next up: OST, Berlin on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Carotin is a techno and trance artist based in Germany, with 78 gigs on soundche
 
 ELOISA, Paraçek, Palastoni
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carotin/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carotin/)*

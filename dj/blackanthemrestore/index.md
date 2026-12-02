@@ -1,6 +1,6 @@
 # BLACK ANTHEM RESTORE
 
-BLACK ANTHEM RESTORE is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Mon, 7 Dec 2026.
+BLACK ANTHEM RESTORE is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Mon, 7 Dec 2026.
 
 BLACK ANTHEM RESTORE is a techno and house artist based in Germany, with 121 gigs on soundcheck across Athens, Bangkok, Berlin and Prague and 2 more. Often billed alongside Inverse Element, DJ Pete and Alexander Kowalski. Next up: Tresor / Globus, Berlin on Mon 7 Dec.
 
@@ -26,4 +26,4 @@ BLACK ANTHEM RESTORE is a techno and house artist based in Germany, with 121 gig
 
 Inverse Element, DJ Pete, Alexander Kowalski
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blackanthemrestore/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blackanthemrestore/)*

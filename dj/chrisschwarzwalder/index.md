@@ -1,6 +1,6 @@
 # Chris Schwarzwälder
 
-Chris Schwarzwälder is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Kater, Berlin on Thu, 31 Dec 2026.
+Chris Schwarzwälder is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kater, Berlin on Thu, 31 Dec 2026.
 
 Chris Schwarzwälder is a house and techno artist based in Germany, with 100 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 23 more. Often billed alongside Mira, Britta Arnold and Sven Dohse. Next up: Kater, Berlin on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Chris Schwarzwälder is a house and techno artist based in Germany, with 100 gig
 
 Mira, Britta Arnold, Sven Dohse
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisschwarzwalder/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisschwarzwalder/)*

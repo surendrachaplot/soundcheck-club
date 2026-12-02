@@ -1,8 +1,8 @@
 # MARIHO
 
-MARIHO is a Psytrance and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Blvck Water, Osaka on Sat, 12 Dec 2026.
+MARIHO is a Psytrance and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Blvck Water, Osaka on Sat, 12 Dec 2026.
 
-MARIHO is a psytrance and techno artist based in Japan, with 53 gigs on soundcheck across Osaka, Seoul and Tokyo. Often billed alongside C!AO, Tom Monkey and O-MAN. Next up: Blvck Water, Osaka on Sat 12 Dec.
+MARIHO is a psytrance and techno artist based in Japan, with 54 gigs on soundcheck across Osaka, Seoul and Tokyo. Often billed alongside C!AO, Tom Monkey and O-MAN. Next up: Blvck Water, Osaka on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ MARIHO is a psytrance and techno artist based in Japan, with 53 gigs on soundche
 | Sat, 12 Dec 2026 | Blvck Water | Osaka |
 | Fri, 18 Dec 2026 | UNDERCITY | Seoul |
 | Tue, 29 Dec 2026 | WOMB | Tokyo |
+| Sat, 2 Jan 2027 | Club Daphnia | Osaka |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ MARIHO is a psytrance and techno artist based in Japan, with 53 gigs on soundche
 
 C!AO, Tom Monkey, O-MAN
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mariho/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mariho/)*

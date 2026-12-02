@@ -1,14 +1,13 @@
 # 永z遼 / Ryo Nagase
 
-永z遼 / Ryo Nagase is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at DJ Bar Bridge Shinjuku, Tokyo on Wed, 2 Dec 2026.
+永z遼 / Ryo Nagase is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at FS., Tokyo on Sat, 5 Dec 2026.
 
-永z遼 / Ryo Nagase is a house and techno artist based in Japan, with 8 gigs on soundcheck across Tokyo. Often billed alongside JOKI, Ryota and DJ ISE. Next up: DJ Bar Bridge Shinjuku, Tokyo on Wed 2 Dec.
+永z遼 / Ryo Nagase is a house and techno artist based in Japan, with 8 gigs on soundcheck across Tokyo. Often billed alongside JOKI, Ryota and DJ ISE. Next up: FS., Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | DJ Bar Bridge Shinjuku | Tokyo |
 | Sat, 5 Dec 2026 | FS. | Tokyo |
 
 ## Recently played
@@ -24,4 +23,4 @@
 
 JOKI, Ryota, DJ ISE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryonagase/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryonagase/)*

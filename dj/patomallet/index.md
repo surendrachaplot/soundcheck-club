@@ -1,6 +1,6 @@
 # Pato Mallet
 
-Pato Mallet is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Deseo BS AS, Buenos Aires on Thu, 24 Dec 2026.
+Pato Mallet is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Deseo BS AS, Buenos Aires on Thu, 24 Dec 2026.
 
 Pato Mallet is a house and deep house artist based in Mexico, with 53 gigs on soundcheck across Barcelona, Berlin, Buenos Aires and Madrid and 3 more. Often billed alongside Loïc, Signo and Pabels. Next up: Deseo BS AS, Buenos Aires on Thu 24 Dec.
 
@@ -25,4 +25,4 @@ Pato Mallet is a house and deep house artist based in Mexico, with 53 gigs on so
 
 Loïc, Signo, Pabels
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/patomallet/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/patomallet/)*

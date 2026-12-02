@@ -1,6 +1,6 @@
 # MILLI (IT)
 
-MILLI (IT) is a Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Hangar48 Club, Madrid on Fri, 18 Dec 2026.
+MILLI (IT) is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hangar48 Club, Madrid on Fri, 18 Dec 2026.
 
 MILLI (IT) is a techno artist based in Italy, with 6 gigs on soundcheck across Athens, London and Madrid. Often billed alongside Syback, Fgdj and KRSDJ. Next up: Hangar48 Club, Madrid on Fri 18 Dec.
 
@@ -22,4 +22,4 @@ MILLI (IT) is a techno artist based in Italy, with 6 gigs on soundcheck across A
 
 Syback, Fgdj, KRSDJ
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milliit/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milliit/)*

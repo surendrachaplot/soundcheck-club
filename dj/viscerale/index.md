@@ -1,6 +1,6 @@
 # Viscerale
 
-Viscerale is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Rote Fabrik, Zurich on Sat, 5 Dec 2026.
+Viscerale is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Rote Fabrik, Zurich on Sat, 5 Dec 2026.
 
 Viscerale is a techno and trance artist based in Germany, with 68 gigs on soundcheck across Amsterdam, Berlin, Budapest and Copenhagen and 13 more. Often billed alongside LØUS, FLUCC and Dagobird. Next up: Rote Fabrik, Zurich on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Viscerale is a techno and trance artist based in Germany, with 68 gigs on soundc
 
 LØUS, FLUCC, Dagobird
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viscerale/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viscerale/)*

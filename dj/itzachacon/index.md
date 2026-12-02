@@ -1,6 +1,6 @@
 # Itza Chacón
 
-Itza Chacón is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at nueve cero nueve, Mexico City on Fri, 4 Dec 2026.
+Itza Chacón is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at nueve cero nueve, Mexico City on Fri, 4 Dec 2026.
 
 Itza Chacón is a house and minimal artist based in Mexico, with 65 gigs on soundcheck across Mexico City. Often billed alongside Ernest Duke, Mejia and Itzvan. Next up: nueve cero nueve, Mexico City on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Itza Chacón is a house and minimal artist based in Mexico, with 65 gigs on soun
 
 Ernest Duke, Mejia, Itzvan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/itzachacon/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/itzachacon/)*

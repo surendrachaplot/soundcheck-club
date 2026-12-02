@@ -1,8 +1,8 @@
 # M.O.T
 
-M.O.T is a music venue in London with 24 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "UNKNOWN GOOD FEST: Eistir / Josephine Illingworth / Ropeburn + more" on Wed, 2 Dec 2026.
+M.O.T is a music venue in London with 27 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "UNKNOWN GOOD FEST: Eistir / Josephine Illingworth / Ropeburn + more" on Wed, 2 Dec 2026.
 
-M.O.T is a music venue in London listed on soundcheck. 24 upcoming gigs, with line-ups including 1pill, 8BitGurl, alterum and Benko and 2 more. See dates, start times and who's playing. Orion Business Centre, Surrey Canal Rd SE14 5RT.
+M.O.T is a music venue in London listed on soundcheck. 27 upcoming gigs, with line-ups including 0akley, 1pill, 8BitGurl and alterum and 2 more. See dates, start times and who's playing. Orion Business Centre, Surrey Canal Rd SE14 5RT.
 
 ## What's on
 
@@ -23,4 +23,4 @@ M.O.T is a music venue in London listed on soundcheck. 24 upcoming gigs, with li
 
 Orion Business Centre, Surrey Canal Rd SE14 5RT, London
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/m-o-t/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/m-o-t/)*

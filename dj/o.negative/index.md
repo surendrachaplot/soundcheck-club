@@ -1,6 +1,6 @@
 # o.negative
 
-o.negative is a House and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Paragon, New York City on Fri, 18 Dec 2026.
+o.negative is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paragon, New York City on Fri, 18 Dec 2026.
 
 o.negative is a house and club artist based in United States of America, with 18 gigs on soundcheck across Milan and New York City. Often billed alongside ethereal.mvp, kyxm and martine. Next up: Paragon, New York City on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ o.negative is a house and club artist based in United States of America, with 18
 
 ethereal.mvp, kyxm, martine (5)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/o.negative/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/o.negative/)*

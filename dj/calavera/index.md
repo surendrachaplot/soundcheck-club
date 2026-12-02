@@ -1,6 +1,6 @@
 # Calavera
 
-Calavera is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Secret Venue in Minatoku-Nishiazabu, Tokyo on Sat, 5 Dec 2026.
+Calavera is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Secret Venue in Minatoku-Nishiazabu, Tokyo on Sat, 5 Dec 2026.
 
 Calavera is a techno and house artist based in Italy, with 29 gigs on soundcheck across Hamburg, Melbourne, Milan and Rome and 1 more. Often billed alongside EMILIO, Soluna and uuu7. Next up: Secret Venue in Minatoku-Nishiazabu, Tokyo on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Calavera is a techno and house artist based in Italy, with 29 gigs on soundcheck
 
 EMILIO (3), Soluna, uuu7
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/calavera/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/calavera/)*

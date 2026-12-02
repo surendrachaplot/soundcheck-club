@@ -1,6 +1,6 @@
 # Bladerunner
 
-Bladerunner is a Drum & Bass and Jungle artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Brixton Jamm, London on Sat, 5 Dec 2026.
+Bladerunner is a Drum & Bass and Jungle artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Brixton Jamm, London on Sat, 5 Dec 2026.
 
 Bladerunner is a drum & bass and jungle artist based in United Kingdom, with 87 gigs on soundcheck across Amsterdam, Antwerp, Birmingham and Boston and 21 more. Often billed alongside Inja, DJ SS and Benny L. Next up: Brixton Jamm, London on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ Bladerunner is a drum & bass and jungle artist based in United Kingdom, with 87 
 
 Inja, DJ SS, Benny L
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bladerunner-de/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bladerunner-de/)*

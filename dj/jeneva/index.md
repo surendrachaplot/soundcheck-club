@@ -1,13 +1,14 @@
 # Jeneva
 
-Jeneva is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at FOLD, London on Fri, 29 Jan 2027.
+Jeneva is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Living Womb, London on Sun, 27 Dec 2026.
 
-Jeneva is a techno and house artist, with 45 gigs on soundcheck across Berlin, London and Madrid. Often billed alongside Greg Brockmann, LO-LOW and Mar/us. Next up: FOLD, London on Fri 29 Jan.
+Jeneva is a techno and house artist, with 46 gigs on soundcheck across Berlin, London and Madrid. Often billed alongside Greg Brockmann, LO-LOW and Desiree'. Next up: Living Womb, London on Sun 27 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sun, 27 Dec 2026 | Living Womb | London |
 | Fri, 29 Jan 2027 | FOLD | London |
 
 ## Recently played
@@ -23,6 +24,6 @@ Jeneva is a techno and house artist, with 45 gigs on soundcheck across Berlin, L
 
 ## Shares bills with
 
-Greg Brockmann, LO-LOW, Mar/us
+Greg Brockmann, LO-LOW, Desiree'
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeneva/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeneva/)*

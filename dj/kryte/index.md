@@ -1,13 +1,14 @@
 # KRYTE
 
-KRYTE is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bridge 48, Barcelona on Sat, 26 Dec 2026.
+KRYTE is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Supermercat Gotico, Barcelona on Fri, 4 Dec 2026.
 
-KRYTE is a techno and electronica artist based in Spain, with 40 gigs on soundcheck across Barcelona. Often billed alongside Pullär, Kolja (TR) and Gato. Next up: Bridge 48, Barcelona on Sat 26 Dec.
+KRYTE is a techno and electronica artist based in Spain, with 41 gigs on soundcheck across Barcelona. Often billed alongside Pullär, Kolja (TR) and Gato. Next up: The Supermercat Gotico, Barcelona on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | The Supermercat Gotico | Barcelona |
 | Sat, 26 Dec 2026 | Bridge 48 | Barcelona |
 
 ## Recently played
@@ -25,4 +26,4 @@ KRYTE is a techno and electronica artist based in Spain, with 40 gigs on soundch
 
 Pullär, Kolja (TR), Gato
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kryte/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kryte/)*

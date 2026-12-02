@@ -1,6 +1,6 @@
 # MÄEM
 
-MÄEM is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Madrid on Fri, 25 Dec 2026.
+MÄEM is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Madrid on Fri, 25 Dec 2026.
 
 MÄEM is a techno and electronica artist based in Spain, with 31 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Blaark, Irazu and Lowsystem. Next up: TBA, Madrid on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ MÄEM is a techno and electronica artist based in Spain, with 31 gigs on soundch
 
 Blaark, Irazu, Lowsystem
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maem/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maem/)*

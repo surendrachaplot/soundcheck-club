@@ -1,6 +1,6 @@
 # STE-VÍ
 
-STE-VÍ is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 618 DC, Washington DC on Sat, 12 Dec 2026.
+STE-VÍ is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 618 DC, Washington DC on Sat, 12 Dec 2026.
 
 STE-VÍ is a techno and house artist based in Ireland, with 67 gigs on soundcheck across Berlin, Boston, Cork and New York City and 2 more. Often billed alongside Secret Raver, Adrian Hex and Junkfile. Next up: 618 DC, Washington DC on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ STE-VÍ is a techno and house artist based in Ireland, with 67 gigs on soundchec
 
 Secret Raver, Adrian Hex, Junkfile
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ste-ví/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ste-ví/)*

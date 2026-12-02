@@ -1,6 +1,6 @@
 # fi
 
-fi is a music venue in Cologne with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Aura at fi with SHDW all night long" on Fri, 4 Dec 2026.
+fi is a music venue in Cologne with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Aura at fi with SHDW all night long" on Fri, 4 Dec 2026.
 
 fi is a music venue in Cologne listed on soundcheck. 10 upcoming gigs, with line-ups including Acid Pauli, Ada Luvv, AMSL and Anna Cainelli and 2 more. See dates, start times and who's playing. Widdersdorfer Straße 246, 50825 Köln, Deutschland.
 
@@ -8,7 +8,7 @@ fi is a music venue in Cologne listed on soundcheck. 10 upcoming gigs, with line
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Fri, 4 Dec 2026 | Aura at fi with SHDW all night long | SHDW |
+| Fri, 4 Dec 2026 | Aura at fi with SHDW all night long | Gutkind, SHDW, Szunflower, Tschatsching |
 | Sat, 5 Dec 2026 | fi x 3000 Grad | Bonnie Spacey, Corios, Maria Theresia von Eberg, Mollono.Bass |
 | Fri, 11 Dec 2026 | fi x [a:rpia:r] & rheinrhythmik | Petre Inspirescu, Raresh, Rhadoo |
 | Sat, 12 Dec 2026 | fi x Kaufmann & Pl4net Balearic | Claus Casper, Eszter, Kaufmann, Maltitz, Pardis |
@@ -23,4 +23,4 @@ fi is a music venue in Cologne listed on soundcheck. 10 upcoming gigs, with line
 
 Widdersdorfer Straße 246, 50825 Köln, Deutschland, Cologne
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/fi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/fi/)*

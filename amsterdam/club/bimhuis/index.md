@@ -1,14 +1,13 @@
 # Bimhuis
 
-Bimhuis is a music venue in Amsterdam with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Martyn3024" on Wed, 2 Dec 2026.
+Bimhuis is a music venue in Amsterdam with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Bimhuis x WhyNot - Ibelisse Guardia Ferragutti x Zalán Szakács: Becoming Mountain - AWICHAS" on Thu, 3 Dec 2026.
 
-Bimhuis is a music venue in Amsterdam listed on soundcheck. 7 upcoming gigs, with line-ups including Martyn, Nala Brown, upsammy and Valentina Magaletti. See dates, start times and who's playing. Piet Heinkade 3; 1019 Zeeburg; Amsterdam; Netherlands.
+Bimhuis is a music venue in Amsterdam listed on soundcheck. 6 upcoming gigs, with line-ups including upsammy and Valentina Magaletti. See dates, start times and who's playing. Piet Heinkade 3; 1019 Zeeburg; Amsterdam; Netherlands.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Martyn3024 | Martyn, Nala Brown |
 | Thu, 3 Dec 2026 | Bimhuis x WhyNot - Ibelisse Guardia Ferragutti x Zalán Szakács: Becoming Mountain - AWICHAS |  |
 | Fri, 11 Dec 2026 | Cassie Kinoshi & seed |  |
 | Sun, 13 Dec 2026 | Bimhuis & Space is the Place: Interlinie #3 - Mother Tongue & Bex Burch – As Yet Untitled |  |
@@ -20,4 +19,4 @@ Bimhuis is a music venue in Amsterdam listed on soundcheck. 7 upcoming gigs, wit
 
 Piet Heinkade 3; 1019 Zeeburg; Amsterdam; Netherlands, Amsterdam
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/bimhuis/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/bimhuis/)*

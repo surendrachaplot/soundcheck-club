@@ -1,6 +1,6 @@
 # Hudson Mohawke
 
-Hudson Mohawke is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Berkeley Suite, Glasgow on Mon, 28 Dec 2026.
+Hudson Mohawke is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Berkeley Suite, Glasgow on Mon, 28 Dec 2026.
 
 Hudson Mohawke is a techno and house artist based in United Kingdom, with 59 gigs on soundcheck across Amsterdam, Atlanta, Austin and Barcelona and 29 more. Often billed alongside Nikki Nair, Nia Archives and Tiga. Next up: The Berkeley Suite, Glasgow on Mon 28 Dec.
 
@@ -25,4 +25,4 @@ Hudson Mohawke is a techno and house artist based in United Kingdom, with 59 gig
 
 Nikki Nair, Nia Archives, Tiga
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hudsonmohawke/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hudsonmohawke/)*

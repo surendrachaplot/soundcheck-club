@@ -1,6 +1,6 @@
 # Lino Fuso
 
-Lino Fuso is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at City Hall, Barcelona on Thu, 25 Feb 2027.
+Lino Fuso is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at City Hall, Barcelona on Thu, 25 Feb 2027.
 
 Lino Fuso is a techno and tech house artist based in Italy, with 76 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 11 more. Often billed alongside Cambric, Alex Sharp and ADRIANNA. Next up: City Hall, Barcelona on Thu 25 Feb.
 
@@ -26,4 +26,4 @@ Lino Fuso is a techno and tech house artist based in Italy, with 76 gigs on soun
 
 Cambric, Alex Sharp, ADRIANNA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/linofuso/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/linofuso/)*

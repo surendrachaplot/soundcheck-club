@@ -1,6 +1,6 @@
 # Hiver
 
-Hiver is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bar Studios Factory, Milan on Fri, 11 Dec 2026.
+Hiver is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Studios Factory, Milan on Fri, 11 Dec 2026.
 
 Hiver is a techno and house artist based in Italy, with 31 gigs on soundcheck across Amsterdam, Berlin, Glasgow and Ibiza and 8 more. Often billed alongside Sossa, Francesco Del Garda and Luciano. Next up: Bar Studios Factory, Milan on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Hiver is a techno and house artist based in Italy, with 31 gigs on soundcheck ac
 
 Sossa, Francesco Del Garda, Luciano
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hiver/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hiver/)*

@@ -1,14 +1,15 @@
 # Tommy 2000
 
-Tommy 2000 is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cobalt Studios, Newcastle on Fri, 11 Dec 2026.
+Tommy 2000 is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cobalt Studios, Newcastle on Fri, 11 Dec 2026.
 
-Tommy 2000 is a house and techno artist based in United Kingdom, with 10 gigs on soundcheck across London, Manchester and Newcastle. Often billed alongside Bunney, Kyle Toole and Boo. Next up: Cobalt Studios, Newcastle on Fri 11 Dec.
+Tommy 2000 is a house and techno artist based in United Kingdom, with 11 gigs on soundcheck across London, Manchester and Newcastle. Often billed alongside Bunney, Kyle Toole and Boo. Next up: Cobalt Studios, Newcastle on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Cobalt Studios | Newcastle |
+| Sun, 20 Dec 2026 | Helm | London |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Tommy 2000 is a house and techno artist based in United Kingdom, with 10 gigs on
 
 Bunney, Kyle Toole, Boo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tommy2000/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tommy2000/)*

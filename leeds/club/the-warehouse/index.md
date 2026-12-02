@@ -1,6 +1,6 @@
 # The Warehouse
 
-The Warehouse is a music venue in Leeds with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Andy C" on Fri, 4 Dec 2026.
+The Warehouse is a music venue in Leeds with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Andy C" on Fri, 4 Dec 2026.
 
 The Warehouse is a music venue in Leeds listed on soundcheck. 6 upcoming gigs, with line-ups including Alan Fitzpatrick, Andy C, blk. and BTAY and 2 more. See dates, start times and who's playing. 19-21 Somers Street; Leeds; LS1 2RG; United Kingdom.
 
@@ -19,4 +19,4 @@ The Warehouse is a music venue in Leeds listed on soundcheck. 6 upcoming gigs, w
 
 19-21 Somers Street; Leeds; LS1 2RG; United Kingdom, Leeds
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/leeds/club/the-warehouse/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/leeds/club/the-warehouse/)*

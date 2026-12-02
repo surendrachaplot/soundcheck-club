@@ -1,6 +1,6 @@
 # Hassan Abou Alam
 
-Hassan Abou Alam is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cairo Jazz Club 610, Egypt on Thu, 3 Dec 2026.
+Hassan Abou Alam is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cairo Jazz Club 610, Egypt on Thu, 3 Dec 2026.
 
 Hassan Abou Alam is a bass and breakbeat artist based in Egypt, with 29 gigs on soundcheck across Amsterdam, Barcelona, Belgrade and Berlin and 13 more. Often billed alongside Grumen, Ayesha and Azu Tiwaline. Next up: Cairo Jazz Club 610, Egypt on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Hassan Abou Alam is a bass and breakbeat artist based in Egypt, with 29 gigs on 
 
 Grumen, Ayesha, Azu Tiwaline
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hassanaboualam/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hassanaboualam/)*

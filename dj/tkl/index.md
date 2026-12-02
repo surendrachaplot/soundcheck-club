@@ -1,8 +1,8 @@
 # T.K.L
 
-T.K.L is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Dada Beijing, Beijing on Sat, 5 Dec 2026.
+T.K.L is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Dada Beijing, Beijing on Sat, 5 Dec 2026.
 
-T.K.L is a techno and house artist based in China, with 60 gigs on soundcheck across Bangkok, Beijing, Berlin and Chongqing and 5 more. Often billed alongside Mohemann, Kai.F and Weng Weng. Next up: Dada Beijing, Beijing on Sat 5 Dec.
+T.K.L is a techno and house artist based in China, with 61 gigs on soundcheck across Bangkok, Beijing, Berlin and Chongqing and 5 more. Often billed alongside Mohemann, Kai.F and Weng Weng. Next up: Dada Beijing, Beijing on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ T.K.L is a techno and house artist based in China, with 60 gigs on soundcheck ac
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Dada Beijing | Beijing |
 | Fri, 11 Dec 2026 | Groundless Factory | Beijing |
+| Sat, 19 Dec 2026 | Pillbox Beijing | Beijing |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ T.K.L is a techno and house artist based in China, with 60 gigs on soundcheck ac
 
 Mohemann, Kai.F, Weng Weng
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tkl/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tkl/)*

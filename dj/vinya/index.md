@@ -1,6 +1,6 @@
 # VINYA
 
-VINYA is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Garagen, Cologne on Fri, 4 Dec 2026.
+VINYA is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Garagen, Cologne on Fri, 4 Dec 2026.
 
 VINYA is a trance and techno artist based in Germany, with 6 gigs on soundcheck across Berlin and Cologne. Often billed alongside LSG, MARRED and MAURO. Next up: Garagen, Cologne on Fri 4 Dec.
 
@@ -22,4 +22,4 @@ VINYA is a trance and techno artist based in Germany, with 6 gigs on soundcheck 
 
 LSG, MARRED, MAURO
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vinya/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vinya/)*

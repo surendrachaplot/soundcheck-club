@@ -1,8 +1,8 @@
 # Fold
 
-Fold is a Bass and Garage artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Soho House Hong Kong, Hong Kong on Sat, 5 Dec 2026.
+Fold is a Bass and Garage artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Soho House Hong Kong, Hong Kong on Sat, 5 Dec 2026.
 
-Fold is a bass and garage artist based in United Kingdom, with 47 gigs on soundcheck across Barcelona, Brisbane, Bristol and Copenhagen and 18 more. Often billed alongside Joy Orbison, Y U QT and George FitzGerald. Next up: Soho House Hong Kong, Hong Kong on Sat 5 Dec.
+Fold is a bass and garage artist based in United Kingdom, with 49 gigs on soundcheck across Barcelona, Brisbane, Bristol and Copenhagen and 18 more. Often billed alongside Joy Orbison, Y U QT and ESC. Next up: Soho House Hong Kong, Hong Kong on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,8 @@ Fold is a bass and garage artist based in United Kingdom, with 47 gigs on soundc
 | Sat, 5 Dec 2026 | Soho House Hong Kong | Hong Kong |
 | Thu, 31 Dec 2026 | TBA - Inner West Warehouse | New-south-wales |
 | Thu, 31 Dec 2026 | TBA | Sydney |
+| Fri, 19 Mar 2027 | fabric | London |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
@@ -25,6 +27,6 @@ Fold is a bass and garage artist based in United Kingdom, with 47 gigs on soundc
 
 ## Shares bills with
 
-Joy Orbison, Y U QT, George FitzGerald
+Joy Orbison, Y U QT, ESC (5)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fold/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fold/)*

@@ -1,6 +1,6 @@
 # Logan D
 
-Logan D is a Drum & Bass and Jungle artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Prospect Building, Bristol on Fri, 4 Dec 2026.
+Logan D is a Drum & Bass and Jungle artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Prospect Building, Bristol on Fri, 4 Dec 2026.
 
 Logan D is a drum & bass and jungle artist based in United Kingdom, with 55 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Bangkok and 11 more. Often billed alongside Eksman, Harry Shotta and Majistrate. Next up: The Prospect Building, Bristol on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Logan D is a drum & bass and jungle artist based in United Kingdom, with 55 gigs
 
 Eksman, Harry Shotta, Majistrate
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/logand/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/logand/)*

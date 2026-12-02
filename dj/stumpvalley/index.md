@@ -1,13 +1,14 @@
 # Stump Valley
 
-Stump Valley is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Fri, 4 Dec 2026.
+Stump Valley is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Fri, 4 Dec 2026.
 
-Stump Valley is a house and disco artist based in Germany, with 85 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 21 more. Often billed alongside Kapote, Sam Ruffillo and Max NRG Supply. Next up: SISSI'S Amsterdam, Amsterdam on Fri 4 Dec.
+Stump Valley is a house and disco artist based in Germany, with 86 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 21 more. Often billed alongside Kapote, Sam Ruffillo and Max NRG Supply. Next up: SISSI'S Amsterdam, Amsterdam on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | SISSI'S Amsterdam | Amsterdam |
 | Fri, 4 Dec 2026 | SISSI'S Amsterdam | Amsterdam |
 
 ## Recently played
@@ -25,4 +26,4 @@ Stump Valley is a house and disco artist based in Germany, with 85 gigs on sound
 
 Kapote, Sam Ruffillo, Max NRG Supply
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stumpvalley/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stumpvalley/)*

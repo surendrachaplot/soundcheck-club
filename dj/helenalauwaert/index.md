@@ -1,8 +1,8 @@
 # Helena Lauwaert
 
-Helena Lauwaert is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ancienne Belgique (AB), Brussels on Fri, 18 Dec 2026.
+Helena Lauwaert is a Techno and Trance artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ancienne Belgique (AB), Brussels on Fri, 18 Dec 2026.
 
-Helena Lauwaert is a techno and trance artist based in Belgium, with 147 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 27 more. Often billed alongside Pegassi, Faster Horses and EMILIJA. Next up: Ancienne Belgique (AB), Brussels on Fri 18 Dec.
+Helena Lauwaert is a techno and trance artist based in Belgium, with 148 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 27 more. Often billed alongside Pegassi, Faster Horses and EMILIJA. Next up: Ancienne Belgique (AB), Brussels on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Helena Lauwaert is a techno and trance artist based in Belgium, with 147 gigs on
 | Mon, 28 Dec 2026 | Glenworth Valley | Sydney |
 | Mon, 28 Dec 2026 | Barunah Plains | Victoria |
 | Sun, 3 Jan 2027 | The Ivy | Sydney |
+| Fri, 19 Mar 2027 | fabric | London |
 | Sun, 28 Mar 2027 | NDSM Docklands | Amsterdam |
 | Fri, 4 Jun 2027 | Clydeside Live | Glasgow |
 
@@ -31,4 +32,4 @@ Helena Lauwaert is a techno and trance artist based in Belgium, with 147 gigs on
 
 Pegassi, Faster Horses, EMILIJA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/helenalauwaert/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/helenalauwaert/)*

@@ -1,6 +1,6 @@
 # Greta Los
 
-Greta Los is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Romita , Naples on Fri, 4 Dec 2026.
+Greta Los is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Romita , Naples on Fri, 4 Dec 2026.
 
 Greta Los is a house and electronica artist based in Italy, with 6 gigs on soundcheck across Barcelona, Brussels, Naples and Rome. Often billed alongside Adi, Ale Hope and Anna Wall. Next up: TBA - Romita , Naples on Fri 4 Dec.
 
@@ -22,4 +22,4 @@ Greta Los is a house and electronica artist based in Italy, with 6 gigs on sound
 
 Adi, Ale Hope, Anna Wall
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gretalos/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gretalos/)*

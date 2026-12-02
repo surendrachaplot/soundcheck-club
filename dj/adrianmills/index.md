@@ -1,8 +1,8 @@
 # Adrian Mills
 
-Adrian Mills is a Techno and Trance artist with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
+Adrian Mills is a Techno and Trance artist with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
 
-Adrian Mills is a techno and trance artist based in Germany, with 274 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 70 more. Often billed alongside Cloudy, KUKO and Serafina. Next up: MFCC Arena, Malta on Fri 4 Dec.
+Adrian Mills is a techno and trance artist based in Germany, with 275 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 71 more. Often billed alongside Cloudy, KUKO and Serafina. Next up: MFCC Arena, Malta on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -16,6 +16,7 @@ Adrian Mills is a techno and trance artist based in Germany, with 274 gigs on so
 | Sat, 19 Dec 2026 | DRUMSHEDS | London |
 | Thu, 31 Dec 2026 | Studio Club Malaga | Malaga |
 | Fri, 1 Jan 2027 | Fabrik | Madrid |
+| Sat, 2 Jan 2027 | Cocoricò | North |
 | Sat, 27 Feb 2027 | Alcatraz Milano | Milan |
 | Sat, 3 Apr 2027 | Maimarkthalle | Mannheim |
 
@@ -34,4 +35,4 @@ Adrian Mills is a techno and trance artist based in Germany, with 274 gigs on so
 
 Cloudy, KUKO, Serafina
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adrianmills/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adrianmills/)*

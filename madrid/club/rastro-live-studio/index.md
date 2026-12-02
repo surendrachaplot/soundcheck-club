@@ -1,6 +1,6 @@
 # Rastro Live Studio
 
-Rastro Live Studio is a music venue in Madrid with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "La Jaula - Synth Jam" on Sat, 12 Dec 2026.
+Rastro Live Studio is a music venue in Madrid with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "La Jaula w/ CØLIBRI (live), León Matías & Xácome (synth jam), KRS (dj set)" on Sat, 12 Dec 2026.
 
 Rastro Live Studio is a music venue in Madrid listed on soundcheck. 1 upcoming gig, with line-ups including xacome. See dates, start times and who's playing. Santa Ana 9, 28005 Madrid.
 
@@ -8,10 +8,10 @@ Rastro Live Studio is a music venue in Madrid listed on soundcheck. 1 upcoming g
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Sat, 12 Dec 2026 | La Jaula - Synth Jam | xacome |
+| Sat, 12 Dec 2026 | La Jaula w/ CØLIBRI (live), León Matías & Xácome (synth jam), KRS (dj set) | xacome |
 
 ## Address
 
 Santa Ana 9, 28005 Madrid, Madrid
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/rastro-live-studio/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/rastro-live-studio/)*

@@ -1,6 +1,6 @@
 # Lewis Lowe
 
-Lewis Lowe is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Ivory Hotel, Glasgow on Sat, 19 Dec 2026.
+Lewis Lowe is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Ivory Hotel, Glasgow on Sat, 19 Dec 2026.
 
 Lewis Lowe is a bass and techno artist based in United Kingdom, with 56 gigs on soundcheck across Berlin, Bristol, Copenhagen and Edinburgh and 5 more. Often billed alongside Bake, ELANDA and Wheelman. Next up: The Ivory Hotel, Glasgow on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Lewis Lowe is a bass and techno artist based in United Kingdom, with 56 gigs on 
 
 Bake, ELANDA, Wheelman
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lewislowe/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lewislowe/)*

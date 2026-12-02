@@ -1,6 +1,6 @@
 # Emil Bunker
 
-Emil Bunker is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at K39, Frankfurt on Sat, 19 Dec 2026.
+Emil Bunker is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at K39, Frankfurt on Sat, 19 Dec 2026.
 
 Emil Bunker is a techno and trance artist based in Germany, with 7 gigs on soundcheck across Frankfurt. Often billed alongside Kacy, The Belgian Stallion and Antonym. Next up: K39, Frankfurt on Sat 19 Dec.
 
@@ -23,4 +23,4 @@ Emil Bunker is a techno and trance artist based in Germany, with 7 gigs on sound
 
 Kacy, The Belgian Stallion, Antonym
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emilbunker/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emilbunker/)*

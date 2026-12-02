@@ -1,6 +1,6 @@
 # Anabel Arroyo
 
-Anabel Arroyo is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at RSO.BERLIN, Berlin on Sat, 5 Dec 2026.
+Anabel Arroyo is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at RSO.BERLIN, Berlin on Sat, 5 Dec 2026.
 
 Anabel Arroyo is a techno and house artist based in Spain, with 123 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 28 more. Often billed alongside James Newmarch, Voicedrone and Blasha & Allatt. Next up: RSO.BERLIN, Berlin on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Anabel Arroyo is a techno and house artist based in Spain, with 123 gigs on soun
 
 James Newmarch, Voicedrone, Blasha & Allatt
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anabelarroyo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anabelarroyo/)*

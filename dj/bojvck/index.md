@@ -1,14 +1,15 @@
 # bojvck
 
-bojvck is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Cakeshop, Seoul on Fri, 11 Dec 2026.
+bojvck is a Club and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cakeshop, Seoul on Fri, 11 Dec 2026.
 
-bojvck is a club and bass artist based in South Korea, with 117 gigs on soundcheck across Beijing, Hong Kong, London and Manila and 5 more. Often billed alongside DJ Co.kr, DJ POOL and SINAHILL. Next up: Cakeshop, Seoul on Fri 11 Dec.
+bojvck is a club and bass artist based in South Korea, with 118 gigs on soundcheck across Beijing, Hong Kong, London and Manila and 5 more. Often billed alongside DJ Co.kr, DJ POOL and SINAHILL. Next up: Cakeshop, Seoul on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Cakeshop | Seoul |
+| Fri, 18 Dec 2026 | Pistil | Seoul |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ bojvck is a club and bass artist based in South Korea, with 117 gigs on soundche
 
 DJ Co.kr, DJ POOL, SINAHILL
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bojvck/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bojvck/)*

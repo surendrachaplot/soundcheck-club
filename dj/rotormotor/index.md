@@ -1,6 +1,6 @@
 # RotorMotor
 
-RotorMotor is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Klub K4, Ljubljana on Sat, 19 Dec 2026.
+RotorMotor is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Klub K4, Ljubljana on Sat, 19 Dec 2026.
 
 RotorMotor is a trance and techno artist based in Slovenia, with 13 gigs on soundcheck across Bratislava, Budapest, Ljubljana and Madrid and 1 more. Often billed alongside Polner, Amertume and Baron Von Trax. Next up: Klub K4, Ljubljana on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ RotorMotor is a trance and techno artist based in Slovenia, with 13 gigs on soun
 
 Polner, Amertume, Baron Von Trax
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rotormotor/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rotormotor/)*

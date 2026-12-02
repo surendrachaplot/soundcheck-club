@@ -1,14 +1,13 @@
 # Fortune Sound Club
 
-Fortune Sound Club is a music venue in Vancouver with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "PROPAGATE PRES. TOMMY FLEECE" on Tue, 1 Dec 2026.
+Fortune Sound Club is a music venue in Vancouver with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "PROPAGATE PRES. NEW CONSTELLATIONS" on Wed, 2 Dec 2026.
 
-Fortune Sound Club is a music venue in Vancouver listed on soundcheck. 8 upcoming gigs, with line-ups including Frost Children, Jacques Greene, Lynnic and Purity Ring and 1 more. See dates, start times and who's playing. 147 East Pender St; Vancouver, BC V6A 1T6; Canada.
+Fortune Sound Club is a music venue in Vancouver listed on soundcheck. 7 upcoming gigs, with line-ups including Frost Children, Jacques Greene, Lynnic and Purity Ring and 1 more. See dates, start times and who's playing. 147 East Pender St; Vancouver, BC V6A 1T6; Canada.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Tue, 1 Dec 2026 | PROPAGATE PRES. TOMMY FLEECE |  |
 | Wed, 2 Dec 2026 | PROPAGATE PRES. NEW CONSTELLATIONS |  |
 | Sat, 5 Dec 2026 | Propagate Pres. AFTERLIFE AFTERPARTY: Frost Children (DJ) | Frost Children |
 | Sat, 5 Dec 2026 | WHY? |  |
@@ -21,4 +20,4 @@ Fortune Sound Club is a music venue in Vancouver listed on soundcheck. 8 upcomin
 
 147 East Pender St; Vancouver, BC V6A 1T6; Canada, Vancouver
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/vancouver/club/fortune-sound-club/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/vancouver/club/fortune-sound-club/)*

@@ -1,6 +1,6 @@
 # Chili con Sosa
 
-Chili con Sosa is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
+Chili con Sosa is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
 
 Chili con Sosa is a techno and trance artist based in Mexico, with 34 gigs on soundcheck across Berlin and London. Often billed alongside Berfu, REEZN and Orbi. Next up: Lokschuppen Berlin, Berlin on Sun 13 Dec.
 
@@ -25,4 +25,4 @@ Chili con Sosa is a techno and trance artist based in Mexico, with 34 gigs on so
 
 Berfu, REEZN, Orbi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chiliconsosa/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chiliconsosa/)*

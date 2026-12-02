@@ -1,14 +1,14 @@
 # Kupris
 
-Kupris is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location, Riga on Fri, 11 Dec 2026.
+Kupris is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location- GRĪZIŅKALNS, Riga on Fri, 11 Dec 2026.
 
-Kupris is a techno and drum & bass artist based in Latvia, with 21 gigs on soundcheck across Riga. Often billed alongside Kelvin, JSUS and Existal. Next up: TBA - Secret Location, Riga on Fri 11 Dec.
+Kupris is a techno and drum & bass artist based in Latvia, with 21 gigs on soundcheck across Riga. Often billed alongside Kelvin, JSUS and Existal. Next up: TBA - Secret Location- GRĪZIŅKALNS, Riga on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 11 Dec 2026 | TBA - Secret Location | Riga |
+| Fri, 11 Dec 2026 | TBA - Secret Location- GRĪZIŅKALNS | Riga |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Kupris is a techno and drum & bass artist based in Latvia, with 21 gigs on sound
 
 Kelvin, JSUS, Existal
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kupris/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kupris/)*

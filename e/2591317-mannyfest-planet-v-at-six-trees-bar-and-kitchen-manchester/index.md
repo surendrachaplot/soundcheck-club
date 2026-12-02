@@ -1,6 +1,6 @@
 # Mannyfest Planet V at Six Trees Bar And Kitchen Manchester
 
-Mannyfest Planet V at Six Trees Bar And Kitchen Manchester on Sat 13 Feb, Manchester. 19 artists: ALIBI, Bladerunner, Bryan Gee and Chimpo and 15 more. Drum & Bass and Jungle. See the line-up on soundcheck.
+Mannyfest Planet V at Six Trees Bar And Kitchen Manchester on Sat 13 Feb, Manchester. 20 artists: ALIBI, Bladerunner, Bryan Gee and Chimpo and 16 more. Drum & Bass and Jungle. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -24,6 +24,7 @@ Mannyfest Planet V at Six Trees Bar And Kitchen Manchester on Sat 13 Feb, Manche
 - Mindstate
 - Minor Forms
 - North Base
+- S.P.Y.
 - SL8R
 - Slay (1)
 - SP:MC

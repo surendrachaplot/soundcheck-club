@@ -1,6 +1,6 @@
 # Terrible
 
-Terrible is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ikii, Berlin on Tue, 15 Dec 2026.
+Terrible is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ikii, Berlin on Tue, 15 Dec 2026.
 
 Terrible is a techno and experimental artist based in Germany, with 14 gigs on soundcheck across Berlin, Paris and Vienna. Often billed alongside Clé, Der Würfler and Eiger Nordwand. Next up: Ikii, Berlin on Tue 15 Dec.
 
@@ -26,4 +26,4 @@ Terrible is a techno and experimental artist based in Germany, with 14 gigs on s
 
 Clé, Der Würfler, Eiger Nordwand
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/terrible/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/terrible/)*

@@ -1,18 +1,20 @@
 # Konduku
 
-Konduku is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 12 Dec 2026.
+Konduku is a Techno and House artist with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Jasna 1, Warsaw on Fri, 11 Dec 2026.
 
-Konduku is a techno and house artist based in Netherlands, with 205 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Athens and 53 more. Often billed alongside DJ Nobu, Kia (AU) and Woody92. Next up: Seaseaclub Barcelona, Barcelona on Sat 12 Dec.
+Konduku is a techno and house artist based in Netherlands, with 207 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Athens and 53 more. Often billed alongside DJ Nobu, Kia (AU) and Woody92. Next up: Jasna 1, Warsaw on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Jasna 1 | Warsaw |
 | Sat, 12 Dec 2026 | Seaseaclub Barcelona | Barcelona |
 | Sat, 19 Dec 2026 | TBA - Poly | Lyon |
 | Thu, 31 Dec 2026 | M.O.T | London |
 | Fri, 1 Jan 2027 | Backsteinboot | Berlin |
 | Sat, 23 Jan 2027 | Magasins Généraux | Paris |
+| Fri, 19 Feb 2027 | Macadam | Nantes |
 | Fri, 26 Mar 2027 | TBA - Djargurd Wurrong Country (Bookaar, Victoria, Australia) | Melbourne |
 | Fri, 9 Apr 2027 | 宀 Club | Hong-kong |
 | Sat, 15 May 2027 | Het Twiske | Amsterdam |
@@ -34,4 +36,4 @@ Konduku is a techno and house artist based in Netherlands, with 205 gigs on soun
 
 DJ Nobu, Kia (AU), Woody92
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/konduku/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/konduku/)*

@@ -1,6 +1,6 @@
 # kongbb
 
-kongbb is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Reactor Shanghai, Shanghai on Fri, 18 Dec 2026.
+kongbb is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Reactor Shanghai, Shanghai on Fri, 18 Dec 2026.
 
 kongbb is a techno and trance artist based in Spain, with 55 gigs on soundcheck across Beijing, Chengdu and Shanghai. Often billed alongside Jaya, 2G and SilkBoi. Next up: Reactor Shanghai, Shanghai on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ kongbb is a techno and trance artist based in Spain, with 55 gigs on soundcheck 
 
 Jaya, 2G (1), SilkBoi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kongbb/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kongbb/)*

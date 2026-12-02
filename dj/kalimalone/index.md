@@ -1,6 +1,6 @@
 # Kali Malone
 
-Kali Malone is a Experimental and Ambient artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Berlin on Fri, 22 Jan 2027.
+Kali Malone is a Experimental and Ambient artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Berlin on Fri, 22 Jan 2027.
 
 Kali Malone is an experimental and ambient artist based in United States of America, with 41 gigs on soundcheck across Amsterdam, Athens, Berlin and Bratislava and 18 more. Often billed alongside Stephen O'Malley, KMRU and ojoo. Next up: TBA, Berlin on Fri 22 Jan.
 
@@ -28,4 +28,4 @@ Kali Malone is an experimental and ambient artist based in United States of Amer
 
 Stephen O'Malley, KMRU, ojoo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kalimalone/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kalimalone/)*

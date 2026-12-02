@@ -1,14 +1,13 @@
 # Luciano
 
-Luciano is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - MILA, Miami on Tue, 1 Dec 2026.
+Luciano is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
-Luciano is a house and tech house artist based in Switzerland, with 119 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Bucharest and 23 more. Often billed alongside Sossa, Prospa and Marco Carola. Next up: TBA - MILA, Miami on Tue 1 Dec.
+Luciano is a house and tech house artist based in Switzerland, with 119 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Bucharest and 23 more. Often billed alongside Sossa, Prospa and Marco Carola. Next up: Factory Town, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Tue, 1 Dec 2026 | TBA - MILA | Miami |
 | Wed, 2 Dec 2026 | Factory Town | Miami |
 | Fri, 4 Dec 2026 | Factory Town | Miami |
 | Fri, 1 Jan 2027 | Son Fusteret | Mallorca |
@@ -16,6 +15,7 @@ Luciano is a house and tech house artist based in Switzerland, with 119 gigs on 
 
 ## Recently played
 
+- TBA - MILA, Miami · Tue, 1 Dec 2026
 - DRUMSHEDS, London · Sat, 28 Nov 2026
 - Depot Mayfield, Manchester · Fri, 27 Nov 2026
 - Brooklyn Pacha, New York City · Sat, 21 Nov 2026
@@ -23,10 +23,9 @@ Luciano is a house and tech house artist based in Switzerland, with 119 gigs on 
 - Mediahaven - Minervahaven, Amsterdam · Thu, 22 Oct 2026
 - DC-10, Ibiza · Mon, 28 Sept 2026
 - Pacha New York, New York City · Sat, 26 Sept 2026
-- Hï Ibiza, Ibiza · Tue, 22 Sept 2026
 
 ## Shares bills with
 
 Sossa, Prospa, Marco Carola
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luciano/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luciano/)*

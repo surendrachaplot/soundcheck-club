@@ -1,6 +1,6 @@
 # Werfol
 
-Werfol is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Punk Paradise, Paris on Fri, 4 Dec 2026.
+Werfol is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Punk Paradise, Paris on Fri, 4 Dec 2026.
 
 Werfol is a techno and bass artist, with 8 gigs on soundcheck across Belgrade, Istanbul and Paris. Often billed alongside Anit Levan, Anymodal and A Strange Wedding. Next up: Punk Paradise, Paris on Fri 4 Dec.
 
@@ -24,4 +24,4 @@ Werfol is a techno and bass artist, with 8 gigs on soundcheck across Belgrade, I
 
 Anit Levan, Anymodal, A Strange Wedding
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/werfol/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/werfol/)*

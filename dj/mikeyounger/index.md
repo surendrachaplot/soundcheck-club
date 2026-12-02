@@ -1,6 +1,6 @@
 # Mike Younger
 
-Mike Younger is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 93 Feet East, London on Thu, 31 Dec 2026.
+Mike Younger is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 93 Feet East, London on Thu, 31 Dec 2026.
 
 Mike Younger is a house and tech house artist based in United Kingdom, with 5 gigs on soundcheck across Amsterdam, London and Malta. Often billed alongside G CHASE, HARTY and Mazos. Next up: 93 Feet East, London on Thu 31 Dec.
 
@@ -21,4 +21,4 @@ Mike Younger is a house and tech house artist based in United Kingdom, with 5 gi
 
 G CHASE, HARTY, Mazos
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikeyounger/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikeyounger/)*

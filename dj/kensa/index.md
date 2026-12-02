@@ -1,8 +1,8 @@
 # Kensa
 
-Kensa is a Electro and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Gaffe, London on Sat, 5 Dec 2026.
+Kensa is a Electro and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gaffe, London on Sat, 5 Dec 2026.
 
-Kensa is an electro and techno artist based in United Kingdom, with 68 gigs on soundcheck across Bangkok, Barcelona, Berlin and Bologna and 12 more. Often billed alongside Nicky Macha, Timoti and Jayar. Next up: Gaffe, London on Sat 5 Dec.
+Kensa is an electro and techno artist based in United Kingdom, with 69 gigs on soundcheck across Bangkok, Barcelona, Berlin and Bologna and 13 more. Often billed alongside Nicky Macha, Timoti and Jayar. Next up: Gaffe, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Kensa is an electro and techno artist based in United Kingdom, with 68 gigs on s
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Gaffe | London |
 | Sun, 6 Dec 2026 | Starlane Pizza Bar | London |
+| Sat, 12 Dec 2026 | TBA - Secret Location | Rome |
 | Sat, 19 Dec 2026 | Kapsule | Liverpool |
 
 ## Recently played
@@ -27,4 +28,4 @@ Kensa is an electro and techno artist based in United Kingdom, with 68 gigs on s
 
 Nicky Macha, Timoti, Jayar
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kensa/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kensa/)*

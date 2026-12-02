@@ -1,6 +1,6 @@
 # Cleric
 
-Cleric is a Techno and Acid artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at VENT, Tokyo on Fri, 4 Dec 2026.
+Cleric is a Techno and Acid artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at VENT, Tokyo on Fri, 4 Dec 2026.
 
 Cleric is a techno and acid artist based in United Kingdom, with 132 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bangkok and 50 more. Often billed alongside Félicie, Habgud and Bailey Ibbs. Next up: VENT, Tokyo on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Cleric is a techno and acid artist based in United Kingdom, with 132 gigs on sou
 
 Félicie, Habgud, Bailey Ibbs
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cleric/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cleric/)*

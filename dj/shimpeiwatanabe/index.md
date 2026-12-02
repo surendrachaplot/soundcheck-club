@@ -1,6 +1,6 @@
 # Shimpei Watanabe
 
-Shimpei Watanabe is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Z Maruyama, Tokyo on Thu, 3 Dec 2026.
+Shimpei Watanabe is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Z Maruyama, Tokyo on Thu, 3 Dec 2026.
 
 Shimpei Watanabe is a house and techno artist based in Japan, with 103 gigs on soundcheck across Tokyo. Often billed alongside KUBOTA, Yuta Yamada and judgeman. Next up: Z Maruyama, Tokyo on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Shimpei Watanabe is a house and techno artist based in Japan, with 103 gigs on s
 
 KUBOTA, Yuta Yamada, judgeman
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shimpeiwatanabe/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shimpeiwatanabe/)*

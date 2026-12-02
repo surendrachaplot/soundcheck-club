@@ -1,6 +1,6 @@
 # funksmack
 
-funksmack is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fidelity Studio, Dublin on Sat, 19 Dec 2026.
+funksmack is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fidelity Studio, Dublin on Sat, 19 Dec 2026.
 
 funksmack is a disco and house artist based in Ireland, with 31 gigs on soundcheck across Cork and Dublin. Often billed alongside Danilo Milk, Ricky Chong and A.O.D. Next up: Fidelity Studio, Dublin on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ funksmack is a disco and house artist based in Ireland, with 31 gigs on soundche
 
 Danilo Milk, Ricky Chong, A.O.D
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/funksmack/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/funksmack/)*

@@ -1,8 +1,8 @@
 # Club Metro
 
-Club Metro is a music venue in Kyoto with 23 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "the ONEMAN show 'ヤンス'" on Thu, 3 Dec 2026.
+Club Metro is a music venue in Kyoto with 24 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "the ONEMAN show 'ヤンス'" on Thu, 3 Dec 2026.
 
-Club Metro is a music venue in Kyoto listed on soundcheck. 23 upcoming gigs, with line-ups including DJ Masda, HINOTO, Hisashi Aochi and K-SUKE and 2 more. See dates, start times and who's playing. 82 Simodutsumicho, Kawabata Marutamachi, Sakyo-ku, Kyoto-shi, 606-8396 Japan.
+Club Metro is a music venue in Kyoto listed on soundcheck. 24 upcoming gigs, with line-ups including Daichi Wago, DJ Masda, HINOTO and Hisashi Aochi and 2 more. See dates, start times and who's playing. 82 Simodutsumicho, Kawabata Marutamachi, Sakyo-ku, Kyoto-shi, 606-8396 Japan.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Club Metro is a music venue in Kyoto listed on soundcheck. 23 upcoming gigs, wit
 
 82 Simodutsumicho, Kawabata Marutamachi, Sakyo-ku, Kyoto-shi, 606-8396 Japan, Kyoto
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/kyoto/club/club-metro/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/kyoto/club/club-metro/)*

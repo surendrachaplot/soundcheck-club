@@ -1,14 +1,15 @@
 # Jessie Granqvist
 
-Jessie Granqvist is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at RSO.BERLIN, Berlin on Sat, 19 Dec 2026.
+Jessie Granqvist is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at RSO.BERLIN, Berlin on Sat, 19 Dec 2026.
 
-Jessie Granqvist is a techno and house artist based in Sweden, with 105 gigs on soundcheck across Amsterdam, Beijing, Berlin and Dubai and 11 more. Often billed alongside Maris Shilton, Anthony Linell and Evigt Mörker. Next up: RSO.BERLIN, Berlin on Sat 19 Dec.
+Jessie Granqvist is a techno and house artist based in Sweden, with 106 gigs on soundcheck across Amsterdam, Beijing, Berlin and Dubai and 12 more. Often billed alongside Maris Shilton, Anthony Linell and Evigt Mörker. Next up: RSO.BERLIN, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | RSO.BERLIN | Berlin |
+| Sat, 16 Jan 2027 | KALT | Strasbourg |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Jessie Granqvist is a techno and house artist based in Sweden, with 105 gigs on 
 
 Maris Shilton, Anthony Linell, Evigt Mörker
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jessiegranqvist/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jessiegranqvist/)*

@@ -1,6 +1,6 @@
 # ccb
 
-ccb is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Volnost, Seoul on Sat, 5 Dec 2026.
+ccb is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Volnost, Seoul on Sat, 5 Dec 2026.
 
 ccb is a techno and minimal techno artist based in South Korea, with 89 gigs on soundcheck across Seoul and South Korea. Often billed alongside Hogun, Hii. and Haemi Park. Next up: Volnost, Seoul on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ ccb is a techno and minimal techno artist based in South Korea, with 89 gigs on 
 
 Hogun, Hii., Haemi Park
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ccb/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ccb/)*

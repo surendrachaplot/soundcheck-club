@@ -1,6 +1,6 @@
-# BORDERLESS at Cici Park
+# BORDERLESS | 海纳百川 at Cici Park
 
-BORDERLESS at Cici Park on Fri 11 Dec, Chongqing. Techno and Bass. See the line-up on soundcheck.
+BORDERLESS | 海纳百川 at Cici Park on Fri 11 Dec, Chongqing. Techno and Bass. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

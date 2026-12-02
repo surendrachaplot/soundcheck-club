@@ -1,15 +1,17 @@
 # Minish
 
-Minish is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Edge Seoul, Seoul on Sat, 5 Dec 2026.
+Minish is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MUA Haus Seoul, Seoul on Fri, 4 Dec 2026.
 
-Minish is a house and deep house artist based in South Korea, with 54 gigs on soundcheck across Berlin, Osaka and Seoul. Often billed alongside Nocturnal (KR), Ginger (KR) and Zion. Next up: The Edge Seoul, Seoul on Sat 5 Dec.
+Minish is a house and deep house artist based in South Korea, with 56 gigs on soundcheck across Berlin, Osaka and Seoul. Often billed alongside Nocturnal (KR), Ginger (KR) and Zion. Next up: MUA Haus Seoul, Seoul on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | MUA Haus Seoul | Seoul |
 | Sat, 5 Dec 2026 | The Edge Seoul | Seoul |
 | Wed, 9 Dec 2026 | Atdge Seoul | Seoul |
+| Fri, 11 Dec 2026 | Objktt Record Bar | Seoul |
 
 ## Recently played
 
@@ -26,4 +28,4 @@ Minish is a house and deep house artist based in South Korea, with 54 gigs on so
 
 Nocturnal (KR), Ginger (KR), Zion
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/minish/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/minish/)*

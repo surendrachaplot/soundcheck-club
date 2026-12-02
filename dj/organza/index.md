@@ -1,6 +1,6 @@
 # Organza
 
-Organza is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
+Organza is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
 
 Organza is a house and techno artist based in Germany, with 44 gigs on soundcheck across Berlin and Ljubljana. Often billed alongside elliephunk, materia hache and Luca Elsi. Next up: Renate, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Organza is a house and techno artist based in Germany, with 44 gigs on soundchec
 
 elliephunk, materia hache, Luca Elsi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/organza/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/organza/)*

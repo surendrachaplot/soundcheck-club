@@ -1,6 +1,6 @@
 # Universe Athens
 
-Universe Athens is a music venue in Athens with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "DRGNBLL presents Sasha x Dubfire" on Fri, 11 Dec 2026.
+Universe Athens is a music venue in Athens with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "DRGNBLL presents Sasha x Dubfire" on Fri, 11 Dec 2026.
 
 Universe Athens is a music venue in Athens listed on soundcheck. 2 upcoming gigs, with line-ups including a.metz, Adam Des, Até. and Cirkle and 2 more. See dates, start times and who's playing. Leoforos Kifisou 87 Athens 122 41.
 
@@ -15,4 +15,4 @@ Universe Athens is a music venue in Athens listed on soundcheck. 2 upcoming gigs
 
 Leoforos Kifisou 87 Athens 122 41, Athens
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/athens/club/universe-athens/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/athens/club/universe-athens/)*

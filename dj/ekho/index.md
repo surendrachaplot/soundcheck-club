@@ -1,6 +1,6 @@
 # Ekho
 
-Ekho is a Club and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Vino Disco, Montreal on Fri, 18 Dec 2026.
+Ekho is a Club and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Vino Disco, Montreal on Fri, 18 Dec 2026.
 
 Ekho is a club and house artist, with 13 gigs on soundcheck across Montreal. Often billed alongside Elijah, Kali and Andrew Pololos. Next up: Vino Disco, Montreal on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Ekho is a club and house artist, with 13 gigs on soundcheck across Montreal. Oft
 
 Elijah, Kali, Andrew Pololos
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ekho/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ekho/)*

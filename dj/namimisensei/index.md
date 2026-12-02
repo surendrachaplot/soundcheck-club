@@ -1,14 +1,16 @@
 # NAMIMI SENSEI
 
-NAMIMI SENSEI is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Enter Shibuya, Tokyo on Sat, 12 Dec 2026.
+NAMIMI SENSEI is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Enter Shibuya, Tokyo on Sat, 12 Dec 2026.
 
-NAMIMI SENSEI is a tech house and house artist based in Japan, with 38 gigs on soundcheck across Bali, Berlin, Hamburg and London and 4 more. Often billed alongside ALEXANDER M, Red Pig Flower and Tonbo. Next up: Enter Shibuya, Tokyo on Sat 12 Dec.
+NAMIMI SENSEI is a tech house and house artist based in Japan, with 40 gigs on soundcheck across Bali, Berlin, Hamburg and London and 4 more. Often billed alongside ALEXANDER M, Red Pig Flower and Tonbo. Next up: Enter Shibuya, Tokyo on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Enter Shibuya | Tokyo |
+| Tue, 15 Dec 2026 | SEL OCTAGON TOKYO | Tokyo |
+| Fri, 18 Dec 2026 | WOMB | Tokyo |
 
 ## Recently played
 
@@ -25,4 +27,4 @@ NAMIMI SENSEI is a tech house and house artist based in Japan, with 38 gigs on s
 
 ALEXANDER M, Red Pig Flower, Tonbo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/namimisensei/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/namimisensei/)*

@@ -1,6 +1,6 @@
 # Amo (IT)
 
-Amo (IT) is a Trance and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
+Amo (IT) is a Trance and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
 
 Amo (IT) is a trance and techno artist based in Italy, with 80 gigs on soundcheck across Berlin, Cologne, Ljubljana and Malta and 3 more. Often billed alongside Hanne B, 4NOUK and bbymeister. Next up: ÆDEN, Berlin on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Amo (IT) is a trance and techno artist based in Italy, with 80 gigs on soundchec
 
 Hanne B, 4NOUK, bbymeister
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amo-it/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amo-it/)*

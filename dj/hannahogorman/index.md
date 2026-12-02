@@ -1,6 +1,6 @@
 # Hannah O'Gorman
 
-Hannah O'Gorman is a Disco and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Soup, Manchester on Fri, 11 Dec 2026.
+Hannah O'Gorman is a Disco and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Soup, Manchester on Fri, 11 Dec 2026.
 
 Hannah O'Gorman is a disco and funk / soul artist based in United Kingdom, with 66 gigs on soundcheck across Liverpool, London, Manchester and Sheffield. Often billed alongside Keltoi, Rich Reason and Chunky. Next up: Soup, Manchester on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Hannah O'Gorman is a disco and funk / soul artist based in United Kingdom, with 
 
 Keltoi, Rich Reason, Chunky
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hannahogorman/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hannahogorman/)*

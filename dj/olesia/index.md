@@ -1,6 +1,6 @@
 # olesia
 
-olesia is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fitzroy, Berlin on Sat, 12 Dec 2026.
+olesia is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fitzroy, Berlin on Sat, 12 Dec 2026.
 
 olesia is a techno and trance artist, with 61 gigs on soundcheck across Barcelona, Beijing, Berlin and Bordeaux and 15 more. Often billed alongside Melati, THEMPRESS and Donnie Sunshine. Next up: Fitzroy, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ olesia is a techno and trance artist, with 61 gigs on soundcheck across Barcelon
 
 Melati, THEMPRESS, Donnie Sunshine
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olesia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olesia/)*

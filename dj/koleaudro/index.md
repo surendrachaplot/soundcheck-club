@@ -1,14 +1,14 @@
 # KOLE AUDRO
 
-KOLE AUDRO is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location, Riga on Fri, 11 Dec 2026.
+KOLE AUDRO is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location- GRĪZIŅKALNS, Riga on Fri, 11 Dec 2026.
 
-KOLE AUDRO is a techno and progressive house artist based in Lithuania, with 7 gigs on soundcheck across Amsterdam, Cyprus, Riga and Vilnius. Often billed alongside Desaint (DK), Philip Ackowsky and Spartaque. Next up: TBA - Secret Location, Riga on Fri 11 Dec.
+KOLE AUDRO is a techno and progressive house artist based in Lithuania, with 7 gigs on soundcheck across Amsterdam, Cyprus, Riga and Vilnius. Often billed alongside Desaint (DK), Philip Ackowsky and Spartaque. Next up: TBA - Secret Location- GRĪZIŅKALNS, Riga on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 11 Dec 2026 | TBA - Secret Location | Riga |
+| Fri, 11 Dec 2026 | TBA - Secret Location- GRĪZIŅKALNS | Riga |
 
 ## Recently played
 
@@ -23,4 +23,4 @@ KOLE AUDRO is a techno and progressive house artist based in Lithuania, with 7 g
 
 Desaint (DK), Philip Ackowsky, Spartaque
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/koleaudro/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/koleaudro/)*

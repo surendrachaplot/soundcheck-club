@@ -1,6 +1,6 @@
 # Baso
 
-Baso is a House and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at teller, Seoul on Fri, 4 Dec 2026.
+Baso is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at teller, Seoul on Fri, 4 Dec 2026.
 
 Baso is a house and club artist based in Argentina, with 17 gigs on soundcheck across Bali and Seoul. Often billed alongside Acidwork, Jucid and Lyumin. Next up: teller, Seoul on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Baso is a house and club artist based in Argentina, with 17 gigs on soundcheck a
 
 Acidwork, Jucid, Lyumin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baso/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baso/)*

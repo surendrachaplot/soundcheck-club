@@ -1,13 +1,14 @@
 # Rok Riley
 
-Rok Riley is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Port Beach Brewery, Perth on Sun, 27 Dec 2026.
+Rok Riley is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fremantle Arts Centre, Perth on Sun, 20 Dec 2026.
 
-Rok Riley is a house and disco artist based in Australia, with 36 gigs on soundcheck across Bali, Melbourne, New York City and Perth and 1 more. Often billed alongside Cooper Cooper, EPHACY and Lia T. Next up: Port Beach Brewery, Perth on Sun 27 Dec.
+Rok Riley is a house and disco artist based in Australia, with 37 gigs on soundcheck across Bali, Melbourne, New York City and Perth and 1 more. Often billed alongside Cooper Cooper, EPHACY and Lia T. Next up: Fremantle Arts Centre, Perth on Sun 20 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sun, 20 Dec 2026 | Fremantle Arts Centre | Perth |
 | Sun, 27 Dec 2026 | Port Beach Brewery | Perth |
 
 ## Recently played
@@ -25,4 +26,4 @@ Rok Riley is a house and disco artist based in Australia, with 36 gigs on soundc
 
 Cooper Cooper, EPHACY, Lia T
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rokriley/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rokriley/)*

@@ -1,6 +1,6 @@
 # MAD.MOD
 
-MAD.MOD is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Aedes Bar, Berlin on Fri, 4 Dec 2026.
+MAD.MOD is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Aedes Bar, Berlin on Fri, 4 Dec 2026.
 
 MAD.MOD is a house and techno artist based in France, with 9 gigs on soundcheck across Berlin. Often billed alongside Natasha Roze, La Terrasse and Monsai. Next up: Aedes Bar, Berlin on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ MAD.MOD is a house and techno artist based in France, with 9 gigs on soundcheck 
 
 Natasha Roze, La Terrasse, Monsai
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mad.mod/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mad.mod/)*

@@ -1,6 +1,6 @@
 # Sagatxgod
 
-Sagatxgod is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Korpuss, Riga on Fri, 4 Dec 2026.
+Sagatxgod is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Korpuss, Riga on Fri, 4 Dec 2026.
 
 Sagatxgod is a techno and house artist based in Latvia, with 27 gigs on soundcheck across Riga. Often billed alongside A$PHYXXXÏA, Existal and Herren Ivo. Next up: Korpuss, Riga on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Sagatxgod is a techno and house artist based in Latvia, with 27 gigs on soundche
 
 A$PHYXXXÏA, Existal, Herren Ivo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sagatxgod/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sagatxgod/)*

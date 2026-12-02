@@ -1,6 +1,6 @@
 # Keto
 
-Keto is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Bassiani, Tbilisi on Sat, 19 Dec 2026.
+Keto is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bassiani, Tbilisi on Sat, 19 Dec 2026.
 
 Keto is a house and deep house artist based in Georgia, with 49 gigs on soundcheck across Berlin and Tbilisi. Often billed alongside Boyá, skyra and Generali Minerali. Next up: Bassiani, Tbilisi on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Keto is a house and deep house artist based in Georgia, with 49 gigs on soundche
 
 Boyá, skyra, Generali Minerali
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keto/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keto/)*

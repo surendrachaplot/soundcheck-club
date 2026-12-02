@@ -1,6 +1,6 @@
 # Giuseppe Amodeo
 
-Giuseppe Amodeo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kaņepes Kultūras Centrs, Riga on Sat, 23 Jan 2027.
+Giuseppe Amodeo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kaņepes Kultūras Centrs, Riga on Sat, 23 Jan 2027.
 
 Giuseppe Amodeo is a techno and house artist based in Italy, with 27 gigs on soundcheck across Riga. Often billed alongside Ikss, Freiya March and Ksenia Kamikaza. Next up: Kaņepes Kultūras Centrs, Riga on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ Giuseppe Amodeo is a techno and house artist based in Italy, with 27 gigs on sou
 
 Ikss, Freiya March, Ksenia Kamikaza
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giuseppeamodeo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giuseppeamodeo/)*

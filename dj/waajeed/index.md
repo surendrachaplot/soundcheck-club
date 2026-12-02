@@ -1,6 +1,6 @@
 # Waajeed
 
-Waajeed is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Middlesex, Boston on Thu, 3 Dec 2026.
+Waajeed is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Middlesex, Boston on Thu, 3 Dec 2026.
 
 Waajeed is a house and techno artist based in United States of America, with 77 gigs on soundcheck across Amsterdam, Atlanta, Austin and Bali and 28 more. Often billed alongside LADYMONIX, Carl Craig and DJ Holographic. Next up: Middlesex, Boston on Thu 3 Dec.
 
@@ -27,4 +27,4 @@ Waajeed is a house and techno artist based in United States of America, with 77 
 
 LADYMONIX, Carl Craig, DJ Holographic
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/waajeed/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/waajeed/)*

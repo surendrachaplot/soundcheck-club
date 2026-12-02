@@ -1,6 +1,6 @@
 # LAAHFER
 
-LAAHFER is a Bass and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Brixton Radio, London on Fri, 11 Dec 2026.
+LAAHFER is a Bass and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Brixton Radio, London on Fri, 11 Dec 2026.
 
 LAAHFER is a bass and trance artist, with 4 gigs on soundcheck across London. Often billed alongside Proto sodf, Jess Bright and Julodose. Next up: Brixton Radio, London on Fri 11 Dec.
 
@@ -20,4 +20,4 @@ LAAHFER is a bass and trance artist, with 4 gigs on soundcheck across London. Of
 
 Proto sodf, Jess Bright, Julodose
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laahfer/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laahfer/)*

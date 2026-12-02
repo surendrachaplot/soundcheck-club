@@ -1,14 +1,15 @@
 # Der Eggert
 
-Der Eggert is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Der Weiße Hase, Berlin on Sat, 5 Dec 2026.
+Der Eggert is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Sat, 5 Dec 2026.
 
-Der Eggert is a techno and drum & bass artist based in Germany, with 57 gigs on soundcheck across Berlin and Dresden. Often billed alongside Upzet, Modulatos and Orpheuz. Next up: Der Weiße Hase, Berlin on Sat 5 Dec.
+Der Eggert is a techno and trance artist based in Germany, with 58 gigs on soundcheck across Berlin and Dresden. Often billed alongside Upzet, Modulatos and Orpheuz. Next up: Der Weiße Hase, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Der Weiße Hase | Berlin |
+| Thu, 31 Dec 2026 | Der Weiße Hase | Berlin |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Der Eggert is a techno and drum & bass artist based in Germany, with 57 gigs on 
 
 Upzet, Modulatos, Orpheuz
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dereggert/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dereggert/)*

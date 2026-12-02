@@ -1,6 +1,6 @@
 # 5A
 
-5A is a music venue in Lisbon with 11 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Lost&Found: Villem, Zar, Alite & Müller" on Thu, 3 Dec 2026.
+5A is a music venue in Lisbon with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Lost&Found: Villem, Zar, Alite & Müller" on Thu, 3 Dec 2026.
 
 5A is a music venue in Lisbon listed on soundcheck. 11 upcoming gigs, with line-ups including Amulador, Andre Cascais, Aöcram and Cruz (PT) and 2 more. See dates, start times and who's playing. Rua Noronha, 5A 1250-168 Lisbon, Portugal.
 
@@ -23,4 +23,4 @@
 
 Rua Noronha, 5A 1250-168 Lisbon, Portugal, Lisbon
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/5a/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/5a/)*

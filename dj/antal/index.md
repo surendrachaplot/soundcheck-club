@@ -1,8 +1,8 @@
 # Antal
 
-Antal is a House and Disco artist with 13 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Palais Mascotte, Zurich on Sat, 5 Dec 2026.
+Antal is a House and Disco artist with 13 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Palais Mascotte, Zurich on Sat, 5 Dec 2026.
 
-Antal is a house and disco artist based in Netherlands, with 179 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 58 more. Often billed alongside Hunee, Kleø and Coco Maria. Next up: Palais Mascotte, Zurich on Sat 5 Dec.
+Antal is a house and disco artist based in Netherlands, with 179 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 58 more. Often billed alongside Hunee, Kléo and Coco Maria. Next up: Palais Mascotte, Zurich on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -34,6 +34,6 @@ Antal is a house and disco artist based in Netherlands, with 179 gigs on soundch
 
 ## Shares bills with
 
-Hunee, Kleø, Coco Maria
+Hunee, Kléo, Coco Maria
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antal/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antal/)*

@@ -1,6 +1,6 @@
 # Nikki Guild
 
-Nikki Guild is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Paradise Palms, Edinburgh on Tue, 22 Dec 2026.
+Nikki Guild is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Paradise Palms, Edinburgh on Tue, 22 Dec 2026.
 
 Nikki Guild is a house and techno artist based in United Kingdom, with 23 gigs on soundcheck across Edinburgh. Often billed alongside ona:v, Iona.Violet and Jedda. Next up: Paradise Palms, Edinburgh on Tue 22 Dec.
 
@@ -26,4 +26,4 @@ Nikki Guild is a house and techno artist based in United Kingdom, with 23 gigs o
 
 ona:v, Iona.Violet, Jedda
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikkiguild/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikkiguild/)*

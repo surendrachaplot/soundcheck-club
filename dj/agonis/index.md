@@ -1,6 +1,6 @@
 # Agonis
 
-Agonis is a Techno and Experimental artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Le Sucre, Lyon on Fri, 18 Dec 2026.
+Agonis is a Techno and Experimental artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Sucre, Lyon on Fri, 18 Dec 2026.
 
 Agonis is a techno and experimental artist based in Switzerland, with 84 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 30 more. Often billed alongside Garçon, Timnah and Konduku. Next up: Le Sucre, Lyon on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ Agonis is a techno and experimental artist based in Switzerland, with 84 gigs on
 
 Garçon, Timnah, Konduku
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/agonis/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/agonis/)*

@@ -1,13 +1,14 @@
 # SKRMA
 
-SKRMA is a electronic artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at La Station - Gare des Mines, Paris on Sun, 20 Dec 2026.
+SKRMA is a electronic artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at La Station - Gare des Mines, Paris on Sun, 20 Dec 2026.
 
-SKRMA is an electronic artist, with 2 gigs on soundcheck across Paris. Often billed alongside DMN DJ, Inès Cherifi and KVKN. Next up: La Station - Gare des Mines, Paris on Sun 20 Dec.
+SKRMA is an electronic artist, with 3 gigs on soundcheck across Paris. Often billed alongside Inès Cherifi, KVKN and PEPIITA. Next up: La Station - Gare des Mines, Paris on Sun 20 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sun, 20 Dec 2026 | La Station - Gare des Mines | Paris |
 | Sun, 20 Dec 2026 | La Station - Gare des Mines | Paris |
 
 ## Recently played
@@ -16,6 +17,6 @@ SKRMA is an electronic artist, with 2 gigs on soundcheck across Paris. Often bil
 
 ## Shares bills with
 
-DMN DJ, Inès Cherifi, KVKN
+Inès Cherifi, KVKN, PEPIITA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skrma/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skrma/)*

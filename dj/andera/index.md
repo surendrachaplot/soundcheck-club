@@ -1,6 +1,6 @@
 # Andera
 
-Andera is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Silencio, Paris on Fri, 4 Dec 2026.
+Andera is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Silencio, Paris on Fri, 4 Dec 2026.
 
 Andera is a techno and deep house artist based in France, with 10 gigs on soundcheck across London and Paris. Often billed alongside Edouard!, Mooglie and Antares (UK). Next up: Silencio, Paris on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Andera is a techno and deep house artist based in France, with 10 gigs on soundc
 
 Edouard!, Mooglie, Antares (UK)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andera/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andera/)*

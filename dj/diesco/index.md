@@ -1,13 +1,14 @@
 # Diesco
 
-Diesco is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Fri, 1 Jan 2027.
+Diesco is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona on Fri, 25 Dec 2026.
 
-Diesco is a house and electro artist based in Mexico, with 60 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Ibiza and 3 more. Often billed alongside Vince Void, Pau Rosés and Adria (ES). Next up: Seaseaclub Barcelona, Barcelona on Fri 1 Jan.
+Diesco is a house and electro artist based in Mexico, with 61 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Ibiza and 3 more. Often billed alongside Vince Void, Adria (ES) and Pau Rosés. Next up: TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona on Fri 25 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 25 Dec 2026 | TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona | Barcelona |
 | Fri, 1 Jan 2027 | Seaseaclub Barcelona | Barcelona |
 
 ## Recently played
@@ -23,6 +24,6 @@ Diesco is a house and electro artist based in Mexico, with 60 gigs on soundcheck
 
 ## Shares bills with
 
-Vince Void, Pau Rosés, Adria (ES)
+Vince Void, Adria (ES), Pau Rosés
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diesco/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diesco/)*

@@ -1,6 +1,6 @@
 # Jackie B
 
-Jackie B is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at OIL Club, Shenzhen on Fri, 15 Jan 2027.
+Jackie B is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OIL Club, Shenzhen on Fri, 15 Jan 2027.
 
 Jackie B is a techno and hardcore artist based in United States of America, with 8 gigs on soundcheck across Detroit and Shenzhen. Often billed alongside Fengshui, Jascer and NK100. Next up: OIL Club, Shenzhen on Fri 15 Jan.
 
@@ -24,4 +24,4 @@ Jackie B is a techno and hardcore artist based in United States of America, with
 
 Fengshui, Jascer, NK100
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jackieb/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jackieb/)*

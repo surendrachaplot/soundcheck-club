@@ -1,14 +1,15 @@
 # IYE YIN DAE
 
-IYE YIN DAE is a Classical and Dancehall artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Salón Obregón (Alvaro Obregón 291, Roma Norte), Mexico City on Fri, 4 Dec 2026.
+IYE YIN DAE is a Classical and Dancehall artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Salón Obregón (Alvaro Obregón 291, Roma Norte), Mexico City on Fri, 4 Dec 2026.
 
-IYE YIN DAE is a classical and dancehall artist based in Mexico, with 48 gigs on soundcheck across Mexico City. Often billed alongside Black Daria, Dr. ADO and SAMIA. Next up: TBA - Salón Obregón (Alvaro Obregón 291, Roma Norte), Mexico City on Fri 4 Dec.
+IYE YIN DAE is a classical and dancehall artist based in Mexico, with 49 gigs on soundcheck across Mexico City. Often billed alongside Dr. ADO, Black Daria and SAMIA. Next up: TBA - Salón Obregón (Alvaro Obregón 291, Roma Norte), Mexico City on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | TBA - Salón Obregón (Alvaro Obregón 291, Roma Norte) | Mexico City |
+| Fri, 11 Dec 2026 | Symphonie | Mexico City |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ IYE YIN DAE is a classical and dancehall artist based in Mexico, with 48 gigs on
 
 ## Shares bills with
 
-Black Daria, Dr. ADO, SAMIA
+Dr. ADO, Black Daria, SAMIA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iyeyindae/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iyeyindae/)*

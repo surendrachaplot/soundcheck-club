@@ -1,14 +1,15 @@
 # DAZA
 
-DAZA is a Techno and Minimal artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Minimal Bar, Berlin on Sat, 5 Dec 2026.
+DAZA is a Techno and Minimal artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Minimal Bar, Berlin on Sat, 5 Dec 2026.
 
-DAZA is a techno and minimal artist based in Colombia, with 144 gigs on soundcheck across Barcelona, Berlin, Bogotá and Karlsruhe and 2 more. Often billed alongside Daniel Jaramillo, Sika Akis and Basstronauten. Next up: Minimal Bar, Berlin on Sat 5 Dec.
+DAZA is a techno and minimal artist based in Colombia, with 145 gigs on soundcheck across Barcelona, Berlin, Bogotá and Karlsruhe and 2 more. Often billed alongside Daniel Jaramillo, Sika Akis and Basstronauten. Next up: Minimal Bar, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Minimal Bar | Berlin |
+| Thu, 31 Dec 2026 | Der Weiße Hase | Berlin |
 | Sat, 9 Jan 2027 | ://about blank | Berlin |
 | Fri, 12 Mar 2027 | Minimal Bar | Berlin |
 
@@ -27,4 +28,4 @@ DAZA is a techno and minimal artist based in Colombia, with 144 gigs on soundche
 
 Daniel Jaramillo, Sika Akis, Basstronauten
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daza/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daza/)*

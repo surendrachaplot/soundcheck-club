@@ -1,6 +1,6 @@
 # Soho House Hong Kong
 
-Soho House Hong Kong is a music venue in Hong Kong with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Clockenflap Official After Party - Ivy Lab Farewell Tour in Hong Kong" on Fri, 4 Dec 2026.
+Soho House Hong Kong is a music venue in Hong Kong with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Clockenflap Official After Party - Ivy Lab Farewell Tour in Hong Kong" on Fri, 4 Dec 2026.
 
 Soho House Hong Kong is a music venue in Hong Kong listed on soundcheck. 2 upcoming gigs, with line-ups including 1908, DJ Fabsabs, Fold and GONG! and 2 more. See dates, start times and who's playing. 33 Des Voeux Rd W, Sheung Wan.
 
@@ -15,4 +15,4 @@ Soho House Hong Kong is a music venue in Hong Kong listed on soundcheck. 2 upcom
 
 33 Des Voeux Rd W, Sheung Wan, Hong Kong
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/hongkong/club/soho-house-hong-kong/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/hongkong/club/soho-house-hong-kong/)*

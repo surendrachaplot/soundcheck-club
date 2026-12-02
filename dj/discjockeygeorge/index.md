@@ -1,6 +1,6 @@
 # Disc Jockey George
 
-Disc Jockey George is a House and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TV Lounge, Detroit on Thu, 17 Dec 2026.
+Disc Jockey George is a House and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TV Lounge, Detroit on Thu, 17 Dec 2026.
 
 Disc Jockey George is a house and ghetto tech artist based in United States of America, with 88 gigs on soundcheck across Denver and Detroit. Often billed alongside JMT, Duck Trash and Sheefy McFly. Next up: TV Lounge, Detroit on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ Disc Jockey George is a house and ghetto tech artist based in United States of A
 
 JMT (2), Duck Trash, Sheefy McFly
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/discjockeygeorge/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/discjockeygeorge/)*

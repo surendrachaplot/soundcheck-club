@@ -1,6 +1,6 @@
 # CityBoyLounge
 
-CityBoyLounge is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at flo Soakin, Osaka on Fri, 4 Dec 2026.
+CityBoyLounge is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at flo Soakin, Osaka on Fri, 4 Dec 2026.
 
 CityBoyLounge is a house and club artist based in Japan, with 43 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside Ko Yang (JP), Alex Albrecht and SEIJI. Next up: flo Soakin, Osaka on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ CityBoyLounge is a house and club artist based in Japan, with 43 gigs on soundch
 
 Ko Yang (JP), Alex Albrecht, SEIJI (2)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cityboylounge-jp/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cityboylounge-jp/)*

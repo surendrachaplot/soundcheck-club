@@ -1,17 +1,18 @@
 # Technoslave_69
 
-Technoslave_69 is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Fri, 27 Nov 2026. Next at NUMBER 90 LONDON, London on Fri, 27 Nov 2026.
+Technoslave_69 is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 11 Dec 2026.
 
-Technoslave_69 is a techno and house artist based in Egypt, with 36 gigs on soundcheck across Amsterdam, Berlin, Budapest and Leipzig and 5 more. Often billed alongside Cybersex, TEKNA and 131bpm. Next up: NUMBER 90 LONDON, London on Fri 27 Nov.
+Technoslave_69 is a techno and house artist based in Egypt, with 37 gigs on soundcheck across Amsterdam, Berlin, Budapest and Leipzig and 6 more. Often billed alongside Cybersex, TEKNA and 131bpm. Next up: Lehmann Club, Stuttgart on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | NUMBER 90 LONDON | London |
+| Fri, 11 Dec 2026 | Lehmann Club | Stuttgart |
 
 ## Recently played
 
+- NUMBER 90 LONDON, London · Fri, 27 Nov 2026
 - TILLATEC, Amsterdam · Fri, 6 Nov 2026
 - Eutopia Warehouse, London · Fri, 30 Oct 2026
 - RADION, Amsterdam · Sat, 10 Oct 2026
@@ -19,10 +20,9 @@ Technoslave_69 is a techno and house artist based in Egypt, with 36 gigs on soun
 - RADION, Amsterdam · Fri, 27 Mar 2026
 - Lofi, Amsterdam · Sat, 27 Dec 2025
 - Der Hintergarten, Amsterdam · Sun, 16 Nov 2025
-- RADION, Amsterdam · Sat, 15 Nov 2025
 
 ## Shares bills with
 
 Cybersex, TEKNA, 131bpm
 
-*Updated Fri, 27 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/technoslave_69/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/technoslave_69/)*

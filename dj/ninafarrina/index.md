@@ -1,6 +1,6 @@
 # Nina Farrina
 
-Nina Farrina is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at RSO.BERLIN, Berlin on Sat, 12 Dec 2026.
+Nina Farrina is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at RSO.BERLIN, Berlin on Sat, 12 Dec 2026.
 
 Nina Farrina is a techno and electro artist based in Slovakia, with 161 gigs on soundcheck across Berlin, Bratislava, Brussels and Budapest and 13 more. Often billed alongside 3ever, SJ yellow and tmk (CZ). Next up: RSO.BERLIN, Berlin on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Nina Farrina is a techno and electro artist based in Slovakia, with 161 gigs on 
 
 3ever, SJ yellow, tmk (CZ)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ninafarrina/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ninafarrina/)*

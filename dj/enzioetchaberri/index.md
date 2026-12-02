@@ -1,6 +1,6 @@
 # Enzio Etchaberri
 
-Enzio Etchaberri is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Smolna, Warsaw on Sat, 5 Dec 2026.
+Enzio Etchaberri is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Smolna, Warsaw on Sat, 5 Dec 2026.
 
 Enzio Etchaberri is a house and techno artist, with 66 gigs on soundcheck across Bangkok, Barcelona, Basel and Berlin and 12 more. Often billed alongside Eva Crystaltips, Luca Olivotto and Nephews. Next up: Smolna, Warsaw on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Enzio Etchaberri is a house and techno artist, with 66 gigs on soundcheck across
 
 Eva Crystaltips, Luca Olivotto, Nephews
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/enzioetchaberri/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/enzioetchaberri/)*

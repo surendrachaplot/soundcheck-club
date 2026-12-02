@@ -1,6 +1,6 @@
 # tzunamic
 
-tzunamic is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - S Westhafen, Berlin on Fri, 18 Dec 2026.
+tzunamic is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - S Westhafen, Berlin on Fri, 18 Dec 2026.
 
 tzunamic is a techno and house artist based in Germany, with 14 gigs on soundcheck across Berlin. Often billed alongside Anne-Sophie Selig, Fabian Fischbach and Der olle Kramer. Next up: TBA - S Westhafen, Berlin on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ tzunamic is a techno and house artist based in Germany, with 14 gigs on soundche
 
 Anne-Sophie Selig, Fabian Fischbach, Der olle Kramer
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tzunamic/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tzunamic/)*

@@ -1,8 +1,8 @@
 # DJ Nobu
 
-DJ Nobu is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bassiani, Tbilisi on Fri, 4 Dec 2026.
+DJ Nobu is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bassiani, Tbilisi on Fri, 4 Dec 2026.
 
-DJ Nobu is a techno and house artist based in Japan, with 259 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 73 more. Often billed alongside Wata Igarashi, DVS1 and Gabrielle Kwarteng. Next up: Bassiani, Tbilisi on Fri 4 Dec.
+DJ Nobu is a techno and house artist based in Japan, with 260 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 73 more. Often billed alongside Wata Igarashi, DVS1 and Gabrielle Kwarteng. Next up: Bassiani, Tbilisi on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -14,6 +14,7 @@ DJ Nobu is a techno and house artist based in Japan, with 259 gigs on soundcheck
 | Sat, 12 Dec 2026 | FOLD | London |
 | Fri, 18 Dec 2026 | control | Bucharest |
 | Sat, 19 Dec 2026 | CLUB RAUM | Amsterdam |
+| Sat, 26 Dec 2026 | Circus Osaka | Osaka |
 | Fri, 16 Apr 2027 | Higashi Izu Cross Country Course | Chubu |
 
 ## Recently played
@@ -31,4 +32,4 @@ DJ Nobu is a techno and house artist based in Japan, with 259 gigs on soundcheck
 
 Wata Igarashi, DVS1, Gabrielle Kwarteng
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djnobu/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djnobu/)*

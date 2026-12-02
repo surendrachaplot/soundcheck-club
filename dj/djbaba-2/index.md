@@ -1,8 +1,8 @@
 # Dj Babatr
 
-Dj Babatr is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at La Gravière, Geneva on Fri, 4 Dec 2026.
+Dj Babatr is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at La Gravière, Geneva on Fri, 4 Dec 2026.
 
-Dj Babatr is a techno and house artist based in Venezuela, with 115 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 29 more. Often billed alongside Ruiseñor, Dj Deep RH and Batu. Next up: La Gravière, Geneva on Fri 4 Dec.
+Dj Babatr is a techno and house artist based in Venezuela, with 116 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 29 more. Often billed alongside Ruiseñor, Dj Deep RH and Batu. Next up: La Gravière, Geneva on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Dj Babatr is a techno and house artist based in Venezuela, with 115 gigs on soun
 | Sat, 5 Dec 2026 | Lux Fragil | Lisbon |
 | Wed, 9 Dec 2026 | TBA - Lyon - Confluence | Lyon |
 | Fri, 11 Dec 2026 | Razzmatazz | Barcelona |
+| Sat, 12 Dec 2026 | La Sucrière | Lyon |
 
 ## Recently played
 
@@ -28,4 +29,4 @@ Dj Babatr is a techno and house artist based in Venezuela, with 115 gigs on soun
 
 Ruiseñor, Dj Deep RH, Batu
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djbaba-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djbaba-2/)*

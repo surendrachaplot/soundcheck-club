@@ -1,6 +1,6 @@
 # The Shredder
 
-The Shredder is a Techno and Post-Punk artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Insomnia, Berlin on Fri, 4 Dec 2026.
+The Shredder is a Techno and Post-Punk artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Insomnia, Berlin on Fri, 4 Dec 2026.
 
 The Shredder is a techno and post-punk artist based in Germany, with 65 gigs on soundcheck across Berlin. Often billed alongside Emmanuelle 5, Feel .MA and Andi Beat. Next up: Insomnia, Berlin on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ The Shredder is a techno and post-punk artist based in Germany, with 65 gigs on 
 
 Emmanuelle 5, Feel .MA, Andi Beat
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theshredder/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theshredder/)*

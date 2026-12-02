@@ -1,6 +1,6 @@
 # Bradley Circles
 
-Bradley Circles is a Balearic and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Social, London on Sat, 6 Feb 2027.
+Bradley Circles is a Balearic and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Social, London on Sat, 6 Feb 2027.
 
 Bradley Circles is a balearic and disco artist based in United Kingdom, with 71 gigs on soundcheck across London and Newcastle. Often billed alongside Anslow, Socialness and Santa Leticia. Next up: The Social, London on Sat 6 Feb.
 
@@ -25,4 +25,4 @@ Bradley Circles is a balearic and disco artist based in United Kingdom, with 71 
 
 Anslow, Socialness, Santa Leticia
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bradleycircles/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bradleycircles/)*

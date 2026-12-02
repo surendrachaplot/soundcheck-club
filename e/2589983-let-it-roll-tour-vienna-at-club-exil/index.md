@@ -1,6 +1,6 @@
 # Let It Roll Tour Vienna at Club Exil
 
-Let It Roll Tour Vienna at Club Exil on Fri 4 Dec, Vienna. 4 artists: Black Sun Empire, Delta Heavy, Mandidextrous and Mozey. Drum & Bass. See the line-up on soundcheck.
+Let It Roll Tour Vienna at Club Exil on Fri 4 Dec, Vienna. 1 artist: Shifty. Drum & Bass. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,9 +10,6 @@ Let It Roll Tour Vienna at Club Exil on Fri 4 Dec, Vienna. 4 artists: Black Sun 
 
 ## Line-up
 
-- Black Sun Empire
-- Delta Heavy
-- Mandidextrous
-- Mozey
+- Shifty
 
 *Source: [soundcheck](https://soundcheck.club/e/2589983-let-it-roll-tour-vienna-at-club-exil/)*

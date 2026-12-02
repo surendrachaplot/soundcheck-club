@@ -1,6 +1,6 @@
 # Sozef
 
-Sozef is a House and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kasteel De Berckt, Netherlands on Thu, 10 Jun 2027.
+Sozef is a House and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kasteel De Berckt, Netherlands on Thu, 10 Jun 2027.
 
 Sozef is a house and funk / soul artist based in Netherlands, with 27 gigs on soundcheck across Amsterdam, Cologne, Netherlands and Nijmegen and 2 more. Often billed alongside Benny Rodrigues, Rozie and Jamback. Next up: Kasteel De Berckt, Netherlands on Thu 10 Jun.
 
@@ -25,4 +25,4 @@ Sozef is a house and funk / soul artist based in Netherlands, with 27 gigs on so
 
 Benny Rodrigues, Rozie, Jamback
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sozef/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sozef/)*

@@ -1,6 +1,6 @@
 # Argia
 
-Argia is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Subcero Club, Madrid on Mon, 7 Dec 2026.
+Argia is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Subcero Club, Madrid on Mon, 7 Dec 2026.
 
 Argia is a techno and house artist based in Spain, with 85 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 24 more. Often billed alongside Alican, Jonathan Kaspar and Miguel Payda. Next up: Subcero Club, Madrid on Mon 7 Dec.
 
@@ -28,4 +28,4 @@ Argia is a techno and house artist based in Spain, with 85 gigs on soundcheck ac
 
 Alican, Jonathan Kaspar, Miguel Payda
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/argia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/argia/)*

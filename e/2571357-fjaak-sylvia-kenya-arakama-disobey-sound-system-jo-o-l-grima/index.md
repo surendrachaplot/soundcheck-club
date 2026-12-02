@@ -1,6 +1,6 @@
 # FJAAK + Sylvia + Kenya Arakama / Disobey Sound System / João Lágrima De Ouro at Razzmatazz
 
-FJAAK + Sylvia + Kenya Arakama / Disobey Sound System / João Lágrima De Ouro at Razzmatazz on Fri 4 Dec, Barcelona. 9 artists: FJAAK, Hi-Ki, Javier Carballo and João Lágrima De Ouro and 5 more. See the line-up on soundcheck.
+FJAAK + Sylvia + Kenya Arakama / Disobey Sound System / João Lágrima De Ouro at Razzmatazz on Fri 4 Dec, Barcelona. 7 artists: FJAAK, Hi-Ki, Javier Carballo and Kenya Arakama and 3 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -13,9 +13,7 @@ FJAAK + Sylvia + Kenya Arakama / Disobey Sound System / João Lágrima De Ouro a
 - FJAAK
 - Hi-Ki
 - Javier Carballo
-- João Lágrima De Ouro
 - Kenya Arakama
-- Linapary
 - ORFIGYAL
 - Sylvia (ES)
 - Virtual Flavor

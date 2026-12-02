@@ -1,6 +1,6 @@
 # Luis Tischer
 
-Luis Tischer is a Dub Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at LEO, Brussels on Sun, 6 Dec 2026.
+Luis Tischer is a Dub Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at LEO, Brussels on Sun, 6 Dec 2026.
 
 Luis Tischer is a dub techno and breakbeat artist based in Germany, with 9 gigs on soundcheck across Berlin, Brussels and Munich. Often billed alongside Vroomfondel, Scherfe and DJ Fart in the Club. Next up: LEO, Brussels on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Luis Tischer is a dub techno and breakbeat artist based in Germany, with 9 gigs 
 
 Vroomfondel, Scherfe, DJ Fart in the Club
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luistischer/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luistischer/)*

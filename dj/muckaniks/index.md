@@ -1,6 +1,6 @@
 # MUCKANIKS
 
-MUCKANIKS is a Garage and Bass artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Yes, Manchester on Fri, 11 Dec 2026.
+MUCKANIKS is a Garage and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Yes, Manchester on Fri, 11 Dec 2026.
 
 MUCKANIKS is a garage and bass artist based in United Kingdom, with 10 gigs on soundcheck across Bristol, Dublin, Leeds and Liverpool and 2 more. Often billed alongside BVNQUET, Higgo and LLEAHDAVIES. Next up: Yes, Manchester on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ MUCKANIKS is a garage and bass artist based in United Kingdom, with 10 gigs on s
 
 BVNQUET, Higgo, LLEAHDAVIES
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/muckaniks/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/muckaniks/)*

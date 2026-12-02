@@ -1,6 +1,6 @@
 # Kalima
 
-Kalima is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at WWW X, Tokyo on Sat, 12 Dec 2026.
+Kalima is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at WWW X, Tokyo on Sat, 12 Dec 2026.
 
 Kalima is a house and progressive house artist, with 4 gigs on soundcheck across Buenos Aires, Kanto, Rotterdam and Tokyo. Often billed alongside Hinode, Another Taste and Bianca Oblivion. Next up: WWW X, Tokyo on Sat 12 Dec.
 
@@ -20,4 +20,4 @@ Kalima is a house and progressive house artist, with 4 gigs on soundcheck across
 
 Hinode, Another Taste, Bianca Oblivion
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kalima/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kalima/)*

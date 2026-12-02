@@ -1,8 +1,8 @@
 # Rex Club
 
-Rex Club is a music venue in Paris with 19 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Baccvs - Rite IV: The Pulse - Camporeale, Tomoo, Droms, Camille Luciani, Bakean" on Wed, 2 Dec 2026.
+Rex Club is a music venue in Paris with 21 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Baccvs - Rite IV: The Pulse - Camporeale, Tomoo, Droms, Camille Luciani, Bakean" on Wed, 2 Dec 2026.
 
-Rex Club is a music venue in Paris listed on soundcheck. 19 upcoming gigs, with line-ups including Abr., Bakean, Camille Luciani and Camporeale (FR) and 2 more. See dates, start times and who's playing. 5 boulevard Poissonnière; 75002; Paris; France.
+Rex Club is a music venue in Paris listed on soundcheck. 21 upcoming gigs, with line-ups including Abr., Bakean, Camille Luciani and Camporeale (FR) and 2 more. See dates, start times and who's playing. 5 boulevard Poissonnière; 75002; Paris; France.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Rex Club is a music venue in Paris listed on soundcheck. 19 upcoming gigs, with 
 
 5 boulevard Poissonnière; 75002; Paris; France, Paris
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/rex-club/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/rex-club/)*

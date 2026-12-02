@@ -1,14 +1,13 @@
 # V2 Tokyo
 
-V2 Tokyo is a music venue in Tokyo with 7 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "GirlsLAB" on Wed, 2 Dec 2026.
+V2 Tokyo is a music venue in Tokyo with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "DVBBS" on Thu, 3 Dec 2026.
 
-V2 Tokyo is a music venue in Tokyo listed on soundcheck. 7 upcoming gigs, with line-ups including DVBBS. See dates, start times and who's playing. Tower of Vabel, 1F/B1F, 7 Chome-13-7 Roppongi, Minato City, Tokyo 106-0032.
+V2 Tokyo is a music venue in Tokyo listed on soundcheck. 6 upcoming gigs, with line-ups including DVBBS. See dates, start times and who's playing. Tower of Vabel, 1F/B1F, 7 Chome-13-7 Roppongi, Minato City, Tokyo 106-0032.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | GirlsLAB |  |
 | Thu, 3 Dec 2026 | DVBBS | DVBBS |
 | Fri, 11 Dec 2026 | KAGVYA |  |
 | Wed, 16 Dec 2026 | GirlsLAB |  |
@@ -20,4 +19,4 @@ V2 Tokyo is a music venue in Tokyo listed on soundcheck. 7 upcoming gigs, with l
 
 Tower of Vabel, 1F/B1F, 7 Chome-13-7 Roppongi, Minato City, Tokyo 106-0032, Tokyo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/v2-tokyo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/v2-tokyo/)*

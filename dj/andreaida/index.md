@@ -1,6 +1,6 @@
 # Andrea Ida
 
-Andrea Ida is a Downtempo and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Ikii, Berlin on Sat, 5 Dec 2026.
+Andrea Ida is a Downtempo and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ikii, Berlin on Sat, 5 Dec 2026.
 
 Andrea Ida is a downtempo and electronica artist based in Austria, with 16 gigs on soundcheck across Berlin and Vienna. Often billed alongside Der Opium Queen, FEELX and Inou Ki Endo. Next up: Ikii, Berlin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Andrea Ida is a downtempo and electronica artist based in Austria, with 16 gigs 
 
 Der Opium Queen, FEELX, Inou Ki Endo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andreaida/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andreaida/)*

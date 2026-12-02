@@ -1,13 +1,14 @@
 # Soichiro
 
-Soichiro is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Numm, Tokyo on Fri, 11 Dec 2026.
+Soichiro is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sound Bar Normal, Chubu on Sun, 6 Dec 2026.
 
-Soichiro is a techno and house artist based in Japan, with 11 gigs on soundcheck across Osaka and Tokyo. Often billed alongside HAL, 505 (Live) and Cine. Next up: Numm, Tokyo on Fri 11 Dec.
+Soichiro is a techno and house artist based in Japan, with 12 gigs on soundcheck across Chubu, Osaka and Tokyo. Often billed alongside HAL, 505 (Live) and Cine. Next up: Sound Bar Normal, Chubu on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sun, 6 Dec 2026 | Sound Bar Normal | Chubu |
 | Fri, 11 Dec 2026 | Numm | Tokyo |
 
 ## Recently played
@@ -25,4 +26,4 @@ Soichiro is a techno and house artist based in Japan, with 11 gigs on soundcheck
 
 HAL, 505 (Live), Cine
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soichiro/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soichiro/)*

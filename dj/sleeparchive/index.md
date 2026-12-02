@@ -1,6 +1,6 @@
 # Sleeparchive
 
-Sleeparchive is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 18 Dec 2026.
+Sleeparchive is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 18 Dec 2026.
 
 Sleeparchive is a techno and electro artist based in Germany, with 20 gigs on soundcheck across Amsterdam, Berlin, Birmingham and Brussels and 3 more. Often billed alongside DJ Pete, Developer and Finn Johannsen. Next up: Tresor / Globus, Berlin on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Sleeparchive is a techno and electro artist based in Germany, with 20 gigs on so
 
 DJ Pete, Developer, Finn Johannsen
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sleeparchive/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sleeparchive/)*

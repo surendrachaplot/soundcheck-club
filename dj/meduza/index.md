@@ -1,6 +1,6 @@
 # Meduza
 
-Meduza is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Savaya Bali, Bali on Fri, 1 Jan 2027.
+Meduza is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Savaya Bali, Bali on Fri, 1 Jan 2027.
 
 Meduza is a house and techno artist based in Italy, with 185 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 41 more. Often billed alongside James Hype (UK), David Guetta and Arielle Free. Next up: Savaya Bali, Bali on Fri 1 Jan.
 
@@ -28,4 +28,4 @@ Meduza is a house and techno artist based in Italy, with 185 gigs on soundcheck 
 
 James Hype (UK), David Guetta, Arielle Free
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meduza/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meduza/)*

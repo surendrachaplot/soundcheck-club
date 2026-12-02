@@ -1,14 +1,13 @@
 # Jolene Downtown Miami
 
-Jolene Downtown Miami is a music venue in Miami with 8 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Basel: Paco Osuna, Priku, Lousy Lover & Jonny From Space" on Tue, 1 Dec 2026.
+Jolene Downtown Miami is a music venue in Miami with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Benny Benassi (Italo Disco Set)" on Wed, 2 Dec 2026.
 
-Jolene Downtown Miami is a music venue in Miami listed on soundcheck. 8 upcoming gigs, with line-ups including Milo Ziro, AMO, Benny Benassi and Ben UFO and 2 more. See dates, start times and who's playing. 200 E Flagler Street Miami, FL 33131.
+Jolene Downtown Miami is a music venue in Miami listed on soundcheck. 7 upcoming gigs, with line-ups including Milo Ziro, AMO, Benny Benassi and Ben UFO and 2 more. See dates, start times and who's playing. 200 E Flagler Street Miami, FL 33131.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Tue, 1 Dec 2026 | Basel: Paco Osuna, Priku, Lousy Lover & Jonny From Space | Jonny From Space, Lousy Lover, Paco Osuna, Priku |
 | Wed, 2 Dec 2026 | Benny Benassi (Italo Disco Set) | Benny Benassi, Mutant Pete |
 | Thu, 3 Dec 2026 | AFTERJAM: Jamback | Jamback |
 | Sat, 5 Dec 2026 | Basel: Francis Mercier | Francis Mercier |
@@ -21,4 +20,4 @@ Jolene Downtown Miami is a music venue in Miami listed on soundcheck. 8 upcoming
 
 200 E Flagler Street Miami, FL 33131, Miami
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/miami/club/jolene-downtown-miami/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/miami/club/jolene-downtown-miami/)*

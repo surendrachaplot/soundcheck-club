@@ -1,6 +1,6 @@
 # LETRIX
 
-LETRIX is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret place / Zemitana, Riga on Fri, 4 Dec 2026.
+LETRIX is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret place / Zemitana, Riga on Fri, 4 Dec 2026.
 
 LETRIX is a techno and house artist based in Latvia, with 12 gigs on soundcheck across Glasgow and Riga. Often billed alongside ANASI, Kapusta and Kelvin. Next up: TBA - Secret place / Zemitana, Riga on Fri 4 Dec.
 
@@ -9,7 +9,7 @@ LETRIX is a techno and house artist based in Latvia, with 12 gigs on soundcheck 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | TBA - Secret place / Zemitana | Riga |
-| Fri, 11 Dec 2026 | TBA - Secret Location | Riga |
+| Fri, 11 Dec 2026 | TBA - Secret Location- GRĪZIŅKALNS | Riga |
 | Sat, 23 Jan 2027 | Kaņepes Kultūras Centrs | Riga |
 | Sat, 27 Feb 2027 | Club 69 | Glasgow |
 
@@ -28,4 +28,4 @@ LETRIX is a techno and house artist based in Latvia, with 12 gigs on soundcheck 
 
 ANASI, Kapusta, Kelvin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/letrix/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/letrix/)*

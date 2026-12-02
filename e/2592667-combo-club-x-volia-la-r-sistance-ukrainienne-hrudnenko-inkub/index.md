@@ -1,6 +1,6 @@
-# COMBO CLUB x VOLIA la résistance ukrainienne [HRUDNENKO, INKUBATOR, Noirnor, user8806] at Karmen Camina
+# COMBO CLUB x VOLIA la résistance ukrainienne [HRUDNENKO • INKUBATOR • Noirnor • user8806] at Karmen Camina
 
-COMBO CLUB x VOLIA la résistance ukrainienne [HRUDNENKO, INKUBATOR, Noirnor, user8806] at Karmen Camina on Thu 3 Dec, Strasbourg. 1 artist: Noirnor. Techno and House. See the line-up on soundcheck.
+COMBO CLUB x VOLIA la résistance ukrainienne [HRUDNENKO • INKUBATOR • Noirnor • user8806] at Karmen Camina on Thu 3 Dec, Strasbourg. 1 artist: Noirnor. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

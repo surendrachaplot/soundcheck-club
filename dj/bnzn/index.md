@@ -1,13 +1,14 @@
 # BNZN
 
-BNZN is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Indiego Glocksee, Hannover on Sat, 19 Dec 2026.
+BNZN is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 11 Dec 2026.
 
-BNZN is a techno and trance artist based in Germany, with 120 gigs on soundcheck across Amsterdam, Berlin, Cologne and Hamburg and 3 more. Often billed alongside Elon Bass, DJ SPORTSCHUH and Carluschka. Next up: Indiego Glocksee, Hannover on Sat 19 Dec.
+BNZN is a techno and trance artist based in Germany, with 121 gigs on soundcheck across Amsterdam, Berlin, Cologne and Hamburg and 4 more. Often billed alongside Elon Bass, DJ SPORTSCHUH and Carluschka. Next up: Lehmann Club, Stuttgart on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Lehmann Club | Stuttgart |
 | Sat, 19 Dec 2026 | Indiego Glocksee | Hannover |
 | Wed, 30 Dec 2026 | RAW- Lokschuppen + Astra Kulturhaus | Berlin |
 | Fri, 1 Jan 2027 | glimmer | Hamburg |
@@ -27,4 +28,4 @@ BNZN is a techno and trance artist based in Germany, with 120 gigs on soundcheck
 
 Elon Bass, DJ SPORTSCHUH, Carluschka
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bnzn/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bnzn/)*

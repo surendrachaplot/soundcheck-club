@@ -1,6 +1,6 @@
 # Le Nocturne
 
-Le Nocturne is a music venue in Chicago with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "A House Music is Love Day Party Stacked w House Music Champions" on Sat, 12 Dec 2026.
+Le Nocturne is a music venue in Chicago with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "A House Music is Love Day Party Stacked w House Music Champions" on Sat, 12 Dec 2026.
 
 Le Nocturne is a music venue in Chicago listed on soundcheck. 3 upcoming gigs, with line-ups including Duane Powell, Gene Hunt, Julius the Mad Thinker and Mike Dunn and 2 more. See dates, start times and who's playing. 4810 N Brodway, Chicago IL - 60640.
 
@@ -16,4 +16,4 @@ Le Nocturne is a music venue in Chicago listed on soundcheck. 3 upcoming gigs, w
 
 4810 N Brodway, Chicago IL - 60640, Chicago
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/chicago/club/le-nocturne/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/chicago/club/le-nocturne/)*

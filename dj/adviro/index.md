@@ -1,15 +1,18 @@
 # Adviro
 
-Adviro is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at M7 Club, Barcelona on Mon, 7 Dec 2026.
+Adviro is a Techno and Electronica artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at M7 Club, Barcelona on Mon, 7 Dec 2026.
 
-Adviro is a techno and electronica artist based in France, with 48 gigs on soundcheck across Barcelona. Often billed alongside SuttleK, BreakStyle and Eva Toya. Next up: M7 Club, Barcelona on Mon 7 Dec.
+Adviro is a techno and electronica artist based in France, with 51 gigs on soundcheck across Barcelona. Often billed alongside SuttleK, BreakStyle and Eva Toya. Next up: M7 Club, Barcelona on Mon 7 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Mon, 7 Dec 2026 | M7 Club | Barcelona |
+| Fri, 11 Dec 2026 | M7 Club | Barcelona |
 | Sat, 19 Dec 2026 | M7 Club | Barcelona |
+| Fri, 25 Dec 2026 | M7 Club | Barcelona |
+| Thu, 31 Dec 2026 | M7 Club | Barcelona |
 
 ## Recently played
 
@@ -26,4 +29,4 @@ Adviro is a techno and electronica artist based in France, with 48 gigs on sound
 
 SuttleK, BreakStyle, Eva Toya
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adviro/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adviro/)*

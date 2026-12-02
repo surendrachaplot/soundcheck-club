@@ -1,6 +1,6 @@
 # Komitee
 
-Komitee is a music venue in Munich with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Komitee mit Special Guest tba" on Sat, 19 Dec 2026.
+Komitee is a music venue in Munich with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Komitee mit Special Guest tba" on Sat, 19 Dec 2026.
 
 Komitee is a music venue in Munich listed on soundcheck. 2 upcoming gigs, with line-ups including Die Tektonische Plattenverschiebung. See dates, start times and who's playing. Gabelsbergerstr. 24, 80333 Munich.
 
@@ -15,4 +15,4 @@ Komitee is a music venue in Munich listed on soundcheck. 2 upcoming gigs, with l
 
 Gabelsbergerstr. 24, 80333 Munich, Munich
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/munich/club/komitee/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/munich/club/komitee/)*

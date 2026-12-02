@@ -1,14 +1,15 @@
 # seko (HK)
 
-seko (HK) is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Nulab Chengdu, Chengdu on Thu, 3 Dec 2026.
+seko (HK) is a Techno and Bass artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Nulab Chengdu, Chengdu on Thu, 3 Dec 2026.
 
-seko (HK) is a techno and bass artist, with 17 gigs on soundcheck across Chengdu, Hong Kong, Seoul and Tokyo. Often billed alongside Konnection, ADRIANNA.C and Dan-neo. Next up: Nulab Chengdu, Chengdu on Thu 3 Dec.
+seko (HK) is a techno and bass artist, with 18 gigs on soundcheck across Chengdu, Hong Kong, Seoul and Tokyo. Often billed alongside Konnection, ADRIANNA.C and Dan-neo. Next up: Nulab Chengdu, Chengdu on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | Nulab Chengdu | Chengdu |
+| Sun, 6 Dec 2026 | Nulab Chengdu | Chengdu |
 | Fri, 11 Dec 2026 | TBA | Hong Kong |
 | Thu, 31 Dec 2026 | Acadana | Hong Kong |
 
@@ -27,4 +28,4 @@ seko (HK) is a techno and bass artist, with 17 gigs on soundcheck across Chengdu
 
 Konnection, ADRIANNA.C, Dan-neo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sekohk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sekohk/)*

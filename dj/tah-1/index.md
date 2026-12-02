@@ -1,14 +1,15 @@
 # Tah (1)
 
-Tah (1) is a Club and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Dalston Den, London on Fri, 4 Dec 2026.
+Tah (1) is a Club and Ghetto Tech artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Dalston Den, London on Fri, 4 Dec 2026.
 
-Tah is a club and ghetto tech artist based in United States of America, with 50 gigs on soundcheck across Baltimore, Berlin, Cape Town and Detroit and 8 more. Often billed alongside CalvoMusic, ARCHANGEL (US) and purp. Next up: Dalston Den, London on Fri 4 Dec.
+Tah is a club and ghetto tech artist based in United States of America, with 51 gigs on soundcheck across Baltimore, Berlin, Cape Town and Detroit and 8 more. Often billed alongside CalvoMusic, ARCHANGEL (US) and purp. Next up: Dalston Den, London on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Dalston Den | London |
+| Thu, 31 Dec 2026 | TRANSMISSION DC | Washington DC |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Tah is a club and ghetto tech artist based in United States of America, with 50 
 
 CalvoMusic, ARCHANGEL (US), purp
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tah-1/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tah-1/)*

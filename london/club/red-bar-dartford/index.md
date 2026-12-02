@@ -1,6 +1,6 @@
 # Red bar Dartford
 
-Red bar Dartford is a music venue in London with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. The next is "HITOP Tv presents - The Blueprint - The Ravers Payback" on Sat, 30 Jan 2027.
+Red bar Dartford is a music venue in London with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "HITOP Tv presents - The Blueprint - The Ravers Payback" on Sat, 30 Jan 2027.
 
 Red bar Dartford is a music venue in London listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Red bar Dartford is a music venue in London listed on soundcheck. 1 upcoming gig
 | --- | --- | --- |
 | Sat, 30 Jan 2027 | HITOP Tv presents - The Blueprint - The Ravers Payback |  |
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/red-bar-dartford/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/red-bar-dartford/)*

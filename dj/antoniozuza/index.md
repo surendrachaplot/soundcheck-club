@@ -1,6 +1,6 @@
 # Antonio Zuza
 
-Antonio Zuza is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Peti Kupe, Zagreb on Sat, 12 Dec 2026.
+Antonio Zuza is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Peti Kupe, Zagreb on Sat, 12 Dec 2026.
 
 Antonio Zuza is a house and electronica artist based in Croatia, with 25 gigs on soundcheck across Belgrade, Berlin and Zagreb. Often billed alongside Felver, Ilija Rudman and Fabrizio Mammarella. Next up: Peti Kupe, Zagreb on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Antonio Zuza is a house and electronica artist based in Croatia, with 25 gigs on
 
 Felver, Ilija Rudman, Fabrizio Mammarella
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antoniozuza/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antoniozuza/)*

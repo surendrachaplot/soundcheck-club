@@ -1,6 +1,6 @@
 # Scalar
 
-Scalar is a Trance and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Luka, Seoul on Sun, 6 Dec 2026.
+Scalar is a Trance and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Luka, Seoul on Sun, 6 Dec 2026.
 
 Scalar is a trance and progressive house artist based in South Korea, with 9 gigs on soundcheck across Seoul. Often billed alongside Casepeat, Kago Pengchi and Kataploks. Next up: Luka, Seoul on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Scalar is a trance and progressive house artist based in South Korea, with 9 gig
 
 Casepeat, Kago Pengchi, Kataploks
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/scalar/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/scalar/)*

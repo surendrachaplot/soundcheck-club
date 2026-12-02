@@ -1,6 +1,6 @@
 # Mogambo
 
-Mogambo is a music venue in Valencia with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Techno - Proyecto/ Gordo" on Fri, 4 Dec 2026.
+Mogambo is a music venue in Valencia with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Techno - Proyecto/ Gordo" on Fri, 4 Dec 2026.
 
 Mogambo is a music venue in Valencia listed on soundcheck. 4 upcoming gigs. See dates, start times and who's playing. Calle de La Sangre 9, 46002 Valencia, Spain.
 
@@ -17,4 +17,4 @@ Mogambo is a music venue in Valencia listed on soundcheck. 4 upcoming gigs. See 
 
 Calle de La Sangre 9, 46002 Valencia, Spain, Valencia
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/valencia/club/mogambo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/valencia/club/mogambo/)*

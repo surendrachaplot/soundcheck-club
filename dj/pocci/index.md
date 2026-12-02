@@ -1,6 +1,6 @@
 # Pocci
 
-Pocci is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Gallery, London on Sat, 23 Jan 2027.
+Pocci is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gallery, London on Sat, 23 Jan 2027.
 
 Pocci is a house and techno artist based in Malta, with 6 gigs on soundcheck across London and Malta. Often billed alongside Carl Bee, Carl Lautier and Daniel Blade. Next up: Gallery, London on Sat 23 Jan.
 
@@ -22,4 +22,4 @@ Pocci is a house and techno artist based in Malta, with 6 gigs on soundcheck acr
 
 Carl Bee, Carl Lautier, Daniel Blade
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pocci/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pocci/)*

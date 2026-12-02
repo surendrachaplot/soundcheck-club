@@ -1,14 +1,13 @@
 # Noise Mafia
 
-Noise Mafia is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at 8 Marvila, Lisbon on Tue, 1 Dec 2026.
+Noise Mafia is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
 
-Noise Mafia is a techno and trance artist based in Colombia, with 95 gigs on soundcheck across Amsterdam, Barcelona, Basel and Belfast and 38 more. Often billed alongside PETERBLUE, Adrian Mills and Afem Syko. Next up: 8 Marvila, Lisbon on Tue 1 Dec.
+Noise Mafia is a techno and trance artist based in Colombia, with 95 gigs on soundcheck across Amsterdam, Barcelona, Basel and Belfast and 38 more. Often billed alongside PETERBLUE, Adrian Mills and Afem Syko. Next up: Zenith - Die Kulturhalle, Munich on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Tue, 1 Dec 2026 | 8 Marvila | Lisbon |
 | Sat, 5 Dec 2026 | Zenith - Die Kulturhalle | Munich |
 | Fri, 11 Dec 2026 | Halle Tony Garnier | Lyon |
 | Sat, 12 Dec 2026 | Valsemøllen | Bergen |
@@ -16,6 +15,7 @@ Noise Mafia is a techno and trance artist based in Colombia, with 95 gigs on sou
 
 ## Recently played
 
+- 8 Marvila, Lisbon · Tue, 1 Dec 2026
 - Home The Venue, Sydney · Fri, 27 Nov 2026
 - Amp, Münster · Sat, 21 Nov 2026
 - Studio Club Malaga, Malaga · Sat, 14 Nov 2026
@@ -23,10 +23,9 @@ Noise Mafia is a techno and trance artist based in Colombia, with 95 gigs on sou
 - Lokschuppen Berlin, Berlin · Sat, 31 Oct 2026
 - Melkweg, Amsterdam · Thu, 22 Oct 2026
 - Warehouse Elementenstraat, Amsterdam · Thu, 22 Oct 2026
-- Unidad Deportiva Atanasio Girardot, Medellin · Sat, 10 Oct 2026
 
 ## Shares bills with
 
 PETERBLUE, Adrian Mills, Afem Syko
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noisemafia/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noisemafia/)*

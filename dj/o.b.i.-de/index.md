@@ -1,6 +1,6 @@
 # O.B.I. (DE)
 
-O.B.I. (DE) is a Techno and Hardcore artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Gotec, Karlsruhe on Fri, 4 Dec 2026.
+O.B.I. (DE) is a Techno and Hardcore artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gotec, Karlsruhe on Fri, 4 Dec 2026.
 
 O.B.I. (DE) is a techno and hardcore artist based in Germany, with 101 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Berlin and 38 more. Often billed alongside Svetec, Johannes Schuster and TANJA MIJU. Next up: Gotec, Karlsruhe on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ O.B.I. (DE) is a techno and hardcore artist based in Germany, with 101 gigs on s
 
 Svetec, Johannes Schuster, TANJA MIJU
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/o.b.i.-de/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/o.b.i.-de/)*

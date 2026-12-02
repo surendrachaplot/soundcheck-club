@@ -1,8 +1,8 @@
 # Luigi Tozzi
 
-Luigi Tozzi is a Techno and Dub Techno artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Start.Bahn - Genezarethkirche, Berlin on Thu, 3 Dec 2026.
+Luigi Tozzi is a Techno and Dub Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Start.Bahn - Genezarethkirche, Berlin on Thu, 3 Dec 2026.
 
-Luigi Tozzi is a techno and dub techno artist based in Italy, with 121 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 39 more. Often billed alongside Laura BCR, Feral and Claudio PRC. Next up: Start.Bahn - Genezarethkirche, Berlin on Thu 3 Dec.
+Luigi Tozzi is a techno and dub techno artist based in Italy, with 122 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 39 more. Often billed alongside Laura BCR, Feral and Claudio PRC. Next up: Start.Bahn - Genezarethkirche, Berlin on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -14,6 +14,7 @@ Luigi Tozzi is a techno and dub techno artist based in Italy, with 121 gigs on s
 | Mon, 14 Dec 2026 | Auditorium San Fedele | Milan |
 | Sat, 19 Dec 2026 | A38 | Budapest |
 | Fri, 1 Jan 2027 | The Bassement | Madrid |
+| Thu, 11 Mar 2027 | Casa Montjuïc & Vall d'Hebron Olympic Pavilion | Barcelona |
 
 ## Recently played
 
@@ -30,4 +31,4 @@ Luigi Tozzi is a techno and dub techno artist based in Italy, with 121 gigs on s
 
 Laura BCR, Feral, Claudio PRC
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luigitozzi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luigitozzi/)*

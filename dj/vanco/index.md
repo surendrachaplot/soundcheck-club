@@ -1,6 +1,6 @@
 # Vanco
 
-Vanco is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Pacha, Munich on Sat, 12 Dec 2026.
+Vanco is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pacha, Munich on Sat, 12 Dec 2026.
 
 Vanco is an afro house and house artist based in South Africa, with 44 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 18 more. Often billed alongside CLEIDO, Sef Kombo and Andrea Oliva. Next up: Pacha, Munich on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Vanco is an afro house and house artist based in South Africa, with 44 gigs on s
 
 CLEIDO, Sef Kombo, Andrea Oliva
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vanco/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vanco/)*

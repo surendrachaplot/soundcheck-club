@@ -1,14 +1,13 @@
 # Solace
 
-Solace is a music venue in Melbourne with 9 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Free. Live. Music // Jazz Upstairs" on Wed, 2 Dec 2026.
+Solace is a music venue in Melbourne with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Play w milène (De) Ari b2b ADMINISTRATOR and Rosax" on Thu, 3 Dec 2026.
 
-Solace is a music venue in Melbourne listed on soundcheck. 9 upcoming gigs, with line-ups including ADMINISTRATOR, Ari (AU), Arthur Robert and Char(k) and 2 more. See dates, start times and who's playing. 21-25 Croft Alley, Melbourne, 3000.
+Solace is a music venue in Melbourne listed on soundcheck. 8 upcoming gigs, with line-ups including ADMINISTRATOR, Ari (AU), Arthur Robert and Char(k) and 2 more. See dates, start times and who's playing. 21-25 Croft Alley, Melbourne, 3000.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Free. Live. Music // Jazz Upstairs |  |
 | Thu, 3 Dec 2026 | Play w milène (De) Ari b2b ADMINISTRATOR and Rosax | ADMINISTRATOR, Ari (AU), Hyperprism, Platform Ronnie, Rosax, milène |
 | Fri, 4 Dec 2026 | Tangle: Guy Contact, Char & Primitive Needs | Char(k), DJ Name, Guy Contact, Mintox, Primitive Needs |
 | Sat, 5 Dec 2026 | MDC pres Ryan Powderly LIVE, DAWS b2b DJ Possum, Myles Mac + more | DAWS, DJ Possum, Myles Mac, Ryan Powderly, The Tortoise, With Ess |
@@ -22,4 +21,4 @@ Solace is a music venue in Melbourne listed on soundcheck. 9 upcoming gigs, with
 
 21-25 Croft Alley, Melbourne, 3000, Melbourne
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/solace/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/solace/)*

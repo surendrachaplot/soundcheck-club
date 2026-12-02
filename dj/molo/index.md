@@ -1,6 +1,6 @@
 # Molø
 
-Molø is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Sat, 12 Dec 2026.
+Molø is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Sat, 12 Dec 2026.
 
 Molø is a techno and house artist, with 29 gigs on soundcheck across Berlin, Gothenburg, London and Malta and 4 more. Often billed alongside OLING, Because of Art and Jody Wisternoff. Next up: The Cause, London on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Molø is a techno and house artist, with 29 gigs on soundcheck across Berlin, Go
 
 OLING, Because of Art, Jody Wisternoff
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/molo/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/molo/)*

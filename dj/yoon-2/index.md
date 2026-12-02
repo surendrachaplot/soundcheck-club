@@ -1,8 +1,8 @@
 # YOON
 
-YOON is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Culture Box, Copenhagen on Sat, 12 Dec 2026.
+YOON is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Culture Box, Copenhagen on Sat, 12 Dec 2026.
 
-YOON is a house and techno artist based in Denmark, with 36 gigs on soundcheck across Copenhagen. Often billed alongside NAT (SK), Tilde Dyrnes and Pelzman. Next up: Culture Box, Copenhagen on Sat 12 Dec.
+YOON is a house and techno artist based in Denmark, with 37 gigs on soundcheck across Copenhagen. Often billed alongside NAT (SK), Tilde Dyrnes and Pelzman. Next up: Culture Box, Copenhagen on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ YOON is a house and techno artist based in Denmark, with 36 gigs on soundcheck a
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Culture Box | Copenhagen |
 | Thu, 31 Dec 2026 | Den Anden Side | Copenhagen |
+| Fri, 5 Feb 2027 | Culture Box | Copenhagen |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ YOON is a house and techno artist based in Denmark, with 36 gigs on soundcheck a
 
 NAT (SK), Tilde Dyrnes, Pelzman
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoon-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoon-2/)*

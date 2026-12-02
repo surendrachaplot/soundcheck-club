@@ -1,8 +1,8 @@
 # In Verruf
 
-In Verruf is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Uebel & Gefährlich, Hamburg on Fri, 4 Dec 2026.
+In Verruf is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Uebel & Gefährlich, Hamburg on Fri, 4 Dec 2026.
 
-In Verruf is a techno and trance artist based in Germany, with 183 gigs on soundcheck across Amsterdam, Barcelona, Basel and Belgrade and 60 more. Often billed alongside Kobosil, Somewhen and Afem Syko. Next up: Uebel & Gefährlich, Hamburg on Fri 4 Dec.
+In Verruf is a techno and trance artist based in Germany, with 184 gigs on soundcheck across Amsterdam, Barcelona, Basel and Belgrade and 60 more. Often billed alongside Kobosil, Somewhen and Afem Syko. Next up: Uebel & Gefährlich, Hamburg on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ In Verruf is a techno and trance artist based in Germany, with 183 gigs on sound
 | Fri, 4 Dec 2026 | Uebel & Gefährlich | Hamburg |
 | Sat, 5 Dec 2026 | Zenith - Die Kulturhalle | Munich |
 | Fri, 11 Dec 2026 | Selva Club | East |
+| Fri, 18 Dec 2026 | Smolna | Warsaw |
 | Sat, 19 Dec 2026 | Hallenstadion | Zurich |
 | Fri, 5 Feb 2027 | Das Zimmer | Mannheim |
 
@@ -29,4 +30,4 @@ In Verruf is a techno and trance artist based in Germany, with 183 gigs on sound
 
 Kobosil, Somewhen, Afem Syko
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inverruf/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inverruf/)*

@@ -1,6 +1,6 @@
 # Aiden Francis
 
-Aiden Francis is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Castle Mandawa, Rajasthan, Other-regions on Fri, 18 Dec 2026.
+Aiden Francis is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Castle Mandawa, Rajasthan, Other-regions on Fri, 18 Dec 2026.
 
 Aiden Francis is a house and progressive house artist based in United Kingdom, with 77 gigs on soundcheck across Amsterdam, Athens, Beijing and Berlin and 12 more. Often billed alongside Fastlove, Angel D'lite and Bollibubbles. Next up: Castle Mandawa, Rajasthan, Other Regions on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Aiden Francis is a house and progressive house artist based in United Kingdom, w
 
 Fastlove, Angel D'lite, Bollibubbles
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aidenfrancis/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aidenfrancis/)*

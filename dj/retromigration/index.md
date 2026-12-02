@@ -1,6 +1,6 @@
 # Retromigration
 
-Retromigration is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Radio Radio, Amsterdam on Thu, 31 Dec 2026.
+Retromigration is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Radio Radio, Amsterdam on Thu, 31 Dec 2026.
 
 Retromigration is a house and deep house artist based in Germany, with 117 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Berlin and 23 more. Often billed alongside Monty DJ, Bradley Zero and Cinnaman. Next up: Radio Radio, Amsterdam on Thu 31 Dec.
 
@@ -27,4 +27,4 @@ Retromigration is a house and deep house artist based in Germany, with 117 gigs 
 
 Monty DJ, Bradley Zero, Cinnaman
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/retromigration/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/retromigration/)*

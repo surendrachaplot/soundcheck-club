@@ -1,6 +1,6 @@
 # Oshana, Maxime dB, Hugo Martinez, Bella Mutino, Clovis b2b Matt Foley at Signal
 
-Oshana, Maxime dB, Hugo Martinez, Bella Mutino, Clovis b2b Matt Foley at Signal on Sat 5 Dec, New York City. 6 artists: Bella Mutino, Clovis, Hugo Martinez and Matt Foley and 2 more. See the line-up on soundcheck.
+Oshana, Maxime dB, Hugo Martinez, Bella Mutino, Clovis b2b Matt Foley at Signal on Sat 5 Dec, New York City. 5 artists: Bella Mutino, Clovis, Matt Foley and Maxime dB and 1 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,7 +12,6 @@ Oshana, Maxime dB, Hugo Martinez, Bella Mutino, Clovis b2b Matt Foley at Signal 
 
 - Bella Mutino
 - Clovis
-- Hugo Martinez
 - Matt Foley
 - Maxime dB
 - Oshana

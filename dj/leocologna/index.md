@@ -1,6 +1,6 @@
 # Leo Cologna
 
-Leo Cologna is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OHM, Berlin on Sat, 12 Dec 2026.
+Leo Cologna is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OHM, Berlin on Sat, 12 Dec 2026.
 
 Leo Cologna is a techno and experimental artist based in Germany, with 11 gigs on soundcheck across Amsterdam and Berlin. Often billed alongside Dj Iryna, CONCEPTUAL and Claudio PRC. Next up: OHM, Berlin on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Leo Cologna is a techno and experimental artist based in Germany, with 11 gigs o
 
 Dj Iryna, CONCEPTUAL, Claudio PRC
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leocologna/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leocologna/)*

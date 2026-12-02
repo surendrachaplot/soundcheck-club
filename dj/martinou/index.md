@@ -1,6 +1,6 @@
 # Martinou
 
-Martinou is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at LAUT, Barcelona on Sat, 5 Dec 2026.
+Martinou is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at LAUT, Barcelona on Sat, 5 Dec 2026.
 
 Martinou is a techno and house artist based in Sweden, with 46 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 14 more. Often billed alongside Ben Kaczor, Hame and Oberman. Next up: LAUT, Barcelona on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Martinou is a techno and house artist based in Sweden, with 46 gigs on soundchec
 
 Ben Kaczor, Hame (1), Oberman
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martinou/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martinou/)*

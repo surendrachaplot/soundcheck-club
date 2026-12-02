@@ -1,6 +1,6 @@
 # Harold
 
-Harold is a Techno and IDM artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Sydney on Sat, 12 Dec 2026.
+Harold is a Techno and IDM artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Sat, 12 Dec 2026.
 
 Harold is a techno and idm artist based in Australia, with 32 gigs on soundcheck across Amsterdam, Hobart, London and Melbourne and 3 more. Often billed alongside Sina (AU), Tangerine and Emelyne. Next up: TBA, Sydney on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Harold is a techno and idm artist based in Australia, with 32 gigs on soundcheck
 
 Sina (AU), Tangerine, Emelyne
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/harold/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/harold/)*

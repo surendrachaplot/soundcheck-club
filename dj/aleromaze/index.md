@@ -1,6 +1,6 @@
 # Aleromaze
 
-Aleromaze is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Blue Velvet, Berlin on Fri, 1 Jan 2027.
+Aleromaze is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Blue Velvet, Berlin on Fri, 1 Jan 2027.
 
 Aleromaze is a techno and trance artist based in United Kingdom, with 9 gigs on soundcheck across Berlin, Brighton, London and South East. Often billed alongside Cage, Jack Jeffrey and Lola (UK). Next up: Blue Velvet, Berlin on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Aleromaze is a techno and trance artist based in United Kingdom, with 9 gigs on 
 
 Cage (1), Jack Jeffrey, Lola (UK)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aleromaze/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aleromaze/)*

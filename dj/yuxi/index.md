@@ -1,14 +1,16 @@
 # YUXI
 
-YUXI is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - VELVET Lounge, Tokyo on Fri, 11 Dec 2026.
+YUXI is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Wed, 9 Dec 2026.
 
-YUXI is a techno and house artist based in Japan, with 77 gigs on soundcheck across Osaka and Tokyo. Often billed alongside DALJAE, ALEXANDER M and Drunken Kong. Next up: TBA - VELVET Lounge, Tokyo on Fri 11 Dec.
+YUXI is a techno and house artist based in Japan, with 79 gigs on soundcheck across Osaka and Tokyo. Often billed alongside DALJAE, ALEXANDER M and Drunken Kong. Next up: WOMB, Tokyo on Wed 9 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 9 Dec 2026 | WOMB | Tokyo |
 | Fri, 11 Dec 2026 | TBA - VELVET Lounge | Tokyo |
+| Fri, 22 Jan 2027 | ZEROTOKYO | Tokyo |
 
 ## Recently played
 
@@ -25,4 +27,4 @@ YUXI is a techno and house artist based in Japan, with 77 gigs on soundcheck acr
 
 DALJAE, ALEXANDER M, Drunken Kong
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuxi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuxi/)*

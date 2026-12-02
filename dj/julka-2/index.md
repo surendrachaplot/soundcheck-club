@@ -1,6 +1,6 @@
 # Julka (2)
 
-Julka (2) is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Sensorium, Berlin on Fri, 4 Dec 2026.
+Julka (2) is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sensorium, Berlin on Fri, 4 Dec 2026.
 
 Julka is a techno and tech house artist based in Germany, with 5 gigs on soundcheck across Berlin. Often billed alongside Dudulina, KIVII and BROMAN-C. Next up: Sensorium, Berlin on Fri 4 Dec.
 
@@ -21,4 +21,4 @@ Julka is a techno and tech house artist based in Germany, with 5 gigs on soundch
 
 Dudulina, KIVII, BROMAN-C
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julka-2/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julka-2/)*

@@ -1,13 +1,14 @@
 # AZZA
 
-AZZA is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Waiheke Island Resort, Auckland on Sat, 30 Jan 2027.
+AZZA is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cross, London on Thu, 31 Dec 2026.
 
-AZZA is a house and afro house artist based in United Kingdom, with 9 gigs on soundcheck across Auckland and London. Often billed alongside Shervy, venice x and KAYDNCE. Next up: Waiheke Island Resort, Auckland on Sat 30 Jan.
+AZZA is a house and deep house artist based in United Kingdom, with 10 gigs on soundcheck across Auckland and London. Often billed alongside Shervy, venice x and KAYDNCE. Next up: The Cross, London on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 31 Dec 2026 | The Cross | London |
 | Sat, 30 Jan 2027 | Waiheke Island Resort | Auckland |
 
 ## Recently played
@@ -25,4 +26,4 @@ AZZA is a house and afro house artist based in United Kingdom, with 9 gigs on so
 
 Shervy, venice x, KAYDNCE
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/azza/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/azza/)*

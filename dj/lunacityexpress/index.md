@@ -1,6 +1,6 @@
 # Luna City Express
 
-Luna City Express is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Les Enfants Brillants, Barcelona on Sat, 23 Jan 2027.
+Luna City Express is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Les Enfants Brillants, Barcelona on Sat, 23 Jan 2027.
 
 Luna City Express is a house and techno artist based in Germany, with 32 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cyprus and 7 more. Often billed alongside Foolik, Pauli Pocket and Peter Schumann. Next up: Les Enfants Brillants, Barcelona on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ Luna City Express is a house and techno artist based in Germany, with 32 gigs on
 
 Foolik, Pauli Pocket, Peter Schumann
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lunacityexpress/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lunacityexpress/)*

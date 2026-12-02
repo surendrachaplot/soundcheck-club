@@ -1,8 +1,8 @@
 # Socore Factory
 
-Socore Factory is a music venue in Osaka with 15 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "DENSHI TOPIA -blank whole-" on Fri, 4 Dec 2026.
+Socore Factory is a music venue in Osaka with 17 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "DENSHI TOPIA -blank whole-" on Fri, 4 Dec 2026.
 
-Socore Factory is a music venue in Osaka listed on soundcheck. 15 upcoming gigs, with line-ups including 1LDK, AKIHIRO, AOKI takamasa and BABY (PT) and 2 more. See dates, start times and who's playing. 2-13-26 Minamihorie, Nishi-ku, Osaka-shi, Osaka, 550-0015 Japan.
+Socore Factory is a music venue in Osaka listed on soundcheck. 17 upcoming gigs, with line-ups including 1LDK, AKIHIRO, AOKI takamasa and BABY (PT) and 2 more. See dates, start times and who's playing. 2-13-26 Minamihorie, Nishi-ku, Osaka-shi, Osaka, 550-0015 Japan.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Socore Factory is a music venue in Osaka listed on soundcheck. 15 upcoming gigs,
 
 2-13-26 Minamihorie, Nishi-ku, Osaka-shi, Osaka, 550-0015 Japan, Osaka
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/osaka/club/socore-factory/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/osaka/club/socore-factory/)*

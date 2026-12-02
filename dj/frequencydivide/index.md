@@ -1,6 +1,6 @@
 # Frequency Divide
 
-Frequency Divide is a EBM and Electronica artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Carolina Sardi Studio: 260 NE 60th Street, Miami, Miami on Sat, 5 Dec 2026.
+Frequency Divide is a EBM and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Carolina Sardi Studio: 260 NE 60th Street, Miami, Miami on Sat, 5 Dec 2026.
 
 Frequency Divide is an ebm and electronica artist based in United States of America, with 3 gigs on soundcheck across Miami and Tampa Bay. Often billed alongside Jorge Barr, Calderin and Chris Mitchell. Next up: TBA - Carolina Sardi Studio: 260 NE 60th Street, Miami, Miami on Sat 5 Dec.
 
@@ -19,4 +19,4 @@ Frequency Divide is an ebm and electronica artist based in United States of Amer
 
 Jorge Barr, Calderin, Chris Mitchell
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frequencydivide/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frequencydivide/)*

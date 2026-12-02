@@ -1,13 +1,14 @@
 # FANXI B
 
-FANXI B is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at ://about blank, Berlin on Sat, 9 Jan 2027.
+FANXI B is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 4 Dec 2026.
 
-FANXI B is a techno and hardcore artist based in Germany, with 6 gigs on soundcheck across Berlin, Freiburg and Stuttgart. Often billed alongside Oxygliano, Aniza (DE) and BECCA. Next up: ://about blank, Berlin on Sat 9 Jan.
+FANXI B is a techno and hardcore artist based in Germany, with 7 gigs on soundcheck across Berlin, Freiburg and Stuttgart. Often billed alongside Oxygliano, Aniza (DE) and BECCA. Next up: Lehmann Club, Stuttgart on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Lehmann Club | Stuttgart |
 | Sat, 9 Jan 2027 | ://about blank | Berlin |
 
 ## Recently played
@@ -22,4 +23,4 @@ FANXI B is a techno and hardcore artist based in Germany, with 6 gigs on soundch
 
 Oxygliano, Aniza (DE), BECCA
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fanxib/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fanxib/)*

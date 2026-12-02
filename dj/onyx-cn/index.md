@@ -1,6 +1,6 @@
 # Onyx
 
-Onyx is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OIL Club, Shenzhen on Sat, 12 Dec 2026.
+Onyx is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OIL Club, Shenzhen on Sat, 12 Dec 2026.
 
 Onyx is a techno and house artist based in China, with 72 gigs on soundcheck across Berlin, Shanghai and Shenzhen. Often billed alongside NAKIN, Guso and Lina K. Next up: OIL Club, Shenzhen on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Onyx is a techno and house artist based in China, with 72 gigs on soundcheck acr
 
 NAKIN, Guso, Lina K
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/onyx-cn/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/onyx-cn/)*

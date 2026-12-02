@@ -1,8 +1,8 @@
 # Skee Mask
 
-Skee Mask is a Techno and Bass artist with 6 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Gewölbe, Cologne on Sat, 5 Dec 2026.
+Skee Mask is a Techno and Bass artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gewölbe, Cologne on Sat, 5 Dec 2026.
 
-Skee Mask is a techno and bass artist based in Germany, with 178 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 51 more. Often billed alongside Zenker Brothers, DjRUM and Mia Koden. Next up: Gewölbe, Cologne on Sat 5 Dec.
+Skee Mask is a techno and bass artist based in Germany, with 179 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 51 more. Often billed alongside Zenker Brothers, DjRUM and Mia Koden. Next up: Gewölbe, Cologne on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -14,6 +14,7 @@ Skee Mask is a techno and bass artist based in Germany, with 178 gigs on soundch
 | Sat, 19 Dec 2026 | EXIT Glasgow | Glasgow |
 | Thu, 31 Dec 2026 | Renate | Berlin |
 | Sat, 30 Jan 2027 | Lofi | Amsterdam |
+| Thu, 22 Jul 2027 | The Garden Tisno | London |
 
 ## Recently played
 
@@ -30,4 +31,4 @@ Skee Mask is a techno and bass artist based in Germany, with 178 gigs on soundch
 
 Zenker Brothers, DjRUM, Mia Koden
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skeemask/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skeemask/)*

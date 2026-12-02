@@ -1,6 +1,6 @@
 # Pixelchick
 
-Pixelchick is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - 3.5 Hours West of Gadigal, Sydney on Fri, 11 Dec 2026.
+Pixelchick is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - 3.5 Hours West of Gadigal, Sydney on Fri, 11 Dec 2026.
 
 Pixelchick is a techno and progressive house artist based in Australia, with 7 gigs on soundcheck across Sydney. Often billed alongside Ari Kiko, Lily FM and mi.key. Next up: TBA - 3.5 Hours West of Gadigal, Sydney on Fri 11 Dec.
 
@@ -23,4 +23,4 @@ Pixelchick is a techno and progressive house artist based in Australia, with 7 g
 
 Ari Kiko, Lily FM, mi.key
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pixelchick/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pixelchick/)*

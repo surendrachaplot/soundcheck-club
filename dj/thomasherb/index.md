@@ -1,14 +1,15 @@
 # Thomas Herb
 
-Thomas Herb is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Pimpernel, Munich on Sun, 6 Dec 2026.
+Thomas Herb is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pimpernel, Munich on Sun, 6 Dec 2026.
 
-Thomas Herb is a house and electro artist based in Germany, with 103 gigs on soundcheck across Munich and Zurich. Often billed alongside Sonson, Kalabrese and Mathias Schober. Next up: Pimpernel, Munich on Sun 6 Dec.
+Thomas Herb is a house and electro artist based in Germany, with 104 gigs on soundcheck across Munich and Zurich. Often billed alongside Sonson, Kalabrese and Mathias Schober. Next up: Pimpernel, Munich on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 6 Dec 2026 | Pimpernel | Munich |
+| Sat, 19 Dec 2026 | Pimpernel | Munich |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Thomas Herb is a house and electro artist based in Germany, with 103 gigs on sou
 
 Sonson, Kalabrese, Mathias Schober
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thomasherb/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thomasherb/)*

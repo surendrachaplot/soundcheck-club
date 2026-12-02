@@ -1,14 +1,14 @@
 # lisa tba
 
-lisa tba is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Kater, Berlin on Sat, 28 Nov 2026.
+lisa tba is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OXI, Berlin on Tue, 22 Dec 2026.
 
-lisa tba is a techno and house artist based in Germany, with 44 gigs on soundcheck across Berlin, Dresden, Hamburg and Ho Chi Minh City and 2 more. Often billed alongside Bamela Paywatch, Gwen Wayne and AGILY. Next up: Kater, Berlin on Sat 28 Nov.
+lisa tba is a techno and house artist based in Germany, with 45 gigs on soundcheck across Berlin, Dresden, Hamburg and Ho Chi Minh City and 2 more. Often billed alongside Bamela Paywatch, Gwen Wayne and AGILY. Next up: OXI, Berlin on Tue 22 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 28 Nov 2026 | Kater | Berlin |
+| Tue, 22 Dec 2026 | OXI | Berlin |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ lisa tba is a techno and house artist based in Germany, with 44 gigs on soundche
 
 Bamela Paywatch, Gwen Wayne, AGILY
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lisatba/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lisatba/)*

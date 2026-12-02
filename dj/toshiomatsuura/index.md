@@ -1,6 +1,6 @@
 # Toshio Matsuura
 
-Toshio Matsuura is a Jazz and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at DJ Bar Bridge Shinjuku, Tokyo on Fri, 18 Dec 2026.
+Toshio Matsuura is a Jazz and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DJ Bar Bridge Shinjuku, Tokyo on Fri, 18 Dec 2026.
 
 Toshio Matsuura is a jazz and house artist based in Japan, with 70 gigs on soundcheck across Kyoto, London, Osaka and Tokyo. Often billed alongside Dazzle Drums, Toshiyuki Goto and Gilles Peterson. Next up: DJ Bar Bridge Shinjuku, Tokyo on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Toshio Matsuura is a jazz and house artist based in Japan, with 70 gigs on sound
 
 Dazzle Drums, Toshiyuki Goto, Gilles Peterson
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toshiomatsuura/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toshiomatsuura/)*

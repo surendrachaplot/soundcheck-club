@@ -1,6 +1,6 @@
 # Donato Dozzy
 
-Donato Dozzy is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Brooklyn, New York City on Wed, 27 Jan 2027.
+Donato Dozzy is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Brooklyn, New York City on Wed, 27 Jan 2027.
 
 Donato Dozzy is a techno and house artist based in Italy, with 112 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 37 more. Often billed alongside Voices From The Lake, Batu and Ogazón. Next up: TBA - Brooklyn, New York City on Wed 27 Jan.
 
@@ -27,4 +27,4 @@ Donato Dozzy is a techno and house artist based in Italy, with 112 gigs on sound
 
 Voices From The Lake, Batu, Ogazón
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donatodozzy/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donatodozzy/)*

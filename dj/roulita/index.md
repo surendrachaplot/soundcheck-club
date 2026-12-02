@@ -1,6 +1,6 @@
 # Roulita
 
-Roulita is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 1 Jan 2027.
+Roulita is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 1 Jan 2027.
 
 Roulita is a techno and trance artist based in France, with 43 gigs on soundcheck across Berlin, Bordeaux, Brussels and Lyon and 5 more. Often billed alongside Olivia Mendez, Adiel and Efdemin. Next up: Berghain | Panorama Bar | Säule, Berlin on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Roulita is a techno and trance artist based in France, with 43 gigs on soundchec
 
 Olivia Mendez, Adiel, Efdemin
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roulita/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roulita/)*

@@ -1,6 +1,6 @@
 # YuWa
 
-YuWa is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at HVEN, Tokyo on Fri, 18 Dec 2026.
+YuWa is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at HVEN, Tokyo on Fri, 18 Dec 2026.
 
 YuWa is a techno and trance artist based in Japan, with 39 gigs on soundcheck across Tokyo. Often billed alongside Yui (JP), tnseei and Uich. Next up: HVEN, Tokyo on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ YuWa is a techno and trance artist based in Japan, with 39 gigs on soundcheck ac
 
 Yui (JP), tnseei, Uich
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuwa/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuwa/)*

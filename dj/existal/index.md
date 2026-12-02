@@ -1,14 +1,14 @@
 # Existal
 
-Existal is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Secret Location, Riga on Fri, 11 Dec 2026.
+Existal is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location- GRĪZIŅKALNS, Riga on Fri, 11 Dec 2026.
 
-Existal is a techno and house artist based in Latvia, with 34 gigs on soundcheck across Riga and Tallinn. Often billed alongside Aniri Chan, Kelvin and Ikss. Next up: TBA - Secret Location, Riga on Fri 11 Dec.
+Existal is a techno and house artist based in Latvia, with 34 gigs on soundcheck across Riga and Tallinn. Often billed alongside Aniri Chan, Kelvin and Ikss. Next up: TBA - Secret Location- GRĪZIŅKALNS, Riga on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 11 Dec 2026 | TBA - Secret Location | Riga |
+| Fri, 11 Dec 2026 | TBA - Secret Location- GRĪZIŅKALNS | Riga |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Existal is a techno and house artist based in Latvia, with 34 gigs on soundcheck
 
 Aniri Chan, Kelvin, Ikss
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/existal/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/existal/)*

@@ -1,8 +1,8 @@
 # Beatrice M.
 
-Beatrice M. is a Dubstep and Techno artist with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Strange Brew, Bristol on Sat, 12 Dec 2026.
+Beatrice M. is a Dubstep and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Strange Brew, Bristol on Sat, 12 Dec 2026.
 
-Beatrice M. is a dubstep and techno artist based in France, with 137 gigs on soundcheck across Amsterdam, Belgium, Berlin and Bordeaux and 32 more. Often billed alongside Tim Reaper, EMA and Mia Koden. Next up: Strange Brew, Bristol on Sat 12 Dec.
+Beatrice M. is a dubstep and techno artist based in France, with 137 gigs on soundcheck across Amsterdam, Belgium, Berlin and Bordeaux and 32 more. Often billed alongside Tim Reaper, EMA and Ehua. Next up: Strange Brew, Bristol on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ Beatrice M. is a dubstep and techno artist based in France, with 137 gigs on sou
 
 ## Shares bills with
 
-Tim Reaper, EMA (1), Mia Koden
+Tim Reaper, EMA (1), Ehua
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beatricem./)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beatricem./)*

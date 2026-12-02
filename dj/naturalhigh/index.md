@@ -1,6 +1,6 @@
 # Naturalhigh
 
-Naturalhigh is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Harmony Cafe, Toronto on Thu, 31 Dec 2026.
+Naturalhigh is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Harmony Cafe, Toronto on Thu, 31 Dec 2026.
 
 Naturalhigh is a techno and house artist based in South Korea, with 25 gigs on soundcheck across Seoul and Toronto. Often billed alongside ILLUMI, m.bience and Muzik Robe. Next up: The Harmony Cafe, Toronto on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Naturalhigh is a techno and house artist based in South Korea, with 25 gigs on s
 
 ILLUMI, m.bience, Muzik Robe
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naturalhigh/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naturalhigh/)*

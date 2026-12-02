@@ -1,6 +1,6 @@
 # PH00000NG
 
-PH00000NG is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Unmute, Hanoi on Sat, 26 Dec 2026.
+PH00000NG is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Unmute, Hanoi on Sat, 26 Dec 2026.
 
 PH00000NG is a techno and house artist based in Vietnam, with 15 gigs on soundcheck across Hanoi and Ho Chi Minh City. Often billed alongside Park:ING, dMb (VN) and BongBongQuayQuay. Next up: Unmute, Hanoi on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ PH00000NG is a techno and house artist based in Vietnam, with 15 gigs on soundch
 
 Park:ING, dMb (VN), BongBongQuayQuay
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ph00000ng/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ph00000ng/)*

@@ -1,6 +1,6 @@
 # Shira Kela
 
-Shira Kela is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 9 Jan 2027.
+Shira Kela is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 9 Jan 2027.
 
 Shira Kela is a techno and house artist, with 48 gigs on soundcheck across Amsterdam, Berlin, Munich and The Hague. Often billed alongside Bailey Ibbs, Handmade and Jacob Meehan. Next up: Tresor / Globus, Berlin on Sat 9 Jan.
 
@@ -25,4 +25,4 @@ Shira Kela is a techno and house artist, with 48 gigs on soundcheck across Amste
 
 Bailey Ibbs, Handmade, Jacob Meehan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shirakela/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shirakela/)*

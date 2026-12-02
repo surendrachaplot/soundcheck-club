@@ -1,6 +1,6 @@
 # Charlotte Rooney
 
-Charlotte Rooney is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at HER, Melbourne on Sat, 5 Dec 2026.
+Charlotte Rooney is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at HER, Melbourne on Sat, 5 Dec 2026.
 
 Charlotte Rooney is a techno and house artist based in Australia, with 75 gigs on soundcheck across Melbourne. Often billed alongside Ricky Nord, Ambedo and anna(n). Next up: HER, Melbourne on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Charlotte Rooney is a techno and house artist based in Australia, with 75 gigs o
 
 Ricky Nord, Ambedo, anna(n)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/charlotterooney/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/charlotterooney/)*

@@ -1,6 +1,6 @@
 # Steven Rice
 
-Steven Rice is a House and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Arroz Estúdios, Lisbon on Sat, 5 Dec 2026.
+Steven Rice is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Arroz Estúdios, Lisbon on Sat, 5 Dec 2026.
 
 Steven Rice is a house and club artist based in United Kingdom, with 8 gigs on soundcheck across Bristol, Lisbon and Tbilisi. Often billed alongside Mosca, Photonz and Van Der (PT). Next up: Arroz Estúdios, Lisbon on Sat 5 Dec.
 
@@ -24,4 +24,4 @@ Steven Rice is a house and club artist based in United Kingdom, with 8 gigs on s
 
 Mosca, Photonz, Van Der (PT)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stevenrice/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stevenrice/)*

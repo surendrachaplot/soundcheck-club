@@ -1,6 +1,6 @@
 # mdnghtdiningclub
 
-mdnghtdiningclub is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Aapex, Seoul on Fri, 4 Dec 2026.
+mdnghtdiningclub is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Aapex, Seoul on Fri, 4 Dec 2026.
 
 mdnghtdiningclub is a house and disco artist based in United States of America, with 9 gigs on soundcheck across New York City and Seoul. Often billed alongside DJ Kibachan, Eric Louis and Howmini. Next up: Aapex, Seoul on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ mdnghtdiningclub is a house and disco artist based in United States of America, 
 
 DJ Kibachan, Eric Louis, Howmini
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mdnghtdiningclub/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mdnghtdiningclub/)*

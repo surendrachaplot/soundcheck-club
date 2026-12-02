@@ -1,6 +1,6 @@
 # Kokeshi
 
-Kokeshi is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Lux Fragil, Lisbon on Fri, 11 Dec 2026.
+Kokeshi is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lux Fragil, Lisbon on Fri, 11 Dec 2026.
 
 Kokeshi is a techno and house artist based in Portugal, with 104 gigs on soundcheck across Budapest, Lisbon, London and Munich and 2 more. Often billed alongside John-E, Kaesar and Gear. Next up: Lux Fragil, Lisbon on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Kokeshi is a techno and house artist based in Portugal, with 104 gigs on soundch
 
 John-E, Kaesar, Gear
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kokeshi/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kokeshi/)*

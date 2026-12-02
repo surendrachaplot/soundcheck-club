@@ -1,6 +1,6 @@
 # Kappen
 
-Kappen is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Bonnefooi, Brussels on Fri, 18 Dec 2026.
+Kappen is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bonnefooi, Brussels on Fri, 18 Dec 2026.
 
 Kappen is a house and tech house artist based in Belgium, with 51 gigs on soundcheck across Athens, Barcelona and Brussels. Often billed alongside KAYU, Poppy (BE) and Snej. Next up: Bonnefooi, Brussels on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Kappen is a house and tech house artist based in Belgium, with 51 gigs on soundc
 
 KAYU, Poppy (BE), Snej
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kappen/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kappen/)*

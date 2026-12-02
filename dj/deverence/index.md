@@ -1,6 +1,6 @@
 # Deverence
 
-Deverence is a Jungle and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Sydney on Sat, 19 Dec 2026.
+Deverence is a Jungle and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Sat, 19 Dec 2026.
 
 Deverence is a jungle and drum & bass artist based in Australia, with 21 gigs on soundcheck across Sydney. Often billed alongside Hotel 84, Fashionably Late and Miss Sunshine. Next up: TBA, Sydney on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Deverence is a jungle and drum & bass artist based in Australia, with 21 gigs on
 
 Hotel 84, Fashionably Late, Miss Sunshine
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deverence/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deverence/)*

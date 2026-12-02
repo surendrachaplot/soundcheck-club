@@ -1,6 +1,6 @@
 # Chae
 
-Chae is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Modeci, Seoul on Fri, 4 Dec 2026.
+Chae is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Modeci, Seoul on Fri, 4 Dec 2026.
 
 Chae is a house and techno artist based in South Korea, with 148 gigs on soundcheck across Bangkok, Barcelona, Chongqing and Hanoi and 6 more. Often billed alongside Cityboy from Seoul, Lyumin and Radio Revolution. Next up: Modeci, Seoul on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Chae is a house and techno artist based in South Korea, with 148 gigs on soundch
 
 Cityboy from Seoul, Lyumin, Radio Revolution
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chae/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chae/)*

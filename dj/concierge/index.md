@@ -1,6 +1,6 @@
 # Concierge
 
-Concierge is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at renae, Manchester on Sat, 19 Dec 2026.
+Concierge is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at renae, Manchester on Sat, 19 Dec 2026.
 
 Concierge is a techno and electro artist based in United Kingdom, with 25 gigs on soundcheck across Ghent, Leeds, Liverpool and London and 2 more. Often billed alongside riccard.o0, Model Citizen and Manlio. Next up: renae, Manchester on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Concierge is a techno and electro artist based in United Kingdom, with 25 gigs o
 
 riccard.o0, Model Citizen, Manlio
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/concierge/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/concierge/)*

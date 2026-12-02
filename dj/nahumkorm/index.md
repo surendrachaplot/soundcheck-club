@@ -1,6 +1,6 @@
 # Nahum Korm
 
-Nahum Korm is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at M7 Club, Barcelona on Sat, 12 Dec 2026.
+Nahum Korm is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M7 Club, Barcelona on Sat, 12 Dec 2026.
 
 Nahum Korm is a techno and trance artist based in Spain, with 42 gigs on soundcheck across Barcelona, Madrid and Valencia. Often billed alongside CRONEKIA, ZÉ ALMONACID and H1pnos1s. Next up: M7 Club, Barcelona on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Nahum Korm is a techno and trance artist based in Spain, with 42 gigs on soundch
 
 CRONEKIA, ZÉ ALMONACID, H1pnos1s
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nahumkorm/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nahumkorm/)*

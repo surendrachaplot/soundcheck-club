@@ -1,6 +1,6 @@
 # Chadzing Kung
 
-Chadzing Kung is a Ambient and Electronica artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Metamorphika Studio, London on Fri, 18 Dec 2026.
+Chadzing Kung is a Ambient and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Metamorphika Studio, London on Fri, 18 Dec 2026.
 
 Chadzing Kung is an ambient and electronica artist based in United Kingdom, with 5 gigs on soundcheck across London. Often billed alongside GRE9, 76 % and ChunS!ut. Next up: Metamorphika Studio, London on Fri 18 Dec.
 
@@ -21,4 +21,4 @@ Chadzing Kung is an ambient and electronica artist based in United Kingdom, with
 
 GRE9, 76 %, ChunS!ut
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chadzingkung/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chadzingkung/)*

@@ -1,6 +1,6 @@
 # Bungalovv
 
-Bungalovv is a Experimental and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Alte Münze, Berlin on Thu, 10 Dec 2026.
+Bungalovv is a Experimental and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Alte Münze, Berlin on Thu, 10 Dec 2026.
 
 Bungalovv is an experimental and club artist based in Argentina, with 66 gigs on soundcheck across Athens, Bali, Bangkok and Barcelona and 16 more. Often billed alongside TUFI, CÁRPATOS and Isaka. Next up: Alte Münze, Berlin on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Bungalovv is an experimental and club artist based in Argentina, with 66 gigs on
 
 TUFI, CÁRPATOS, Isaka
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bungalovv/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bungalovv/)*

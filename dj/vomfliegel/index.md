@@ -1,6 +1,6 @@
 # VOMFLIEGEL
 
-VOMFLIEGEL is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA, Mexico City on Fri, 4 Dec 2026.
+VOMFLIEGEL is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Mexico City on Fri, 4 Dec 2026.
 
 VOMFLIEGEL is a techno and house artist based in Mexico, with 27 gigs on soundcheck across Mexico City. Often billed alongside Bluecommand, Maseriche and Deejay Energy. Next up: TBA, Mexico City on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ VOMFLIEGEL is a techno and house artist based in Mexico, with 27 gigs on soundch
 
 Bluecommand, Maseriche, Deejay Energy
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vomfliegel/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vomfliegel/)*

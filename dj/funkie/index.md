@@ -1,6 +1,6 @@
 # Funkie
 
-Funkie is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at OIL Club, Shenzhen on Sat, 26 Dec 2026.
+Funkie is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OIL Club, Shenzhen on Sat, 26 Dec 2026.
 
 Funkie is a techno and electro artist based in China, with 27 gigs on soundcheck across Beijing and Shenzhen. Often billed alongside Nebulae, BetaLava and DJ 86. Next up: OIL Club, Shenzhen on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Funkie is a techno and electro artist based in China, with 27 gigs on soundcheck
 
 Nebulae, BetaLava, DJ 86
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/funkie/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/funkie/)*

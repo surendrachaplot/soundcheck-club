@@ -1,6 +1,6 @@
 # TOO HOT TO BEHAVE at Gapclub
 
-TOO HOT TO BEHAVE at Gapclub on Sat 5 Dec, Chengdu. 2 artists: 150xs and S.M.S.H. See the line-up on soundcheck.
+TOO HOT TO BEHAVE at Gapclub on Sat 5 Dec, Chengdu. 2 artists: 150xs and S.M.S.H. Trance and Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

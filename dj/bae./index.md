@@ -1,6 +1,6 @@
 # Bae.
 
-Bae. is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Ring, Seoul on Fri, 4 Dec 2026.
+Bae. is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ring, Seoul on Fri, 4 Dec 2026.
 
 Bae. is a techno and electro artist based in South Korea, with 19 gigs on soundcheck across Seoul. Often billed alongside Antwork, Hakim. and Kyuchan. Next up: Ring, Seoul on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Bae. is a techno and electro artist based in South Korea, with 19 gigs on soundc
 
 Antwork, Hakim., Kyuchan
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bae./)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bae./)*

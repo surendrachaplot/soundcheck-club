@@ -1,14 +1,16 @@
 # Jolani Jhones
 
-Jolani Jhones is a House and Club artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Club Poema, Utrecht on Thu, 31 Dec 2026.
+Jolani Jhones is a House and Club artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Skatecafe, Amsterdam on Fri, 11 Dec 2026.
 
-Jolani Jhones is a house and club artist based in Netherlands, with 21 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Ibiza and 3 more. Often billed alongside Gabriel Muñoz, Diego Armando and Faster Horses. Next up: Club Poema, Utrecht on Thu 31 Dec.
+Jolani Jhones is a house and club artist based in Netherlands, with 23 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Ibiza and 3 more. Often billed alongside Faster Horses, Gabriel Muñoz and Y U QT. Next up: Skatecafe, Amsterdam on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Skatecafe | Amsterdam |
 | Thu, 31 Dec 2026 | Club Poema | Utrecht |
+| Fri, 19 Mar 2027 | fabric | London |
 
 ## Recently played
 
@@ -23,6 +25,6 @@ Jolani Jhones is a house and club artist based in Netherlands, with 21 gigs on s
 
 ## Shares bills with
 
-Gabriel Muñoz, Diego Armando, Faster Horses
+Faster Horses, Gabriel Muñoz, Y U QT
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jolanijhones/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jolanijhones/)*

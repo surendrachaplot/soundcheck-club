@@ -1,6 +1,6 @@
 # Naomi (1)
 
-Naomi (1) is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 16 Jan 2027.
+Naomi (1) is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 16 Jan 2027.
 
 Naomi is a house and electro artist based in Portugal, with 13 gigs on soundcheck across Berlin, Budapest, Ghent and Hamburg and 4 more. Often billed alongside Naomi (Berlin), 2 Girls 1 Club and 2jack4u. Next up: Tresor / Globus, Berlin on Sat 16 Jan.
 
@@ -25,4 +25,4 @@ Naomi is a house and electro artist based in Portugal, with 13 gigs on soundchec
 
 Naomi (Berlin), 2 Girls 1 Club, 2jack4u
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naomi-1/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naomi-1/)*

@@ -1,6 +1,6 @@
 # cruz ctrl
 
-cruz ctrl is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Brooklyn location , New York City on Thu, 24 Dec 2026.
+cruz ctrl is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Brooklyn location , New York City on Thu, 24 Dec 2026.
 
 cruz ctrl is a techno and house artist based in United States of America, with 24 gigs on soundcheck across London and New York City. Often billed alongside Ben Zo, xxarlando and Dio Garcia. Next up: TBA - Brooklyn location , New York City on Thu 24 Dec.
 
@@ -25,4 +25,4 @@ cruz ctrl is a techno and house artist based in United States of America, with 2
 
 Ben Zo, xxarlando, Dio Garcia
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cruzctrl/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cruzctrl/)*

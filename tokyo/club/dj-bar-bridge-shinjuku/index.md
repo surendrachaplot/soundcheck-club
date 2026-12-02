@@ -1,15 +1,13 @@
 # DJ Bar Bridge Shinjuku
 
-DJ Bar Bridge Shinjuku is a music venue in Tokyo with 40 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Toshiyuki Goto & Souta Raw" on Tue, 1 Dec 2026.
+DJ Bar Bridge Shinjuku is a music venue in Tokyo with 38 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Fushiming & JITSUMITSU" on Thu, 3 Dec 2026.
 
-DJ Bar Bridge Shinjuku is a music venue in Tokyo listed on soundcheck. 40 upcoming gigs, with line-ups including Abiu, Dazzle Drums, Dictionally and Dimitri From Paris and 2 more. See dates, start times and who's playing. B1F KADO BILD., 2-19-9 SHINJUKU, SHINJUKU-KU, Tokyo Japan.
+DJ Bar Bridge Shinjuku is a music venue in Tokyo listed on soundcheck. 38 upcoming gigs, with line-ups including Abiu, Dazzle Drums, Dictionally and Dimitri From Paris and 2 more. See dates, start times and who's playing. B1F KADO BILD., 2-19-9 SHINJUKU, SHINJUKU-KU, Tokyo Japan.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Tue, 1 Dec 2026 | Toshiyuki Goto & Souta Raw | Toshiyuki Goto |
-| Wed, 2 Dec 2026 | ZUKIE, 永z遼 & JOKI | JOKI, 永z遼 / Ryo Nagase |
 | Thu, 3 Dec 2026 | Fushiming & JITSUMITSU | Fushiming |
 | Fri, 4 Dec 2026 | AK HOUSE - The Saveuss Ensemble Organization (The SEO) 'Floating Climb' Release Party - | K.E.G |
 | Sat, 5 Dec 2026 | world connection - Dimitri From Paris - | Dimitri From Paris, Muro, Saucy Lady |
@@ -18,9 +16,11 @@ DJ Bar Bridge Shinjuku is a music venue in Tokyo listed on soundcheck. 40 upcomi
 | Thu, 10 Dec 2026 | Dubyama Jazzo, Kojin & Sach Lee |  |
 | Fri, 11 Dec 2026 | HIROSHI KAWANABE & YO.AN | YO.AN |
 | Sat, 12 Dec 2026 | DJ ISOROQU, SHOWHEY & KDT | KDT |
+| Mon, 14 Dec 2026 | ZUKIE & DJ EYELASH | DJ EYELASH |
+| Tue, 15 Dec 2026 | Toshiyuki Goto & Eitetsu Takamiya | Eitetsu Takamiya, Toshiyuki Goto |
 
 ## Address
 
 B1F KADO BILD., 2-19-9 SHINJUKU, SHINJUKU-KU, Tokyo Japan, Tokyo
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/dj-bar-bridge-shinjuku/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/dj-bar-bridge-shinjuku/)*

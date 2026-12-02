@@ -1,6 +1,6 @@
 # House Mum
 
-House Mum is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Sub Club Melbourne, Melbourne on Sat, 19 Dec 2026.
+House Mum is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sub Club Melbourne, Melbourne on Sat, 19 Dec 2026.
 
 House Mum is a techno and bass artist based in Australia, with 70 gigs on soundcheck across Hobart, Melbourne and Sydney. Often billed alongside Yollks, Haus of Ralph and Mon Franco. Next up: Sub Club Melbourne, Melbourne on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ House Mum is a techno and bass artist based in Australia, with 70 gigs on soundc
 
 Yollks, Haus of Ralph, Mon Franco
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/housemum/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/housemum/)*

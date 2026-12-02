@@ -1,6 +1,6 @@
 # Richie Beige
 
-Richie Beige is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
+Richie Beige is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
 
 Richie Beige is a techno and electro artist based in Ukraine, with 60 gigs on soundcheck across Amsterdam, Berlin, Hamburg and Krakow and 4 more. Often billed alongside dd (PL), faron and iffi. Next up: Renate, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Richie Beige is a techno and electro artist based in Ukraine, with 60 gigs on so
 
 dd (PL), faron, iffi
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/richiebeige/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/richiebeige/)*

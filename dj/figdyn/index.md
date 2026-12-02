@@ -1,6 +1,6 @@
 # Fig (DYN)
 
-Fig (DYN) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Fünk, Mexico City on Thu, 17 Dec 2026.
+Fig (DYN) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fünk, Mexico City on Thu, 17 Dec 2026.
 
 Fig (DYN) is a house and techno artist based in Mexico, with 71 gigs on soundcheck across Bristol, Guadalajara and Mexico City. Often billed alongside Toledano, Deejay Energy and Vanilla Storm. Next up: Fünk, Mexico City on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ Fig (DYN) is a house and techno artist based in Mexico, with 71 gigs on soundche
 
 Toledano, Deejay Energy, Vanilla Storm
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/figdyn/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/figdyn/)*

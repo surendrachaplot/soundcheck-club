@@ -1,6 +1,6 @@
 # Baptiste Lagrave
 
-Baptiste Lagrave is a Tech House and IDM artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at POPUP!, Paris on Fri, 29 Jan 2027.
+Baptiste Lagrave is a Tech House and IDM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at POPUP!, Paris on Fri, 29 Jan 2027.
 
 Baptiste Lagrave is a tech house and idm artist, with 5 gigs on soundcheck across Paris and Riga. Often billed alongside ABRAN, Alastair Lane and Bonnie Spacey. Next up: POPUP!, Paris on Fri 29 Jan.
 
@@ -21,4 +21,4 @@ Baptiste Lagrave is a tech house and idm artist, with 5 gigs on soundcheck acros
 
 ABRAN, Alastair Lane, Bonnie Spacey
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baptistelagrave/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baptistelagrave/)*

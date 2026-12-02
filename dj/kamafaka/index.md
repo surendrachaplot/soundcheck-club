@@ -1,6 +1,6 @@
 # Kamafaka
 
-Kamafaka is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at OXI, Berlin on Sat, 12 Dec 2026.
+Kamafaka is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OXI, Berlin on Sat, 12 Dec 2026.
 
 Kamafaka is a techno and trance artist based in Hungary, with 96 gigs on soundcheck across Amsterdam, Belgrade, Berlin and Bologna and 8 more. Often billed alongside Technokool, Akác and CRIME. Next up: OXI, Berlin on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Kamafaka is a techno and trance artist based in Hungary, with 96 gigs on soundch
 
 Technokool, Akác, CRIME
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kamafaka/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kamafaka/)*

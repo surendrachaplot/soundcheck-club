@@ -1,6 +1,6 @@
 # Alexi Delano
 
-Alexi Delano is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Under Bron, Stockholm on Fri, 4 Dec 2026.
+Alexi Delano is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Under Bron, Stockholm on Fri, 4 Dec 2026.
 
 Alexi Delano is a techno and house artist based in Chile, with 28 gigs on soundcheck across Amsterdam, Denver, Gothenburg and Lisbon and 7 more. Often billed alongside Emin G, Jesper Dahlbäck and Ms. K. Next up: Under Bron, Stockholm on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Alexi Delano is a techno and house artist based in Chile, with 28 gigs on soundc
 
 Emin G, Jesper Dahlbäck, Ms. K
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexidelano/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexidelano/)*

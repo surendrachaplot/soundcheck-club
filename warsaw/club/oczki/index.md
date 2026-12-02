@@ -1,6 +1,6 @@
 # OCZKI
 
-OCZKI is a music venue in Warsaw with 4 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. The next is "Drum&Bass Warszawa: Mozey" on Sat, 5 Dec 2026.
+OCZKI is a music venue in Warsaw with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Drum&Bass Warszawa: Mozey" on Sat, 5 Dec 2026.
 
 OCZKI is a music venue in Warsaw listed on soundcheck. 4 upcoming gigs, with line-ups including Amnesia Scanner, BØĘRY, Cardopusher and DiV4 and 2 more. See dates, start times and who's playing. Wojciecha Oczki 1A, 02-007 Warszawa.
 
@@ -17,4 +17,4 @@ OCZKI is a music venue in Warsaw listed on soundcheck. 4 upcoming gigs, with lin
 
 Wojciecha Oczki 1A, 02-007 Warszawa, Warsaw
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/warsaw/club/oczki/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/warsaw/club/oczki/)*

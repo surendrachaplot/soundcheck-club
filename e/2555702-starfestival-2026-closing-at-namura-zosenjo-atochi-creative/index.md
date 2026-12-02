@@ -1,6 +1,6 @@
 # STARFESTIVAL 2026 CLOSING at Namura Zosenjo Atochi / Creative Center Osaka
 
-STARFESTIVAL 2026 CLOSING at Namura Zosenjo Atochi / Creative Center Osaka on Wed 30 Dec, Osaka. 1 artist: Hiroko Yamamura. Drum & Bass and Techno. See the line-up on soundcheck.
+STARFESTIVAL 2026 CLOSING at Namura Zosenjo Atochi / Creative Center Osaka on Wed 30 Dec, Osaka. 7 artists: Alix Perez, Benny L, Hiroko Yamamura and Makoto and 3 more. Drum & Bass and Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,12 @@ STARFESTIVAL 2026 CLOSING at Namura Zosenjo Atochi / Creative Center Osaka on We
 
 ## Line-up
 
+- Alix Perez
+- Benny L
 - Hiroko Yamamura
+- Makoto
+- ryota dj
+- Skin On Skin
+- Wata Igarashi
 
 *Source: [soundcheck](https://soundcheck.club/e/2555702-starfestival-2026-closing-at-namura-zosenjo-atochi-creative/)*

@@ -1,6 +1,6 @@
 # Woody Boase
 
-Woody Boase is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at The Social, London on Fri, 11 Dec 2026.
+Woody Boase is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Social, London on Fri, 11 Dec 2026.
 
 Woody Boase is a techno and deep house artist based in United Kingdom, with 29 gigs on soundcheck across Brighton, Cardiff, London and Manchester. Often billed alongside Antoin KMA, Jossy Mitsu and Nora (UK). Next up: The Social, London on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Woody Boase is a techno and deep house artist based in United Kingdom, with 29 g
 
 Antoin KMA, Jossy Mitsu, Nora (UK)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/woodyboase/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/woodyboase/)*

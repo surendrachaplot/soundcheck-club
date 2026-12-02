@@ -1,6 +1,6 @@
 # Frankie P.
 
-Frankie P. is a House and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at 618 DC, Washington DC on Sat, 12 Dec 2026.
+Frankie P. is a House and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 618 DC, Washington DC on Sat, 12 Dec 2026.
 
 Frankie P. is a house and minimal techno artist based in United States of America, with 4 gigs on soundcheck across Washington DC. Often billed alongside JADE CAO, Burl Faircloth and Catarina Silva. Next up: 618 DC, Washington DC on Sat 12 Dec.
 
@@ -20,4 +20,4 @@ Frankie P. is a house and minimal techno artist based in United States of Americ
 
 JADE CAO, Burl Faircloth, Catarina Silva
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frankiep/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frankiep/)*

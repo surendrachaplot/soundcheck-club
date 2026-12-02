@@ -1,6 +1,6 @@
 # Larry Houl
 
-Larry Houl is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Le Mazette, Paris on Fri, 4 Dec 2026.
+Larry Houl is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Mazette, Paris on Fri, 4 Dec 2026.
 
 Larry Houl is a house and disco artist based in France, with 32 gigs on soundcheck across Brussels, London, Lyon and Paris. Often billed alongside Flabaire, GGGG and Paul Cut. Next up: Le Mazette, Paris on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Larry Houl is a house and disco artist based in France, with 32 gigs on soundche
 
 Flabaire, GGGG, Paul Cut
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/larryhoul/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/larryhoul/)*

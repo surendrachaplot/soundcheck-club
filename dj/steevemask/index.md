@@ -1,13 +1,14 @@
 # Steeve Mask
 
-Steeve Mask is a Club and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at NEO CLUB ROMA, Rome on Thu, 31 Dec 2026.
+Steeve Mask is a Club and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at NEO CLUB ROMA, Rome on Fri, 4 Dec 2026.
 
-Steeve Mask is a club and house artist based in Italy, with 9 gigs on soundcheck across Rome. Often billed alongside Marco Rea, Flavio Rago and Max Beat. Next up: NEO CLUB ROMA, Rome on Thu 31 Dec.
+Steeve Mask is a club and house artist based in Italy, with 10 gigs on soundcheck across Rome. Often billed alongside Marco Rea, Flavio Rago and Max Beat. Next up: NEO CLUB ROMA, Rome on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | NEO CLUB ROMA | Rome |
 | Thu, 31 Dec 2026 | NEO CLUB ROMA | Rome |
 
 ## Recently played
@@ -25,4 +26,4 @@ Steeve Mask is a club and house artist based in Italy, with 9 gigs on soundcheck
 
 Marco Rea, Flavio Rago, Max Beat
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/steevemask/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/steevemask/)*

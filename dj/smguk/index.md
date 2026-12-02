@@ -1,6 +1,6 @@
 # SMG (UK)
 
-SMG (UK) is a Drum & Bass and Jungle artist with 5 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Stealth, Nottingham on Fri, 4 Dec 2026.
+SMG (UK) is a Drum & Bass and Jungle artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Stealth, Nottingham on Fri, 4 Dec 2026.
 
 SMG (UK) is a drum & bass and jungle artist based in United Kingdom, with 16 gigs on soundcheck across Brighton, Bristol, Leipzig and London and 9 more. Often billed alongside Simula, Waeys and Jakes. Next up: Stealth, Nottingham on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ SMG (UK) is a drum & bass and jungle artist based in United Kingdom, with 16 gig
 
 Simula, Waeys, Jakes
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/smguk/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/smguk/)*

@@ -1,6 +1,6 @@
 # Emilion Dollar Baby
 
-Emilion Dollar Baby is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at Süss War Gestern, Berlin on Sat, 5 Dec 2026.
+Emilion Dollar Baby is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Süss War Gestern, Berlin on Sat, 5 Dec 2026.
 
 Emilion Dollar Baby is a house and techno artist based in Spain, with 42 gigs on soundcheck across Berlin and London. Often billed alongside Kazuki Takahashi, Yukari and Kalimanda. Next up: Süss War Gestern, Berlin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Emilion Dollar Baby is a house and techno artist based in Spain, with 42 gigs on
 
 Kazuki Takahashi, Yukari, Kalimanda
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emiliondollarbaby/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emiliondollarbaby/)*

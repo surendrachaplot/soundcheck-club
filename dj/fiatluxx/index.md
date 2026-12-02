@@ -1,0 +1,28 @@
+# Fiat Luxx
+
+Fiat Luxx is a Techno and IDM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Denver on Fri, 18 Dec 2026.
+
+Fiat Luxx is a techno and idm artist based in United States of America, with 20 gigs on soundcheck across Bogotá and Denver. Often billed alongside Emyli Dahlia, Metaphysiq and Nico Tobón. Next up: TBA, Denver on Fri 18 Dec.
+
+## Upcoming shows
+
+| Date | Venue | City |
+| --- | --- | --- |
+| Fri, 18 Dec 2026 | TBA | Denver |
+
+## Recently played
+
+- TBA, Denver · Sat, 31 Oct 2026
+- TBA, Denver · Sat, 20 Dec 2025
+- Intimät Basement, Denver · Fri, 5 Dec 2025
+- Intimät Basement, Denver · Sat, 1 Nov 2025
+- Intimät Basement, Denver · Fri, 3 Oct 2025
+- Intimät Basement, Denver · Sat, 23 Aug 2025
+- Intimät Basement, Denver · Sat, 28 Jun 2025
+- Intimät Basement, Denver · Sat, 29 Mar 2025
+
+## Shares bills with
+
+Emyli Dahlia, Metaphysiq, Nico Tobón
+
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fiatluxx/)*

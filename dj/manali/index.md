@@ -1,6 +1,6 @@
 # MANALI
 
-MANALI is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 13 Jan 2027.
+MANALI is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 13 Jan 2027.
 
 MANALI is a techno and house artist, with 9 gigs on soundcheck across Berlin, Krakow and Warsaw. Often billed alongside UniKhatu, Aim Ana and Bailey Ibbs. Next up: Tresor / Globus, Berlin on Wed 13 Jan.
 
@@ -25,4 +25,4 @@ MANALI is a techno and house artist, with 9 gigs on soundcheck across Berlin, Kr
 
 UniKhatu, Aim Ana, Bailey Ibbs
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manali/)*
+*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manali/)*
