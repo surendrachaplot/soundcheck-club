@@ -65,7 +65,8 @@ jobs:
       # never reach the index in the first place.
       - name: SEO audit (blocks the deploy)
         working-directory: soundcheck-api
-        run: node seo-audit.mjs
+        # 2 Dec 2026: 145k pages ran the default ~2 GB heap out (exit 134); the runner has 16 GB.
+        run: node --max-old-space-size=8192 seo-audit.mjs
 
       # Every internal link must open a real page (26 Nov 2026: 1M dead links,
       # Bing 4xx report). build-seo unlinks dead targets; this blocks a regression.
